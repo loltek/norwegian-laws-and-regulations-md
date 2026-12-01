@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-06-19-52
 - **Departement:** Klima- og miljødepartementet
 - **Kunngjort:** 2026-06-19 12:05
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2026-12-01
 - **Rettsområde:** EU/EØS-rett > Miljø og klima; Forurensninger, klima og utslipp > Klimakvoter; Miljøvern, natur og friluftsliv > Naturmangfold/naturfredning; Skatte- og avgiftsrett > Toll
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg XX nr. 21azu (forordning (EU) 2023/956).
 - **Merknad:** Prop. 60 LS (2025–2026), Innst. 389 L (2025–2026), Lovvedtak 76 (2025–2026). Stortingets første og andre gangs behandling hhv. 8. og 12. juni 2026. Fremmet av Klima- og miljødepartementet.
@@ -69,4 +69,8 @@ Krav fastsatt med hjemmel i [§§ 6](lov-2026-06-19-52-cbam-loven.md) og [7](lov
 
 ## § 9. Ikrafttredelse
 
-Loven gjelder fra den tiden Kongen bestemmer.
+Loven gjelder fra den tiden[1] Kongen bestemmer.
+
+## Fotnoter
+
+**1.** Fra 1. desember 2026 iflg. [res. 27 nov 2026 nr. 2526](https://lovdata.no/forskrift/2026-11-27-2526).
