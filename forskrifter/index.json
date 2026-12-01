@@ -1,5 +1,5 @@
 {
-  "count": 5126,
+  "count": 5135,
   "documents": [
     {
       "based_on": [
@@ -15457,7 +15457,6 @@
         "lov/1992-12-04-127/§2-19",
         "lov/1992-12-04-127/§2-20",
         "lov/1992-12-04-127/§2-21",
-        "lov/1992-12-04-127/§2-22",
         "lov/1992-12-04-127/§3-1",
         "lov/1992-12-04-127/§3-2",
         "lov/1992-12-04-127/§3-4",
@@ -15487,7 +15486,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-1997-02-28-153",
-      "last_updated": "2027-01-01",
+      "last_updated": "2026-01-01",
       "legal_area": "",
       "ministry": "Kultur- og likestillingsdepartementet",
       "path": "forskrifter/for-1997-02-28-153-kringkastingsforskriften.md",
@@ -41898,7 +41897,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2010-09-30-1307",
-      "last_updated": "2025-12-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2010-09-30-1307-forskrift-om-makspriser-for-drosjebilkjoring.md",
@@ -76125,7 +76124,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-10-27-1938",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2022-10-27-1938-tollavgiftsforskriften.md",
@@ -78439,7 +78438,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2023-10-24-1694",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2023-10-24-1694-veglister-normaltransport.md",
@@ -78456,7 +78455,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2023-10-24-1695",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2023-10-24-1695-veglister-tommertransport.md",
@@ -78473,7 +78472,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2023-10-24-1696",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2023-10-24-1696-veglister-modulvogntog.md",
@@ -78490,7 +78489,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2023-10-24-1697",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2023-10-24-1697-veglister-spesialtransport.md",
@@ -78507,7 +78506,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2023-10-24-1698",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2023-10-24-1698-veglister-12-100-spesialtransport.md",
@@ -78524,7 +78523,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2023-10-24-1699",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2023-10-24-1699-veglister-12-65-mobilkran-m-m.md",
@@ -87547,7 +87546,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2025-12-12-2508",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-01",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2025-12-12-2508-utrullingsforskriften.md",
@@ -92629,23 +92628,6 @@
     },
     {
       "based_on": [
-        "lov/1993-06-11-66/§1",
-        "forskrift/1993-11-12-1023",
-        "forskrift/1993-12-17-1314"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2026-10-21-2175",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Nærings- og fiskeridepartementet",
-      "path": "forskrifter/for-2026-10-21-2175-forskrift-om-endring-i-forskrift-om-takstberegning-og-maksimalpriser-for-loyvepliktig-drosjetranspor.md",
-      "slug": "for-2026-10-21-2175-forskrift-om-endring-i-forskrift-om-takstberegning-og-maksimalpriser-for-loyvepliktig-drosjetranspor",
-      "source_url": "https://lovdata.no/forskrift/2026-10-21-2175",
-      "title": "Forskrift om endring i forskrift om takstberegning og maksimalpriser for løyvepliktig drosjetransport med motorvogn",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/1987-12-18-93/§1",
         "forskrift/2024-02-09-243"
       ],
@@ -93282,23 +93264,6 @@
     },
     {
       "based_on": [
-        "lov/2025-04-25-12/§40",
-        "forskrift/2025-06-10-968",
-        "forskrift/2025-06-12-1053"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2026-11-24-2462",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Finansdepartementet",
-      "path": "forskrifter/for-2026-11-24-2462-endr-i-utrullingsforskriften.md",
-      "slug": "for-2026-11-24-2462-endr-i-utrullingsforskriften",
-      "source_url": "https://lovdata.no/forskrift/2026-11-24-2462",
-      "title": "Forskrift om endring i forskrift om gradvis anvendelse av nytt regelverk om utlegg mv. (utrullingsforskriften)",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/1984-06-08-58/§78",
         "lov/1984-06-08-58/§144",
         "lov/1984-06-08-58/§156",
@@ -93314,6 +93279,21 @@
       "slug": "for-2026-11-24-2474-forskrift-om-endring-i-forskrift-om-konkursregisteret-og-om-kunngjoringer-etter-konkursloven",
       "source_url": "https://lovdata.no/forskrift/2026-11-24-2474",
       "title": "Forskrift om endring i forskrift om konkursregisteret og om kunngjøringer etter konkursloven",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2021-06-18-97/§9-11"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-24-2506",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Barne- og familiedepartementet",
+      "path": "forskrifter/for-2026-11-24-2506-forskrift-om-endring-i-forskrift-om-fosterhjem.md",
+      "slug": "for-2026-11-24-2506-forskrift-om-endring-i-forskrift-om-fosterhjem",
+      "source_url": "https://lovdata.no/forskrift/2026-11-24-2506",
+      "title": "Forskrift om endring i forskrift om fosterhjem",
       "type": "regulation"
     },
     {
@@ -93347,6 +93327,139 @@
     },
     {
       "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1",
+        "forskrift/1990-01-25-92/§5-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-25-2500",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-11-25-2500-endr-i-veglister-normaltransport.md",
+      "slug": "for-2026-11-25-2500-endr-i-veglister-normaltransport",
+      "source_url": "https://lovdata.no/forskrift/2026-11-25-2500",
+      "title": "Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1",
+        "forskrift/1990-01-25-92/§5-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-25-2501",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-11-25-2501-endr-i-veglister-tommertransport.md",
+      "slug": "for-2026-11-25-2501-endr-i-veglister-tommertransport",
+      "source_url": "https://lovdata.no/forskrift/2026-11-25-2501",
+      "title": "Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1",
+        "forskrift/1990-01-25-92/§5-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-25-2502",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-11-25-2502-endr-i-veglister-modulvogntog.md",
+      "slug": "for-2026-11-25-2502-endr-i-veglister-modulvogntog",
+      "source_url": "https://lovdata.no/forskrift/2026-11-25-2502",
+      "title": "Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1",
+        "forskrift/1990-01-25-92/§5-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-25-2503",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-11-25-2503-endr-i-veglister-spesialtransport.md",
+      "slug": "for-2026-11-25-2503-endr-i-veglister-spesialtransport",
+      "source_url": "https://lovdata.no/forskrift/2026-11-25-2503",
+      "title": "Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1",
+        "forskrift/1990-01-25-92/§5-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-25-2504",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-11-25-2504-endr-i-veglister-12-100-spesialtransport.md",
+      "slug": "for-2026-11-25-2504-endr-i-veglister-12-100-spesialtransport",
+      "source_url": "https://lovdata.no/forskrift/2026-11-25-2504",
+      "title": "Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1",
+        "forskrift/1990-01-25-92/§5-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-25-2505",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-11-25-2505-endr-i-veglister-12-65-mobilkran-m-m.md",
+      "slug": "for-2026-11-25-2505-endr-i-veglister-12-65-mobilkran-m-m",
+      "source_url": "https://lovdata.no/forskrift/2026-11-25-2505",
+      "title": "Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1989-06-16-65/§13"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-27-2507",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-11-27-2507-forskrift-om-endring-av-forskrift-21-desember-1990-nr-1027-om-standardisert-erstatning-etter-lov.md",
+      "slug": "for-2026-11-27-2507-forskrift-om-endring-av-forskrift-21-desember-1990-nr-1027-om-standardisert-erstatning-etter-lov",
+      "source_url": "https://lovdata.no/forskrift/2026-11-27-2507",
+      "title": "Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om standardisert erstatning etter lov om yrkesskadeforsikring",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2010-05-28-16/§30",
+        "lov/2010-05-28-16/§31"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-27-2508",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-11-27-2508-endr-i-politiregisterforskriften.md",
+      "slug": "for-2026-11-27-2508-endr-i-politiregisterforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-11-27-2508",
+      "title": "Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/1992-12-04-127/§2-22"
       ],
       "category": "sf",
@@ -93358,6 +93471,37 @@
       "slug": "for-2026-11-27-2523-endr-i-kringkastingsforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-11-27-2523",
       "title": "Forskrift om endring i forskrift 28. februar 1997 nr. 153 om kringkasting og audiovisuelle bestillingstjenester mv.",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2026-06-19-52/§3"
+      ],
+      "category": "del",
+      "date_code": "FOR-2026-11-27-2527",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-11-27-2527-fastsetting-av-ansvarlig-myndighet-etter-cbam-loven-3-for-autorisering-av-cbam-deklaranter.md",
+      "slug": "for-2026-11-27-2527-fastsetting-av-ansvarlig-myndighet-etter-cbam-loven-3-for-autorisering-av-cbam-deklaranter",
+      "source_url": "https://lovdata.no/DEL/forskrift/2026-11-27-2527",
+      "title": "Fastsetting av ansvarlig myndighet etter CBAM-loven § 3 for autorisering av CBAM-deklaranter etter forordning (EU) 2023/956 (CBAM-forordningen) artikkel 5 og 17 og delegering av Kongens myndighet etter CBAM-loven § 3 til å bestemme hvem som er ansvarlig myndighet etter loven",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2026-06-19-52/§2",
+        "lov/2026-06-19-52/§5"
+      ],
+      "category": "del",
+      "date_code": "FOR-2026-11-27-2528",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-11-27-2528-delegering-av-kongens-myndighet-til-aa-gi-forskrift-etter-lov-19-juni-2026-nr-52-om-justering-av-kar.md",
+      "slug": "for-2026-11-27-2528-delegering-av-kongens-myndighet-til-aa-gi-forskrift-etter-lov-19-juni-2026-nr-52-om-justering-av-kar",
+      "source_url": "https://lovdata.no/DEL/forskrift/2026-11-27-2528",
+      "title": "Delegering av Kongens myndighet til å gi forskrift etter lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2 annet og tredje ledd og 5 første ledd",
       "type": "regulation"
     }
   ]

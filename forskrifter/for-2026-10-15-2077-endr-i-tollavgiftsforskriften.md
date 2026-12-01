@@ -22,7 +22,7 @@ I [forskrift 27. oktober 2022 nr. 1938 om tollavgift (tollavgiftsforskriften)](f
 
 I [vedlegg 1](for-2022-10-27-1938-tollavgiftsforskriften.md) til [tollavgiftsforskriften](for-2022-10-27-1938-tollavgiftsforskriften.md) gjøres følgende endringer:
 
-Kosovo fjernes fra listen Land med preferansetollavgift som lavere mellominntektsland med mindre enn 75 millioner innbyggere, jf. [tollavgiftsforskriften § 3-1-2 annet ledd bokstav b](for-2022-10-27-1938-tollavgiftsforskriften.md).
+– – –
 
 Brasil fjernes fra listen Land med preferansetollavgift som øvrige land etter OECDs DAC-liste, jf. [tollavgiftsforskriften § 3-1-2 annet ledd bokstav c](for-2022-10-27-1938-tollavgiftsforskriften.md).
 

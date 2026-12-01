@@ -24,7 +24,7 @@ Privat produksjon, pakking, lagring, transport, omsetning og import mv. av næri
 
 Forskriften omfatter ikke primærproduksjon av landbruksprodukter.
 
-*Endret ved [forskrifter 10 des 2002 nr. 1671](https://lovdata.no/forskrift/2002-12-10-1671) (i kraft 1 jan 2003), 15 jan 2004 nr. 227.*
+*Endret ved [forskrifter 10 des 2002 nr. 1671](https://lovdata.no/forskrift/2002-12-10-1671) (i kraft 1 jan 2003), [15 jan 2004 nr. 227](https://lovdata.no/forskrift/2004-01-15-227).*
 
 ### § 2. Definisjoner
 

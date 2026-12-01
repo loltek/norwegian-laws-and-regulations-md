@@ -186,7 +186,7 @@ Universitetsstyret fastsetter mal for studieplaner, herunder begrepsbruk.
 
 (2) Eventuelt krav om obligatorisk frammøte til undervisning, gruppesamlinger og praksis skal framgå av studieplan og/eller emnebeskrivelse. Med mindre annet framgår, kreves det 80 % frammøte.
 
-*Tilføyd ved [forskrift 18 juni 2008 nr. 764](https://lovdata.no/forskrift/2008-06-18-764), endret ved [forskrifter 22 juni 2011 nr. 723](https://lovdata.no/forskrift/2011-06-22-723) (fom studieåret 2011–2012), [18 juni 2014 nr. 939](https://lovdata.no/forskrift/2014-06-18-939), (fom studieåret 2014–2015), [19 juni 2018 nr. 1147](https://lovdata.no/forskrift/2018-06-19-1147) (med virkning fra studieåret 2018–2019), [23 nov 2022 nr. 2113](https://lovdata.no/forskrift/2022-11-23-2113) (i kraft 1 jan 2023), [19 juni 2024 nr. 1305](https://lovdata.no/forskrift/2024-06-19-1305) (i kraft 1 aug 2024).*
+*Tilføyd ved [forskrift 18 juni 2008 nr. 764](https://lovdata.no/forskrift/2008-06-18-764), endret ved [forskrifter 22 juni 2011 nr. 723](https://lovdata.no/forskrift/2011-06-22-723) (fom studieåret 2011–2012), [18 juni 2014 nr. 939](https://lovdata.no/forskrift/2014-06-18-939) (fom studieåret 2014–2015), [19 juni 2018 nr. 1147](https://lovdata.no/forskrift/2018-06-19-1147) (med virkning fra studieåret 2018–2019), [23 nov 2022 nr. 2113](https://lovdata.no/forskrift/2022-11-23-2113) (i kraft 1 jan 2023), [19 juni 2024 nr. 1305](https://lovdata.no/forskrift/2024-06-19-1305) (i kraft 1 aug 2024).*
 
 ### § 12c. Tilrettelegging ved undervisning og praksis
 

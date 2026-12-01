@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 01.04.2022 nr. 500
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-04-04 (struktur)
-- **Merknad:** Hjemmel: Fastsatt ved Kronprinsreg.res. av 21. desember 1990 med hjemmel i lov 16. juni 1989 nr. 65 om yrkesskadeforsikring § 13 annet ledd. Fremmet av Justis- og politidepartementet. Endret ved forskrifter 21 des 2000 nr. 1364, 19 feb 2016 nr. 163, 1 april 2022 nr. 500. Rettelser: 04.04.2022 (struktur).
+- **Merknad:** Hjemmel: Fastsatt ved Kronprinsreg.res. av 21. desember 1990 med hjemmel i lov 16. juni 1989 nr. 65 om yrkesskadeforsikring § 13 annet ledd. Fremmet av Justis- og politidepartementet. Endret ved forskrifter 21 des 2000 nr. 1364, 19 feb 2016 nr. 163, 1 april 2022 nr. 500. Endres ved forskrift 27 nov 2026 nr. 2507 (i kraft 1 juli 2027). Rettelser: 04.04.2022 (struktur).
 - **Kilde:** <https://lovdata.no/forskrift/1990-12-21-1027>
 
 ## Kapittel 1. Innledning
@@ -47,6 +47,8 @@ Påførte utgifter frem til oppgjørstidspunktet erstattes individuelt, jf [skad
 
 Skadelidte har krav på renter etter morarenteloven fra én måned etter at krav om dekning av en bestemt utgift er sendt til forsikringsselskapet.
 
+***Endres** ved forskrift [27 nov 2026 nr. 2507](https://lovdata.no/forskrift/2026-11-27-2507) (i kraft 1 juli 2027).*
+
 ### § 2-2. Framtidige utgifter
 
 Framtidige utgifter erstattes individuelt, jf [skadeserstatningsloven § 3-1](../lover/lov-1969-06-13-26-skadeserstatningsloven.md).
@@ -61,11 +63,15 @@ Engangserstatning for gjennomsnittlige framtidige årlige utgifter fastsettes sl
 | mellom 60 og 69 år | – 14 ganger årlige utgifter |
 | over 70 år | –  8 ganger årlige utgifter |
 
+***Endres** ved forskrift [27 nov 2026 nr. 2507](https://lovdata.no/forskrift/2026-11-27-2507) (i kraft 1 juli 2027).*
+
 ### § 2-3. Tapt inntekt
 
 Tapt inntekt i tiden fram til oppgjørstidspunktet erstattes individuelt, jf [skadeserstatningsloven § 3-1](../lover/lov-1969-06-13-26-skadeserstatningsloven.md).
 
 Skadelidte har krav på renter etter morarenteloven i tillegg til erstatningsbeløpet. Renten beregnes særskilt for hvert kalenderår. For inntektstap for et helt kalenderår regnes renten med utgangspunkt 1. juli dette året. Rente løper likevel tidligst fra én måned etter at melding om skadetilfellet er sendt til forsikringsselskapet.
+
+***Endres** ved forskrift [27 nov 2026 nr. 2507](https://lovdata.no/forskrift/2026-11-27-2507) (i kraft 1 juli 2027).*
 
 ## Kapittel 3. Tap av framtidig inntekt
 
@@ -92,6 +98,8 @@ Grunnerstatningen fastsettes slik:
 | Over 10 G | 30 G |
 
 Fastsettelsen av inntektsgrunnlaget for beregningen skjer i forhold til G den 1. januar i det inntektsåret inntekten er opptjent.
+
+***Endres** ved forskrift [27 nov 2026 nr. 2507](https://lovdata.no/forskrift/2026-11-27-2507) (i kraft 1 juli 2027).*
 
 ### § 3-3. Skadelidtes alder
 
@@ -130,6 +138,8 @@ Grunnerstatningen fastsettes slik:
 | enn skade som gir grunnlag for |  |  |
 | invaliditetsgrad på 100 % | 5,5 | G |
 
+***Endres** ved forskrift [27 nov 2026 nr. 2507](https://lovdata.no/forskrift/2026-11-27-2507) (i kraft 1 juli 2027).*
+
 ### § 4-2. Skadelidtes alder
 
 Ménerstatningen beregnes slik i forhold til grunnerstatningen:
@@ -167,7 +177,7 @@ For hvert år avdøde var over 46 år, reduseres erstatningen etter første ledd
 
 Den erstatningsberettigede har krav på morarenter etter morarenteloven fra en måned etter at dødsfallet ble meldt til forsikringsselskapet.
 
-*Endret ved [forskrifter 21 des 2000 nr. 1364](https://lovdata.no/forskrift/2000-12-21-1364), [1 april 2022 nr. 500](https://lovdata.no/forskrift/2022-04-01-500).*
+*Endret ved [forskrifter 21 des 2000 nr. 1364](https://lovdata.no/forskrift/2000-12-21-1364), [1 april 2022 nr. 500](https://lovdata.no/forskrift/2022-04-01-500). **Endres** ved forskrift [27 nov 2026 nr. 2507](https://lovdata.no/forskrift/2026-11-27-2507) (i kraft 1 juli 2027).*
 
 ### § 6-2. Erstatning til barn ved tap av forsørger
 
@@ -202,6 +212,8 @@ Erstatningen beregnes særskilt for hvert barn.
 Var avdøde eneforsørger, får barnet dobbelt så stor erstatning.
 
 Den erstatningsberettigede har krav på morarenter etter morarenteloven fra én måned etter at dødsfallet ble meldt til forsikringsselskapet.
+
+***Endres** ved forskrift [27 nov 2026 nr. 2507](https://lovdata.no/forskrift/2026-11-27-2507) (i kraft 1 juli 2027).*
 
 ### § 6-3. Erstatning for begravelseskostnader
 

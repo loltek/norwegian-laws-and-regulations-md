@@ -105,7 +105,7 @@ Beslutning om å kreve forskuddsvis betaling av gebyr eller sideutgifter, kan ik
 
 Innkreving av gebyr etter [rettsgebyrloven § 7](../lover/lov-1982-12-17-86-rettsgebyrloven.md) skjer etterskuddsvis.
 
-*Opphevet fra 1 jan 2004, jf. [forskrift 12 des 2003 nr. 1544](https://lovdata.no/forskrift/2003-12-12-1544). Tilføyd igjen ved [forskrift 16 des 2005 nr. 1523](https://lovdata.no/forskrift/2005-12-16-1523) (i kraft 1 jan 2006 og gjelder der forliksklage blir inngitt etter ikrafttredelsen. [Domstolloven § 146](../lover/lov-1915-08-13-5-domstolloven.md) annet ledd gjelder tilsvarende.).*
+*Opphevet ved [forskrift 12 des 2003 nr. 1544](https://lovdata.no/forskrift/2003-12-12-1544) (i kraft 1 jan 2004). Tilføyd igjen ved [forskrift 16 des 2005 nr. 1523](https://lovdata.no/forskrift/2005-12-16-1523) (i kraft 1 jan 2006 og gjelder der forliksklage blir inngitt etter ikrafttredelsen. [Domstolloven § 146](../lover/lov-1915-08-13-5-domstolloven.md) annet ledd gjelder tilsvarende.).*
 
 ### § 3-3. Tvangsforretninger og midlertidig sikring ved tingretten
 

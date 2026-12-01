@@ -1922,7 +1922,7 @@ Dersom datoen vises som antall dager etter en fastsatt dato uttrykt som en femsi
 
 **17.** Kommisjonens gjennomføringsforordning [(EU) 2019/1715](https://lovdata.no/eu/32019r1715) av 30. september 2019 om fastsettelse av regler for driften av informasjonsstyringssystemet for offentlig kontroll og dets systemkomponenter («IMSOC-forordningen») (EUT L 261 av 14.10.2019, s. 37).
 
-**18.** Manual of the International Embryo Transfer Society – A procedural guide and general information for the use of embryo transfer technology emphasising sanitary procedures, utgitt av International Embryo Transfer Society, 1 111 North Dunlap Avenue, Savoy, Illinois 874 USA ( [http://www.iets.org](https://lovdata.no/https://www.iets.org)/).
+**18.** Manual of the International Embryo Transfer Society – A procedural guide and general information for the use of embryo transfer technology emphasising sanitary procedures, utgitt av International Embryo Transfer Society, 1 111 North Dunlap Avenue, Savoy, Illinois 874 USA ( [http://www.iets.org](https://www.iets.org)).
 
 **19.** EUT L 84 av 31.3.2016, s. 1.
 

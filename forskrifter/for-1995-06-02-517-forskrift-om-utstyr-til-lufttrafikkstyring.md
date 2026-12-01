@@ -11,7 +11,7 @@
 - **Siste endring i kraft:** 2003-09-22
 - **Sist endret ved:** forskrift 22.09.2003 nr. 1166
 - **Gjelder for:** Norge
-- **Merknad:** Fastsett ved kgl.res. 2. juni 1995 med heimel i lov av 11. juni 1993 nr. 101 om luftfart § 16-1 første ledd. Fremja av Samferdselsdepartementet. Jfr. direktiv 93/65/EØF av 19. juli 1993 om definisjon og bruk av samsvarende tekniske spesifikasjoner for anskaffelse av utstyr og systemer for styring av lufttrafikken, endra ved direktiv 97/15/EF. Jf. EØS-avtalen vedlegg XIII nr. 66c (direktiv 93/65/EØF, direktiv 97/15/EF, forordning (EF) nr. 2082/2000 og forordning (EF) nr. 980/2002). Endra 17 juli 1998 nr. 624 (m.a. tittelen), 10 des 1999 nr. 1280, 6 april 2001 nr. 320, 22 sep 2003 nr. 1166 (m.a. tittelen).
+- **Merknad:** Heimel: Fastsett ved kgl.res. 2. juni 1995 med heimel i lov av 11. juni 1993 nr. 101 om luftfart § 16-1 første ledd. Fremja av Samferdselsdepartementet. EØS-henvisningar: EØS-avtalen vedlegg XIII nr. 66c (direktiv 93/65/EØF, direktiv 97/15/EF, forordning (EF) nr. 2082/2000 og forordning (EF) nr. 980/2002). Jf. direktiv 93/65/EØF av 19. juli 1993 om definisjon og bruk av samsvarende tekniske spesifikasjoner for anskaffelse av utstyr og systemer for styring av lufttrafikken, endra ved direktiv 97/15/EF. Endra ved forskrifter 17 juli 1998 nr. 624 (m.a. tittelen), 10 des 1999 nr. 1280, 6 april 2001 nr. 320, 22 sep 2003 nr. 1166 (m.a. tittelen).
 - **Kilde:** <https://lovdata.no/forskrift/1995-06-02-517>
 
 ## § 1. Formål
@@ -20,7 +20,7 @@ Formålet med forskriften er å sikre at ein ved innkjøp av utstyr og system fo
 
 ## § 1A.
 
-EØS-avtalen vedlegg XIII nr. 66c (forordning [(EF) nr. 2082/2000](https://lovdata.no/eu/32000r2082) og forordning [(EF) nr. 980/2002](https://lovdata.no/eu/32002r0980) om endring av forordning [(EF) nr. 2082/2000](https://lovdata.no/eu/32000r2082)) om vedtak av Eurocontrol-standardar gjeld som forskrift med dei endringane og tilpassingane som følgjer av [EØS-avtalen vedlegg XIII, protokoll 1](../lover/lov-1992-11-27-109-eos-loven.md) til avtalen og avtalen elles.
+[EØS-avtalen vedlegg XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v13) nr. 66c (forordning [(EF) nr. 2082/2000](https://lovdata.no/eu/32000r2082) og forordning [(EF) nr. 980/2002](https://lovdata.no/eu/32002r0980) om endring av forordning [(EF) nr. 2082/2000](https://lovdata.no/eu/32000r2082)) om vedtak av Eurocontrol-standardar gjeld som forskrift med dei endringane og tilpassingane som følgjer av [EØS-avtalen vedlegg XIII](../lover/lov-1992-11-27-109-eos-loven.md), protokoll 1 til avtalen og avtalen elles.
 
 *Tilføyd ved [forskrift 22 sep 2003 nr. 1166](https://lovdata.no/forskrift/2003-09-22-1166).*
 
@@ -52,7 +52,7 @@ c. *Eurocontrolstandard*, dei obligatoriske element i Eurocontrol-spesifikasjona
 
 Dei offentlege oppdragsgjevarane nemnde i Vedlegg II til denne forskrifta, skal i dei generelle dokumenta eller anbodsgrunnlaget for kontrakt for innkjøp av flysikringsutstyr vise til tekniske spesifikasjonar og relevante obligatoriske Eurocontrol-standardar vedteke i samsvar med Rådsdirektiv [93/65/EØF](https://lovdata.no/eu/31993l0065), endra ved Kommisjonsdirektiv [97/15/EF](https://lovdata.no/eu/31997l0015). Denne regelen fritek ikkje for plikter som elles måtte følgje av dei alminnelege reglane om offentlege innkjøp.
 
-*Endra 17 juli 1998 nr. 624.*
+*Endra ved forskrift [17 juli 1998 nr. 624](https://lovdata.no/forskrift/1998-07-17-624).*
 
 ## § 5. Plikt til å rapportere til EFTA sitt overvåkningsorgan
 

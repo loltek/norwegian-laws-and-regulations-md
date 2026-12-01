@@ -1417,7 +1417,7 @@ Elektriske anlegg skal utføres i henhold til forskrifter for elektriske anlegg,
 
 Ovennevnte forskrifter gjelder fortsatt for eksisterende fartøy, unntatt for forhold som kommer inn under [§ 1](for-1991-10-15-712-forskrift-om-bygging-av-fiske-og-fangstfartoy.md) nr. 2.
 
-*Forskriften opphevet fra 1 juli 2000 for så vidt gjelder nye fartøy på 24 meter og derover, jf. [forskrift 13 juni 2000 nr. 660](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md). Opphevet fra 1 april 2001 for så vidt gjelder nye fartøy med største lengde på 15 meter og derover, jf [forskrift 20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340). Endret ved [forskrift 29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007, tidligere § 19).*
+*Endret ved forskrifter [13 juni 2000 nr. 660](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md) (i kraft 1 juli 2000, forskriften opphevet for så vidt gjelder nye fartøy på 24 meter og derover), [20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001, opphevet for så vidt gjelder nye fartøy med største lengde på 15 meter og derover), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007, tidligere § 19).*
 
 ## Fotnoter
 

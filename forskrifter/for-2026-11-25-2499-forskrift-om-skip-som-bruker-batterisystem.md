@@ -29,13 +29,13 @@ h. sikkerhetssertifikat for passasjerskip i territorialfarvannet ved Svalbard.
 
 ### § 2. Alternative krav for skip med lengde (L) under 24 meter med bruttotonnasje under 500
 
-Skip med lengde (L) under 24 meter med bruttotonnasje under 500 kan bruke et anerkjent klasseselskaps krav til batterirom, batterisystem, støttesystemer og komponenter som alternativ til krav som følger av [§§ 5](https://lovdata.no/forskrift/2026-11-25-2499/§5) og [6](https://lovdata.no/forskrift/2026-11-25-2499/§6) og [kapittel 3](https://lovdata.no/forskrift/2026-11-25-2499/kap3) og [4](https://lovdata.no/forskrift/2026-11-25-2499/kap4) i denne forskriften.
+Skip med lengde (L) under 24 meter med bruttotonnasje under 500 kan bruke et anerkjent klasseselskaps krav til batterirom, batterisystem, støttesystemer og komponenter som alternativ til krav som følger av [§§ 5](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) og [6](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) og [kapittel 3](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) og [4](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) i denne forskriften.
 
 ### § 3. Krav til skip der avtale om installering av batterisystem er inngått før 1. januar 2027
 
 (1) For skip der rederiet før 1. januar 2027 har inngått avtale om bygging eller ombygging som omfatter installering av batterisystem, skal et anerkjent klasseselskaps regler for batterisystem som var gjeldende da avtalen ble inngått, eller reglene i RSV 9-2022, være oppfylt.
 
-(2) Dersom batterisystem på skip i første ledd med lengde (L) på 24 meter eller mer og skip med bruttotonnasje på 500 eller mer blir endret utover vanlig vedlikehold eller kapasiteten blir økt med 30 prosent eller mer i forhold til opprinnelig installasjon, skal [§ 5](https://lovdata.no/forskrift/2026-11-25-2499/§5), [§ 9](https://lovdata.no/forskrift/2026-11-25-2499/§9), [§ 10](https://lovdata.no/forskrift/2026-11-25-2499/§10), [§ 13](https://lovdata.no/forskrift/2026-11-25-2499/§13) åttende til tiende ledd og [§§ 15](https://lovdata.no/forskrift/2026-11-25-2499/§15)–[19](https://lovdata.no/forskrift/2026-11-25-2499/§19) i denne forskriften være oppfylt.
+(2) Dersom batterisystem på skip i første ledd med lengde (L) på 24 meter eller mer og skip med bruttotonnasje på 500 eller mer blir endret utover vanlig vedlikehold eller kapasiteten blir økt med 30 prosent eller mer i forhold til opprinnelig installasjon, skal [§ 5](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md), [§ 9](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md), [§ 10](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md), [§ 13](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) åttende til tiende ledd og [§§ 15](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md)–[19](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) i denne forskriften være oppfylt.
 
 ### § 4. Definisjoner
 
@@ -68,7 +68,7 @@ b. utformet slik at feil som oppstår internt i én celle ikke fører til spredn
 
 (3) Batterisystem skal ha en integrert avgasskanal som leder gass produsert ved intern cellefeil, direkte til frisk luft, og som er arrangert slik at vanninntrengning forhindres.
 
-(4) Batterisystem som er beregnet for installasjon på åpent dekk i samsvar med [§ 20](https://lovdata.no/forskrift/2026-11-25-2499/§20) trenger ikke ha integrert avgasskanal.
+(4) Batterisystem som er beregnet for installasjon på åpent dekk i samsvar med [§ 20](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) trenger ikke ha integrert avgasskanal.
 
 (5) Batterisystem skal være typegodkjent av et anerkjent klasseselskap. Som alternativ til typegodkjenning kan det foreligge en rapport fra et anerkjent klasseselskap som bekrefter at batterisystemet er vurdert og testet i samsvar med klasseselskapets typegodkjenningsprogram for maritime batterisystemer.
 
@@ -97,7 +97,7 @@ f. eksterne farer.
 
 (2) Sikkerhetsfilosofien skal være basert på det spesifikke skipet og batterisystemet som brukes.
 
-(3) Vurderinger, modellering og prosedyrer som kreves etter [§ 19 åttende](https://lovdata.no/forskrift/2026-11-25-2499/§19/ledd/8) og [niende ledd](https://lovdata.no/forskrift/2026-11-25-2499/§19/ledd/9), [§ 20 annet ledd](https://lovdata.no/forskrift/2026-11-25-2499/§20/ledd/2) og [§ 30 femte ledd](https://lovdata.no/forskrift/2026-11-25-2499/§30/ledd/5), skal inngå i sikkerhetsfilosofien når de aktuelle bestemmelsene kommer til anvendelse.
+(3) Vurderinger, modellering og prosedyrer som kreves etter [§ 19 åttende](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) og [niende ledd](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md), [§ 20 annet ledd](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) og [§ 30 femte ledd](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md), skal inngå i sikkerhetsfilosofien når de aktuelle bestemmelsene kommer til anvendelse.
 
 ## Kapittel 2. Skip med lengde (L) 24 meter eller mer og skip med bruttotonnasje 500 eller mer
 
@@ -133,12 +133,12 @@ Sikkerhetsutstyr og lyskilder i batterirom skal være sertifisert for bruk i eks
 
 | *Utstyr* | *Jamfør paragraf* |
 | --- | --- |
-| Kameraovervåkning | [§ 13](https://lovdata.no/forskrift/2026-11-25-2499/§13) |
-| Temperatursensor | [§ 13](https://lovdata.no/forskrift/2026-11-25-2499/§13) |
-| Lensepumpe, hvis installert i batterirom | [§ 14](https://lovdata.no/forskrift/2026-11-25-2499/§14) |
-| Branndeteksjon | [§ 17](https://lovdata.no/forskrift/2026-11-25-2499/§17) |
-| Gassdeteksjon | [§ 18](https://lovdata.no/forskrift/2026-11-25-2499/§18) |
-| Lys- og lydalarmer | [§ 18](https://lovdata.no/forskrift/2026-11-25-2499/§18) |
+| Kameraovervåkning | [§ 13](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) |
+| Temperatursensor | [§ 13](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) |
+| Lensepumpe, hvis installert i batterirom | [§ 14](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) |
+| Branndeteksjon | [§ 17](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) |
+| Gassdeteksjon | [§ 18](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) |
+| Lys- og lydalarmer | [§ 18](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) |
 
 ### § 12. Overvåkning og alarmer
 
@@ -211,7 +211,7 @@ e. ikke føres gjennom rom i innredning, arbeidsrom eller kontrollstasjoner med 
 f. være beskyttet mot vanninntrenging og skal ha eventuelle innløp og utløp plassert over grensen for når det er krav til værtette lukningsmidler
 g. ha rist med åpninger på 13 mm eller mindre på utvendige innløp og utløp.
 
-(3) Integrert avgasskanal kan som alternativ til annet ledd plasseres i batterirommets utløpsventilasjon, forutsatt at dette ikke påvirker funksjonen til trykkavlastningsspjeld som kreves etter [§ 19 sjette ledd](https://lovdata.no/forskrift/2026-11-25-2499/§19/ledd/6).
+(3) Integrert avgasskanal kan som alternativ til annet ledd plasseres i batterirommets utløpsventilasjon, forutsatt at dette ikke påvirker funksjonen til trykkavlastningsspjeld som kreves etter [§ 19 sjette ledd](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md).
 
 ### § 16. Strukturell brannsikring
 
@@ -250,7 +250,7 @@ b. en kombinasjon av røykdetektorer og varmedetektorer.
 
 a. oppfylle krav for «inert gas systems» i MSC/Circ.848, som endret ved MSC.1/Circ.1267
 b. være arrangert til å kunne utløse to skudd med fullstendig designkapasitet i uavhengige flasker
-c. kunne utløse første skudd automatisk ved deteksjon fra to eller flere detektorer som krevd i [§ 17](https://lovdata.no/forskrift/2026-11-25-2499/§17) og [§ 18](https://lovdata.no/forskrift/2026-11-25-2499/§18).
+c. kunne utløse første skudd automatisk ved deteksjon fra to eller flere detektorer som krevd i [§ 17](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) og [§ 18](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md).
 d. være sikret mot oppbygging av statisk elektrisitet i dysene under utløsning.
 
 (3) Automatisk utløsing skal kunne deaktiveres, og et tydelig varsellys i en kontinuerlig bemannet kontrollstasjon skal vise når systemet er deaktivert.
@@ -425,7 +425,7 @@ d. skal ha tiltak for at utslippsvann blir drenert når anlegget er aktivert.
 
 (5) Gassanlegg etter annet ledd bokstav b eller c skal ha to fullstendige, uavhengige ladninger.
 
-(6) Dersom slokkestrategien omfatter lukking av ventilasjon, skal det finnes en plan for sikker ventilasjon av batterirommet etter hendelsen på grunn av eksplosjonsfare og giftige gasser. Planen skal inkluderes i sikkerhetsfilosofien, jf. [§ 7](https://lovdata.no/forskrift/2026-11-25-2499/§7).
+(6) Dersom slokkestrategien omfatter lukking av ventilasjon, skal det finnes en plan for sikker ventilasjon av batterirommet etter hendelsen på grunn av eksplosjonsfare og giftige gasser. Planen skal inkluderes i sikkerhetsfilosofien, jf. [§ 7](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md).
 
 ### § 31. Komplett batterisystem
 
@@ -433,7 +433,7 @@ d. skal ha tiltak for at utslippsvann blir drenert når anlegget er aktivert.
 
 (2) Det indre området i et komplett batterisystem skal oppfylle krav til batterirom i dette kapittelet, med følgende endringer:
 
-a. Komplett batterisystem skal konstrueres slik at det kan ventilere avgasser til en integrert ventilasjonskanal som beskytter avgassene mot tennkilder. [§ 26](https://lovdata.no/forskrift/2026-11-25-2499/§26). og [§ 27. tredje](https://lovdata.no/forskrift/2026-11-25-2499/§27/ledd/3) og [fjerde ledd](https://lovdata.no/forskrift/2026-11-25-2499/§27/ledd/4) gjelder ikke.
+a. Komplett batterisystem skal konstrueres slik at det kan ventilere avgasser til en integrert ventilasjonskanal som beskytter avgassene mot tennkilder. [§ 26](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md). og [§ 27. tredje](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) og [fjerde ledd](for-2026-11-25-2499-forskrift-om-skip-som-bruker-batterisystem.md) gjelder ikke.
 b. Kravet om et fastmontert brannslokkingsanlegg er oppfylt hvis det komplette batterisystemet er installert i et område som er beskyttet av et vannbasert fastmontert brannslokkingsanlegg, eller hvis det er installert på åpent dekk.
 
 (3) Komplett batterisystem som er plassert på et åpent dekk, skal være utformet for å tåle forventet ytre påvirkning og kraft, inkludert ekstern nedkjøling, for eksempel av saltvann ved en hendelse.
