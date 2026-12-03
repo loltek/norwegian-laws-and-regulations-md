@@ -8,11 +8,11 @@
 - **Hjemmel:** lov 20.04.2018 nr. 7/§4; lov 20.04.2018 nr. 7/§5; lov 20.04.2018 nr. 7/§6; lov 20.04.2018 nr. 7/§11; lov 20.04.2018 nr. 7/§12; lov 20.04.2018 nr. 7/§13; lov 20.04.2018 nr. 7/§16; lov 20.04.2018 nr. 7/§19; lov 20.04.2018 nr. 7/§21; lov 20.04.2018 nr. 7/§22; lov 20.04.2018 nr. 7/§23; lov 20.04.2018 nr. 7/§26; lov 20.04.2018 nr. 7/§29; lov 20.04.2018 nr. 7/§36; lov 20.04.2018 nr. 7/§40; lov 20.04.2018 nr. 7/§41; lov 20.04.2018 nr. 7/§42; lov 20.04.2018 nr. 7/§43; forskrift 11.12.2020 nr. 2704
 - **Kunngjort:** 2021-05-11 15:20
 - **I kraft fra:** 2021-06-01
-- **Siste endring i kraft:** 2026-07-02
-- **Sist endret ved:** forskrift 02.07.2026 nr. 1501
+- **Siste endring i kraft:** 2026-12-01
+- **Sist endret ved:** forskrift 27.11.2026 nr. 2558 fra 2026-12-01
 - **Endrer:** forskrift 09.09.2011 nr. 930; forskrift 25.06.2009 nr. 904; forskrift 01.07.1988 nr. 548; forskrift 25.01.1963 nr. 2; forskrift 15.06.2017 nr. 844
 - **Gjelder for:** Norge
-- **Merknad:** Heimel: Fastsett av Justis- og beredskapsdepartementet 7. mai 2021 med heimel i lov 20. april 2018 nr. 7 om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova) § 4, § 5, § 6, § 11, § 12, § 13, § 16, § 19, § 21, § 22, § 23, § 26, § 29, § 36, § 40, § 41, § 42 og § 43 og delegeringsvedtak 11. desember 2020 nr. 2704. Endra ved forskrifter 28 juni 2021 nr. 2250 (i kraft 1 juli 2021), 8 sep 2021 nr. 2720, 9 feb 2024 nr. 275 (i kraft 1 mars 2024), 19 juli 2024 nr. 1799 (i kraft 1 aug 2024), 13 des 2024 nr. 3126 (i kraft 1 jan 2025), 18 mars 2025 nr. 469 (i kraft 1 mai 2025), 24 okt 2025 nr. 2081 (i kraft 1 jan 2026), 29 april 2026 nr. 684, 27 mai 2026 nr. 911, 2 juli 2026 nr. 1501.
+- **Merknad:** Heimel: Fastsett av Justis- og beredskapsdepartementet 7. mai 2021 med heimel i lov 20. april 2018 nr. 7 om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova) § 4, § 5, § 6, § 11, § 12, § 13, § 16, § 19, § 21, § 22, § 23, § 26, § 29, § 36, § 40, § 41, § 42 og § 43 og delegeringsvedtak 11. desember 2020 nr. 2704. Endra ved forskrifter 28 juni 2021 nr. 2250 (i kraft 1 juli 2021), 8 sep 2021 nr. 2720, 9 feb 2024 nr. 275 (i kraft 1 mars 2024), 19 juli 2024 nr. 1799 (i kraft 1 aug 2024), 13 des 2024 nr. 3126 (i kraft 1 jan 2025), 18 mars 2025 nr. 469 (i kraft 1 mai 2025), 24 okt 2025 nr. 2081 (i kraft 1 jan 2026), 29 april 2026 nr. 684, 27 mai 2026 nr. 911, 2 juli 2026 nr. 1501, 27 nov 2026 nr. 2558 (i kraft 1 des 2026).
 - **Kilde:** <https://lovdata.no/forskrift/2021-05-07-1452>
 
 ## Kapittel 1. Definisjonar, sakleg og stadleg verkeområde
@@ -433,15 +433,15 @@ Politiet kan berre gje løyve etter første ledd når skytevåpen, våpendelar o
 
 ### § 5-7. Erverv og innehav av skytevåpen til vern mot åtak frå isbjørn
 
-Politiet kan gje personar som skal opphalde seg i område med førekomst av isbjørn, løyve til å erverve og ha ei rifle eller eitt haglevåpen, samt våpendelar til desse skytevåpena, til vern mot isbjørn.
+Politiet kan gje personar som skal opphalde seg i område med førekomst av isbjørn, løyve til å erverve og ha ei rifle eller eitt haglevåpen, samt våpendelar til desse skytevåpena, til vern mot isbjørn. Politiet kan og gje juridiske personar i område med førekomst av isbjørn, løyve til å erverve rifler og haglevåpen, samt våpendelar til desse skytevåpena, i eit tal som står i rimeleg høve til talet personar som skal bruke skytevåpena på vegne av organisasjonen.
 
 Politiet kan gje løyve etter første ledd for rifler og haglevåpen som er tillatne til jakt etter [våpenlova § 11](https://lovdata.no/lov/2018-04-20-7/§11) andre ledd og kapittel 3 i denne forskrifta. Politiet kan likevel berre gje løyve til erverv av rifler som brukar ammunisjon med prosjektildiameter 7,82 millimeter eller større. Prosjektilet som brukast skal minst vege 10 gram og må gje ein anslagsenergi på minst 2200 Joule på 100 meter avstand. Politiet kan også gje løyve til erverv av revolver som brukar ammunisjon med prosjektildiameter 10,9 millimeter eller større, med kulevekt på minst 14,9 gram, til personar som kan dokumentere eit grunna behov for skytevåpen som er enklare å bere med seg enn haglevåpen eller rifle.
 
-Eit løyve etter første og andre ledd kan berre gjevast til personar som kan dokumentere å ha tilstrekkeleg våpendugleik med det aktuelle skytevåpenet, som til dømes gjennomført førstegongsteneste eller aktivitet i godkjent skyttarorganisasjon.
+Eit løyve etter første og andre ledd kan berre gjevast til personar som kan dokumentere å ha tilstrekkeleg våpendugleik med det aktuelle skytevåpenet, som til dømes gjennomført førstegongsteneste eller aktivitet i godkjent skyttarorganisasjon. For juridiske personar gjeld kravet til våpendugleik etter første punktum både for den våpenansvarlege etter [våpenlova § 17](https://lovdata.no/lov/2018-04-20-7/§17) og dei som skal bruke skytevåpen eller våpendelar på vegne av organisasjonen.
 
 Sysselmeisteren på Svalbard kan gje nærare retningsliner om erverv og innehav av skytevåpen til vern mot isbjørnåtak.
 
-*Endra ved forskrift [28 juni 2021 nr. 2250](https://lovdata.no/forskrift/2021-06-28-2250) (i kraft 1 juli 2021).*
+*Endra ved forskrifter [28 juni 2021 nr. 2250](https://lovdata.no/forskrift/2021-06-28-2250) (i kraft 1 juli 2021), [27 nov 2026 nr. 2558](https://lovdata.no/forskrift/2026-11-27-2558) (i kraft 1 des 2026).*
 
 ### § 5-8. Erverv til vern mot åtak
 
@@ -1258,8 +1258,9 @@ Internkontroll og informasjonstryggleik utførast i samsvar med personvernforord
 16. Føresegnene om krav til løyve for mellombels innførsel etter [§ 10-14](for-2021-05-07-1452-vaapenforskrifta.md) tek til å gjelde tre månader etter ikraftsetjing av denne forskrifta.
 17. Åtgangen til å kunne destruere skytevåpen, våpendelar og ammunisjon som er innlevert ved tilbakekall gjeld også for gjenstandar som er innlevert før ikraftsetjing av denne forskrifta. Fristen etter [våpenlova § 31](https://lovdata.no/lov/2018-04-20-7/§31) femte ledd for at politiet skal kunne destruere skytevåpen, våpendelar eller ammunisjon, som er innlevert ved tilbakekall før ikraftsetjing av denne forskrifta, tek til å gjelde frå ikraftsetjing av denne forskrifta.
 18. Næringsdrivande med løyve etter [lov 9. juni 1961 nr. 1 om skytevåpen og ammunisjon mv](https://lovdata.no/lov/1961-06-09-1). må innan 1. juni 2028 oppfylle krava i [§ 6-5](for-2021-05-07-1452-vaapenforskrifta.md) til tryggleik for oppbevaring av skytevåpen, våpendelar og ammunisjon.
+19. Løyver til erverv og innehav av skytevåpen til vern mot åtak frå isbjørn som er gjeve til juridiske personar før 1. desember 2026 gjeld vidare etter forskrifta [§ 5-7](for-2021-05-07-1452-vaapenforskrifta.md) slik den lyder etter 1. desember 2026.
 
-*Endra ved forskrifter [8 sep 2021 nr. 2720](https://lovdata.no/forskrift/2021-09-08-2720), [29 april 2026 nr. 684](https://lovdata.no/forskrift/2026-04-29-684).*
+*Endra ved forskrifter [8 sep 2021 nr. 2720](https://lovdata.no/forskrift/2021-09-08-2720), [29 april 2026 nr. 684](https://lovdata.no/forskrift/2026-04-29-684), [27 nov 2026 nr. 2558](https://lovdata.no/forskrift/2026-11-27-2558) (i kraft 1 des 2026).*
 
 ### § 14-2. Ikraftsetjing
 

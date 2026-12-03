@@ -11,7 +11,7 @@
 - **Siste endring i kraft:** 2025-06-26
 - **Sist endret ved:** forskrift 26.06.2025 nr. 1372
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 4. september 1987 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 7, § 8, § 9, § 11, § 14, § 21, § 28a og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 6 (direktiv 89/336/EØF endret ved direktiv 92/31/EØF), vedlegg II kap. XXXII nr. 1 og vedlegg XIII nr. 56d (direktiv 96/98/EF), vedlegg II kap. XIX nr. 1 (direktiv 83/189/EØF erstattet av direktiv 98/34/EF). Endret ved forskrifter 21 des 1987 nr. 1110, 22 aug 1988 nr. 760, 12 mai 1989 nr. 344, 22 mai 1990 nr. 468, 1 nov 1990 nr. 927, 20 des 1991 nr. 982, 7 des 1993 nr. 1305, 28 feb 1994 nr. 153, 11 okt 1996 nr. 980, 28 jan 1997 nr. 122, 18 feb 1997 nr. 142, 29 des 1998 nr. 1467, 2 mars 1999 nr. 402, 11 april 2003 nr. 496, 28 juni 2004 nr. 1042, 28 juni 2004 nr. 1046, 29 juni 2007 nr. 1006, 14 mars 2008 nr. 305, 12 des 2008 nr. 1325, 18 jan 2011 nr. 56, 19 aug 2013 nr. 1036, 5 sep 2014 nr. 1158, 19 jan 2016 nr. 37, 5 juli 2016 nr. 897, 19 des 2017 nr. 2322, 20 des 2017 nr. 2379, 24 jan 2022 nr. 118, 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372.
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 4. september 1987 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 7, § 8, § 9, § 11, § 14, § 21, § 28a og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 6 (direktiv 89/336/EØF endret ved direktiv 92/31/EØF), vedlegg II kap. XXXII nr. 1 og vedlegg XIII nr. 56d (direktiv 96/98/EF), vedlegg II kap. XIX nr. 1 (direktiv 83/189/EØF erstattet av direktiv 98/34/EF). Endret ved forskrifter 21 des 1987 nr. 1110, 22 aug 1988 nr. 760, 12 mai 1989 nr. 344, 22 mai 1990 nr. 468, 1 nov 1990 nr. 927, 20 des 1991 nr. 982, 7 des 1993 nr. 1305, 28 feb 1994 nr. 153, 11 okt 1996 nr. 980, 28 jan 1997 nr. 122, 18 feb 1997 nr. 142, 29 des 1998 nr. 1467, 2 mars 1999 nr. 402, 11 april 2003 nr. 496, 28 juni 2004 nr. 1042, 28 juni 2004 nr. 1046, 29 juni 2007 nr. 1006, 14 mars 2008 nr. 305, 12 des 2008 nr. 1325, 18 jan 2011 nr. 56, 19 aug 2013 nr. 1036, 5 sep 2014 nr. 1158, 19 jan 2016 nr. 37, 5 juli 2016 nr. 897, 19 des 2017 nr. 2322, 20 des 2017 nr. 2379, 24 jan 2022 nr. 118, 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372. Endres ved forskrift 25 nov 2026 nr. 2553 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1987-09-04-856>
 
 ## § 1. Definisjoner
@@ -84,7 +84,7 @@ b. Vedrørende arbeidsutførelse: Personell som i henhold til regelkrav skal ha 
    - akkreditert sertifiseringsorgan, eller
    - annen offentlig eller privat institusjon som anerkjennes av Sjøfartsdirektoratet.
 
-*Endret ved [forskrifter 29 des 1998 nr. 1467](https://lovdata.no/forskrift/1998-12-29-1467) (i kraft 1 jan 1999), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](https://lovdata.no/forskrift/2008-03-14-305) (i kraft 24 mars 2008), [12 des 2008 nr. 1325](https://lovdata.no/forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [18 jan 2011 nr. 56](https://lovdata.no/forskrift/2011-01-18-56), [5 juli 2016 nr. 897](https://lovdata.no/forskrift/2016-07-05-897), [27 mars 2023 nr. 459](https://lovdata.no/forskrift/2023-03-27-459).*
+*Endret ved [forskrifter 29 des 1998 nr. 1467](https://lovdata.no/forskrift/1998-12-29-1467) (i kraft 1 jan 1999), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](https://lovdata.no/forskrift/2008-03-14-305) (i kraft 24 mars 2008), [12 des 2008 nr. 1325](https://lovdata.no/forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [18 jan 2011 nr. 56](https://lovdata.no/forskrift/2011-01-18-56), [5 juli 2016 nr. 897](https://lovdata.no/forskrift/2016-07-05-897), [27 mars 2023 nr. 459](https://lovdata.no/forskrift/2023-03-27-459). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 2. Virkeområde
 
@@ -104,7 +104,7 @@ For innretninger som for en lengre periode skal anvendes i eller bygges spesielt
 
 Rederiet skal foreta en samlet sikkerhetsvurdering og dokumentere at alternative løsninger som nevnt i nr. 3 ovenfor gir tilfredsstillende sikkerhet.
 
-*Endret ved [forskrifter 28 feb 1994 nr. 153](https://lovdata.no/forskrift/1994-02-28-153), [11 okt 1996 nr. 980](https://lovdata.no/forskrift/1996-10-11-980) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](https://lovdata.no/forskrift/2004-06-28-1042).*
+*Endret ved [forskrifter 28 feb 1994 nr. 153](https://lovdata.no/forskrift/1994-02-28-153), [11 okt 1996 nr. 980](https://lovdata.no/forskrift/1996-10-11-980) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](https://lovdata.no/forskrift/2004-06-28-1042). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 3. Plikter
 
@@ -130,7 +130,7 @@ For innretninger som ikke har klasse i en MOU-klasseinstitusjon, skal rederiet k
 
 Rederiet skal kunne dokumentere at elektriske anlegg og områdeklassifisering (eksplosjonsfarlige områder) oppfyller gjeldene forskrifter om maritime elektriske anlegg fastsatt av Direktoratet for samfunnssikkerhet og beredskap.[1] Dokumentasjonsinnholdet, omfanget, typen og tidspunktet for oversendelse bestemmes av Direktoratet for samfunnssikkerhet og beredskap som på forespørsel skal få direkte tilsendt den ønskede dokumentasjon.
 
-*Endret ved [forskrifter 18 feb 1997 nr. 142](https://lovdata.no/forskrift/1997-02-18-142) (i kraft 1 jan 1998), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007).*
+*Endret ved [forskrifter 18 feb 1997 nr. 142](https://lovdata.no/forskrift/1997-02-18-142) (i kraft 1 jan 1998), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 5. Krav til sikkerhetsstyringssystem for konstruksjon og bygging
 
@@ -356,7 +356,7 @@ Innretningens overbygg og fastmonterte utstyr skal være konstruert og festet sl
 
 Innretningen skal være slik konstruert at alt utstyr som kan blokkere rømningsveier, eller bety fare for de ombordværende ved forskyving eller krengning, kan sikres på en forsvarlig måte for å tåle minimum ovennevnte krengevinkel.
 
-*Endret ved [forskrifter 2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [19 des 2017 nr. 2322](https://lovdata.no/forskrift/2017-12-19-2322) (i kraft 1 jan 2018).*
+*Endret ved [forskrifter 2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [19 des 2017 nr. 2322](https://lovdata.no/forskrift/2017-12-19-2322) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 6a. Elektrisk anlegg og utstyr
 
@@ -381,7 +381,11 @@ Maskineri, tilhørende systemer og enkeltkomponenter skal være i samsvar med MO
 
 Installasjon av maskineri i eksplosjonsfarlig område skal være i samsvar med avsnitt 6.7 i MODU-koden (1989).
 
-*Tilføyd ved [forskrift 11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003).*
+*Tilføyd ved [forskrift 11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
+
+## § 6c. Batterisystemer og elektrokjemiske kondensatorsystemer
+
+***Tilføyes** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 7. Operasjon i områder med temperaturer vesentlig lavere enn 0°C
 
@@ -496,7 +500,7 @@ I oppjekket tilstand skal avstanden mellom underste dekk og høyeste bølgetopp 
 | --- | --- | --- | --- | --- |
 | Kombinering av miljøeffekter iht. [§ 10](for-1987-09-04-856-forskrift-om-flyttbare-innretninger.md).1.2. (Returperiode). | 10-4 | 10-4 | 10-1 | 10-2 |
 
-*Endret ved [forskrifter 11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [19 des 2017 nr. 2322](https://lovdata.no/forskrift/2017-12-19-2322) (i kraft 1 jan 2018).*
+*Endret ved [forskrifter 11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [19 des 2017 nr. 2322](https://lovdata.no/forskrift/2017-12-19-2322) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 11. Nødkraftforsyning
 
@@ -595,7 +599,7 @@ Det skal øves på start av nødgenerator hver sjette måned. Øvelsen skal omfa
 
 Simulert autostart skal gjennomføres minst én gang hver måned.
 
-*Endret ved [forskrifter 2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](https://lovdata.no/forskrift/2004-06-28-1042), [19 jan 2016 nr. 37](https://lovdata.no/forskrift/2016-01-19-37) (i kraft 1 feb 2016), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved [forskrifter 2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](https://lovdata.no/forskrift/2004-06-28-1042), [19 jan 2016 nr. 37](https://lovdata.no/forskrift/2016-01-19-37) (i kraft 1 feb 2016), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 12. Nødbelysning
 
@@ -667,7 +671,7 @@ Innretningen skal være utstyrt med lanterner i samsvar med de internasjonale sj
 
 Utstyr som er nevnt i nr. 2.1 og 2.2, skal være sertifisert. Utstyr som nevnt i nr. 3 skal være typegodkjent av teknisk kontrollorgan og merket i henhold til [forskrift 30. august 2016 nr. 1042](for-2016-08-30-1042-forskrift-om-skipsutstyr.md) om skipsutstyr.
 
-*Endret ved [forskrifter 11 okt 1996 nr. 980](https://lovdata.no/forskrift/1996-10-11-980) (i kraft 1 juli 1997), [28 jan 1997 nr. 122](https://lovdata.no/forskrift/1997-01-28-122) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [12 des 2008 nr. 1325](https://lovdata.no/forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [5 sep 2014 nr. 1158](https://lovdata.no/forskrift/2014-09-05-1158) (i kraft 15 sep 2014), [19 des 2017 nr. 2322](https://lovdata.no/forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018).*
+*Endret ved [forskrifter 11 okt 1996 nr. 980](https://lovdata.no/forskrift/1996-10-11-980) (i kraft 1 juli 1997), [28 jan 1997 nr. 122](https://lovdata.no/forskrift/1997-01-28-122) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](https://lovdata.no/forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [12 des 2008 nr. 1325](https://lovdata.no/forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [5 sep 2014 nr. 1158](https://lovdata.no/forskrift/2014-09-05-1158) (i kraft 15 sep 2014), [19 des 2017 nr. 2322](https://lovdata.no/forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 14. Faste atkomstmidler, leidere, trapper, rekkverk etc. utenfor innredning
 
@@ -987,7 +991,7 @@ Containere med lengde over 6.5 m, skal ha minst 2 utganger hvorav den ene kan v�
 
 For containere hvor personer normalt ikke oppholder seg, gjelder bestemmelsene nevnt ovenfor under nr. 1.1, 1.2, 1.3. (hva angår automatisk brannoppdagelsessystem), 1.5, 1.8, 1.9, 1.10 og 1.11.
 
-*Endret ved [forskrift 11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046).*
+*Endret ved [forskrift 11 april 2003 nr. 496](https://lovdata.no/forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ## § 22. Boretekniske installasjoner og utstyr
 

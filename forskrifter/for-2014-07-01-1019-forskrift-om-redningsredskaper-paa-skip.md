@@ -8,12 +8,12 @@
 - **Publisert i:** I 2014 hefte 11
 - **Kunngjort:** 2014-08-05 14:30
 - **I kraft fra:** 2014-09-15
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 16.12.2025 nr. 2652 fra 2026-01-01
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 17.12.2004 nr. 1855; forskrift 11.10.2004 nr. 1341; forskrift 15.09.1992 nr. 700
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2024-01-18 (oppdatert versjon av SOLAS kapittel III)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 19, § 20, § 41 tredje ledd, § 55, § 56, § 59 og § 60, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: Melding om tekniske regler er sendt på høring i EØS-området i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 4 og § 5, jf. forskrift 16 aug 2016 nr. 984. Stillstandsplikten oppheves 17. november 2016. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Endret ved forskrifter 5 sep 2014 nr. 1158, 16 des 2014 nr. 1768, 16 aug 2016 nr. 984 (EØS-høring), 14 okt 2016 nr. 1211, 30 aug 2017 nr. 1346 (stadfestelse etter gjennomført EØS-høring), 20 des 2017 nr. 2379, 18 des 2019 nr. 1988 (i kraft 1 jan 2020), 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 16 des 2025 nr. 2652 (i kraft 1 jan 2026). Rettelser: 27.08.2015 (ny SOLAS 74 kap III), 25.10.2016 (§ 6 justering av tekst i tabellhodet), 22.07.2019 (SOLAS 74 kapittel III del B regel 7 nr. 2.2 første punktum), 23.10.2019 (SOLAS 74 kapittel III del B regel 6 nr. 2.1.1 og 5.1), 01.09.2021 (SOLAS 74 kapittel III del B avsnitt V regel 37 nr. 9), 18.01.2024 (oppdatert versjon av SOLAS kapittel III).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 19, § 20, § 41 tredje ledd, § 55, § 56, § 59 og § 60, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: Melding om tekniske regler er sendt på høring i EØS-området i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 4 og § 5, jf. forskrift 16 aug 2016 nr. 984. Stillstandsplikten oppheves 17. november 2016. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Endret ved forskrifter 5 sep 2014 nr. 1158, 16 des 2014 nr. 1768, 16 aug 2016 nr. 984 (EØS-høring), 14 okt 2016 nr. 1211, 30 aug 2017 nr. 1346 (stadfestelse etter gjennomført EØS-høring), 20 des 2017 nr. 2379, 18 des 2019 nr. 1988 (i kraft 1 jan 2020), 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 16 des 2025 nr. 2652 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586. Rettelser: 27.08.2015 (ny SOLAS 74 kap III), 25.10.2016 (§ 6 justering av tekst i tabellhodet), 22.07.2019 (SOLAS 74 kapittel III del B regel 7 nr. 2.2 første punktum), 23.10.2019 (SOLAS 74 kapittel III del B regel 6 nr. 2.1.1 og 5.1), 01.09.2021 (SOLAS 74 kapittel III del B avsnitt V regel 37 nr. 9), 18.01.2024 (oppdatert versjon av SOLAS kapittel III).
 - **Kilde:** <https://lovdata.no/forskrift/2014-07-01-1019>
 
 ## § 1. Virkeområde
@@ -41,9 +41,9 @@ Lasteskip med bruttotonnasje under 200 skal kunne gi alarmsignal for å kalle al
 
 Lasteskip med bruttotonnasje 200 eller mer og alle passasjerskip skal være utstyrt med et hovedalarmsystem som skal oppfylle kravene i [SOLAS](https://lovdata.no/traktat/1974-11-01-1) regel III/6.4.
 
-Passasjerskip med lengde under 24 meter i innenriksfart unntas kravet i første ledd når alarmsignalet kan gis med skipets fløyte eller sirene.
+Passasjerskip med lengde under 24 meter i innenriksfart unntas kravet i andre ledd når alarmsignalet kan gis med skipets fløyte eller sirene.
 
-*Endret ved [forskrifter 16 des 2014 nr. 1768](https://lovdata.no/forskrift/2014-12-16-1768) (i kraft 1 jan 2015), [16 des 2025 nr. 2652](for-2025-12-16-2652-forskrift-om-bygging-utrustning-og-tilsyn-av-mindre-lasteskip.md) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 16 des 2014 nr. 1768](https://lovdata.no/forskrift/2014-12-16-1768) (i kraft 1 jan 2015), [16 des 2025 nr. 2652](for-2025-12-16-2652-forskrift-om-bygging-utrustning-og-tilsyn-av-mindre-lasteskip.md) (i kraft 1 jan 2026), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ## § 4. Personvarslingsanlegg
 
@@ -219,7 +219,7 @@ Ved ikrafttredelsen oppheves samtidig
 
 ## SOLAS 74
 
-*Oppdatert med endringer uten kunngjøring i Norsk Lovtidend 27 aug 2015 og 23 okt 2019, endret ved [forskrifter 18 des 2019 nr. 1988](https://lovdata.no/forskrift/2019-12-18-1988) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](https://lovdata.no/forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Oppdatert med endringer uten kunngjøring i Norsk Lovtidend 27 aug 2015 og 23 okt 2019, endret ved [forskrifter 18 des 2019 nr. 1988](https://lovdata.no/forskrift/2019-12-18-1988) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](https://lovdata.no/forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 Nedenfor gjengis Den internasjonale [konvensjon om sikkerhet for menneskeliv til sjøs](https://lovdata.no/traktat/1974-11-01-1), 1974 (SOLAS) kapittel III om redningsredskaper og -arrangementer, slik Sjøfartsdirektoratet tolker denne delen av konvensjonen tatt inn i konsolidert utgave 2020 med endringer til og med IMO-resolusjon MSC.496(105).
 
@@ -1525,7 +1525,7 @@ Hvis forutsetningene og de driftsmessige begrensningene som ble fastsatt for den
 
 **32.** Det vises til «Recommendation on helicopter landing areas on ro-ro passenger ships» (MSC/Circ.895 som endret ved MSC/Circ.1524) og «Guidelines for approval of helicopter foam fire-fighting appliances» (MSC.1/Circ.1431).
 
-**33.** Det vises til «Revised guidelines for a structure of an integrated system of contingency planning for shipboard emergencies» (resolusjon A.1078(28) og Corr.1).
+**33.** Det vises til «Revised guidelines for a structure of an integrated system of contingency planning for shipboard emergencies» (resolusjon A.1072(28) og Corr.1).
 
 **34.** Det vises til produkter som det kreves åndedrettsbeskyttelse for i kapittel 17 i Det internasjonale regelverket for bygging og utrustning av skip som fører farlige kjemikalier i bulk (IBC-koden) (resolusjon MSC.4(48) med endringer) og i kapittel 19 i Det internasjonale regelverket for bygging og utrustning av skip som fører flytende gasser i bulk (IGC-koden) (resolusjon MSC.5(48) med endringer).
 

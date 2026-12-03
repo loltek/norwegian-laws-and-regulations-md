@@ -8,12 +8,12 @@
 - **Publisert i:** I 2016 hefte 12
 - **Kunngjort:** 2016-09-09 14:30
 - **I kraft fra:** 2016-09-18
-- **Siste endring i kraft:** 2026-08-31
-- **Sist endret ved:** forskrift 30.08.2026 nr. 1713 fra 2026-08-31
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 29.12.1998 nr. 1455
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-02-15 (EØS-henvisningsfeltet)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 30. august 2016 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 9, § 32 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 29. juni 2007 nr. 849, lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurderingar § 7, jf. delegeringsvedtak 10. desember 1998 nr. 1568 og lov 12. april 2013 nr. 13 om det frie varebytte i EØS (EØS-vareloven) § 2. EØS-henvisninger: EØS-avtalen vedlegg II kap. XXXII nr. 2 (direktiv 2014/90/EU), nr. 3 (forordning (EU) 2026/1434), nr. 4 (forordning (EU) 2018/414, nr. 5 (forordning (EU) 2018/608) og nr. 6 (forordning (EU) 2024/1295). Endret ved forskrifter 10 mars 2017 nr. 385, 8 sep 2017 nr. 1442, 13 juni 2018 nr. 859, 14 des 2018 nr. 1980, 27 sep 2019 nr. 1276 (i kraft 3 okt 2019), 1 sep 2020 nr. 1728, 25 sep 2020 nr. 1984 (i kraft 26 sep 2020), 24 aug 2021 nr. 2568 (i kraft 25 aug 2021), 15 aug 2022 nr. 1438, 27 mars 2023 nr. 459, 5 okt 2023 nr. 1589 (i kraft 10 okt 2023), 5 juli 2024 nr. 1620 (i kraft 6 juli 2024), 3 sep 2024 nr. 2088 (i kraft 4 sep 2024), 22 sep 2025 nr. 1942 (i kraft 23 sep 2025), 29 juni 2026 nr. 1453 (i kraft 1 juli 2026), 30 aug 2026 nr. 1713 (i kraft 31 aug 2026). Rettelser: 22.10.2018 (forordning (EU) 2017/306 utgår), 15.02.2021 (EØS-henvisningsfeltet).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 30. august 2016 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 9, § 32 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 29. juni 2007 nr. 849, lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurderingar § 7, jf. delegeringsvedtak 10. desember 1998 nr. 1568 og lov 12. april 2013 nr. 13 om det frie varebytte i EØS (EØS-vareloven) § 2. EØS-henvisninger: EØS-avtalen vedlegg II kap. XXXII nr. 2 (direktiv 2014/90/EU), nr. 3 (forordning (EU) 2026/1434), nr. 4 (forordning (EU) 2018/414, nr. 5 (forordning (EU) 2018/608) og nr. 6 (forordning (EU) 2024/1295). Endret ved forskrifter 10 mars 2017 nr. 385, 8 sep 2017 nr. 1442, 13 juni 2018 nr. 859, 14 des 2018 nr. 1980, 27 sep 2019 nr. 1276 (i kraft 3 okt 2019), 1 sep 2020 nr. 1728, 25 sep 2020 nr. 1984 (i kraft 26 sep 2020), 24 aug 2021 nr. 2568 (i kraft 25 aug 2021), 15 aug 2022 nr. 1438, 27 mars 2023 nr. 459, 5 okt 2023 nr. 1589 (i kraft 10 okt 2023), 5 juli 2024 nr. 1620 (i kraft 6 juli 2024), 3 sep 2024 nr. 2088 (i kraft 4 sep 2024), 22 sep 2025 nr. 1942 (i kraft 23 sep 2025), 29 juni 2026 nr. 1453 (i kraft 1 juli 2026), 30 aug 2026 nr. 1713 (i kraft 31 aug 2026), 25 nov 2026 nr. 2586. Rettelser: 22.10.2018 (forordning (EU) 2017/306 utgår), 15.02.2021 (EØS-henvisningsfeltet).
 - **Kilde:** <https://lovdata.no/forskrift/2016-08-30-1042>
 
 ## § 1. Virkeområde
@@ -56,9 +56,9 @@ Rattmerket skal påføres til slutt i produksjonsfasen, sammen med årstall for 
 
 ## § 3a. Elektronisk merking av skipsutstyr
 
-EØS-avtalen vedlegg II kapittel XXXII nr. 4 (forordning [(EU) 2018/414](https://lovdata.no/eu/32018r0414)) om tekniske kriterier for elektronisk merking av skipsutstyr og EØS-avtalen vedlegg II kapittel XXXII nr. 5 (forordning [(EU) 2018/608](https://lovdata.no/eu/32018r0608)) om utfyllende bestemmelser til skipsutstyrsdirektivet om identifikasjon av visse typer skipsutstyr som kan merkes elektronisk, gjelder som forskrift med de tilpasninger som følger av vedlegg XIII, protokoll 1 og avtalen for øvrig.
+[EØS-avtalen vedlegg II kapittel XXXII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXXXII) nr. 4 (forordning [(EU) 2018/414](https://lovdata.no/eu/32018r0414)) om utfylling av skipsutstyrsdirektivet med hensyn til angivelse av bestemte typer skipsutstyr som med fordel kan merkes elektronisk og [EØS-avtalen vedlegg II kapittel XXXII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXXXII) nr. 5 (forordning [(EU) 2018/608](https://lovdata.no/eu/32018r0608)) om tekniske kriterier for elektronisk merking av skipsutstyr, gjelder som forskrift med de tilpasninger som følger av vedlegg XIII, protokoll 1 og avtalen for øvrig.
 
-*Tilføyd ved [forskrift 14 des 2018 nr. 1980](https://lovdata.no/forskrift/2018-12-14-1980).*
+*Tilføyd ved forskrift [14 des 2018 nr. 1980](https://lovdata.no/forskrift/2018-12-14-1980), endret ved forskrift [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ## § 4. Produsentens ansvar
 

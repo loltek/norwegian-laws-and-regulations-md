@@ -7,12 +7,12 @@
 - **Hjemmel:** lov 16.02.2007 nr. 9/§6; lov 16.02.2007 nr. 9/§9; lov 16.02.2007 nr. 9/§11; lov 16.02.2007 nr. 9/§12; lov 16.02.2007 nr. 9/§13; lov 16.02.2007 nr. 9/§14; lov 16.02.2007 nr. 9/§15; lov 16.02.2007 nr. 9/§16; lov 16.02.2007 nr. 9/§19; lov 16.02.2007 nr. 9/§20; lov 16.02.2007 nr. 9/§21; lov 16.02.2007 nr. 9/§22; lov 16.02.2007 nr. 9/§25; lov 16.02.2007 nr. 9/§26; lov 16.02.2007 nr. 9/§28a; lov 16.02.2007 nr. 9/§29; lov 16.02.2007 nr. 9/§30; lov 16.02.2007 nr. 9/§43; forskrift 16.02.2007 nr. 171; forskrift 31.05.2007 nr. 590; forskrift 19.08.2013 nr. 1002
 - **Publisert i:** I 2000 1387 (Vedlegg 1 og 2 utelatt)
 - **I kraft fra:** 2000-07-01
-- **Siste endring i kraft:** 2025-06-26
-- **Sist endret ved:** forskrift 26.06.2025 nr. 1372
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 15.10.1991 nr. 712
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2012-05-01 (EØS-henvisningsfelt)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 13. juni 2000 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Tilføyd hjemmel: Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 14, § 15, § 16, § 19, § 20, § 21, § 22, § 25, § 26, § 28a, § 29, § 30 og § 43, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 55a (direktiv 2002/59/EF som endret ved direktiv 2009/17/EF og direktiv 2011/15/EU), nr. 56g (direktiv 97/70/EF og direktiv 1999/19/EF), vedlegg II kap. XXII nr. 1 (direktiv 89/686/EØF) og vedlegg XVIII nr. 16g (direktiv 93/103/EF og direktiv 2002/35/EF). Endret ved forskrifter 13 nov 2000 nr. 1135 (bl.a. tittel), 20 mars 2001 nr. 340 (bl.a. tittel), 27 sep 2002 nr. 1087, 30 des 2002 nr. 1847, 30 juni 2003 nr. 912, 1 okt 2003 nr. 1205, 17 des 2004 nr. 1858, 1 jan 2005 nr. 8, 30 juni 2005 nr. 747 (bl.a hjemmel), 29 juni 2007 nr. 1006 (bl.a. hjemmel), 26 nov 2008 nr. 1260, 28 nov 2008 nr. 1318, 26 mars 2012 nr. 283, 13 aug 2012 nr. 802, 14 aug 2012 nr. 805, 19 aug 2013 nr. 1036, 22 des 2014 nr. 1893, 10 nov 2017 nr. 1778, 20 des 2017 nr. 2379, 24 des 2020 nr. 3264 (i kraft 1 jan 2021, bl.a tittel), 23 jan 2024 nr. 165, 26 juni 2025 nr. 1372. Rettelser: 06.03.2002 (§ 1-1). 30.03.2006 (formel § 4-11 (2), § 5-17 (3), § 5-35 (7)). 01.05.2012 (EØS-henvisningsfelt).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 13. juni 2000 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Tilføyd hjemmel: Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 14, § 15, § 16, § 19, § 20, § 21, § 22, § 25, § 26, § 28a, § 29, § 30 og § 43, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 55a (direktiv 2002/59/EF som endret ved direktiv 2009/17/EF og direktiv 2011/15/EU), nr. 56g (direktiv 97/70/EF og direktiv 1999/19/EF), vedlegg II kap. XXII nr. 1 (direktiv 89/686/EØF) og vedlegg XVIII nr. 16g (direktiv 93/103/EF og direktiv 2002/35/EF). Endret ved forskrifter 13 nov 2000 nr. 1135 (bl.a. tittel), 20 mars 2001 nr. 340 (bl.a. tittel), 27 sep 2002 nr. 1087, 30 des 2002 nr. 1847, 30 juni 2003 nr. 912, 1 okt 2003 nr. 1205, 17 des 2004 nr. 1858, 1 jan 2005 nr. 8, 30 juni 2005 nr. 747 (bl.a hjemmel), 29 juni 2007 nr. 1006 (bl.a. hjemmel), 26 nov 2008 nr. 1260, 28 nov 2008 nr. 1318, 26 mars 2012 nr. 283, 13 aug 2012 nr. 802, 14 aug 2012 nr. 805, 19 aug 2013 nr. 1036, 22 des 2014 nr. 1893, 10 nov 2017 nr. 1778, 20 des 2017 nr. 2379, 24 des 2020 nr. 3264 (i kraft 1 jan 2021, bl.a tittel), 23 jan 2024 nr. 165, 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586. Rettelser: 06.03.2002 (§ 1-1). 30.03.2006 (formel § 4-11 (2), § 5-17 (3), § 5-35 (7)). 01.05.2012 (EØS-henvisningsfelt).
 - **Kilde:** <https://lovdata.no/forskrift/2000-06-13-660>
 
 ## Kapittel 1. Generelle bestemmelser
@@ -28,8 +28,6 @@
 (3) Når et eksisterende fartøy er gjenstand for reparasjoner, forandringer og ombygninger av større omfang samt utrustning i forbindelse med dette, skal fartøyet bare oppfylle kravene til nye fartøy i den grad Sjøfartsdirektoratet finner dette rimelig og praktisk mulig.
 
 *Endret ved [forskrifter 13 nov 2000 nr. 1135](https://lovdata.no/forskrift/2000-11-13-1135), [20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001 for nye og eksisterende fartøy med største lengde på 15 meter eller mer, men med lengde (L) under 24 meter), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
-
-*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 1-1a. Krav til fartøy bygget etter datoer som er presisert i forskriftsteksten
 
@@ -169,7 +167,7 @@ Dersom denne forskrift krever at et spesielt tilbehør, materiale, en innretning
 
 (3) Ved kansellering, endringer i kontraktsforholdet e.l. som medfører at fartøyet ikke lenger skal registreres under norsk flagg eller ved endringer i fartøyets utforming, skal rederiet straks sende melding til Sjøfartsdirektoratet, eller den Sjøfartsdirektoratet bemyndiger, jf. [skipssikkerhetsloven § 47](../lover/lov-2007-02-16-9-skipssikkerhetsloven.md) første ledd.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### Del B (Opphevet)
 
@@ -225,16 +223,8 @@ Med mindre annet er bestemt, skal dette kapittel gjelde for nye fiskefartøy med
 
 (2) Fartøyer beregnet på fart i is skal være skrogforsterket i samsvar med de forventede seilingsforhold og fartsområder. Fartøy som skal ha sertifikat for isfarvann skal ha en lengde (L) på 24 meter eller derover, skrog av stål og tilfredsstille følgende krav:
 
-1. Isfarvann I:
-
-   Skrogkonstruksjon, styrke, rorarrangement mv. skal være i henhold til DNV isklasse ICE 1B eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap.
-
-   Fartøy bygget etter 1. juli 2021 skal minst være i samsvar med isklasse Ice 1B i samsvar med DNV GLs regelverk eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap.
-2. Isfarvann II:
-
-   Skrogkonstruksjon, styrke, rorarrangement mv. skal være i henhold til DNV isklasse ICE 05 eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap.
-
-   Fartøy bygget etter 1. juli 2021 skal minst være i samsvar med isklasse Ice PC(6) i samsvar med DNV GLs regelverk eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap.
+1. Isfarvann I: Skrogkonstruksjon, styrke, rorarrangement mv. skal være i henhold til DNV isklasse ICE 1B eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap. Fartøy bygget etter 1. juli 2021 skal minst være i samsvar med isklasse Ice 1B i samsvar med DNVs regelverk eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap.
+2. Isfarvann II: Skrogkonstruksjon, styrke, rorarrangement mv. skal være i henhold til DNV isklasse ICE 05 eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap. Fartøy bygget etter 1. juli 2021 skal minst være i samsvar med isklasse Ice PC(6) i samsvar med DNVs regelverk eller tilsvarende isklasse i annet anerkjent klassifikasjonsselskap.
 
 (3) Skott, lukningsmidler og lukking av åpninger i disse skott, samt metoder for å prøve disse, skal være i samsvar med første ledd. Fartøy bygget av annet materiale enn tre skal være utstyrt med kollisjonsskott[9] og minst ha vanntette skott som avgrenser hovedmaskinrommet. Slike skott skal være ført opp til arbeidsdekket. I fartøy bygget av tre skal det også være anbrakt slike skott, som så langt som praktisk mulig skal være vanntette.
 
@@ -246,7 +236,7 @@ Med mindre annet er bestemt, skal dette kapittel gjelde for nye fiskefartøy med
 
 (7) På fartøy med lengde (L) på 75 meter eller mer skal det, så langt som praktisk mulig, være anordnet vanntett dobbeltbunn mellom kollisjonsskottet og hylseskottet.
 
-*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 2-2. Vanntette dører
 
@@ -277,13 +267,13 @@ Ellers kan vanntette dører være av hengslet type.
 
 ### § 2-3a. Beskyttelse mot fylling gjennom åpninger i skroget under vannlinjen
 
-(1) For fartøy bygget etter 1. januar 2010 som har bevegelige deler som er ført gjennom skroget under den dypeste driftsvannlinje, f.eks. sonar, f.eks. sonar, skal det være arrangert en indre vanntett barriere som hindrer videre fylling av fartøyet ved en eventuell lekkasje. Rommet som kan fylles skal ikke være større enn det som er nødvendig for å kunne utføre vedlikehold, reparasjoner og lignende. Adkomståpninger som er anbrakt under arbeidsdekket skal ha vanntette lukningsmidler med tilsvarende styrke som den tilstøtende struktur. Et oppslag om at luka/døra skal holdes lukket i sjøen, skal festes på begge sider av luka/døra.
+(1) For fartøy bygget etter 1. januar 2010 som har bevegelige deler som er ført gjennom skroget under den dypeste driftsvannlinje, f.eks. sonar, skal det være arrangert en indre vanntett barriere som hindrer videre fylling av fartøyet ved en eventuell lekkasje. Rommet som kan fylles skal ikke være større enn det som er nødvendig for å kunne utføre vedlikehold, reparasjoner og lignende. Adkomståpninger som er anbrakt under arbeidsdekket skal ha vanntette lukningsmidler med tilsvarende styrke som den tilstøtende struktur. Et oppslag om at luka/døra skal holdes lukket i sjøen, skal festes på begge sider av luka/døra.
 
 (2) For fartøy bygget før 1. januar 2010 som ikke er arrangert med en vanntett barriere i henhold til 1. ledd, skal det foretas en vurdering av konsekvensene ved en eventuell vannfylling. Om nødvendig skal det utføres stabilitetsberegninger med fylling av det aktuelle rommet i ugunstigste lastetilstand for å vise om fartøyet kan holde seg flytende med positiv stabilitet.[11] Rapport om vurderingen og eventuelle beregninger skal oppbevares om bord i fartøyet sammen med godkjente stabilitetsberegninger.
 
 (3) For nye og eksisterende fartøy med rom som har åpninger i skroget for sonar/asdic og lignende utstyr skal det arrangeres med høyvannstanddetektor som initierer alarm i styrehus ved en eventuell fylling.
 
-*Endret ved [forskrifter 28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 2-4. Værtette dører
 
@@ -295,7 +285,7 @@ Ellers kan vanntette dører være av hengslet type.
 
 (4) Der driftserfaring har vist at det er forsvarlig, kan terskelhøyden nevnt i tredje ledd reduseres til henholdsvis 380 millimeter og 150 millimeter for dører som vender akterover, eller dører i beskyttede recesser. Dette gjelder ikke for terskelhøyde i døråpninger som gir direkte adgang til maskinrommet.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 2-5. Lukedeksler av tre
 
@@ -305,7 +295,7 @@ Ellers kan vanntette dører være av hengslet type.
 
 (3) Arrangementer for å sikre at trelukedeksler er værtette, skal være i henhold til kravene som angitt i vedlegg 2.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 2-6. Lukedeksler som ikke er av tre
 
@@ -350,7 +340,7 @@ Ellers kan vanntette dører være av hengslet type.
 
 (4) På fartøy bygget 1. januar 2003 eller senere, skal karmhøyden over dekk for maskinromventilatorer som er nødvendige for konstant lufttilførsel til maskinrommet eller øyeblikkelig lufttilførsel til generatorrommet være i samsvar med tredje ledd. Når fartøyets størrelse og innretning tilsier at dette ikke lar seg gjøre kan Sjøfartsdirektoratet godkjenne mindre høyde, forutsatt at ventilator er utstyrt med værtett lukkeanordning i samsvar med annet ledd og kombinert med hensiktsmessig innretning som sikrer uavbrutt lufttilførsel til de angjeldende rom. Høyden skal uansett være minst 900 mm over arbeidsdekket og minst 900 mm over overbygningsdekket.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 2-10. Luftrør
 
@@ -383,7 +373,7 @@ Ellers kan vanntette dører være av hengslet type.
 
 (6) Sjøfartsdirektoratet kan godkjenne lysventiler og vinduer uten blindlokk i side- og akterskott i dekkshus plassert på arbeidsdekket dersom fartøyets sikkerhet ikke reduseres. Godkjenning gis på grunnlag av standarder som angitt i vedlegg 2.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 2-13. Inntak og utløp
 
@@ -441,14 +431,14 @@ Ellers kan vanntette dører være av hengslet type.
 1. Total ankervekt: 0,1 x LOA 2,43 [kg], hvor LOA er største lengde.[15]
 2. Det er valgfritt om ett eller to ankre benyttes. Dersom to ankre benyttes, skal det ene ankeret ha følgende minimumsvekt: 5 x (LOA -15)1,4 + 50 [kg].
 3. Kjettingen skal ha følgende lengde: Lmin = 5 x LOA /3 + 55 [m]. Wire kan erstatte kjetting, forutsatt at det arrangeres 12,5 meter kjettingforløper, wirelengden økes med 50 prosent sammenlignet med kravet for kjetting, og at bruddstyrken for wire er minst den samme som for kjetting.
-4. Kjettingen skal minst være av kvalitet VL K1 i henhold til DNV GLs stålskipsregler eller tilsvarende standard fra anerkjent klassifikasjonsselskap. Dimensjonen skal ikke være mindre enn angitt i tabellen under.
+4. Kjettingen skal minst være av kvalitet VL K1 i henhold til DNVs stålskipsregler eller tilsvarende standard fra anerkjent klassifikasjonsselskap. Dimensjonen skal ikke være mindre enn angitt i tabellen under.
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | LOA | <18 | 22 | 25 | [m] |
 | Diameter | 12,5 | 14 | 16 | [mm] |
 
-*Endret ved [forskrifter 13 nov 2000 nr. 1135](https://lovdata.no/forskrift/2000-11-13-1135), [20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001 for nye og eksisterende fartøy med største lengde på 15 meter og derover, men med lengde (L) under 24 meter), [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [13 nov 2000 nr. 1135](https://lovdata.no/forskrift/2000-11-13-1135), [20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001 for nye og eksisterende fartøy med største lengde på 15 meter og derover, men med lengde (L) under 24 meter), [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 2-16.[16] Overbygget arbeidsdekk og produksjonsdekk
 
@@ -510,7 +500,7 @@ Ellers kan vanntette dører være av hengslet type.
 
 (7) Det skal være installert et ventilasjonssystem som gir minst seks utskiftninger av luften i timen. For «åpne shelterdekkere» skal ventilasjon av arbeidsdekk være tilfredsstillende.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 2-17. Dypgangsmerker
 
@@ -556,7 +546,7 @@ Bygging, installasjon og drift av personheis og kombinert vare- og personheis sk
 
 (2) For fartøy med lengde (L) på 24 meter eller mer bygget 1. januar 2003 eller senere skal GZ-kurven beregnes som angitt i vedlegg 2.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 3-2. Stabilitetskriterier
 
@@ -578,7 +568,7 @@ Bygging, installasjon og drift av personheis og kombinert vare- og personheis sk
 
 Når ballast benyttes for å tilfredsstille kriteriene i (1), skal dens egenskaper og arrangement være til Sjøfartsdirektoratets tilfredshet. Slik ballast skal være permanent arrangert. På fartøy med lengde (l) på 45 meter eller mer kan det i tillegg til permanent ballast tillates benyttet variabel ballast i andre tilstander enn lettskipstilstanden og fullasttilstandene for å tilfredsstille kriteriene i (1).
 
-*Endret ved [forskrifter 13 nov 2000 nr. 1135](https://lovdata.no/forskrift/2000-11-13-1135), [20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001 for nye og eksisterende fartøy med største lengde på 15 meter og derover, men med lengde (L) under 24 meter), [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [13 nov 2000 nr. 1135](https://lovdata.no/forskrift/2000-11-13-1135), [20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001 for nye og eksisterende fartøy med største lengde på 15 meter og derover, men med lengde (L) under 24 meter), [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 3-3. Fylling av lasterom for fisk
 
@@ -604,7 +594,7 @@ Fartøy som opererer med spesielle fiskemetoder der ekstra ytre krefter påvirke
       - For fartøy med lengde (L) mellom 35 og 37 meter finnes koeffisienten til L ved interpolasjon mellom 0,6 og 0,7.Hvis fartøyets fremdriftseffekt overstiger standardverdiene for effekt i overstående formler skal kravene i litra a økes direkte proporsjonalt med den økte fremdriftseffekt.
    e. Til beregning av stabiliteten heises bommen opp i en vinkel på 45 grader.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 3-5. Sterk vind og rulling
 
@@ -667,7 +657,7 @@ I tillegg til de spesifikke lastetilstander anført ovenfor, skal minstekravene 
 6. Tillegg for fri overflateeffekt av ombordværende væsker og av last som kan medføre fri overflateeffekt.
 7. Hvis nedlasting i driftstilstand angitt i første ledd nr. 5 ikke kan oppnås med fulle lasterom og 100 prosent brennolje, ferskvann og forråd, kan videre nedlasting vises med en fiktiv last plassert i driftstilstandens tyngdepunkt G.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 3-8. Ising
 
@@ -704,7 +694,7 @@ I tillegg til de spesifikke lastetilstander anført ovenfor, skal minstekravene 
 
 (5) Krengeprøve og fastsettelse av forhold som kreves i første ledd, skal foretas minst hvert tiende år.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 3-10. Stabilitetsopplysninger
 
@@ -757,7 +747,7 @@ Fangsten skal være forsvarlig sikret mot forskyvninger som kan forårsake farli
 
 (4) Sjøfartsdirektoratet kan tillate redusert baughøyde for fartøy med sertifikat for fartsområde Fjordfiske, jf. [§ 1-21](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md).
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 3-13. Største tillatte driftsdypgående
 
@@ -769,7 +759,7 @@ Det største tillatte driftsdypgående skal være godkjent av Sjøfartsdirektora
 
 (2) På fartøy bygget 1. januar 2003 eller senere skal beregningene utføres som angitt i vedlegg 2.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### § 3-15. Fribord
 
@@ -781,7 +771,7 @@ Det største tillatte driftsdypgående skal være godkjent av Sjøfartsdirektora
 
 (4) Fribordets størrelse fastsettes av Sjøfartsdirektoratet og føres i fartssertifikatet. Minimumsfribord skal angis med lastemerker på fartøyets sider i henhold til standard merkeskjema.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [22 des 2014 nr. 1893](for-2014-12-22-1893-forskrift-om-tilsyn-og-sertifikat-for-norske-skip-og-flyttbare-innretninger.md) (i kraft 1 jan 2015, tidligere § 1-12).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [22 des 2014 nr. 1893](for-2014-12-22-1893-forskrift-om-tilsyn-og-sertifikat-for-norske-skip-og-flyttbare-innretninger.md) (i kraft 1 jan 2015, tidligere § 1-12).*
 
 ## Kapittel 4. Maskineri, elektriske anlegg og periodevis ubemannede maskinrom
 
@@ -857,7 +847,7 @@ Elektriske anlegg skal utføres i henhold til et anerkjent klassifikasjonsselska
 2. Det skal treffes tiltak for å sikre at alt utstyr virker på en pålitelig måte ved alle driftsforhold, herunder manøvrering, og at det til Sjøfartsdirektoratets tilfredshet legges til rette for regelmessige besiktelser og rutinekontroller for å sikre vedvarende pålitelig drift.
 3. Fartøy skal ha dokumentasjon i henhold til Sjøfartsdirektoratets krav som viser at de er egnet til å benytte periodevis ubemannede maskinrom.[22]
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### Del B – Maskininstallasjoner
 
@@ -917,7 +907,7 @@ Det skal være installert to separate systemer for kommunikasjon mellom styrehus
 
 (4) I alminnelighet skal automatiske start-, drifts- og kontrollsystemer ha innebygget mulighet til å tilsidesette manuelt de automatiske funksjonene, selv i tilfelle svikt i en hvilken som helst del av automatikk- og fjernkontrollsystemet.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 4-9. Trykkluftsystemer
 
@@ -958,7 +948,7 @@ Det skal være installert to separate systemer for kommunikasjon mellom styrehus
 
 (12) Brennolje, smøreolje og andre brennbare oljer skal ikke fraktes i forpiggtanker.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 4-11. Lensepumpearrangement
 
@@ -992,7 +982,7 @@ Det skal være installert to separate systemer for kommunikasjon mellom styrehus
 
 Det skal tas forholdsregler for å redusere virkninger av støy på personell i maskinrom. Som retningsgivende norm for støynivå vises det til vedlegg 2.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 4-13. Styreanordninger
 
@@ -1018,7 +1008,7 @@ Det skal tas forholdsregler for å redusere virkninger av støy på personell i 
 
 (11) Elektrisk eller elektrohydraulisk styremaskin på fartøy med lengde (L) på 75 meter eller mer, skal være betjent av minst to strømkurser matet fra hovedtavlen, og disse kursene skal være lagt så langt fra hverandre som mulig.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 4-14. Alarm for maskinister
 
@@ -1102,7 +1092,7 @@ b. før 1. april 2001 når det gjelder fartøy med største lengde på 15 meter 
 
 Med hensyn til sikkerhetsforanstaltninger mot støt, brann og andre farer som skyldes elektrisitet, skal [forskrift om maritime elektriske anlegg, kapittel V](for-2001-12-04-1450-forskrift-om-maritime-elektriske-anlegg.md), fastsatt av DSB, følges.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### Del D – Periodevis ubemannede maskinrom
 
@@ -1268,7 +1258,7 @@ eller som inneholder oljefyrte kjeler eller brennoljeenheter.
 
 (12) *Maskinrom:* Maskinrom av kategori A og alle andre rom som inneholder framdriftsmaskiner, kjeler, brennoljeenheter, dampmaskiner og forbrenningsmotorer, generatorer, styremaskiner, større elektriske maskiner, oljefyllingsstasjoner, kjøle- og frysemaskiner, stabiliserings-, ventilasjons- og luftkondisjoneringsmaskiner og liknende rom, samt sjakter til slike rom.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### Del B – Brannsikringstiltak på fartøy med lengde (L) på 60 meter eller mer
 
@@ -1505,7 +1495,7 @@ Anmerkninger: Gjelder både tabell 1 og 2 som det passer.
 
 (6) For sveisegasser gjelder spesielle regler i [forskrift 25. april 2002 nr. 422](for-2002-04-25-422-forskrift-om-sveising-sveiseutstyr-varmt-arbeid-og-oppbevaring-av-gassflasker-paa-skip.md) om sveising m.m. om bord på skip.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009).*
 
 #### § 5-13.[35] Nødutganger
 
@@ -1531,7 +1521,7 @@ Anmerkninger: Gjelder både tabell 1 og 2 som det passer.
 
 (4) Heiser skal ikke anses som en av de påbudte nødutganger.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 5-14. Automatiske sprinkler-, brannalarm- og brannoppdagelsessystemer (Metode IIF)[36]
 
@@ -1585,7 +1575,7 @@ Anmerkninger: Gjelder både tabell 1 og 2 som det passer.
 - under 300 sprinkler: 6 reservesprinkler
 - 300 til 1000 sprinkler: 12 reservesprinkler.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 5-15. Automatiske brannalarm- og brannoppdagelsesanlegg (Metode IIIF)[37]
 
@@ -1713,7 +1703,7 @@ Utstyr til frityrsteking som er installert om bord, skal være utstyrt med følg
 
 (6) For brannslokningsapparater som kan bli utsatt for frost, skal slokningsmiddelet være av frostsikkert innhold.[39]
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 5-21. Bærbare brannslokningsapparater i kontrollstasjoner, oppholdsrom og arbeidsrom
 
@@ -1784,7 +1774,7 @@ Utstyr til frityrsteking som er installert om bord, skal være utstyrt med følg
 
 (2) Røykdykkerutstyret skal oppfylle kravene som nærmere angitt i vedlegg 2.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
 
 #### § 5-25. Brann- og sikkerhetsplan
 
@@ -1812,7 +1802,7 @@ Utstyr til frityrsteking som er installert om bord, skal være utstyrt med følg
 
 (4) Det skal opplyses på planen om fartøyet er utstyrt med nødkraft og ut- og innvendig nødbelysning i henhold til gjeldende regler, samt at personellalarm i maskinrom er installert.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
 
 #### § 5-26. Brannslokningsutstyrets tilgjengelighet
 
@@ -1870,7 +1860,7 @@ Der det i denne del er foreskrevet spesielle typer utstyr, apparater, slokningsm
 
 (13) Uten hensyn til kravene i denne bestemmelse kan Sjøfartsdirektoratet godta skiller av klasse A-0 i stedet for skiller av klasse B-15 eller F, idet det tas hensyn til mengden av brennbare materialer som er benyttet i tilstøtende rom.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 5-29.[41] Ventilasjonssystemer
 
@@ -1939,7 +1929,7 @@ Bestemmelsen i [§ 5-12](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-
 
 (3) Heiser skal ikke anses som en av de påbudte nødutganger.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 5-34. Automatisk brannoppdagelses- og brannalarmanlegg
 
@@ -2032,7 +2022,7 @@ Frityrkokere som er installert i innelukkede rom eller på åpent dekk, skal væ
 
 (3) På fartøy bygd før 1. januar 2003 med lengde (L) på 24 meter eller mer, men med lengde (L) under 45 meter skal [§ 5-20](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md) gjelde i sin helhet frem til 1. januar 2006. Etter dette tidspunkt skal annet ledd gjelde også for disse.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 5-39. Bærbare brannslokningsapparater i kontrollstasjoner, oppholdsrom og arbeidsrom
 
@@ -2066,7 +2056,7 @@ Frityrkokere som er installert i innelukkede rom eller på åpent dekk, skal væ
 
 På fartøy med lengde (L) på 45 meter eller mer skal det være to sett røykdykkerutstyr i henhold til kravene i [§ 5-24](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md).
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
 
 #### § 5-42. Brann- og sikkerhetsplan
 
@@ -2164,7 +2154,7 @@ Bestemmelsen i [§ 5-12](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-
 
 9. For fartøy bygget etter 1. januar 2009 skal nødutgangsluker ha fri åpning på 700 × 700 millimeter.
 
-*Tilføyd ved [forskrift 20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001 for nye og eksisterende fartøy med største lengde på 15 meter og derover, men med lengde (L) under 24 meter), endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Tilføyd ved [forskrift 20 mars 2001 nr. 340](https://lovdata.no/forskrift/2001-03-20-340) (i kraft 1 april 2001 for nye og eksisterende fartøy med største lengde på 15 meter og derover, men med lengde (L) under 24 meter), endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 5-51. Automatisk brannoppdagelses- og brannalarmanlegg
 
@@ -2550,7 +2540,7 @@ Under sveising eller ved annet arbeid hvor arbeidstøy blir utsatt for intens va
 
 (4) Redningsredskaper som kreves i dette kapittelet, men som ikke er nærmere spesifisert i [del C](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md), skal være i samsvar med kravene som nærmere angitt i vedlegg 2.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 #### § 7-4. Produksjonsprøver
 
@@ -4224,7 +4214,7 @@ Kunstig belysning skal tilfredsstille følgende krav:
 5. Bysse skal ha minst 200 lux. Over komfyrer, arbeidsbenker, oppvaskbenker og lignende skal det være minst 400 lux.
 6. Proviant-, kjøle- og fryserom skal ha minst 100 lux. Over eventuelle arbeidsbenker og lignende skal det være minst 200 lux.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ### Del B – Spesielle bestemmelser om de enkelte rom mv.
 
@@ -4619,7 +4609,7 @@ Oppslag av bruksanvisning
 
 Brovaktalarmens bruksanvisning skal enten slås opp om bord eller være lett tilgjengelig for ansvarshavende for brovakthold.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
 
 ## Vedlegg 4.
 
@@ -4885,7 +4875,7 @@ Utsettingsarrangementet skal være tydelig merket med den tillatte arbeidsbelast
 
 Alle redningsmidler skal ha iøynefallende farge, være utstyrt med refleks og være tydelig merket med fartøyets navn og hjemsted eller med fartøyets merkeregistreringsnummer.
 
-*Endret ved [forskrifter 30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [30 juni 2003 nr. 912](https://lovdata.no/forskrift/2003-06-30-912) (i kraft 1 juli 2003), [13 aug 2012 nr. 802](https://lovdata.no/forskrift/2012-08-13-802), [14 aug 2012 nr. 805](https://lovdata.no/forskrift/2012-08-14-805), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved forskrifter [30 des 2002 nr. 1847](https://lovdata.no/forskrift/2002-12-30-1847) (i kraft 1 jan 2003), [30 juni 2003 nr. 912](https://lovdata.no/forskrift/2003-06-30-912) (i kraft 1 juli 2003), [13 aug 2012 nr. 802](https://lovdata.no/forskrift/2012-08-13-802), [14 aug 2012 nr. 805](https://lovdata.no/forskrift/2012-08-14-805), [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
 
 ## Vedlegg 5
 

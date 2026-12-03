@@ -37,7 +37,7 @@ Barnevernstjenesten i omsorgskommunen har ansvar for å følge opp fosterfamilie
 
 Barnevernstjenestens oppfølging av fosterfamilien skal være helhetlig og tilpasset fosterfamiliens behov. Barnevernstjenesten skal også utenfor kontortid gi oppfølging til fosterfamilier som har behov for umiddelbar bistand og som ikke på en forsvarlig måte kan utsettes til neste arbeidsdag. Barnevernstjenesten må jevnlig vurdere behovene for økonomiske, praktiske og faglige virkemidler. Barnevernstjenesten skal gi nødvendig råd, veiledning og støtte til fosterforeldrene og fosterforeldrenes egne barn.
 
-Ny § 12a i kapittel 3 skal lyde:
+Ny [§ 12a](for-2023-10-13-1632-forskrift-om-fosterhjem.md) i kapittel 3 skal lyde:
 
 **§ 12a. Dekning av skade som påføres fosterhjemmet**
 

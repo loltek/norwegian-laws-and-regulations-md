@@ -8,12 +8,12 @@
 - **Publisert i:** I 2014 hefte 10
 - **Kunngjort:** 2014-07-08 15:20
 - **I kraft fra:** 2014-09-15
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** forskrift 29.06.2026 nr. 1399 fra 2026-07-01
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 08.12.2009 nr. 1481
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-01-01 (tegnsetting i lister tilpasset universell utforming).
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 19 og § 20, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 29. juni 2007 nr. 849. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 55a (direktiv 2009/17/EF og direktiv 2011/15/EU). Forskriften er meldt til EFTAs overvåkingsorgan i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) og EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv (EU) 2015/1535). Endret ved forskrifter 5 sep 2014 nr. 1158, 15 sep 2014 nr. 1217, 11 des 2015 nr. 1561, 6 sep 2017 nr. 1360, 20 sep 2017 nr. 1439, 19 des 2017 nr. 2347, 11 des 2019 nr. 1708 (i kraft 1 jan 2020), 18 des 2019 nr. 1888 (i kraft 1 jan 2020), 19 nov 2020 nr. 2411, 17 des 2020 nr. 2985 (i kraft 1 jan 2021), 1 juni 2022 nr. 1323, 7 nov 2023 nr. 1794 (i kraft 1 jan 2024), 21 juni 2024 nr. 1307 (i kraft 1 juli 2024), 15 des 2025 nr. 2917 (i kraft 1 jan 2026), 29 juni 2026 nr. 1399 (i kraft 1 juli 2026). Rettelser: 01.01.2021 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 19 og § 20, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 29. juni 2007 nr. 849. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 55a (direktiv 2009/17/EF og direktiv 2011/15/EU). Forskriften er meldt til EFTAs overvåkingsorgan i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) og EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv (EU) 2015/1535). Endret ved forskrifter 5 sep 2014 nr. 1158, 15 sep 2014 nr. 1217, 11 des 2015 nr. 1561, 6 sep 2017 nr. 1360, 20 sep 2017 nr. 1439, 19 des 2017 nr. 2347, 11 des 2019 nr. 1708 (i kraft 1 jan 2020), 18 des 2019 nr. 1888 (i kraft 1 jan 2020), 19 nov 2020 nr. 2411, 17 des 2020 nr. 2985 (i kraft 1 jan 2021), 1 juni 2022 nr. 1323, 7 nov 2023 nr. 1794 (i kraft 1 jan 2024), 21 juni 2024 nr. 1307 (i kraft 1 juli 2024), 15 des 2025 nr. 2917 (i kraft 1 jan 2026), 29 juni 2026 nr. 1399 (i kraft 1 juli 2026), 25 nov 2026 nr. 2586. Rettelser: 01.01.2021 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2014-07-01-944>
 
 ## Kapittel 1 Virkeområde og fellesregler
@@ -264,13 +264,13 @@ Forskriften trer i kraft 15. september 2014. Fra samme tidspunkt oppheves [forsk
 
 | *Klasseinndeling etter IMDG/ADR/RID* | *a)* | *b)* |
 | --- | --- | --- |
-|  | *Passasjerskip med åpent roro-dekk* | *Passasjerskip med åpent roro-dekk som fører inntil 12 når ADR-transportenheten plasseres på oppmerket felt for farlig last forut eller akter på fartøyet og det rundt ADR-transportenheten er en sikkerhetssone på minst 3 meter til øvrige kjøretøy* |
+|  | *Passasjerskip med åpent roro-dekk* | *Passasjerskip med åpent roro-dekk som fører inntil 12 passasjerer når ADR-transportenheten plasseres på oppmerket felt for farlig last forut eller akter på fartøyet og det rundt ADR-transportenheten er en sikkerhetssone på minst 3 meter til øvrige kjøretøy* |
 | 1.1A, 1.1B, 1.2B, 1.4B 1.1C, 1.2C, 1.3C,1.4C, 1.1D, 1.2D, 1.4D, 1.5D, 1.1E, 1.2E, 1.4E, 1.1F, 1.2F, 1.4F, 1.1G, 1.2G, 1.3G, 1.4G, 1.6N | Ikke tillatt | Tillatt |
 | 1.2H, 1.3H 1.1J, 1.2J, 1.3J | Ikke tillatt | Tillatt når nettomengden av eksplosiver om bord på skipet ikke overstiger 2,5 tonn |
 | 1.1L, 1.2L, 1.3L | Ikke tillatt | Ikke tillatt |
 | 1.4S | Tillatt | Tillatt |
 
-*Endret ved [forskrift 11 des 2015 nr. 1561](https://lovdata.no/forskrift/2015-12-11-1561) (i kraft 1 jan 2016).*
+*Endret ved [forskrifter 11 des 2015 nr. 1561](https://lovdata.no/forskrift/2015-12-11-1561) (i kraft 1 jan 2016), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ## Vedlegg 2 B
 

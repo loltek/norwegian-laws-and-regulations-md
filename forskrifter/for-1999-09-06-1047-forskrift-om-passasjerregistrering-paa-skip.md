@@ -8,12 +8,12 @@
 - **Hjemmel:** lov 16.02.2007 nr. 9/§2; lov 16.02.2007 nr. 9/§6; lov 16.02.2007 nr. 9/§11; lov 16.02.2007 nr. 9/§19; lov 16.02.2007 nr. 9/§43; lov 16.02.2007 nr. 9/§45; forskrift 16.02.2007 nr. 171; forskrift 31.05.2007 nr. 590
 - **Publisert i:** Avd I 1999 2364
 - **I kraft fra:** 1999-10-01, 2000-01-01
-- **Siste endring i kraft:** 2025-08-01
-- **Sist endret ved:** forskrift 24.06.2025 nr. 1309 fra 2025-08-01
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 15.03.1991 nr. 152
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2003-08-22 (rettelse § 1)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 6. september 1999 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 11, § 19, § 43 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 56e (direktiv 98/41/EF som endret ved direktiv (EU) 2017/2109). Endret ved forskrifter 4 juni 2002 nr. 1000 (forskriften gjengitt i sin helhet etter endringene), 29 juni 2007 nr. 1006, 23 juni 2015 nr. 731, 9 okt 2023 nr. 1596, 24 juni 2025 nr. 1309 (i kraft 1 aug 2025, EØS-henvisninger).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 6. september 1999 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 11, § 19, § 43 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 56e (direktiv 98/41/EF som endret ved direktiv (EU) 2017/2109). Endret ved forskrifter 4 juni 2002 nr. 1000 (forskriften gjengitt i sin helhet etter endringene), 29 juni 2007 nr. 1006, 23 juni 2015 nr. 731, 9 okt 2023 nr. 1596, 24 juni 2025 nr. 1309 (i kraft 1 aug 2025, EØS-henvisninger), 25 nov 2026 nr. 2586.
 - **Kilde:** <https://lovdata.no/forskrift/1999-09-06-1047>
 
 ## § 1. Virkeområde
@@ -45,7 +45,7 @@ f. *rutefart:* en rekke overfarter med skip som seiler mellom to eller flere hav
 
 ## § 4. Registrering
 
-(1) Rederiet skal utpekte en registreringsansvarlig for rapportering av opplysninger etter [§ 5](for-1999-09-06-1047-forskrift-om-passasjerregistrering-paa-skip.md) og [§ 6](for-1999-09-06-1047-forskrift-om-passasjerregistrering-paa-skip.md) i SafeSeaNet Norway.
+(1) Rederiet skal utpeke en registreringsansvarlig for rapportering av opplysninger etter [§ 5](for-1999-09-06-1047-forskrift-om-passasjerregistrering-paa-skip.md) og [§ 6](for-1999-09-06-1047-forskrift-om-passasjerregistrering-paa-skip.md) i SafeSeaNet Norway.
 
 (2) Rederiet skal ha en prosedyre for å sikre riktig og rettidig registrering i SafeSeaNet Norway.
 
@@ -53,7 +53,7 @@ f. *rutefart:* en rekke overfarter med skip som seiler mellom to eller flere hav
 
 (4) Det skal være likt system for innhenting av opplysninger på samme rute eller på tilsvarende ruter.
 
-*Endret ved [forskrifter 23 juni 2015 nr. 731](https://lovdata.no/forskrift/2015-06-23-731) (i kraft 1 juli 2015), [9 okt 2023 nr. 1596](https://lovdata.no/forskrift/2023-10-09-1596).*
+*Endret ved forskrifter [23 juni 2015 nr. 731](https://lovdata.no/forskrift/2015-06-23-731) (i kraft 1 juli 2015), [9 okt 2023 nr. 1596](https://lovdata.no/forskrift/2023-10-09-1596), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ## § 5. Opptelling
 

@@ -8,11 +8,11 @@
 - **Hjemmel:** lov 16.02.2007 nr. 9/§11; lov 16.02.2007 nr. 9/§14; lov 16.02.2007 nr. 9/§15; lov 16.02.2007 nr. 9/§16; lov 16.02.2007 nr. 9/§19; lov 16.02.2007 nr. 9/§20; forskrift 16.02.2007 nr. 171; forskrift 31.05.2007 nr. 590
 - **Publisert i:** I 1987 s 625
 - **I kraft fra:** 1987-07-01
-- **Siste endring i kraft:** 2025-06-26
-- **Sist endret ved:** forskrift 26.06.2025 nr. 1372
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-02-10 (struktur)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 30. juni 1987 med hjemmel i lov 20 juli 1893 nr. 1 om Sjøfarten § 370. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 11, § 14, § 15, § 16, § 19 og § 20, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 29 juni 2007 nr. 1006 (bl.a. tittel og hjemmel), 26 juni 2025 nr. 1372. Forskriften er opphevet med virkning fra 1 juli 1999 for så vidt gjelder passasjer- og lasteskip, jf. forskrift 27 april 1999 nr. 537. Rettet 10.02.2022 (struktur).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 30. juni 1987 med hjemmel i lov 20 juli 1893 nr. 1 om Sjøfarten § 370. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 11, § 14, § 15, § 16, § 19 og § 20, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 29 juni 2007 nr. 1006 (bl.a. tittel og hjemmel), 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586. Forskriften er opphevet med virkning fra 1 juli 1999 for så vidt gjelder passasjer- og lasteskip, jf. forskrift 27 april 1999 nr. 537. Rettet 10.02.2022 (struktur).
 - **Kilde:** <https://lovdata.no/forskrift/1987-06-30-580>
 
 ## § 1. Definisjoner
@@ -182,7 +182,7 @@ Fra samme tid oppheves forskrift om vakthold for dekksavdelingen og maskinavdeli
 
 ## Vedlegg A.
 
-*Endret ved forskrift [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved forskrifter [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### Kapittel I. Skipsfører – Dekksavdeling
 
@@ -712,7 +712,7 @@ Vakthavende offiser skal ikke overlate vakten til avløsende offiser hvis først
 
 **8.**
 
-Avløsende offiser skal ikke overlate vakten til avløsende offiser hvis han har noen som helst grunn til å tro at sistnevnte øyensynlig ikke er i stand til å utføre sine plikter effektivt. Han skal i så fall underrette føreren om dette.
+Avløsende offiser skal av den offiser som blir avløst underrettes om følgende:
 
 **8.1.**
 
@@ -780,7 +780,7 @@ ingen ytre betingelser eller forhold setter skipet i fare og at offiserens eget 
 
 **10.**
 
-Hvis en viktig manøvre er under utførelse på tidspunktet for overlevering av vakten, skal den avsluttes av den offiser som blir avløst med mindre anne ordre gis av føreren.
+Hvis en viktig manøvre er under utførelse på tidspunktet for overlevering av vakten, skal den avsluttes av den offiser som blir avløst med mindre annen ordre gis av føreren.
 
 #### Avholdelse av vakten.
 

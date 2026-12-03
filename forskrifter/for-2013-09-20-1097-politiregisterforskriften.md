@@ -309,7 +309,7 @@ Før opplysninger utleveres i henhold til første ledd skal det foretas en nødv
 
 Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særlig være oppfylt dersom samfunns- og sikkerhetsmessige hensyn tilsier det.
 
-*Endret ved forskrift [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786). **Endres** ved forskrift [27 nov 2026 nr. 2508](https://lovdata.no/forskrift/2026-11-27-2508) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786). **Endres** ved forskrift [27 nov 2026 nr. 2508](for-2026-11-27-2508-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 9-7. Utlevering av opplysninger til private i deres interesse
 
@@ -328,7 +328,7 @@ Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særl
 
 Med private menes alle som ikke faller innunder begrepet «offentlige organer», herunder personer, private organisasjoner og private selskaper.
 
-***Endres** ved forskrift [27 nov 2026 nr. 2508](https://lovdata.no/forskrift/2026-11-27-2508) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [27 nov 2026 nr. 2508](for-2026-11-27-2508-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 9-8. Utlevering av opplysninger til allmennheten i straffesak
 

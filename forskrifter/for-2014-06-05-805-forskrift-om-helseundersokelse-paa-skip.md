@@ -9,12 +9,12 @@
 - **Publisert i:** I 2014 hefte 8
 - **Kunngjort:** 2014-06-24 14:20
 - **I kraft fra:** 2014-07-01
-- **Siste endring i kraft:** 2025-06-26
-- **Sist endret ved:** forskrift 26.06.2025 nr. 1372
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 19.10.2001 nr. 1309
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-01-27 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 5. juni 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 17, § 43 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: EØS-avtalen vedlegg VII nr. 1 (direktiv 2005/36/EØF), vedlegg XIII (direktiv (EU) 2019/1159), vedlegg XIII nr. 56j (direktiv (EU) 2022/993), vedlegg XVIII nr. 32j (direktiv 2009/13/EF). Endret ved forskrifter 10 nov 2017 nr. 1778, 20 des 2017 nr. 2379, 3 feb 2020 nr. 102, 30 juli 2021 nr. 2465 (i kraft 1 aug 2021), 24 jan 2022 nr. 118, 2 juni 2023 nr. 791, 7 nov 2023 nr. 1800 (EØS-henvisning), 26 juni 2025 nr. 1372. Rettelser: 15.04.2015 (EØS-henvisningsfeltet), 25.01.2017 (EØS-henvisningsfeltet), 30.01.2018 (§ 16), 05.12.2019 (hjemmel), 27.01.2022 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 5. juni 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 17, § 43 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: EØS-avtalen vedlegg VII nr. 1 (direktiv 2005/36/EØF), vedlegg XIII (direktiv (EU) 2019/1159), vedlegg XIII nr. 56j (direktiv (EU) 2022/993), vedlegg XVIII nr. 32j (direktiv 2009/13/EF). Endret ved forskrifter 10 nov 2017 nr. 1778, 20 des 2017 nr. 2379, 3 feb 2020 nr. 102, 30 juli 2021 nr. 2465 (i kraft 1 aug 2021), 24 jan 2022 nr. 118, 2 juni 2023 nr. 791, 7 nov 2023 nr. 1800 (EØS-henvisning), 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586. Rettelser: 15.04.2015 (EØS-henvisningsfeltet), 25.01.2017 (EØS-henvisningsfeltet), 30.01.2018 (§ 16), 05.12.2019 (hjemmel), 27.01.2022 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2014-06-05-805>
 
 ## Kapittel I. Innledende bestemmelser
@@ -36,11 +36,11 @@ Forskriften gjelder ikke for den som er fylt 18 år og som har sitt arbeid på f
 
 a. fiskefartøy med største lengde opp til 15 meter eller med bruttotonnasje under 100 når fartøyet har en lengde (L) under 24 meter
 b. fiskefartøy med lengde (L) under 24 meter, som er sertifisert for Bankfiske I eller mindre fartsområder
-c. lasteskip med lengde (L) under 15 meter i innenriksfart.
+c. lasteskip med største lengde under 15 meter i innenriksfart.
 
 Forskriften gjelder for sjøfartsleger.
 
-*Endret ved forskrifter [10 nov 2017 nr. 1778](https://lovdata.no/forskrift/2017-11-10-1778) (i kraft 16 nov 2017), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved forskrifter [10 nov 2017 nr. 1778](https://lovdata.no/forskrift/2017-11-10-1778) (i kraft 16 nov 2017), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 3. Definisjoner
 

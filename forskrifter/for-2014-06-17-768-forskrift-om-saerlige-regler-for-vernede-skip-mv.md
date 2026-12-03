@@ -9,10 +9,10 @@
 - **Publisert i:** I 2014 hefte 7
 - **Kunngjort:** 2014-06-19 16:50
 - **I kraft fra:** 2014-07-01
-- **Siste endring i kraft:** 2025-06-26
-- **Sist endret ved:** forskrift 26.06.2025 nr. 1372
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 17. juni 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2 tredje ledd bokstav e, jf. § 2 fjerde ledd og § 6, § 9, § 11, § 13, § 14 og § 15, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 20 des 2017 nr. 2379, 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372.
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 17. juni 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2 tredje ledd bokstav e, jf. § 2 fjerde ledd og § 6, § 9, § 11, § 13, § 14 og § 15, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 20 des 2017 nr. 2379, 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586.
 - **Kilde:** <https://lovdata.no/forskrift/2014-06-17-768>
 
 ## Kapittel 1 – Innledende bestemmelser
@@ -78,11 +78,13 @@ På de områder hvor det ikke er gitt særlige regler i denne forskriften, skal 
 
 (2) Beregningen av lettskipsdataene skal være godkjent av Sjøfartsdirektoratet før skipet settes i fart.
 
-(3) Hvis det gis tillatelse til å sløyfe krengeprøve i henhold til [§ 6](for-2014-06-17-768-forskrift-om-saerlige-regler-for-vernede-skip-mv.md) fjerde ledd, skal det utføres en deplasementsmåling. Dersom resultatet av deplasementsmålingen viser avvik fra det tilsvarende resultatet for søsterskipene, skal krengeprøve avholdes.
+(3) Hvis det gis tillatelse til å sløyfe krengeprøve i henhold til [§ 7 fjerde ledd](for-2014-06-17-768-forskrift-om-saerlige-regler-for-vernede-skip-mv.md), skal det utføres en deplasementsmåling.
 
 (4) Hvis skipets utforming er slik at det er grunn til å anta at en krengeprøve utført etter vanlige prosedyrer ikke vil gi pålitelige lettskipsdata, skal Sjøfartsdirektoratet kontaktes.
 
 (5) For skip som har undergått mindre forandringer eller ombygginger, vil Sjøfartsdirektoratet kunne vurdere om tidligere fastsatte lettskipsdata kan aksepteres med korreksjon for de forandringer som er gjort.
+
+*Endret ved forskrift [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 9. Intakt stabilitet for skip med største lengde 15 meter eller mer
 

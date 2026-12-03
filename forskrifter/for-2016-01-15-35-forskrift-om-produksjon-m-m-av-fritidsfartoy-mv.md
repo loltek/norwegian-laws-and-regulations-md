@@ -9,12 +9,12 @@
 - **Publisert i:** I 2016 hefte 1
 - **Kunngjort:** 2016-01-22 15:40
 - **I kraft fra:** 2016-01-18
-- **Siste endring i kraft:** 2025-06-26
-- **Sist endret ved:** forskrift 26.06.2025 nr. 1372
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 20.12.2004 nr. 1820
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2023-08-11 (matematiske formler tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 15. januar 2016 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 4 og § 8 og lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurderingar, jf. delegeringsvedtak 7. september 1990 nr. 730, delegeringsvedtak 9. mai 2003 nr. 567 og delegeringsvedtak 22. september 2003 nr. 1924. EØS-henvisninger: EØS-avtalen vedlegg II kap. XXXI nr. 2 (direktiv 2013/53/EU), nr. 3 (forordning (EU) 2017/1) og vedlegg XX kap. III nr. 21ar (direktiv 2001/81/EF). Endret ved forskrifter 5 april 2017 nr. 447, 8 okt 2019 nr. 1357, 26 juni 2025 nr. 1372. Rettelser: 29.01.2016 (§ 7 femte ledd, vedlegg 1 pkt. 2.1 tabellhode), 05.02.2016 (vedlegg 1B, tabell 3), 23.02.2022 (struktur), 11.08.2023 (matematiske formler tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 15. januar 2016 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 4 og § 8 og lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurderingar, jf. delegeringsvedtak 7. september 1990 nr. 730, delegeringsvedtak 9. mai 2003 nr. 567 og delegeringsvedtak 22. september 2003 nr. 1924. EØS-henvisninger: EØS-avtalen vedlegg II kap. XXXI nr. 2 (direktiv 2013/53/EU), nr. 3 (forordning (EU) 2017/1) og vedlegg XX kap. III nr. 21ar (direktiv 2001/81/EF). Endret ved forskrifter 5 april 2017 nr. 447, 8 okt 2019 nr. 1357, 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586. Rettelser: 29.01.2016 (§ 7 femte ledd, vedlegg 1 pkt. 2.1 tabellhode), 05.02.2016 (vedlegg 1B, tabell 3), 23.02.2022 (struktur), 11.08.2023 (matematiske formler tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2016-01-15-35>
 
 ## Kapittel 1. Generelle bestemmelser
@@ -1184,14 +1184,14 @@ Produsentens forpliktelser i henhold til nr. 5 kan på dennes vegne og ansvar op
 
 ## Vedlegg 7. Tilleggskrav som gjelder dersom intern produksjonskontroll og overvåket produktprøving angitt i modul A1 brukes
 
-*Endret ved forskrift [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Endret ved forskrifter [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 *Konstruksjon og produksjon*
 
 På ett eller flere fritidsfartøy eller vannscootere som er representative for produsentens produksjon, skal én eller flere av følgende prøvinger, tilsvarende beregning eller kontroll utføres av produsenten eller på produsentens vegne.
 
 a. stabilitetsprøving i samsvar med [vedlegg 1](for-2016-01-15-35-forskrift-om-produksjon-m-m-av-fritidsfartoy-mv.md) del A nr. 3.2.
-b. prøving av oppdriftsegenskaper i samsvar med [vedlegg 1](for-2016-01-15-35-forskrift-om-produksjon-m-m-av-fritidsfartoy-mv.md) del A nr. 3.2.
+b. prøving av oppdriftsegenskaper i samsvar med [vedlegg 1](for-2016-01-15-35-forskrift-om-produksjon-m-m-av-fritidsfartoy-mv.md) del A nr. 3.3.
 
 *Støyutslipp*
 

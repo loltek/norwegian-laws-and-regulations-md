@@ -8,12 +8,12 @@
 - **Publisert i:** I 2014 hefte 11
 - **Kunngjort:** 2014-08-15 16:00
 - **I kraft fra:** 2014-09-15
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 19.12.2025 nr. 2841 fra 2026-01-01
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 15.09.1992 nr. 695; forskrift 15.06.1987 nr. 505
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2026-01-21 (SOLAS 74 kapittel II-1 oppdatert)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 9, § 11, § 21, § 28a, § 29, § 30 og § 45 jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF som endret ved direktiv 98/48/EF), vedlegg XIII nr. 55b (direktiv 2009/15/EF endret ved direktiv 2014/111/EU, nr. 56cb (direktiv 2003/25/EF som endret ved direktiv 2005/12/EF og direktiv (EU) 2023/946) og nr. 56f (direktiv 2009/45/EF som endret ved direktiv 2010/36/EU). Endret ved forskrifter 5 sep 2014 nr. 1158, 19 des 2014 nr. 1853, 7 des 2015 nr. 1628, 18 des 2015 nr. 1769, 29 juni 2016 nr. 850, 27 des 2016 nr. 1884, 19 des 2019 nr. 2214 (i kraft 1 jan 2020), 24 jan 2022 nr. 118, 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 3 des 2024 nr. 3131 (i kraft 5 des 2024), 26 juni 2025 nr. 1372, 24 juni 2025 nr. 1309 (i kraft 1 aug 2025, EØS-henvisninger), 24 sep 2025 nr. 1917 (EØS-henvisninger), 19 des 2025 nr. 2841 (i kraft 1 jan 2026, bl.a hjemmel). Rettelser: 27.01.2016 (oppdatert SOLAS-vedlegg), 18.10.2021 (tegnsetting i lister tilpasset universell utforming), 20.10.2021 (tilføyd Norsk ikke-autorativ oversettelse av MSC.1 Circ.735), 11.08.2023 (matematiske formler tilpasset universell utforming), 26.02.2024 (SOLAS 74 kapittel II-1 oppdatert), 21.01.2026 (SOLAS 74 kapittel II-1 oppdatert).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 9, § 11, § 21, § 28a, § 29, § 30 og § 45 jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF som endret ved direktiv 98/48/EF), vedlegg XIII nr. 55b (direktiv 2009/15/EF endret ved direktiv 2014/111/EU, nr. 56cb (direktiv 2003/25/EF som endret ved direktiv 2005/12/EF og direktiv (EU) 2023/946) og nr. 56f (direktiv 2009/45/EF som endret ved direktiv 2010/36/EU). Endret ved forskrifter 5 sep 2014 nr. 1158, 19 des 2014 nr. 1853, 7 des 2015 nr. 1628, 18 des 2015 nr. 1769, 29 juni 2016 nr. 850, 27 des 2016 nr. 1884, 19 des 2019 nr. 2214 (i kraft 1 jan 2020), 24 jan 2022 nr. 118, 27 mars 2023 nr. 459, 18 des 2023 nr. 2173 (i kraft 1 jan 2024), 3 des 2024 nr. 3131 (i kraft 5 des 2024), 26 juni 2025 nr. 1372, 24 juni 2025 nr. 1309 (i kraft 1 aug 2025, EØS-henvisninger), 24 sep 2025 nr. 1917 (EØS-henvisninger), 19 des 2025 nr. 2841 (i kraft 1 jan 2026, bl.a hjemmel), 25 nov 2026 nr. 2586. Rettelser: 27.01.2016 (oppdatert SOLAS-vedlegg), 18.10.2021 (tegnsetting i lister tilpasset universell utforming), 20.10.2021 (tilføyd Norsk ikke-autorativ oversettelse av MSC.1 Circ.735), 11.08.2023 (matematiske formler tilpasset universell utforming), 26.02.2024 (SOLAS 74 kapittel II-1 oppdatert), 21.01.2026 (SOLAS 74 kapittel II-1 oppdatert).
 - **Kilde:** <https://lovdata.no/forskrift/2014-07-01-1072>
 
 ## Kapittel 1. Virkeområde og hovedregler
@@ -1438,9 +1438,7 @@ III. Særskilte opplysninger – for roro-passasjerskip som anvender [vedlegg I]
 
 ## SOLAS 1974
 
-*Endret ved [forskrifter 7 des 2015 nr. 1628](https://lovdata.no/forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [19 des 2019 nr. 2214](https://lovdata.no/forskrift/2019-12-19-2214) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](https://lovdata.no/forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372), [19 des 2025 nr. 2841](https://lovdata.no/forskrift/2025-12-19-2841) (i kraft 1 jan 2026).*
-
-### Norsk ikke-autorativ oversettelse av SOLAS 1974 kapittel II-1 sist endret ved IMO-resolusjon MSC.532(107)
+*Endret ved [forskrifter 7 des 2015 nr. 1628](https://lovdata.no/forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [19 des 2019 nr. 2214](https://lovdata.no/forskrift/2019-12-19-2214) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](https://lovdata.no/forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372), [19 des 2025 nr. 2841](https://lovdata.no/forskrift/2025-12-19-2841) (i kraft 1 jan 2026), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 Nedenfor gjengis til informasjon Sjøfartsdirektoratets oversettelse av den internasjonale konvensjonen om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) kapittel II-1 om bygging – konstruksjon, oppdeling og stabilitet, maskineri og elektriske anlegg, tatt inn i konsolidert utgave 2024 med endringer til og med IMO-resolusjon MSC.532(107).
 

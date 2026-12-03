@@ -11,7 +11,7 @@
 - **Siste endring i kraft:** 2023-07-01
 - **Sist endret ved:** forskrift 29.06.2023 nr. 1167 fra 2023-07-01
 - **Endrer:** forskrift 08.02.1999 nr. 196; forskrift 01.02.2012 nr. 111; forskrift 14.09.2018 nr. 1324; forskrift 22.09.2008 nr. 1080
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 16. desember 2022 med hjemmel i lov 16. desember 2022 nr. 90 om regnskapsførere (regnskapsførerloven) § 2-6, § 3-1, § 3-2 og § 8-2. Endret ved forskrift 29 juni 2023 nr. 1167 (i kraft 1 juli 2023).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 16. desember 2022 med hjemmel i lov 16. desember 2022 nr. 90 om regnskapsførere (regnskapsførerloven) § 2-6, § 3-1, § 3-2 og § 8-2. Endret ved forskrift 29 juni 2023 nr. 1167 (i kraft 1 juli 2023). Endres ved forskrift 1 des 2026 nr. 2596 (i kraft 1 april 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2022-12-16-2270>
 
 ## § 1. Krav til utdanning og dokumentasjon av utdanning for å bli statsautorisert regnskapsfører
@@ -38,6 +38,8 @@ Kravet til variert praksis innebærer at praksisen må omfatte utarbeidelse av �
 Inntil ett år av praksisen kan være skatterevisjon, revisjon av årsregnskap og regnskapsføring etter statlige og kommunale regnskapsprinsipper. Finanstilsynet kan godkjenne annen type relevant praksis etter en konkret vurdering.
 
 Praksisen etter [regnskapsførerloven § 3-2](../lover/lov-2022-12-16-90-regnskapsforerloven.md) skal være bekreftet av arbeidsgiver på skjema utarbeidet av Finanstilsynet eller på annen egnet måte som Finanstilsynet bestemmer.
+
+***Endres** ved forskrift [1 des 2026 nr. 2596](https://lovdata.no/forskrift/2026-12-01-2596) (i kraft 1 april 2027).*
 
 ## § 3. Adgang til midlertidig og i enkeltstående tilfeller å yte regnskapsførertjenester i Norge i medhold av yrkeskvalifikasjonsloven
 

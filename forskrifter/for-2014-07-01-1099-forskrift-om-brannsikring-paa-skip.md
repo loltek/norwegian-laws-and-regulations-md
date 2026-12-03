@@ -8,12 +8,12 @@
 - **Publisert i:** I 2014 hefte 12
 - **Kunngjort:** 2014-08-26 15:10
 - **I kraft fra:** 2014-09-15
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 19.12.2025 nr. 2842 fra 2026-01-01
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 22.06.1990 nr. 536; forskrift 17.06.1986 nr. 1296; forskrift 02.10.1972 nr. 4; forskrift 15.09.1992 nr. 707
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2026-01-21 (SOLAS 74, pdf erstattet med fulltekst).
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 9, § 11, § 19, § 20, § 21, § 28a, § 29, § 30 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590. Tilføyd hjemmel: Delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 56f (direktiv 2009/45/EF endret ved direktiv 2010/36/EU). Endret ved forskrifter 19 des 2014 nr. 1853, 2 feb 2015 nr. 74, 7 des 2015 nr. 1628, 29 juni 2016 nr. 850, 27 des 2016 nr. 1884, 6 sep 2017 nr. 1360, 16 des 2019 nr. 1807 (i kraft 1 jan 2020), 10 okt 2023 nr. 1594 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 19 des 2025 nr. 2842 (i kraft 1 jan 2026). Rettelser: 27.01.2016 (oppdatert SOLAS 74), 28.11.2018 (tabelloverskrift SOLAS 74 regel 9), 10.02.2020 (SOLAS 74, pdf erstattet med fulltekst), 10.06.2021 (ny versjon SOLAS 74 lagt inn, tegnsetting i lister tilpasset universell utforming), 21.01.2026 (SOLAS 74, pdf erstattet med fulltekst).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2, § 6, § 9, § 11, § 19, § 20, § 21, § 28a, § 29, § 30 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590. Tilføyd hjemmel: Delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 56f (direktiv 2009/45/EF endret ved direktiv 2010/36/EU). Endret ved forskrifter 19 des 2014 nr. 1853, 2 feb 2015 nr. 74, 7 des 2015 nr. 1628, 29 juni 2016 nr. 850, 27 des 2016 nr. 1884, 6 sep 2017 nr. 1360, 16 des 2019 nr. 1807 (i kraft 1 jan 2020), 10 okt 2023 nr. 1594 (i kraft 1 jan 2024), 26 juni 2025 nr. 1372, 19 des 2025 nr. 2842 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586. Rettelser: 27.01.2016 (oppdatert SOLAS 74), 28.11.2018 (tabelloverskrift SOLAS 74 regel 9), 10.02.2020 (SOLAS 74, pdf erstattet med fulltekst), 10.06.2021 (ny versjon SOLAS 74 lagt inn, tegnsetting i lister tilpasset universell utforming), 21.01.2026 (SOLAS 74, pdf erstattet med fulltekst).
 - **Kilde:** <https://lovdata.no/forskrift/2014-07-01-1099>
 
 ## § 1. Virkeområde
@@ -33,9 +33,9 @@ e. lektere.
 For lasteskip med bruttotonnasje 500 eller mer i utenriksfart og passasjerskip i utenriksfart gjelder som forskrift:
 
 a. Den internasjonale konvensjon om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) konsolidert utgave 2020 kapittel II-2, som endret ved MSC.520(106), MSC.532(107) og MSC.550(108).
-b. Det internasjonale regelverket for brannsikkerhetssystem (FSS-koden), jf. MSC.98(73), som endret ved MSC.206(81), MSC.217(82) MSC.292(87), MSC.311(88), MSC.327(90), MSC.339(91), MSC.367(93), MSC.403(96), MSC.410(97), MSC.457(101), MSC.484(103) og MSC.555(108).
+b. Det internasjonale regelverket for brannsikkerhetssystem (FSS-koden) konsolidert utgave 2015, som endret ved MSC.457(101), MSC.484(103) og MSC.555(108).
 
-*Endret ved [forskrifter 7 des 2015 nr. 1628](https://lovdata.no/forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [29 juni 2016 nr. 850](https://lovdata.no/forskrift/2016-06-29-850) (i kraft 1 juli 2016), [27 des 2016 nr. 1884](https://lovdata.no/forskrift/2016-12-27-1884) (i kraft 1 jan 2017), [16 des 2019 nr. 1807](https://lovdata.no/forskrift/2019-12-16-1807) (i kraft 1 jan 2020), [10 okt 2023 nr. 1594](https://lovdata.no/forskrift/2023-10-10-1594) (i kraft 1 jan 2024), [19 des 2025 nr. 2842](https://lovdata.no/forskrift/2025-12-19-2842) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 7 des 2015 nr. 1628](https://lovdata.no/forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [29 juni 2016 nr. 850](https://lovdata.no/forskrift/2016-06-29-850) (i kraft 1 juli 2016), [27 des 2016 nr. 1884](https://lovdata.no/forskrift/2016-12-27-1884) (i kraft 1 jan 2017), [16 des 2019 nr. 1807](https://lovdata.no/forskrift/2019-12-16-1807) (i kraft 1 jan 2020), [10 okt 2023 nr. 1594](https://lovdata.no/forskrift/2023-10-10-1594) (i kraft 1 jan 2024), [19 des 2025 nr. 2842](https://lovdata.no/forskrift/2025-12-19-2842) (i kraft 1 jan 2026), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ## § 3. Brannsikring på skip i innenriksfart og lasteskip med bruttotonnasje under 500 i utenriksfart
 
@@ -105,11 +105,13 @@ c. bruttotonnasje 100 eller mer, men under 500 som har minst én selvstendig dre
 d. bruttotonnasje 500 eller mer, men under 1000 som har minst to selvstendig drevne brannpumper
 e. bruttotonnasje 1000 eller mer som har brannpumper med kraftkilder og sjøvannsinntak hvorav minst én ikke skal kunne settes ut av drift ved brann i et enkelt rom.
 
-For skip etter første ledd bokstav a til f
+For skip etter første ledd bokstav a til e
 
 a. skal det hvor som helst på skipets brannledning oppnås et trykk på minst 4,0 bar når kombinert strålerør/tåkespreder er i drift
 b. skal brannpumpen(e), ved trykket etter bokstav a, levere en vannmengde som ikke er mindre enn 2/3 av den mengden som lensepumpene skal håndtere når de brukes til lensing
 c. kan sanitær-, ballast-, alminnelige arbeids- eller andre pumper benyttes som brannpumper. Brukes en sentrifugalpumpe som brannpumpe, skal det være en tilbakeslagsventil ved pumpen.
+
+*Endret ved forskrift [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ## § 8. Brannhydranter, slanger og strålerør på passasjerskip i innenriksfart
 

@@ -8,11 +8,11 @@
 - **Hjemmel:** lov 16.02.2007 nr. 9/§7; lov 16.02.2007 nr. 9/§9; lov 16.02.2007 nr. 9/§11; lov 16.02.2007 nr. 9/§21; lov 16.02.2007 nr. 9/§28a; lov 16.02.2007 nr. 9/§45; forskrift 16.02.2007 nr. 171; forskrift 31.05.2007 nr. 590; forskrift 19.08.2013 nr. 1002
 - **Publisert i:** I 1984 53
 - **I kraft fra:** 1984-01-31
-- **Siste endring i kraft:** 2025-06-26
-- **Sist endret ved:** forskrift 26.06.2025 nr. 1372
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2016-02-16 (§ 25, § 26)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 31. januar 1984 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 7, § 9, § 11, § 21, § 28a og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg II kap. X nr. 6 (direktiv 89/336/EØF endret ved direktiv 92/31/EØF) og kap. XIX nr. 1 (direktiv 98/34/EF). Endret ved forskrifter 13 jan 1986 nr. 33, 4 sep 1987 nr. 861, 12 mai 1989 nr. 347, 11 okt 1989 nr. 1037, 22 mai 1990 nr. 467, 17 feb 1997 nr. 135, 2 mars 1999 nr. 397, 11 april 2003 nr. 493, 28 juni 2004 nr. 1046, 29 juni 2007 nr. 1006, 14 mars 2008 nr. 305, 18 jan 2011 nr. 56, 19 des 2012 nr. 1345, 19 aug 2013 nr. 1036, 18 des 2014 nr. 1911 (stadfestet ved forskrift 26 aug 2015 nr. 993), 19 jan 2016 nr. 37, 5 juli 2016 nr. 897, 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372. Rettelser: 11.01.2016 (§ 26); 16.02.2016 (§ 25, § 26).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 31. januar 1984 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 7, § 9, § 11, § 21, § 28a og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg II kap. X nr. 6 (direktiv 89/336/EØF endret ved direktiv 92/31/EØF) og kap. XIX nr. 1 (direktiv 98/34/EF). Endret ved forskrifter 13 jan 1986 nr. 33, 4 sep 1987 nr. 861, 12 mai 1989 nr. 347, 11 okt 1989 nr. 1037, 22 mai 1990 nr. 467, 17 feb 1997 nr. 135, 2 mars 1999 nr. 397, 11 april 2003 nr. 493, 28 juni 2004 nr. 1046, 29 juni 2007 nr. 1006, 14 mars 2008 nr. 305, 18 jan 2011 nr. 56, 19 des 2012 nr. 1345, 19 aug 2013 nr. 1036, 18 des 2014 nr. 1911 (stadfestet ved forskrift 26 aug 2015 nr. 993), 19 jan 2016 nr. 37, 5 juli 2016 nr. 897, 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586. Endres ved forskrift 25 nov 2026 nr. 2553 (i kraft 1 jan 2027). Rettelser: 11.01.2016 (§ 26); 16.02.2016 (§ 25, § 26).
 - **Kilde:** <https://lovdata.no/forskrift/1984-01-31-227>
 
 ## Kapittel 1. Generelt.
@@ -46,7 +46,7 @@ I denne forskrift betyr:
 
 **5.**
 
-*MOU-klasseinstitusjon:* Anerkjent klasseinstitusjon som det er inngått tilleggsavtale med om å utføre kontroll og besiktigelse mv. av flyttbare iv2nretninger. Disse institusjonene er:
+*MOU-klasseinstitusjon:* Anerkjent klasseinstitusjon som det er inngått tilleggsavtale med om å utføre kontroll og besiktigelse mv. av flyttbare innretninger. Disse institusjonene er:
 
 1. American Bureau of Shipping (ABS)
 2. DNV
@@ -219,7 +219,7 @@ Eksplosjonsfarlig område inndeles i sone 0, 1 og 2.
 
 *Dimensjonerende brann:* Brann som i henhold til de definerte akseptkriteriene representerer en uakseptabel risiko, og som derfor legges til grunn for utforming og bruk av den flyttbare innretningen.
 
-*Endret ved [forskrifter 2 mars 1999 nr. 397](https://lovdata.no/forskrift/1999-03-02-397) (i kraft 1 sep 1999), [11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](https://lovdata.no/forskrift/2008-03-14-305) (i kraft 24 mars 2008), [18 jan 2011 nr. 56](https://lovdata.no/forskrift/2011-01-18-56), [5 juli 2016 nr. 897](https://lovdata.no/forskrift/2016-07-05-897), [27 mars 2023 nr. 459](https://lovdata.no/forskrift/2023-03-27-459).*
+*Endret ved [forskrifter 2 mars 1999 nr. 397](https://lovdata.no/forskrift/1999-03-02-397) (i kraft 1 sep 1999), [11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](https://lovdata.no/forskrift/2008-03-14-305) (i kraft 24 mars 2008), [18 jan 2011 nr. 56](https://lovdata.no/forskrift/2011-01-18-56), [5 juli 2016 nr. 897](https://lovdata.no/forskrift/2016-07-05-897), [27 mars 2023 nr. 459](https://lovdata.no/forskrift/2023-03-27-459), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 2. Virkeområde
 
@@ -862,7 +862,7 @@ Automatisk brannalarmanlegg skal være sertifisert i henhold til krav gitt i ane
 
 Det skal verifiseres at systemet er forskriftsmessig utført og at systemet virker tilfredsstillende, samt at de installerte alarmklokker og høyttalere m.m. kan høres av de ombordværende overalt i boligkvarter, arbeidsrom og maskinrom. Minst en gang hvert år, skal det ved en praktisk prøve undersøkes om alarmsystemet virker tilfredsstillende.
 
-*Endret ved [forskrifter 11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046).*
+*Endret ved [forskrifter 11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
 
 ### § 23.[6] Kommunikasjonssystem.
 
@@ -960,7 +960,7 @@ Gassdetektorer i eksplosjonsfarlig område, sone 1 og sone 2.
 
 **2.1.**
 
-Gassdetekroter for hydrokarbongass (HC) og hydrogensulfidgass (H2 S) skal være fast installert i:
+Gassdetektorer for hydrokarbongass (HC) og hydrogensulfidgass (H2 S) skal være fast installert i
 
 - boredekksområdet
 - vibrasjonssiktrommet, over eller i utløpet for tilbakestrømmen av borevæske fra brønnen
@@ -984,7 +984,7 @@ Gassdeteksjonssystemet.
 
 **3.1.**
 
-Gassdeteksjonssentral skal være plassert i bemannet kontrollstasjon/nødkontrollstasjon. På boredekk skal det være installert en gassdeteksjonssetnral eller ett slave panel som klart viser hvor det er detektert gass. Det skal varsles separat for HC-gass og H2 S-gass. På floteller og andre konstruksjons- og vedlikeholdsfartøyer hvor gassdeteksjonssystem er anordnet skal gassdeteksjonssentralen være plassert i bemannet kontrollstasjon.
+Gassdeteksjonssentral skal være plassert i bemannet kontrollstasjon/nødkontrollstasjon. På boredekk skal det være installert en gassdeteksjonssentral eller et slavepanel som viser hvor det er oppdaget gass. Det skal varsles separat for HC-gass og H2 S-gass. På floteller og andre konstruksjons- og vedlikeholdsfartøyer hvor gassdeteksjonssystem er anordnet skal gassdeteksjonssentralen være plassert i bemannet kontrollstasjon.
 
 **3.2.**
 
@@ -1037,7 +1037,7 @@ Ved plassering av gassdetektorer skal det tas spesielle hensyn til mulighetene f
 
 I områder hvor kalibrering/prøving kan være vanskelig må det benyttes egnede gassdetektorer som f.eks. er av selvovervåkende type, kombinert med spesielle testsystemer.
 
-*Endret ved [forskrifter 11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007).*
+*Endret ved [forskrifter 11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 26. Nødavstengning.
 

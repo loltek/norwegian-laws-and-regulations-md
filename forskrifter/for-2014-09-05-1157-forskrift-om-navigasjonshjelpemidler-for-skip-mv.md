@@ -9,11 +9,11 @@
 - **Publisert i:** I 2014 hefte 13
 - **Kunngjort:** 2014-09-12 15:30
 - **I kraft fra:** 2014-09-15
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 17.12.2025 nr. 2671 fra 2026-01-01
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 15.09.1992 nr. 701
 - **Siste rettelse:** 2022-07-05 (EØS-henvisningsfeltet)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 5. september 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2 første og andre ledd, § 9, § 11 og § 14, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: EØS-avtalen vedlegg XIII kap. V nr. 55a (direktiv 2002/59/EF som endret ved direktiv 2009/17/EF, direktiv 2009/18/EF, direktiv 2011/15/EU og direktiv 2014/100/EU). Endret ved forskrifter 20 des 2017 nr. 2379, 28 juni 2022 nr. 1234 (i kraft 1 juli 2022, forskriften endret i sin helhet), 27 mars 2023 nr. 459, 16 des 2025 nr. 2652 (i kraft 1 jan 2026, bl.a. EØS-henvisningsfeltet), 17 des 2025 nr. 2671 (i kraft 1 jan 2026). Rettet 05.07.2022 (EØS-henvisningsfeltet).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 5. september 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 2 første og andre ledd, § 9, § 11 og § 14, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: EØS-avtalen vedlegg XIII kap. V nr. 55a (direktiv 2002/59/EF som endret ved direktiv 2009/17/EF, direktiv 2009/18/EF, direktiv 2011/15/EU og direktiv 2014/100/EU). Endret ved forskrifter 20 des 2017 nr. 2379, 28 juni 2022 nr. 1234 (i kraft 1 juli 2022, forskriften endret i sin helhet), 27 mars 2023 nr. 459, 16 des 2025 nr. 2652 (i kraft 1 jan 2026, bl.a. EØS-henvisningsfeltet), 17 des 2025 nr. 2671 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586. Rettet 05.07.2022 (EØS-henvisningsfeltet).
 - **Kilde:** <https://lovdata.no/forskrift/2014-09-05-1157>
 
 ## Kapittel 1. Generelle bestemmelser
@@ -229,9 +229,9 @@ d. skip med bruttotonnasje under 150.
 
 (5) Skip bygget før 1. juli 2002 som ikke oppfyller første ledd fullt ut, skal i stedet for første ledd oppfylle kravene i vedlegg I.
 
-(6) Kravet om brovaktalarm gjelder ikke for følgende skip i fartsområde 4 eller mindre fartsområder eller skip med bruttotonnasje under 500 i liten kystfart:
+(6) Kravet om brovaktalarm gjelder ikke for skip i fartsområde 4 eller mindre fartsområder eller skip med bruttotonnasje under 500 i liten kystfart, når skipet oppfyller ett av følgende vilkår:
 
-a. passasjerskip som går i fast rute og der overfartstiden ikke overstiger 12 minutter
+a. passasjerskip som går i fast rute og der overfartstiden ikke overstiger 12 minutter.
 b. passasjerskip med kontinuerlig brovakt bestående av minst to personer
 c. skip med passasjersertifikat som fører 12 eller færre passasjerer, og som ikke er hurtiggående fartøy.
 
@@ -243,7 +243,7 @@ c. skip med passasjersertifikat som fører 12 eller færre passasjerer, og som i
 
 (10) Passasjerskip i innenriksfart med bruttotonnasje under 300, hurtiggående passasjerfartøy med bruttotonnasje under 150 og lasteskip med bruttotonnasje under 300 skal oppfylle kravet om AIS ikke senere enn 1. juli 2023.
 
-*Endret ved forskrift [28 juni 2022 nr. 1234](https://lovdata.no/forskrift/2022-06-28-1234) (i kraft 1 juli 2022).*
+*Endret ved forskrifter [28 juni 2022 nr. 1234](https://lovdata.no/forskrift/2022-06-28-1234) (i kraft 1 juli 2022), [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ### § 15a. Elektronisk inklinometer eller tilsvarende utstyr
 

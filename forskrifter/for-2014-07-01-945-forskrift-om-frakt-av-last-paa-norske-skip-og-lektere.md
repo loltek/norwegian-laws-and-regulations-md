@@ -8,12 +8,12 @@
 - **Publisert i:** I 2014 hefte 10
 - **Kunngjort:** 2014-07-08 15:20
 - **I kraft fra:** 2014-09-15
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 16.12.2025 nr. 2678 fra 2026-01-01
+- **Siste endring i kraft:** 2026-11-25
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
 - **Endrer:** forskrift 29.06.2006 nr. 785
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-07-13 (tegnsetting i lister tilpasset universell utforming).
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 19, § 21, § 22 og § 29, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 15 sep 2014 nr. 1216, 17 des 2014 nr. 1770, 29 juni 2016 nr. 850, 18 des 2018 nr. 2131, 9 juli 2021 nr. 2382, 1 juni 2022 nr. 1323, 19 des 2024 nr. 3275 (i kraft 1 jan 2025), 16 jan 2025 nr. 41 (i kraft 20 jan 2025), 16 des 2025 nr. 2678 (i kraft 1 jan 2026). Rettet: 13.07.2021 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 19, § 21, § 22 og § 29, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 15 sep 2014 nr. 1216, 17 des 2014 nr. 1770, 29 juni 2016 nr. 850, 18 des 2018 nr. 2131, 9 juli 2021 nr. 2382, 1 juni 2022 nr. 1323, 19 des 2024 nr. 3275 (i kraft 1 jan 2025), 16 jan 2025 nr. 41 (i kraft 20 jan 2025), 16 des 2025 nr. 2678 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586. Rettet: 13.07.2021 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2014-07-01-945>
 
 ## § 1. Virkeområde
@@ -36,9 +36,11 @@ Kornkoden gjelder som forskrift også for et skip som fører tørr bulklast som 
 
 ## § 3. Supplerende bestemmelser om lastsikringsmanual, faktahefte for stabilitet og styrke og laste- og losseplan for lasteskip og lektere
 
-Lasteskip og lektere skal ha om bord lastsikringsmanual etter [SOLAS](https://lovdata.no/traktat/1974-11-01-1) regel VI/5.6.
+Lasteskip og lektere skal ha om bord lastsikringsmanual etter SOLAS regel VI/5.6. Kravet etter SOLAS regel VI/ 5.6 om Sjøfartsdirektoratets godkjenning av lastesikringsmanualen, gjelder ikke lasteskip i innenriksfart eller lektere.
 
-Skip i innenriksfart og lektere kan unnlate å følge kravene etter [SOLAS](https://lovdata.no/traktat/1974-11-01-1) regel VI/7 om faktahefte for stabilitet og styrke, og laste- og losseplan.
+Skip i innenriksfart og lektere kan unnlate å følge kravene etter SOLAS regel VI/7 om faktahefte for stabilitet og styrke, og laste- og losseplan.
+
+*Endret ved forskrift [25 nov 2026 nr. 2586](https://lovdata.no/forskrift/2026-11-25-2586).*
 
 ## § 4. Dispensasjon
 

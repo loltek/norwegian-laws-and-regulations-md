@@ -137,7 +137,7 @@ Kringkastingsrådet kan likevel vurdere ikke-medieetiske problemstillinger knytt
 
 ## Kapittel 2 – Europeisk programmateriale i fjernsyn og beskyttelse av mindreårige seere mv.
 
-*Endret ved [forskrift 21 sep 2001 nr. 1093](https://lovdata.no/forskrift/2001-09-21-1093) (i kraft 1 okt 2001). Overskrift **endres** ved forskrift [27 nov 2026 nr. 2523](for-2026-11-27-2523-endr-i-kringkastingsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 21 sep 2001 nr. 1093](https://lovdata.no/forskrift/2001-09-21-1093) (i kraft 1 okt 2001). **Endres** ved forskrift [27 nov 2026 nr. 2523](for-2026-11-27-2523-endr-i-kringkastingsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 2-1. Europeisk programandel i fjernsyn
 
