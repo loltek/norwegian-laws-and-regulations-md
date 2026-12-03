@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-02-06-3
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2026-02-06 11:45
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2027-01-01, Kongen bestemmer
 - **Rettsområde:** Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Obligasjoner; EU/EØS-rett > Finansielle tjenester; Selskaper, fond og foreninger > Fond
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 19c (forordning (EU) 2019/2033), nr. 19d (direktiv (EU) 2019/2034).
 - **Endrer:** lov 29.06.2007 nr. 75; lov 20.06.2014 nr. 28; lov 10.04.2015 nr. 17; lov 17.06.2016 nr. 30
@@ -414,5 +414,9 @@ I [lov 17. juni 2016 nr. 30 om EØS-finanstilsyn](lov-2016-06-17-30-lov-om-eos-f
 
 ## V
 
-1. Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
+1. Loven gjelder fra den tid[1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
 2. Departementet kan gi overgangsregler.
+
+## Fotnoter
+
+**1.** Fra 1. januar 2027 for [del I](lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv.md), [II](lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv.md), [IV](lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv.md) og [V](lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv.md) iflg. [res. 27 nov 2026 nr. 2561](https://lovdata.no/forskrift/2026-11-27-2561).
