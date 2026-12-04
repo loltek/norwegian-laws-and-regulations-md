@@ -28,7 +28,7 @@
 
 (7) Henvisningene til 28. november 2022 i artikkel 1 bokstav a og i artikkel 11 nr. 5 skal forstås som 24. mars 2023, 9. januar 2023 i artikkel 11 nr. 2 bokstav a skal forstås som 5. mai 2023 og 1. januar 2023 i artikkel 11 nr. 5 skal forstås som 27. april 2023.
 
-(8) Henvisning til «EUs felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester (forskrift om eksport av forsvarsmateriell mv.)](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md).
+(8) Henvisning til «EUs felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md) i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester (forskrift om eksport av forsvarsmateriell mv.)](for-2013-06-19-718-eksportkontrollforskriften.md).
 
 *Endret ved forskrifter [20 sep 2024 nr. 2260](https://lovdata.no/forskrift/2024-09-20-2260), [22 nov 2024 nr. 2888](https://lovdata.no/forskrift/2024-11-22-2888) (i kraft 1 jan 2025), [23 nov 2026 nr. 2440](https://lovdata.no/forskrift/2026-11-23-2440).*
 

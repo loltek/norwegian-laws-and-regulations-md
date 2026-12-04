@@ -29,7 +29,7 @@ e. overfor alle juridiske personer, enheter og organer med hensyn til forretning
 
 (1) Forordning [(EU) 2017/2063](https://lovdata.no/eu/32017r2063) om restriktive tiltak i lys av situasjonen i Venezuela gjelder som forskrift i sin vedlagte form og med de tilpasninger som følger av denne bestemmelsen.
 
-(2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge». Unntak gjelder for «EUs felles liste over militært materiell» som skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i vedlegg I i [forskrift 19. juni 2013 nr. 718](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester (forskrift om eksport av forsvarsmateriell mv.).
+(2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge». Unntak gjelder for «EUs felles liste over militært materiell» som skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i vedlegg I i [forskrift 19. juni 2013 nr. 718](for-2013-06-19-718-eksportkontrollforskriften.md) om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester (forskrift om eksport av forsvarsmateriell mv.).
 
 (3) Henvisningene til medlemsstatenes kompetente myndigheter, i enkelte tilfelle med referanser til vedlegg III, skal forstås som «Direktoratet for eksportkontroll og sanksjoner».
 

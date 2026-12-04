@@ -38,7 +38,7 @@ d. *komplett planforslag:* planforslag som inneholder den dokumentasjonen Longye
 
 ### § 2-1. Gebyrplikt og beregningsprinsipp
 
-For behandling av saker som omfattes av [§ 1-2](https://lovdata.no/forskrift/2026-11-18-2552/§1-2) skal det betales gebyr til Longyearbyen lokalstyre. Gebyrene kan differensieres etter sakstype, areal, omfang og ressursbruk, i tråd med selvkostprinsippet.
+For behandling av saker som omfattes av [§ 1-2](for-2026-11-18-2552-forskrift-om-gebyr-for-behandling-av-private-planforslag-i-longyearbyen.md) skal det betales gebyr til Longyearbyen lokalstyre. Gebyrene kan differensieres etter sakstype, areal, omfang og ressursbruk, i tråd med selvkostprinsippet.
 
 Saksgebyrer etter denne forskriften, jf. [svalbardmiljøloven](../lover/lov-2001-06-15-79-svalbardmiljoloven.md) skal betales selv om søknaden blir avslått.
 

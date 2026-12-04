@@ -1,6 +1,6 @@
 {
   "converter_b3sum": "2c0e251832c0ad22b8e7e79829b76737355351c606a901ab3f4f3c680c4aab2d",
-  "document_count": 5132,
+  "document_count": 5138,
   "excluded_languages": [
     "nn",
     "se",
@@ -11,8 +11,8 @@
     "sms"
   ],
   "format_version": 1,
-  "generated_at": "2026-12-03T02:39:34Z",
-  "source_b3sum": "5a6eaa15b0f83e70986cc5be34e42c5b6907587fb7a0790c64ec29d99b8ab176",
-  "source_file_count": 5168,
+  "generated_at": "2026-12-04T04:32:45Z",
+  "source_b3sum": "9f05dcdb526185b04c5e22304c2fcf8ad31834f0758592b22b5e9f417b823504",
+  "source_file_count": 5174,
   "source_url": "https://api.lovdata.no/v1/publicData/get/gjeldende-sentrale-forskrifter.tar.bz2"
 }

@@ -104,7 +104,7 @@ Motorvognen skal utføres til Svalbard før den innmeldte perioden utløper.
 
 Det skal betales engangsavgift dersom utenlandsregistrert motorvogn brukes i Norge uten at vilkårene er oppfylt.
 
-Avgiften skal betales av den som har brukt motorvognen. Ved overtredelse av [§ 7 første ledd andre setning](https://lovdata.no/forskrift/2026-11-30-2560/§7/ledd/1/setning/2) skal avgiften betales av den som er registrert som eier av kjøretøyet.
+Avgiften skal betales av den som har brukt motorvognen. Ved overtredelse av [§ 7 første ledd andre setning](for-2026-11-30-2560-midlertidigforskriften.md) skal avgiften betales av den som er registrert som eier av kjøretøyet.
 
 Dersom det foreligger særlige omstendigheter knyttet til den ulovlige bruken, kan skattemyndighetene bestemme at det ikke skal betales engangsavgift dersom motorvognen utføres.
 

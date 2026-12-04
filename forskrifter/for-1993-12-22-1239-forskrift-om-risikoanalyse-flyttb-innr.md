@@ -411,7 +411,7 @@ Rederiet skal gjennom utførelse av risikoanalysen identifisere mulige dimensjon
    c. Trange fluktveier.
    d. Evakueringsmuligheter, p.g.a. stort antall personer og redningsmidler m.v.
 
-*Endret ved [forskrifter 11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](for-2026-11-25-2553-forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse.md) (i kraft 1 jan 2027).*
 
 ### § 25. Viktige system for sikkerheten
 

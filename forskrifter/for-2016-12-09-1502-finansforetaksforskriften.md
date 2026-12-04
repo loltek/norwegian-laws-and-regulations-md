@@ -2464,7 +2464,7 @@ Garantiordningen skal ikke dekke mer enn 90 prosent av hvert enkelt krav. Krav e
 
 Garantiordningen skal ikke dekke forsikringskrav utover 20 millioner kroner for hvert krav for hver sikret for hvert skadetilfelle, jf. [lov 16. juni 1989 nr. 69](../lover/lov-1989-06-16-69-forsikringsavtaleloven.md) om forsikringsavtaler [§ 1-2](../lover/lov-1989-06-16-69-forsikringsavtaleloven.md) bokstav c første punktum.
 
-*Endret ved forskrifter [19 des 2018 nr. 2144](https://lovdata.no/forskrift/2018-12-19-2144) (i kraft 1 jan 2019, tidligere § 20-1), [15 des 2021 nr. 3607](https://lovdata.no/forskrift/2021-12-15-3607) (i kraft 1 jan 2022). **Endres** ved forskrift [30 nov 2026 nr. 2590](https://lovdata.no/forskrift/2026-11-30-2590) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 des 2018 nr. 2144](https://lovdata.no/forskrift/2018-12-19-2144) (i kraft 1 jan 2019, tidligere § 20-1), [15 des 2021 nr. 3607](https://lovdata.no/forskrift/2021-12-15-3607) (i kraft 1 jan 2022). **Endres** ved forskrift [30 nov 2026 nr. 2590](for-2026-11-30-2590-endr-i-finansforetaksforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 20A-2. Medlemskap i garantiordningen for skadeforsikring
 

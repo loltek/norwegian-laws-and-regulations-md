@@ -170,7 +170,7 @@ e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i
 - [yrkestransportlova § 40a](https://lovdata.no/lov/2002-06-21-45/§40a)
 - [åpenhetsloven](../lover/lov-2021-06-18-99-aapenhetsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](https://lovdata.no/forskrift/2026-12-01-2595).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md).*
 
 #### § 2-7. Gebyrer og avgifter mv.
 
@@ -207,7 +207,7 @@ Innkrevingsmyndigheten krever inn
 - forsinkelsesgebyr ilagt med hjemmel i [aksjeloven av 1976](https://lovdata.no/lov/1976-06-04-59)
 - gebyr for etterkontroll av deaktiverte våpen og gebyr for våpentillatelser med hjemmel i [våpenlova § 37](https://lovdata.no/lov/2018-04-20-7/§37), jf. [våpenforskrifta § 12-2](for-2021-05-07-1452-vaapenforskrifta.md).
 
-*Endret ved forskrift [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026). **Endres** ved forskrift [1 des 2026 nr. 2595](https://lovdata.no/forskrift/2026-12-01-2595) (i kraft 1 jan 2027).*
+*Endret ved forskrift [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 2-8. Øvrige krav
 
@@ -380,7 +380,7 @@ k. Folkeregistermyndigheten til bruk i sitt arbeid med registerføringen
 l. offentlige myndigheter som nevnt i [a-kriminformasjonsforskriften § 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) til bruk i sitt arbeid med å forebygge, avdekke, forhindre eller sanksjonere arbeidslivskriminalitet
 m. ansvarlig myndighet etter [CBAM-loven § 5 andre ledd](../lover/lov-2026-06-19-52-cbam-loven.md) til bruk i sitt arbeid med autorisering av importører av CBAM-varer.
 
-*Endret ved forskrifter [24 aug 2026 nr. 1662](https://lovdata.no/forskrift/2026-08-24-1662), [1 des 2026 nr. 2595](https://lovdata.no/forskrift/2026-12-01-2595).*
+*Endret ved forskrifter [24 aug 2026 nr. 1662](https://lovdata.no/forskrift/2026-08-24-1662), [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md).*
 
 #### § 14-2. Opplysninger som kan utleveres
 
@@ -445,7 +445,7 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](../lover/l
 - tvangsmulkt med hjemmel i [vegtrafikkloven](../lover/lov-1965-06-18-4-vegtrafikkloven.md)
 - underholdsbidrag som påhviler noen etter [barnelova](https://lovdata.no/lov/1981-04-08-7), [ekteskapsloven](../lover/lov-1991-07-04-47-ekteskapsloven.md) eller [barnevernsloven](../lover/lov-2021-06-18-97-barnevernsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274). **Endres** ved forskrift [1 des 2026 nr. 2595](https://lovdata.no/forskrift/2026-12-01-2595) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 15-2. Gebyr ved mislighold av underholdsbidrag
 
@@ -628,4 +628,4 @@ Frem til 1. januar 2027 kan Innkrevingsmyndigheten unnlate å fatte beslutning e
 
 ## Fotnoter
 
-**1.** Inkurie: Ved en inkurie i endringsforskrift [1 des 2026 nr. 2595](https://lovdata.no/forskrift/2026-12-01-2595) ble ikke annet ledd endret.
+**1.** Inkurie: Ved en inkurie i endringsforskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) ble ikke annet ledd endret.

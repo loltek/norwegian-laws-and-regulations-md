@@ -9,7 +9,7 @@
 - **Kunngjort:** 2015-12-23 15:30
 - **I kraft fra:** 2016-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 16. desember 2015 med hjemmel i forskrift 19. mars 2001 nr. 268 om engangsavgift på motorvogner § 5-1.
+- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 16. desember 2015 med hjemmel i forskrift 19. mars 2001 nr. 268 om engangsavgift på motorvogner § 5-1. Oppheves ved forskrift 30 nov 2026 nr. 2613 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2015-12-16-1685>
 
 ## I. Avgiftspliktig statusendring

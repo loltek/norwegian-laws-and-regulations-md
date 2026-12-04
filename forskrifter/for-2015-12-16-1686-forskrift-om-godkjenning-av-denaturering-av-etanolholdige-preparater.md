@@ -10,7 +10,7 @@
 - **Kunngjort:** 2015-12-23 15:30
 - **I kraft fra:** 2016-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 16. desember 2015 med hjemmel i forskrift 11. desember 2001 nr. 1451 om særavgifter § 3-3-5 bokstav b.
+- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 16. desember 2015 med hjemmel i forskrift 11. desember 2001 nr. 1451 om særavgifter § 3-3-5 bokstav b. Oppheves ved forskrift 30 nov 2026 nr. 2613 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2015-12-16-1686>
 
 ## I

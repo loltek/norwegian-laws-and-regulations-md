@@ -31,7 +31,7 @@ Særlige bestemmelser gjelder for eksport av angitte ytelser fra en leverandør 
 
 (1) Med *forsvarsrelaterte varer* menes de produkter som til enhver tid er oppført på liste I som utgjør vedlegg I til denne forskrift.
 
-(2) Med *flerbruksvarer* menes de produkter som til enhver tid er oppført i [vedlegg II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) og III til denne forskrift.
+(2) Med *flerbruksvarer* menes de produkter som til enhver tid er oppført i [vedlegg II](for-2013-06-19-718-eksportkontrollforskriften.md) og III til denne forskrift.
 
 (3) Med *eksport* menes enhver utførsel fra Norge av varer, tjenester og teknologi som omfattes av denne forskrift.
 
@@ -47,7 +47,7 @@ Særlige bestemmelser gjelder for eksport av angitte ytelser fra en leverandør 
 
 (9) Med *transitt* menes transport av varer gjennom Norge uten omlasting, når avsender og mottaker befinner seg utenfor Norge.
 
-(10) Med *teknologi* som oppført i [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), [II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) og [III](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) til denne forskrift menes spesifikk informasjon nødvendig for utvikling, produksjon eller bruk av varer. Slik informasjon vil være tekniske data eller teknisk bistand. I [§ 7](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) omfatter *teknologi* i tillegg enhver annen teknisk data og teknisk bistand.
+(10) Med *teknologi* som oppført i [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md), [II](for-2013-06-19-718-eksportkontrollforskriften.md) og [III](for-2013-06-19-718-eksportkontrollforskriften.md) til denne forskrift menes spesifikk informasjon nødvendig for utvikling, produksjon eller bruk av varer. Slik informasjon vil være tekniske data eller teknisk bistand. I [§ 7](for-2013-06-19-718-eksportkontrollforskriften.md) omfatter *teknologi* i tillegg enhver annen teknisk data og teknisk bistand.
 
 *Endret ved forskrifter [6 mai 2021 nr. 1501](https://lovdata.no/forskrift/2021-05-06-1501), [2 okt 2024 nr. 2386](https://lovdata.no/forskrift/2024-10-02-2386) (i kraft 1 nov 2024), [22 nov 2024 nr. 2872](https://lovdata.no/forskrift/2024-11-22-2872) (i kraft 1 jan 2025), [20 aug 2025 nr. 1674](https://lovdata.no/forskrift/2025-08-20-1674).*
 
@@ -61,19 +61,19 @@ Eksport av nærmere angitte varer, teknologi, samt visse tjenester krever lisens
 
 ### § 4. Lisensplikt etter varelister
 
-Eksport av varer og teknologi som oppført i [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), [II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) eller [III](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) til denne forskrift, krever lisens fra Direktoratet for eksportkontroll og sanksjoner. Lisensplikten knyttet til vedlegg I gjelder også for materiell som har vært særlig konstruert eller modifisert for militært formål, uavhengig av nåværende tilstand.
+Eksport av varer og teknologi som oppført i [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md), [II](for-2013-06-19-718-eksportkontrollforskriften.md) eller [III](for-2013-06-19-718-eksportkontrollforskriften.md) til denne forskrift, krever lisens fra Direktoratet for eksportkontroll og sanksjoner. Lisensplikten knyttet til vedlegg I gjelder også for materiell som har vært særlig konstruert eller modifisert for militært formål, uavhengig av nåværende tilstand.
 
 *Endret ved forskrifter [9 sep 2014 nr. 1163](https://lovdata.no/forskrift/2014-09-09-1163), [2 okt 2024 nr. 2386](https://lovdata.no/forskrift/2024-10-02-2386) (i kraft 1 nov 2024), [22 nov 2024 nr. 2872](https://lovdata.no/forskrift/2024-11-22-2872) (i kraft 1 jan 2025), [29 aug 2025 nr. 1757](https://lovdata.no/forskrift/2025-08-29-1757).*
 
 ### § 5. Lisensplikt for tjenester
 
-Tjenester knyttet til varer og teknologi oppført i [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), [II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), eller [III](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) til denne forskrift samt tjenester for øvrig som direkte kan tjene til å utvikle et lands militære evne, som ytes i utlandet eller her i landet for bruk i utlandet, krever lisens fra Direktoratet for eksportkontroll og sanksjoner.
+Tjenester knyttet til varer og teknologi oppført i [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md), [II](for-2013-06-19-718-eksportkontrollforskriften.md), eller [III](for-2013-06-19-718-eksportkontrollforskriften.md) til denne forskrift samt tjenester for øvrig som direkte kan tjene til å utvikle et lands militære evne, som ytes i utlandet eller her i landet for bruk i utlandet, krever lisens fra Direktoratet for eksportkontroll og sanksjoner.
 
 *Endret ved forskrifter [2 okt 2024 nr. 2386](https://lovdata.no/forskrift/2024-10-02-2386) (i kraft 1 nov 2024), [22 nov 2024 nr. 2872](https://lovdata.no/forskrift/2024-11-22-2872) (i kraft 1 jan 2025), [29 aug 2025 nr. 1757](https://lovdata.no/forskrift/2025-08-29-1757).*
 
 ### § 6. Lisensplikt for handel og formidling
 
-Handel, formidling eller annen bistand ved salg av varer og teknologi som omfattes av [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) fra et fremmed land til et annet, krever lisens fra Direktoratet for eksportkontroll og sanksjoner. Tilsvarende gjelder ved formidling av varer oppført i [vedlegg II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) og III samt tilhørende teknologi og tjenesteytelse der det er kjent eller grunn til å forstå at varen, teknologien eller tjenesten er eller kan være ment, helt eller delvis, for bruk i forbindelse med utvikling, produksjon, håndtering, drift, vedlikehold, lagring, deteksjon, identifikasjon eller spredning av kjemiske, biologiske eller kjernefysiske våpen eller andre kjernefysiske sprenglegemer, og i forbindelse med utvikling, produksjon, vedlikehold eller lagring av missiler som kan levere slike våpen.
+Handel, formidling eller annen bistand ved salg av varer og teknologi som omfattes av [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md) fra et fremmed land til et annet, krever lisens fra Direktoratet for eksportkontroll og sanksjoner. Tilsvarende gjelder ved formidling av varer oppført i [vedlegg II](for-2013-06-19-718-eksportkontrollforskriften.md) og III samt tilhørende teknologi og tjenesteytelse der det er kjent eller grunn til å forstå at varen, teknologien eller tjenesten er eller kan være ment, helt eller delvis, for bruk i forbindelse med utvikling, produksjon, håndtering, drift, vedlikehold, lagring, deteksjon, identifikasjon eller spredning av kjemiske, biologiske eller kjernefysiske våpen eller andre kjernefysiske sprenglegemer, og i forbindelse med utvikling, produksjon, vedlikehold eller lagring av missiler som kan levere slike våpen.
 
 *Endret ved forskrifter [2 okt 2024 nr. 2386](https://lovdata.no/forskrift/2024-10-02-2386) (i kraft 1 nov 2024), [22 nov 2024 nr. 2872](https://lovdata.no/forskrift/2024-11-22-2872) (i kraft 1 jan 2025).*
 
@@ -90,13 +90,13 @@ d. enhver vare, teknologi og tjeneste som direkte kan tjene til å utvikle en st
 
 ### § 8. Unntak fra lisensplikt
 
-Lisensplikten i [§ 3](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), jf. [§ 4](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md)–[§ 7](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), gjelder ikke for:
+Lisensplikten i [§ 3](for-2013-06-19-718-eksportkontrollforskriften.md), jf. [§ 4](for-2013-06-19-718-eksportkontrollforskriften.md)–[§ 7](for-2013-06-19-718-eksportkontrollforskriften.md), gjelder ikke for:
 
-a. varer oppført på [vedlegg II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) og III i utenlandsk eie og som returneres til utlandet etter å ha vært midlertidig innført til Norge i forbindelse med utstilling og demonstrasjon, eller som returneres til utlandet etter å ha vært midlertidig innført til Svalbard eller Jan Mayen i forbindelse med sivil forskningsaktivitet,
+a. varer oppført på [vedlegg II](for-2013-06-19-718-eksportkontrollforskriften.md) og III i utenlandsk eie og som returneres til utlandet etter å ha vært midlertidig innført til Norge i forbindelse med utstilling og demonstrasjon, eller som returneres til utlandet etter å ha vært midlertidig innført til Svalbard eller Jan Mayen i forbindelse med sivil forskningsaktivitet,
 b. redningsutstyr og oljevernutstyr som utføres i forbindelse med hjelpeaksjoner,
 c. skytevåpen, våpendeler og ammunisjon som utføres i henhold til [våpenloven](https://lovdata.no/lov/2018-04-20-7), jf. [forskrift 7. mai 2021 nr. 1452 om våpen, skytevåpen, våpendelar og ammunisjon, kapittel 10](for-2021-05-07-1452-vaapenforskrifta.md),
 d. varer som utføres til den europeiske romorganisasjonen ESA, eller en representant for denne, og som er strengt nødvendig for organisasjonens offisielle virksomhet. Unntaket gjelder bare for leveranser til ESAs medlemsland,
-e. varer oppført på [vedlegg II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) og III som utelukkende er i transitt gjennom Norge, når avsender og mottaker befinner seg utenfor Norge. Det samme gjelder varer oppført på [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) dersom både avsender og mottaker befinner seg innenfor EØS,
+e. varer oppført på [vedlegg II](for-2013-06-19-718-eksportkontrollforskriften.md) og III som utelukkende er i transitt gjennom Norge, når avsender og mottaker befinner seg utenfor Norge. Det samme gjelder varer oppført på [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md) dersom både avsender og mottaker befinner seg innenfor EØS,
 f. varer, teknologi og tjenester til bruk på norsk kontinentalsokkel,
 g. varer, teknologi og tjenester til bruk om bord på norskeide skip under norsk flagg og norskeide luftfartøyer, i utenriksfart,
 h. forsvarsrelaterte varer og flerbruksvarer som eies eller disponeres av norsk forsvars- eller politimyndighet når varene skal benyttes av norske styrker i utlandet. Unntaket gjelder også for slike varer når de inngår i flernasjonal logistikkstøtte som nevnte myndigheter har inngått avtale om, eller som sendes ut for reparasjon, vedlikehold, oppdatering eller lignende, med retur til Norge. Forsvars- og politimyndighetene skal hvert år, innen 15. februar, sende rapport til Direktoratet for eksportkontroll og sanksjoner om all utførsel av forsvarsrelaterte varer som nevnt ovenfor i det foregående kalenderår,
@@ -104,10 +104,10 @@ i. forsvarsrelaterte varer og flerbruksvarer som eies eller disponeres av et NAT
 j. offentlig tilgjengelig informasjon,
 k. det minimum av informasjon som er nødvendig for å søke om patent.
 
-Lisensplikten i [§§ 4](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) til [6](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) gjelder ikke for
+Lisensplikten i [§§ 4](for-2013-06-19-718-eksportkontrollforskriften.md) til [6](for-2013-06-19-718-eksportkontrollforskriften.md) gjelder ikke for
 
 a. Grunnforskning.
-b. Universiteter, høyskoler, helseforetak, offentlige forskningsinstitutter og forskningsinstitutter som mottar statlig grunnbevilgning ved eksport av teknologi oppført på [vedlegg II](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) og [III](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) som ytes her i landet til statsborgere av EØS- eller NATO-land.
+b. Universiteter, høyskoler, helseforetak, offentlige forskningsinstitutter og forskningsinstitutter som mottar statlig grunnbevilgning ved eksport av teknologi oppført på [vedlegg II](for-2013-06-19-718-eksportkontrollforskriften.md) og [III](for-2013-06-19-718-eksportkontrollforskriften.md) som ytes her i landet til statsborgere av EØS- eller NATO-land.
 
 *Endret ved forskrifter [30 juni 2014 nr. 898](https://lovdata.no/forskrift/2014-06-30-898), [11 mai 2020 nr. 994](https://lovdata.no/forskrift/2020-05-11-994), [6 mai 2021 nr. 1501](https://lovdata.no/forskrift/2021-05-06-1501), [27 aug 2021 nr. 2674](https://lovdata.no/forskrift/2021-08-27-2674), [2 okt 2024 nr. 2386](https://lovdata.no/forskrift/2024-10-02-2386) (i kraft 1 nov 2024), [22 nov 2024 nr. 2872](https://lovdata.no/forskrift/2024-11-22-2872) (i kraft 1 jan 2025), [20 aug 2025 nr. 1674](https://lovdata.no/forskrift/2025-08-20-1674), [29 aug 2025 nr. 1757](https://lovdata.no/forskrift/2025-08-29-1757).*
 
@@ -126,7 +126,7 @@ Generelle overføringslisenser for forsvarsrelaterte varer kunngjøres av Direkt
 Generelle overføringslisenser kan benyttes dersom:
 
 a. mottakeren inngår i en EØS-stats væpnede styrker eller en offentlig oppdragsgiver på forsvarsområdet som foretar innkjøp som utelukkende skal brukes av en EØS-stats væpnede styrker eller,
-b. mottakeren er et foretak som er sertifisert i samsvar med [§ 13](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) eller,
+b. mottakeren er et foretak som er sertifisert i samsvar med [§ 13](for-2013-06-19-718-eksportkontrollforskriften.md) eller,
 c. overføringen gjøres med sikte på demonstrasjon, evaluering eller utstilling eller,
 d. overføringen gjøres med sikte på vedlikehold eller reparasjon, dersom mottakeren er den opprinnelige leverandøren av de forsvarsrelaterte varene.
 
@@ -172,7 +172,7 @@ f. en beskrivelse, kontrasignert av den overordnede lederen nevnt i bokstav c., 
 
 ### § 14. Utstedelse av sertifikat
 
-Direktoratet for eksportkontroll og sanksjoner utsteder et sertifikat til godkjente mottakende foretak i Norge. Sertifikatet skal inneholde informasjon om utstedende myndighet, foretakets navn og adresse, gyldighetstid samt en erklæring om at foretaket oppfyller kravene til sertifisering. Sertifikatet kan også inneholde vilkår knyttet til innhenting av informasjon som er nødvendig for kontroll av om kriteriene i [§ 13](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), 2. ledd er oppfylt samt suspensjon eller tilbakekalling av sertifikatet.
+Direktoratet for eksportkontroll og sanksjoner utsteder et sertifikat til godkjente mottakende foretak i Norge. Sertifikatet skal inneholde informasjon om utstedende myndighet, foretakets navn og adresse, gyldighetstid samt en erklæring om at foretaket oppfyller kravene til sertifisering. Sertifikatet kan også inneholde vilkår knyttet til innhenting av informasjon som er nødvendig for kontroll av om kriteriene i [§ 13](for-2013-06-19-718-eksportkontrollforskriften.md), 2. ledd er oppfylt samt suspensjon eller tilbakekalling av sertifikatet.
 
 Sertifikatets gyldighetstid fastsettes av Direktoratet for eksportkontroll og sanksjoner, men kan ikke overstige fem år.
 
@@ -182,7 +182,7 @@ Sertifiserte foretak i Norge vil bli meldt inn til EUs sentrale register og som 
 
 ### § 15. Kontroll med sertifiserte foretak
 
-Direktoratet for eksportkontroll og sanksjoner vil minst hvert tredje år kontrollere at mottakende foretak oppfyller kravene for sertifisering, jf. [§ 13](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), 2. ledd, samt eventuelle vilkår fastsatt i sertifikatet, jf. [§ 14](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md). Dersom det sertifiserte foretaket ikke lenger oppfyller kravene vil Direktoratet for eksportkontroll og sanksjoner pålegge foretaket å iverksette tiltak for å sikre oppfyllelse av samtlige krav og vilkår. Direktoratet for eksportkontroll og sanksjoner kan også suspendere eller tilbakekalle sertifiseringen.
+Direktoratet for eksportkontroll og sanksjoner vil minst hvert tredje år kontrollere at mottakende foretak oppfyller kravene for sertifisering, jf. [§ 13](for-2013-06-19-718-eksportkontrollforskriften.md), 2. ledd, samt eventuelle vilkår fastsatt i sertifikatet, jf. [§ 14](for-2013-06-19-718-eksportkontrollforskriften.md). Dersom det sertifiserte foretaket ikke lenger oppfyller kravene vil Direktoratet for eksportkontroll og sanksjoner pålegge foretaket å iverksette tiltak for å sikre oppfyllelse av samtlige krav og vilkår. Direktoratet for eksportkontroll og sanksjoner kan også suspendere eller tilbakekalle sertifiseringen.
 
 *Endret ved forskrift [22 nov 2024 nr. 2872](https://lovdata.no/forskrift/2024-11-22-2872) (i kraft 1 jan 2025).*
 
@@ -196,7 +196,7 @@ a. en beskrivelse av varen og dens referanse til liste I,
 b. mengde og verdi,
 c. overføringsdatoer,
 d. leverandørens og mottakerens navn og adresse,
-e. dersom det er kjent eller påkrevet etter [§ 24](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), sluttbruken og sluttbrukeren av varen,
+e. dersom det er kjent eller påkrevet etter [§ 24](for-2013-06-19-718-eksportkontrollforskriften.md), sluttbruken og sluttbrukeren av varen,
 f. dokumentasjon på at opplysninger vedrørende eksportbegrensninger er oversendt mottakeren,
 g. tolldeklarasjon med ekspedisjons- og løpenummer.
 
@@ -228,7 +228,7 @@ Leverandøren skal ved eksport av lisenspliktige varer og teknologi legge frem g
 
 ### § 22. Lisenssøknad
 
-Lisenssøknad skal fremmes skriftlig og på fastsatt skjema undertegnet av den som har fullmakt til å handle på leverandørens vegne. For overføringslisenser gjelder også særskilte regler i [kap. 3](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md).
+Lisenssøknad skal fremmes skriftlig og på fastsatt skjema undertegnet av den som har fullmakt til å handle på leverandørens vegne. For overføringslisenser gjelder også særskilte regler i [kap. 3](for-2013-06-19-718-eksportkontrollforskriften.md).
 
 Leverandøren skal legge frem alle opplysninger og dokumentasjon som Direktoratet for eksportkontroll og sanksjoner finner nødvendig for behandling av søknaden.
 

@@ -617,7 +617,7 @@ Leketøy skal være i samsvar med alle relevante tiltak vedtatt i henhold til ka
 | Nikkel | CMR 2 | I rustfritt stål I deler av leketøy som skal lede elektrisk strøm |
 | Kobolt | CMR 1 B | I rustfritt stål, som en urenhet i nikkelet i rustfritt stål I deler av leketøy som skal lede elektrisk strøm I neodymmagneter dersom den ikke kan svelges eller inhaleres |
 
-*Endret ved forskrifter [5 aug 2021 nr. 2485](https://lovdata.no/forskrift/2021-08-05-2485), [7 mai 2026 nr. 763](for-2026-05-07-763-endr-i-leketoyforskriften.md) (i kraft 29 aug 2026).*
+*Endret ved forskrifter [5 aug 2021 nr. 2485](https://lovdata.no/forskrift/2021-08-05-2485), [7 mai 2026 nr. 763](https://lovdata.no/forskrift/2026-05-07-763) (i kraft 29 aug 2026).*
 
 ### VIII. Tillegg B – Klassifisering av stoffer og stoffblandinger
 

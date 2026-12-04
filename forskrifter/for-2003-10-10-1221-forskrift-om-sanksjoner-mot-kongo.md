@@ -34,7 +34,7 @@ Forskriften gjelder også for Svalbard og Jan Mayen.
 
 (1) EUs vedlagte forordning [(EF) nr. 1183/2005](https://lovdata.no/eu/32005r1183), med senere endringer, gjelder som forskrift med de tilpasninger som følger av denne bestemmelsen.
 
-(2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge». Unntak gjelder for «EUs felles liste over militært materiell» som skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i vedlegg I i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) (forskrift om eksport av forsvarsmateriell mv.).
+(2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge». Unntak gjelder for «EUs felles liste over militært materiell» som skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i vedlegg I i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-eksportkontrollforskriften.md) (forskrift om eksport av forsvarsmateriell mv.).
 
 (3) Henvisningene til medlemsstatenes kompetente myndigheter skal forstås som «Direktoratet for eksportkontroll og sanksjoner».
 

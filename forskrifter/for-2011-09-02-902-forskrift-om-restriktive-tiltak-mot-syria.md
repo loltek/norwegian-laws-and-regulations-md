@@ -33,14 +33,14 @@ e. overfor alle juridiske personer, enheter og organer med hensyn til forretning
 
 (2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge», med følgende unntak:
 
-a. «EUs felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I i forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md)
+a. «EUs felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I i forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-eksportkontrollforskriften.md)
 b. EU og EUs medlemsstater i [artikkel 3](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md), [18](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md) og [19](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md) skal forstås som også å omfatte Norge.
 
 (3) Henvisningene til medlemsstatenes kompetente myndigheter, i enkelte tilfelle med referanser til [vedlegg III](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md), skal forstås som «Direktoratet for eksportkontroll og sanksjoner».
 
 (4) Henvisningene til virkeområdet i artikkel 35 skal forstås som «forskriftens virkeområde slik dette er fastlagt i [§ 1](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md)».
 
-(5) Det er forbudt å kjøpe, importere eller transportere varer og teknologi, som oppført i [vedlegg I til forskrift om eksport av forsvarsmateriell mv.](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md), fra Syria eller dersom de har opprinnelse i Syria. Dette gjelder ikke import eller transport av kjemiske våpen eller relatert materiale fra Syria eller med opprinnelse i Syria, som gjennomføres i samsvar med punkt 10 i FNs sikkerhetsrådsresolusjon 2118 (2013) og relevante beslutninger fra OPCWs eksekutivråd, i samsvar med formålet med konvensjonen om kjemiske våpen.
+(5) Det er forbudt å kjøpe, importere eller transportere varer og teknologi, som oppført i [vedlegg I til forskrift om eksport av forsvarsmateriell mv.](for-2013-06-19-718-eksportkontrollforskriften.md), fra Syria eller dersom de har opprinnelse i Syria. Dette gjelder ikke import eller transport av kjemiske våpen eller relatert materiale fra Syria eller med opprinnelse i Syria, som gjennomføres i samsvar med punkt 10 i FNs sikkerhetsrådsresolusjon 2118 (2013) og relevante beslutninger fra OPCWs eksekutivråd, i samsvar med formålet med konvensjonen om kjemiske våpen.
 
 (6) Forbudene i [artikkel 2a](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md), [2b](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md) og [4](for-2011-09-02-902-forskrift-om-restriktive-tiltak-mot-syria.md) mot å selge, levere, overføre eller eksportere visse varer og teknologi omfatter også forbud mot transport.
 

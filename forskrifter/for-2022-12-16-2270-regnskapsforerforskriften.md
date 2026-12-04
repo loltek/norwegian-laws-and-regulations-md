@@ -39,7 +39,7 @@ Inntil ett år av praksisen kan være skatterevisjon, revisjon av årsregnskap o
 
 Praksisen etter [regnskapsførerloven § 3-2](../lover/lov-2022-12-16-90-regnskapsforerloven.md) skal være bekreftet av arbeidsgiver på skjema utarbeidet av Finanstilsynet eller på annen egnet måte som Finanstilsynet bestemmer.
 
-***Endres** ved forskrift [1 des 2026 nr. 2596](https://lovdata.no/forskrift/2026-12-01-2596) (i kraft 1 april 2027).*
+***Endres** ved forskrift [1 des 2026 nr. 2596](for-2026-12-01-2596-endr-i-regnskapsforerforskriften.md) (i kraft 1 april 2027).*
 
 ## § 3. Adgang til midlertidig og i enkeltstående tilfeller å yte regnskapsførertjenester i Norge i medhold av yrkeskvalifikasjonsloven
 

@@ -20,7 +20,7 @@
 
 (2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge».
 
-(3) Henvisningene til «Den europeiske unions felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) (forskrift om eksport av forsvarsmateriell mv.).
+(3) Henvisningene til «Den europeiske unions felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md) i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-eksportkontrollforskriften.md) (forskrift om eksport av forsvarsmateriell mv.).
 
 (4) Henvisningene til medlemsstatenes kompetente myndigheter skal forstås som «Direktoratet for eksportkontroll og sanksjoner».
 
@@ -38,7 +38,7 @@
 
 (2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge».
 
-(3) Henvisningene til «Den europeiske unions felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) (forskrift om eksport av forsvarsmateriell mv.).
+(3) Henvisningene til «Den europeiske unions felles liste over militært materiell» skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i [vedlegg I](for-2013-06-19-718-eksportkontrollforskriften.md) i [forskrift 19. juni 2013 nr. 718 om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester](for-2013-06-19-718-eksportkontrollforskriften.md) (forskrift om eksport av forsvarsmateriell mv.).
 
 (4) Henvisningene til medlemsstatenes kompetente myndigheter skal forstås som «Direktoratet for eksportkontroll og sanksjoner».
 

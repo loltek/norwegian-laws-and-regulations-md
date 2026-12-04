@@ -11,7 +11,7 @@
 - **Siste endring i kraft:** 2024-02-28
 - **Sist endret ved:** forskrift 28.02.2024 nr. 334
 - **Endrer:** forskrift 10.06.1955 nr. 5; forskrift 20.01.1956 nr. 7; forskrift 29.06.1973 nr. 9785; forskrift 10.05.2017 nr. 577; forskrift 26.04.2018 nr. 634; forskrift 16.12.2019 nr. 1811; forskrift 01.07.2020 nr. 1456
-- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 14. februar 2022 med hjemmel i lov 25. juni 2010 nr. 45 om kommunal beredskapsplikt, sivile beskyttelsestiltak og Sivilforsvaret (sivilbeskyttelsesloven) § 4, § 6, § 7, § 7a, § 8, § 8a, § 9, § 9b, § 9c, § 12, § 13, § 16, § 25, § 26, § 27, § 29, § 36, § 37 og § 38, jf. delegeringsvedtak 25. juni 2010 nr. 943 og delegeringsvedtak 16. april 2021 nr. 1175. Endret ved forskrifter 13 jan 2023 nr. 41, 28 feb 2024 nr. 334.
+- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 14. februar 2022 med hjemmel i lov 25. juni 2010 nr. 45 om kommunal beredskapsplikt, sivile beskyttelsestiltak og Sivilforsvaret (sivilbeskyttelsesloven) § 4, § 6, § 7, § 7a, § 8, § 8a, § 9, § 9b, § 9c, § 12, § 13, § 16, § 25, § 26, § 27, § 29, § 36, § 37 og § 38, jf. delegeringsvedtak 25. juni 2010 nr. 943 og delegeringsvedtak 16. april 2021 nr. 1175. Endret ved forskrifter 13 jan 2023 nr. 41, 28 feb 2024 nr. 334. Endres ved forskrift 2 des 2026 nr. 2617 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2022-02-14-253>
 
 ## Kapittel 1. Hva forskriften gjelder
@@ -314,6 +314,8 @@ a. nestlagfører (grad 10): 0,05 % av G
 b. lagfører (grad 9): 0,1 % av G
 c. nestleder (grad 8): 0,2 % av G
 d. leder (grad 7): 0,3 % av G.
+
+***Endres** ved forskrift [2 des 2026 nr. 2617](https://lovdata.no/forskrift/2026-12-02-2617) (i kraft 1 jan 2027).*
 
 ### § 33. Godtgjøring for tapt arbeidsinntekt ved tjeneste
 

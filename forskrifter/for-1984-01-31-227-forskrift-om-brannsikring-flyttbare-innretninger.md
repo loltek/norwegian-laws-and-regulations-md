@@ -862,7 +862,7 @@ Automatisk brannalarmanlegg skal være sertifisert i henhold til krav gitt i ane
 
 Det skal verifiseres at systemet er forskriftsmessig utført og at systemet virker tilfredsstillende, samt at de installerte alarmklokker og høyttalere m.m. kan høres av de ombordværende overalt i boligkvarter, arbeidsrom og maskinrom. Minst en gang hvert år, skal det ved en praktisk prøve undersøkes om alarmsystemet virker tilfredsstillende.
 
-*Endret ved [forskrifter 11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](https://lovdata.no/forskrift/2026-11-25-2553) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 11 april 2003 nr. 493](https://lovdata.no/forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](https://lovdata.no/forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](for-2026-11-25-2553-forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse.md) (i kraft 1 jan 2027).*
 
 ### § 23.[6] Kommunikasjonssystem.
 

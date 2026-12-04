@@ -512,7 +512,7 @@ En eventuell godkjenning fra et annet land kan legges til grunn for driftstillat
 
 ## Kapittel 7. Regler om overtredelsesgebyr
 
-*Kapittel tilføyd ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026).*
+*Kapittel tilføyd ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026).*
 
 ### § 7-1. Hva dette kapittelet gjelder, og forholdet til forvaltningsloven
 
@@ -520,13 +520,13 @@ I dette kapittelet gis nærmere bestemmelser om den administrative sanksjonen ov
 
 [Forvaltningslovens](../lover/lov-1967-02-10-forvaltningsloven.md) bestemmelser i [§§ 43](../lover/lov-1967-02-10-forvaltningsloven.md), [44](../lover/lov-1967-02-10-forvaltningsloven.md), [46](../lover/lov-1967-02-10-forvaltningsloven.md), [47](../lover/lov-1967-02-10-forvaltningsloven.md), [48](../lover/lov-1967-02-10-forvaltningsloven.md), [49](../lover/lov-1967-02-10-forvaltningsloven.md) og [50](../lover/lov-1967-02-10-forvaltningsloven.md) om administrative sanksjoner gjelder så langt ikke annet er bestemt her.
 
-*Tilføyd ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026).*
 
 ### § 7-2. Forbud mot å bruke innrapporterte opplysninger i sak om overtredelsesgebyr
 
 Opplysninger som tilsynsmyndigheten mottar i medhold av [taubaneloven § 10](../lover/lov-2017-05-22-29-taubaneloven.md), kan ikke brukes som bevis i en senere sak om overtredelsesgebyr mot den som har gitt opplysningene.
 
-*Tilføyd ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026).*
 
 ### § 7-3. Vilkår for å kunne vedta overtredelsesgebyr
 
@@ -551,7 +551,7 @@ p. [taubaneforskriften § 3-12](for-2022-12-20-2383-taubaneforskriften.md) om ko
 q. [taubaneforskriften § 3-13](for-2022-12-20-2383-taubaneforskriften.md) om spesielle inspeksjoner
 r. [taubaneforskriften § 3-14](for-2022-12-20-2383-taubaneforskriften.md) om skilting.
 
-*Tilføyd ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026).*
 
 ### § 7-4. Momenter ved vurdering av ileggelse og utmåling av overtredelsesgebyr
 
@@ -571,7 +571,7 @@ c. om overtredelsen er begått for å fremme foretakets interesser
 d. om andre reaksjoner som følge av lovbruddet blir ilagt foretaket eller noen som har handlet på vegne av det, blant annet om noen enkeltperson blir ilagt administrativ sanksjon eller straff
 e. om overenskomst med fremmed stat eller internasjonal organisasjon forutsetter bruk av administrativ foretakssanksjon eller foretaksstraff.
 
-*Tilføyd ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026).*
 
 ### § 7-5. Den øvre ramme for hva et overtredelsesgebyr kan være
 
@@ -579,29 +579,29 @@ Den øvre rammen for overtredelsesgebyr er 170 ganger folketrygdens grunnbeløp 
 
 Dersom virksomheten har begått flere pliktbrudd, eller på nytt begår tilsvarende pliktbrudd som tidligere er blitt sanksjonert, er den øvre rammen 340 G.
 
-*Tilføyd ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026).*
 
 ### § 7-6. Fristen for å betale overtredelsesgebyr
 
 Fristen for å betale overtredelsesgebyret er fire uker fra vedtaket ble truffet. Lengre frist kan fastsettes i vedtaket eller senere.
 
-*Tilføyd ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026).*
 
 ## Kapittel 8. Avsluttende bestemmelser
 
-*Kapitteloverskrift endret ved forskrift [3 des 2024 nr. 2924](https://lovdata.no/forskrift/2024-12-03-2924) (i kraft 1 juli 2025). Kapittel endret ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026, tidligere kapittel 7).*
+*Kapitteloverskrift endret ved forskrift [3 des 2024 nr. 2924](https://lovdata.no/forskrift/2024-12-03-2924) (i kraft 1 juli 2025). Kapittel endret ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026, tidligere kapittel 7).*
 
 ### § 8-1. Tilsyn og håndhevelse
 
 Statens jernbanetilsyn skal føre tilsyn med at bestemmelsene i denne forskriften og enkeltvedtak gitt i samsvar med den blir overholdt.
 
-*Endret ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026, tidligere § 7-1).*
+*Endret ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026, tidligere § 7-1).*
 
 ### § 8-2. Klage
 
 Klage over enkeltvedtak truffet av Statens jernbanetilsyn etter forskriften her avgjøres av Samferdselsdepartementet.
 
-*Endret ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026, tidligere § 7-2).*
+*Endret ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026, tidligere § 7-2).*
 
 ### § 8-3. Underretning til andre myndigheter mv.
 
@@ -617,25 +617,25 @@ Dersom Statens jernbanetilsyn mener at en sikkerhetskomponent eller et delsystem
 
 Samferdselsdepartementet skal underrette EFTAs overvåkingsorgan om hvem som blir utpekt til teknisk kontrollorgan. Samferdselsdepartementet skal underrette EFTAs overvåkingsorgan og andre EØS-land om det viser seg at det utpekte tekniske kontrollorganet ikke lenger oppfyller kravene i [§ 4-1](for-2022-12-20-2383-taubaneforskriften.md).
 
-*Endret ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026, tidligere § 7-3).*
+*Endret ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026, tidligere § 7-3).*
 
 ### § 8-4. Generelle saksbehandlingsregler
 
 Dersom ikke annet er særskilt bestemt i forskriften her, gjelder [forvaltningslovens](../lover/lov-1967-02-10-forvaltningsloven.md) saksbehandlingsregler.
 
-*Endret ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026, tidligere § 7-4).*
+*Endret ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026, tidligere § 7-4).*
 
 ### § 8-4a. Overgangsbestemmelser
 
 Periodisk kontroll og spesielle inspeksjoner av taubaners bærende konstruksjoner etter forskriften [§§ 3-12](for-2022-12-20-2383-taubaneforskriften.md) og [3-13](for-2022-12-20-2383-taubaneforskriften.md) må være utført senest innen 1. oktober 2026.
 
-*Tilføyd ved forskrift [3 des 2024 nr. 2924](https://lovdata.no/forskrift/2024-12-03-2924) (i kraft 1 juli 2025), endret ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026, tidligere § 7-4a).*
+*Tilføyd ved forskrift [3 des 2024 nr. 2924](https://lovdata.no/forskrift/2024-12-03-2924) (i kraft 1 juli 2025), endret ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026, tidligere § 7-4a).*
 
 ### § 8-5. Ikrafttredelse
 
 Forskriften trer i kraft 1. juli 2023. Fra samme dato oppheves [forskrift 21. juni 2017 nr. 906 om taubaner](https://lovdata.no/forskrift/2017-06-21-906).
 
-*Endret ved forskrift [8 des 2025 nr. 2457](for-2025-12-08-2457-endr-i-taubaneforskriften.md) (i kraft 1 jan 2026, tidligere § 7-5).*
+*Endret ved forskrift [8 des 2025 nr. 2457](https://lovdata.no/forskrift/2025-12-08-2457) (i kraft 1 jan 2026, tidligere § 7-5).*
 
 ## Forordninger
 

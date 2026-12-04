@@ -1,5 +1,5 @@
 {
-  "count": 5132,
+  "count": 5138,
   "documents": [
     {
       "based_on": [
@@ -21640,23 +21640,6 @@
       "slug": "for-2001-04-06-321-deleg-til-sd-etter-luftfartsloven-16-1",
       "source_url": "https://lovdata.no/DEL/forskrift/2001-04-06-321",
       "title": "Delegering av myndighet til Samferdselsdepartementet etter lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven) § 16-1 første ledd.",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
-        "lov/1992-12-04-130/§2",
-        "lov/1992-12-04-130/§3",
-        "lov/1992-12-04-130/§4"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2001-04-18-426",
-      "last_updated": "2025-03-01",
-      "legal_area": "",
-      "ministry": "Landbruks- og matdepartementet",
-      "path": "forskrifter/for-2001-04-18-426-forskrift-om-avlsfremmende-tiltak-paa-bier.md",
-      "slug": "for-2001-04-18-426-forskrift-om-avlsfremmende-tiltak-paa-bier",
-      "source_url": "https://lovdata.no/forskrift/2001-04-18-426",
-      "title": "Forskrift om avlsfremmende tiltak på bier",
       "type": "regulation"
     },
     {
@@ -74095,7 +74078,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-633",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-12-03",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-633-dyreimportforskriften.md",
@@ -93214,6 +93197,25 @@
     },
     {
       "based_on": [
+        "lov/2007-06-29-75/§3-6",
+        "lov/2007-06-29-75/§4-2",
+        "lov/2007-06-29-75/§4-3",
+        "lov/2007-06-29-75/§4-8",
+        "lov/2007-06-29-75/§5-13"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-24-2612",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-11-24-2612-forskrift-om-endring-i-forskrift-om-innsendelse-og-offentliggjoring-i-forbindelse-med-flaggepliktig.md",
+      "slug": "for-2026-11-24-2612-forskrift-om-endring-i-forskrift-om-innsendelse-og-offentliggjoring-i-forbindelse-med-flaggepliktig",
+      "source_url": "https://lovdata.no/forskrift/2026-11-24-2612",
+      "title": "Forskrift om endring i forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2007-02-16-9/§2",
         "lov/2007-02-16-9/§6",
         "lov/2007-02-16-9/§7",
@@ -93386,6 +93388,24 @@
     },
     {
       "based_on": [
+        "lov/1992-12-04-130/§1",
+        "lov/1992-12-04-130/§2",
+        "lov/1992-12-04-130/§3",
+        "lov/1992-12-04-130/§4"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-27-2618",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Landbruks- og matdepartementet",
+      "path": "forskrifter/for-2026-11-27-2618-biavlsforskriften.md",
+      "slug": "for-2026-11-27-2618-biavlsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-11-27-2618",
+      "title": "Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2026-06-19-41/§1-6",
         "forskrift/2026-11-12-2337"
       ],
@@ -93413,6 +93433,47 @@
       "slug": "for-2026-11-30-2590-endr-i-finansforetaksforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-11-30-2590",
       "title": "Forskrift om endring i forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "forskrift/2026-11-12-2337",
+        "lov/2026-06-19-41/§1-5",
+        "lov/2026-06-19-41/§1-6",
+        "lov/2026-06-19-41/§3-1",
+        "lov/2026-06-19-41/§4-1",
+        "lov/2026-06-19-41/§7-1",
+        "lov/2026-06-19-41/§7-4",
+        "lov/2026-06-19-41/§21-13",
+        "lov/2026-06-19-41/§21-14",
+        "lov/2026-06-19-41/§22-2",
+        "lov/2026-06-19-41/§22-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-30-2613",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-11-30-2613-saeravgiftsforskriften.md",
+      "slug": "for-2026-11-30-2613-saeravgiftsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-11-30-2613",
+      "title": "Forskrift til særavgiftsloven (særavgiftsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-30-2619",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md",
+      "slug": "for-2026-11-30-2619-vekt-og-dimensjonsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-11-30-2619",
+      "title": "Forskrift om vekter og dimensjoner ved kjøring på offentlig veg (vekt- og dimensjonsforskriften)",
       "type": "regulation"
     },
     {
@@ -93463,6 +93524,60 @@
       "slug": "for-2026-12-01-2596-endr-i-regnskapsforerforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-12-01-2596",
       "title": "Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§12",
+        "lov/1999-03-26-15/§20",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-01-2615",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-01-2615-forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027.md",
+      "slug": "for-2026-12-01-2615-forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-01-2615",
+      "title": "Forskrift om regulering av fisket etter hestmakrell i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§16",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-01-2616",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-01-2616-forskrift-om-regulering-av-fisket-etter-tobis-i-2027.md",
+      "slug": "for-2026-12-01-2616-forskrift-om-regulering-av-fisket-etter-tobis-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-01-2616",
+      "title": "Forskrift om regulering av fisket etter tobis i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2010-06-25-45/§9",
+        "forskrift/2010-06-25-943",
+        "forskrift/2021-04-16-1175"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-02-2617",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-02-2617-endr-i-sivilforsvarsforskriften.md",
+      "slug": "for-2026-12-02-2617-endr-i-sivilforsvarsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-02-2617",
+      "title": "Forskrift om endring i forskrift om sivilforsvar",
       "type": "regulation"
     }
   ]

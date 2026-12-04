@@ -34,7 +34,7 @@ e. overfor alle juridiske personer, enheter og organer med hensyn til forretning
 
 (2) Henvisningene til medlemsstater, EU og Den europeiske union skal forstås som «Norge», med følgende unntak:
 
-a. «EUs felles liste over militært materiell» i artikkel 7 nr. 1 og 9 nr. 1 skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i vedlegg I til [forskrift 19. juni 2013 nr. 718](for-2013-06-19-718-forskrift-om-eksport-av-forsvarsmateriell-mv.md) om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester (forskrift om eksport av forsvarsmateriell mv.)
+a. «EUs felles liste over militært materiell» i artikkel 7 nr. 1 og 9 nr. 1 skal forstås som henvisninger til «Liste I – forsvarsrelaterte varer» i vedlegg I til [forskrift 19. juni 2013 nr. 718](for-2013-06-19-718-eksportkontrollforskriften.md) om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester (forskrift om eksport av forsvarsmateriell mv.)
 b. «EU og EUs medlemsstater» i artikkel 7 nr. 2 skal forstås som også å omfatte Norge
 c. Henvisningene til medlemsstatene og EU i artikkel 34 nr. 4 tredje ledd bokstav b skal ikke forstås som «Norge».
 

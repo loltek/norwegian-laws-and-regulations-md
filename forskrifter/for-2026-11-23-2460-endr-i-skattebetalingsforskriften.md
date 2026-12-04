@@ -19,8 +19,8 @@ I [forskrift 21. desember 2007 nr. 1766 til utfylling og gjennomføring mv. av s
 [§ 10-4-1 første ledd bokstav b](for-2007-12-21-1766-skattebetalingsforskriften.md), [c](for-2007-12-21-1766-skattebetalingsforskriften.md) og [d](for-2007-12-21-1766-skattebetalingsforskriften.md) skal lyde:
 
 a. betaling av krav på tollavgift, merverdiavgift og særavgifter som kreves opp ved innførsel, jf. [skattebetalingsloven §§ 10-30 andre ledd](../lover/lov-2005-06-17-67-skattebetalingsloven.md), [10-31 andre ledd](../lover/lov-2005-06-17-67-skattebetalingsloven.md) eller [10-32](../lover/lov-2005-06-17-67-skattebetalingsloven.md), hvor beløpsgrensen er 50 kroner, unntatt for alkoholholdig drikk og tobakk, hvor det ikke gjelder noen beløpsgrense. Det gjelder heller ingen beløpsgrense for betaling av krav på merverdiavgift og særavgifter fra andre enn næringsdrivende og offentlig virksomhet,
-b. betaling av avgift på tunge kjøretøy etter bestemmelsene om korttidsbruk av tilhenger jf. særavgiftsforskriften § 24-1-7,
-c. engangsavgift på motorvogner mv. jf. særavgiftsforskriften kapittel 22, hvor beløpsgrensen er 200 kroner.
+b. betaling av avgift på tunge kjøretøy etter bestemmelsene om korttidsbruk av tilhenger jf. [særavgiftsforskriften § 24-1-7](https://lovdata.no/forskrift/2026-11-30-2613/§24-1-7),
+c. engangsavgift på motorvogner mv. jf. [særavgiftsforskriften kapittel 22](https://lovdata.no/forskrift/2026-11-30-2613/kap22), hvor beløpsgrensen er 200 kroner.
 
 [§ 10-4-1 første ledd bokstav e](for-2007-12-21-1766-skattebetalingsforskriften.md) oppheves.
 
@@ -40,7 +40,7 @@ Ny § 10-31-1 skal lyde:
 
 **§ 10-31-1. Forfall for avgift på tunge kjøretøy**
 
-(1) For korttidsbruk av tilhenger etter særavgiftsforskriften § 24-1-7 skal avgiften være betalt før kjøring finner sted. Skattekontoret kan gjøre unntak fra kravet.
+(1) For korttidsbruk av tilhenger etter [særavgiftsforskriften § 24-1-7](https://lovdata.no/forskrift/2026-11-30-2613/§24-1-7) skal avgiften være betalt før kjøring finner sted. Skattekontoret kan gjøre unntak fra kravet.
 
 (2) Krav på avgift på tunge kjøretøy som registreres i Kjøretøyregisteret etter 1. januar eller 1. juli, forfaller til betaling tre uker etter at melding om kravet er sendt.
 
@@ -70,9 +70,9 @@ Det skal ikke betales rente etter [skattebetalingsloven § 11-2](../lover/lov-20
 
 **§ 11-4-8. Renter ved tilbakebetaling av engangsavgift ved utførsel av leiede-, leasede- og lånte motorvogner**
 
-Det skal ytes renter etter [skattebetalingsloven § 11-4](../lover/lov-2005-06-17-67-skattebetalingsloven.md) ved tilbakebetaling av engangsavgift etter særavgiftsforskriften § 22-3-1 til § 22-3-4, ved utførsel av leide og leasede motorvogner som er eller har vært registrert i Norge og som har vært benyttet i Norge i et avgrenset tidsrom på bakgrunn av en tidsbegrenset leie- eller leasingkontrakt. Dette gjelder også motorvogner som er lånt fra personer eller foretak hjemmehørende utenfor Norge og som tilbakeføres til utlåneren etter endt bruksperiode.
+Det skal ytes renter etter [skattebetalingsloven § 11-4](../lover/lov-2005-06-17-67-skattebetalingsloven.md) ved tilbakebetaling av engangsavgift etter [særavgiftsforskriften § 22-3-1](https://lovdata.no/forskrift/2026-11-30-2613/§22-3-1) til § 22-3-4, ved utførsel av leide og leasede motorvogner som er eller har vært registrert i Norge og som har vært benyttet i Norge i et avgrenset tidsrom på bakgrunn av en tidsbegrenset leie- eller leasingkontrakt. Dette gjelder også motorvogner som er lånt fra personer eller foretak hjemmehørende utenfor Norge og som tilbakeføres til utlåneren etter endt bruksperiode.
 
-Det skal ytes renter etter [skattebetalingsloven § 11-4](../lover/lov-2005-06-17-67-skattebetalingsloven.md) ved tilbakebetaling av engangsavgift etter særavgiftsforskriften § 22-1-16.
+Det skal ytes renter etter [skattebetalingsloven § 11-4](../lover/lov-2005-06-17-67-skattebetalingsloven.md) ved tilbakebetaling av engangsavgift etter [særavgiftsforskriften § 22-1-16](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-16).
 
 [§ 11-7-5 tredje ledd](for-2007-12-21-1766-skattebetalingsforskriften.md) oppheves.
 

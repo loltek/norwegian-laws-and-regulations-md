@@ -77,7 +77,7 @@ Det er forbudt for norske fartøy å fiske og lande følgende arter i NEAFCs reg
 
 ## § 2. Adgang til å fiske visse arter
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-01-2593/§1) kan norske fartøy fiske i NEAFCs reguleringsområde etter artene i § 1 nr. 1–26 og 28.
+Uten hinder av forbudet i [§ 1](for-2026-12-01-2593-forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsomraade-i-2027.md) kan norske fartøy fiske i NEAFCs reguleringsområde etter artene i § 1 nr. 1–26 og 28.
 
 ## § 3. Forbud mot å fiske med bunnredskap
 
@@ -103,7 +103,7 @@ Det er forbudt å sette garn dypere enn 200 meter.
 
 ## § 6. Utkastforbud
 
-Det er ikke tillatt å kaste ut fisk nevnt i [§ 1](https://lovdata.no/forskrift/2026-12-01-2593/§1) som er død eller døende.
+Det er ikke tillatt å kaste ut fisk nevnt i [§ 1](for-2026-12-01-2593-forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsomraade-i-2027.md) som er død eller døende.
 
 ## § 7. Bifangst av hai
 

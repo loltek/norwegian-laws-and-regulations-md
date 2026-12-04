@@ -41,7 +41,7 @@ c. Godkjent predoktoralt forsvar
 d. Godkjent prøveforelesning over oppgitt emne
 e. Godkjent offentlig forsvar av avhandlingen (disputas).
 
-*Endret ved forskrift [11 mars 2026 nr. 396](for-2026-03-11-396-forskrift-om-endring-i-forskrift-om-graden-philosophiae-doctor-ph-d-ved-handelshoyskolen-bi.md) (i kraft 1 aug 2026).*
+*Endret ved forskrift [11 mars 2026 nr. 396](https://lovdata.no/forskrift/2026-03-11-396) (i kraft 1 aug 2026).*
 
 ### § 1-3. Ansvaret for ph.d-utdanningen
 

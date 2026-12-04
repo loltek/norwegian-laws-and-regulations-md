@@ -409,7 +409,7 @@ Ved behandling av regodkjenning av trafikklærer etter gjennomført etterutdanni
 
 Ved søknad om godkjenning som kursarrangør eller kurstilbyder skal det betales gebyr for hvert kurs det søkes godkjenning for etter satsene i [forskrift 10. oktober 2023 nr. 1650 om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet § 10-1](for-2023-10-10-1650-forskrift-om-gebyr-paa-tjenester-utfort-av-statens-vegvesen-paa-trafikant-og-kjoretoyomraadet.md).
 
-*Tilføyd ved forskrift [25 feb 2026 nr. 277](https://lovdata.no/forskrift/2026-02-25-277) (i kraft 1 mars 2026), endret ved forskrift [22 juni 2026 nr. 1210](for-2026-06-22-1210-endr-i-trafikklaererforskriften.md) (i kraft 1 juli 2026).*
+*Tilføyd ved forskrift [25 feb 2026 nr. 277](https://lovdata.no/forskrift/2026-02-25-277) (i kraft 1 mars 2026), endret ved forskrift [22 juni 2026 nr. 1210](https://lovdata.no/forskrift/2026-06-22-1210) (i kraft 1 juli 2026).*
 
 ### § 34. Ikrafttredelse
 
