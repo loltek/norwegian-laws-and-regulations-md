@@ -18,7 +18,7 @@ I [forskrift 15. desember 2009 nr. 1540 til merverdiavgiftsloven (merverdiavgift
 
 [§ 5-1-1 første ledd](for-2009-12-15-1540-merverdiavgiftsforskriften.md) skal lyde:
 
-(1) Når reisende innfører alkoholholdige drikkevarer, tobakksvarer, e-væske og andre nikotinvarer utover avgiftsfri kvote, inngår merverdiavgiften i satsene etter [særavgiftsforskriften § 3-1-4 første ledd](https://lovdata.no/forskrift/2026-11-30-2613/§3-1-4/ledd/1) og [§ 4-1-4 første ledd](https://lovdata.no/forskrift/2026-11-30-2613/§4-1-4/ledd/1).
+(1) Når reisende innfører alkoholholdige drikkevarer, tobakksvarer, e-væske og andre nikotinvarer utover avgiftsfri kvote, inngår merverdiavgiften i satsene etter [særavgiftsforskriften § 3-1-4 første ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 4-1-4 første ledd](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ## II
 

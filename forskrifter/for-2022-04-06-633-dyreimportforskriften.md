@@ -4397,7 +4397,7 @@ Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversette
 
 Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
 
-- Forordning (EU) 2026/2658: [pdf-fil](https://lovdata.no/static/SF/32026r2658d-01.pdf).
+- Forordning [(EU) 2026/2658](https://lovdata.no/eu/32026r2658): [pdf-fil](https://lovdata.no/static/SF/32026r2658d-01.pdf).
 
 *Tilføyd ved forskrift [1 des 2026 nr. 2614](https://lovdata.no/forskrift/2026-12-01-2614) (i kraft 2 des 2026).*
 

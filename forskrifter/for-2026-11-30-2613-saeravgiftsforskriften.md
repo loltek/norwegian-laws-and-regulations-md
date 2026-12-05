@@ -16,7 +16,7 @@
 
 ### § 1-6-1. Avgiftsfritak i samsvar med gruppeunntaksforordningen
 
-(1) Avgiftsfritak og reduserte satser som reguleres i [§ 17-1-4](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-4), [§ 17-1-5](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-5), [§ 17-1-6](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-6) og [§ 17-7-2](https://lovdata.no/forskrift/2026-11-30-2613/§17-7-2) og Stortingets vedtak om avgift på elektrisk kraft romertall I § 1 andre ledd bokstav b oppfyller vilkårene i [forskrift 2. januar 2023 nr. 2 om unntak fra notifikasjonsplikt for offentlig støtte](for-2023-01-02-2-forskrift-om-unntak-fra-notifikasjonsplikt-for-offentlig-stotte.md), jf. [EØS-avtalens vedlegg XV](https://lovdata.no/avtale/avt-1992-05-02-1-v15) nr. 1j, art. 44 i forordning [(EU) nr. 651/2014](https://lovdata.no/eu/32014r0651) (EUT L 187, 26.6.2014).
+(1) Avgiftsfritak og reduserte satser som reguleres i [§ 17-1-4](for-2026-11-30-2613-saeravgiftsforskriften.md), [§ 17-1-5](for-2026-11-30-2613-saeravgiftsforskriften.md), [§ 17-1-6](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 17-7-2](for-2026-11-30-2613-saeravgiftsforskriften.md) og Stortingets vedtak om avgift på elektrisk kraft romertall I § 1 andre ledd bokstav b oppfyller vilkårene i [forskrift 2. januar 2023 nr. 2 om unntak fra notifikasjonsplikt for offentlig støtte](for-2023-01-02-2-forskrift-om-unntak-fra-notifikasjonsplikt-for-offentlig-stotte.md), jf. [EØS-avtalens vedlegg XV](https://lovdata.no/avtale/avt-1992-05-02-1-v15) nr. 1j, art. 44 i forordning [(EU) nr. 651/2014](https://lovdata.no/eu/32014r0651) (EUT L 187, 26.6.2014).
 
 (2) Det er et vilkår for støtte at støttemottaker ikke er i økonomiske vanskeligheter på det tidspunktet støtten tildeles, jf. gruppeunntaksforordningen artikkel 1 (4) bokstav c og artikkel 2 (18). Videre er det et vilkår at støttemottaker ikke har utestående krav på tilbakebetaling av ulovlig støtte på det tidspunktet støtten tildeles, jf. gruppeunntaksforordningen artikkel 1 (4) bokstav a.
 
@@ -89,7 +89,7 @@ a. varene er lagt inn på den registrertes registrerte lokale
 b. varene er returnert innen to år fra faktureringsdato
 c. det er utstedt kreditnota for vare- og avgiftsbeløp.
 
-(2) Dersom tilbakeføring er upraktisk, kan varene destrueres etter [§ 2-8-1](https://lovdata.no/forskrift/2026-11-30-2613/§2-8-1) eller leveres til mottaker for utdeling på veldedig grunnlag etter [§ 5-7-1](https://lovdata.no/forskrift/2026-11-30-2613/§5-7-1) eller [§ 6-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§6-5-1). Vilkårene i første ledd bokstav b og c gjelder tilsvarende.
+(2) Dersom tilbakeføring er upraktisk, kan varene destrueres etter [§ 2-8-1](for-2026-11-30-2613-saeravgiftsforskriften.md) eller leveres til mottaker for utdeling på veldedig grunnlag etter [§ 5-7-1](for-2026-11-30-2613-saeravgiftsforskriften.md) eller [§ 6-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md). Vilkårene i første ledd bokstav b og c gjelder tilsvarende.
 
 ### § 2-3-1. Særavgiftsregisteret
 
@@ -101,7 +101,7 @@ c. det er utstedt kreditnota for vare- og avgiftsbeløp.
 
 ### § 2-3-2. Registrering i Særavgiftsregisteret – vilkår
 
-(1) Det er et vilkår for registrering i Særavgiftsregisteret at vedkommende er registrert i Enhetsregisteret og har et lokale som er registrert etter [§ 2-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§2-5-1). Dersom skattemyndighetene har krevd at det stilles sikkerhet for framtidig skyldig avgift etter [skattebetalingsforskriften § 14-22-1](for-2007-12-21-1766-skattebetalingsforskriften.md), er det et vilkår for registrering at slik sikkerhet er stilt.
+(1) Det er et vilkår for registrering i Særavgiftsregisteret at vedkommende er registrert i Enhetsregisteret og har et lokale som er registrert etter [§ 2-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md). Dersom skattemyndighetene har krevd at det stilles sikkerhet for framtidig skyldig avgift etter [skattebetalingsforskriften § 14-22-1](for-2007-12-21-1766-skattebetalingsforskriften.md), er det et vilkår for registrering at slik sikkerhet er stilt.
 
 (2) For importører er det i tillegg et vilkår for registrering at vedkommende er registreringspliktig etter [merverdiavgiftsloven § 2-1](../lover/lov-2009-06-19-58-merverdiavgiftsloven.md).
 
@@ -139,7 +139,7 @@ Avgiften skal beregnes av den som bruker varen. Den som er registrert og leverer
 
 (1) Det er et vilkår for fritak for CO2-avgift på mineralske produkter og veibruksavgift på drivstoff ved utførsel, at det utføres over henholdsvis 4 000 liter mineralolje, bensin, biodiesel eller bioetanol, 150 kg LPG og 300 Sm3 naturgass.
 
-(2) Ikke-registrerte som er fakturert med veibruksavgift på naturgass og LPG fra en registrert, kan få avgiften kreditert etter reglene i [§ 7-7-2](https://lovdata.no/forskrift/2026-11-30-2613/§7-7-2).
+(2) Ikke-registrerte som er fakturert med veibruksavgift på naturgass og LPG fra en registrert, kan få avgiften kreditert etter reglene i [§ 7-7-2](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 2-7-1. Avgiftsfritak for reisegods
 
@@ -285,7 +285,7 @@ Det skal beregnes avgift for urtesigaretter og vannpipemelasse av urter.
 
 a. etanolholdig vare som omfattes av tolltariffens posisjoner 30.03 til 30.06 (legemidler), 17.04 (drops), 18.06 (sjokoladevarer) og 20.08 (frukt og bær mv. nedlagt i alkohol)
 b. essenser og tinkturer i emballasje på opptil 50 ml, eller som inngår i produksjon av nærings- og nytelsesmidler og i farmasøytisk produksjon
-c. etanolholdig vare som er denaturert etter bestemmelsene i [§ 4-6-1](https://lovdata.no/forskrift/2026-11-30-2613/§4-6-1).
+c. etanolholdig vare som er denaturert etter bestemmelsene i [§ 4-6-1](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 4-1-2. Avgiftsgrunnlag og -beregning
 
@@ -332,21 +332,21 @@ c. etanolholdig vare som er denaturert etter bestemmelsene i [§ 4-6-1](https://
 
 ### § 4-3-1. Avgiftsfritak for råstoff
 
-(1) Det er et vilkår for fritak at etanolen brukes som råstoff eller hjelpemiddel i ervervsmessig produksjon. Brukeren må ha tillatelse til å bruke avgiftsfri udenaturert etanol etter [§ 4-7-3](https://lovdata.no/forskrift/2026-11-30-2613/§4-7-3).
+(1) Det er et vilkår for fritak at etanolen brukes som råstoff eller hjelpemiddel i ervervsmessig produksjon. Brukeren må ha tillatelse til å bruke avgiftsfri udenaturert etanol etter [§ 4-7-3](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (2) Den som er registrert kan levere etanol uten avgift. Det er et vilkår at brukeren har gitt erklæring om at etanolen skal brukes som nevnt i første ledd.
 
 ### § 4-4-1. Avgiftsfritak for proviant
 
-[§ 3-2-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-2-1) første til tredje ledd gjelder tilsvarende.
+[§ 3-2-1](for-2026-11-30-2613-saeravgiftsforskriften.md) første til tredje ledd gjelder tilsvarende.
 
 ### § 4-5-1. Avgiftsfritak for utsalg på flyplass
 
-[§ 3-3-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-3-1) gjelder tilsvarende.
+[§ 3-3-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 4-6-1. Avgiftsfritak for denaturert etanol
 
-(1) Med denaturert etanol menes etanol som er denaturert i samsvar med forordning [(EF) nr. 3199/93](https://lovdata.no/eu/31993r3199) eller etter reglene i [§ 4-6-2](https://lovdata.no/forskrift/2026-11-30-2613/§4-6-2).
+(1) Med denaturert etanol menes etanol som er denaturert i samsvar med forordning [(EF) nr. 3199/93](https://lovdata.no/eu/31993r3199) eller etter reglene i [§ 4-6-2](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (2) Skattemyndighetene kan etter søknad gi tillatelse til annen denaturering dersom det ikke er mulig å denaturere som nevnt i første ledd.
 
@@ -394,7 +394,7 @@ d. Denaturering i samsvar med krav fra land i EØS-området.
 
 (1) Etanol til teknisk bruk kan leveres uten avgift fra registrerte til vitenskapelige og statlige høyskoler og universiteter, laboratorier, sykehus og blodbanker.
 
-(2) Brukere som nevnt i første ledd må ha tillatelse til bruk av avgiftsfri etanol etter reglene i [§ 4-7-3](https://lovdata.no/forskrift/2026-11-30-2613/§4-7-3).
+(2) Brukere som nevnt i første ledd må ha tillatelse til bruk av avgiftsfri etanol etter reglene i [§ 4-7-3](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (3) Produkter som anses som legemidler etter legemiddellovgivningen og som hører under tolltariffens posisjon 22.08, kan leveres fra registrerte uten avgift til apotek for salg til forbruker.
 
@@ -405,14 +405,14 @@ Udenaturert etanol til teknisk bruk kan leveres med avgift fra registrerte til
 a. leger, tannleger og veterinærer
 b. kommune og fylkeskommune
 c. ungdomsskole og videregående skole for bruk i undervisning
-d. brukere som nevnt i [§ 4-7-1 første ledd](https://lovdata.no/forskrift/2026-11-30-2613/§4-7-1/ledd/1)
-e. andre som har tillatelse til bruk av udenaturert etanol med avgift etter [§ 4-7-3](https://lovdata.no/forskrift/2026-11-30-2613/§4-7-3).
+d. brukere som nevnt i [§ 4-7-1 første ledd](for-2026-11-30-2613-saeravgiftsforskriften.md)
+e. andre som har tillatelse til bruk av udenaturert etanol med avgift etter [§ 4-7-3](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 4-7-3. Tillatelse til bruk av etanol til teknisk bruk
 
-(1) Skattemyndighetene kan etter søknad gi brukere som nevnt i [§§ 4-3-1](https://lovdata.no/forskrift/2026-11-30-2613/§4-3-1) og [4-7-1 første ledd](https://lovdata.no/forskrift/2026-11-30-2613/§4-7-1/ledd/1) tillatelse til å bruke avgiftsfri udenaturert teknisk etanol.
+(1) Skattemyndighetene kan etter søknad gi brukere som nevnt i [§§ 4-3-1](for-2026-11-30-2613-saeravgiftsforskriften.md) og [4-7-1 første ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) tillatelse til å bruke avgiftsfri udenaturert teknisk etanol.
 
-(2) Andre brukere enn de som er nevnt i [§ 4-7-2 bokstav a](https://lovdata.no/forskrift/2026-11-30-2613/§4-7-2/bokstav/a) til [c](https://lovdata.no/forskrift/2026-11-30-2613/§4-7-2/bokstav/c), kan søke skattemyndighetene om tillatelse til å bruke udenaturert etanol til teknisk bruk med avgift.
+(2) Andre brukere enn de som er nevnt i [§ 4-7-2 bokstav a](for-2026-11-30-2613-saeravgiftsforskriften.md) til [c](for-2026-11-30-2613-saeravgiftsforskriften.md), kan søke skattemyndighetene om tillatelse til å bruke udenaturert etanol til teknisk bruk med avgift.
 
 (3) Brukere av denaturert etanol til teknisk bruk trenger ikke tillatelse fra skattemyndighetene.
 
@@ -456,7 +456,7 @@ e. andre som har tillatelse til bruk av udenaturert etanol med avgift etter [§ 
 
 ### § 4-8-3. Avgiftsfritak ved folkerettslig avtale – Den nordiske investeringsbanken
 
-[§ 3-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-3) gjelder tilsvarende.
+[§ 3-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 5. Avgifter på drikkevareemballasje
 
@@ -470,7 +470,7 @@ e. andre som har tillatelse til bruk av udenaturert etanol med avgift etter [§ 
 
 (1) Avgiften beregnes per emballasjeenhet.
 
-(2) Når reisende innfører alkoholholdige drikkevarer, inngår avgifter på drikkevareemballasje i satsene som er fastsatt i [særavgiftsforskriften § 4-1-4 første ledd](https://lovdata.no/forskrift/2026-11-30-2613/§4-1-4/ledd/1).
+(2) Når reisende innfører alkoholholdige drikkevarer, inngår avgifter på drikkevareemballasje i satsene som er fastsatt i [særavgiftsforskriften § 4-1-4 første ledd](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 5-2-1. Avgiftsfritak for returemballasje
 
@@ -490,11 +490,11 @@ Fritaket omfatter også drikkevareemballasje som inneholder drikkevarer som er f
 
 ### § 5-5-1. Avgiftsfritak for proviant
 
-[§ 3-2-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-2-1) gjelder tilsvarende.
+[§ 3-2-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 5-6-1. Avgiftsfritak for utsalg på flyplass
 
-[§ 3-3-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-3-1) gjelder tilsvarende.
+[§ 3-3-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 5-7-1. Avgiftsfritak for utdeling på veldedig grunnlag
 
@@ -506,17 +506,17 @@ Fritaket omfatter også drikkevareemballasje som inneholder drikkevarer som er f
 
 ### § 5-8-1. Avgiftsfritak ved folkerettslig avtale – diplomater mv.
 
-[§ 4-8-1](https://lovdata.no/forskrift/2026-11-30-2613/§4-8-1) gjelder tilsvarende.
+[§ 4-8-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 5-8-2. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-(1) [§ 4-8-2](https://lovdata.no/forskrift/2026-11-30-2613/§4-8-2) gjelder tilsvarende.
+(1) [§ 4-8-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) For varer som leveres fra ikke-registrerte, gis det refusjon av avgift etter søknad til skattemyndighetene.
 
 ### § 5-8-3. Avgiftsfritak ved folkerettslig avtale – Den nordiske investeringsbanken
 
-[§ 3-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-3) gjelder tilsvarende.
+[§ 3-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 6. Avgift på sukker mv.
 
@@ -565,25 +565,25 @@ c. kjøtt-, fiske-, delikatesseforretninger o.l.
 
 ### § 6-4-1. Avgiftsfritak for proviant
 
-[§ 3-2-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-2-1) gjelder tilsvarende.
+[§ 3-2-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 6-5-1. Avgiftsfritak for utdeling på veldedig grunnlag
 
-[§ 5-7-1](https://lovdata.no/forskrift/2026-11-30-2613/§5-7-1) gjelder tilsvarende.
+[§ 5-7-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 6-6-1. Avgiftsfritak ved folkerettslig avtale – diplomater mv.
 
-[§ 3-4-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-1) gjelder tilsvarende.
+[§ 3-4-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 6-6-2. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-(1) [§ 3-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-2) gjelder tilsvarende.
+(1) [§ 3-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) For varer som leveres fra ikke-registrerte, gis det refusjon av avgift etter søknad til skattemyndighetene.
 
 ### § 6-6-3. Avgiftsfritak ved folkerettslig avtale – Den nordiske investeringsbanken
 
-[§ 3-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-3) gjelder tilsvarende.
+[§ 3-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 7. Veibruksavgift på drivstoff
 
@@ -619,7 +619,7 @@ c. kjøtt-, fiske-, delikatesseforretninger o.l.
 
 (1) Med avgiftspliktig bruk menes bruk av merket mineralolje eller merket biodiesel til andre formål enn de som er nevnt i [særavgiftsloven § 7-4](../lover/lov-2026-06-19-41-saeravgiftsloven.md).
 
-(2) Med merket mineralolje og merket biodiesel menes produkter som er merket etter reglene i [§§ 7-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§7-4-2) til [7-4-4](https://lovdata.no/forskrift/2026-11-30-2613/§7-4-4) og andelen merket olje overstiger tre prosent. Mineralolje og biodiesel regnes også som merket dersom produktene inneholder andre lands merkestoffer, med mindre de er merket som høyavgiftsbelagt.
+(2) Med merket mineralolje og merket biodiesel menes produkter som er merket etter reglene i [§§ 7-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) til [7-4-4](for-2026-11-30-2613-saeravgiftsforskriften.md) og andelen merket olje overstiger tre prosent. Mineralolje og biodiesel regnes også som merket dersom produktene inneholder andre lands merkestoffer, med mindre de er merket som høyavgiftsbelagt.
 
 (3) Dersom det er grunn til å tro at merket mineralolje eller merket biodiesel er brukt til avgiftspliktige formål, skal det sendes en prøve av drivstoffet til et laboratorium som er akkreditert for den aktuelle analysen. Laboratoriet gir en skriftlig uttalelse om prøven.
 
@@ -639,7 +639,7 @@ c. kjøtt-, fiske-, delikatesseforretninger o.l.
 
 ### § 7-2-1. Registrering i Særavgiftsregisteret
 
-Vilkåret i [§ 2-3-2 første ledd](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1) om registrert lokale gjelder ikke importører av mineralolje, bensin, bioetanol og biodiesel.
+Vilkåret i [§ 2-3-2 første ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) om registrert lokale gjelder ikke importører av mineralolje, bensin, bioetanol og biodiesel.
 
 ### § 7-4-1. Avgiftsfritak for merket mineralolje og biodiesel
 
@@ -661,11 +661,11 @@ Det er et vilkår for avgiftsfritak at mineraloljen og biodieselen er merket på
 
 ### § 7-4-4. Tidspunkt for merking av mineralolje og biodiesel – særlige tilfeller
 
-(1) Merking kan skje på et senere tidspunkt enn det som er angitt i [§ 7-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§7-4-3) dersom registrert virksomhet leverer mineralolje eller biodiesel fra tankbåt.
+(1) Merking kan skje på et senere tidspunkt enn det som er angitt i [§ 7-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) dersom registrert virksomhet leverer mineralolje eller biodiesel fra tankbåt.
 
-(2) Merking kan skje på et senere tidspunkt enn det som er angitt i [§ 7-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§7-4-3) dersom særlige hensyn gjør det nødvendig å merke mineralolje eller biodiesel ved et annet anlegg enn nevnt i [§ 7-4-2 andre ledd første punktum](https://lovdata.no/forskrift/2026-11-30-2613/§7-4-2/ledd/2/setning/1). Det er et vilkår at anlegget er underlagt en registrert virksomhets kontroll, og den registrerte har instruksjonsmyndighet med hensyn til anleggets drift.
+(2) Merking kan skje på et senere tidspunkt enn det som er angitt i [§ 7-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) dersom særlige hensyn gjør det nødvendig å merke mineralolje eller biodiesel ved et annet anlegg enn nevnt i [§ 7-4-2 andre ledd første punktum](for-2026-11-30-2613-saeravgiftsforskriften.md). Det er et vilkår at anlegget er underlagt en registrert virksomhets kontroll, og den registrerte har instruksjonsmyndighet med hensyn til anleggets drift.
 
-(3) Merking kan skje på et senere tidspunkt enn det som er angitt i [§ 7-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§7-4-3) dersom det foreligger spesielle forhold (force majeure mv.).
+(3) Merking kan skje på et senere tidspunkt enn det som er angitt i [§ 7-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) dersom det foreligger spesielle forhold (force majeure mv.).
 
 (4) Søknad om tillatelse etter denne bestemmelsen sendes skattemyndighetene. Skattemyndighetene kan sette vilkår for tillatelsen.
 
@@ -737,10 +737,10 @@ c. svovelinnholdet er under 10 ppm.
 
 a. søkerens navn og postadresse
 b. motorbåtens eller snøskuteren registreringskjennetegn
-c. den korteste avstanden fra søkerens bosted til bilvei eller kai som nevnt i [§ 7-5-4 første ledd](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-4/ledd/1)
+c. den korteste avstanden fra søkerens bosted til bilvei eller kai som nevnt i [§ 7-5-4 første ledd](for-2026-11-30-2613-saeravgiftsforskriften.md)
 d. hva bensinen brukes til
 e. mengde bensin brukt for å komme fram til vei eller kai
-f. at søkeren ikke får tilskudd gjennom ordninger nevnt i [§ 7-5-4 tredje ledd](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-4/ledd/3).
+f. at søkeren ikke får tilskudd gjennom ordninger nevnt i [§ 7-5-4 tredje ledd](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (3) Det gis tilskudd med følgende grupper og satser:
 
@@ -768,29 +768,29 @@ f. at søkeren ikke får tilskudd gjennom ordninger nevnt i [§ 7-5-4 tredje led
 
 (2) For gass som leveres til sluttbruker til bruk som nevnt i [særavgiftsloven § 7-7 tredje](../lover/lov-2026-06-19-41-saeravgiftsloven.md) og [fjerde ledd](../lover/lov-2026-06-19-41-saeravgiftsloven.md), kan det søkes om refusjon av avgift. Søknad om refusjon sendes til leverandøren (autogassanlegget eller fyllestasjonen). Søker må gi en erklæring om hva gassen skal brukes til, samt kjøpt mengde.
 
-(3) Ikke-registrerte som av en registrert er fakturert med avgift kan månedlig kreve å få avgiften kreditert etter reglene i [§ 7-7-2](https://lovdata.no/forskrift/2026-11-30-2613/§7-7-2).
+(3) Ikke-registrerte som av en registrert er fakturert med avgift kan månedlig kreve å få avgiften kreditert etter reglene i [§ 7-7-2](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 7-7-2. Levering fra ikke-registrerte – kreditering av avgift
 
-(1) Ikke-registrerte som har levert gass uten avgift etter [§ 7-7-1](https://lovdata.no/forskrift/2026-11-30-2613/§7-7-1) kan kreve at leverandør som er registrert krediterer avgiften. Ikke-registrerte må gi erklæring om mengde gass som er levert uten avgift. Opplysninger om kundeforhold mv. skal ikke framkomme av erklæringen.
+(1) Ikke-registrerte som har levert gass uten avgift etter [§ 7-7-1](for-2026-11-30-2613-saeravgiftsforskriften.md) kan kreve at leverandør som er registrert krediterer avgiften. Ikke-registrerte må gi erklæring om mengde gass som er levert uten avgift. Opplysninger om kundeforhold mv. skal ikke framkomme av erklæringen.
 
 (2) Registrerte som har kreditert ikke-registrerte for avgift, kan føre denne til fradrag i skattemeldingen. Det er et vilkår for fradrag at den registrerte har mottatt erklæring som nevnt i første ledd.
 
 ### § 7-8-1. Avgiftsfritak ved folkerettslig avtale – diplomater mv.
 
-(1) [§ 3-4-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-1) gjelder tilsvarende.
+(1) [§ 3-4-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) Diplomater kan søke skattemyndighetene om refusjon for veibruksavgift på drivstoff som er levert til motorvogn som tilhører utenlandske diplomatiske tjenestemenn som er tilsatt her og er meldt til Utenriksdepartementet. Det samme gjelder for drivstoff som brukes av konsulære fagtjenestemenn dersom tilsvarende norske fagtjenestemenn nyter samme fordel i vedkommende fremmede land. Skattemyndighetene kan etter søknad gi tillatelse til at fritaket gjennomføres på annen måte.
 
 ### § 7-8-2. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-(1) [§ 3-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-2) gjelder tilsvarende.
+(1) [§ 3-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) For varer som leveres fra ikke-registrerte, gis det refusjon av avgift etter søknad til skattemyndighetene.
 
 ### § 7-8-3. Avgiftsfritak ved folkerettslig avtale – Den nordiske investeringsbanken
 
-[§ 3-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-3) gjelder tilsvarende.
+[§ 3-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 8. Svovelavgift på mineralolje mv.
 
@@ -836,15 +836,15 @@ Med mineralolje menes olje med mineralsk opphav hvor mindre enn 90 volumprosent 
 
 ### § 8-2-2. Avgiftsreduksjon ved redusert svovelutslipp – vilkår
 
-(1) Det er et vilkår for avgiftsreduksjonen at Miljødirektoratet eller et laboratorium som er akkreditert etter [§ 8-2-5](https://lovdata.no/forskrift/2026-11-30-2613/§8-2-5), har gitt uttalelse om hvor mye SO2-utslippet ved produksjons- eller rensemetoden forventes redusert. Dersom produksjonsmåten eller rensemetoden endres må det innhentes ny uttalelse. Virksomheten skal straks melde endringene til skattemyndighetene.
+(1) Det er et vilkår for avgiftsreduksjonen at Miljødirektoratet eller et laboratorium som er akkreditert etter [§ 8-2-5](for-2026-11-30-2613-saeravgiftsforskriften.md), har gitt uttalelse om hvor mye SO2-utslippet ved produksjons- eller rensemetoden forventes redusert. Dersom produksjonsmåten eller rensemetoden endres må det innhentes ny uttalelse. Virksomheten skal straks melde endringene til skattemyndighetene.
 
 (2) Svovelutslippet skal måles minst én gang i kvartalet. Dette gjelder ikke dersom det dokumenteres at en fast andel av produktenes svovelinnhold bindes i produksjonsprosessen.
 
 ### § 8-2-3. Avgiftsreduksjon ved redusert svovelutslipp – gjennomføring
 
-(1) Den som er registrert skal føre differansen mellom full avgiftssats og det refusjonsbeløp som refererer seg til redusert utslipp i skattemeldingen. Første gang avgiftsreduksjonen beregnes, skal uttalelse fra Miljødirektoratet eller et akkreditert laboratorium foreligge. Ved endret produksjonsmåte eller rensemetode, jf. [§ 8-2-2 andre ledd](https://lovdata.no/forskrift/2026-11-30-2613/§8-2-2/ledd/2), kan den registrerte deklarere ny binde- eller rensegrad før uttalelse foreligger. Dersom det før ny uttalelse foreligger er lagt til grunn for høyt eller lavt utslipp, skal dette avregnes på neste skattemelding.
+(1) Den som er registrert skal føre differansen mellom full avgiftssats og det refusjonsbeløp som refererer seg til redusert utslipp i skattemeldingen. Første gang avgiftsreduksjonen beregnes, skal uttalelse fra Miljødirektoratet eller et akkreditert laboratorium foreligge. Ved endret produksjonsmåte eller rensemetode, jf. [§ 8-2-2 andre ledd](for-2026-11-30-2613-saeravgiftsforskriften.md), kan den registrerte deklarere ny binde- eller rensegrad før uttalelse foreligger. Dersom det før ny uttalelse foreligger er lagt til grunn for høyt eller lavt utslipp, skal dette avregnes på neste skattemelding.
 
-(2) Ikke-registrerte kan søke skattemyndighetene om refusjon. Søker må legge ved dokumentasjon etter [§ 8-2-2 andre ledd](https://lovdata.no/forskrift/2026-11-30-2613/§8-2-2/ledd/2).
+(2) Ikke-registrerte kan søke skattemyndighetene om refusjon. Søker må legge ved dokumentasjon etter [§ 8-2-2 andre ledd](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 8-2-4. Avgiftsreduksjon ved redusert svovelutslipp – kontrollmålinger mv.
 
@@ -874,7 +874,7 @@ c. værskip som skal ligge stasjonært i havområdene utenfor Norge.
 
 (3) Erklæringen skal inneholde opplysninger om fartøyets navn, nasjonalitet og registrering, bestemmelsessted, bunkret mengde og bunkringsdato.
 
-(4) For skip som nevnt i [§ 8-4-1 første ledd bokstav a](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-1/ledd/1/bokstav/a) og [b](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-1/ledd/1/bokstav/b) skal erklæringen også angi første utenlandske havn.
+(4) For skip som nevnt i [§ 8-4-1 første ledd bokstav a](for-2026-11-30-2613-saeravgiftsforskriften.md) og [b](for-2026-11-30-2613-saeravgiftsforskriften.md) skal erklæringen også angi første utenlandske havn.
 
 (5) Generelle erklæringer om at fartøyet utelukkende brukes i utenriksfart kan gis av rederiet. Erklæringen kan gis for inntil ett år.
 
@@ -888,7 +888,7 @@ c. værskip som skal ligge stasjonært i havområdene utenfor Norge.
 
 (1) Med luftfartøy i utenriksfart menes luftfartøy som flyr fra landingsplass i særavgiftsområdet til utenlandsk lufthavn, Svalbard eller Jan Mayen.
 
-(2) [§ 7-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-1) gjelder tilsvarende. Den som leverer bensin uten avgift, skal også ha oversikt over luftfartøyets første destinasjon.
+(2) [§ 7-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende. Den som leverer bensin uten avgift, skal også ha oversikt over luftfartøyets første destinasjon.
 
 ### § 8-6-1. Avgiftsfritak for fiske og fangst
 
@@ -896,19 +896,19 @@ c. værskip som skal ligge stasjonært i havområdene utenfor Norge.
 
 (2) Generelle erklæringer om at fartøyet utelukkende brukes som nevnt i første ledd kan gis av rederiet. Erklæringen kan gis for inntil ett år.
 
-(3) [§ 8-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-2) andre, tredje, sjette og syvende ledd gjelder tilsvarende.
+(3) [§ 8-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) andre, tredje, sjette og syvende ledd gjelder tilsvarende.
 
 (4) For mineralolje som leveres fra ikke-registrerte, kan bruker søke skattemyndighetene om refusjon.
 
 ### § 8-7-1. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-(1) [§ 3-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-2) gjelder tilsvarende.
+(1) [§ 3-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) For varer som leveres fra ikke-registrerte, gis det refusjon av avgift etter søknad til skattemyndighetene.
 
 ### § 8-7-2. Avgiftsfritak ved folkerettslig avtale – Den nordiske investeringsbanken
 
-[§ 3-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-3) gjelder tilsvarende.
+[§ 3-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 9. Avgift på smøreolje
 
@@ -929,15 +929,15 @@ b. hydrauliske oljer som hører under tolltariffens varenummer 27.10.1999 og 38.
 
 ### § 9-2-1. Avgiftsfritak for skip i utenriksfart
 
-[§§ 8-4-1](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-1) og [8-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-2) gjelder tilsvarende.
+[§§ 8-4-1](for-2026-11-30-2613-saeravgiftsforskriften.md) og [8-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 9-3-1. Avgiftsfritak for luftfartøy
 
-[§ 7-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-1) gjelder tilsvarende.
+[§ 7-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 9-4-1. Avgiftsfritak for fiske og fangst
 
-[§ 8-6-1](https://lovdata.no/forskrift/2026-11-30-2613/§8-6-1) gjelder tilsvarende.
+[§ 8-6-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 9-5-1. Avgiftsfritak for petroleumsvirksomhet
 
@@ -947,11 +947,11 @@ b. hydrauliske oljer som hører under tolltariffens varenummer 27.10.1999 og 38.
 
 ### § 9-5-2. Avgiftsfritak for petroleumsvirksomhet – gjennomføring
 
-(1) Den som er registrert kan levere smøreolje uten avgift. Det er et vilkår at brukeren har gitt erklæring om at smøreoljen er til bruk i slik virksomhet og aktivitet som nevnt i [§ 9-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§9-5-1).
+(1) Den som er registrert kan levere smøreolje uten avgift. Det er et vilkår at brukeren har gitt erklæring om at smøreoljen er til bruk i slik virksomhet og aktivitet som nevnt i [§ 9-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
-(2) Generelle erklæringer om at smøreoljen utelukkende brukes i slik virksomhet og aktivitet som nevnt i [§ 9-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§9-5-1) kan gis av rederiet. Erklæringen kan gis for inntil ett år.
+(2) Generelle erklæringer om at smøreoljen utelukkende brukes i slik virksomhet og aktivitet som nevnt i [§ 9-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md) kan gis av rederiet. Erklæringen kan gis for inntil ett år.
 
-(3) [§ 8-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-2) andre, tredje, sjette og syvende ledd gjelder tilsvarende.
+(3) [§ 8-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) andre, tredje, sjette og syvende ledd gjelder tilsvarende.
 
 (4) For smøreolje som leveres fra ikke-registrerte kan bruker søke skattemyndighetene om refusjon.
 
@@ -959,7 +959,7 @@ b. hydrauliske oljer som hører under tolltariffens varenummer 27.10.1999 og 38.
 
 (1) Det er vilkår for fritak at smøreoljen brukes som råstoff i industriell virksomhet og at den i sin helhet inngår og forblir i det ferdige produktet.
 
-(2) [§ 6-2-1 tredje](https://lovdata.no/forskrift/2026-11-30-2613/§6-2-1/ledd/3), [fjerde](https://lovdata.no/forskrift/2026-11-30-2613/§6-2-1/ledd/4) og [femte ledd](https://lovdata.no/forskrift/2026-11-30-2613/§6-2-1/ledd/5) gjelder tilsvarende.
+(2) [§ 6-2-1 tredje](for-2026-11-30-2613-saeravgiftsforskriften.md), [fjerde](for-2026-11-30-2613-saeravgiftsforskriften.md) og [femte ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 9-7-1. Avgiftsfritak for forbrukerpakninger og smøreolje som er påfylt kjøretøy mv.
 
@@ -969,7 +969,7 @@ b. hydrauliske oljer som hører under tolltariffens varenummer 27.10.1999 og 38.
 
 ### § 9-8-1. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-(1) [§ 3-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-2) gjelder tilsvarende.
+(1) [§ 3-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) For varer som leveres fra ikke-registrerte, gis det refusjon av avgift etter søknad til skattemyndighetene.
 
@@ -1044,17 +1044,17 @@ o. paneler til kjøle- og fryserom: 6 kg per m3.
 
 ### § 10-2-1. Avgiftsfritak ved folkerettslig avtale – diplomater mv.
 
-[§ 3-4-1](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-1) gjelder tilsvarende.
+[§ 3-4-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 10-2-2. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-(1) [§ 3-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-2) gjelder tilsvarende.
+(1) [§ 3-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) For varer som leveres fra ikke-registrerte, gis det refusjon av avgift etter søknad til skattemyndighetene.
 
 ### § 10-2-3. Avgiftsfritak ved folkerettslig avtale – Den nordiske investeringsbanken
 
-[§ 3-4-3](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-3) gjelder tilsvarende.
+[§ 3-4-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 11. Avgift på SF6
 
@@ -1088,7 +1088,7 @@ Ikke-registrerte som bruker SF6 i produksjon av SF6-holdige produkter, kan søke
 
 ### § 11-4-1. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-(1) [§ 3-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§3-4-2) gjelder tilsvarende.
+(1) [§ 3-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) For varer som leveres fra ikke-registrerte, gis det refusjon av avgift etter søknad til skattemyndighetene.
 
@@ -1120,7 +1120,7 @@ Ikke-registrerte som bruker SF6 i produksjon av SF6-holdige produkter, kan søke
 
 (1) Det skal beregnes avgift med redusert avgiftssats for mineralolje, bensin, naturgass og LPG til luftfartøy i ikke-kvotepliktig luftfart. Den reduserte satsen gjelder også for mineralolje, bensin, naturgass og LPG til ikke-kommersielle privatflyginger.
 
-(2) [§ 7-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-1) gjelder tilsvarende.
+(2) [§ 7-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 12-1-4. Redusert avgiftssats for kvotepliktig sjøfart
 
@@ -1132,7 +1132,7 @@ Ikke-registrerte som bruker SF6 i produksjon av SF6-holdige produkter, kan søke
 
 (4) Generelle erklæringer om at fartøyet utelukkende brukes i innenriks kvotepliktig sjøfart kan gis av rederiet. Erklæringen kan gis for inntil ett år.
 
-(5) [§ 8-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-2) andre, tredje, sjette og syvende ledd gjelder tilsvarende. Erklæringen skal også inneholde navnet på skipsoperatøren etter [klimakvoteloven § 2a tredje ledd](../lover/lov-2004-12-17-99-klimakvoteloven.md) eller tilsvarende regelverk i annet EØS-land.
+(5) [§ 8-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) andre, tredje, sjette og syvende ledd gjelder tilsvarende. Erklæringen skal også inneholde navnet på skipsoperatøren etter [klimakvoteloven § 2a tredje ledd](../lover/lov-2004-12-17-99-klimakvoteloven.md) eller tilsvarende regelverk i annet EØS-land.
 
 (6) For mineralolje, naturgass og LPG levert fra ikke-registrerte kan bruker søke skattemyndighetene om refusjon for differansen mellom betalt avgift og den reduserte satsen som skal betales.
 
@@ -1152,11 +1152,11 @@ Ikke-registrerte som bruker SF6 i produksjon av SF6-holdige produkter, kan søke
 
 (2) Den som er registrert kan levere naturgass og LPG med redusert sats. Det er et vilkår at brukeren har gitt erklæring om at gassen er til bruk i veksthusnæringen, samt mengde. Erklæringen kan gis for inntil ett år. Den som gir erklæringen, er ansvarlig for at opplysningene er riktige og fullstendige.
 
-(3) Ikke-registrerte som er fakturert med full avgift av sin leverandør kan månedlig kreve å få kreditert differansen mellom full og redusert avgiftssats etter reglene i [§ 12-1-7](https://lovdata.no/forskrift/2026-11-30-2613/§12-1-7).
+(3) Ikke-registrerte som er fakturert med full avgift av sin leverandør kan månedlig kreve å få kreditert differansen mellom full og redusert avgiftssats etter reglene i [§ 12-1-7](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 12-1-7. Levering fra ikke-registrert virksomhet – kreditering av avgift
 
-(1) Ikke-registrerte som har levert gass med redusert avgiftssats etter [§ 12-1-6](https://lovdata.no/forskrift/2026-11-30-2613/§12-1-6) kan kreve at leverandør krediterer differansen mellom full og redusert avgiftssats. Den ikke-registrerte må gi erklæring om mengde gass som er levert med redusert avgiftssats. Opplysninger om kundeforhold mv. skal ikke framkomme av erklæringen.
+(1) Ikke-registrerte som har levert gass med redusert avgiftssats etter [§ 12-1-6](for-2026-11-30-2613-saeravgiftsforskriften.md) kan kreve at leverandør krediterer differansen mellom full og redusert avgiftssats. Den ikke-registrerte må gi erklæring om mengde gass som er levert med redusert avgiftssats. Opplysninger om kundeforhold mv. skal ikke framkomme av erklæringen.
 
 (2) Registrert virksomhet som har kreditert ikke-registrert virksomhet for avgift fører denne til fradrag i skattemeldingen. Det er et vilkår for fradrag at den registrerte har mottatt erklæring som nevnt i første ledd.
 
@@ -1169,7 +1169,7 @@ b. fiske og fangst både innenfor og utenfor 250 nautiske mil fra grunnlinjen.
 
 (2) Den som er registrert kan levere mineralske produkter med redusert sats. Det er et vilkår at brukeren har gitt erklæring om at produktene er til bruk som nevnt i første ledd.
 
-(3) [§ 8-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-2) andre, tredje, sjette og syvende ledd gjelder tilsvarende. Gjelder erklæringen fiske og fangst som nevnt i første ledd bokstav a, og bestemmelsesstedet ligger dels innenfor og dels utenfor 250 nautiske mil, må det i erklæringen presiseres at bestemmelsesstedet ligger utenfor grensen.
+(3) [§ 8-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) andre, tredje, sjette og syvende ledd gjelder tilsvarende. Gjelder erklæringen fiske og fangst som nevnt i første ledd bokstav a, og bestemmelsesstedet ligger dels innenfor og dels utenfor 250 nautiske mil, må det i erklæringen presiseres at bestemmelsesstedet ligger utenfor grensen.
 
 (4) Generelle erklæringer om at fartøyet utelukkende brukes som nevnt i første ledd bokstav a eller utelukkende som nevnt i bokstav b kan gis av rederiet. Erklæringen kan gis for inntil ett år.
 
@@ -1189,17 +1189,17 @@ b. fiske og fangst både innenfor og utenfor 250 nautiske mil fra grunnlinjen.
 
 ### § 12-3-2. Avgiftsfritak for innenriks kvotepliktig luftfart
 
-(1) [§ 7-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-1) gjelder tilsvarende.
+(1) [§ 7-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) Bruker kan søke skattemyndighetene om refusjon av avgift for mineralolje som leveres fra tankanlegg som er eid av Forsvaret.
 
 ### § 12-4-1. Avgiftsfritak for skip i utenriksfart
 
-[§§ 8-4-1](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-1) og [8-4-2](https://lovdata.no/forskrift/2026-11-30-2613/§8-4-2) gjelder tilsvarende.
+[§§ 8-4-1](for-2026-11-30-2613-saeravgiftsforskriften.md) og [8-4-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 12-5-1. Avgiftsfritak for luftfartøy i utenriksfart
 
-(1) [§ 8-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§8-5-1) gjelder tilsvarende.
+(1) [§ 8-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (2) Bruker kan søke skattemyndighetene om refusjon av avgift for mineralolje som leveres fra tankanlegg som er eid av Forsvaret.
 
@@ -1211,7 +1211,7 @@ b. fiske og fangst både innenfor og utenfor 250 nautiske mil fra grunnlinjen.
 
 (3) Dersom CO2-utslippet også kommer fra andre kilder enn mineralolje, bensin, naturgass og LPG, skal de ulike andelene dokumenteres.
 
-(4) [§ 12-3-1 tredje ledd](https://lovdata.no/forskrift/2026-11-30-2613/§12-3-1/ledd/3) gjelder tilsvarende.
+(4) [§ 12-3-1 tredje ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 (5) Søknad om refusjon må inneholde dokumentasjon fra lageroperatør på mengde lagret CO2, samt dokumentasjon på andel som stammer fra mineralske produkter.
 
@@ -1219,15 +1219,15 @@ b. fiske og fangst både innenfor og utenfor 250 nautiske mil fra grunnlinjen.
 
 (1) Det er et vilkår for fritak at varen brukes som råstoff i industriell virksomhet.
 
-(2) [§ 6-2-1 tredje](https://lovdata.no/forskrift/2026-11-30-2613/§6-2-1/ledd/3), [fjerde](https://lovdata.no/forskrift/2026-11-30-2613/§6-2-1/ledd/4) og [femte ledd](https://lovdata.no/forskrift/2026-11-30-2613/§6-2-1/ledd/5) gjelder tilsvarende.
+(2) [§ 6-2-1 tredje](for-2026-11-30-2613-saeravgiftsforskriften.md), [fjerde](for-2026-11-30-2613-saeravgiftsforskriften.md) og [femte ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 12-8-1. Avgiftsfritak for gjenvunnet bensin
 
-[§ 7-5-2](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-2) gjelder tilsvarende.
+[§ 7-5-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 12-8-2. Avgiftsfritak for bensin til motorsager og andre arbeidsredskaper
 
-[§ 7-5-3](https://lovdata.no/forskrift/2026-11-30-2613/§7-5-3) gjelder tilsvarende.
+[§ 7-5-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 12-9-1. Avgiftsfritak for gass som omfattes av CO2-avgiften i petroleumsvirksomheten
 
@@ -1237,15 +1237,15 @@ b. fiske og fangst både innenfor og utenfor 250 nautiske mil fra grunnlinjen.
 
 ### § 12-10-1. Avgiftsfritak ved folkerettslig avtale – diplomater mv.
 
-[§ 7-8-1](https://lovdata.no/forskrift/2026-11-30-2613/§7-8-1) gjelder tilsvarende.
+[§ 7-8-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 12-10-2. Avgiftsfritak ved folkerettslig avtale – NATO mv.
 
-[§ 7-8-2](https://lovdata.no/forskrift/2026-11-30-2613/§7-8-2) gjelder tilsvarende.
+[§ 7-8-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 12-10-3. Avgiftsfritak ved folkerettslig avtale – Den nordiske investeringsbanken
 
-[§ 7-8-3](https://lovdata.no/forskrift/2026-11-30-2613/§7-8-3) gjelder tilsvarende.
+[§ 7-8-3](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## [Kapittel 13. CO2-avgift i petroleumsvirksomheten mv.]
 
@@ -1267,7 +1267,7 @@ b. fiske og fangst både innenfor og utenfor 250 nautiske mil fra grunnlinjen.
 
 ### § 14-2-1. Registrering i Særavgiftsregisteret
 
-[§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+[§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 14-4-1. Avgiftsfritak for kvotepliktige utslipp
 
@@ -1279,9 +1279,9 @@ Med farlig avfall menes avfall som definert i [avfallsforskriften § 11-2](for-2
 
 ### § 14-6-1. Avgiftsfritak for fangst og lagring
 
-(1) [§ 12-6-1](https://lovdata.no/forskrift/2026-11-30-2613/§12-6-1) gjelder tilsvarende.
+(1) [§ 12-6-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
-(2) [§ 12-6-1 fjerde ledd](https://lovdata.no/forskrift/2026-11-30-2613/§12-6-1/ledd/4) gjelder tilsvarende for ikke-kvotepliktige virksomheter som er omfattet av [klimakvoteloven](../lover/lov-2004-12-17-99-klimakvoteloven.md).
+(2) [§ 12-6-1 fjerde ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende for ikke-kvotepliktige virksomheter som er omfattet av [klimakvoteloven](../lover/lov-2004-12-17-99-klimakvoteloven.md).
 
 ## Kapittel 15. Flypassasjeravgift
 
@@ -1350,7 +1350,7 @@ Med farlig avfall menes avfall som definert i [avfallsforskriften § 11-2](for-2
 
 (1) Med luftfartsselskap menes den som har inngått transportavtalen med kunden (passasjeren) og som er ansvarlig for å oppfylle den.
 
-(2) [§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+(2) [§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 15-4-1. Avgiftsfritak for transitt og transfer
 
@@ -1400,7 +1400,7 @@ Flyging av NATOs styrker og personell er fritatt for avgift. Fritaket omfatter s
 
 (1) Avgiften beregnes på grunnlag av det faktiske utslippet av NOx regnet etter NO2-ekvivalenter. Dersom det faktiske utslippet fastsettes ved måling, fastsettes konsentrasjonen av NOX med en døgnmiddelverdi for hvert av døgnene i skattleggingsperioden. For å oppnå gyldig døgnmiddelverdi kan ikke mer enn to times-, fem halvtimes- eller femten timinutters-middelverdier per døgn forkastes på grunn av svikt ved eller vedlikehold av det kontinuerlige måleutstyret. Kan det for ett eller flere døgn ikke fastsettes en gyldig døgnmiddelverdi, erstattes hver av disse med gjennomsnittet av de gyldige døgnmiddelverdiene i perioden. Kan det ikke fastsettes gyldig døgnmiddelverdi for minst 14 døgn i skattleggingsperioden, brukes gjennomsnittsverdien fra forrige skattleggingsperiode.
 
-(2) Dersom det faktiske utslippet ikke er kjent, beregnes avgiften på grunnlag av kildespesifikk utslippsfaktor og mengde forbrukt energivare. For fly beregnes avgiften etter formelen i [§ 16-1-5](https://lovdata.no/forskrift/2026-11-30-2613/§16-1-5). Dersom det faktiske utslippet ikke er kjent og kildespesifikk utslippsfaktor ikke er fastsatt, beregnes utslippet etter tabellen i [§ 16-1-6](https://lovdata.no/forskrift/2026-11-30-2613/§16-1-6).
+(2) Dersom det faktiske utslippet ikke er kjent, beregnes avgiften på grunnlag av kildespesifikk utslippsfaktor og mengde forbrukt energivare. For fly beregnes avgiften etter formelen i [§ 16-1-5](for-2026-11-30-2613-saeravgiftsforskriften.md). Dersom det faktiske utslippet ikke er kjent og kildespesifikk utslippsfaktor ikke er fastsatt, beregnes utslippet etter tabellen i [§ 16-1-6](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (3) Målingene etter første ledd skal foretas under ordinære og representative driftsforhold. Prøvetaking og analyse skal utføres etter Norsk Standard (NS). Det samme gjelder for kalibrering av måleutstyr. Dersom NS ikke finnes, kan annen internasjonal standard benyttes.
 
@@ -1491,7 +1491,7 @@ c. 12 g NOx per Sm3 gass, øvrig fakling.
 
 (1) Registreringsplikten omfatter også operatører av flyttbare innretninger som driver virksomhet på kontinentalsokkelen.
 
-(2) [§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+(2) [§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 16-3-1. Avgiftspliktig
 
@@ -1533,7 +1533,7 @@ Skattemyndighetene kan kreve framleggelse av dekksdagbok e.l. som viser fartøye
 
 (1) For elektrisk kraft som tas ut til eget bruk hos nettselskap, transportør eller produsent, skal avgiften beregnes ved uttaket.
 
-(2) For elektrisk kraft som er produsert i gjenvinningsanlegg, skal avgiften beregnes når kraften mottas som oppfyllelse av avtale om levering av gjenvinningskraft etter [§ 17-5-1 tredje ledd](https://lovdata.no/forskrift/2026-11-30-2613/§17-5-1/ledd/3).
+(2) For elektrisk kraft som er produsert i gjenvinningsanlegg, skal avgiften beregnes når kraften mottas som oppfyllelse av avtale om levering av gjenvinningskraft etter [§ 17-5-1 tredje ledd](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 ### § 17-1-3. Avgiftsgrunnlag og -beregning
 
@@ -1598,13 +1598,13 @@ Det skal beregnes avgift med redusert avgiftssats for elektrisk kraft til skip i
 
 ### § 17-1-9. Avgrensning mot administrasjonsbygg
 
-(1) Fritakene og de reduserte satsene i [§ 17-1-4](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-4) til [§ 17-1-8](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-8) og [§ 17-4-1](https://lovdata.no/forskrift/2026-11-30-2613/§17-4-1) til [§ 17-7-2](https://lovdata.no/forskrift/2026-11-30-2613/§17-7-2) gjelder ikke elektrisk kraft til administrasjonsbygg. Med administrasjonsbygg menes bygg hvor arealet knyttet til administrasjon utgjør 80 prosent eller mer av byggets totale areal.
+(1) Fritakene og de reduserte satsene i [§ 17-1-4](for-2026-11-30-2613-saeravgiftsforskriften.md) til [§ 17-1-8](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 17-4-1](for-2026-11-30-2613-saeravgiftsforskriften.md) til [§ 17-7-2](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder ikke elektrisk kraft til administrasjonsbygg. Med administrasjonsbygg menes bygg hvor arealet knyttet til administrasjon utgjør 80 prosent eller mer av byggets totale areal.
 
 (2) Dersom virksomheten har montert egne målere for kraft til administrasjonsbygget, skal det faktiske forbruket legges til grunn ved avgiftsberegningen. Virksomheter uten egne målere for bygget skal opplyse nettselskapet om hvor stor andel av den leverte kraften som er avgiftspliktig.
 
 ### § 17-1-10. Redusert avgiftssats – gjennomføring og dokumentasjon
 
-(1) Den som er registrert kan levere elektrisk kraft som omfattes av [§§ 17-1-4](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-4) til [17-1-8](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-8) med redusert sats. Det er et vilkår at nettselskapet har mottatt erklæring om at kraften er til slik bruk og har mottatt dokumentasjon etter andre til femte ledd.
+(1) Den som er registrert kan levere elektrisk kraft som omfattes av [§§ 17-1-4](for-2026-11-30-2613-saeravgiftsforskriften.md) til [17-1-8](for-2026-11-30-2613-saeravgiftsforskriften.md) med redusert sats. Det er et vilkår at nettselskapet har mottatt erklæring om at kraften er til slik bruk og har mottatt dokumentasjon etter andre til femte ledd.
 
 (2) For kraft til industri, bergverk og arbeidsmarkedsbedrifter som utøver industriproduksjon er det et vilkår at virksomheten legger fram bekreftelse på næringsundergruppe (næringskode) fra Enhetsregisteret.
 
@@ -1620,11 +1620,11 @@ Det skal beregnes avgift med redusert avgiftssats for elektrisk kraft til skip i
 
 (1) Registreringsplikten gjelder ikke produsenter som ikke har avgiftspliktig uttak eller levering.
 
-(2) [§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+(2) [§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 17-4-1. Avgiftsfritak for innsatssonen
 
-[§ 17-1-8 andre ledd](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-8/ledd/2) gjelder tilsvarende.
+[§ 17-1-8 andre ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 17-5-1. Avgiftsfritak for enkelte produksjonsanlegg
 
@@ -1654,7 +1654,7 @@ Det skal beregnes avgift med redusert avgiftssats for elektrisk kraft til skip i
 
 ### § 17-6-3. Avgiftsfritak for veksthusnæringen
 
-(1) Det er et vilkår for fritak at den elektriske kraften brukes i forbindelse med selve produksjonsprosessen, jf. [§ 17-1-9](https://lovdata.no/forskrift/2026-11-30-2613/§17-1-9). Dersom det leveres kraft til formål som dels faller innenfor og dels utenfor fritaket, skal kraftforbruket fordeles.
+(1) Det er et vilkår for fritak at den elektriske kraften brukes i forbindelse med selve produksjonsprosessen, jf. [§ 17-1-9](for-2026-11-30-2613-saeravgiftsforskriften.md). Dersom det leveres kraft til formål som dels faller innenfor og dels utenfor fritaket, skal kraftforbruket fordeles.
 
 (2) Den som er registrert kan levere elektrisk kraft uten avgift. Det er et vilkår at nettselskapet har mottatt erklæring om at den elektriske kraften brukes i veksthus med elektrisk varmeanlegg. Erklæringen skal vise fordelingen mellom kraft som er fritatt fra avgift og kraft som brukes til andre formål. Fordelingen skal kunne dokumenteres.
 
@@ -1713,7 +1713,7 @@ Avgiften beregnes per kWh.
 
 ### § 18-2-1. Registrering i Særavgiftsregisteret
 
-[§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+[§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 19. Avgift på oppdrettsfisk
 
@@ -1738,11 +1738,11 @@ Med slakting menes slakting på godkjent slakteri eller tilvirkingsanlegg for ak
 
 (1) Med produsent av avgiftspliktig fisk menes virksomhet som har eller skal ha tillatelse til akvakultur av matfisk av laks, ørret og regnbueørret. Tillatelse til akvakultur omfatter også tillatelse som er gitt til særlige formål, unntatt tillatelser til slaktemerd og fiskeparktillatelser.
 
-(2) [§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+(2) [§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 19-4-1. Vederlagsfri levering for utdeling på veldedig grunnlag
 
-[§ 5-7-1](https://lovdata.no/forskrift/2026-11-30-2613/§5-7-1) gjelder tilsvarende.
+[§ 5-7-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 20. Avgift på viltlevende marine ressurser
 
@@ -1756,11 +1756,11 @@ Avgiften beregnes av brutto salgsbeløp minus den avgift som skal betales til fi
 
 ### § 20-2-1. Registrering i Særavgiftsregisteret
 
-[§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+[§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 20-4-1. Vederlagsfri levering for utdeling på veldedig grunnlag
 
-[§ 5-7-1](https://lovdata.no/forskrift/2026-11-30-2613/§5-7-1) gjelder tilsvarende.
+[§ 5-7-1](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ## Kapittel 21. Dokumentavgift
 
@@ -1782,7 +1782,7 @@ Det skal ikke beregnes avgift for dokument som anmerkes i grunnboken etter [ting
 
 (6) Ved ekspropriasjon inngår de lovbestemte tillegg til erstatningssummen i avgiftsgrunnlaget.
 
-(7) Ved jordskifte etter [jordskiftelova](https://lovdata.no/lov/2013-06-21-100) beregnes avgiften etter reglene i [§ 21-5-1](https://lovdata.no/forskrift/2026-11-30-2613/§21-5-1).
+(7) Ved jordskifte etter [jordskiftelova](https://lovdata.no/lov/2013-06-21-100) beregnes avgiften etter reglene i [§ 21-5-1](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (8) For fast eiendom som overtas av en åsetesberettiget arving til skiftetakst, skal avgiften beregnes av skiftetaksten. Overtas eiendommen av åsetesberettiget arving uten skiftetakst, eller overdras eiendommen av annen slektning i rett nedstigende linje, er avgiftsgrunnlaget tre fjerdedeler av den antatte salgsverdien. Første og andre punktum gjelder kun én overdragelse fra én arvelater til én arving. Ektefeller eller samboere anses som samme arvelater, også om ekteskapet eller samboerskapet er opphørt ved død.
 
@@ -1949,11 +1949,11 @@ Med varebil klasse 1 menes motorvogn som i veimyndighetenes regelverk defineres 
 
 ##### § 22-1-5. Lastebil klasse 1
 
-(1) Med lastebil klasse 1 menes motorvogn som i veimyndighetenes regelverk defineres som N2 og som har tillatt totalvekt under 7 501 kg. Godsrom eller lasteplan må ha lengde under 300 cm eller bredde under 190 cm. I tillegg må kravene i [§ 22-1-4 første](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-4/ledd/1) og [andre ledd](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-4/ledd/2) til setearrangement og beskyttelsesvegg være oppfylt.
+(1) Med lastebil klasse 1 menes motorvogn som i veimyndighetenes regelverk defineres som N2 og som har tillatt totalvekt under 7 501 kg. Godsrom eller lasteplan må ha lengde under 300 cm eller bredde under 190 cm. I tillegg må kravene i [§ 22-1-4 første](for-2026-11-30-2613-saeravgiftsforskriften.md) og [andre ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) til setearrangement og beskyttelsesvegg være oppfylt.
 
 (2) Motorvogn som bare oppfyller kravene i første ledd første og andre punktum, anses som campingbil eller personbil.
 
-(3) [§ 22-1-4 fjerde ledd](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-4/ledd/4) gjelder tilsvarende.
+(3) [§ 22-1-4 fjerde ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ##### § 22-1-6. Campingbil
 
@@ -2049,19 +2049,19 @@ Med varebil klasse 1 menes motorvogn som i veimyndighetenes regelverk defineres 
 
 (1) Avgiftspliktige som er innvilget kreditt etter [skattebetalingsloven § 14-21](../lover/lov-2005-06-17-67-skattebetalingsloven.md) kan ved første gangs registrering i Kjøretøyregisteret av personbil, varebil klasse 1, varebil klasse 2, minibuss klasse 1 og motorsykkel, kreve at engangsavgiften beregnes etter tredje ledd.
 
-(2) Avgiftspliktige som ikke er innvilget kreditt kan inntil 15 virkedager etter at en brukt motorvogn som nevnt i første ledd er registrert for første gang i Kjøretøyregisteret, kreve at avgiften beregnes etter tredje ledd. Dersom avgiften som beregnes etter tredje ledd avviker fra avgiften som beregnes etter [§ 22-1-10](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-10), skal differansen innbetales eller tilbakebetales. Det korrigeres ikke for avvik under 200 kroner.
+(2) Avgiftspliktige som ikke er innvilget kreditt kan inntil 15 virkedager etter at en brukt motorvogn som nevnt i første ledd er registrert for første gang i Kjøretøyregisteret, kreve at avgiften beregnes etter tredje ledd. Dersom avgiften som beregnes etter tredje ledd avviker fra avgiften som beregnes etter [§ 22-1-10](for-2026-11-30-2613-saeravgiftsforskriften.md), skal differansen innbetales eller tilbakebetales. Det korrigeres ikke for avvik under 200 kroner.
 
 (3) Det gjøres fradrag i avgiften for det forholdstall som framkommer ved å sammenholde motorvognens verdi som ny i særavgiftsområdet (inflasjonsjustert historisk nybilpris) med verdien motorvognen har som brukt. Verdien vurderes ut fra tilgjengelige oversikter over bruktbilpriser på det norske markedet. Skattedirektoratet kan fastsette hvilke prislister som skal brukes. Dersom motorvognen har en kjørelengde som avviker vesentlig fra det motorvognens alder tilsier, beregnes et sjablongmessig fradrag eller tillegg i bruktverdien.
 
 (4) Dersom forholdstallet ikke kan bestemmes ut fra prislister, fastsettes forholdstallet av en egen enhet organisert av Skattedirektoratet. Det samme gjelder dersom verdien i prislisten ikke anses å være riktig. Fastsettelsen av dette forholdstallet kan ikke påklages.
 
-(5) [§ 22-1-10 andre ledd](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-10/ledd/2) gjelder tilsvarende.
+(5) [§ 22-1-10 andre ledd](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 #### D. Forholdsmessig engangsavgift ved leie- og leasing
 
 ##### § 22-1-12. Beregning av forholdsmessig engangsavgift
 
-(1) Dersom en motorvogn registreres i Kjøretøyregisteret i henhold til en tidsbegrenset leie- eller leasingkontrakt beregnes avgiften forholdsmessig ut fra kontraktsperioden. Avgiften beregnes med en prosentsats av ordinær avgift tilsvarende bruksfradragssatsen for en periode av samme varighet i [§ 22-1-10](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-10).
+(1) Dersom en motorvogn registreres i Kjøretøyregisteret i henhold til en tidsbegrenset leie- eller leasingkontrakt beregnes avgiften forholdsmessig ut fra kontraktsperioden. Avgiften beregnes med en prosentsats av ordinær avgift tilsvarende bruksfradragssatsen for en periode av samme varighet i [§ 22-1-10](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (2) Søknad om forholdsmessig avgift sendes skattemyndighetene før registrering i Kjøretøyregisteret.
 
@@ -2077,7 +2077,7 @@ Med varebil klasse 1 menes motorvogn som i veimyndighetenes regelverk defineres 
 
 ##### § 22-1-14. Bruk etter kontraktsperioden
 
-(1) Dersom motorvognen brukes i særavgiftsområdet etter utløpet av kontraktsperioden, skal det beregnes avgift som ved en ordinær første gangs registrering i Kjøretøyregisteret og etter de regler og satser som gjelder på tidspunktet kontrakten utløper. Bruksfradrag beregnes etter reglene i [§§ 22-1-10](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-10) og [22-1-11](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-11).
+(1) Dersom motorvognen brukes i særavgiftsområdet etter utløpet av kontraktsperioden, skal det beregnes avgift som ved en ordinær første gangs registrering i Kjøretøyregisteret og etter de regler og satser som gjelder på tidspunktet kontrakten utløper. Bruksfradrag beregnes etter reglene i [§§ 22-1-10](for-2026-11-30-2613-saeravgiftsforskriften.md) og [22-1-11](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (2) Melding om bruk etter kontraktsperioden skal sendes skattemyndighetene senest tre uker før utløpet av kontrakten.
 
@@ -2101,7 +2101,7 @@ Med varebil klasse 1 menes motorvogn som i veimyndighetenes regelverk defineres 
 
 (2) Varebil klasse 2 anses som endret til personbil eller varebil klasse 1 dersom
 
-a. beskyttelsesveggen mellom førerrommet og godsrommet er fjernet slik at setearrangementet eller brønn er frigjort, eller beskyttelsesveggen er flyttet slik at vilkårene i [§ 22-1-4](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-4) ikke er oppfylt
+a. beskyttelsesveggen mellom førerrommet og godsrommet er fjernet slik at setearrangementet eller brønn er frigjort, eller beskyttelsesveggen er flyttet slik at vilkårene i [§ 22-1-4](for-2026-11-30-2613-saeravgiftsforskriften.md) ikke er oppfylt
 b. fester for plate over brønn i godsrommet er brutt eller løsnet, og brønn eller setearrangement er frigjort
 c. fast setearrangement som er egnet for persontransport er montert i godsrommet. Setearrangementet anses som fast når det er festet direkte i kjøretøyets karosseri, gulv eller beskyttelsesvegg, eller når setearrangementet er sikret mot forskyvning ved tilpassing eller ved hjelp av braketter, bøyler, beslag eller lignende festeanordninger. Barneseter anses som setearrangement.
 
@@ -2121,7 +2121,7 @@ c. fast setearrangement som er egnet for persontransport er montert i godsrommet
 
 (1) Det skal beregnes engangsavgift for differansen mellom avgiften på den opprinnelige og den endrede motorvognen. Avgiften beregnes etter de regler og avgiftssatser som gjelder på tidspunktet for endringen. Dersom endringstidspunktet ikke er kjent, legges kontrolltidspunktet eller det tidspunktet offentlig myndighet får kjennskap til endringen til grunn.
 
-(2) Det gis bruksfradrag etter [§ 22-1-10](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-10) basert på motorvognens registreringstid. Registreringstiden regnes fra tidspunktet for første gangs registrering i Kjøretøyregisteret og fram til tidspunktet for endringen av avgiftsmessig status eller avgiftsgrunnlag. Det skal ikke beregnes avgift for motorvogner som er registrert i Kjøretøyregisteret før 1. januar 2014.
+(2) Det gis bruksfradrag etter [§ 22-1-10](for-2026-11-30-2613-saeravgiftsforskriften.md) basert på motorvognens registreringstid. Registreringstiden regnes fra tidspunktet for første gangs registrering i Kjøretøyregisteret og fram til tidspunktet for endringen av avgiftsmessig status eller avgiftsgrunnlag. Det skal ikke beregnes avgift for motorvogner som er registrert i Kjøretøyregisteret før 1. januar 2014.
 
 (3) Den egenvekten som motorvognen ble registrert med ved første gangs registrering i Kjøretøyregisteret, legges til grunn for avgiftsberegningen.
 
@@ -2173,13 +2173,13 @@ c. endring av kjøretøykategori, dersom motorvognen på grunn av endringen midl
 
 (2) Ved omregistrering av motorvognen før det har gått tre år, skal det betales forholdsmessig engangsavgift for det antall måneder som gjenstår av treårsperioden. Avgiften beregnes etter de regler og avgiftssatser som gjaldt på det tidspunktet motorvognen for første gang ble registrert i Kjøretøyregisteret. Del av måned regnes som hel måned.
 
-(3) For motorvogn som er fritatt for avgift som lisensiert rallybil, trial- eller enduromotorsykkel, amatørbygd motorvogn, motorvogn for midlertidig bruk, arvet motorvogn, samt motorvogn som er fritatt etter [§§ 22-8-1](https://lovdata.no/forskrift/2026-11-30-2613/§22-8-1) til [22-8-3](https://lovdata.no/forskrift/2026-11-30-2613/§22-8-3) skal det, dersom betingelsene for avgiftsfritak ikke lenger er oppfylt, betales avgift etter reglene i [§§ 22-1-8](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-8) til [22-1-10](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-10).
+(3) For motorvogn som er fritatt for avgift som lisensiert rallybil, trial- eller enduromotorsykkel, amatørbygd motorvogn, motorvogn for midlertidig bruk, arvet motorvogn, samt motorvogn som er fritatt etter [§§ 22-8-1](for-2026-11-30-2613-saeravgiftsforskriften.md) til [22-8-3](for-2026-11-30-2613-saeravgiftsforskriften.md) skal det, dersom betingelsene for avgiftsfritak ikke lenger er oppfylt, betales avgift etter reglene i [§§ 22-1-8](for-2026-11-30-2613-saeravgiftsforskriften.md) til [22-1-10](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (4) Dersom en drosje som ved første gangs registrering i Kjøretøyregisteret var omfattet av daværende avgiftsgruppe k tas ut av drosjevirksomhet før det har gått tre år etter første gangs registrering, skal det betales tillegg i engangsavgiften etter reglene i andre ledd.
 
 (5) Det skal ikke beregnes avgift dersom motorvognen vrakes eller utføres fra særavgiftsområdet.
 
-### [§ 22-3](https://lovdata.no/forskrift/2026-11-30-2613/§22-3). Tilbakebetaling av avgift ved utførsel av motorvogn
+### [§ 22-3](for-2026-11-30-2613-saeravgiftsforskriften.md). Tilbakebetaling av avgift ved utførsel av motorvogn
 
 #### § 22-3-1. Tilbakebetaling av engangsavgift og vrakpantavgift
 
@@ -2193,7 +2193,7 @@ c. endring av kjøretøykategori, dersom motorvognen på grunn av endringen midl
 
 #### § 22-3-2. Beregning av tilbakebetalingsbeløpet
 
-(1) Tilbakebetalingsbeløpet skal tilsvare den innbetalte engangsavgiften og vrakpantavgiften med bruksfradrag etter [§§ 22-1-10](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-10) eller [22-1-11](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-11). Krav om alternativ beregning av bruksfradraget etter [§ 22-1-11](https://lovdata.no/forskrift/2026-11-30-2613/§22-1-11) må framsettes samtidig med søknad om tilbakebetaling.
+(1) Tilbakebetalingsbeløpet skal tilsvare den innbetalte engangsavgiften og vrakpantavgiften med bruksfradrag etter [§§ 22-1-10](for-2026-11-30-2613-saeravgiftsforskriften.md) eller [22-1-11](for-2026-11-30-2613-saeravgiftsforskriften.md). Krav om alternativ beregning av bruksfradraget etter [§ 22-1-11](for-2026-11-30-2613-saeravgiftsforskriften.md) må framsettes samtidig med søknad om tilbakebetaling.
 
 (2) Utførselsdeklarasjonens dato legges til grunn for beregningen dersom denne foreligger.
 
@@ -2301,7 +2301,7 @@ Søknad om fritak sendes skattemyndighetene.
 
 (1) Tomånedersfristen regnes fra den dato kjøretøyet registreres i Kjøretøyregisteret til og med samme dato i andre etterfølgende måned. I mangel av tilsvarende dato løper fristen ut på månedens siste dag. Ender fristen på en lørdag, helgedag eller dag som er likestilt med helgedag, forlenges fristen til neste virkedag.
 
-(2) Fritaket gjelder ikke dersom foregående omregistrering var fritatt for avgift etter [særavgiftsloven §§ 23-3](../lover/lov-2026-06-19-41-saeravgiftsloven.md), [23-4](../lover/lov-2026-06-19-41-saeravgiftsloven.md), [23-6](../lover/lov-2026-06-19-41-saeravgiftsloven.md) eller [23-7](../lover/lov-2026-06-19-41-saeravgiftsloven.md), eller [§§ 23-9-1](https://lovdata.no/forskrift/2026-11-30-2613/§23-9-1) til [23-9-3](https://lovdata.no/forskrift/2026-11-30-2613/§23-9-3) i denne forskriften.
+(2) Fritaket gjelder ikke dersom foregående omregistrering var fritatt for avgift etter [særavgiftsloven §§ 23-3](../lover/lov-2026-06-19-41-saeravgiftsloven.md), [23-4](../lover/lov-2026-06-19-41-saeravgiftsloven.md), [23-6](../lover/lov-2026-06-19-41-saeravgiftsloven.md) eller [23-7](../lover/lov-2026-06-19-41-saeravgiftsloven.md), eller [§§ 23-9-1](for-2026-11-30-2613-saeravgiftsforskriften.md) til [23-9-3](for-2026-11-30-2613-saeravgiftsforskriften.md) i denne forskriften.
 
 (3) Det refunderes også avgift for kjøretøy som er avregistrert innen to måneder etter siste registrering og blir levert til vraking på offentlig godkjent oppsamlingsplass for bilvrak. Refusjon kan gis siste registrerte eier etter søknad til skattemyndighetene.
 
@@ -2363,7 +2363,7 @@ Kjøretøy som registreres på Den nordiske investeringsbank og som er nødvendi
 
 ### § 24-1-5. Vektgradert årsavgift – endret avgiftsgrunnlag
 
-(1) Dersom kjøretøyets avgiftsgrunnlag endres i løpet av perioden slik at det kommer i en avgiftsgruppe med høyere avgift, skal det beregnes avgift etter [§ 24-1-1 andre ledd](https://lovdata.no/forskrift/2026-11-30-2613/§24-1-1/ledd/2).
+(1) Dersom kjøretøyets avgiftsgrunnlag endres i løpet av perioden slik at det kommer i en avgiftsgruppe med høyere avgift, skal det beregnes avgift etter [§ 24-1-1 andre ledd](for-2026-11-30-2613-saeravgiftsforskriften.md).
 
 (2) Dersom kjøretøyet endres i løpet av perioden slik at det gir lavere avgift, gis dette virkning for påfølgende måned.
 
@@ -2444,7 +2444,7 @@ Det skal ikke beregnes avgift for motorvogn som er levert til offentlig godkjent
 
 ### § 25-2-1. Registrering i Særavgiftsregisteret
 
-[§ 2-3-2 første ledd andre punktum](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-2/ledd/1/setning/2) og [§ 2-3-4](https://lovdata.no/forskrift/2026-11-30-2613/§2-3-4) gjelder tilsvarende.
+[§ 2-3-2 første ledd andre punktum](for-2026-11-30-2613-saeravgiftsforskriften.md) og [§ 2-3-4](for-2026-11-30-2613-saeravgiftsforskriften.md) gjelder tilsvarende.
 
 ### § 25-5-1. Avgiftsfritak for stjålet motorvogn
 

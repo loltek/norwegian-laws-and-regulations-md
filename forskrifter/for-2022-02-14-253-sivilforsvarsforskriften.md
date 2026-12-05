@@ -315,7 +315,7 @@ b. lagfører (grad 9): 0,1 % av G
 c. nestleder (grad 8): 0,2 % av G
 d. leder (grad 7): 0,3 % av G.
 
-***Endres** ved forskrift [2 des 2026 nr. 2617](https://lovdata.no/forskrift/2026-12-02-2617) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [2 des 2026 nr. 2617](for-2026-12-02-2617-endr-i-sivilforsvarsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 33. Godtgjøring for tapt arbeidsinntekt ved tjeneste
 

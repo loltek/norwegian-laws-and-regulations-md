@@ -36,7 +36,7 @@ g. *krainerbier*: honningbier av rasen *Apis mellifera carnica*.
 
 ## § 3. Beskyttelse av parestasjoner
 
-Norges Birøkterlag kan søke Mattilsynet om å beskytte en parestasjon ved å gjøre restriksjonene i [§ 4](https://lovdata.no/forskrift/2026-11-27-2618/§4) gjeldende i et område med opptil 20 kilometers radius rundt parestasjonen.
+Norges Birøkterlag kan søke Mattilsynet om å beskytte en parestasjon ved å gjøre restriksjonene i [§ 4](for-2026-11-27-2618-biavlsforskriften.md) gjeldende i et område med opptil 20 kilometers radius rundt parestasjonen.
 
 Søknaden skal være faglig begrunnet og inneholde:
 
@@ -45,17 +45,17 @@ b. opplysninger om parestasjonens beliggenhet eller registreringsnummer,
 c. dokumentasjon som bekrefter at grunneieren har gitt samtykke til å opprette parestasjonen, og
 d. en beskrivelse av området som ønskes restriksjonsbelagt og inntegning av området på kart.
 
-Mattilsynet kan innvilge søknaden dersom det ikke er registrert andre bigårdsplasser i området fra før eller dersom birøktere som har registrerte bigårdsplasser i området fra før kan unntas fra forbudene i [§ 4 annet](https://lovdata.no/forskrift/2026-11-27-2618/§4/ledd/2) og [tredje ledd](https://lovdata.no/forskrift/2026-11-27-2618/§4/ledd/3), jf. [§ 4 femte ledd](https://lovdata.no/forskrift/2026-11-27-2618/§4/ledd/5).
+Mattilsynet kan innvilge søknaden dersom det ikke er registrert andre bigårdsplasser i området fra før eller dersom birøktere som har registrerte bigårdsplasser i området fra før kan unntas fra forbudene i [§ 4 annet](for-2026-11-27-2618-biavlsforskriften.md) og [tredje ledd](for-2026-11-27-2618-biavlsforskriften.md), jf. [§ 4 femte ledd](for-2026-11-27-2618-biavlsforskriften.md).
 
-Mattilsynet lister opp beskyttede parestasjoner og de restriksjonsbelagte områdene rundt disse i [vedlegg I](https://lovdata.no/forskrift/2026-11-27-2618/vedleggI).
+Mattilsynet lister opp beskyttede parestasjoner og de restriksjonsbelagte områdene rundt disse i [vedlegg I](for-2026-11-27-2618-biavlsforskriften.md).
 
-Norges Birøkterlag skal informere Mattilsynet snarest mulig dersom en parestasjon på listen i [vedlegg I](https://lovdata.no/forskrift/2026-11-27-2618/vedleggI) ikke skal brukes i avlsarbeidet lenger.
+Norges Birøkterlag skal informere Mattilsynet snarest mulig dersom en parestasjon på listen i [vedlegg I](for-2026-11-27-2618-biavlsforskriften.md) ikke skal brukes i avlsarbeidet lenger.
 
-Etter å ha fått informasjon som angitt i femte ledd, kan Mattilsynet fjerne parestasjonen og det restriksjonsbelagte området rundt den fra listen i [vedlegg I](https://lovdata.no/forskrift/2026-11-27-2618/vedleggI) uten forutgående høring.
+Etter å ha fått informasjon som angitt i femte ledd, kan Mattilsynet fjerne parestasjonen og det restriksjonsbelagte området rundt den fra listen i [vedlegg I](for-2026-11-27-2618-biavlsforskriften.md) uten forutgående høring.
 
 ## § 4. Restriksjoner på hold og flytting av honningbier mv. i områder rundt beskyttede parestasjoner
 
-Det er kun tillatt å flytte honningbier til en beskyttet parestasjon på listen i [vedlegg I](https://lovdata.no/forskrift/2026-11-27-2618/vedleggI) dersom det skjer under kontroll av Norges Birøkterlag.
+Det er kun tillatt å flytte honningbier til en beskyttet parestasjon på listen i [vedlegg I](for-2026-11-27-2618-biavlsforskriften.md) dersom det skjer under kontroll av Norges Birøkterlag.
 
 Det er forbudt å holde honningbier i det restriksjonsbelagte området rundt en beskyttet parestasjon.
 
@@ -74,16 +74,16 @@ Søknaden skal være faglig begrunnet og inneholde:
 a. opplysninger om hvilken rase av honningbier det drives reinavl på i området,
 b. en beskrivelse av områdets avgrensning og inntegning av området på kart,
 c. en bekreftelse for at det er minst én parestasjon i aktiv drift i området, samt opplysninger om parestasjonenes beliggenhet eller registreringsnummer,
-d. en bekreftelse for at minst en kyndig person skal ha ansvaret for å utføre raserenhetsmålinger som kreves etter [§ 7](https://lovdata.no/forskrift/2026-11-27-2618/§7) eller [§ 8](https://lovdata.no/forskrift/2026-11-27-2618/§8), samt denne eller disse personenes navn og kontaktopplysninger, og
-e. en bekreftelse fra det store flertallet av birøktere som har registrerte bigårdsplasser i området om at de har gjort seg kjent med bestemmelsene i [§ 6](https://lovdata.no/forskrift/2026-11-27-2618/§6) og [§ 7](https://lovdata.no/forskrift/2026-11-27-2618/§7) og stiller seg bak søknaden.
+d. en bekreftelse for at minst en kyndig person skal ha ansvaret for å utføre raserenhetsmålinger som kreves etter [§ 7](for-2026-11-27-2618-biavlsforskriften.md) eller [§ 8](for-2026-11-27-2618-biavlsforskriften.md), samt denne eller disse personenes navn og kontaktopplysninger, og
+e. en bekreftelse fra det store flertallet av birøktere som har registrerte bigårdsplasser i området om at de har gjort seg kjent med bestemmelsene i [§ 6](for-2026-11-27-2618-biavlsforskriften.md) og [§ 7](for-2026-11-27-2618-biavlsforskriften.md) og stiller seg bak søknaden.
 
-Mattilsynet kan innvilge søknaden for en tidsavgrenset periode og lister opp områder med status som reinavlsområde i [vedlegg II](https://lovdata.no/forskrift/2026-11-27-2618/vedleggII).
+Mattilsynet kan innvilge søknaden for en tidsavgrenset periode og lister opp områder med status som reinavlsområde i [vedlegg II](for-2026-11-27-2618-biavlsforskriften.md).
 
-Norges Birøkterlag skal utarbeide og oppdatere en samlet oversikt over parestasjonene som er i aktiv drift og navnet og kontaktopplysningene til de kyndige personene som har ansvaret for å utføre raserenhetsmålinger i reinavlsområdene på listen i [vedlegg II](https://lovdata.no/forskrift/2026-11-27-2618/vedleggII). Oversikten skal offentliggjøres på Norges Birøkterlags nettside.
+Norges Birøkterlag skal utarbeide og oppdatere en samlet oversikt over parestasjonene som er i aktiv drift og navnet og kontaktopplysningene til de kyndige personene som har ansvaret for å utføre raserenhetsmålinger i reinavlsområdene på listen i [vedlegg II](for-2026-11-27-2618-biavlsforskriften.md). Oversikten skal offentliggjøres på Norges Birøkterlags nettside.
 
-Norges Birøkterlag skal informere Mattilsynet snarest mulig dersom vilkårene i annet ledd bokstav c–e ikke lenger er oppfylt i et reinavlsområde på listen i [vedlegg II](https://lovdata.no/forskrift/2026-11-27-2618/vedleggII). Det samme gjelder dersom det ikke utføres raserenhetsmålinger i området i samsvar med [§ 7](https://lovdata.no/forskrift/2026-11-27-2618/§7).
+Norges Birøkterlag skal informere Mattilsynet snarest mulig dersom vilkårene i annet ledd bokstav c–e ikke lenger er oppfylt i et reinavlsområde på listen i [vedlegg II](for-2026-11-27-2618-biavlsforskriften.md). Det samme gjelder dersom det ikke utføres raserenhetsmålinger i området i samsvar med [§ 7](for-2026-11-27-2618-biavlsforskriften.md).
 
-Etter å ha mottatt slik informasjon kan Mattilsynet oppheve områdets status som reinavlsområde ved å fjerne det fra listen i [vedlegg II](https://lovdata.no/forskrift/2026-11-27-2618/vedleggII) uten forutgående høring.
+Etter å ha mottatt slik informasjon kan Mattilsynet oppheve områdets status som reinavlsområde ved å fjerne det fra listen i [vedlegg II](for-2026-11-27-2618-biavlsforskriften.md) uten forutgående høring.
 
 ## § 6. Hold av honningbier i et reinavlsområde
 
@@ -101,9 +101,9 @@ Norges Birøkterlag skal sørge for at det årlig utføres raserenhetsmålinger 
 
 Dersom birøktere i et reinavlsområde ikke tar ut og sender inn bieprøver som er nødvendige for å utføre målingene når Norges Birøkterlag ber om det, kan Norges Birøkterlag sørge for prøveuttaket selv.
 
-Raserenhetsmålingene skal utføres ved at en kyndig person måler og beregner kubitalindeks hos biene i prøver som er fordelt og tatt fra bifolkene i samsvar med [vedlegg III](https://lovdata.no/forskrift/2026-11-27-2618/vedleggIII) del 1.
+Raserenhetsmålingene skal utføres ved at en kyndig person måler og beregner kubitalindeks hos biene i prøver som er fordelt og tatt fra bifolkene i samsvar med [vedlegg III](for-2026-11-27-2618-biavlsforskriften.md) del 1.
 
-Dersom målingene viser at kubitalindeks hos biene i prøven fra et bifolk ikke oppfyller kravene som er fastsatt for raserene bier i [vedlegg III](https://lovdata.no/forskrift/2026-11-27-2618/vedleggIII) del 2, skal birøkteren snarest mulig og senest 1. juli året etter skifte ut bidronningen med en raseren bidronning, flytte bifolket ut av reinavlsområdet eller avlive bifolket.
+Dersom målingene viser at kubitalindeks hos biene i prøven fra et bifolk ikke oppfyller kravene som er fastsatt for raserene bier i [vedlegg III](for-2026-11-27-2618-biavlsforskriften.md) del 2, skal birøkteren snarest mulig og senest 1. juli året etter skifte ut bidronningen med en raseren bidronning, flytte bifolket ut av reinavlsområdet eller avlive bifolket.
 
 ## § 8. Tilsyn og vedtak
 
@@ -121,15 +121,15 @@ Brudd på denne forskriften eller enkeltvedtak etter forskriften, er straffbart 
 
 ## § 11. Overgangsbestemmelser
 
-Norges Birøkterlag skal for reinavlsområdene som var oppført på listen i [vedlegg II](https://lovdata.no/forskrift/2026-11-27-2618/vedleggII) da forskriften trådte i kraft utarbeide og offentliggjøre oversikten med opplysningene som kreves etter [§ 5 fjerde ledd](https://lovdata.no/forskrift/2026-11-27-2618/§5/ledd/4) og listen over kontaktpersoner som kreves etter [§ 6 fjerde ledd](https://lovdata.no/forskrift/2026-11-27-2618/§6/ledd/4) innen 1. mars 2027.
+Norges Birøkterlag skal for reinavlsområdene som var oppført på listen i [vedlegg II](for-2026-11-27-2618-biavlsforskriften.md) da forskriften trådte i kraft utarbeide og offentliggjøre oversikten med opplysningene som kreves etter [§ 5 fjerde ledd](for-2026-11-27-2618-biavlsforskriften.md) og listen over kontaktpersoner som kreves etter [§ 6 fjerde ledd](for-2026-11-27-2618-biavlsforskriften.md) innen 1. mars 2027.
 
 ## § 12. Ikrafttredelse
 
 Denne forskriften trer i kraft fra den blir kunngjort i Norsk Lovtidend.
 
-Fra samme tidspunkt oppheves [forskrift 18. april 2001 nr. 426 om avlsfremmende tiltak på bier](for-2001-04-18-426-forskrift-om-avlsfremmende-tiltak-paa-bier.md) og Landbruks- og matdepartementets godkjenning 6. mai 2013 av Norges Birøkterlags bestemmelser 18. april 2001 om bihold innenfor reinavlsområder.
+Fra samme tidspunkt oppheves [forskrift 18. april 2001 nr. 426 om avlsfremmende tiltak på bier](https://lovdata.no/forskrift/2001-04-18-426) og Landbruks- og matdepartementets godkjenning 6. mai 2013 av Norges Birøkterlags bestemmelser 18. april 2001 om bihold innenfor reinavlsområder.
 
-## Vedlegg I. Liste over beskyttede parestasjoner og restriksjonsbelagte områder rundt disse, jf. [§ 3](https://lovdata.no/forskrift/2026-11-27-2618/§3)
+## Vedlegg I. Liste over beskyttede parestasjoner og restriksjonsbelagte områder rundt disse, jf. [§ 3](for-2026-11-27-2618-biavlsforskriften.md)
 
 | *Parestasjon* | *Parestasjonens beliggenhet* *(GPS-koordinater)* | *Restriksjonsbelagt område rundt parestasjonen* |
 | --- | --- | --- |
@@ -139,7 +139,7 @@ Fra samme tidspunkt oppheves [forskrift 18. april 2001 nr. 426 om avlsfremmende 
 | Jomfruland, Telemark | Lengdegrad: 9.60191° Breddegrad: 58.87338° | Restriksjonsbelagt område i Kragerø kommune er: Jomfruland, Arøy, Buholmen og Oterøy, unntatt det området av Oterøy som strekker seg en kilometer fra øyas vestligste punkt. Restriksjonsbelagt område i Kragerø kommune er i tillegg: Langøy, Gumøy, Bærøy, Skåtøy, Ærøy og Stråholmen samt den vestlige del av Oterøy som ikke inngår i området beskrevet i forrige avsnitt. I dette området er det likevel tillatt å holde brune bier. |
 | Korsneset, Bergen, Vestland | Lengdegrad: 5.26676° Breddegrad: 60.22084° | Restriksjonsbelagt område er hele halvøya Korsneset avgrenset av en rett linje mellom Hovdavika og Nordvika mot nord-øst. |
 
-## Vedlegg II. Områder med status som reinavlsområde, jf. [§ 5](https://lovdata.no/forskrift/2026-11-27-2618/§5)
+## Vedlegg II. Områder med status som reinavlsområde, jf. [§ 5](for-2026-11-27-2618-biavlsforskriften.md)
 
 Reinavlsområdet for krainerbier i Akershus omfatter Hurdal kommune. Statusen gjelder fram til 31. desember 2037.
 
@@ -157,13 +157,13 @@ Reinavlsområdet for brune bier i Buskerud omfatter kommunene Ål og Hol. Status
 
 Reinavlsområdet for krainerbier i Nordland omfatter kommunene Bodø, Fauske, Saltdal og Sørfold. Statusen gjelder fram til 31. desember 2037.
 
-## Vedlegg III. Raserenhetsmåling i reinavlsområder, jf. [§ 7](https://lovdata.no/forskrift/2026-11-27-2618/§7)
+## Vedlegg III. Raserenhetsmåling i reinavlsområder, jf. [§ 7](for-2026-11-27-2618-biavlsforskriften.md)
 
 ### Del 1. Prøvetaking
 
 1. ***Fordeling og omfang av prøver***
 
-   For raserenhetsmåling som kreves etter [§ 7](https://lovdata.no/forskrift/2026-11-27-2618/§7) skal det tas bieprøver fra
+   For raserenhetsmåling som kreves etter [§ 7](for-2026-11-27-2618-biavlsforskriften.md) skal det tas bieprøver fra
    a. minst 50 % av bigårdene i reinavlsområdet som ligger nærmere enn tre kilometer målt i luftlinje fra registrerte bigårdsplasser utenfor reinavlsområdet. I hver av bigårdene skal det tas prøve fra minst 15 % av bifolkene, herunder alle bifolk som har fått nye bidronninger i løpet av det siste året,
    b. alle bifolk som brukes som dronegivere på parestasjoner.
 2. ***Prøvemateriale***

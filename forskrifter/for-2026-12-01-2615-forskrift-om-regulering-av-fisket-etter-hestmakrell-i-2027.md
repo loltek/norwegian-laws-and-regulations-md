@@ -16,11 +16,11 @@ Det er forbudt for norske fartøy å fiske og lande hestmakrell (taggmakrell) i 
 
 ## § 2. Totalkvote
 
-Uten hinder av [§ 1](https://lovdata.no/forskrift/2026-12-01-2615/§1) kan norske fartøy med adgang til å delta, fiske og lande totalt 34 066 tonn hestmakrell i Norges territorialfarvann, økonomiske sone, fiskerisonen ved Jan Mayen, fiskevernsonen ved Svalbard og i internasjonalt farvann.
+Uten hinder av [§ 1](for-2026-12-01-2615-forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande totalt 34 066 tonn hestmakrell i Norges territorialfarvann, økonomiske sone, fiskerisonen ved Jan Mayen, fiskevernsonen ved Svalbard og i internasjonalt farvann.
 
 ## § 3. Bifangst
 
-Uten hinder av [§ 1](https://lovdata.no/forskrift/2026-12-01-2615/§1) er det tillatt å ha hestmakrell som bifangst ved fiske etter andre arter.
+Uten hinder av [§ 1](for-2026-12-01-2615-forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027.md) er det tillatt å ha hestmakrell som bifangst ved fiske etter andre arter.
 
 ## § 4. Overføring av fangst
 

@@ -45,23 +45,23 @@ i. *Tvangsstyring:* et system der tilhengerens aksler styres automatisk når vin
 
 ### § 1-4. Hovedregel
 
-(1) Bruk av kjøretøy og kjøretøykombinasjoner på offentlig veg er tillatt etter alminnelige bestemmelser om vekter i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2) og lengder og bredder i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(1) Bruk av kjøretøy og kjøretøykombinasjoner på offentlig veg er tillatt etter alminnelige bestemmelser om vekter i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og lengder og bredder i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (2) På vegstrekninger i Bk10 som er oppført med tillatt vogntoglengde 19,50 meter i veglister for normaltransport kan internasjonal transport i stedet utføres med vekter og dimensjoner i henhold til direktiv [96/53/EF](https://lovdata.no/eu/31996l0053) som endret ved direktiv [2002/7/EF](https://lovdata.no/eu/32002l0007), direktiv [(EU) 2015/719](https://lovdata.no/eu/32015l0719) og forordning [(EU) 2019/1242](https://lovdata.no/eu/32019r1242).
 
 (3) Utvidede bestemmelser for følgende typer transport, kjøretøy og kjøretøykombinasjoner gjelder:
 
-a. tømmervogntog, modulvogntog og 24-metersvogntog, som angitt i [kapittel 4](https://lovdata.no/forskrift/2026-11-30-2619/kap4)
-b. transport av husmoduler, 2 båter og kjøretøy, som angitt i [kapittel 5](https://lovdata.no/forskrift/2026-11-30-2619/kap5)
-c. motorredskap, som angitt i [kapittel 6](https://lovdata.no/forskrift/2026-11-30-2619/kap6)
-d. mobilkran, betongpumpebil og liftbil, som angitt i [kapittel 7](https://lovdata.no/forskrift/2026-11-30-2619/kap7)
-e. transport av udelbart gods, som angitt i [kapittel 8](https://lovdata.no/forskrift/2026-11-30-2619/kap8)
-f. andre transporter, kjøretøy og utstyr, som angitt i [kapittel 9](https://lovdata.no/forskrift/2026-11-30-2619/kap9)
-g. transport av havarert kjøretøy med bergingsbil, som angitt i [kapittel 11](https://lovdata.no/forskrift/2026-11-30-2619/kap11).
+a. tømmervogntog, modulvogntog og 24-metersvogntog, som angitt i [kapittel 4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. transport av husmoduler, 2 båter og kjøretøy, som angitt i [kapittel 5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. motorredskap, som angitt i [kapittel 6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+d. mobilkran, betongpumpebil og liftbil, som angitt i [kapittel 7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+e. transport av udelbart gods, som angitt i [kapittel 8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+f. andre transporter, kjøretøy og utstyr, som angitt i [kapittel 9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+g. transport av havarert kjøretøy med bergingsbil, som angitt i [kapittel 11](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(4) Transport etter [kapittel 5](https://lovdata.no/forskrift/2026-11-30-2619/kap5), [6](https://lovdata.no/forskrift/2026-11-30-2619/kap6), [7](https://lovdata.no/forskrift/2026-11-30-2619/kap7), [8](https://lovdata.no/forskrift/2026-11-30-2619/kap8) og [§§ 9-5](https://lovdata.no/forskrift/2026-11-30-2619/§9-5), [9-8](https://lovdata.no/forskrift/2026-11-30-2619/§9-8) og [9-9](https://lovdata.no/forskrift/2026-11-30-2619/§9-9) må følge tilleggskravene i [kapittel 10](https://lovdata.no/forskrift/2026-11-30-2619/kap10) om lange, brede og tunge transporter.
+(4) Transport etter [kapittel 5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), [6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), [7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), [8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [§§ 9-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), [9-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [9-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) må følge tilleggskravene i [kapittel 10](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) om lange, brede og tunge transporter.
 
-(5) Vegmyndighetenes anledning til å gi bruksklasse for vinter og restriksjoner ved teleløsning og andre særlige forhold følger av [kapittel 12](https://lovdata.no/forskrift/2026-11-30-2619/kap12).
+(5) Vegmyndighetenes anledning til å gi bruksklasse for vinter og restriksjoner ved teleløsning og andre særlige forhold følger av [kapittel 12](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (6) I tillegg til de vektreglene som gjelder i denne forskriften, gjelder følgende:
 
@@ -126,7 +126,7 @@ d. *Tilleggsvekt:* økning i tillatt vekt som gis for å kompensere for den ekst
 
 (1) Vegliste for normaltransport angir bruksklasse for kjøring etter dette kapittelet.
 
-(2) Vegliste for tømmertransport angir bruksklasse på vegstrekninger som er tillatt for vogntog med totalvekt større enn 50 tonn etter [§ 2-9](https://lovdata.no/forskrift/2026-11-30-2619/§2-9).
+(2) Vegliste for tømmertransport angir bruksklasse på vegstrekninger som er tillatt for vogntog med totalvekt større enn 50 tonn etter [§ 2-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (3) For vegstrekninger angitt som Bk10/42 i veglistene, gjelder følgende vekter:
 
@@ -135,15 +135,15 @@ b. totalvekter som for BkT8/40.
 
 ### § 2-3. Tillatt last fra hver aksel og last fra akselkombinasjoner
 
-(1) [Tabell 2.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-1) angir tillatt last fra hver aksel på vegstrekninger i de forskjellige bruksklassene.
+(1) [Tabell 2.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt last fra hver aksel på vegstrekninger i de forskjellige bruksklassene.
 
-(2) [Tabell 2.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-2) angir tillatt last fra 2 aksler (boggi) på vegstrekninger i de forskjellige bruksklassene.
+(2) [Tabell 2.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt last fra 2 aksler (boggi) på vegstrekninger i de forskjellige bruksklassene.
 
-(3) [Tabell 2.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-3) angir tillatt last fra 3 aksler (trippelboggi) på vegstrekninger i de forskjellige bruksklassene.
+(3) [Tabell 2.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt last fra 3 aksler (trippelboggi) på vegstrekninger i de forskjellige bruksklassene.
 
 ### § 2-4. Tillatte totalvekter for motorvogn unntatt buss
 
-(1) [Tabell 2.4](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-4) angir tillatt totalvekt for motorvogn på vegstrekninger i de forskjellige bruksklassene.
+(1) [Tabell 2.4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt totalvekt for motorvogn på vegstrekninger i de forskjellige bruksklassene.
 
 (2) På vegstrekninger i Bk10/50 kan totalvekten økes i følgende tilfeller:
 
@@ -151,7 +151,7 @@ a. med tilleggsvekt inntil 1 tonn for nullutslippskjøretøy med 2 aksler
 b. med tilleggsvekt inntil 2 tonn for nullutslippskjøretøy med 3 aksler hvor bakakslene er 19-tonnsboggi
 c. med tilleggsvekt inntil 1 tonn for kjøretøy som bruker alternativt drivstoff med 3 aksler hvor bakakslene er 19-tonnsboggi.
 
-(3) For motorvogn med 4 eller flere aksler, økes tillatt totalvekt som angitt i [Tabell 2.5](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-5) dersom motorvognen oppfyller følgende vilkår:
+(3) For motorvogn med 4 eller flere aksler, økes tillatt totalvekt som angitt i [Tabell 2.5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) dersom motorvognen oppfyller følgende vilkår:
 
 a. minst 5,40 meter avstand fra første til siste aksel
 b. 19-tonnsboggi
@@ -159,7 +159,7 @@ c. 2 styrende aksler der den ene kan være friksjonsstyrt.
 
 ### § 2-5. Tillatte totalvekter for buss
 
-(1) [Tabell 2.6](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-6) angir tillatt totalvekt for buss på vegstrekninger i de forskjellige bruksklassene.
+(1) [Tabell 2.6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt totalvekt for buss på vegstrekninger i de forskjellige bruksklassene.
 
 (2) På vegstrekninger i Bk10/50 kan totalvekten økes i følgende tilfeller for buss med 3 aksler hvor bakakslene er 19-tonnsboggi og leddbuss:
 
@@ -168,20 +168,20 @@ b. med tilleggsvekt inntil 1 tonn for kjøretøy som bruker alternativt drivstof
 
 ### § 2-6. Tillatte totalvekter for slepvogn, dolly med semitrailer og påhengsvogn
 
-(1) [Tabell 2.7](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-7) angir tillatt totalvekt for slepvogn og for dolly med semitrailer på vegstrekninger i de forskjellige bruksklassene.
+(1) [Tabell 2.7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt totalvekt for slepvogn og for dolly med semitrailer på vegstrekninger i de forskjellige bruksklassene.
 
-(2) [Tabell 2.8](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-8) angir tillatt totalvekt for påhengsvogn på vegstrekninger i de forskjellige bruksklassene.
+(2) [Tabell 2.8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt totalvekt for påhengsvogn på vegstrekninger i de forskjellige bruksklassene.
 
 ### § 2-7. Tillatte totalvekter for semitrailer
 
-(1) [Tabell 2.8](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-8) angir tillatt totalvekt for semitrailer på vegstrekninger i de forskjellige bruksklassene. For semitrailer regnes totalvekten som summen av lasten fra hver aksel og fra akselkombinasjoner.
+(1) [Tabell 2.8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatt totalvekt for semitrailer på vegstrekninger i de forskjellige bruksklassene. For semitrailer regnes totalvekten som summen av lasten fra hver aksel og fra akselkombinasjoner.
 
-(2) For semitrailer med 2 aksler økes tillatt totalvekt som angitt i [Tabell 2.9](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-9) dersom semitraileren har
+(2) For semitrailer med 2 aksler økes tillatt totalvekt som angitt i [Tabell 2.9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) dersom semitraileren har
 
 a. avstand mellom akslene på 1,80 meter eller større
 b. tvillingmonterte hjul der den siste akselen er tvangsstyrt.
 
-(3) For semitrailer med 3 aksler økes tillatt totalvekt som angitt i [Tabell 2.10](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-10) dersom semitraileren har
+(3) For semitrailer med 3 aksler økes tillatt totalvekt som angitt i [Tabell 2.10](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) dersom semitraileren har
 
 a. 2 faste aksler med avstand mellom 1,30–1,79 meter
 b. en etterfølgende aksel i avstand på 1,80 meter eller større, som er tvangsstyrt
@@ -191,26 +191,26 @@ c. tvillingmonterte hjul på minst de faste akslene.
 
 (1) For vogntog bestående av motorvogn med slepvogn eller dolly med semitrailer er tillatt totalvekt
 
-a. for motorvogn med 2 aksler som angitt i [Tabell 2.11](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-11)
-b. for motorvogn med 3 aksler som angitt i [Tabell 2.12](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-12)
-c. for motorvogn med 4 eller flere aksler som angitt i [Tabell 2.13](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-13).
+a. for motorvogn med 2 aksler som angitt i [Tabell 2.11](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. for motorvogn med 3 aksler som angitt i [Tabell 2.12](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. for motorvogn med 4 eller flere aksler som angitt i [Tabell 2.13](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (2) For vogntog bestående av motorvogn med påhengsvogn og semitrailer er tillatt totalvekt
 
-a. for motorvogn med 2 aksler som angitt i [Tabell 2.14](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-14)
-b. for motorvogn med 3 aksler som angitt i [Tabell 2.15](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-15)
-c. for motorvogn med 4 eller flere aksler som angitt i [Tabell 2.16](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-16).
+a. for motorvogn med 2 aksler som angitt i [Tabell 2.14](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. for motorvogn med 3 aksler som angitt i [Tabell 2.15](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. for motorvogn med 4 eller flere aksler som angitt i [Tabell 2.16](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 2-9. Tillatte totalvekter for vogntog bestående av motorvogn med slepvogn på vegstrekninger i Bk10/60
 
 (1) Større totalvekt enn 50 tonn er tillatt på vegstrekninger som i vegliste for tømmertransport har bruksklasse Bk10/60 og tillatt vogntoglengde 19,50, 22,00 og 24,00 meter for vogntog som
 
 a. består av motorvogn N2 og N3 og slepvogn O3 og O4
-b. oppfyller tillatte kjøretøy- og vogntoglengder, lastlengder og sporingskrav i [§ 3-6](https://lovdata.no/forskrift/2026-11-30-2619/§3-6)
+b. oppfyller tillatte kjøretøy- og vogntoglengder, lastlengder og sporingskrav i [§ 3-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 c. har minsteavstand 3,70 meter eller større
 d. har 6 eller 7 aksler.
 
-(2) Tillatt totalvekt er angitt i [Tabell 2.17](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-2-17) for vogntog som oppfyller vilkårene i første ledd.
+(2) Tillatt totalvekt er angitt i [Tabell 2.17](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) for vogntog som oppfyller vilkårene i første ledd.
 
 (3) Tillatt totalvekt for motorvogn som inngår i vogntog som angitt i første ledd er
 
@@ -227,17 +227,17 @@ Vegliste for normaltransport angir tillatt vogntoglengde for de ulike vegstrekni
 
 (1) Tillatt lengde for motorvogn unntatt buss er 12,00 meter.
 
-(2) Motorvognen skal oppfylle sporingskrav klasse 1 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1).
+(2) Motorvognen skal oppfylle sporingskrav klasse 1 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 3-3. Tillatte lengder for buss
 
-(1) [Tabell 3.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-3-1) angir tillatte lengder for buss ved kjøring på de ulike vegstrekningene.
+(1) [Tabell 3.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatte lengder for buss ved kjøring på de ulike vegstrekningene.
 
 (2) Reservehjul, sykkelstativ eller annet utstyr kan stikke ut 0,60 meter bak bussen i tillegg til tillatt lengde. Utstyret må være plassert symmetrisk om bussens lengdeakse og ikke være bredere enn 1,60 meter.
 
 (3) Følgende sporingskrav gjelder for busser:
 
-a. Busser skal oppfylle sporingskrav for klasse 1 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1).
+a. Busser skal oppfylle sporingskrav for klasse 1 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 b. I tillegg gjelder følgende for busser registrert fra og med 9. mars 2004: Når bussen står stille skal det markeres en rett linje parallelt med bussens lengdeakse langs yttersiden. For leddbusser skal begge de stive leddseksjonene stå parallelt med den markerte linjen. Når bussen kjøres fra en rett linje, og inn i en kurve slik at ytre fremre hjørne følger sirkelradien på 12,50 meter, skal ingen deler av bussen krysse linjen med mer enn 0,60 meter.
 
 ### § 3-4. Tillatte lengder for slepvogn, dolly med semitrailer og påhengsvogn
@@ -252,14 +252,14 @@ Tillatt lengde for slepvogn, dolly med semitrailer og påhengsvogn er 12,00 mete
 
 ### § 3-6. Tillatte lengder for vogntog
 
-(1) [Tabell 3.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-3-2) angir tillatte lengder for vogntog ved kjøring på de ulike vegstrekningene.
+(1) [Tabell 3.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatte lengder for vogntog ved kjøring på de ulike vegstrekningene.
 
 (2) Følgende lastlengder tillates for vogntog bestående av motorvogn med slepvogn, dolly med semitrailer eller påhengsvogn:
 
 a. Avstanden målt parallelt med vogntogets lengdeakse, fra lastbærerens forreste utvendige punkt bak førerhuset til tilhengerens bakerste utvendige punkt, skal ikke overstige 17,15 meter.
 b. Avstanden som nevnt i bokstav a, minus avstanden mellom motorvognens bakerste punkt til tilhengerens forreste punkt, skal ikke overstige 15,65 meter.
 
-(3) Vogntog skal oppfylle sporingskrav klasse 1 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1). Vogntog bestående av motorvogn med semitrailer med lengde 17,50 meter skal anses å oppfylle sporingskravet dersom semitrailerens avstand mellom aksen til semitrailerens kingpin og den ikke-styrende boggiens midtlinje ikke overstiger
+(3) Vogntog skal oppfylle sporingskrav klasse 1 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Vogntog bestående av motorvogn med semitrailer med lengde 17,50 meter skal anses å oppfylle sporingskravet dersom semitrailerens avstand mellom aksen til semitrailerens kingpin og den ikke-styrende boggiens midtlinje ikke overstiger
 
 $$\sqrt{(12{,}50 - 2{,}04)^2 - (5{,}30 + L/2)^2} $$
 
@@ -273,7 +273,7 @@ c. motorvogn M2 eller M3 med slepvogn eller påhengsvogn.
 
 ### § 3-7. Adgang til å overstige tillatte lengder for kjøretøy og vogntog med aerodynamiske innretninger og aerodynamisk førerhus
 
-Dersom lengder som gitt i [§§ 3-5](https://lovdata.no/forskrift/2026-11-30-2619/§3-5) og [3-6 annet ledd](https://lovdata.no/forskrift/2026-11-30-2619/§3-6/ledd/2) og sporingskrav i dette kapittelet overholdes, kan tillatte lengder overstiges for følgende kjøretøy og vogntog:
+Dersom lengder som gitt i [§§ 3-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [3-6 annet ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og sporingskrav i dette kapittelet overholdes, kan tillatte lengder overstiges for følgende kjøretøy og vogntog:
 
 a. kjøretøy og vogntog som er utstyrt med aerodynamiske innretninger i henhold til direktiv [96/53/EF](https://lovdata.no/eu/31996l0053) som endret ved direktiv [(EU) 2015/719](https://lovdata.no/eu/32015l0719) artikkel 8b. Overskridelsen skal skje i samsvar med forordning [(EU) 2019/1916](https://lovdata.no/eu/32019r1916)
 b. kjøretøy og vogntog hvor motorvognen er godkjent med førerhus i henhold til direktiv [96/53/EF](https://lovdata.no/eu/31996l0053) som endret ved direktiv [(EU) 2015/719](https://lovdata.no/eu/32015l0719) artikkel 9a.
@@ -343,9 +343,9 @@ a. tømmertransport
 b. forflytning av tomt tømmervogntog
 c. transport av returgods på tømmervogntog, der den forutgående tømmertransporten dokumenteres med fraktbrev eller lignende.
 
-(2) Slepvogn som inngår i tømmervogntog kan ha større lengder enn det som er gitt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(2) Slepvogn som inngår i tømmervogntog kan ha større lengder enn det som er gitt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) Tømmervogntog med vogntoglengde over 19,50 meter skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1).
+(3) Tømmervogntog med vogntoglengde over 19,50 meter skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 4-5. Høydebegrensninger ved utvidede lengder for tømmertransport
 
@@ -360,11 +360,11 @@ Tømmeret kan maksimalt stikke ut 1,00 meter når tømmervogntoget har lengde me
 
 ### § 4-7. Utvidede totalvekter for tømmertransport
 
-(1) På vegstrekninger i Bk10/60, er tillatt totalvekt for tømmervogntog med minsteavstand minst 3,70 meter som angitt i [Tabell 4.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-1).
+(1) På vegstrekninger i Bk10/60, er tillatt totalvekt for tømmervogntog med minsteavstand minst 3,70 meter som angitt i [Tabell 4.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(2) På vegstrekninger i BkT8/60, er tillatt totalvekt for tømmervogntog med motorvogn med drift på 2 aksler som gitt i [Tabell 4.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-2). Vogntoget skal ha minsteavstand minst 3,70 meter og den avstand fra første til siste aksel som kreves for slik totalvekt i [Tabell 4.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-1).
+(2) På vegstrekninger i BkT8/60, er tillatt totalvekt for tømmervogntog med motorvogn med drift på 2 aksler som gitt i [Tabell 4.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Vogntoget skal ha minsteavstand minst 3,70 meter og den avstand fra første til siste aksel som kreves for slik totalvekt i [Tabell 4.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) For slepvogn med 2 styrende aksler er tillatt totalvekt angitt i [Tabell 4.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-3). På vegstrekninger i BkT8/60 skal slepvognen ha tvillingmonterte hjul på alle aksler for å få totalvekt som angitt i [Tabell 4.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-3).
+(3) For slepvogn med 2 styrende aksler er tillatt totalvekt angitt i [Tabell 4.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). På vegstrekninger i BkT8/60 skal slepvognen ha tvillingmonterte hjul på alle aksler for å få totalvekt som angitt i [Tabell 4.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 4-8. Krav til kjøretøy som inngår i modulvogntog
 
@@ -378,38 +378,38 @@ Tømmeret kan maksimalt stikke ut 1,00 meter når tømmervogntoget har lengde me
 
 (2) Modulvogntog skal oppfylle følgende sporingskrav:
 
-a. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 5 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som inngår i vegliste for modulvogntog. Fra 1. januar 2027 skal slike modulvogntog oppfylle sporingskrav klasse 2.
-b. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som er tillatt for modulvogntog i vegliste for tømmertransport.
-c. Modulvogntog type 3 skal oppfylle sporingskrav klasse 3 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som inngår i vegliste for modulvogntog.
+a. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 5 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) på vegstrekninger som inngår i vegliste for modulvogntog. Fra 1. januar 2027 skal slike modulvogntog oppfylle sporingskrav klasse 2.
+b. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) på vegstrekninger som er tillatt for modulvogntog i vegliste for tømmertransport.
+c. Modulvogntog type 3 skal oppfylle sporingskrav klasse 3 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) på vegstrekninger som inngår i vegliste for modulvogntog.
 
 ### § 4-10. Utvidede vekter for modulvogntog
 
-(1) På vegstrekninger i Bk10/60 og BkT8/60, er tillatt totalvekt som angitt i [Tabell 4.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-1) for
+(1) På vegstrekninger i Bk10/60 og BkT8/60, er tillatt totalvekt som angitt i [Tabell 4.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) for
 
 a. modulvogntog type 1 med minsteavstand minst 3,70 meter
 b. modulvogntog type 2 og 3 uavhengig av minsteavstander.
 
 (2) På vegstrekninger i Bk10/60, kan tillatt totalvekt være begrenset til 50 tonn, der dette er angitt i vegliste for modulvogntog. Begrensningen gjelder i perioden fra 1. november til første mandag etter 2. påskedag. I Nordland, Troms og Finnmark gjelder tilsvarende fra 16. oktober til 30. april.
 
-(3) For dolly med semitrailer som inngår i modulvogntog er tillatt totalvekt som angitt i [Tabell 4.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-3).
+(3) For dolly med semitrailer som inngår i modulvogntog er tillatt totalvekt som angitt i [Tabell 4.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 4-11. Utvidede lengder for 24-metersvogntog
 
 (1) Tillatt vogntoglengde for 24-metersvogntog er 24,00 meter.
 
-(2) Slepvogn som inngår i 24-metersvogntog kan ha større lengder enn det som er gitt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(2) Slepvogn som inngår i 24-metersvogntog kan ha større lengder enn det som er gitt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) 24-metersvogntog skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1).
+(3) 24-metersvogntog skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) Gods kan stikke ut maksimalt 2,50 meter bak slepvognens bakerste punkt.
 
 ### § 4-12. Utvidede vekter for 24-metersvogntog
 
-(1) På vegstrekninger i Bk10/60 er tillatt totalvekt for 24-metersvogntog med minsteavstand minst 3,70 meter som angitt i [Tabell 4.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-1).
+(1) På vegstrekninger i Bk10/60 er tillatt totalvekt for 24-metersvogntog med minsteavstand minst 3,70 meter som angitt i [Tabell 4.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(2) På vegstrekninger i BkT8/60 er tillatt totalvekt for 24-metersvogntog med motorvogn med drift på to aksler som gitt i [Tabell 4.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-2). Vogntoget skal ha minsteavstand minst 3,70 meter og den avstand fra første til siste aksel som kreves for slik totalvekt i [Tabell 4.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-1).
+(2) På vegstrekninger i BkT8/60 er tillatt totalvekt for 24-metersvogntog med motorvogn med drift på to aksler som gitt i [Tabell 4.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Vogntoget skal ha minsteavstand minst 3,70 meter og den avstand fra første til siste aksel som kreves for slik totalvekt i [Tabell 4.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) For slepvogn med 2 styrende aksler er tillatt totalvekt angitt i [Tabell 4.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-3). På vegstrekninger i BkT8/60 skal slepvognen ha tvillingmonterte hjul på alle aksler for å få totalvekt som angitt i [Tabell 4.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-4-3).
+(3) For slepvogn med 2 styrende aksler er tillatt totalvekt angitt i [Tabell 4.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). På vegstrekninger i BkT8/60 skal slepvognen ha tvillingmonterte hjul på alle aksler for å få totalvekt som angitt i [Tabell 4.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 4-13. Krav om stabiliseringskontroll for slepvogn i 24-metersvogntog
 
@@ -427,7 +427,7 @@ a. *Husmodul:* Ferdigbygde bygningsenheter eller -seksjoner, rom eller deler av 
 
 (1) Bestemmelsene i dette kapittelet gjelder for vegstrekninger som er oppført med tillatt vogntoglengde 19,50 meter i vegliste for spesialtransport.
 
-(2) Dispensasjon for transport av 1 husmodul etter [§ 5-7](https://lovdata.no/forskrift/2026-11-30-2619/§5-7) gjelder uavhengig av vogntoglengde i vegliste for spesialtransport.
+(2) Dispensasjon for transport av 1 husmodul etter [§ 5-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) gjelder uavhengig av vogntoglengde i vegliste for spesialtransport.
 
 ### § 5-3. Motorvognens bredde ved transport av brede husmoduler og båter
 
@@ -474,7 +474,7 @@ b. Bredde 3,25 meter.
 
 ### § 5-9. Utvidede lengder og bredder ved transport av 2 båter med dispensasjon med tidsbegrensning
 
-På vegstrekninger i veggruppe IKKE kan det gis tidsbegrenset dispensasjon for transport av 2 båter som angitt i [§ 5-8](https://lovdata.no/forskrift/2026-11-30-2619/§5-8).
+På vegstrekninger i veggruppe IKKE kan det gis tidsbegrenset dispensasjon for transport av 2 båter som angitt i [§ 5-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 5-10. Utvidede lengder ved transport av 2 eller flere kjøretøy
 
@@ -485,7 +485,7 @@ b. lengde 20,00 meter for vogntog bestående av motorvogn N2 eller N3 og semitra
 
 ### § 5-11. Utvidede lengder ved transport av 2 eller flere kjøretøy med tidsbegrenset dispensasjon
 
-På vegstrekninger i veggruppe IKKE kan det gis tidsbegrenset dispensasjon for transport av 2 eller flere kjøretøy som angitt i [§ 5-10](https://lovdata.no/forskrift/2026-11-30-2619/§5-10).
+På vegstrekninger i veggruppe IKKE kan det gis tidsbegrenset dispensasjon for transport av 2 eller flere kjøretøy som angitt i [§ 5-10](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ## Kapittel 6. Utvidede vekter, lengder og bredder for motorredskap
 
@@ -506,15 +506,15 @@ b. bredde 3,25 meter.
 
 ### § 6-4. Utvidede lengder og bredder for motorredskap med dispensasjon med tidsbegrensning
 
-Det kan gis dispensasjon med tidsbegrensning på vegstrekninger i veggruppe IKKE, for kjøring med motorredskap med inntil de lengder og bredder som angis i [§ 6-3](https://lovdata.no/forskrift/2026-11-30-2619/§6-3).
+Det kan gis dispensasjon med tidsbegrensning på vegstrekninger i veggruppe IKKE, for kjøring med motorredskap med inntil de lengder og bredder som angis i [§ 6-3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 6-5. Utvidede vekter for motorredskap med dispensasjon uten tidsbegrensning
 
-(1) Det kan gis dispensasjon uten tidsbegrensning for kjøring med motorredskap med høyere vekter enn tillatt i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2), på vegstrekninger i veggruppe A og B.
+(1) Det kan gis dispensasjon uten tidsbegrensning for kjøring med motorredskap med høyere vekter enn tillatt i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i veggruppe A og B.
 
-(2) Motorredskapets lengde og bredde må være innenfor grensene i [§ 6-3](https://lovdata.no/forskrift/2026-11-30-2619/§6-3).
+(2) Motorredskapets lengde og bredde må være innenfor grensene i [§ 6-3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 6.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-1).
+(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 6.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) På vegstrekninger i Bk10 kan lasten fra én drivende aksel økes til 12 tonn i følgende tilfeller:
 
@@ -522,7 +522,7 @@ a. akselen er en enkeltaksel
 b. akselen er en del av en boggi med akselavstand mellom 1,30 og 1,79 meter
 c. akselen er en del av en trippelboggi der begge akselavstandene er mellom 1,30 og 1,79 meter.
 
-(5) Tillatt totalvekt fastsettes etter [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9). Følgende forhøyelsesfaktor kan benyttes:
+(5) Tillatt totalvekt fastsettes etter [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Følgende forhøyelsesfaktor kan benyttes:
 
 a. 1,3 for veggruppe A
 b. 1,2 for veggruppe B.
@@ -531,11 +531,11 @@ b. 1,2 for veggruppe B.
 
 ### § 6-6. Utvidede vekter for motorredskap med dispensasjon med tidsbegrensning
 
-(1) Det kan gis dispensasjon med tidsbegrensning for kjøring med motorredskap med høyere vekter enn tillatt i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2), på vegstrekninger i veggruppe A, B og IKKE.
+(1) Det kan gis dispensasjon med tidsbegrensning for kjøring med motorredskap med høyere vekter enn tillatt i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i veggruppe A, B og IKKE.
 
-(2) På vegstrekninger i veggruppe A og B kan det gis dispensasjon for last fra hver aksel, last fra akselkombinasjoner og totalvekt, inntil rammene som er angitt i [§ 6-5](https://lovdata.no/forskrift/2026-11-30-2619/§6-5).
+(2) På vegstrekninger i veggruppe A og B kan det gis dispensasjon for last fra hver aksel, last fra akselkombinasjoner og totalvekt, inntil rammene som er angitt i [§ 6-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) På vegstrekninger i veggruppe IKKE avgjør dispensasjonsmyndigheten hvilken last fra hver aksel, last fra akselkombinasjoner og totalvekt det kan gis dispensasjon for, inntil rammene som er angitt i [§ 6-5](https://lovdata.no/forskrift/2026-11-30-2619/§6-5).
+(3) På vegstrekninger i veggruppe IKKE avgjør dispensasjonsmyndigheten hvilken last fra hver aksel, last fra akselkombinasjoner og totalvekt det kan gis dispensasjon for, inntil rammene som er angitt i [§ 6-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) På vegstrekninger som i vegliste for spesialtransport er angitt som Bk10/42, kan det gis dispensasjon som for BkT8/40.
 
@@ -553,9 +553,9 @@ c. *Liftbil:* Motorvogn gruppe N2 eller N3 som ikke er konstruert for transport 
 
 (1) Vegliste for spesialtransport angir bruksklasse, vogntoglengde og veggruppe for vegstrekninger som er tillatt for kjøring etter dette kapittelet.
 
-(2) Vegliste for 12/65 for mobilkran, betongpumpebil og liftbil angir vegstrekninger som slike motorvogner kan kjøre med dispensasjon uten tidsbegrensning etter [§ 7-8](https://lovdata.no/forskrift/2026-11-30-2619/§7-8).
+(2) Vegliste for 12/65 for mobilkran, betongpumpebil og liftbil angir vegstrekninger som slike motorvogner kan kjøre med dispensasjon uten tidsbegrensning etter [§ 7-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) Vegliste for 12/100 for spesialtransport angir vegstrekninger hvor det kan gis tidsbegrenset dispensasjon etter [§ 7-10](https://lovdata.no/forskrift/2026-11-30-2619/§7-10).
+(3) Vegliste for 12/100 for spesialtransport angir vegstrekninger hvor det kan gis tidsbegrenset dispensasjon etter [§ 7-10](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 7-3. Forbud mot transport av gods med mobilkran, betongpumpebil og liftbil med utvidede lengder, bredder og vekter
 
@@ -572,22 +572,22 @@ b. bredde 3,25 meter.
 
 (1) Det kan gis dispensasjon uten tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil som er lenger enn 14,00 meter, på vegstrekninger i veggruppe A og B.
 
-(2) Dersom mobilkranen, betongpumpebilen eller liftbilen ikke utløser krav til ledsagelse etter [§ 10-6](https://lovdata.no/forskrift/2026-11-30-2619/§10-6), skal følgende krav være oppfylt:
+(2) Dersom mobilkranen, betongpumpebilen eller liftbilen ikke utløser krav til ledsagelse etter [§ 10-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), skal følgende krav være oppfylt:
 
-a. motorvognen skal oppfylle sporingskrav klasse 4 som angitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1)
+a. motorvognen skal oppfylle sporingskrav klasse 4 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 b. søker skal fremlegge dokumentasjon fra fabrikanten av at sporingskravet er oppfylt.
 
 ### § 7-6. Utvidede lengder og bredder for mobilkran, betongpumpebil og liftbil med dispensasjon med tidsbegrensning
 
-Det kan gis dispensasjon med tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil med større lengder og bredder enn det som er tillatt etter [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3), inntil de lengder som angis i [§ 7-5](https://lovdata.no/forskrift/2026-11-30-2619/§7-5) og de bredder som angis i [§ 7-4](https://lovdata.no/forskrift/2026-11-30-2619/§7-4).
+Det kan gis dispensasjon med tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil med større lengder og bredder enn det som er tillatt etter [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), inntil de lengder som angis i [§ 7-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og de bredder som angis i [§ 7-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 7-7. Utvidede vekter for mobilkran, betongpumpebil og liftbil med dispensasjon uten tidsbegrensning
 
-(1) Det kan gis dispensasjon uten tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil på vegstrekninger i veggruppe A og B med høyere vekter enn det som er tillatt i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2).
+(1) Det kan gis dispensasjon uten tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil på vegstrekninger i veggruppe A og B med høyere vekter enn det som er tillatt i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(2) Motorvognens lengde må være innenfor de grensene som angis i [§ 7-5](https://lovdata.no/forskrift/2026-11-30-2619/§7-5) og bredde må være innenfor grensene i [§ 7-4](https://lovdata.no/forskrift/2026-11-30-2619/§7-4).
+(2) Motorvognens lengde må være innenfor de grensene som angis i [§ 7-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og bredde må være innenfor grensene i [§ 7-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 6.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-1).
+(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 6.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) På vegstrekninger i Bk10 kan lasten fra én drivende aksel økes til 12 tonn i følgende tilfeller:
 
@@ -597,7 +597,7 @@ c. akselen er en del av en trippelboggi der begge akselavstandene er mellom 1,30
 
 (5) På vegstrekninger i Bk10/50 i veggruppe A kan lasten fra hver aksel økes til 12 tonn dersom mobilkranen, betongpumpebilen eller liftbilen har 2 eller 3 aksler og hydraulisk dempet fjæringssystem. For motorvogn med 3 aksler skal avstanden fra første til siste aksel være minst 4,00 meter.
 
-(6) Tillatt totalvekt fastsettes etter [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9). Følgende forhøyelsesfaktor kan benyttes:
+(6) Tillatt totalvekt fastsettes etter [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Følgende forhøyelsesfaktor kan benyttes:
 
 a. 1,3 for veggruppe A
 b. 1,2 for veggruppe B.
@@ -608,11 +608,11 @@ b. 1,2 for veggruppe B.
 
 ### § 7-8. Utvidede vekter for mobilkran, betongpumpebil og liftbil med dispensasjon uten tidsbegrensning på 12/65-vegnett
 
-(1) På vegnett i vegliste 12/65 for mobilkran, betongpumpebil og liftbil, kan det gis dispensasjon uten tidsbegrensning for slike motorvogner med tillatt totalvekt som fastsatt etter [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9). Forhøyelsesfaktor 2,0 kan benyttes.
+(1) På vegnett i vegliste 12/65 for mobilkran, betongpumpebil og liftbil, kan det gis dispensasjon uten tidsbegrensning for slike motorvogner med tillatt totalvekt som fastsatt etter [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Forhøyelsesfaktor 2,0 kan benyttes.
 
 (2) Tillatt totalvekt kan ikke overstige 65 tonn.
 
-(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 7.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-2).
+(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 7.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) Ingen aksler kan ha kortere avstander til hverandre enn 1,30 meter.
 
@@ -620,21 +620,21 @@ b. 1,2 for veggruppe B.
 
 ### § 7-9. Utvidede vekter for mobilkran, betongpumpebil og liftbil med dispensasjon med tidsbegrensning
 
-(1) Det kan gis dispensasjon med tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil med høyere vekter enn tillatt i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2), på vegstrekninger i veggruppe A, B og IKKE.
+(1) Det kan gis dispensasjon med tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil med høyere vekter enn tillatt i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i veggruppe A, B og IKKE.
 
-(2) På vegstrekninger i veggruppe A og B kan det gis dispensasjon for last fra hver aksel, last fra akselkombinasjoner og totalvekt, inntil rammene som er angitt i [§ 7-7](https://lovdata.no/forskrift/2026-11-30-2619/§7-7).
+(2) På vegstrekninger i veggruppe A og B kan det gis dispensasjon for last fra hver aksel, last fra akselkombinasjoner og totalvekt, inntil rammene som er angitt i [§ 7-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) På vegstrekninger i veggruppe IKKE avgjør dispensasjonsmyndigheten hvilken last fra hver aksel, last fra akselkombinasjoner og totalvekt det kan gis dispensasjon for, inntil rammene som er angitt i [§ 7-7](https://lovdata.no/forskrift/2026-11-30-2619/§7-7).
+(3) På vegstrekninger i veggruppe IKKE avgjør dispensasjonsmyndigheten hvilken last fra hver aksel, last fra akselkombinasjoner og totalvekt det kan gis dispensasjon for, inntil rammene som er angitt i [§ 7-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) På vegstrekninger som i vegliste for spesialtransport er angitt som Bk10/42, kan det gis dispensasjon som for BkT8/40.
 
 ### § 7-10. Utvidede vekter for mobilkran, betongpumpebil og liftbil med dispensasjon med tidsbegrensning på 12/100-vegnett
 
-(1) På vegstrekninger i vegliste 12/100 for spesialtransport, kan det gis dispensasjon med tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil med tillatt totalvekt som fastsatt etter [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9) Forhøyelsesfaktor 2,0 kan benyttes.
+(1) På vegstrekninger i vegliste 12/100 for spesialtransport, kan det gis dispensasjon med tidsbegrensning for kjøring med mobilkran, betongpumpebil og liftbil med tillatt totalvekt som fastsatt etter [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) Forhøyelsesfaktor 2,0 kan benyttes.
 
 (2) Tillatt totalvekt kan ikke overstige 72 tonn.
 
-(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 7.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-3).
+(3) Last fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 7.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) Ingen aksler kan ha kortere avstander til hverandre enn 1,30 meter.
 
@@ -646,11 +646,11 @@ b. 1,2 for veggruppe B.
 
 Følgende definisjoner gjelder for dette kapittelet:
 
-a. *Udelbar lastenhet:* Lastenhet som ikke kan deles opp i to eller flere enheter uten urimelige kostnader eller fare for skade og som på grunn av vekt, lengde, bredde eller høyde ikke kan transporteres innenfor bestemmelsene i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2) og [3](https://lovdata.no/forskrift/2026-11-30-2619/kap3). Som udelbar lastenhet regnes også innredet container når den transporteres med slikt tilbehør som er naturlig for dens funksjon, som for eksempel kontor, mobilt verksted eller sykehus. Annen container, storbeholder og plater regnes ikke som udelbar lastenhet.
+a. *Udelbar lastenhet:* Lastenhet som ikke kan deles opp i to eller flere enheter uten urimelige kostnader eller fare for skade og som på grunn av vekt, lengde, bredde eller høyde ikke kan transporteres innenfor bestemmelsene i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Som udelbar lastenhet regnes også innredet container når den transporteres med slikt tilbehør som er naturlig for dens funksjon, som for eksempel kontor, mobilt verksted eller sykehus. Annen container, storbeholder og plater regnes ikke som udelbar lastenhet.
 b. *Udelbart gods:* Én eller flere udelbare lastenheter.
 c. *Vogntog for spesialtransport:* Et vogntog bestående av motorvogn N2 eller N3 og tilhenger O3 eller O4 som er innrettet for eller utstyrt med særskilte tekniske løsninger for transport av udelbart gods.
-d. *Stort vogntog for spesialtransport:* Et vogntog for spesialtransport som uten gods overstiger tillatte lengder og bredder i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3), eller som kan utvides i lengden eller bredden utover disse dimensjonene. Vogntog med uttrekkbar tilhenger beregnet på transport av langt og smalt udelbart gods, som ikke er egnet for transport med bredde over 2,55 meter regnes ikke som stort vogntog for spesialtransport.
-e. *Lite vogntog for spesialtransport:* Et vogntog for spesialtransport som uten gods ikke overstiger tillatte lengder eller bredde i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3), og som ikke kan utvides i lengden eller bredden ut over disse dimensjonene. Som lite vogntog for spesialtransport regnes også vogntog med uttrekkbar tilhenger beregnet på transport av langt og smalt udelbart gods, som ikke er egnet for transport med bredde over 2,55 meter.
+d. *Stort vogntog for spesialtransport:* Et vogntog for spesialtransport som uten gods overstiger tillatte lengder og bredder i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), eller som kan utvides i lengden eller bredden utover disse dimensjonene. Vogntog med uttrekkbar tilhenger beregnet på transport av langt og smalt udelbart gods, som ikke er egnet for transport med bredde over 2,55 meter regnes ikke som stort vogntog for spesialtransport.
+e. *Lite vogntog for spesialtransport:* Et vogntog for spesialtransport som uten gods ikke overstiger tillatte lengder eller bredde i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), og som ikke kan utvides i lengden eller bredden ut over disse dimensjonene. Som lite vogntog for spesialtransport regnes også vogntog med uttrekkbar tilhenger beregnet på transport av langt og smalt udelbart gods, som ikke er egnet for transport med bredde over 2,55 meter.
 f. *Ordinært vogntog:* Vogntog bestående av motorvogn N2 eller N3 og slepvogn, påhengsvogn eller semitrailer O3 eller O4 som ikke er vogntog for spesialtransport.
 g. *Samlast:* Transport av delbart gods sammen med udelbart gods.
 
@@ -658,7 +658,7 @@ g. *Samlast:* Transport av delbart gods sammen med udelbart gods.
 
 (1) Vegliste for spesialtransport angir bruksklasse, vogntoglengde og veggruppe for vegstrekninger som er tillatt for transport etter dette kapittelet.
 
-(2) Vegliste for 12/100 for spesialtransport angir vegstrekninger hvor det kan gis tidsbegrenset dispensasjon etter [§ 8-8](https://lovdata.no/forskrift/2026-11-30-2619/§8-8).
+(2) Vegliste for 12/100 for spesialtransport angir vegstrekninger hvor det kan gis tidsbegrenset dispensasjon etter [§ 8-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 8-3. Motorvognens bredde ved transport av bred tilhenger eller bredt gods
 
@@ -668,59 +668,59 @@ Motorvognen må ha bredde mellom 2,30 og 2,55 meter dersom den skal trekke tilhe
 
 (1) Vogntog for spesialtransport, ordinært vogntog og motorvogn kan ha utvidede lengder og bredder ved transport av udelbart gods på alle vegstrekninger med unntak av vegstrekninger i veggruppe IKKE.
 
-(2) [Tabell 8.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-4) angir tillatte lengder og bredder for transport av udelbart gods med stort vogntog for spesialtransport.
+(2) [Tabell 8.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatte lengder og bredder for transport av udelbart gods med stort vogntog for spesialtransport.
 
-(3) [Tabell 8.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-5) angir tillatte lengder og bredder for transport av udelbart gods med lite vogntog for spesialtransport, ordinært vogntog og motorvogn.
+(3) [Tabell 8.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) angir tillatte lengder og bredder for transport av udelbart gods med lite vogntog for spesialtransport, ordinært vogntog og motorvogn.
 
 (4) Utvidede lengder og bredder etter denne paragrafen er tillatt ved følgende kjøring:
 
 a. transport av én udelbar lastenhet
 b. transport av flere lange eller brede udelbare lastenheter
 c. transport av deler som er demontert fra en udelbar lastenhet sammen med den udelbare lastenheten dersom det reduserer transportens bredde eller høyde eller bedrer trafikksikkerheten
-d. transport av én lastenhet som kan transporteres innenfor lengder og bredder i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3), som ikke kan deles uten fare for skade
+d. transport av én lastenhet som kan transporteres innenfor lengder og bredder i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), som ikke kan deles uten fare for skade
 e. forflytning av tomt vogntog
 f. transport av én hjul- eller beltegående maskin, samtidig med transport av utstyr som skal monteres på eller brukes av maskinen. Eksempler på dette er ekstra skuffer, dieseltanker, batterier eller lignende
-g. retur- og tiltransport av delbart gods i forbindelse med en transport av udelbart gods. Ved slik transport skal det godtgjøres at transporten er en retur- eller tiltransport, ved at den forutgående eller etterfølgende transporten av udelbart gods dokumenteres med fraktbrev eller lignende. Godset skal plasseres innenfor tillatte lengder og bredde i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+g. retur- og tiltransport av delbart gods i forbindelse med en transport av udelbart gods. Ved slik transport skal det godtgjøres at transporten er en retur- eller tiltransport, ved at den forutgående eller etterfølgende transporten av udelbart gods dokumenteres med fraktbrev eller lignende. Godset skal plasseres innenfor tillatte lengder og bredde i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(5) Samlast er tillatt innenfor rammene i [Tabell 8.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-6) dersom
+(5) Samlast er tillatt innenfor rammene i [Tabell 8.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) dersom
 
 a. transportens lengde ikke overstiger 20,00 meter
-b. vogntogets lengde og bredde uten gods ikke overstiger tillatt lengde og bredde etter [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+b. vogntogets lengde og bredde uten gods ikke overstiger tillatt lengde og bredde etter [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (6) Dersom godset transporteres på motorvogn, slepvogn eller påhengsvogn, gjelder følgende:
 
 a. Motorvognen, slepvognen eller påhengsvognen kan ikke være lenger enn 12,00 meter inkludert gods.
-b. Ved transport på både motorvogn og slepvogn eller påhengsvogn, skal tillatte lastlengder i [§ 3-5 annet ledd](https://lovdata.no/forskrift/2026-11-30-2619/§3-5/ledd/2) overholdes.
+b. Ved transport på både motorvogn og slepvogn eller påhengsvogn, skal tillatte lastlengder i [§ 3-5 annet ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) overholdes.
 
 (7) Ved transport av gods etter denne paragrafen kan godset plasseres i høyden, så langt det er forsvarlig.
 
 ### § 8-5. Utvidede lengder og bredder for vogntog for spesialtransport og ordinært vogntog med dispensasjon med tidsbegrensning
 
-(1) Det kan gis dispensasjon med tidsbegrensning til vogntog for spesialtransport og ordinært vogntog med større lengde eller bredde enn tillatt i [§ 8-4](https://lovdata.no/forskrift/2026-11-30-2619/§8-4). Dispensasjonen kan gis for følgende kjøring:
+(1) Det kan gis dispensasjon med tidsbegrensning til vogntog for spesialtransport og ordinært vogntog med større lengde eller bredde enn tillatt i [§ 8-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Dispensasjonen kan gis for følgende kjøring:
 
 a. transport av én udelbar lastenhet
 b. transport av flere lange eller brede udelbare lastenheter
 c. transport av flere udelbare lastenheter som både er lenger og bredere enn det som er tillatt på vegstrekningen
 d. forflytning av tomt vogntog
-e. transport av én lastenhet som kan transporteres innenfor lengder og bredder i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3), som ikke kan deles uten fare for skade.
+e. transport av én lastenhet som kan transporteres innenfor lengder og bredder i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), som ikke kan deles uten fare for skade.
 
-(2) På vegstrekninger i veggruppe IKKE kan det gis dispensasjon med tidsbegrensning til stort vogntog for spesialtransport for følgende kjøring, inntil de lengder og bredder som gitt i [§ 8-4](https://lovdata.no/forskrift/2026-11-30-2619/§8-4):
+(2) På vegstrekninger i veggruppe IKKE kan det gis dispensasjon med tidsbegrensning til stort vogntog for spesialtransport for følgende kjøring, inntil de lengder og bredder som gitt i [§ 8-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md):
 
 a. transport av én hjul- eller beltegående maskin, samtidig med transport av utstyr som skal monteres på eller brukes av maskinen. Eksempler på dette er ekstra skuffer, dieseltanker, batterier eller lignende
-b. retur- og tiltransport av delbart gods i forbindelse med en transport av udelbart gods. Ved slik transport skal det godtgjøres at transporten er en retur- eller tiltransport, ved at den forutgående eller etterfølgende transporten av udelbart gods dokumenteres med fraktbrev eller lignende. Godset skal plasseres innenfor tillatte lengder og bredde etter [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+b. retur- og tiltransport av delbart gods i forbindelse med en transport av udelbart gods. Ved slik transport skal det godtgjøres at transporten er en retur- eller tiltransport, ved at den forutgående eller etterfølgende transporten av udelbart gods dokumenteres med fraktbrev eller lignende. Godset skal plasseres innenfor tillatte lengder og bredde etter [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (3) Deler som demonteres fra en udelbar lastenhet for å redusere transportens høyde eller bredde eller for å bedre trafikksikkerheten, kan transporteres sammen med den udelbare lastenheten.
 
-(4) Samlast er tillatt innenfor rammene i [Tabell 8.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-6) dersom vogntogets lengde og bredde uten gods ikke overstiger tillatt lengde og bredde etter [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(4) Samlast er tillatt innenfor rammene i [Tabell 8.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) dersom vogntogets lengde og bredde uten gods ikke overstiger tillatt lengde og bredde etter [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (5) Ved transport av flere udelbare lastenheter, gjelder følgende:
 
-a. Flere udelbare lastenheter med større lengde enn tillatt for vegen, skal plasseres innenfor bredde som angitt i [Tabell 8.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-4) for stort vogntog for spesialtransport og [Tabell 8.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-5) for lite vogntog for spesialtransport, ordinært vogntog og motorvogn.
-b. Flere udelbare lastenheter med større bredde enn tillatt for vegen, skal plasseres innenfor lengde som angitt i [Tabell 8.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-4) for stort vogntog for spesialtransport og [Tabell 8.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-5) for lite vogntog for spesialtransport, ordinært vogntog og motorvogn.
+a. Flere udelbare lastenheter med større lengde enn tillatt for vegen, skal plasseres innenfor bredde som angitt i [Tabell 8.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) for stort vogntog for spesialtransport og [Tabell 8.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) for lite vogntog for spesialtransport, ordinært vogntog og motorvogn.
+b. Flere udelbare lastenheter med større bredde enn tillatt for vegen, skal plasseres innenfor lengde som angitt i [Tabell 8.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) for stort vogntog for spesialtransport og [Tabell 8.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) for lite vogntog for spesialtransport, ordinært vogntog og motorvogn.
 
 ### § 8-6. Utvidede vekter for vogntog for spesialtransport med dispensasjon uten tidsbegrensning
 
-(1) Det kan gis dispensasjon uten tidsbegrensning for vogntog for spesialtransport med høyere vekter enn tillatt i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2), på vegstrekninger i veggruppe A og B.
+(1) Det kan gis dispensasjon uten tidsbegrensning for vogntog for spesialtransport med høyere vekter enn tillatt i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i veggruppe A og B.
 
 (2) Dispensasjonen gjelder for følgende kjøring:
 
@@ -730,9 +730,9 @@ c. forflytning av tomt vogntog.
 
 (3) Deler som demonteres fra en udelbar lastenhet for å redusere transportens høyde eller bredde eller for å bedre trafikksikkerheten, kan transporteres sammen med den udelbare lastenheten.
 
-(4) Vogntogets lengde eller bredde skal hverken med eller uten gods overstige det som er tillatt etter [§ 8-4](https://lovdata.no/forskrift/2026-11-30-2619/§8-4).
+(4) Vogntogets lengde eller bredde skal hverken med eller uten gods overstige det som er tillatt etter [§ 8-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(5) Lasten fra hver aksel og last fra akselkombinasjoner skal være innenfor grensene i [Tabell 8.4](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-7).
+(5) Lasten fra hver aksel og last fra akselkombinasjoner skal være innenfor grensene i [Tabell 8.4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (6) På vegstrekninger i Bk10 kan lasten fra én drivende aksel økes til 12 tonn dersom drivakselen er
 
@@ -740,7 +740,7 @@ a. en enkelt aksel
 b. en del av en boggi med akselavstand mellom 1,30 og 1,79 meter
 c. en del av en trippelboggi der begge akselavstander er mellom 1,30 og 1,79 meter.
 
-(7) Tillatt totalvekt fastsettes etter [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9). Følgende forhøyelsesfaktor kan benyttes:
+(7) Tillatt totalvekt fastsettes etter [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Følgende forhøyelsesfaktor kan benyttes:
 
 a. 1,3 for veggruppe A
 b. 1,2 for veggruppe B.
@@ -749,7 +749,7 @@ b. 1,2 for veggruppe B.
 
 ### § 8-7. Utvidede vekter for vogntog for spesialtransport med dispensasjon med tidsbegrensning
 
-(1) Det kan gis dispensasjon med tidsbegrensning for vogntog for spesialtransport med høyere vekter enn tillatt i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2), på vegstrekninger i veggruppe A, B og IKKE.
+(1) Det kan gis dispensasjon med tidsbegrensning for vogntog for spesialtransport med høyere vekter enn tillatt i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i veggruppe A, B og IKKE.
 
 (2) Dispensasjonen kan gis for følgende kjøring:
 
@@ -760,43 +760,43 @@ b. forflytning av tomt vogntog.
 
 (4) På vegstrekninger i veggruppe A og B kan det gis dispensasjon innenfor følgende grenser:
 
-a. last fra hver aksel og last fra akselkombinasjoner i [Tabell 8.5](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-8)
-b. totalvekt som angitt i [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9). Forhøyelsesfaktor 1,6 kan benyttes for veggruppe A og 1,3 for veggruppe B
-c. kjøring etter annet ledd bokstav b, med last fra hver aksel, last fra akselkombinasjoner og totalvekt som angitt i [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6).
+a. last fra hver aksel og last fra akselkombinasjoner i [Tabell 8.5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. totalvekt som angitt i [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Forhøyelsesfaktor 1,6 kan benyttes for veggruppe A og 1,3 for veggruppe B
+c. kjøring etter annet ledd bokstav b, med last fra hver aksel, last fra akselkombinasjoner og totalvekt som angitt i [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (5) På vegstrekninger i veggruppe IKKE, avgjør dispensasjonsmyndigheten hvilke vekter det kan gis dispensasjon for, innenfor følgende grenser:
 
-a. last fra hver aksel og last fra akselkombinasjoner i [Tabell 8.5](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-8)
-b. totalvekt som angitt i fjerde ledd bokstav b og [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9)
-c. kjøring etter annet ledd bokstav b, med last fra hver aksel, last fra akselkombinasjoner og totalvekt som angitt i [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6).
+a. last fra hver aksel og last fra akselkombinasjoner i [Tabell 8.5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. totalvekt som angitt i fjerde ledd bokstav b og [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. kjøring etter annet ledd bokstav b, med last fra hver aksel, last fra akselkombinasjoner og totalvekt som angitt i [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (6) Det kan gis dispensasjon med tidsbegrensning for transport av én hjul- eller beltegående maskin, samtidig med transport av utstyr som skal monteres på eller brukes av maskinen. Eksempler på dette er ekstra skuffer, dieseltanker, batterier eller lignende. Dispensasjon kan gis for følgende vekter:
 
-a. På vegstrekninger i veggruppe A og B kan det gis dispensasjon for last fra hver aksel, last fra akselkombinasjoner og totalvekt som angitt i [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6).
-b. På vegstrekninger i veggruppe IKKE avgjør dispensasjonsmyndigheten hvilken last fra hver aksel, last fra akselkombinasjoner og totalvekt det kan gis dispensasjon for, innenfor rammene i [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6).
+a. På vegstrekninger i veggruppe A og B kan det gis dispensasjon for last fra hver aksel, last fra akselkombinasjoner og totalvekt som angitt i [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
+b. På vegstrekninger i veggruppe IKKE avgjør dispensasjonsmyndigheten hvilken last fra hver aksel, last fra akselkombinasjoner og totalvekt det kan gis dispensasjon for, innenfor rammene i [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (7) På vegstrekninger som i vegliste for spesialtransport er angitt som Bk10/42, kan det gis dispensasjon som for BkT8/40.
 
 ### § 8-8. Utvidede vekter for vogntog for spesialtransport med dispensasjon med tidsbegrensning på 12/100-vegnett
 
-(1) På vegstrekninger i vegliste 12/100 for spesialtransport, kan det gis dispensasjon med tidsbegrensning for vogntog for spesialtransport med høyere vekter enn tillatt i [§ 8-7](https://lovdata.no/forskrift/2026-11-30-2619/§8-7).
+(1) På vegstrekninger i vegliste 12/100 for spesialtransport, kan det gis dispensasjon med tidsbegrensning for vogntog for spesialtransport med høyere vekter enn tillatt i [§ 8-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (2) Dispensasjon kan gis for transport av én udelbar lastenhet.
 
 (3) Deler som demonteres fra en udelbar lastenhet for å redusere transportens høyde eller bredde eller for å bedre trafikksikkerheten, kan transporteres sammen med den udelbare lastenheten.
 
-(4) Lasten fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 7.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-3).
+(4) Lasten fra hver aksel og last fra akselkombinasjoner må være innenfor grensene i [Tabell 7.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(5) Tillatt totalvekt fastsettes etter [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9). Det kan benyttes en forhøyelsesfaktor på 2,0.
+(5) Tillatt totalvekt fastsettes etter [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Det kan benyttes en forhøyelsesfaktor på 2,0.
 
 ### § 8-9. Beregning av totalvekter for dispensasjoner etter kapittel 6, 7 og 8
 
-(1) Dispensasjonsmyndigheten beregner totalvekten ut fra total akselavstand og avstanden mellom aksler for de enkelte akselkombinasjonene. Som grunnlag brukes totalvekttabellen i [Tabell 8.6](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-9) og forhøyelsesfaktor gitt av hver enkelt bestemmelse.
+(1) Dispensasjonsmyndigheten beregner totalvekten ut fra total akselavstand og avstanden mellom aksler for de enkelte akselkombinasjonene. Som grunnlag brukes totalvekttabellen i [Tabell 8.6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og forhøyelsesfaktor gitt av hver enkelt bestemmelse.
 
 (2) For akselkombinasjoner med mer enn 3 etterfølgende aksler gjelder følgende:
 
 a. Dersom akslene har innbyrdes avstand større enn 1,20 meter, skal lasten av akselkombinasjonen og av vogntoget som helhet regnes ut hver for seg og samlet etter de regler om totalvekt som er angitt i første ledd. Dette gjelder likevel ikke ved dispensasjon med tidsbegrensning på 12/100-vegnett.
-b. Dersom de etterfølgende akslene har innbyrdes avstand mellom 1,20 og 1,80 meter, må ingen av aksellastene overstige 1/3 av tillatt last fra 3 aksler etter [Tabell 8.6](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-9). Dette gjelder likevel ikke ved dispensasjon med tidsbegrensning på 12/100-vegnett.
+b. Dersom de etterfølgende akslene har innbyrdes avstand mellom 1,20 og 1,80 meter, må ingen av aksellastene overstige 1/3 av tillatt last fra 3 aksler etter [Tabell 8.6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Dette gjelder likevel ikke ved dispensasjon med tidsbegrensning på 12/100-vegnett.
 
 (3) Utregnede verdier rundes opp til
 
@@ -814,7 +814,7 @@ b. *Vanlig bruk av landbruksmaskin:* Nødvendig kjøring med landbruksmaskin til
 
 ### § 9-2. Utvidede lengder ved transport av 45-fots container i intermodal transport
 
-(1) Intermodal transport tillates med større lengder enn angitt i [§§ 3-4](https://lovdata.no/forskrift/2026-11-30-2619/§3-4) og [3-5 første ledd](https://lovdata.no/forskrift/2026-11-30-2619/§3-5/ledd/1) på vegstrekninger som i veglister for normaltransport har tillatt vogntoglengde 19,50 meter i følgende tilfeller:
+(1) Intermodal transport tillates med større lengder enn angitt i [§§ 3-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [3-5 første ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) på vegstrekninger som i veglister for normaltransport har tillatt vogntoglengde 19,50 meter i følgende tilfeller:
 
 a. transport av 45-fotscontainer
 b. forflytning av tom 45-fotscontainer mellom bestemmelsessted og lagringsplass når den forutgående eller etterfølgende transporten er en del av intermodal transport.
@@ -827,14 +827,14 @@ b. forflytning av tom 45-fotscontainer mellom bestemmelsessted og lagringsplass 
 
 (1) Ved transport av påhengstruck på vegstrekninger som i veglister for normaltransport har tillatt vogntoglengde 19,50 meter, kan lengden overskrides med 1,50 meter for
 
-a. motorvogn N2 eller N3 i [§ 3-1](https://lovdata.no/forskrift/2026-11-30-2619/§3-1)
-b. slepvogn og påhengsvogn O3 eller O4 i [§ 3-3](https://lovdata.no/forskrift/2026-11-30-2619/§3-3)
-c. semitrailer O3 eller O4 i [§ 3-4](https://lovdata.no/forskrift/2026-11-30-2619/§3-4).
-d. vogntog bestående av motorvogn N2 eller N3 og tilhenger O3 eller O4 i [§ 3-5](https://lovdata.no/forskrift/2026-11-30-2619/§3-5).
+a. motorvogn N2 eller N3 i [§ 3-1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. slepvogn og påhengsvogn O3 eller O4 i [§ 3-3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. semitrailer O3 eller O4 i [§ 3-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
+d. vogntog bestående av motorvogn N2 eller N3 og tilhenger O3 eller O4 i [§ 3-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(2) Transport av påhengstruck skal ikke regnes med i tillatte avstander som angitt i [§ 3-5](https://lovdata.no/forskrift/2026-11-30-2619/§3-5) og [§ 3-6 annet ledd](https://lovdata.no/forskrift/2026-11-30-2619/§3-6/ledd/2).
+(2) Transport av påhengstruck skal ikke regnes med i tillatte avstander som angitt i [§ 3-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [§ 3-6 annet ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) Når lengden overskrider det som er tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3), skal høyden målt fra vegbanen til påhengstruckens bakerste punkt, ikke medregnet hjulet, ikke overstige 0,55 meter.
+(3) Når lengden overskrider det som er tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), skal høyden målt fra vegbanen til påhengstruckens bakerste punkt, ikke medregnet hjulet, ikke overstige 0,55 meter.
 
 ### § 9-4. Utvidede bredder ved kjøring med landbruksmaskiner
 
@@ -853,19 +853,19 @@ Det kan gis tidsbegrenset dispensasjon for kjøring med landbruksmaskin med bred
 
 (2) Motorvogn N2 eller N3, hjullaster og traktor med påmontert utstyr for vinterdrift av veg kan ha bredde 3,50 meter. Største tillatte bredde ved transport er 3,00 meter.
 
-(3) Motorvognens lengder og bredder uten slikt utstyr skal ikke overstige det som er tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(3) Motorvognens lengder og bredder uten slikt utstyr skal ikke overstige det som er tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) Når bredden er over 2,60 meter, skal motorvognen ha minst én varsellykt som angir blinkende gult lys til alle sider.
 
-(5) Utstyr, redskap mv. som stikker utenfor kjøretøyets kanter skal følge krav til merking i [§ 10-10 sjette ledd](https://lovdata.no/forskrift/2026-11-30-2619/§10-10/ledd/6).
+(5) Utstyr, redskap mv. som stikker utenfor kjøretøyets kanter skal følge krav til merking i [§ 10-10 sjette ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 9-7. Utvidede bredder for motorvogn påmontert utstyr for vinterdrift av veg med dispensasjon med tidsbegrensning
 
-(1) Det kan gis tidsbegrenset dispensasjon til motorvogn i gruppe N2 eller N3, hjullaster og traktor for bredder som overstiger grensene angitt i [§ 9-6](https://lovdata.no/forskrift/2026-11-30-2619/§9-6), når motorvognen er påmontert utstyr for vinterdrift av veg.
+(1) Det kan gis tidsbegrenset dispensasjon til motorvogn i gruppe N2 eller N3, hjullaster og traktor for bredder som overstiger grensene angitt i [§ 9-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), når motorvognen er påmontert utstyr for vinterdrift av veg.
 
-(2) Motorvognens bredde uten slikt utstyr skal ikke overstige det som er tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(2) Motorvognens bredde uten slikt utstyr skal ikke overstige det som er tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) Utstyr, redskap mv. som stikker utenfor kjøretøyets kanter skal følge krav til merking i [§ 10-10 sjette ledd](https://lovdata.no/forskrift/2026-11-30-2619/§10-10/ledd/6).
+(3) Utstyr, redskap mv. som stikker utenfor kjøretøyets kanter skal følge krav til merking i [§ 10-10 sjette ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 9-8. Utvidede lengder for transport av tømmer i hele stammer med dispensasjon med tidsbegrensning
 
@@ -877,9 +877,9 @@ Det kan gis tidsbegrenset dispensasjon for kjøring med landbruksmaskin med bred
 
 ### § 9-9. Utvidede vekter, lengder og bredder ved kjøring med tilhengerredskap med dispensasjon med tidsbegrensning
 
-(1) Det kan gis tidsbegrenset dispensasjon til tilhengerredskap, for bruk med høyere vekter, lengder eller bredder enn det som følger av [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2) og [3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(1) Det kan gis tidsbegrenset dispensasjon til tilhengerredskap, for bruk med høyere vekter, lengder eller bredder enn det som følger av [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(2) Det kan gis dispensasjon for inntil de vekter som angis i [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6). Dispensasjonsmyndigheten avgjør hvilke vekter, bredder og lengder det skal gis dispensasjon for, ut ifra vegstrekningene som skal kjøres og redskapets tekniske tilstand, bremseutrustning og lignende.
+(2) Det kan gis dispensasjon for inntil de vekter som angis i [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Dispensasjonsmyndigheten avgjør hvilke vekter, bredder og lengder det skal gis dispensasjon for, ut ifra vegstrekningene som skal kjøres og redskapets tekniske tilstand, bremseutrustning og lignende.
 
 ### § 9-10. Utvidede vekter, lengder og bredder for dumper og motorvogn N3 på anleggsparsell med dispensasjon med tidsbegrensning
 
@@ -894,13 +894,13 @@ b. 26 tonn last fra 2 aksler.
 
 a. 13 tonn last fra hver aksel
 b. 26 tonn last fra 2 aksler
-c. større lengder og bredder enn tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+c. større lengder og bredder enn tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) For kryssing av veg med dumper, kan det gis dispensasjon til inntil
 
 a. høyere last fra hver aksel enn 13 tonn
 b. høyere last fra 2 aksler enn 26 tonn
-c. større lengder og bredder enn angitt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+c. større lengder og bredder enn angitt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ## Kapittel 10. Tilleggskrav ved lange, brede og tunge transporter
 
@@ -908,17 +908,17 @@ c. større lengder og bredder enn angitt i [kapittel 3](https://lovdata.no/forsk
 
 Tilleggskravene i dette kapittelet gjelder for følgende transporter:
 
-a. transport av husmoduler, båter og kjøretøy etter [kapittel 5](https://lovdata.no/forskrift/2026-11-30-2619/kap5)
-b. kjøring med motorredskap etter [kapittel 6](https://lovdata.no/forskrift/2026-11-30-2619/kap6)
-c. kjøring med mobilkran, betongpumpebil og liftbil etter [kapittel 7](https://lovdata.no/forskrift/2026-11-30-2619/kap7)
-d. transport av udelbart gods etter [kapittel 8](https://lovdata.no/forskrift/2026-11-30-2619/kap8)
-e. kjøring med landbruksmaskiner med dispensasjon med tidsbegrensning etter [§ 9-5](https://lovdata.no/forskrift/2026-11-30-2619/§9-5)
-f. transport av tømmer i hele stammer med dispensasjon med tidsbegrensning etter [§ 9-8](https://lovdata.no/forskrift/2026-11-30-2619/§9-8)
-g. transport av tilhengerredskap med dispensasjon med tidsbegrensning etter [§ 9-9](https://lovdata.no/forskrift/2026-11-30-2619/§9-9).
+a. transport av husmoduler, båter og kjøretøy etter [kapittel 5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. kjøring med motorredskap etter [kapittel 6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. kjøring med mobilkran, betongpumpebil og liftbil etter [kapittel 7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+d. transport av udelbart gods etter [kapittel 8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+e. kjøring med landbruksmaskiner med dispensasjon med tidsbegrensning etter [§ 9-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+f. transport av tømmer i hele stammer med dispensasjon med tidsbegrensning etter [§ 9-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+g. transport av tilhengerredskap med dispensasjon med tidsbegrensning etter [§ 9-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 10-2. Forbud mot kjøring i helger og på helligdager
 
-(1) Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3) eller bredde over 2,60 meter er forbudt i følgende tidsrom:
+(1) Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) eller bredde over 2,60 meter er forbudt i følgende tidsrom:
 
 a. fredag fra klokken 15.00 til 24.00
 b. lørdag fra klokken 06.00 til søndag 24.00
@@ -929,14 +929,14 @@ d. hverdager før øvrige helligdager eller offentlige høytidsdager fra klokken
 
 ### § 10-3. Forbud mot kjøring i rushtiden
 
-Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3) eller bredde over 2,60 meter er forbudt på steder med stor rushtrafikk i følgende tidsrom:
+Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) eller bredde over 2,60 meter er forbudt på steder med stor rushtrafikk i følgende tidsrom:
 
 a. fra klokken 07.00 til 09.00
 b. fra klokken 15.00 til 18.00.
 
 ### § 10-4. Bestemmelser om kjøring til bestemte tider av døgnet
 
-(1) Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3) eller bredde over 2,60 meter skal fortrinnsvis foregå i dagslys.
+(1) Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) eller bredde over 2,60 meter skal fortrinnsvis foregå i dagslys.
 
 (2) Det kan gis påbud om kjøring til andre tider av døgnet i følgende tilfeller:
 
@@ -945,7 +945,7 @@ b. politiet gjennom skriftlig påbud i særlige tilfeller.
 
 ### § 10-5. Blinkende gult lys på lange og brede transporter
 
-(1) Transport med bredde over 2,60 meter og kjøretøy som omfattes av [§ 10-6 første ledd bokstav b](https://lovdata.no/forskrift/2026-11-30-2619/§10-6/ledd/1/bokstav/b)–d, skal være utstyrt med minst én varsellykt på taket som avgir blinkende gult lys synlig til alle sider. Dersom godset dekker eller hindrer synligheten av varsellykten(e), skal det benyttes én eller to varsellykter bak på kjøretøyet.
+(1) Transport med bredde over 2,60 meter og kjøretøy som omfattes av [§ 10-6 første ledd bokstav b](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)–d, skal være utstyrt med minst én varsellykt på taket som avgir blinkende gult lys synlig til alle sider. Dersom godset dekker eller hindrer synligheten av varsellykten(e), skal det benyttes én eller to varsellykter bak på kjøretøyet.
 
 (2) For transporter med bredde over 2,60 meter skal varsellykt(er) som er montert andre steder enn på taket og eventuelt bak på kjøretøyet, være avslått eller tildekt under transporten.
 
@@ -956,8 +956,8 @@ b. politiet gjennom skriftlig påbud i særlige tilfeller.
 (1) Kjøretøyet eller transporten skal følges av ledsagerbil under kjøring med
 
 a. bredde over 3,00 meter
-b. lengde over 23,50 meter eller mer enn 6,00 meter mer enn tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3)
-c. lengde over 20,00 meter der kjøretøyet eller transporten ikke oppfyller sporingskrav klasse 6 som gitt i [Tabell 1.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-1-1). Dette gjelder likevel ikke dersom transporten utføres med dispensasjon med tidsbegrensning
+b. lengde over 23,50 meter eller mer enn 6,00 meter mer enn tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. lengde over 20,00 meter der kjøretøyet eller transporten ikke oppfyller sporingskrav klasse 6 som gitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Dette gjelder likevel ikke dersom transporten utføres med dispensasjon med tidsbegrensning
 d. mobilkran, betongpumpebil og liftbil som er lenger enn 16,00 meter og bredere enn 2,75 meter, eller som er lenger enn 18,00 meter uavhengig av bredde.
 
 (2) Antall ledsagerbiler fastsettes ved utstedelse av dispensasjon. Dersom kjøringen skjer uten dispensasjon, skal transporten følges av én ledsagerbil.
@@ -971,13 +971,13 @@ b. Politiet skal vurdere om det på grunn av transportens størrelse, trafikkfor
 
 ### § 10-7. Krav til ledsagerbilen
 
-(1) Når kjøretøyet eller transporten skal ha ledsagelse i henhold til [§ 10-6](https://lovdata.no/forskrift/2026-11-30-2619/§10-6), gjelder følgende krav:
+(1) Når kjøretøyet eller transporten skal ha ledsagelse i henhold til [§ 10-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), gjelder følgende krav:
 
 a. Ledsagerbil skal være bil med tillatt totalvekt ikke over 4 500 kg.
 b. Transportøren plikter å holde sambandsutstyr egnet for formålet for alle kjøretøy som deltar i transporten.
 c. Ledsagerbil skal være utstyrt med førstehjelpsutstyr, brannslokker, lykt, stoppspak og vernevest egnet for formålet.
 d. Ledsagerbil tillates ikke brukt med tilhenger tilkoplet.
-e. Ledsagerbil skal ha varselskilt i henhold til [§§ 10-8](https://lovdata.no/forskrift/2026-11-30-2619/§10-8) og [10-9](https://lovdata.no/forskrift/2026-11-30-2619/§10-9).
+e. Ledsagerbil skal ha varselskilt i henhold til [§§ 10-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [10-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 f. Ledsagerbil skal være utstyrt med minst én varsellykt på taket som angir blinkende gult lys til alle sider. I tillegg tillates bruk av slike lykter som er plassert andre steder på bilen. Antall, plassering og styrke på varsellyktene må ikke begrense lesbarheten av varselskilt. Lyktene skal kunne justeres slik at styrke og lysbilde er tilpasset aktuelt værforhold og dagslys/mørke, slik at det ikke virker sjenerende for fører og øvrige trafikanter. Varsellykten(e) skal alltid være tent under ledsagelse, og være slått av når bilen ikke benyttes til ledsagelse.
 
 (2) Ledsagerbil skal ha følgende merking:
@@ -985,28 +985,28 @@ f. Ledsagerbil skal være utstyrt med minst én varsellykt på taket som angir b
 a. *Foran:* Folie med et areal på minimum 0,5 m2, bestående av skråstilte striper i rødt og gult, alternativt rødt og hvitt. Stripene skal være 10–12 centimeter brede. Folien skal festes foran på bilen eller på panseret. Folien kan være reflekterende eller ikke-reflekterende. Dersom folien er reflekterende, skal den være i refleksjonsklasse E som fastsatt i FN-regulativ nr. 104. Dokumentasjon på refleksjonsklasse må medbringes under kjøring.
 b. *Bak:* Reflekterende folie med et areal på minimum 0,5 m2, bestående av skråstilte striper i rødt og gult, alternativt rødt og hvitt. Stripene skal være 10–12 centimeter brede. Folien skal ha refleksjonsklasse D eller E som fastsatt i FN-regulativ nr. 104, og skal festes til kjøretøyets karosseri bak.
 
-(3) For ledsagerbil til landbruksmaskin ved kjøring i henhold til [§§ 9-4](https://lovdata.no/forskrift/2026-11-30-2619/§9-4) og [9-5](https://lovdata.no/forskrift/2026-11-30-2619/§9-5) gjelder ikke kravene i annet ledd. Ledsagerbilen kan likevel være merket i samsvar med kravene i annet ledd.
+(3) For ledsagerbil til landbruksmaskin ved kjøring i henhold til [§§ 9-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [9-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) gjelder ikke kravene i annet ledd. Ledsagerbilen kan likevel være merket i samsvar med kravene i annet ledd.
 
 ### § 10-8. Varselskilt ved lange, brede og tunge transporter
 
 (1) Transporterende kjøretøy og ledsagerbil skal være utstyrt med varselskilt i følgende tilfeller:
 
-a. Ved kjøring med lengde over 6,00 meter mer enn tillatt i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3), skal transporten merkes «LANG LAST».
+a. Ved kjøring med lengde over 6,00 meter mer enn tillatt i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), skal transporten merkes «LANG LAST».
 b. Ved kjøring med bredde over 3,00 meter, skal transporten merkes «BRED LAST».
-c. Ved kjøring med større last fra hver aksel, last fra akselkombinasjoner eller totalvekter enn det som er tillatt med dispensasjon uten tidsbegrensning for mobilkran, betongpumpebil og liftbil i [§ 7-7](https://lovdata.no/forskrift/2026-11-30-2619/§7-7) og [§ 7-8](https://lovdata.no/forskrift/2026-11-30-2619/§7-8) eller transport av udelbart gods etter [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6), skal transporten merkes «TUNG LAST».
+c. Ved kjøring med større last fra hver aksel, last fra akselkombinasjoner eller totalvekter enn det som er tillatt med dispensasjon uten tidsbegrensning for mobilkran, betongpumpebil og liftbil i [§ 7-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [§ 7-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) eller transport av udelbart gods etter [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), skal transporten merkes «TUNG LAST».
 d. Som alternativ til norsk språk, kan annet skandinavisk språk eller engelsk benyttes, forutsatt at teksten gir trafikantene forståelig informasjon.
 
 (2) Dersom transporten faller inn under flere enn én av bokstavene i første ledd, skal det ved utstedelse av dispensasjon fastsettes hvilket skilt som skal benyttes.
 
 (3) Varselskilt skal være godt synlig forfra og bakfra. Det er ingen begrensning på antall skilt. Ved førerplassen skal det være en egen bryter på et godt synlig sted som lyser når det lyssatte skiltet er aktivert.
 
-(4) Varselskiltet skal være utformet som fastsatt i [§ 10-9](https://lovdata.no/forskrift/2026-11-30-2619/§10-9).
+(4) Varselskiltet skal være utformet som fastsatt i [§ 10-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (5) Varselskiltet må tildekkes, felles ned eller fjernes når kjøretøyet ikke er i bruk til ledsagelse eller til lange, brede eller tunge transporter. For skilt med lysende bokstaver er det tilstrekkelig at teksten fjernes.
 
 ### § 10-9. Utforming av varselskilt
 
-(1) Ved krav om varselskilt etter [§ 10-8](https://lovdata.no/forskrift/2026-11-30-2619/§10-8), skal varselskiltet ha følgende utforming:
+(1) Ved krav om varselskilt etter [§ 10-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), skal varselskiltet ha følgende utforming:
 
 a. Varselskilt som ikke er digitalt skal ha gul bunnfarge med rød ramme og sorte bokstaver. Skiltet skal være svakt lysende eller belyst under kjøring i mørke eller usiktbart vær.
 b. Det tillates tekst bestående av lysdioder (digitalt skilt). De lysende bokstavene skal være hvite eller gule. Teksten skal være godt synlig under alle lysforhold og ikke virke blendende i mørket.
@@ -1037,9 +1037,9 @@ b. Når utstyr, redskap mv. stikker ut foran eller bak kjøretøyet, skal det v�
 
 ### § 10-11. Tillatelse til kolonnekjøring når transporten skal ha ledsagerbil
 
-(1) Transporter som krever ledsagerbil etter [§ 10-6](https://lovdata.no/forskrift/2026-11-30-2619/§10-6), tillates kjørt i kolonne.
+(1) Transporter som krever ledsagerbil etter [§ 10-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), tillates kjørt i kolonne.
 
-(2) Kolonnekjøring er ikke tillatt dersom last fra hver aksel, last fra akselkombinasjoner eller totalvekt overskrider det som er tillatt etter [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2).
+(2) Kolonnekjøring er ikke tillatt dersom last fra hver aksel, last fra akselkombinasjoner eller totalvekt overskrider det som er tillatt etter [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (3) Følgende gjelder ved kjøring i kolonne:
 
@@ -1048,7 +1048,7 @@ b. Kolonnekjøring er ikke tillatt i tidsrommet fra klokken 06.00 til 22.00. Pol
 c. Dersom det er nødvendig med flere kolonner, skal det minimum være en time mellom hver kolonne.
 d. Kolonnen skal ha ledsagerbil foran og bak.
 e. Ledsagerbil skal ha gul varsellykt som gir gult blinkende lys til alle sider.
-f. Ledsagerbil skal ha varselskilt med teksten «KOLONNE». Varselskiltet skal være utformet som fastsatt i [§ 10-9](https://lovdata.no/forskrift/2026-11-30-2619/§10-9).
+f. Ledsagerbil skal ha varselskilt med teksten «KOLONNE». Varselskiltet skal være utformet som fastsatt i [§ 10-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 g. Når transporten ikke følges av politiet, skal alle kjøretøy i kolonnen, medregnet ledsagerbil, ha internt radiosamband.
 h. En kolonneleder skal sørge for å slippe frem andre kjørende så snart forholdene tillater det.
 
@@ -1070,7 +1070,7 @@ Med *bergingsbil* menes en motorvogn spesielt konstruert for hjelp ved bilhavari
 
 ### § 11-2. Forflytning av havarert kjøretøy innenfor reglene i kapittel 2 og 3
 
-(1) Forflytning av havarert kjøretøy med bergingsbil kan skje etter [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2) og [3](https://lovdata.no/forskrift/2026-11-30-2619/kap3) uten hensyn til bestemmelsene i dette kapittelet.
+(1) Forflytning av havarert kjøretøy med bergingsbil kan skje etter [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) uten hensyn til bestemmelsene i dette kapittelet.
 
 (2) For havarert kjøretøy i opphengt slep gjelder bestemmelsene om påhengsvogn og vogntog bestående av motorvogn med påhengsvogn tilsvarende.
 
@@ -1084,9 +1084,9 @@ Når motorvogn eller vogntog er til hinder for annen trafikk, kan bergingsbil fl
 
 Fra havaristed til nærmeste sikre omlastingsplass og nærmeste verksted som kan utbedre feilen, kan forflytning av havarert kjøretøy med bergingsbil skje innenfor følgende grenser:
 
-a. lengde som angitt i [Tabell 11.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-6-1)
+a. lengde som angitt i [Tabell 11.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 b. bredde 3,25 meter
-c. last fra hver aksel og last fra akselkombinasjoner som angitt i [Tabell 11.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-6-2).
+c. last fra hver aksel og last fra akselkombinasjoner som angitt i [Tabell 11.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 11-5. Utvidede lengder, bredder og vekter ved annen forflytning av havarert kjøretøy
 
@@ -1094,8 +1094,8 @@ c. last fra hver aksel og last fra akselkombinasjoner som angitt i [Tabell 11.2]
 
 a. lengde 25,00 meter
 b. bredde 3,25 meter
-c. last fra hver aksel og last fra akselkombinasjoner som gitt i [Tabell 6.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-5-1)
-d. totalvekt som angitt i [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6).
+c. last fra hver aksel og last fra akselkombinasjoner som gitt i [Tabell 6.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+d. totalvekt som angitt i [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (2) Ved forflytning etter første ledd skal det havarerte kjøretøyet være uten last.
 
@@ -1103,15 +1103,15 @@ d. totalvekt som angitt i [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/
 
 Dispensasjon med tidsbegrensning kan innvilges for forflytning av havarert kjøretøy med bergingsbil innenfor følgende grenser:
 
-a. lengde som angitt i [Tabell 11.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-6-1)
-b. større bredde enn det som er tillatt etter [§§ 11-4](https://lovdata.no/forskrift/2026-11-30-2619/§11-4) og [11-5](https://lovdata.no/forskrift/2026-11-30-2619/§11-5)
-c. last fra hver aksel og last fra akselkombinasjoner som angitt i tabell [Tabell 11.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-6-2).
+a. lengde som angitt i [Tabell 11.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. større bredde enn det som er tillatt etter [§§ 11-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [11-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. last fra hver aksel og last fra akselkombinasjoner som angitt i tabell [Tabell 11.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ### § 11-7. Tilleggskrav ved forflytning av havarert kjøretøy
 
 (1) Tillatelse til overskridelse gjelder ikke på veg eller bru hvor skiltet vektbegrensning er innført.
 
-(2) Største hastighet skal ikke være over 60 km/t ved berging av havarert kjøretøy når bergingsbilens last fra hver aksel blir mer enn 2 tonn eller boggilast blir mer enn 4 tonn over det som er tillatt etter [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2).
+(2) Største hastighet skal ikke være over 60 km/t ved berging av havarert kjøretøy når bergingsbilens last fra hver aksel blir mer enn 2 tonn eller boggilast blir mer enn 4 tonn over det som er tillatt etter [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (3) Minst 20 % av bergingsbilens totalvekt ved forflytning av havarert kjøretøy må hvile på styrende aksel.
 
@@ -1120,10 +1120,10 @@ c. last fra hver aksel og last fra akselkombinasjoner som angitt i tabell [Tabel
 (5) Følgende krav til merking gjelder ved forflytning av havarert kjøretøy:
 
 a. Under transport etter dette kapittelet skal bergingsbilen ha minst én varsellykt som gir blinkende gult lys til alle sider.
-b. Bergingsbil med lengde over 20,00 meter skal oppfylle kravene til merking av lengde i [§§ 10-8](https://lovdata.no/forskrift/2026-11-30-2619/§10-8) og [10-9](https://lovdata.no/forskrift/2026-11-30-2619/§10-9).
-c. Bergingsbil med bredde over 3,00 meter skal oppfylle kravene til merking av bredde i [§§ 10-8](https://lovdata.no/forskrift/2026-11-30-2619/§10-8) og [10-9](https://lovdata.no/forskrift/2026-11-30-2619/§10-9).
+b. Bergingsbil med lengde over 20,00 meter skal oppfylle kravene til merking av lengde i [§§ 10-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [10-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
+c. Bergingsbil med bredde over 3,00 meter skal oppfylle kravene til merking av bredde i [§§ 10-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [10-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(6) Transporten skal følges av ledsagerbil i samsvar med bestemmelsene i [§ 10-6](https://lovdata.no/forskrift/2026-11-30-2619/§10-6) dersom
+(6) Transporten skal følges av ledsagerbil i samsvar med bestemmelsene i [§ 10-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) dersom
 
 a. lengden overstiger 25,00 meter
 b. bredden er over 3,00 meter
@@ -1143,11 +1143,11 @@ c. bredden er slik at den krever mer enn ett kjørefelt.
 
 (2) Følgende restriksjoner kan gis for tillatt last fra hver aksel og last fra akselkombinasjoner:
 
-a. på vegstrekninger i Bk10, som angitt i [Tabell 12.1](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-7-1)
-b. på vegstrekninger BkT8, som angitt i [Tabell 12.2](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-7-2)
-c. på vegstrekninger i Bk8, som angitt i [Tabell 12.3](https://lovdata.no/forskrift/2026-11-30-2619/KAPITTEL_14-7-3).
+a. på vegstrekninger i Bk10, som angitt i [Tabell 12.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. på vegstrekninger BkT8, som angitt i [Tabell 12.2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. på vegstrekninger i Bk8, som angitt i [Tabell 12.3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(3) På vegstrekninger i BkT8/60 kan tillatt last fra hver aksel, last fra akselkombinasjoner og totalvekt reduseres til det som er angitt for BkT8/50 i [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3).
+(3) På vegstrekninger i BkT8/60 kan tillatt last fra hver aksel, last fra akselkombinasjoner og totalvekt reduseres til det som er angitt for BkT8/50 i [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) Tidspunkt for innføring og oppheving av restriksjoner kunngjøres.
 
@@ -1159,9 +1159,9 @@ c. på vegstrekninger i Bk8, som angitt i [Tabell 12.3](https://lovdata.no/forsk
 
 ### § 12-4. Motorredskap, mobilkran, betongpumpebil og liftbil som kan få dispensasjon fra restriksjoner ved teleløsning og andre særlige forhold
 
-(1) Det kan gis dispensasjon fra restriksjoner ved teleløsning og andre særlige forhold til motorredskap, mobilkran, betongpumpebil og liftbil som er konstruert med høyere vekter enn restriksjonene etter [§ 12-2](https://lovdata.no/forskrift/2026-11-30-2619/§12-2).
+(1) Det kan gis dispensasjon fra restriksjoner ved teleløsning og andre særlige forhold til motorredskap, mobilkran, betongpumpebil og liftbil som er konstruert med høyere vekter enn restriksjonene etter [§ 12-2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(2) For vegstrekninger i Bk10 der tillatt last fra hver aksel er redusert til 8 tonn, kan det gis dispensasjon inntil de vekter som er tillatt i Bk10 etter [§§ 6-5](https://lovdata.no/forskrift/2026-11-30-2619/§6-5) og [7-7](https://lovdata.no/forskrift/2026-11-30-2619/§7-7).
+(2) For vegstrekninger i Bk10 der tillatt last fra hver aksel er redusert til 8 tonn, kan det gis dispensasjon inntil de vekter som er tillatt i Bk10 etter [§§ 6-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [7-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (3) For vegstrekninger i Bk10, BkT8 og Bk8 hvor tillatt last fra hver aksel er redusert til 7 eller 6 tonn, kan det gis dispensasjon for følgende:
 
@@ -1171,13 +1171,13 @@ c. inntil 21 tonn last fra 3 aksler.
 
 ### § 12-5. Transport av udelbart gods som kan få dispensasjon fra restriksjoner ved teleløsning og andre særlige forhold
 
-(1) Det kan gis dispensasjon fra restriksjoner ved teleløsning og andre særlige forhold til transport av udelbart gods etter [kapittel 8](https://lovdata.no/forskrift/2026-11-30-2619/kap8) i følgende tilfeller:
+(1) Det kan gis dispensasjon fra restriksjoner ved teleløsning og andre særlige forhold til transport av udelbart gods etter [kapittel 8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) i følgende tilfeller:
 
 a. transport av udelbart gods
-b. forflytning av tomt vogntog for spesialtransport som er konstruert med høyere vekter enn restriksjonene etter [§ 12-2](https://lovdata.no/forskrift/2026-11-30-2619/§12-2)
-c. forflytning av tomt ordinært vogntog ved en forutgående eller etterfølgende transport av udelbart gods, når vogntoget er konstruert for høyere vekter enn restriksjonene etter [§ 12-2](https://lovdata.no/forskrift/2026-11-30-2619/§12-2).
+b. forflytning av tomt vogntog for spesialtransport som er konstruert med høyere vekter enn restriksjonene etter [§ 12-2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. forflytning av tomt ordinært vogntog ved en forutgående eller etterfølgende transport av udelbart gods, når vogntoget er konstruert for høyere vekter enn restriksjonene etter [§ 12-2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
-(2) For vegstrekninger i Bk10 der tillatt last fra hver aksel er redusert til 8 tonn, kan det gis dispensasjon inntil last fra hver aksel eller last fra akselkombinasjoner som er tillatt for vegstrekninger i Bk10 etter [§ 8-7](https://lovdata.no/forskrift/2026-11-30-2619/§8-7).
+(2) For vegstrekninger i Bk10 der tillatt last fra hver aksel er redusert til 8 tonn, kan det gis dispensasjon inntil last fra hver aksel eller last fra akselkombinasjoner som er tillatt for vegstrekninger i Bk10 etter [§ 8-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (3) For vegstrekninger i Bk10, BkT8 og Bk8 hvor tillatt last fra hver aksel er redusert til 7 eller 6 tonn, kan det gis dispensasjon for følgende:
 
@@ -1195,7 +1195,7 @@ b. transport av gods som lett forringes eller ødelegges. Eksempler på slikt go
 (2) Dispensasjon kan gis for følgende:
 
 a. på vegstrekninger i Bk10 hvor tillatt last fra hver aksel er redusert til 7 eller 6 tonn, for inntil 8 tonn last fra hver aksel
-b. på vegstrekninger i BkT8 og Bk8 hvor tillatt last fra hver aksel eller last fra akselkombinasjoner er redusert, med inntil de lastene som er tillatt fra hver aksel og akselkombinasjoner for disse bruksklassene i [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2).
+b. på vegstrekninger i BkT8 og Bk8 hvor tillatt last fra hver aksel eller last fra akselkombinasjoner er redusert, med inntil de lastene som er tillatt fra hver aksel og akselkombinasjoner for disse bruksklassene i [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 ## Kapittel 13. Unntak og ikrafttredelse
 
@@ -1219,14 +1219,14 @@ Denne forskrift trer i kraft 1. januar 2027.
 
 (2) Følgende klasser av sporingskrav gjelder for de ulike kjøretøyene:
 
-a. klasse 1 for motorvogn unntatt buss som gitt i [§ 3-2](https://lovdata.no/forskrift/2026-11-30-2619/§3-2)
-b. klasse 1 for buss som gitt i [§ 3-3](https://lovdata.no/forskrift/2026-11-30-2619/§3-3)
-c. klasse 1 for vogntog som gitt i [§ 3-6](https://lovdata.no/forskrift/2026-11-30-2619/§3-6)
-d. klasse 2 for tømmervogntog som gitt i [§ 4-4](https://lovdata.no/forskrift/2026-11-30-2619/§4-4)
-e. klasse 2, 3 eller 5 for modulvogntog som gitt i [§ 4-9](https://lovdata.no/forskrift/2026-11-30-2619/§4-9)
-f. klasse 2 for 24-metersvogntog som gitt i [§ 4-11](https://lovdata.no/forskrift/2026-11-30-2619/§4-11)
-g. klasse 4 for mobilkran, betongpumpebil eller liftbil som gitt i [§ 7-5](https://lovdata.no/forskrift/2026-11-30-2619/§7-5)
-h. klasse 6 for kjøretøy eller transporter som ikke utløser krav om ledsagerbil etter [§ 10-6](https://lovdata.no/forskrift/2026-11-30-2619/§10-6).
+a. klasse 1 for motorvogn unntatt buss som gitt i [§ 3-2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. klasse 1 for buss som gitt i [§ 3-3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. klasse 1 for vogntog som gitt i [§ 3-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+d. klasse 2 for tømmervogntog som gitt i [§ 4-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+e. klasse 2, 3 eller 5 for modulvogntog som gitt i [§ 4-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+f. klasse 2 for 24-metersvogntog som gitt i [§ 4-11](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+g. klasse 4 for mobilkran, betongpumpebil eller liftbil som gitt i [§ 7-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+h. klasse 6 for kjøretøy eller transporter som ikke utløser krav om ledsagerbil etter [§ 10-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
    | *Klasse* | *Ytre diameter i meter* | *Indre diameter i meter* | *Vinkel av sirkelbue i °* |
    | --- | --- | --- | --- |
@@ -1237,11 +1237,11 @@ h. klasse 6 for kjøretøy eller transporter som ikke utløser krav om ledsagerb
    | 5 | 12,50 | 2,00 | 180 |
    | 6 | 14,50 | 6,50 | 120 |
 
-### Tabeller til [kapittel 2](https://lovdata.no/forskrift/2026-11-30-2619/kap2)
+### Tabeller til [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
 #### Tabell 2.1 Tillatt last fra hver aksel
 
-Tabellen angir tillatt last fra hver aksel etter [§ 2-3 første ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-3/ledd/1). Lasten er angitt i tonn.
+Tabellen angir tillatt last fra hver aksel etter [§ 2-3 første ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Lasten er angitt i tonn.
 
 | *Last fra* | *Bk10* | *BkT8* | *Bk8* | *Bk6* |
 | --- | --- | --- | --- | --- |
@@ -1251,7 +1251,7 @@ Tabellen angir tillatt last fra hver aksel etter [§ 2-3 første ledd](https://l
 
 #### Tabell 2.2 Tillatt last fra 2 aksler (boggi)
 
-Tabellen angir tillatt last fra 2 aksler etter [§ 2-3 annet ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-3/ledd/2). Lasten er angitt i tonn.
+Tabellen angir tillatt last fra 2 aksler etter [§ 2-3 annet ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Lasten er angitt i tonn.
 
 | *Akselavstand i meter* | *Bk10* | *BkT8* | *Bk8* | *Bk6* |
 | --- | --- | --- | --- | --- |
@@ -1264,7 +1264,7 @@ Tabellen angir tillatt last fra 2 aksler etter [§ 2-3 annet ledd](https://lovda
 
 #### Tabell 2.3 Tillatt last fra 3 aksler (trippelboggi)
 
-Tabellen angir tillatt last fra 3 aksler etter [§ 2-3 tredje ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-3/ledd/3). Lasten er angitt i tonn.
+Tabellen angir tillatt last fra 3 aksler etter [§ 2-3 tredje ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Lasten er angitt i tonn.
 
 | *Akselavstand i meter* | *Bk10* | *BkT8* | *Bk8* | *Bk6* |
 | --- | --- | --- | --- | --- |
@@ -1274,16 +1274,16 @@ Tabellen angir tillatt last fra 3 aksler etter [§ 2-3 tredje ledd](https://lovd
 
 #### Tabell 2.4 Tillatt totalvekt for motorvogn unntatt buss
 
-Tabellen angir tillatt totalvekt for motorvogn etter [§ 2-4](https://lovdata.no/forskrift/2026-11-30-2619/§2-4). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt for motorvogn etter [§ 2-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Antall aksler* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- |
 | 2 | 19 | 16 | 16 | 16 | 12 |
 | 3 eller flere | 26 | 22 | 22 | 20 | 15 |
 
-#### Tabell 2.5 Tillatt totalvekt for motorvogn med 4 eller flere aksler som oppfyller vilkårene i [§ 2-4](https://lovdata.no/forskrift/2026-11-30-2619/§2-4)
+#### Tabell 2.5 Tillatt totalvekt for motorvogn med 4 eller flere aksler som oppfyller vilkårene i [§ 2-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
-Tabellen angir tillatt totalvekt for motorvogn med 4 eller flere aksler som oppfyller vilkårene i [§ 2-4 tredje ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-4/ledd/3). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt for motorvogn med 4 eller flere aksler som oppfyller vilkårene i [§ 2-4 tredje ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Avstand fra første til siste aksel i meter* | *Bk10/50* | *BkT8*/*50* | *BkT8*/*40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- |
@@ -1293,7 +1293,7 @@ Tabellen angir tillatt totalvekt for motorvogn med 4 eller flere aksler som oppf
 
 #### Tabell 2.6 Tillatt totalvekt for buss
 
-Tabellen angir tillatt totalvekt etter [§ 2-5](https://lovdata.no/forskrift/2026-11-30-2619/§2-5). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt etter [§ 2-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Type buss* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- |
@@ -1303,7 +1303,7 @@ Tabellen angir tillatt totalvekt etter [§ 2-5](https://lovdata.no/forskrift/202
 
 #### Tabell 2.7 Tillatt totalvekt for slepvogn og for dolly med semitrailer
 
-Tabellen angir tillatt totalvekt for slepvogn og for dolly med semitrailer etter [§ 2-6](https://lovdata.no/forskrift/2026-11-30-2619/§2-6). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt for slepvogn og for dolly med semitrailer etter [§ 2-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Antall aksler* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- |
@@ -1313,7 +1313,7 @@ Tabellen angir tillatt totalvekt for slepvogn og for dolly med semitrailer etter
 
 #### Tabell 2.8 Tillatt totalvekt for påhengsvogn og semitrailer
 
-Tabellen angir tillatt totalvekt for påhengsvogn etter [§ 2-6](https://lovdata.no/forskrift/2026-11-30-2619/§2-6) og semitrailer etter [§ 2-7](https://lovdata.no/forskrift/2026-11-30-2619/§2-7). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt for påhengsvogn etter [§ 2-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og semitrailer etter [§ 2-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Antall aksler* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- |
@@ -1321,17 +1321,17 @@ Tabellen angir tillatt totalvekt for påhengsvogn etter [§ 2-6](https://lovdata
 | 2 | 18 | 14 | 14 | 12 | 9 |
 | 3 eller flere | 24 | 19 | 19 | 16 | 12 |
 
-#### Tabell 2.9 Tillatt totalvekt for semitrailer med 2 aksler som oppfyller vilkårene i [§ 2-7 annet ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-7/ledd/2)
+#### Tabell 2.9 Tillatt totalvekt for semitrailer med 2 aksler som oppfyller vilkårene i [§ 2-7 annet ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
-Tabellen angir tillatt totalvekt for semitrailer med 2 aksler som oppfyller vilkårene i [§ 2-7 annet ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-7/ledd/2). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt for semitrailer med 2 aksler som oppfyller vilkårene i [§ 2-7 annet ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- |
 | 20 | 16 | 16 | 16 | 12 |
 
-#### Tabell 2.10 Tillatt totalvekt for semitrailer med 3 aksler som oppfyller vilkårene i [§ 2-7 tredje ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-7/ledd/3)
+#### Tabell 2.10 Tillatt totalvekt for semitrailer med 3 aksler som oppfyller vilkårene i [§ 2-7 tredje ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
-Tabellen angir tillatt totalvekt for semitrailer med 3 aksler som oppfyller vilkårene i [§ 2-7 tredje ledd](https://lovdata.no/forskrift/2026-11-30-2619/§2-7/ledd/3). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt for semitrailer med 3 aksler som oppfyller vilkårene i [§ 2-7 tredje ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- |
@@ -1339,7 +1339,7 @@ Tabellen angir tillatt totalvekt for semitrailer med 3 aksler som oppfyller vilk
 
 #### Tabell 2.11 Tillatt totalvekt for vogntog bestående av motorvogn med 2 aksler og slepvogn eller dolly med semitrailer
 
-Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav a](https://lovdata.no/forskrift/2026-11-30-2619/§2-8/ledd/1/bokstav/a). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
+Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav a](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
 
 | *Antall aksler på slepvogn eller dolly med semitrailer* | *Avstand mellom aksler på slepvogn eller dolly med semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1362,7 +1362,7 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav a](https://l
 
 #### Tabell 2.12 Tillatt totalvekt for vogntog bestående av motorvogn med 3 aksler og slepvogn eller dolly med semitrailer
 
-Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav b](https://lovdata.no/forskrift/2026-11-30-2619/§2-8/ledd/1/bokstav/b). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
+Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav b](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
 
 | *Antall aksler på slepvogn eller dolly med semitrailer* | *Avstand mellom aksler på slepvogn eller dolly med semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8* | *Bk6* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1385,7 +1385,7 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav b](https://l
 
 #### Tabell 2.13 Tillatt totalvekt for vogntog bestående av motorvogn med 4 eller flere aksler og slepvogn eller dolly med semitrailer
 
-Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav c](https://lovdata.no/forskrift/2026-11-30-2619/§2-8/ledd/1/bokstav/c). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
+Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav c](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
 
 | *Antall aksler på slepvogn eller dolly med semitrailer* | *Avstand mellom aksler på slepvogn eller dolly med semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,7 +1400,7 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav c](https://l
 
 #### Tabell 2.14 Tillatt totalvekt for vogntog bestående av motorvogn med 2 aksler og påhengsvogn eller semitrailer
 
-Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav a](https://lovdata.no/forskrift/2026-11-30-2619/§2-8/ledd/2/bokstav/a). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
+Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav a](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
 
 | *Antall aksler på påhengsvogn eller semitrailer* | *Avstand mellom aksler på påhengsvogn eller semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1425,7 +1425,7 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav a](https://lov
 
 #### Tabell 2.15 Tillatt totalvekt for vogntog bestående av motorvogn med 3 aksler og påhengsvogn eller semitrailer
 
-Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav b](https://lovdata.no/forskrift/2026-11-30-2619/§2-8/ledd/2/bokstav/b). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
+Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav b](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
 
 | *Antall aksler på påhengsvogn eller semitrailer* | *Avstand mellom aksler på påhengsvogn eller semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1463,7 +1463,7 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav b](https://lov
 
 #### Tabell 2.16 Tillatt totalvekt for vogntog bestående av motorvogn med 4 eller flere aksler og påhengsvogn eller semitrailer
 
-Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav c](https://lovdata.no/forskrift/2026-11-30-2619/§2-8/ledd/2/bokstav/c). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
+Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav c](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn, og avstand mellom aksler og minsteavstand er angitt i meter.
 
 | *Antall aksler på påhengsvogn eller semitrailer* | *Avstand mellom aksler på påhengsvogn eller semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1496,7 +1496,7 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav c](https://lov
 
 #### Tabell 2.17 Tillatt totalvekt for vogntog bestående av motorvogn med slepvogn på vegstrekninger i Bk10/60
 
-Tabellen angir tillatte totalvekter for vogntog som oppfyller vilkårene i [§ 2-9](https://lovdata.no/forskrift/2026-11-30-2619/§2-9). Totalvekten er angitt i tonn.
+Tabellen angir tillatte totalvekter for vogntog som oppfyller vilkårene i [§ 2-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Avstand fra første til siste aksel i meter* | *Vogntog med* |  | *Vogntog hvor motorvognen bruker biogass med* |  | *Vogntog hvor motorvognen er nullutslippskjøretøy med* |
 | --- | --- | --- | --- | --- | --- |
@@ -1509,11 +1509,11 @@ Tabellen angir tillatte totalvekter for vogntog som oppfyller vilkårene i [§ 2
 | 17,01–17,40 | 54 | 55 | 55 | 55 | 55 |
 | 17,41 eller større | 54 | 55 | 56 | 56 | 56 |
 
-### Tabeller til [kapittel 3](https://lovdata.no/forskrift/2026-11-30-2619/kap3)
+### Tabeller til [kapittel 3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
 #### Tabell 3.1 Tillatte lengder for buss
 
-Tabellen angir tillatte lengder for buss etter [§ 3-3](https://lovdata.no/forskrift/2026-11-30-2619/§3-3), i meter.
+Tabellen angir tillatte lengder for buss etter [§ 3-3](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), i meter.
 
 | *Type buss* | *19,50-veger* | *15,00-veger* | *12,40-veger* |
 | --- | --- | --- | --- |
@@ -1523,7 +1523,7 @@ Tabellen angir tillatte lengder for buss etter [§ 3-3](https://lovdata.no/forsk
 
 #### Tabell 3.2 Tillatte lengder for vogntog
 
-Tabellen angir tillatte lengder for vogntog etter [§ 3-6](https://lovdata.no/forskrift/2026-11-30-2619/§3-6), i meter.
+Tabellen angir tillatte lengder for vogntog etter [§ 3-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), i meter.
 
 | *Vogntogtype* | *19,50-veger* | *15,00-veger* | *12,40-veger* |
 | --- | --- | --- | --- |
@@ -1531,11 +1531,11 @@ Tabellen angir tillatte lengder for vogntog etter [§ 3-6](https://lovdata.no/fo
 | Motorvogn med slepvogn, påhengsvogn eller dolly med semitrailer | 19,50 | 15,00 | 12,40 |
 | Buss med slepvogn, påhengsvogn eller dolly med semitrailer | 18,75 | 15,00 | 12,40 |
 
-### Tabeller til [kapittel 4](https://lovdata.no/forskrift/2026-11-30-2619/kap4)
+### Tabeller til [kapittel 4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
 #### Tabell 4.1 Tillatt totalvekt for tømmertransport, modulvogntog og 24-metersvogntog
 
-Tabellen angir tillatte totalvekter for tømmertransport etter [§ 4-7](https://lovdata.no/forskrift/2026-11-30-2619/§4-7), modulvogntog etter [§ 4-10](https://lovdata.no/forskrift/2026-11-30-2619/§4-10) og 24-metersvogntog etter [§ 4-12](https://lovdata.no/forskrift/2026-11-30-2619/§4-12). Totalvekten er angitt i tonn.
+Tabellen angir tillatte totalvekter for tømmertransport etter [§ 4-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), modulvogntog etter [§ 4-10](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og 24-metersvogntog etter [§ 4-12](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Avstand fra første til siste aksel i meter* | *Totalvekt* |
 | --- | --- |
@@ -1553,7 +1553,7 @@ Tabellen angir tillatte totalvekter for tømmertransport etter [§ 4-7](https://
 
 #### Tabell 4.2 Tillatt totalvekt for tømmertransport og 24-metersvogntog på vegstrekninger i BkT8/60
 
-Tabellen angir tillatte totalvekter på vegstrekninger i BkT8/60 for tømmertransport etter [§ 4-7](https://lovdata.no/forskrift/2026-11-30-2619/§4-7) og 24-metersvogntog etter [§ 4-12](https://lovdata.no/forskrift/2026-11-30-2619/§4-12). Totalvekten er angitt i tonn.
+Tabellen angir tillatte totalvekter på vegstrekninger i BkT8/60 for tømmertransport etter [§ 4-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og 24-metersvogntog etter [§ 4-12](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Vogntog med* | *Slepvogn med* | *Totalvekt* |
 | --- | --- | --- |
@@ -1564,7 +1564,7 @@ Tabellen angir tillatte totalvekter på vegstrekninger i BkT8/60 for tømmertran
 
 #### Tabell 4.3 Tillatt totalvekt for slepvogn og dolly med semitrailer for tømmertransport, modulvogntog og 24-metersvogntog
 
-Tabellen angir tillatt totalvekt for slepvogn og dolly med semitrailer for tømmertransport etter [§ 4-7](https://lovdata.no/forskrift/2026-11-30-2619/§4-7), modulvogntog etter [§ 4-10](https://lovdata.no/forskrift/2026-11-30-2619/§4-10) og 24-metersvogntog etter [§ 4-12](https://lovdata.no/forskrift/2026-11-30-2619/§4-12). Totalvekten er angitt i tonn.
+Tabellen angir tillatt totalvekt for slepvogn og dolly med semitrailer for tømmertransport etter [§ 4-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), modulvogntog etter [§ 4-10](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og 24-metersvogntog etter [§ 4-12](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Totalvekten er angitt i tonn.
 
 | *Antall aksler* | *Avstand fra første til siste aksel i meter* | *Bk10/60* | *BkT8/60* |
 | --- | --- | --- | --- |
@@ -1578,15 +1578,15 @@ Tabellen angir tillatt totalvekt for slepvogn og dolly med semitrailer for tømm
 |  | 7,46–8,00 | 35 | 32 |
 |  | 8,01 eller større | 36 | 33 |
 
-### Tabeller til [kapittel 6](https://lovdata.no/forskrift/2026-11-30-2619/kap6), [7](https://lovdata.no/forskrift/2026-11-30-2619/kap7) og [8](https://lovdata.no/forskrift/2026-11-30-2619/kap8)
+### Tabeller til [kapittel 6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), [7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
 #### Tabell 6.1 Tillatt last fra hver aksel og last fra akselkombinasjoner med dispensasjon uten tidsbegrensning for motorredskap, mobilkran, betongpumpebil og liftbil og vogntog for spesialtransport
 
 Tabellen angir øvre grenser i tonn for last fra hver aksel og tillatt last fra akselkombinasjoner for følgende kjøretøy med dispensasjon uten tidsbegrensning:
 
-a. motorredskap etter [§ 6-5](https://lovdata.no/forskrift/2026-11-30-2619/§6-5)
-b. mobilkran, betongpumpebil og liftbil etter [§ 7-7](https://lovdata.no/forskrift/2026-11-30-2619/§7-7)
-c. transport av udelbart gods på vogntog for spesialtransport etter [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6).
+a. motorredskap etter [§ 6-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. mobilkran, betongpumpebil og liftbil etter [§ 7-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+c. transport av udelbart gods på vogntog for spesialtransport etter [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
    | *Last fra* | *Akselavstand i meter* | *Veggruppe A* |  |  | *Veggruppe B* |  |  |
    | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1600,7 +1600,7 @@ c. transport av udelbart gods på vogntog for spesialtransport etter [§ 8-6](ht
 
 #### Tabell 7.1 Tillatt last fra hver aksel og last fra akselkombinasjoner med dispensasjon uten tidsbegrensning på 12/65-vegnett for mobilkran, betongpumpebil og liftbil
 
-Tabellen angir tillatt last fra hver aksel og last fra akselkombinasjoner på 12/65-vegnett for mobilkran, betongpumpebil og liftbil med dispensasjon uten tidsbegrensning etter [§ 7-8](https://lovdata.no/forskrift/2026-11-30-2619/§7-8). De tillatte lastene er angitt i tonn.
+Tabellen angir tillatt last fra hver aksel og last fra akselkombinasjoner på 12/65-vegnett for mobilkran, betongpumpebil og liftbil med dispensasjon uten tidsbegrensning etter [§ 7-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). De tillatte lastene er angitt i tonn.
 
 | *Last fra* | *Akselavstand i meter* | *Last* |
 | --- | --- | --- |
@@ -1613,8 +1613,8 @@ Tabellen angir tillatt last fra hver aksel og last fra akselkombinasjoner på 12
 
 Tabellen angir tillatt last i tonn fra hver aksel og fra akselkombinasjoner på 12/100-vegnett for
 
-a. mobilkran, betongpumpebil og liftbil etter [§ 7-10](https://lovdata.no/forskrift/2026-11-30-2619/§7-10)
-b. transport av udelbart gods med vogntog for spesialtransport etter [§ 8-8](https://lovdata.no/forskrift/2026-11-30-2619/§8-8).
+a. mobilkran, betongpumpebil og liftbil etter [§ 7-10](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. transport av udelbart gods med vogntog for spesialtransport etter [§ 8-8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
    | *Last fra* | *Akselavstand i meter* | *Last* |
    | --- | --- | --- |
@@ -1625,9 +1625,9 @@ b. transport av udelbart gods med vogntog for spesialtransport etter [§ 8-8](ht
 
 #### Tabell 8.1 Tillatte lengder og bredder ved transport av udelbart gods med stort vogntog for spesialtransport
 
-(1) Tabellen angir tillatte lengder og bredder ved transport av udelbart gods med stort vogntog for spesialtransport etter [§ 8-4 annet ledd](https://lovdata.no/forskrift/2026-11-30-2619/§8-4/ledd/2), i meter.
+(1) Tabellen angir tillatte lengder og bredder ved transport av udelbart gods med stort vogntog for spesialtransport etter [§ 8-4 annet ledd](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), i meter.
 
-(2) For stort vogntog for spesialtransport med dispensasjon med tidsbegrensning etter [§ 8-5](https://lovdata.no/forskrift/2026-11-30-2619/§8-5) gjelder følgende grenser for lastens tillatte lengder og bredder:
+(2) For stort vogntog for spesialtransport med dispensasjon med tidsbegrensning etter [§ 8-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) gjelder følgende grenser for lastens tillatte lengder og bredder:
 
 a. bredde som angitt i tabellen for transport av flere udelbare lastenheter som er lenger enn tillatt for vegstrekningen (kolonne 7)
 b. lengde inntil grensene i *L*, som beskrevet under.
@@ -1647,9 +1647,9 @@ c. På 12,40-veger: avstanden fra vogntogets forreste punkt til godsets bakerste
 
 #### Tabell 8.2 Tillatte lengder og bredder ved transport av udelbart gods med lite vogntog for spesialtransport, ordinært vogntog og motorvogn
 
-(1) Tabellen angir tillatte lengder og bredder ved transport av udelbart gods med lite vogntog for spesialtransport, ordinært vogntog og motorvogn etter [§ 8-4](https://lovdata.no/forskrift/2026-11-30-2619/§8-4), i meter.
+(1) Tabellen angir tillatte lengder og bredder ved transport av udelbart gods med lite vogntog for spesialtransport, ordinært vogntog og motorvogn etter [§ 8-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), i meter.
 
-(2) For lite vogntog for spesialtransport, ordinært vogntog og motorvogn med dispensasjon med tidsbegrensning etter [§ 8-5](https://lovdata.no/forskrift/2026-11-30-2619/§8-5) gjelder følgende grenser for lastens tillatte lengder og bredder:
+(2) For lite vogntog for spesialtransport, ordinært vogntog og motorvogn med dispensasjon med tidsbegrensning etter [§ 8-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) gjelder følgende grenser for lastens tillatte lengder og bredder:
 
 a. bredde som angitt i tabellen for transport av flere udelbare lastenheter som er lenger enn tillatt for vegstrekningen (kolonne 7)
 b. lengde som angitt i tabellen for transport av flere udelbare lastenheter som er bredere enn tillatt for vegstrekningen (kolonne 8).
@@ -1672,7 +1672,7 @@ c. På 12,40-veger: avstanden fra vogntogets forreste punkt til godsets bakerste
 
 #### Tabell 8.3 Tillatte lengder og bredder ved samlast med vogntog for spesialtransport, ordinært vogntog og motorvogn
 
-(1) Tabellen angir tillatte lengder og bredder som det delbare godset skal plasseres innenfor ved samlast etter [§ 8-4](https://lovdata.no/forskrift/2026-11-30-2619/§8-4) og [§ 8-5](https://lovdata.no/forskrift/2026-11-30-2619/§8-5), i meter.
+(1) Tabellen angir tillatte lengder og bredder som det delbare godset skal plasseres innenfor ved samlast etter [§ 8-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [§ 8-5](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), i meter.
 
 (2) Ved samlast på vegstrekninger med tillatt vogntoglengde 19,50 meter, betyr *L* følgende: avstanden fra king-pin til godsets bakerste punkt må ikke overstige 12,00 meter.
 
@@ -1685,7 +1685,7 @@ c. På 12,40-veger: avstanden fra vogntogets forreste punkt til godsets bakerste
 
 #### Tabell 8.4 Tillatt last fra hver aksel og last fra akselkombinasjoner ved transport av udelbart gods med vogntog for spesialtransport med dispensasjon uten tidsbegrensning
 
-Tabellen angir øvre grenser for last fra hver aksel og last fra akselkombinasjoner for transport av udelbart gods med vogntog for spesialtransport med dispensasjon uten tidsbegrensning etter [§ 8-6](https://lovdata.no/forskrift/2026-11-30-2619/§8-6). De tillatte vektene er angitt i tonn.
+Tabellen angir øvre grenser for last fra hver aksel og last fra akselkombinasjoner for transport av udelbart gods med vogntog for spesialtransport med dispensasjon uten tidsbegrensning etter [§ 8-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). De tillatte vektene er angitt i tonn.
 
 | *Last fra* | *Akselavstand i meter* | *Veggruppe A* |  |  | *Veggruppe B* |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,7 +1699,7 @@ Tabellen angir øvre grenser for last fra hver aksel og last fra akselkombinasjo
 
 #### Tabell 8.5 Tillatt last fra hver aksel og last fra akselkombinasjoner ved transport av udelbart gods med vogntog for spesialtransport med dispensasjon med tidsbegrensning
 
-Tabellen angir øvre grenser for last fra hver aksel og tillatt last fra akselkombinasjoner for transport av udelbart gods med vogntog for spesialtransport med dispensasjon med tidsbegrensning etter [§ 8-7](https://lovdata.no/forskrift/2026-11-30-2619/§8-7). De tillatte vektene er angitt i tonn.
+Tabellen angir øvre grenser for last fra hver aksel og tillatt last fra akselkombinasjoner for transport av udelbart gods med vogntog for spesialtransport med dispensasjon med tidsbegrensning etter [§ 8-7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). De tillatte vektene er angitt i tonn.
 
 | *Last fra* | *Akselavstand i meter* | *Veggruppe A* |  |  | *Veggruppe B* |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,9 +1711,9 @@ Tabellen angir øvre grenser for last fra hver aksel og tillatt last fra akselko
 | 3 aksler (trippelboggi) | 1,20–1,29 (minst én avstand) | 27 | 24 | 23 | 24 | 23 | 20 |
 | 3 aksler (trippelboggi) | Under 1,20 (minst én avstand) | 25 | 22 | 21 | 22 | 21 | 18 |
 
-#### Tabell 8.6 Beregning av totalvekter for dispensasjoner etter [kapittel 6](https://lovdata.no/forskrift/2026-11-30-2619/kap6), [7](https://lovdata.no/forskrift/2026-11-30-2619/kap7) og [8](https://lovdata.no/forskrift/2026-11-30-2619/kap8)
+#### Tabell 8.6 Beregning av totalvekter for dispensasjoner etter [kapittel 6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), [7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
-Totalvektstabellen angir grunnlaget for beregning av totalvekter ved utstedelse av dispensasjoner etter [kapittel 6](https://lovdata.no/forskrift/2026-11-30-2619/kap6), [7](https://lovdata.no/forskrift/2026-11-30-2619/kap7) og [8](https://lovdata.no/forskrift/2026-11-30-2619/kap8) etter [§ 8-9](https://lovdata.no/forskrift/2026-11-30-2619/§8-9). Vektene er angitt i tonn.
+Totalvektstabellen angir grunnlaget for beregning av totalvekter ved utstedelse av dispensasjoner etter [kapittel 6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), [7](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) og [8](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) etter [§ 8-9](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Vektene er angitt i tonn.
 
 | *Akselavstand i meter* | *Bk10/50* | *BkT8/39* | *Bk8/31,5* | *Bk6/27,5* |
 | --- | --- | --- | --- | --- |
@@ -1787,14 +1787,14 @@ Totalvektstabellen angir grunnlaget for beregning av totalvekter ved utstedelse 
 | 15,61–15,80 | 50,0 | 38,9 | 31,3 | 27,3 |
 | 15,81 og større | 50,0 | 39,0 | 31,5 | 27,5 |
 
-### Tabeller til [kapittel 11](https://lovdata.no/forskrift/2026-11-30-2619/kap11)
+### Tabeller til [kapittel 11](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
 #### Tabell 11.1 Tillatte lengder ved berging av havarert kjøretøy
 
 Tabellen angir tillatte lengder i meter ved
 
-a. forflytning av havarert kjøretøy med bergingsbil fra havaristed til nærmeste verksted etter [§ 11-4](https://lovdata.no/forskrift/2026-11-30-2619/§11-4)
-b. forflytning av havarert kjøretøy med dispensasjon med tidsbegrensing etter [§ 11-6](https://lovdata.no/forskrift/2026-11-30-2619/§11-6).
+a. forflytning av havarert kjøretøy med bergingsbil fra havaristed til nærmeste verksted etter [§ 11-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. forflytning av havarert kjøretøy med dispensasjon med tidsbegrensing etter [§ 11-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
    | *Kjøretøy* | *Lengde* |
    | --- | --- |
@@ -1807,8 +1807,8 @@ b. forflytning av havarert kjøretøy med dispensasjon med tidsbegrensing etter 
 
 Tabellen angir tillatt last fra hver aksel og last fra akselkombinasjoner i tonn ved
 
-a. forflytning av havarert kjøretøy med bergingsbil fra havaristed til nærmeste verksted etter [§ 11-4](https://lovdata.no/forskrift/2026-11-30-2619/§11-4)
-b. forflytning av havarert kjøretøy med dispensasjon med tidsbegrensing etter [§ 11-6](https://lovdata.no/forskrift/2026-11-30-2619/§11-6).
+a. forflytning av havarert kjøretøy med bergingsbil fra havaristed til nærmeste verksted etter [§ 11-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
+b. forflytning av havarert kjøretøy med dispensasjon med tidsbegrensing etter [§ 11-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
    | *Last fra* | *På veg inkludert bru* |  |  |  | *Ved brupassering i maksimalt 15 km/t* |  |  |  |
    | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1817,11 +1817,11 @@ b. forflytning av havarert kjøretøy med dispensasjon med tidsbegrensing etter 
    | 2 aksler (boggi) | 24 | 18 | 16 | 12 | 27 | 20 | 18 | 14 |
    | 3 aksler (trippelboggi) | 30 | 24 | 21 | 16 | 33 | 26 | 23 | 18 |
 
-### Tabeller til [kapittel 12](https://lovdata.no/forskrift/2026-11-30-2619/kap12)
+### Tabeller til [kapittel 12](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 
 #### Tabell 12.1 Bk10: Anledning til å gi restriksjoner ved teleløsning og andre særlige forhold
 
-Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last fra akselkombinasjoner ved restriksjoner på grunn av teleløsning og andre særlige forhold etter [§ 12-2 annet ledd bokstav a](https://lovdata.no/forskrift/2026-11-30-2619/§12-2/ledd/2/bokstav/a), på vegstrekninger i Bk10. Lastene er angitt i tonn.
+Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last fra akselkombinasjoner ved restriksjoner på grunn av teleløsning og andre særlige forhold etter [§ 12-2 annet ledd bokstav a](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i Bk10. Lastene er angitt i tonn.
 
 | *Last fra* | *Last teleløsning* |  |  |
 | --- | --- | --- | --- |
@@ -1834,7 +1834,7 @@ Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last 
 
 #### Tabell 12.2 BkT8: Anledning til å gi restriksjoner ved teleløsning og andre særlige forhold
 
-Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last fra akselkombinasjoner ved restriksjoner på grunn av teleløsning og andre særlige forhold etter [§ 12-2 annet ledd bokstav b](https://lovdata.no/forskrift/2026-11-30-2619/§12-2/ledd/2/bokstav/b), på vegstrekninger i BkT8. Lastene er angitt i tonn.
+Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last fra akselkombinasjoner ved restriksjoner på grunn av teleløsning og andre særlige forhold etter [§ 12-2 annet ledd bokstav b](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i BkT8. Lastene er angitt i tonn.
 
 | *Last fra* | *Aksellast teleløsning* |  |
 | --- | --- | --- |
@@ -1847,7 +1847,7 @@ Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last 
 
 #### Tabell 12.3 Bk8: Anledning til å gi restriksjoner ved teleløsning og andre særlige forhold
 
-Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last fra akselkombinasjoner ved restriksjoner på grunn av teleløsning og andre særlige forhold etter [§ 12-2 annet ledd bokstav c](https://lovdata.no/forskrift/2026-11-30-2619/§12-2/ledd/2/bokstav/c), på vegstrekninger i Bk8. Lastene er angitt i tonn.
+Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last fra akselkombinasjoner ved restriksjoner på grunn av teleløsning og andre særlige forhold etter [§ 12-2 annet ledd bokstav c](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), på vegstrekninger i Bk8. Lastene er angitt i tonn.
 
 | *Last fra* | *Aksellast teleløsning* |  |
 | --- | --- | --- |

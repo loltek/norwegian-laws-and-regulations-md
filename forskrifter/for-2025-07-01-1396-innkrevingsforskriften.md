@@ -9,8 +9,8 @@
 - **Kunngjort:** 2025-07-02 14:25
 - **I kraft fra:** 2026-01-01, 2027-01-01
 - **Siste endring i kraft:** 2026-12-01
-- **Sist endret ved:** forskrift 01.12.2026 nr. 2595
-- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595. Endres ved forskrift 1 des 2026 nr. 2595 (i kraft 1 jan 2027).
+- **Sist endret ved:** forskrift 02.12.2026 nr. 2620 fra 2026-12-01
+- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595, 2 des 2026 nr. 2620 (i kraft 1 des 2026). Endres ved forskrift 1 des 2026 nr. 2595 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-07-01-1396>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -55,6 +55,8 @@ b. erstatningskrav og regresskrav ved inntreden, tilkjent staten ved dom eller i
 c. sakskostnader tilkjent staten i sivile saker
 d. erstatning og andre pengekrav som er tilkjent en fornærmet eller annen skadelidt i en offentlig straffesak, dersom den berettigete ønsker det
 e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i sivil sak på grunn av en straffbar handling som krenker liv, helse eller frihet, etter begjæring fra den berettigede.
+
+*Endret ved forskrifter [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md), [2 des 2026 nr. 2620](https://lovdata.no/forskrift/2026-12-02-2620) (i kraft 1 des 2026).*
 
 #### § 2-6. Tvangsmulkt og overtredelsesgebyr
 
@@ -110,7 +112,7 @@ e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i
 - [verdipapirhandelloven](../lover/lov-2007-06-29-75-verdipapirhandelloven.md)
 - [åpenhetsloven](../lover/lov-2021-06-18-99-aapenhetsloven.md).
 
-(2) [1] Innkrevingsmyndigheten krever inn overtredelsesgebyr ilagt med hjemmel i
+(2) Innkrevingsmyndigheten krever inn overtredelsesgebyr ilagt med hjemmel i
 
 - [advokatloven](../lover/lov-2022-05-12-28-advokatloven.md)
 - [angrerettloven](../lover/lov-2014-06-20-27-angrerettloven.md)
@@ -120,6 +122,7 @@ e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i
 - [arbeidsmiljøloven](../lover/lov-2005-06-17-62-arbeidsmiljoloven.md)
 - [avtaleloven](../lover/lov-1918-05-31-4-avtaleloven.md)
 - [bildeprogramloven](../lover/lov-2015-02-06-7-bildeprogramloven.md)
+- [CBAM-loven](../lover/lov-2026-06-19-52-cbam-loven.md)
 - [deltakerloven](../lover/lov-1999-03-26-15-deltakerloven.md)
 - [ehandelsloven](../lover/lov-2003-05-23-35-ehandelsloven.md)
 - [el-tilsynsloven](../lover/lov-1929-05-24-4-el-tilsynsloven.md)
@@ -170,7 +173,7 @@ e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i
 - [yrkestransportlova § 40a](https://lovdata.no/lov/2002-06-21-45/§40a)
 - [åpenhetsloven](../lover/lov-2021-06-18-99-aapenhetsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md), [2 des 2026 nr. 2620](https://lovdata.no/forskrift/2026-12-02-2620) (i kraft 1 des 2026).*
 
 #### § 2-7. Gebyrer og avgifter mv.
 
@@ -625,7 +628,3 @@ Denne forskrift trer i kraft 1. januar 2026, med unntak for [§§ 16-1](for-2025
 #### § 40-2. Overgangsbestemmelse
 
 Frem til 1. januar 2027 kan Innkrevingsmyndigheten unnlate å fatte beslutning etter [innkrevingsloven § 26](../lover/lov-2025-04-25-12-innkrevingsloven.md) når den melder inn krav i trekket etter [innkrevingsforskriften § 27-1 første ledd](for-2025-07-01-1396-innkrevingsforskriften.md).
-
-## Fotnoter
-
-**1.** Inkurie: Ved en inkurie i endringsforskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) ble ikke annet ledd endret.
