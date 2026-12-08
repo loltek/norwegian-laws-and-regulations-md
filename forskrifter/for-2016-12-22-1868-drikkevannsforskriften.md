@@ -5,16 +5,16 @@
 - **DokumentID:** SF/forskrift/2016-12-22-1868
 - **Departement:** Helse- og omsorgsdepartementet
 - **Etat:** Folkehelseavd.
-- **Hjemmel:** lov 19.12.2003 nr. 124/§5; lov 19.12.2003 nr. 124/§6; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§8; lov 19.12.2003 nr. 124/§9; lov 19.12.2003 nr. 124/§10; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§16; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§24; lov 19.12.2003 nr. 124/§25; lov 19.12.2003 nr. 124/§26; lov 19.12.2003 nr. 124/§27; lov 19.12.2003 nr. 124/§28; lov 19.12.2003 nr. 124/§32; forskrift 19.12.2003 nr. 1790; lov 23.06.2000 nr. 56/§2-2; lov 24.06.2011 nr. 29/§4; lov 24.06.2011 nr. 29/§5; lov 24.06.2011 nr. 29/§6; lov 24.06.2011 nr. 29/§7; lov 24.06.2011 nr. 29/§8; lov 24.06.2011 nr. 29/§10; lov 24.06.2011 nr. 29/§31; lov 24.06.2011 nr. 29/§32
+- **Hjemmel:** lov 19.12.2003 nr. 124/§5; lov 19.12.2003 nr. 124/§6; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§8; lov 19.12.2003 nr. 124/§9; lov 19.12.2003 nr. 124/§10; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§16; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§24; lov 19.12.2003 nr. 124/§25; lov 19.12.2003 nr. 124/§26; lov 19.12.2003 nr. 124/§27; lov 19.12.2003 nr. 124/§28; lov 19.12.2003 nr. 124/§32; forskrift 19.12.2003 nr. 1790; lov 23.06.2000 nr. 56/§2-2; forskrift 05.05.2004 nr. 884; lov 24.06.2011 nr. 29/§4; lov 24.06.2011 nr. 29/§5; lov 24.06.2011 nr. 29/§6; lov 24.06.2011 nr. 29/§7; lov 24.06.2011 nr. 29/§8; lov 24.06.2011 nr. 29/§10; lov 24.06.2011 nr. 29/§31; lov 24.06.2011 nr. 29/§32
 - **Publisert i:** I 2016 hefte 19
 - **Kunngjort:** 2016-12-30 15:15
 - **I kraft fra:** 2017-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 22.12.2016 nr. 1868 fra 2026-01-01, forskrift 19.12.2025 nr. 2728
+- **Siste endring i kraft:** 2026-12-03
+- **Sist endret ved:** forskrift 03.12.2026 nr. 2639
 - **Endrer:** forskrift 04.12.2001 nr. 1372; forskrift 10.10.2003 nr. 1233
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2017-01-03 (§ 18)
-- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 22. desember 2016 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 5, § 6, § 7, § 8, § 9, § 10, § 14, § 15, § 16, § 23, § 24, § 25, § 26, § 27, § 28 og § 32 jf. delegeringsvedtak 19. desember 2003 nr. 1790, lov 23. juni 2000 nr. 56 om helsemessig og sosial beredskap (helseberedskapsloven) § 2-2 og lov 24. juni 2011 nr. 29 om folkehelsearbeid (folkehelseloven) § 4, § 5, § 6, § 7, § 8, § 10, § 31 og § 32. EØS-henvisninger: EØS-avtalen vedlegg XX nr. 7a (direktiv 98/83/EF som endret ved direktiv (EU) 2015/1787). Endret ved forskrifter 19 des 2025 nr. 2728, 22 des 2016 nr. 1868 § 32 (i kraft 1 jan 2026)
+- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 22. desember 2016 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 5, § 6, § 7, § 8, § 9, § 10, § 14, § 15, § 16, § 23, § 24, § 25, § 26, § 27, § 28 og § 32 jf. delegeringsvedtak 19. desember 2003 nr. 1790, lov 23. juni 2000 nr. 56 om helsemessig og sosial beredskap (helseberedskapsloven) § 2-2 og lov 24. juni 2011 nr. 29 om folkehelsearbeid (folkehelseloven) § 4, § 5, § 6, § 7, § 8, § 10, § 31 og § 32. Tilføyd hjemmel: Delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg XX nr. 7a (direktiv 98/83/EF som endret ved direktiv (EU) 2015/1787). Endret ved forskrifter 19 des 2025 nr. 2728, 22 des 2016 nr. 1868 § 32 (i kraft 1 jan 2026), 3 des 2026 nr. 2639.
 - **Kilde:** <https://lovdata.no/forskrift/2016-12-22-1868>
 
 ## § 1. Formål
@@ -162,6 +162,26 @@ Eieren av internt fordelingsnett skal sikre at det interne fordelingsnettet er i
 ## § 16. Materialer
 
 Vannverkseieren og eieren av internt fordelingsnett skal sikre at de materialene som kommer i kontakt med drikkevannet, er helsemessig trygge. Materialene skal ikke avgi stoffer til drikkevannet i helsefarlige mengder eller i mengder som bidrar til at drikkevannet blir mindre klart eller får framtredende lukt, smak eller farge.
+
+## § 16a. Nasjonalt samsvarssertifikat for materialer og produkter i kontakt med drikkevann til menneskelig konsum
+
+Materialer og produkter i kontakt med drikkevann til menneskelig konsum som oppfyller kravene i [drikkevannsforskriften](for-2016-12-22-1868-drikkevannsforskriften.md) eller [byggteknisk forskrift](for-2017-06-19-840-byggteknisk-forskrift-tek17.md), anses å ha nasjonalt samsvarssertifikat dersom et av følgende krav er oppfylt per 31. desember 2026:
+
+a. Produktet er produktsertifisert og dokumentasjonen viser at produktkravene er oppfylt.
+b. Det kan vises til annen dokumentasjon som verifiserer at produktkravene er oppfylt.
+
+Produktsertifisering etter første ledd bokstav a kan være utstedt av et akkreditert sertifiseringsorgan i Norge eller av et akkreditert sertifiseringsorgan i et annet EØS-land. Sertifikatet skal være relevant og egnet for produktets tiltenkte bruksområde og formål. Det skal framgå av sertifikatet at produktet er egnet for kontakt med drikkevann.
+
+Annen dokumentasjon etter første ledd bokstav b skal være relevant for materialet eller produktets tiltenkte formål og anvendelse. Det skal fremgå av dokumentasjonen at materialet eller produktet er egnet for kontakt med drikkevann. Slik annen dokumentasjon kan være, men er ikke begrenset til:
+
+a. SINTEF Teknisk Godkjenning eller tilsvarende produktgodkjennelser,
+b. testrapporter eller lignende fra anerkjente laboratorier eller tredjepartsorganer hjemmehørende i EØS-området,
+c. annen dokumentasjon som viser at materialet eller produktet ikke forringer drikkevannskvaliteten og er vurdert etter anerkjente testmetoder,
+d. dokumentasjon for at produktet eller materialet overholder krav til materialer og produkter i kontakt med næringsmidler i henhold til [forskrift 21. desember 1993 nr. 1381 om materialer og gjenstander i kontakt med næringsmidler](for-1993-12-21-1381-matkontaktforskriften.md),
+e. dokumentasjon som viser at produktet består av materialer som ikke forringer drikkevannskvaliteten,
+f. dokumentasjon som viser at materialet eller produktet er godkjent for bruk i annet EU/EØS-land.
+
+*Tilføyd ved forskrift [3 des 2026 nr. 2639](https://lovdata.no/forskrift/2026-12-03-2639).*
 
 ## § 17. Registrering
 

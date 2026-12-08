@@ -11,7 +11,7 @@
 - **Siste endring i kraft:** 2026-01-01
 - **Sist endret ved:** forskrift 21.11.2025 nr. 2400 fra 2026-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av styret for Parkeringsklagenemnda 20. desember 2016 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 8 tredje ledd og forskrift 18. mars 2016 nr. 260 om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften) § 3, § 45 tredje ledd og § 58. Endret ved forskrifter 21 des 2017 nr. 2359, 19 des 2018 nr. 2175, 13 nov 2019 nr. 1508 (i kraft 1 jan 2020), 14 sep 2020 nr. 1983 (i kraft 1 jan 2021), 27 nov 2023 nr. 1955 (i kraft 1 jan 2024), 14 juni 2024 nr. 1047 (i kraft 1 juli 2024), 21 nov 2025 nr. 2400 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt av styret for Parkeringsklagenemnda 20. desember 2016 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 8 tredje ledd og forskrift 18. mars 2016 nr. 260 om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften) § 3, § 45 tredje ledd og § 58. Endret ved forskrifter 21 des 2017 nr. 2359, 19 des 2018 nr. 2175, 13 nov 2019 nr. 1508 (i kraft 1 jan 2020), 14 sep 2020 nr. 1983 (i kraft 1 jan 2021), 27 nov 2023 nr. 1955 (i kraft 1 jan 2024), 14 juni 2024 nr. 1047 (i kraft 1 juli 2024), 21 nov 2025 nr. 2400 (i kraft 1 jan 2026). Endres ved forskrift 17 sep 2026 nr. 2636 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2016-12-20-1787>
 
 ## § 1. Formål
@@ -35,7 +35,7 @@ Det skal i tillegg innbetales 1000 kroner for hver sak som omhandler kontrollsan
 
 I saker der klager gis delvis medhold, ansees saken som tapt. Det er den innklagede virksomheten som skal betale gebyr for behandlet, trukket eller tapt sak. Dette gjelder også der klager trekker saken som følge av at virksomheten har informert om at kravet skal frafalles, og kravet ikke er frafalt før saken ble bragt inn for Parkeringsklagenemnda.
 
-*Endret ved forskrifter [21 des 2017 nr. 2359](https://lovdata.no/forskrift/2017-12-21-2359) (i kraft 1 jan 2018), [19 des 2018 nr. 2175](https://lovdata.no/forskrift/2018-12-19-2175) (i kraft 1 jan 2019), [13 nov 2019 nr. 1508](https://lovdata.no/forskrift/2019-11-13-1508) (i kraft 1 jan 2020), [14 sep 2020 nr. 1983](https://lovdata.no/forskrift/2020-09-14-1983) (i kraft 1 jan 2021), [27 nov 2023 nr. 1955](https://lovdata.no/forskrift/2023-11-27-1955) (i kraft 1 jan 2024), [14 juni 2024 nr. 1047](https://lovdata.no/forskrift/2024-06-14-1047) (i kraft 1 juli 2024), [21 nov 2025 nr. 2400](https://lovdata.no/forskrift/2025-11-21-2400) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [21 des 2017 nr. 2359](https://lovdata.no/forskrift/2017-12-21-2359) (i kraft 1 jan 2018), [19 des 2018 nr. 2175](https://lovdata.no/forskrift/2018-12-19-2175) (i kraft 1 jan 2019), [13 nov 2019 nr. 1508](https://lovdata.no/forskrift/2019-11-13-1508) (i kraft 1 jan 2020), [14 sep 2020 nr. 1983](https://lovdata.no/forskrift/2020-09-14-1983) (i kraft 1 jan 2021), [27 nov 2023 nr. 1955](https://lovdata.no/forskrift/2023-11-27-1955) (i kraft 1 jan 2024), [14 juni 2024 nr. 1047](https://lovdata.no/forskrift/2024-06-14-1047) (i kraft 1 juli 2024), [21 nov 2025 nr. 2400](https://lovdata.no/forskrift/2025-11-21-2400) (i kraft 1 jan 2026). **Endres** ved forskrift [17 sep 2026 nr. 2636](https://lovdata.no/forskrift/2026-09-17-2636) (i kraft 1 jan 2027).*
 
 ## § 4. Innrapportering av antallet ilagte kontrollsanksjoner
 

@@ -13,7 +13,7 @@
 - **Sist endret ved:** forskrift 20.12.2022 nr. 2304
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2024-01-02 (departementstilhørighet)
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 25. juni 2004 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 15a og lov 15. juni 2001 nr. 81 om elektronisk signatur § 5. Fremmet av Arbeids- og administrasjonsdepartementet. Tilføyd hjemmel: Lov 4. desember 1992 nr. 126 om arkiv (arkivlova) § 12, lov 15. juni 2018 nr. 44 om gjennomføring av EUs forordning om elektronisk identifikasjon og tillitstjenester for elektroniske transaksjoner i det indre marked (lov om elektroniske tillitstjenester) § 10. Lov 20 juni 2025 nr. 96 om dokumentasjon og arkiv (arkivlova) § 24. Endret ved forskrifter 2 des 2005 nr. 1398, 17 okt 2008 nr. 1119, 23 nov 2012 nr. 1092, 7 feb 2014 nr. 102 (forskriften endret i sin helhet), 16 okt 2020 nr. 2063, 20 des 2022 nr. 2304. Rettelser: 25.02.2014 (§ 4 første ledd bokstav a), 05.08.2014 (§ 3 annet ledd), 27.01.2021 (tegnsetting i lister tilpasset universell utforming), 02.01.2024 (departementstilhørighet).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 25. juni 2004 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 15a og lov 15. juni 2001 nr. 81 om elektronisk signatur § 5. Fremmet av Arbeids- og administrasjonsdepartementet. Tilføyd hjemmel: Lov 4. desember 1992 nr. 126 om arkiv (arkivlova) § 12, lov 15. juni 2018 nr. 44 om gjennomføring av EUs forordning om elektronisk identifikasjon og tillitstjenester for elektroniske transaksjoner i det indre marked (lov om elektroniske tillitstjenester) § 10. Lov 20 juni 2025 nr. 96 om dokumentasjon og arkiv (arkivlova) § 24. Endret ved forskrifter 2 des 2005 nr. 1398, 17 okt 2008 nr. 1119, 23 nov 2012 nr. 1092, 7 feb 2014 nr. 102 (forskriften endret i sin helhet), 16 okt 2020 nr. 2063, 20 des 2022 nr. 2304. Endres ved forskrift 4 des 2026 nr. 2641 (i kraft 1 jan 2027). Rettelser: 25.02.2014 (§ 4 første ledd bokstav a), 05.08.2014 (§ 3 annet ledd), 27.01.2021 (tegnsetting i lister tilpasset universell utforming), 02.01.2024 (departementstilhørighet).
 - **Kilde:** <https://lovdata.no/forskrift/2004-06-25-988>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -299,6 +299,8 @@ d. at sertifikatet er utstedt av en sertifikatutsteder som anbefales eller er an
 
 Hvis en melding som er signert med avansert elektronisk signatur ikke tilfredsstiller kontrollene i første ledd, og dette har betydning for behandling av meldingen i forvaltningsorganet, skal det sendes melding til avsender i henhold til reglene i [§ 7](for-2004-06-25-988-eforvaltningsforskriften.md).
 
+***Endres** ved forskrift [4 des 2026 nr. 2641](https://lovdata.no/forskrift/2026-12-04-2641) (i kraft 1 jan 2027).*
+
 ### § 28. Arkivering av avansert elektronisk signatur mv.
 
 Melding som er signert med en avansert elektronisk signatur, og som blir arkivert, skal arkiveres sammen med de opplysninger som er nødvendige for å bekrefte signaturen.
@@ -359,6 +361,8 @@ Bestemmelsene i [lov 15. juni 2018 nr. 38 om behandling av personopplysninger (p
 
 ## Kapittel 8. Diverse bestemmelser
 
+***Endres** ved forskrift [4 des 2026 nr. 2641](https://lovdata.no/forskrift/2026-12-04-2641) (i kraft 1 jan 2027).*
+
 ### § 36. Koordinerende organ
 
 Kongen kan utpeke et organ som har koordineringsansvar for forvaltningens bruk av sikkerhetstjenester og -produkter ved elektronisk kommunikasjon med og i forvaltningen.
@@ -369,7 +373,7 @@ Koordineringsorganet kan bestemme at det under tjeneste for forvaltningsorganer 
 
 Koordineringsorganet kan bestemme at det ved elektronisk kommunikasjon med og i forvaltningen bare skal benyttes sertifikater som er oppført på liste publisert i henhold til [forskrift 21. november 2019 nr. 1578 om selvdeklarasjon av ordninger for elektronisk identifikasjon (selvdeklarasjonsforskriften) § 13](for-2019-11-21-1578-selvdeklarasjonsforskriften.md) første ledd.
 
-*Endret ved forskrift [20 des 2022 nr. 2304](https://lovdata.no/forskrift/2022-12-20-2304).*
+*Endret ved forskrift [20 des 2022 nr. 2304](https://lovdata.no/forskrift/2022-12-20-2304). **Endres** ved forskrift [4 des 2026 nr. 2641](https://lovdata.no/forskrift/2026-12-04-2641) (i kraft 1 jan 2027).*
 
 ### § 37. Overgangsbestemmelse – kobling mot register over digital kontaktinformasjon og reservasjon – bruk av samtykker og varslingsadresser
 
@@ -381,14 +385,18 @@ Med mindre et avgitt samtykke er tidsbegrenset, gjelder samtykke til elektronisk
 
 Denne bestemmelsen gjelder ikke utover 1. januar 2016.
 
+***Endres** ved forskrift [4 des 2026 nr. 2641](https://lovdata.no/forskrift/2026-12-04-2641) (i kraft 1 jan 2027).*
+
 ### § 38. Gjenbruk av personopplysninger i kontaktregisteret tilknyttet ID-porten
 
 Personopplysninger som er registrert om den enkelte i kontaktregisteret som er tilknyttet ID-porten kan utleveres til og gjenbrukes i register over digital kontaktinformasjon og reservasjon.
 
 Den enkelte skal informeres om utleveringen og om adgangen til å oppdatere opplysningene, samt om adgangen til å reservere seg mot elektronisk kommunikasjon, jf. [§ 9](for-2004-06-25-988-eforvaltningsforskriften.md), og om adgang til å slette kontaktopplysningene.
 
+***Endres** ved forskrift [4 des 2026 nr. 2641](https://lovdata.no/forskrift/2026-12-04-2641) (i kraft 1 jan 2027).*
+
 ### § 39. Ikrafttredelse
 
 Forskriften trer i kraft 1. juli 2004.
 
-*Forskriften endret i sin helhet ved [forskrift 7 feb 2014 nr. 102](https://lovdata.no/forskrift/2014-02-07-102) (i kraft straks og 1 juli 2014).*
+*Forskriften endret i sin helhet ved [forskrift 7 feb 2014 nr. 102](https://lovdata.no/forskrift/2014-02-07-102) (i kraft straks og 1 juli 2014). **Endres** ved forskrift [4 des 2026 nr. 2641](https://lovdata.no/forskrift/2026-12-04-2641) (i kraft 1 jan 2027).*

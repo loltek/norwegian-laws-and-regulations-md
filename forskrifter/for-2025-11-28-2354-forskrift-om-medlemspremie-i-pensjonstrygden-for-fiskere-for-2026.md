@@ -10,7 +10,7 @@
 - **Siste endring i kraft:** 2025-12-05
 - **Sist endret ved:** forskrift 05.12.2025 nr. 2418
 - **Endrer:** forskrift 20.12.2024 nr. 3299
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 28. november 2025 med hjemmel i lov 28. juni 1957 nr. 12 om pensjonstrygd for fiskere § 16 nr. 1. Fremmet av Arbeids- og inkluderingsdepartementet. Endret ved forskrift 5 des 2025 nr. 2418.
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 28. november 2025 med hjemmel i lov 28. juni 1957 nr. 12 om pensjonstrygd for fiskere § 16 nr. 1. Fremmet av Arbeids- og inkluderingsdepartementet. Endret ved forskrift 5 des 2025 nr. 2418. Oppheves ved forskrift 4 des 2026 nr. 2640 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-11-28-2354>
 
 ## § 1. Medlemspremie

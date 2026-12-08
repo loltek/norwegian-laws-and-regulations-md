@@ -1,41 +1,39 @@
 # Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi
 
-- **Korttittel:** Forskrift om opptak, studier og eksamen ved HLT
-- **Datokode:** FOR-2019-09-23-1468
-- **DokumentID:** SF/forskrift/2019-09-23-1468
+- **Datokode:** FOR-2026-03-13-2635
+- **DokumentID:** SF/forskrift/2026-03-13-2635
 - **Departement:** Kunnskapsdepartementet
-- **Etat:** Høyskolen for Ledelse og Teologi
-- **Hjemmel:** lov 01.04.2005 nr. 15/§3-1; lov 01.04.2005 nr. 15/§3-3; lov 01.04.2005 nr. 15/§3-4; lov 01.04.2005 nr. 15/§3-5; lov 01.04.2005 nr. 15/§3-6; lov 01.04.2005 nr. 15/§3-7; lov 01.04.2005 nr. 15/§3-8; lov 01.04.2005 nr. 15/§3-9; lov 01.04.2005 nr. 15/§3-10; lov 01.04.2005 nr. 15/§3-11; lov 01.04.2005 nr. 15/§4-2; lov 01.04.2005 nr. 15/§4-5; lov 01.04.2005 nr. 15/§4-7; lov 01.04.2005 nr. 15/§4-8; lov 01.04.2005 nr. 15/§5-1; lov 01.04.2005 nr. 15/§5-2; lov 01.04.2005 nr. 15/§5-3; lov 01.04.2005 nr. 15/§7-1; lov 08.03.2024 nr. 9/§17-3
-- **Kunngjort:** 2019-11-07 14:05
-- **I kraft fra:** 2019-10-01
-- **Endrer:** forskrift 09.09.2013 nr. 1259
-- **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av styret for Høyskolen for Ledelse og Teologi 23. september 2019 med hjemmel i lov 1. april 2005 nr. 15 om universiteter- og høyskoler (universitets- og høyskoleloven) § 3-1, § 3-3, § 3-4, § 3-5, § 3-6, § 3-7, § 3-8, § 3-9, § 3-10, § 3-11, § 4-2, § 4-5, § 4-7, § 4-8, § 5-1, § 5-2, § 5-3 og § 7-1. Tilføyd hjemmel: Lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 17-3.
-- **Kilde:** <https://lovdata.no/forskrift/2019-09-23-1468>
+- **Etat:** Høyskolen for ledelse og teologi
+- **Hjemmel:** lov 08.03.2024 nr. 9/§17-3; forskrift 28.06.2024 nr. 1392
+- **Kunngjort:** 2026-12-04 13:20
+- **I kraft fra:** 2026-03-13
+- **Endrer:** forskrift 23.09.2019 nr. 1468
+- **Merknad:** Hjemmel: Fastsatt av styret ved Høyskolen for Ledelse og Teologi 13. mars 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 17-3 og forskrift 28. juni 2024 nr. 1392 til universitets- og høyskoleloven (universitets- og høyskoleforskriften).
+- **Kilde:** <https://lovdata.no/forskrift/2026-03-13-2635>
 
 ## Kapittel 1: Generelle regler og praktisk informasjon
 
 ### § 1-1. Hvem forskriften gjelder for
 
-Forskriften gjelder for alle studier ved Høyskolen for Ledelse og Teologi (HLT), både norske og engelske studieprogram.
+Forskriften gjelder for alle studier ved Høyskolen for Ledelse og Teologi (HLT), både norske og engelske studieprogram, samt bachelor- og mastergrad.
 
 ### § 1-2. Studentenes undersøkelses- og opplysningsplikt
 
-Enhver student ved HLT plikter å gjøre seg kjent med gjeldende reglement om studier og eksamen ved HLT. Videre plikter studenten å sette seg inn i studieplaner, kursbeskrivelser, eksamensplaner, rutiner for eksamen, regler for behandling av fusk og nødvendige forutsetninger for å gå opp til eksamen. Regler, planer, rutiner og annen viktig informasjon finnes tilgjengelig på HLTs nettside og digitale læringsplattform.
+Enhver student ved HLT plikter å gjøre seg kjent med gjeldende reglement om studier og eksamen ved HLT. Videre plikter studenten å sette seg inn i studieplaner, emnebeskrivelser, eksamensplaner, rutiner for eksamen, regler for behandling av fusk og nødvendige forutsetninger for å gå opp til eksamen. Regler, planer, rutiner og annen viktig informasjon finnes tilgjengelig på HLTs nettside og digitale læringsplattform.
 
 Studenten er forpliktet til å gjøre seg kjent med HLTs digitale systemer, og underrette HLT om endringer i navn, adresse, e-post og telefonnummer. Navneendringer må dokumenteres.
 
 ### § 1-3. Studie- og semesteravgift
 
-Hvert semester må studenten betale studie- og semesteravgift, innen gjeldende frister. Dersom studenten unnlater å betale, mister han/hun studieretten. Det er mulig å melde seg ut underveis i studiet, se [§ 3-4-1](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md), men betalt studie- og semesteravgift refunderes ikke.
+Hvert semester må studenten betale studie- og semesteravgift, innen gjeldende frister. Dersom studenten unnlater å betale, mister han/hun studieretten. Det er mulig å melde seg ut underveis i studiet, se [§ 3-4-1](https://lovdata.no/forskrift/2026-03-13-2635/§3-4-1), men betalt studie- og semesteravgift refunderes ikke.
 
 ### § 1-4. Fremvisning av dokumentasjon
 
-HLT kan kreve at søkere som blir tatt opp foreviser originale vitnemål og attester. Forfalskninger rammes av [straffeloven § 361](../lover/lov-2005-05-20-28-straffeloven.md) og [§ 362](../lover/lov-2005-05-20-28-straffeloven.md), og vil bli politianmeldt. For søkere som befinner seg i utlandet, gjelder de samme reglene.
+HLT kan kreve at søkere som blir tatt opp foreviser originale vitnemål og attester. Forfalskninger rammes av [straffelovens § 361](../lover/lov-2005-05-20-28-straffeloven.md) og [§ 362](../lover/lov-2005-05-20-28-straffeloven.md), og vil bli politianmeldt. For søkere som befinner seg i utlandet, gjelder de samme reglene.
 
 ## Kapittel 2: Opptak
 
-### § 2-1. Opptak
+### § 2-1. Opptak – ev. studentopptak
 
 HLT tar normalt opp studenter for studiestart både høst- og vårsemester. Opptaket gjøres lokalt. HLTs studieadministrasjon er ansvarlig for gjennomføringen av opptaket i henhold til høyskolens retningslinjer.
 
@@ -45,39 +43,52 @@ Rektor fastsetter hvor mange studenter som kan tas opp ut fra kapasitetshensyn, 
 
 ### § 2-3. Generelle opptakskrav
 
-For opptak til studier ved HLT kreves generell studiekompetanse eller tilsvarende, fastsatt i gjeldende [forskrifter 6. januar 2017 nr. 13](for-2017-01-06-13-forskrift-om-opptak-til-hogare-utdanning.md) om opptak til høyere utdanning.
+For opptak til studier ved HLT kreves generell studiekompetanse eller tilsvarende, fastsatt i [lov 8. mars 2024 nr. 9 om universiteter og høyskoler, kapittel 8](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) om opptak til høyere utdanning.
 
 Faglig leder fastsetter utfyllende bestemmelser for vurdering av realkompetanse.
 
-### § 2-4. Utenlandske søkere til engelskspråklige utdanningsprogram
+### § 2-4. Opptakskrav til mastergrad
+
+Søkeren må ha fullført og bestått bachelorgrad, cand.mag.-grad eller annen grad eller yrkesutdanning av minst tre års omfang, eller annen utdanning som er godkjent som jevngod (i henhold til [§ 3-5](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) i [lov om universiteter og høyskoler](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md)) hvor følgende krav er tilfredsstilt:
+
+1. Oppnådd bachelorgrad eller tilsvarende, med minimum C i snittkarakter.
+2. Utdanningen må inneholde minst 80 studiepoeng innen teologi, ledelse, kristendomskunnskap, KRLE eller tilsvarende. Minst 20 av disse studiepoengene må være på fordypningsnivå.
+
+Til enkelte valgemner kan det i tillegg kreves forkunnskaper i språk (f.eks. gresk) tilsvarende minst 10 studiepoeng.
+
+Institusjonen kan i spesielle tilfeller godkjenne andre dokumenterte kvalifikasjoner som helt eller delvis likeverdig med kravene nevnt ovenfor. Det kan innpasses inntil 60 studiepoeng relevant utdanning fra andre institusjoner.
+
+Søkere som har høyest karaktersnitt i fordypningen vil normalt prioriteres dersom antallet kvalifiserte søkere overstiger antallet plasser i studieprogrammet.
+
+### § 2-5. Utenlandske søkere til engelskspråklige utdanningsprogram
 
 Kravene til norskkunnskaper gjelder ikke for søkere som skal tas opp til engelskspråklige utdanningsprogram, og for studenter som tar del i europeiske utvekslingsprogram. Språklig kompetanse må dokumenteres i henhold til NOKUTs GSU-liste.
 
-### § 2-5. Søknadsfrist
+### § 2-6. Søknadsfrist
 
 Fristen for å søke bekjentgjøres ved utlysing av studietilbudet. Søkere som avslutter utdanning/eksamen som kreves for opptak etter at søknadsfristen er ute, må likevel søke innen fristen. Bekreftelse fra skole/institusjon om planlagt eksamen vedlegges, og vitnemål ettersendes så snart det foreligger.
 
-### § 2-6. Søknadsskjema
+### § 2-7. Søknadsskjema
 
-Søknad om opptak gjøres digitalt via HLTs hjemmeside. Søknaden skal inneholde kopier av vitnemål og attester som dokumenterer generell studiekompetanse eller realkompetanse. Originale dokumenter eller attesterte kopier må framvises ved studiestart.
+Søknad om opptak gjøres digitalt via HLTs hjemmeside. Søknaden skal inneholde kopier av vitnemål og attester som dokumenterer kompetansekravene som angitt i [§ 2-3](https://lovdata.no/forskrift/2026-03-13-2635/§2-3) (generelle krav til bachelorgrad) eller [§ 2-4](https://lovdata.no/forskrift/2026-03-13-2635/§2-4) (opptakskrav til mastergrad).
 
-### § 2-7. Tilbud om studieplass
+### § 2-8. Tilbud om studieplass
 
 Alle søkere får skriftlig svar på søknaden. Søkere må innen angitt frist skriftlig bekrefte at de tar imot studieplassen, og betale studie- og semesteravgift.
 
 Studenter som ikke møter til studiestart, kan miste plassen.
 
-### § 2-8. Innpassing og fritak
+### § 2-9. Innpassing og fritak
 
 Studenter kan søke om å få godskrevet relevant tidligere utdanning fra akkrediterte universiteter og høyskoler som del av studiet ved HLT. Det må legges ved attesterte kopier av karakterutskrifter og/eller vitnemål, samt eventuelt emnebeskrivelser.
 
 Det kan også søkes om fritak for fag/emner på bakgrunn av annen dokumentert relevant utdanning. Det gjelder for eksempel høyere utdanning fra utlandet og fagskoleutdanning.
 
-Det kan maksimalt innpasses 120 stp./ECTS av en bachelorgrad.
+Det kan maksimalt innpasses 120 stp./ECTS av en bachelorgrad og 60 stp./ECTS av en mastergrad.
 
-### § 2-9. Klage
+### § 2-10. Klage
 
-Klage på resultat av søknad om opptak eller innpassing må leveres HLT innen 3 uker etter mottatt svar. Klagen behandles av HLTs klagenemnd.
+Klage på resultat av søknad om opptak eller innpassing må leveres HLT innen 3 uker etter mottatt svar. Klagen behandles av HLTs nemnd for studentsaker.
 
 ## Kapittel 3: Undervisning og studieplan
 
@@ -115,7 +126,7 @@ Studenter som har meldt seg av studiet eller avbrutt utdanningen, må søke om o
 
 Det gis anledning til å søke om inntil ett års permisjon fra studiet i løpet av studietiden.
 
-Studenter som får barn under studiene, har rett til permisjon etter [lov om universiteter og høyskoler § 4-5](https://lovdata.no/lov/2005-04-01-15/§4-5). HLT skal legge til rette for at studenter som er i fødselspermisjon, kan gjenoppta sine studier så raskt som mulig etter endt permisjon.
+Studenter som får barn under studiene, har rett til permisjon etter [lov om universiteter og høyskoler § 10-6](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md). HLT skal legge til rette for at studenter som er i fødselspermisjon, kan gjenoppta sine studier så raskt som mulig etter endt permisjon.
 
 Søknad om permisjon med ønsket varighet skal sendes skriftlig til HLTs administrasjon. Studenten blir ikke belastet med studie- og semesteravgift i permisjonstiden. I permisjonsperioden har studenten fortsatt status som student ved HLT, og har rett til å gjenoppta sine studier på tilsvarende nivå som før permisjonen.
 
@@ -135,7 +146,7 @@ Med eksamen menes prøve som vurderes med karakter og angis på karakterutskrift
 
 I hvert emne skal studentenes kunnskaper og ferdigheter prøves i henhold til målene i emneplanen. Det er disse som danner utgangspunktet for eksamen og evaluering. Pensum-/litteraturlisten er et hjelpemiddel for studenten til å tilegne seg den beskrevne kompetansen. Det utarbeides sensorveiledning for alle eksamener.
 
-HLT skal sørge for at studentenes kunnskaper og ferdigheter blir prøvd og vurdert på en upartisk og faglig betryggende måte. Det skilles mellom ordinær eksamen og kontinuasjonseksamen (jf. [§ 4-6](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md)). Alle studenter som oppfyller vilkårene under [§ 4-2](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md), er automatisk meldt opp til ordinær eksamen.
+HLT skal sørge for at studentenes kunnskaper og ferdigheter blir prøvd og vurdert på en upartisk og faglig betryggende måte. Det skilles mellom ordinær eksamen og kontinuasjonseksamen (jf. [§ 4-6](https://lovdata.no/forskrift/2026-03-13-2635/§4-6)). Alle studenter som oppfyller vilkårene under [§ 4-2](https://lovdata.no/forskrift/2026-03-13-2635/§4-2), er automatisk meldt opp til ordinær eksamen.
 
 ### § 4-2. Eksamensrett
 
@@ -144,7 +155,7 @@ Studenten har adgang til å avlegge eksamen dersom samtlige av følgende betinge
 - registrert som eksamenspåmeldt ved fristens utløp
 - gjennomført færre enn 3 – tre – eksamensforsøk i det aktuelle emne/kurs
 - betalt forfalt studie- og semesteravgift og eventuell eksamensavgift
-- tilstrekkelig frammøte i henhold til [kapittel 5](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md).
+- tilstrekkelig frammøte i henhold til [kapittel 5](https://lovdata.no/forskrift/2026-03-13-2635/kap5).
 
 ### § 4-3. Eksamensformer
 
@@ -156,37 +167,37 @@ Eksamen kan bestå av en eller flere evalueringsformer. Evalueringsform og vekti
 - 72-timers hjemmeeksamen
 - Refleksjonsnotat/rapport
 - Flervalgsprøve
-- Bacheloroppgave.
+- Bachelor- eller masteroppgave.
 
 Rammer mv. for eksamen framgår av emneplanen. Faglig leder kan gi nærmere retningslinjer.
 
 ### § 4-4. Karaktersystem, karakterutskrift og vitnemål
 
-- Karakterene fastsettes enten som bokstavkarakterer fra A–F, eller som «Bestått/Ikke bestått». A er beste ståkarakter og E dårligste, mens F er strykkarakter. Bokstavkarakterene tilsvarer tallverdier slik at A=5; B=4; C=3; D=2; E=1. Tallverdiene brukes ved utregning av totalkarakter og ved rangering av søkere.
-- Studenten kan selv se karakterene sine digitalt i HLTs studieadministrative system. Karakterutskrift/vitnemål kan hentes ved personlig innlogging i [www.vitnemalsportalen.no](https://www.vitnemalsportalen.no). Ved behov for attestert karakterutskrift kontaktes HLTs administrasjon.
+- Karakterene fastsettes enten som bokstavkarakterer fra A-F, eller som «Bestått / Ikke bestått». A er beste ståkarakter og E dårligste, mens F er strykkarakter. Bokstavkarakterene tilsvarer tallverdier slik at A=5; B=4; C=3; D=2; E=1. Tallverdiene brukes ved utregning av totalkarakter og ved rangering av søkere.
+- Studenten kan selv se karakterene sine digitalt i HLTs studieadministrative system. Karakterutskrift/vitnemål kan hentes ved personlig innlogging i [www.vitnemalsportalen.no](http://www.vitnemalsportalen.no). Ved behov for attestert karakterutskrift kontaktes HLTs administrasjon.
 - Studenter som ikke har fullført et studieprogram, kan få utstedt karakterutskrift for de eksamener eller prøver som han/hun har bestått. Vitnemål utstedes når alle eksamener er fullført og bestått.
-- Dersom en student har fått innvilget innpassing av annen ekstern utdanning (se [§ 2-8](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md)), vil dette fremgå av vitnemålet.
+- Dersom en student har fått innvilget innpassing av annen ekstern utdanning (se [§ 2-8](https://lovdata.no/forskrift/2026-03-13-2635/§2-8).), vil dette fremgå av vitnemålet.
 - Ved utstedelse av vitnemål ved fullført grad vil det automatisk bli vedlagt et vitnemålstillegg («Diploma Supplement») som gir en nærmere beskrivelse av kandidatens utdanning, og av høyere norsk utdanningssystem.
 
 ### § 4-5. Kontinuasjonseksamen
 
 Med kontinuasjonseksamen menes eksamen som en student går opp til når han/hun ikke har bestått eller gjennomført en tidligere eksamen, eller når studenten ønsker å forbedre karakteren.
 
-Studenten kan gjennomføre maksimalt 3 – tre – eksamensforsøk i samme kurs. Et eksamensforsøk regnes som gjennomført selv om studenten ikke leverer oppgaven eller møter opp til eksamen, så fremt studenten var påmeldt til den aktuelle eksamen og ikke dokumenterer gyldig fravær (se [§ 4-9](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md)).
+Studenten kan gjennomføre maksimalt 3 – tre – eksamensforsøk i samme kurs. Et eksamensforsøk regnes som gjennomført selv om studenten ikke leverer oppgaven eller møter opp til eksamen, så fremt studenten var påmeldt til den aktuelle eksamen og ikke dokumenterer gyldig fravær (se [§ 4-9](https://lovdata.no/forskrift/2026-03-13-2635/§4-9)).
 
 Når en student har brukt tre eksamensforsøk i samme emne, må hele emnet/kurset tas om igjen før ny eksamen kan avlegges. En student kan normalt bare ta et emne/kurs om igjen én gang.
 
 ### § 4-6. På- og avmelding til eksamen
 
-*Engelsk bachelorprogram*
+*Engelsk studieprogram*
 
-Studentene meldes automatisk opp til ordinær eksamen, og om nødvendig til 1. og 2. kontinuasjon. På grunn av annen eksamensordning på dette programmet, har studentene ikke mulighet til å melde seg av eksamen, men det kan innvilges gyldig fravær ved f.eks. sykdom og andre tvingende grunner (se [§ 4-9](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md)).
+Studentene meldes automatisk opp til ordinær eksamen, og om nødvendig til 1. og 2. kontinuasjon. På grunn av annen eksamensordning på dette programmet, har studentene ikke mulighet til å melde seg av eksamen, men det kan innvilges gyldig fravær ved f.eks. sykdom og andre tvingende grunner (se [§ 4-9](https://lovdata.no/forskrift/2026-03-13-2635/§4-9)).
 
-*Norske bachelorprogram*
+*Norske studieprogram*
 
 Studentene meldes automatisk opp til ordinær eksamen og om nødvendig til 1. kontinuasjon. Dette gjelder likevel ikke dersom studenten selv har meldt seg av eksamen tidligere. Studenter som melder seg av en eksamen, må selv melde seg opp igjen til ny eksamen innen gjeldende oppmeldingsfrister.
 
-På norsk BA kan studentene melde seg av en eller flere eksamener som de er automatisk oppmeldt til, innen 1 måned før eksamens- eller innleveringsdato. Dette gjelder både ordinær eksamen og 1. kontinuasjonseksamen. Eksamen må imidlertid avvikles innen fullføringsfristen (se [§ 3-3](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md)). Dersom en student ikke melder seg av eksamen innen fristen, registreres ett – 1 – eksamensforsøk i det aktuelle kurset/emnet, uavhengig av om studenten avlegger eksamen eller ikke.
+Ved norske studieprogram kan studentene melde seg av en eller flere eksamener som de er automatisk oppmeldt til, innen 1 måned før eksamens- eller innleveringsdato. Dette gjelder både ordinær eksamen og 1. kontinuasjonseksamen. Eksamen må imidlertid avvikles innen fullføringsfristen (se [§ 3-3](https://lovdata.no/forskrift/2026-03-13-2635/§3-3)). Dersom en student ikke melder seg av eksamen innen fristen, registreres ett – 1 – eksamensforsøk i det aktuelle kurset/emnet, uavhengig av om studenten avlegger eksamen eller ikke.
 
 ### § 4-7. Desentralisert eksamen
 
@@ -204,7 +215,7 @@ Eksempler på tilrettelagte eksamener er:
 - Opplesing av eller forstørret skrift på oppgaven
 - Annen eksamensform, f.eks. muntlig istedenfor skriftlig eksamen – eller omvendt, eller skriftlig 72-timers hjemmeeksamen istedenfor skoleeksamen.
 
-Søknadsskjema finnes på HLTs nettside. Studenter må søker innen gjeldende frister.
+Søknadsskjema finnes på HLTs nettside. Studenter må søke innen gjeldende frister.
 
 ### § 4-9. Sykdom og gyldig fravær
 
@@ -214,7 +225,7 @@ Legeerklæring, fødselsattest eller ev. annen dokumentasjon av gyldig fravær m
 
 De samme regler gjelder for studenter som blir syk under eksamen under tilsyn, og ikke kan gjennomføre den. Studenten skal varsle eksamensvakt og (etter)sende søknad til eksamensadministrasjonen.
 
-Ved godkjent gyldig fravær i tilknytning til skriftlige oppgaver er det også mulig å søke om forlenget innleveringsfrist. Dette skal kompensere for antall fraværsdager, men begrenset til maksimum 3 uker for bacheloroppgave, 7 dager for andre skriftlige oppgaver, og 36 timer ved 72-timers hjemmeeksamener. Kandidater som får utvidet innleveringsfrist, må påregne forsinket sensur.
+Ved godkjent gyldig fravær i tilknytning til skriftlige oppgaver er det også mulig å søke om forlenget innleveringsfrist. Dette skal kompensere for antall fraværsdager, men begrenset til maksimum 3 uker for bacheloroppgave, 2 måneder for masteroppgave, 7 dager for andre skriftlige oppgaver, og 36 timer ved 72-timers hjemmeeksamener. Kandidater som får utvidet innleveringsfrist, må påregne forsinket sensur.
 
 ### § 4-10. Eksamensavgift
 
@@ -226,12 +237,14 @@ Kontinuasjonseksamener belastes med en egen eksamensavgift. Dersom kontinuasjons
 
 Fusk er opptreden i strid med reglene for eksamensavvikling, og som på en urettmessig måte kan føre til at kandidatens resultater blir vurdert bedre enn de egentlig er.
 
-HLT ser svært alvorlig på fusk. Det er et grovt tillitsbrudd i forhold til HLT, og usolidarisk overfor medstudenter. Fusk må møtes med strenge sanksjoner ut fra hensynet til medstudenter, framtidige arbeidsgivere og HLTs omdømme som utdanningsinstitusjon. HLT behandler fusk og forsøk på fusk (heretter kalt fusk) i henhold til [lov om universiteter og høyskoler (UH-loven), § 4-7](https://lovdata.no/lov/2005-04-01-15/§4-7) og [§ 4-8](https://lovdata.no/lov/2005-04-01-15/§4-8).
+HLT ser svært alvorlig på fusk. Det er et grovt tillitsbrudd i forhold til HLT, og usolidarisk overfor medstudenter. Fusk må møtes med strenge sanksjoner ut fra hensynet til medstudenter, framtidige arbeidsgivere og HLTs omdømme som utdanningsinstitusjon. HLT behandler fusk og forsøk på fusk (heretter kalt fusk) i henhold til [lov om universiteter og høyskoler (UH-loven), § 12-4](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md).
 
-Fusk kan medføre alvorlige konsekvenser for studenten. Hvis HLTs klagenemnd finner at en student har fusket, kan de fatte vedtak med følgende reaksjonsformer:
+Fusk kan medføre alvorlige konsekvenser for studenten. Hvis HLTs nemnd for studentsaker finner at en student har fusket, kan de fatte vedtak med følgende reaksjonsformer:
 
-- Annullering av eksamen eller prøve eller godkjenning av kurs (§ 4-7)
-- Utestenging fra institusjonen og tap av retten til å gå opp til eksamen ved institusjonen og andre universiteter og høyskoler i opptil ett år (§ 4-8).
+- Annullering av eksamen eller prøve eller godkjenning av kurs ([§ 12-4, første](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og [andre ledd](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md))
+- Utestenging fra institusjonen og tap av retten til å gå opp til eksamen ved institusjonen og andre universiteter og høyskoler i opptil ett år ([§ 12-4, fjerde ledd](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md)).
+
+Det er fastsatt egne interne retningslinjer for fusk og forsøk på fusk ved HLT med instruks om hvordan slike saker håndteres, og generelle retningslinjer for bruk av KI-verktøy ved HLT.
 
 ### § 4-12. Rett til begrunnelse
 
@@ -243,9 +256,9 @@ Studenten vil normalt motta en skriftlig begrunnelse innen to uker etter å ha b
 
 Dersom studenten etter mottatt begrunnelse fremdeles ikke er tilfreds med karakteren, kan det fremsettes klage på sensuren. Dette må gjøres skriftlig innen tre uker etter at begrunnelsen ble gitt. Ved gruppeeksamen har den enkelte student en individuell klagerett.
 
-Eksamensbesvarelsen vurderes på nytt av to nye sensorer, hvorav minst én er ekstern. Ved ny sensurering skal sensorene ikke få oppgitt opprinnelig karakter, sensors begrunnelse for denne, eller studentens begrunnelse for klagen. Endring av karakter kan gjøres både til gunst og ugunst for klager. Karakterfastsetting ved ny sensurering er endelig og kan ikke påklages (jf. UH-loven § 5-3 (6)).
+Eksamensbesvarelsen vurderes på nytt av to nye sensorer, hvorav minst én er ekstern. Ved ny sensurering skal sensorene ikke få oppgitt opprinnelig karakter, sensors begrunnelse for denne, eller studentens begrunnelse for klagen. Endring av karakter kan gjøres både til gunst og ugunst for klager.
 
-Hvis en student etter klage over eksamenskarakteren og ved ny sensur får endret resultatet med to karakterer eller mer, vil HLT foreta en ytterligere vurdering før endelig karakter fastsettes (jf. UH-loven § 5-3).
+Hvis en student etter klage over eksamenskarakteren og ved ny sensur får endret resultatet med to karakterer eller mer, vil HLT foreta en ytterligere vurdering før endelig karakter fastsettes (jf. [UH-loven § 11-11](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md)).
 
 Bedømmelse av muntlig prestasjon eller annen bedømmelse som på grunn av prøvens art ikke lar seg etterprøve, kan ikke påklages.
 
@@ -267,7 +280,7 @@ Frammøte føres for alle kurs på skolens læringsplattform. Det er studenten s
 
 Maksimum fravær uten gyldig grunn kan ikke utgjøre mer enn 25 % av undervisningen i det enkelte kurs. Dette gjelder ikke studenter med redusert undervisning som må ha 100 % frammøte etter planen, samt levere og få godkjent et ekstra arbeidskrav. Om fraværet overstiger det tillatte maksimum, mister studenten eksamensrett i kurset.
 
-Fravær grunnet sykdom eller andre tvingende grunner kan godkjennes som gyldig fravær etter søknad (jf. [§ 4-9](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md)). Totalt fravær inkludert gyldig fravær kan likevel ikke utgjøre mer enn 50 % av obligatorisk undervisning i det enkelte kurs.
+Fravær grunnet sykdom eller andre tvingende grunner kan godkjennes som gyldig fravær etter søknad (jf. [§ 4-9](https://lovdata.no/forskrift/2026-03-13-2635/§4-9)). Totalt fravær inkludert gyldig fravær kan likevel ikke utgjøre mer enn 50 % av obligatorisk undervisning i det enkelte kurs.
 
 I spesielle tilfeller kan HLT pålegge studenten ekstra arbeidsoppgaver, deltakelse i annen undervisning eller lignende for å kompensere for manglende tilstedeværelse. Dette skal avtales skriftlig.
 
@@ -275,18 +288,4 @@ Studenter som ikke har oppfylt kravene til nødvendig frammøte, har ikke rett t
 
 ## Kapittel 6: Iverksettelse
 
-### § 6-1. Ikrafttredelse
-
-Denne forskriften trer i kraft 1. oktober 2019. Samtidig oppheves [forskrift 9. september 2013 nr. 1259](https://lovdata.no/forskrift/2013-09-09-1259).
-
-### § 6-2. Aktuelle lover og forskrifter
-
-- Lov om universiteter og høyskoler
-
-  [lovdata.no/lov/20050401-015.html](https://lovdata.no/lov/2005-04-01-15)
-- Straffeloven
-
-  [lovdata.no/lov/2005-05-20-28](https://lovdata.no/lov/2005-05-20-28)
-- Forskrift om opptak til høgre utdanning
-
-  [lovdata.no/forskrift/2017-01-06-13](https://lovdata.no/forskrift/2017-01-06-13)
+Denne forskriften trer i kraft umiddelbart. Samtidig oppheves [forskrift 23. september 2019 nr. 1468 om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md).
