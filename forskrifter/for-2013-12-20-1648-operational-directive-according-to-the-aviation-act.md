@@ -52,7 +52,7 @@ Operators of other aircraft/system combinations shall notify the Civil Aviation 
 
 **3.1**
 
-Several serious incidents have been recorded due to magnetic dip. An example of such can be found in Air Accident Investigation Board Norway ( [www.sht.no](https://www.sht.no)) report no. 2000/34.
+Several serious incidents have been recorded due to magnetic dip. An example of such can be found in Air Accident Investigation Board Norway ([www.sht.no](https://www.sht.no)) report no. 2000/34.
 
 **3.2**
 

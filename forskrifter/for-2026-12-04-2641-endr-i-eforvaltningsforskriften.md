@@ -41,7 +41,7 @@ Offentlige skoler kan dele personopplysninger med Digitaliseringsdirektoratet n�
 
 ## II
 
-Nåværende [kapittel 8](for-2004-06-25-988-eforvaltningsforskriften.md) blir kapittel 9.
+Nåværende [kapittel 8](for-2004-06-25-988-eforvaltningsforskriften.md) blir [kapittel 9](for-2004-06-25-988-eforvaltningsforskriften.md).
 
 Nåværende [§§ 36](for-2004-06-25-988-eforvaltningsforskriften.md) til [39](for-2004-06-25-988-eforvaltningsforskriften.md) blir [§§ 38](for-2004-06-25-988-eforvaltningsforskriften.md) til 41.
 

@@ -496,4 +496,4 @@ Listeførte med landkode («programme») RUS – RUSSIA er listeført under denn
 
 ## Fotnoter
 
-**1.** [Regulation (EU) 2021/821](https://lovdata.no/eu/32021r0821) of the European Parliament and of the Council of 20 May 2021 setting up a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items (recast) ( [OJ L 206, 11.6.2021, p. 1](https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=OJ:L:2021:206:TOC)).
+**1.** [Regulation (EU) 2021/821](https://lovdata.no/eu/32021r0821) of the European Parliament and of the Council of 20 May 2021 setting up a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items (recast) ([OJ L 206, 11.6.2021, p. 1](https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=OJ:L:2021:206:TOC)).

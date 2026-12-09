@@ -2124,7 +2124,7 @@ Ursula von der Leyen
 
 **34.** Toleransene er angitt enten som en absolutt prosentverdi (denne verdien må trekkes fra/legges til det angitte innholdet) eller som en relativ verdi merket med «%» etter verdien (denne prosentverdien må anvendes på det angitte innholdet for å beregne akseptabelt avvik).
 
-**35.** Toleransene får anvendelse dersom det ikke er fastsatt noen toleranse i samsvar med en EU-metode eller en offisiell nasjonal metode i den medlemsstaten der fôrvaren bringes i omsetning, eller i samsvar med en metode som er vedtatt av Den europeiske standardiseringsorganisasjon ( [https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235](https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235)).
+**35.** Toleransene får anvendelse dersom det ikke er fastsatt noen toleranse i samsvar med en EU-metode eller en offisiell nasjonal metode i den medlemsstaten der fôrvaren bringes i omsetning, eller i samsvar med en metode som er vedtatt av Den europeiske standardiseringsorganisasjon ([https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235](https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235)).
 
 **36.** Med 1 enhet i dette nummer menes 1 mg, 1 000 IE, 1 × 109 KDE eller 100 enzymaktivitetsenheter av det aktuelle tilsetningsstoffet per kg fôr, alt etter hva som er relevant.
 

@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 26.06.2026 nr. 1383 fra 2026-07-01
 - **Endrer:** forskrift 25.03.1997 nr. 266; forskrift 30.04.1997 nr. 392
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Arbeids- og sosialdepartementet 5. desember 2014 med hjemmel i lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 12-9, § 12-11, § 12-14, § 12-15, § 12-16, § 12-17 og § 21-10 og lov 16. desember 2011 nr. 59 om endringer i folketrygdloven (ny uføretrygd og alderspensjon til uføre) del II fjerde ledd. Endret ved forskrifter 18 des 2015 nr. 1739, 26 mai 2016 nr. 528, 13 mars 2018 nr. 339, 19 des 2022 nr. 2340 (i kraft 1 jan 2023), 21 juni 2023 nr. 1008 (i kraft 1 jan 2024), 25 april 2024 nr. 687 (med virkning fra 1 jan 2024), 14 nov 2024 nr. 2781 (i kraft 1 jan 2025), 23 des 2024 nr. 3474 (i kraft straks med virkning for inntektsåret 2024), 15 des 2025 nr. 2561 (i kraft 1 jan 2026), 26 juni 2026 nr. 1383 (i kraft 1 juli 2026 med virkning fra 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt av Arbeids- og sosialdepartementet 5. desember 2014 med hjemmel i lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 12-9, § 12-11, § 12-14, § 12-15, § 12-16, § 12-17 og § 21-10 og lov 16. desember 2011 nr. 59 om endringer i folketrygdloven (ny uføretrygd og alderspensjon til uføre) del II fjerde ledd. Endret ved forskrifter 18 des 2015 nr. 1739, 26 mai 2016 nr. 528, 13 mars 2018 nr. 339, 19 des 2022 nr. 2340 (i kraft 1 jan 2023), 21 juni 2023 nr. 1008 (i kraft 1 jan 2024), 25 april 2024 nr. 687 (med virkning fra 1 jan 2024), 14 nov 2024 nr. 2781 (i kraft 1 jan 2025), 23 des 2024 nr. 3474 (i kraft straks med virkning for inntektsåret 2024), 15 des 2025 nr. 2561 (i kraft 1 jan 2026), 26 juni 2026 nr. 1383 (i kraft 1 juli 2026 med virkning fra 1 jan 2026). Endres ved forskrift 4 des 2026 nr. 2675 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2014-12-05-1602>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -118,7 +118,7 @@ Dersom fribeløpet til en person som mottar uføretrygd har endret seg i løpet 
 
 Fribeløpet for en kalendermåned er en tolvtedel av fribeløpet som gjaldt den aktuelle måneden uttrykt som en andel av grunnbeløpet som gjaldt den aktuelle måneden.
 
-*Tilføyd ved forskrift [26 juni 2026 nr. 1383](https://lovdata.no/forskrift/2026-06-26-1383) (i kraft 1 juli 2026 med virkning fra 1 jan 2026).*
+*Tilføyd ved forskrift [26 juni 2026 nr. 1383](https://lovdata.no/forskrift/2026-06-26-1383) (i kraft 1 juli 2026 med virkning fra 1 jan 2026). **Endres** ved forskrift [4 des 2026 nr. 2675](https://lovdata.no/forskrift/2026-12-04-2675) (i kraft 1 jan 2027).*
 
 ## Kapittel 4. Etteroppgjør
 

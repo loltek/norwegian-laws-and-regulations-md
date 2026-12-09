@@ -144,7 +144,7 @@ h. avlevere kjennemerker og/eller kjøretøys dokumenter når det kreves.
 
 ### § 1-9.
 
-***Tilføyes** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 2. Registrering
 
@@ -862,7 +862,7 @@ I tillegg til bestemmelsene i foregående paragraf [§§ 3-2](for-1990-01-25-92-
    b. Dersom bakmontert påhengstruck skjuler det transporterende kjøretøyets lys, skal trucken være utstyrt med retningslys, stopplys, baklys og rød refleks.
 9. Bestemmelsene i denne paragraf gjelder ikke utenfor offentlig veg dersom kjøringen likevel er forsvarlig.
 
-*Endret ved forskrifter [9 sep 1998 nr. 932](https://lovdata.no/forskrift/1998-09-09-932) (i kraft 1 okt 1998), [9 jan 2003 nr. 22](https://lovdata.no/forskrift/2003-01-09-22) (i kraft 1 jan 2003), [18 mai 2004 nr. 773](https://lovdata.no/forskrift/2004-05-18-773) (i kraft 1 juni 2004), [16 des 2013 nr. 1521](https://lovdata.no/forskrift/2013-12-16-1521) (i kraft 1 jan 2014), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [17 jan 2020 nr. 56](https://lovdata.no/forskrift/2020-01-17-56), [19 mars 2021 nr. 817](https://lovdata.no/forskrift/2021-03-19-817) (i kraft 29 mars 2021). **Endres** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [9 sep 1998 nr. 932](https://lovdata.no/forskrift/1998-09-09-932) (i kraft 1 okt 1998), [9 jan 2003 nr. 22](https://lovdata.no/forskrift/2003-01-09-22) (i kraft 1 jan 2003), [18 mai 2004 nr. 773](https://lovdata.no/forskrift/2004-05-18-773) (i kraft 1 juni 2004), [16 des 2013 nr. 1521](https://lovdata.no/forskrift/2013-12-16-1521) (i kraft 1 jan 2014), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [17 jan 2020 nr. 56](https://lovdata.no/forskrift/2020-01-17-56), [19 mars 2021 nr. 817](https://lovdata.no/forskrift/2021-03-19-817) (i kraft 29 mars 2021). **Endres** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 4. Trekking av motorvogn, tilhenger, tilhengerredskap. Krav om stabilisatorstag
 
@@ -978,11 +978,11 @@ Kravene om stabilisatorstag gjelder ikke transport av udelbart gods.
 
 (6) Sporbare beregninger gjort med kalkulatoren som finnes på nettsidene til Statens vegvesen kan benyttes som alternativ til at kontrollmyndigheten utfører beregningene ved en trafikkontroll.
 
-*Tilføyd ved forskrift [23 feb 2026 nr. 273](https://lovdata.no/forskrift/2026-02-23-273) (i kraft 1 mars 2026). **Endres** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [23 feb 2026 nr. 273](https://lovdata.no/forskrift/2026-02-23-273) (i kraft 1 mars 2026). **Endres** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 5. Vekt, dimensjoner
 
-*Kapittel 5 endret i sin helhet ved forskrift [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Kapittel 5 endret i sin helhet ved forskrift [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-1. Begrensninger gitt ved registrering m.m.
 
@@ -990,7 +990,7 @@ Kjøretøy må ikke brukes eller tillates brukt med større aksellast, last fra 
 
 For kjøretøy som ikke er registreringspliktig, gjelder fabrikantens vektgaranti tilsvarende.
 
-*Endret ved forskrift [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrift [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-2. Definisjoner
 
@@ -1031,7 +1031,7 @@ o. *Vegliste*
    6. *Vegliste for 12/100 for spesialtransport:* vegliste som angir vegstrekninger hvor det kan gis dispensasjon med tidsbegrensning for aksellast inntil 12 tonn og totalvekt to ganger totalvekttabellen for spesialtransport inntil 100 tonn
    7. *Vegliste for 12/65 for mobilkran mv.* – vegliste som angir strekninger som kan trafikkeres med mobilkran, betongpumpebil og liftbil med aksellast inntil 12 tonn og totalvekt 2 ganger totalvekttabellen for spesialtransport inntil 65 tonn med dispensasjon uten tidsbegrensning.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [13 sep 2022 nr. 2439](https://lovdata.no/forskrift/2022-09-13-2439), [24 mars 2023 nr. 427](https://lovdata.no/forskrift/2023-03-24-427) (i kraft 14 april 2023), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [13 sep 2022 nr. 2439](https://lovdata.no/forskrift/2022-09-13-2439), [24 mars 2023 nr. 427](https://lovdata.no/forskrift/2023-03-24-427) (i kraft 14 april 2023), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-3. Bruk av offentlig veg, dispensasjoner
 
@@ -1046,7 +1046,7 @@ o. *Vegliste*
 
    Når det i dette kapitlet omtales motorvogn N2 og N3, omfattes også lastebil og trekkbil registrert første gang før 1. januar 1995 med tillatt totalvekt over 3 500 kg. Når det i dette kapitlet omtales slepvogn O3 og O4, påhengsvogn O3 og O4 eller semitrailer O3 og O4 omfattes også slepvogn, påhengsvogn eller semitrailer registrert første gang før 1. januar 1995 med tillatt totalvekt over 3 500 kg.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [13 sep 2022 nr. 2439](https://lovdata.no/forskrift/2022-09-13-2439), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [13 sep 2022 nr. 2439](https://lovdata.no/forskrift/2022-09-13-2439), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-4. Nærmere bestemmelser om tillatte vekter og dimensjoner for offentlig veg
 
@@ -1263,7 +1263,7 @@ o. *Vegliste*
    b. For kjøretøy med faste og avtakbare skappåbygg, containere eller vekselflak som er spesielt utstyrt til transport av gods under kontrollert temperatur hvor hver sidevegg inklusive isolasjon er minst 45 mm tykk, er største tillatte bredde 2,60 meter på veger som ellers er tillatt for 2,55 meter.
    c. For bobil er største tillatte bredde 2,60 m på veger som ellers er tillatt for 2,55 m.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [5 juni 2015 nr. 612](https://lovdata.no/forskrift/2015-06-05-612) (i kraft 10 juni 2015), [16 sep 2016 nr. 1074](https://lovdata.no/forskrift/2016-09-16-1074), [5 okt 2016 nr. 1169](https://lovdata.no/forskrift/2016-10-05-1169), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [19 des 2019 nr. 2177](https://lovdata.no/forskrift/2019-12-19-2177) (i kraft 15 jan 2020), [21 juni 2021 nr. 2119](https://lovdata.no/forskrift/2021-06-21-2119), [13 sep 2022 nr. 2439](https://lovdata.no/forskrift/2022-09-13-2439), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026, endring endret ved forskrift [7 mai 2026 nr. 774](https://lovdata.no/forskrift/2026-05-07-774)). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [5 juni 2015 nr. 612](https://lovdata.no/forskrift/2015-06-05-612) (i kraft 10 juni 2015), [16 sep 2016 nr. 1074](https://lovdata.no/forskrift/2016-09-16-1074), [5 okt 2016 nr. 1169](https://lovdata.no/forskrift/2016-10-05-1169), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [19 des 2019 nr. 2177](https://lovdata.no/forskrift/2019-12-19-2177) (i kraft 15 jan 2020), [21 juni 2021 nr. 2119](https://lovdata.no/forskrift/2021-06-21-2119), [13 sep 2022 nr. 2439](https://lovdata.no/forskrift/2022-09-13-2439), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026, endring endret ved forskrift [7 mai 2026 nr. 774](https://lovdata.no/forskrift/2026-05-07-774)). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-5. Kjøring som er tillatt uten dispensasjon på offentlig veg
 
@@ -1414,7 +1414,7 @@ o. *Vegliste*
        2. Nullutslippskjøretøy som definert i [§ 5-2 bokstav l](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) med 3 aksler, 28 tonn
     f. Vogntoget skal i alle henseender samsvare med tillatte kjøretøy- og vogntoglengder i [§ 5-4 nr. 4 bokstav a](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) tabell 4, sporingskrav i [§ 5-4 nr. 4 bokstav b](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) pkt. 1 første ledd og lastlengder i [§ 5-4 nr. 4 bokstav b](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) pkt. 4 og 5.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [5 sep 2014 nr. 1151](https://lovdata.no/forskrift/2014-09-05-1151) (i kraft 15 sep 2014), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [2 sep 2015 nr. 1021](https://lovdata.no/forskrift/2015-09-02-1021), [21 sep 2015 nr. 1089](https://lovdata.no/forskrift/2015-09-21-1089), [4 jan 2017 nr. 9](https://lovdata.no/forskrift/2017-01-04-9), [15 mai 2017 nr. 629](https://lovdata.no/forskrift/2017-05-15-629) (i kraft 1 juni 2017), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [7 nov 2019 nr. 2018](https://lovdata.no/forskrift/2019-11-07-2018), [19 des 2019 nr. 2177](https://lovdata.no/forskrift/2019-12-19-2177) (i kraft 15 jan 2020), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [19 mars 2021 nr. 817](https://lovdata.no/forskrift/2021-03-19-817) (i kraft 29 mars 2021), [19 nov 2021 nr. 3274](https://lovdata.no/forskrift/2021-11-19-3274) (i kraft 15 des 2021), [30 juni 2022 nr. 1352](https://lovdata.no/forskrift/2022-06-30-1352) (i kraft 1 nov 2022), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [21 jan 2026 nr. 71](https://lovdata.no/forskrift/2026-01-21-71) (i kraft 1 feb 2026), [16 feb 2026 nr. 212](https://lovdata.no/forskrift/2026-02-16-212) (i kraft 23 feb 2026), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [5 sep 2014 nr. 1151](https://lovdata.no/forskrift/2014-09-05-1151) (i kraft 15 sep 2014), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [2 sep 2015 nr. 1021](https://lovdata.no/forskrift/2015-09-02-1021), [21 sep 2015 nr. 1089](https://lovdata.no/forskrift/2015-09-21-1089), [4 jan 2017 nr. 9](https://lovdata.no/forskrift/2017-01-04-9), [15 mai 2017 nr. 629](https://lovdata.no/forskrift/2017-05-15-629) (i kraft 1 juni 2017), [28 aug 2017 nr. 1448](https://lovdata.no/forskrift/2017-08-28-1448), [7 nov 2019 nr. 2018](https://lovdata.no/forskrift/2019-11-07-2018), [19 des 2019 nr. 2177](https://lovdata.no/forskrift/2019-12-19-2177) (i kraft 15 jan 2020), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [19 mars 2021 nr. 817](https://lovdata.no/forskrift/2021-03-19-817) (i kraft 29 mars 2021), [19 nov 2021 nr. 3274](https://lovdata.no/forskrift/2021-11-19-3274) (i kraft 15 des 2021), [30 juni 2022 nr. 1352](https://lovdata.no/forskrift/2022-06-30-1352) (i kraft 1 nov 2022), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [21 jan 2026 nr. 71](https://lovdata.no/forskrift/2026-01-21-71) (i kraft 1 feb 2026), [16 feb 2026 nr. 212](https://lovdata.no/forskrift/2026-02-16-212) (i kraft 23 feb 2026), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-6. Særlige bestemmelser om transport av 2 husmoduler, 2 båter og kjøretøy uten dispensasjon
 
@@ -1430,7 +1430,7 @@ o. *Vegliste*
 3. Aksellast, last fra akselkombinasjon og totalvekt må ikke være større enn det som er tillatt etter [§ 5-4](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) og veglister for normaltransport. Det samme gjelder lengde og bredde uten gods.
 4. Motorvogn som skal transportere gods med bredde over 2,55 meter skal uten gods ha bredde minst 2,30 meter.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-7. Kjøring som er tillatt uten dispensasjon
 
@@ -1489,7 +1489,7 @@ Når aksellast, last fra akselkombinasjon og totalvekt ikke overskrider det som 
 4. Ved transport av flere udelbare lastenheter og ved samlasting av udelbare og delbare lastenheter etter denne paragraf nr. 2 bokstav b og nr. 3 bokstav b til d, tillates lastenhetene plassert i høyden i den utstrekning det er forsvarlig.
 5. Motorvogn N2 og N3 må ha bredde på minst 2,30 meter dersom den skal trekke tilhenger som med eller uten gods er bredere enn 2,55 meter. Motorvognens bredde kan ikke overstige 2,55 meter.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [3 sep 2014 nr. 1156](https://lovdata.no/forskrift/2014-09-03-1156), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [15 sep 2025 nr. 1842](https://lovdata.no/forskrift/2025-09-15-1842) (i kraft 22 sep 2025). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [3 sep 2014 nr. 1156](https://lovdata.no/forskrift/2014-09-03-1156), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [15 sep 2025 nr. 1842](https://lovdata.no/forskrift/2025-09-15-1842) (i kraft 22 sep 2025). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-8. Dispensasjon uten tidsbegrensning
 
@@ -1637,7 +1637,7 @@ Når aksellast, last fra akselkombinasjon og totalvekt ikke overskrider det som 
       Det kreves hydraulisk dempet fjæringssystem. Ingen akselavstander kan være mindre enn 1,30 m.
 5. Ved overskridelse av de vekter og dimensjoner som følger av dispensasjonen kan dispensasjonen trekkes tilbake. Det samme gjelder dersom vilkårene i [§ 5-11](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) ikke er overholdt.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [3 sep 2014 nr. 1156](https://lovdata.no/forskrift/2014-09-03-1156), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [30 mars 2016 nr. 343](https://lovdata.no/forskrift/2016-03-30-343) (i kraft 1 mai 2016), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [15 sep 2025 nr. 1842](https://lovdata.no/forskrift/2025-09-15-1842) (i kraft 22 sep 2025), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [3 sep 2014 nr. 1156](https://lovdata.no/forskrift/2014-09-03-1156), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [30 mars 2016 nr. 343](https://lovdata.no/forskrift/2016-03-30-343) (i kraft 1 mai 2016), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [15 sep 2025 nr. 1842](https://lovdata.no/forskrift/2025-09-15-1842) (i kraft 22 sep 2025), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-9. Dispensasjon med tidsbegrensning
 
@@ -1706,7 +1706,7 @@ Når aksellast, last fra akselkombinasjon og totalvekt ikke overskrider det som 
       2. Tillatt totalvekt for transport av udelbart gods beregnes etter [§ 5-8](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) nr. 3 bokstav b med forholdstall 2,0, begrenset oppad til 100 tonn.
 7. Ved overskridelse av de vekter og dimensjoner som følger av dispensasjonen kan dispensasjonen trekkes tilbake. Det samme gjelder dersom vilkårene i [§ 5-11](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) ikke er overholdt.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [30 mars 2016 nr. 343](https://lovdata.no/forskrift/2016-03-30-343) (i kraft 1 mai 2016), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [15 sep 2025 nr. 1842](https://lovdata.no/forskrift/2025-09-15-1842) (i kraft 22 sep 2025), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [30 mars 2016 nr. 343](https://lovdata.no/forskrift/2016-03-30-343) (i kraft 1 mai 2016), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023), [15 sep 2025 nr. 1842](https://lovdata.no/forskrift/2025-09-15-1842) (i kraft 22 sep 2025), [21 jan 2026 nr. 91](https://lovdata.no/forskrift/2026-01-21-91) (i kraft 1 juni 2026). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-10. Dispensasjon med tidsbegrensning til særlige transporter
 
@@ -1762,7 +1762,7 @@ Når aksellast, last fra akselkombinasjon og totalvekt ikke overskrider det som 
    d. Før det gis dispensasjon på fylkesveg eller kommunal veg, skal det innhentes skriftlig uttalelse fra fylkeskommunen eller kommunen.
 9. Ved overskridelse av de vekter og dimensjoner som følger av dispensasjonen kan dispensasjonen trekkes tilbake. Det samme gjelder dersom vilkårene i [§ 5-11](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) ikke er overholdt.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [19 nov 2021 nr. 3274](https://lovdata.no/forskrift/2021-11-19-3274) (i kraft 15 des 2021), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [19 nov 2021 nr. 3274](https://lovdata.no/forskrift/2021-11-19-3274) (i kraft 15 des 2021), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-11. Ytterligere krav ved kjøring i henhold til [§ 5-6](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) til [§ 5-10](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md)
 
@@ -1790,7 +1790,7 @@ Når aksellast, last fra akselkombinasjon og totalvekt ikke overskrider det som 
    h. Politiet skal vurdere om det på grunn av transportens størrelse, trafikkforholdene eller andre forhold på vegruten skal overvåke eller lede transporten.
 5. Denne paragrafen gjelder ikke for kjøring i henhold til dispensasjon utstedt med hjemmel i [§ 5-10](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) nr. 7.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [3 sep 2014 nr. 1156](https://lovdata.no/forskrift/2014-09-03-1156), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [19 nov 2021 nr. 3274](https://lovdata.no/forskrift/2021-11-19-3274) (i kraft 15 des 2021), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [3 sep 2014 nr. 1156](https://lovdata.no/forskrift/2014-09-03-1156), [25 sep 2014 nr. 1243](https://lovdata.no/forskrift/2014-09-25-1243), [1 des 2014 nr. 1498](https://lovdata.no/forskrift/2014-12-01-1498), [19 nov 2021 nr. 3274](https://lovdata.no/forskrift/2021-11-19-3274) (i kraft 15 des 2021), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-12. Kolonnekjøring
 
@@ -1803,7 +1803,7 @@ d. Kolonnen skal ha ledsagerkjøretøy foran og bak. Ledsagerkjøretøy skal ha 
 e. Når transporten ikke følges av politiet, skal alle kjøretøy i kolonnen, medregnet ledsagerkjøretøy, ha internt radiosamband.
 f. En kolonneleder skal sørge for å slippe frem andre kjørende så snart forholdene tillater det.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-13. Forflytning av havarert kjøretøy med bergingsbil
 
@@ -1847,7 +1847,7 @@ f. En kolonneleder skal sørge for å slippe frem andre kjørende så snart forh
    f. Lengde over 20,00 meter skal merkes «lang transport». Ved lengde over 25,00 meter skal det benyttes ledsagerkjøretøy merket i samsvar med bestemmelsene i [§ 3-4](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) nr. 6.
    g. Når bredden på transporten er over 3,00 meter eller transporten er slik at den krever mer enn ett kjørefelt, skal transporten følges av minst ett ledsagerkjøretøy som skal være utstyrt med minst én varsellykt som gir blinkende gult lys til alle sider. Merking av utstikkende gods og bruk av skilt på bergingsbil og ledsagerkjøretøy skal være i samsvar med bestemmelsene i [§ 3-4](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) nr. 6.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [24 mars 2023 nr. 427](https://lovdata.no/forskrift/2023-03-24-427) (i kraft 14 april 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [24 mars 2023 nr. 427](https://lovdata.no/forskrift/2023-03-24-427) (i kraft 14 april 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-14. Vinteraksellast, teleløsning m.m.
 
@@ -1879,7 +1879,7 @@ f. En kolonneleder skal sørge for å slippe frem andre kjørende så snart forh
 7. Dersom Statens vegvesen gjør unntak på kommunal veg, skal det innhentes skriftlig uttalelse fra kommunen før vedtak fattes.
 8. På veg i BkT8 som har tillatt totalvekt for transport av tømmer 60 tonn, kan tillatt aksellast, last fra akselkombinasjon og totalvekt for BkT8/50 gjøres gjeldende når særlige forhold (teleløsning o.a.) gjør det nødvendig.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [30 juni 2022 nr. 1352](https://lovdata.no/forskrift/2022-06-30-1352) (i kraft 1 nov 2022), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [30 juni 2022 nr. 1352](https://lovdata.no/forskrift/2022-06-30-1352) (i kraft 1 nov 2022), [27 sep 2023 nr. 1578](https://lovdata.no/forskrift/2023-09-27-1578) (i kraft 1 nov 2023). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-15. Dispensasjonsmyndighet
 
@@ -1889,7 +1889,7 @@ f. En kolonneleder skal sørge for å slippe frem andre kjørende så snart forh
 4. (Opphevet)
 5. Dispensasjon skal medbringes under kjøring.
 
-*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [13 mai 2024 nr. 767](https://lovdata.no/forskrift/2024-05-13-767) (i kraft 24 mai 2024). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [18 des 2020 nr. 3070](https://lovdata.no/forskrift/2020-12-18-3070) (i kraft 21 des 2020), [13 mai 2024 nr. 767](https://lovdata.no/forskrift/2024-05-13-767) (i kraft 24 mai 2024). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 5-16. Gjennomføring av EU-rettsakter
 
@@ -1899,7 +1899,7 @@ Bestemmelsene i forordning [(EU) 2019/1213](https://lovdata.no/eu/32019r1213) er
 
 [EØS-avtalen vedlegg XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v13) nr. 15c (forordning [(EU) 2019/1916](https://lovdata.no/eu/32019r1916) som endret ved forordning [(EU) 2020/349](https://lovdata.no/eu/32020r0349)) gjelder som forskrift med de endringer som følger av [vedlegg XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v13), protokoll 1 og [EØS-avtalen](../lover/lov-1992-11-27-109-eos-loven.md) ellers.
 
-*Tilføyd ved forskrift [13 feb 2020 nr. 144](https://lovdata.no/forskrift/2020-02-13-144), endret ved forskrifter [21 juni 2021 nr. 2119](https://lovdata.no/forskrift/2021-06-21-2119), [10 nov 2021 nr. 3200](https://lovdata.no/forskrift/2021-11-10-3200) (i kraft 15 nov 2021). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [13 feb 2020 nr. 144](https://lovdata.no/forskrift/2020-02-13-144), endret ved forskrifter [21 juni 2021 nr. 2119](https://lovdata.no/forskrift/2021-06-21-2119), [10 nov 2021 nr. 3200](https://lovdata.no/forskrift/2021-11-10-3200) (i kraft 15 nov 2021). **Oppheves** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 6. Ikrafttreden. Unntak. Overgangsbestemmelser
 
@@ -1913,7 +1913,7 @@ Statens vegvesen kan, ved enkeltvedtak, gjøre unntak fra bestemmelsene i [kapit
 
 Statens vegvesen kan, ved enkeltvedtak, gjøre unntak fra bestemmelsene i [kapittel 5](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) når det foreligger særlig tungtveiende grunner.
 
-*Endret ved forskrifter [18 mai 2004 nr. 773](https://lovdata.no/forskrift/2004-05-18-773) (i kraft 1 juni 2004), [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [13 mai 2024 nr. 767](https://lovdata.no/forskrift/2024-05-13-767) (i kraft 24 mai 2024). **Endres** ved forskrift [30 nov 2026 nr. 2637](https://lovdata.no/forskrift/2026-11-30-2637) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [18 mai 2004 nr. 773](https://lovdata.no/forskrift/2004-05-18-773) (i kraft 1 juni 2004), [8 aug 2014 nr. 1073](https://lovdata.no/forskrift/2014-08-08-1073) (i kraft 1 sep 2014), [13 mai 2024 nr. 767](https://lovdata.no/forskrift/2024-05-13-767) (i kraft 24 mai 2024). **Endres** ved forskrift [30 nov 2026 nr. 2637](for-2026-11-30-2637-forskrift-om-endring-i-forskrift-om-bruk-av-kjoretoy.md) (i kraft 1 jan 2027).*
 
 ### § 6-3. Overgangsbestemmelser
 

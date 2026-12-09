@@ -15,7 +15,7 @@
 
 I [forskrift 25. januar 1990 nr. 92 om bruk av kjøretøy](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) gjøres følgende endringer:
 
-Ny § 1-9 skal lyde:
+Ny [§ 1-9](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md) skal lyde:
 
 Kjøretøy må ikke brukes eller tillates brukt med større aksellast, last fra akselkombinasjon, totalvekt eller last på tilhengerfeste enn det er registrert for.
 

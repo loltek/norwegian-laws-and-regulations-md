@@ -280,7 +280,7 @@ Et gyldig refusjonskrav må minst inneholde et prøvemateriale, samt det refusjo
 
 *Merknad R1:*
 
-Se følgende dokumenter på hjemmesidene til Helsedirektoratet ( [www.helsedirektoratet.no](https://www.helsedirektoratet.no)): Norsk laboratoriekodeverk og veileder i norsk laboratoriekodeverk. Regelverket for den polikliniske finansieringsordningen finnes på Helfos nettsider ( [www.helfo.no](https://www.helfo.no)): «Regler for fremsettelse av refusjonskrav for polikliniske laboratorieanalyser 2026 – statlige helseinstitusjoner» med vedlegg der det framgår hvilken refusjonskategori den enkelte laboratorieanalyse er plassert i.
+Se følgende dokumenter på hjemmesidene til Helsedirektoratet ([www.helsedirektoratet.no](https://www.helsedirektoratet.no)): Norsk laboratoriekodeverk og veileder i norsk laboratoriekodeverk. Regelverket for den polikliniske finansieringsordningen finnes på Helfos nettsider ([www.helfo.no](https://www.helfo.no)): «Regler for fremsettelse av refusjonskrav for polikliniske laboratorieanalyser 2026 – statlige helseinstitusjoner» med vedlegg der det framgår hvilken refusjonskategori den enkelte laboratorieanalyse er plassert i.
 
 *Merknad R2:*
 
@@ -292,7 +292,7 @@ Takst 701j kan ikke benyttes ved screening-undersøkelser. Taksten kan kun kreve
 
 *Merknad R4:*
 
-Se følgende dokumenter på hjemmesidene til Helsedirektoratet ( [www.helsedirektoratet.no](https://www.helsedirektoratet.no)): Koder for aktivitetsregistrering (APAT) og brukerveiledning. Reglene for den polikliniske finansieringsordningen finnes på Helfos nettsider ( [www.helfo.no](https://www.helfo.no)): «Regler for fremsettelse av refusjonskrav for poliklinisk patologiaktivitet 2026 – statlige helseinstitusjoner» med vedlegg der det framgår hvilken refusjonskategori det enkelte prøvemateriale og den enkelte additive tilleggskode er plassert i, samt faktor for de enkelte multiplikative koder.
+Se følgende dokumenter på hjemmesidene til Helsedirektoratet ([www.helsedirektoratet.no](https://www.helsedirektoratet.no)): Koder for aktivitetsregistrering (APAT) og brukerveiledning. Reglene for den polikliniske finansieringsordningen finnes på Helfos nettsider ([www.helfo.no](https://www.helfo.no)): «Regler for fremsettelse av refusjonskrav for poliklinisk patologiaktivitet 2026 – statlige helseinstitusjoner» med vedlegg der det framgår hvilken refusjonskategori det enkelte prøvemateriale og den enkelte additive tilleggskode er plassert i, samt faktor for de enkelte multiplikative koder.
 
 *Merknad R5:*
 

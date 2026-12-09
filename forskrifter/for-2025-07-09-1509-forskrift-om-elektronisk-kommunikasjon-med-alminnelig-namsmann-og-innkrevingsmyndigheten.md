@@ -6,11 +6,11 @@
 - **Etat:** Sivilavdelingen
 - **Hjemmel:** lov 26.06.1992 nr. 86/§1-10; lov 26.06.1992 nr. 86/§5-2; lov 26.06.1992 nr. 86/§6-1; lov 26.06.1992 nr. 86/§7-3; lov 13.08.1915 nr. 5/§197a; forskrift 18.12.1992 nr. 1076; forskrift 03.02.2012 nr. 119; forskrift 17.11.2023 nr. 1856; forskrift 20.06.2025 nr. 1130
 - **Kunngjort:** 2025-07-10 13:45
-- **I kraft fra:** 2026-01-01, 2027-01-01
-- **Siste endring i kraft:** 2026-07-22
-- **Sist endret ved:** forskrift 22.07.2026 nr. 1580
+- **I kraft fra:** 2026-01-01, 2027-03-01
+- **Siste endring i kraft:** 2026-12-04
+- **Sist endret ved:** forskrift 04.12.2026 nr. 2674
 - **Endrer:** forskrift 21.12.1992 nr. 1185; forskrift 25.06.2010 nr. 977
-- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. juli 2025 med hjemmel i lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse (tvangsfullbyrdelsesloven) § 1-10 første ledd, § 6-1 annet ledd, § 5-2 femte ledd og § 7-3 sjette ledd jf. lov 13. august 1915 nr. 5 om domstolene (domstolloven) § 197a og delegeringsvedtak 18. desember 1992 nr. 1076, delegeringsvedtak 3. februar 2012 nr. 119, delegeringsvedtak 17. november 2023 nr. 1856 og delegeringsvedtak 20. juni 2025 nr. 1130. Endret ved forskrifter 19 mars 2026 nr. 441 (ikrafttredelse), 22 juli 2026 nr. 1580 (ikrafttredelse).
+- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. juli 2025 med hjemmel i lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse (tvangsfullbyrdelsesloven) § 1-10 første ledd, § 6-1 annet ledd, § 5-2 femte ledd og § 7-3 sjette ledd jf. lov 13. august 1915 nr. 5 om domstolene (domstolloven) § 197a og delegeringsvedtak 18. desember 1992 nr. 1076, delegeringsvedtak 3. februar 2012 nr. 119, delegeringsvedtak 17. november 2023 nr. 1856 og delegeringsvedtak 20. juni 2025 nr. 1130. Endret ved forskrifter 19 mars 2026 nr. 441 (ikrafttredelse), 22 juli 2026 nr. 1580 (ikrafttredelse), 4 des 2026 nr. 2674 (ikrafttredelse).
 - **Kilde:** <https://lovdata.no/forskrift/2025-07-09-1509>
 
 ## Kapittel 1. Generell elektronisk kommunikasjon
@@ -111,10 +111,10 @@ For arkivering av elektroniske signaturer gjelder [forskrift 25. juni 2004 nr. 9
 
 ### § 16. Ikrafttredelse og overgangsbestemmelser m.m.
 
-Forskriften trer i kraft 1. januar 2026, med unntak av [§ 4](for-2025-07-09-1509-forskrift-om-elektronisk-kommunikasjon-med-alminnelig-namsmann-og-innkrevingsmyndigheten.md) som trer i kraft 1. januar 2027.
+Forskriften trer i kraft 1. januar 2026, med unntak av [§ 4](for-2025-07-09-1509-forskrift-om-elektronisk-kommunikasjon-med-alminnelig-namsmann-og-innkrevingsmyndigheten.md) som trer i kraft 1. mars 2027.
 
 Fra 1. januar 2026 oppheves [forskrift 21. desember 1992 nr. 1185 om bruk av skjemaer ved begjæring av tvangsforretninger](https://lovdata.no/forskrift/1992-12-21-1185) og [forskrift 25. juni 2010 nr. 977 om elektronisk kommunikasjon med namsmannen og Statens innkrevingssentral i saker etter tvangsfullbyrdelsesloven og i saker for forliksrådet](https://lovdata.no/forskrift/2010-06-25-977).
 
 For kommunikasjon med alminnelig namsmann og Innkrevingsmyndigheten i saker om utlegg gjelder forskriften bare for saker som blir behandlet etter nytt regelverk for utlegg, jf. [delegering 10. juni 2025 nr. 968 av Kongens myndighet etter innkrevingsloven § 40 andre og tredje ledd til Finansdepartementet](https://lovdata.no/forskrift/2025-06-10-968). For saker som behandles etter tidligere regelverk for utlegg, gjelder tidligere bestemmelser om kommunikasjon.
 
-*Endret ved forskrifter [19 mars 2026 nr. 441](https://lovdata.no/forskrift/2026-03-19-441), [22 juli 2026 nr. 1580](https://lovdata.no/forskrift/2026-07-22-1580).*
+*Endret ved forskrifter [19 mars 2026 nr. 441](https://lovdata.no/forskrift/2026-03-19-441), [22 juli 2026 nr. 1580](https://lovdata.no/forskrift/2026-07-22-1580), [4 des 2026 nr. 2674](https://lovdata.no/forskrift/2026-12-04-2674).*

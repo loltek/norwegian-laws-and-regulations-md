@@ -45,7 +45,7 @@ l. Delegert kommisjonsforordning [(EU) 2024/2795](https://lovdata.no/eu/32024r27
 m. Europaparlaments- og rådsforordning [(EU) 2017/2401](https://lovdata.no/eu/32017r2401)
 n. Europaparlaments- og rådsforordning [(EU) 2021/558](https://lovdata.no/eu/32021r0558)
 o. Europaparlaments- og rådsforordning [(EU) 2025/1215](https://lovdata.no/eu/32025r1215)
-p. Delegert kommisjonsforordning [(EU) 2025/1496](https://lovdata.no/eu/32025r1496)[1]
+p. Delegert kommisjonsforordning [(EU) 2025/1496](https://lovdata.no/eu/32025r1496)
 q. Europaparlaments- og rådsforordning [(EU) 2022/2036](https://lovdata.no/eu/32022r2036)
 
 gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig. Når det i lov eller forskrift vises til CRR menes forordning [nr. (EU) 575/2013](https://lovdata.no/eu/32013r0575*) som gjennomført i første punktum.
@@ -237,7 +237,7 @@ Fra 1. januar 2025 og frem til og med 30. juni 2025 skal foretak som benytter IR
 
 Fra 1. januar 2025 og frem til og med 31. desember 2026 skal foretak som benytter IRB-metode, ha en gjennomsnittlig risikovekt for eksponeringer med pantesikkerhet i næringseiendom i Norge som ikke er lavere enn 35 prosent.
 
-*Endret ved forskrifter [9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [8 des 2020 nr. 2645](https://lovdata.no/forskrift/2020-12-08-2645) (i kraft 31 des 2020), [16 des 2022 nr. 2244](https://lovdata.no/forskrift/2022-12-16-2244) (i kraft 31 des 2022), [6 des 2024 nr. 2951](https://lovdata.no/forskrift/2024-12-06-2951) (i kraft 1 jan 2025). **Endres** ved forskrift [3 des 2026 nr. 2638](https://lovdata.no/forskrift/2026-12-03-2638) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [8 des 2020 nr. 2645](https://lovdata.no/forskrift/2020-12-08-2645) (i kraft 31 des 2020), [16 des 2022 nr. 2244](https://lovdata.no/forskrift/2022-12-16-2244) (i kraft 31 des 2022), [6 des 2024 nr. 2951](https://lovdata.no/forskrift/2024-12-06-2951) (i kraft 1 jan 2025). **Endres** ved forskrift [3 des 2026 nr. 2638](for-2026-12-03-2638-endr-i-crr-crd-forskriften.md) (i kraft 1 jan 2027).*
 
 ### § 5. Ren kjernekapital
 
@@ -793,7 +793,3 @@ CRR artikkel 138 bokstav g skal gjelde fra og med 1. juli 2026.
 Se her for å lese forordning [(EU) 2015/62](https://lovdata.no/eu/32015r0062): [(pdf)](https://lovdata.no/static/SF/32015r0062u-01.pdf)
 
 *Vedlegg I tilføyd ved forskrift [29 juni 2017 nr. 1001](https://lovdata.no/forskrift/2017-06-29-1001) (i kraft 30 juni 2017).*
-
-## Fotnoter
-
-**1.** Inkurie: Ny bokstav p ved endringsforskrift [30 nov 2026 nr. 2588](https://lovdata.no/forskrift/2026-11-30-2588) (i kraft 1 des 2026) falt ut ved endringsforskrift [1 des 2026 nr. 2592](https://lovdata.no/forskrift/2026-12-01-2592).

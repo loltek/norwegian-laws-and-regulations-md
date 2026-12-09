@@ -203,4 +203,4 @@ The text of the product specification is available on the following web site: ht
 
 or alternatively:
 
-by going directly to the home page of the Ministry of Agricultural, Food and Forestry Policy ( [www.politicheagricole.it](https://www.politicheagricole.it)) and clicking on 'Qualità e sicurezza' (at the top right of the screen), and then on 'Disciplinari di Produzione prodotti DOP, IGP e STG'.
+by going directly to the home page of the Ministry of Agricultural, Food and Forestry Policy ([www.politicheagricole.it](https://www.politicheagricole.it)) and clicking on 'Qualità e sicurezza' (at the top right of the screen), and then on 'Disciplinari di Produzione prodotti DOP, IGP e STG'.

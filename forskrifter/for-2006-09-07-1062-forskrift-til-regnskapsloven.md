@@ -138,7 +138,7 @@ Regnskapspliktige som utleverer årsregnskap mv. i form av papirkopier eller ele
 
 ### § 8-2-1. Innsending til Regnskapsregisteret – krav til dokumentene og oversendelsen
 
-Dokumenter som etter [regnskapsloven § 8-2](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd skal sendes til Regnskapsregisteret, skal sendes inn elektronisk via Altinn ( [http://www.altinn.no](https://www.altinn.no)). Dokumenter som nevnt i første punktum skal sendes inn samlet og være tydelig lesbare. Plikten etter første punktum gjelder ikke for regnskapspliktige som er indre selskaper, eller regnskapspliktige som er setter opp sine årsregnskap i samsvar med internasjonale regnskapsstandarder etter [regnskapsloven § 3-9](../lover/lov-1998-07-17-56-regnskapsloven.md), hvor resultatregnskap og balanse avviker fra oppstillingsplanene etter [regnskapsloven kapittel 6](../lover/lov-1998-07-17-56-regnskapsloven.md). Regnskapspliktige som nevnt i tredje punktum skal sende inn dokumenter som nevnt i første punktum i et ikke direkte redigerbart pdf-format per e-post til Regnskapsregisteret.
+Dokumenter som etter [regnskapsloven § 8-2](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd skal sendes til Regnskapsregisteret, skal sendes inn elektronisk via Altinn ([http://www.altinn.no](https://www.altinn.no)). Dokumenter som nevnt i første punktum skal sendes inn samlet og være tydelig lesbare. Plikten etter første punktum gjelder ikke for regnskapspliktige som er indre selskaper, eller regnskapspliktige som er setter opp sine årsregnskap i samsvar med internasjonale regnskapsstandarder etter [regnskapsloven § 3-9](../lover/lov-1998-07-17-56-regnskapsloven.md), hvor resultatregnskap og balanse avviker fra oppstillingsplanene etter [regnskapsloven kapittel 6](../lover/lov-1998-07-17-56-regnskapsloven.md). Regnskapspliktige som nevnt i tredje punktum skal sende inn dokumenter som nevnt i første punktum i et ikke direkte redigerbart pdf-format per e-post til Regnskapsregisteret.
 
 Dokumentene skal vedlegges et oversendelsesbrev på blankett fastsatt av Regnskapsregisteret som angir den regnskapspliktiges organisasjonsnummer, foretaksnavn, forretningsadresse, regnskapsåret og dato for fastsettelse av årsregnskapet. Det skal opplyses om den regnskapspliktige er morselskap i konsern. For aksjeselskaper skal det i oversendelsesbrevet dessuten opplyses om:
 
@@ -184,7 +184,7 @@ Regnskapsregisterets vedtak i sak om ettergivelse av forsinkelsesgebyr, jf. [reg
 
 ### § 8-3-4. Utsatt frist for påløpt forsinkelsesgebyr ved bruk av Altinn
 
-Fristen etter [regnskapsloven § 8-3](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd første punktum utsettes med én måned dersom innsending foretas elektronisk via Altinn ( [http://www.altinn.no](https://www.altinn.no)) og dokumentene ikke har mangler som gjør at de ikke kan godkjennes som årsregnskap mv. Fristen etter [regnskapsloven § 8-3](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd annet punktum er tilsvarende 1. mars.
+Fristen etter [regnskapsloven § 8-3](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd første punktum utsettes med én måned dersom innsending foretas elektronisk via Altinn ([http://www.altinn.no](https://www.altinn.no)) og dokumentene ikke har mangler som gjør at de ikke kan godkjennes som årsregnskap mv. Fristen etter [regnskapsloven § 8-3](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd annet punktum er tilsvarende 1. mars.
 
 Fristene i første ledd gjelder for regnskapsår avsluttet på en dato fra 1. juli 2004 til 30. juni 2015.
 

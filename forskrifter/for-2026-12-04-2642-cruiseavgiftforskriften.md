@@ -69,9 +69,9 @@ Ved forsinket betaling av cruiseavgiften, skal den avgiftspliktige betale renter
 
 ## § 9. Frist for offentliggjøring og kunngjøring av kommunens forskrift
 
-Kommunen skal uten ugrunnet opphold melde kommunestyrets vedtak om fastsettelse av forskrift om cruiseavgift etter [§ 3](https://lovdata.no/forskrift/2026-12-04-2642/§3) til departementet.
+Kommunen skal uten ugrunnet opphold melde kommunestyrets vedtak om fastsettelse av forskrift om cruiseavgift etter [§ 3](for-2026-12-04-2642-cruiseavgiftforskriften.md) til departementet.
 
-Kommunale forskrifter om å innføre, endre eller avvikle cruiseavgift etter [§ 3](https://lovdata.no/forskrift/2026-12-04-2642/§3) i denne forskriften, må vedtas og kunngjøres senest 31. desember året før forskriften skal tre i kraft.
+Kommunale forskrifter om å innføre, endre eller avvikle cruiseavgift etter [§ 3](for-2026-12-04-2642-cruiseavgiftforskriften.md) i denne forskriften, må vedtas og kunngjøres senest 31. desember året før forskriften skal tre i kraft.
 
 ## § 10. Ikraftsetting
 
@@ -79,6 +79,6 @@ Denne forskriften trer i kraft 1. januar 2027.
 
 ## § 11. Overgangsbestemmelser
 
-Fristen for vedtagelse og kunngjøring av kommunale forskrifter etter [§ 9 andre ledd](https://lovdata.no/forskrift/2026-12-04-2642/§9/ledd/2) gjelder ikke for kommunal forskrift om cruiseavgift som skal tre i kraft i 2027.
+Fristen for vedtagelse og kunngjøring av kommunale forskrifter etter [§ 9 andre ledd](for-2026-12-04-2642-cruiseavgiftforskriften.md) gjelder ikke for kommunal forskrift om cruiseavgift som skal tre i kraft i 2027.
 
-Dersom kommunen skal fastsette forskrift om cruiseavgift med ikrafttredelse i 2027, må plan for bruk av inntektene fra cruiseavgift i henhold til [§ 2](https://lovdata.no/forskrift/2026-12-04-2642/§2) sendes departementet senest 31. januar 2027.
+Dersom kommunen skal fastsette forskrift om cruiseavgift med ikrafttredelse i 2027, må plan for bruk av inntektene fra cruiseavgift i henhold til [§ 2](for-2026-12-04-2642-cruiseavgiftforskriften.md) sendes departementet senest 31. januar 2027.

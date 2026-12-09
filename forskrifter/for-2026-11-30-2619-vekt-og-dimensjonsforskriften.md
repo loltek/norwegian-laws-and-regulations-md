@@ -65,7 +65,7 @@ g. transport av havarert kjøretøy med bergingsbil, som angitt i [kapittel 11](
 
 (6) I tillegg til de vektreglene som gjelder i denne forskriften, gjelder følgende:
 
-a. tekniske kjøretøyvekter i forskrift om bruk av kjøretøy § 1-9.
+a. tekniske kjøretøyvekter i [forskrift om bruk av kjøretøy § 1-9](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md).
 b. ved trekking av tilhenger og tilhengerredskap gjelder begrensningene som følger av [forskrift om bruk av kjøretøy § 4-2](for-1990-01-25-92-forskrift-om-bruk-av-kjoretoy.md).
 c. kjøring skal ikke skje i strid med skiltet vektbegrensning.
 

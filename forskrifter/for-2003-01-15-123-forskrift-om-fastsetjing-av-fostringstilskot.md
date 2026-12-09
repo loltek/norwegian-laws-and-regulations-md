@@ -9,11 +9,11 @@
 - **Publisert i:** I 2003 hefte 2
 - **Kunngjort:** 2003-02-11
 - **I kraft fra:** 2003-10-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** forskrift 05.06.2026 nr. 1011 fra 2026-07-01
+- **Siste endring i kraft:** 2026-12-04
+- **Sist endret ved:** forskrift 04.12.2026 nr. 2677
 - **Endrer:** forskrift 20.03.1989 nr. 785
 - **Gjelder for:** Norge
-- **Merknad:** Heimel: Fastsett av Barne- og familiedepartementet 15. januar 2003 med heimel i lov 8. april 1981 nr. 7 om barn og foreldre (barnelova) § 71 og § 74. Endra ved forskrifter 3 juni 2003 nr. 691, 18 des 2003 nr. 1656, 18 mars 2004 nr. 559, 29 juni 2004 nr. 1056, 26 april 2005 nr. 370, 31 mai 2005 nr. 502, 7 juni 2006 nr. 599, 13 april 2007 nr. 406, 12 juni 2007 nr. 610, 8 juni 2008 nr. 553, 15 des 2008 nr. 1367, 10 juni 2009 nr. 622, 25 mai 2010 nr. 725, 11 mai 2011 nr. 489, 23 mai 2012 nr. 447, 12 des 2012 nr. 1258, 30 mai 2013 nr. 555, 17 des 2013 nr. 1571, 25 mai 2014 nr. 680, 19 mai 2015 nr. 543, 16 juni 2015 nr. 707, 17 des 2015 nr. 1734, 6 juni 2016 nr. 580, (20 des 2016 nr. 1788 bortfalt og erstatta av) 20 des 2016 nr. 1945 (innarbeidda her 12. mai 2017), 30 mai 2017 nr. 678, 19 des 2017 nr. 2241, 5 juni 2018 nr. 843, 20 des 2018 nr. 2244, 21 mai 2019 nr. 678, 29 juni 2020 nr. 1421 (i kraft 1 juli 2020), 28 mai 2021 nr. 1746 (i kraft 1 juli 2021), 18 jan 2022 nr. 72, 26 jan 2022 nr. 130, 8 juni 2022 nr. 1000 (i kraft 1 juli 2022), 22 des 2022 nr. 2494 (i kraft 1 jan 2023), 22 des 2022 nr. 2639 (i kraft 1 jan 2023), 23 juni 2023 nr. 1123 (i kraft 1 juli 2023), 18 des 2023 nr. 2099 (i kraft 1 jan 2024), 4 juni 2024 nr. 914 (i kraft 1 juli 2024), 16 des 2024 nr. 3138 (i kraft 1 jan 2025), 28 mai 2025 nr. 917 (i kraft 1 juli 2025), 22 des 2025 nr. 2863 (i kraft 1 jan 2026), 5 juni 2026 nr. 1011 (i kraft 1 juli 2026).
+- **Merknad:** Heimel: Fastsett av Barne- og familiedepartementet 15. januar 2003 med heimel i lov 8. april 1981 nr. 7 om barn og foreldre (barnelova) § 71 og § 74. Endra ved forskrifter 3 juni 2003 nr. 691, 18 des 2003 nr. 1656, 18 mars 2004 nr. 559, 29 juni 2004 nr. 1056, 26 april 2005 nr. 370, 31 mai 2005 nr. 502, 7 juni 2006 nr. 599, 13 april 2007 nr. 406, 12 juni 2007 nr. 610, 8 juni 2008 nr. 553, 15 des 2008 nr. 1367, 10 juni 2009 nr. 622, 25 mai 2010 nr. 725, 11 mai 2011 nr. 489, 23 mai 2012 nr. 447, 12 des 2012 nr. 1258, 30 mai 2013 nr. 555, 17 des 2013 nr. 1571, 25 mai 2014 nr. 680, 19 mai 2015 nr. 543, 16 juni 2015 nr. 707, 17 des 2015 nr. 1734, 6 juni 2016 nr. 580, (20 des 2016 nr. 1788 bortfalt og erstatta av) 20 des 2016 nr. 1945 (innarbeidda her 12. mai 2017), 30 mai 2017 nr. 678, 19 des 2017 nr. 2241, 5 juni 2018 nr. 843, 20 des 2018 nr. 2244, 21 mai 2019 nr. 678, 29 juni 2020 nr. 1421 (i kraft 1 juli 2020), 28 mai 2021 nr. 1746 (i kraft 1 juli 2021), 18 jan 2022 nr. 72, 26 jan 2022 nr. 130, 8 juni 2022 nr. 1000 (i kraft 1 juli 2022), 22 des 2022 nr. 2494 (i kraft 1 jan 2023), 22 des 2022 nr. 2639 (i kraft 1 jan 2023), 23 juni 2023 nr. 1123 (i kraft 1 juli 2023), 18 des 2023 nr. 2099 (i kraft 1 jan 2024), 4 juni 2024 nr. 914 (i kraft 1 juli 2024), 16 des 2024 nr. 3138 (i kraft 1 jan 2025), 28 mai 2025 nr. 917 (i kraft 1 juli 2025), 22 des 2025 nr. 2863 (i kraft 1 jan 2026), 5 juni 2026 nr. 1011 (i kraft 1 juli 2026), 4 des 2026 nr. 2677.
 - **Kilde:** <https://lovdata.no/forskrift/2003-01-15-123>
 
 ## § 1. Offentleg fastsetjing av fostringstilskot
@@ -70,7 +70,7 @@ Der barnet sjølv har ei årleg inntekt på meir enn 30 gonger auka forskott per
 
 Utrekna tilskot etter § 2 til § 5 i forskrifta her skal prøvast mot tilskotsevna til den tilskotspliktige. Det vil seie at tilskotet ikkje skal fastsetjast til eit høgare tilskot enn at den tilskotspliktige har att fastsette midla til skatt, eige underhald, buutgifter og underhald av eigne barn i eigen husstand.
 
-Fastsette midlar til skatt tek omsyn til skatt på allmenn inntekt før frådrag for gjeldsrenter o.a. og trygdeavgift. Som allmenn inntekt reknast i denne samanhengen den inntekta som er fastsett etter denne forskrifta [§ 4](for-2003-01-15-123-forskrift-om-fastsetjing-av-fostringstilskot.md). Frådraga er minstefrådrag og personfrådrag. Minstefrådraget skal reknast ut frå satsane for pensjonsinntekt. Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent og trygdeavgifta til 7,6 prosent. Trinnskatten skal leggjast til grunn.
+Fastsette midlar til skatt tek omsyn til skatt på allmenn inntekt før frådrag for gjeldsrenter o.a. og trygdeavgift. Som allmenn inntekt reknast i denne samanhengen den inntekta som er fastsett etter denne forskrifta [§ 4](for-2003-01-15-123-forskrift-om-fastsetjing-av-fostringstilskot.md). Frådraga er minstefrådrag og personfrådrag. Minstefrådraget skal reknast ut frå satsane for pensjonsinntekt. Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent. Trygdeavgifta og trinnskatten skal leggjast til grunn.
 
 Midla til eige underhald er satt som ein fast sats for einslege, og ein fast sats for sambuande/gifte. Satsane skal regulerast årleg i medhald av endringane i konsumprisindeksen frå Statistisk sentralbyrå. Satsane skal regulerast kvart år ut i frå endringa i konsumprisindeksen for januar månad i høve til indeksen ved førre regulering. Satsane skal òg haldast vedlike ved at satsane blir samanlikna med større endringar som gjerast i Forbruksforskningsinstituttet SIFO sitt referansebudsjett for forbruksutgifter.
 
@@ -80,7 +80,7 @@ Midla til underhald av eigne barn i eigen husstand skal reknast gjennomsnittleg 
 
 Når ein tilskotspliktig med fleire barn ikkje har full tilskotsevne, kan avgjerdsorganet etter eige initiativ fastsetje tilskota til barna som nærare fastsett i [barnelova § 75](https://lovdata.no/lov/1981-04-08-7/§75) andre stykke med tilhøyrande forskrift.
 
-*Endra ved [forskrifter 18 mars 2004 nr. 559](https://lovdata.no/forskrift/2004-03-18-559) (i kraft 1 april 2004), [29 juni 2004 nr. 1056](https://lovdata.no/forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [26 april 2005 nr. 370](https://lovdata.no/forskrift/2005-04-26-370) (i kraft 1 juni 2005), [17 des 2013 nr. 1571](https://lovdata.no/forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [17 des 2015 nr. 1734](https://lovdata.no/forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [20 des 2016 nr. 1945](https://lovdata.no/forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [19 des 2017 nr. 2241](https://lovdata.no/forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [20 des 2018 nr. 2244](https://lovdata.no/forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [29 juni 2020 nr. 1421](https://lovdata.no/forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [18 jan 2022 nr. 72](https://lovdata.no/forskrift/2022-01-18-72), [22 des 2022 nr. 2494](https://lovdata.no/forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [18 des 2023 nr. 2099](https://lovdata.no/forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [16 des 2024 nr. 3138](https://lovdata.no/forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [22 des 2025 nr. 2863](https://lovdata.no/forskrift/2025-12-22-2863) (i kraft 1 jan 2026).*
+*Endra ved [forskrifter 18 mars 2004 nr. 559](https://lovdata.no/forskrift/2004-03-18-559) (i kraft 1 april 2004), [29 juni 2004 nr. 1056](https://lovdata.no/forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [26 april 2005 nr. 370](https://lovdata.no/forskrift/2005-04-26-370) (i kraft 1 juni 2005), [17 des 2013 nr. 1571](https://lovdata.no/forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [17 des 2015 nr. 1734](https://lovdata.no/forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [20 des 2016 nr. 1945](https://lovdata.no/forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [19 des 2017 nr. 2241](https://lovdata.no/forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [20 des 2018 nr. 2244](https://lovdata.no/forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [29 juni 2020 nr. 1421](https://lovdata.no/forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [18 jan 2022 nr. 72](https://lovdata.no/forskrift/2022-01-18-72), [22 des 2022 nr. 2494](https://lovdata.no/forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [18 des 2023 nr. 2099](https://lovdata.no/forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [16 des 2024 nr. 3138](https://lovdata.no/forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [22 des 2025 nr. 2863](https://lovdata.no/forskrift/2025-12-22-2863) (i kraft 1 jan 2026), [4 des 2026 nr. 2677](https://lovdata.no/forskrift/2026-12-04-2677).*
 
 ## § 7. Maksimumsgrense for samla tilskotsplikt
 
@@ -154,22 +154,22 @@ Underhaldskostnaden som skal fordelast mellom foreldra, utgjer kostnader minus b
 
 | *Alderen til barnet* | *0–5 år* | *6–10 år* | *11–14 år* | *15 år og meir* |
 | --- | --- | --- | --- | --- |
-| Forbruksutgifter | 5 870 | 7 523 | 8 789 | 9 764 |
-| Buutgifter | 3 811 | 3 811 | 3 811 | 3 811 |
+| Forbruksutgifter | 5 181 | 6 948 | 8 122 | 9 202 |
+| Buutgifter | 3 679 | 3 679 | 3 679 | 3 679 |
 
 *Utgifter til barnetilsyn når tilskotsmottakaren mottek stønad til barnetilsyn frå folketrygda*
 
 |  | *64 prosent stønad* |
 | --- | --- |
-| Heiltidsbarnehage | 257 |
-| Deltid, park | 103 |
+| Heiltidsbarnehage | 428 |
+| Deltid, park | 171 |
 
 *Utgifter til skolefritidsordning når tilskotsmottakaren mottek stønad til barnetilsyn frå folketrygda*
 
 |  | *64 prosent stønad* |
 | --- | --- |
-| SFO, heltid | 572 |
-| SFO, deltid | 469 |
+| SFO, heltid | 521 |
+| SFO, deltid | 408 |
 
 *Frådrag*
 
@@ -181,25 +181,25 @@ Barnetrygd
 
 |  | *Einslege* | *Gifte/sambuande* |
 | --- | --- | --- |
-| Midlar til eige underhald | 12 330 | 10 442 |
-| Buutgifter | 12 408 | 7 833 |
+| Midlar til eige underhald | 11 902 | 10 079 |
+| Buutgifter | 11 977 | 7 561 |
 
 *Midlar til underhald av eigne barn i eigen husstand*
 
 | *Barnet har ein bustad* | *Barnet har delt bustad* |
 | --- | --- |
-| 4 652 | 2 326 |
+| 4 315 | 2 158 |
 
-Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent og trygdeavgifta til 7,7 prosent. Trinnskatten skal leggjast til grunn. Minstefrådraget og personfrådraget skal reknast inn.
+Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent. Trygdeavgifta og trinnskatten skal leggjast til grunn. Minstefrådraget og personfrådraget skal reknast inn.
 
 *Samværsfrådrag etter [§ 9](for-2003-01-15-123-forskrift-om-fastsetjing-av-fostringstilskot.md) (kroner per månad)*
 
 | *Alderen til barnet* | *0–5 år* | *6–10 år* | *11–14 år* | *15 år og meir* |
 | --- | --- | --- | --- | --- |
-| Ikkje samvær/samvær mindre enn samværsklasse 1 | 0 | 0 | 0 | 0 |
-| Samværsklasse 1 (2–3 netter eller 2 eller fleire dagar per månad) | 386 | 510 | 627 | 696 |
-| Samværsklasse 2 (4–8 netter per månad) | 1 277 | 1 690 | 2 078 | 2 306 |
-| Samværsklasse 3 (9–13 netter per månad) | 3 249 | 3 825 | 4 366 | 4 684 |
-| Samværsklasse 4 (14–15 netter per månad) | 4 078 | 4 801 | 5 481 | 5 880 |
+| Ikkje samvær / samvær mindre enn samværsklasse 1 | 0 | 0 | 0 | 0 |
+| Samværsklasse 1 (2–3 netter eller 2 eller fleire dagar per månad) | 332 | 469 | 578 | 656 |
+| Samværsklasse 2 (4–8 netter per månad) | 1 099 | 1 553 | 1 915 | 2 172 |
+| Samværsklasse 3 (9–13 netter per månad) | 2 950 | 3 582 | 4 088 | 4 446 |
+| Samværsklasse 4 (14–15 netter per månad) | 3 703 | 4 497 | 5 133 | 5 582 |
 
-*Endra ved [forskrifter 3 juni 2003 nr. 691](https://lovdata.no/forskrift/2003-06-03-691) (i kraft 1 okt 2003), [18 des 2003 nr. 1656](https://lovdata.no/forskrift/2003-12-18-1656) (i kraft 1 jan 2004), [29 juni 2004 nr. 1056](https://lovdata.no/forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [31 mai 2005 nr. 502](https://lovdata.no/forskrift/2005-05-31-502) (i kraft 1 juli 2005), [7 juni 2006 nr. 599](https://lovdata.no/forskrift/2006-06-07-599) (i kraft 1 juli 2006), [12 juni 2007 nr. 610](https://lovdata.no/forskrift/2007-06-12-610) (i kraft 1 juli 2007), [8 juni 2008 nr. 553](https://lovdata.no/forskrift/2008-06-08-553) (i kraft 1 juli 2008), [15 des 2008 nr. 1367](https://lovdata.no/forskrift/2008-12-15-1367) (i kraft 1 jan 2009), [10 juni 2009 nr. 622](https://lovdata.no/forskrift/2009-06-10-622) (i kraft 1 juli 2009), [25 mai 2010 nr. 725](https://lovdata.no/forskrift/2010-05-25-725) (i kraft 1 juli 2010), [11 mai 2011 nr. 489](https://lovdata.no/forskrift/2011-05-11-489) (i kraft 1 juli 2011), [23 mai 2012 nr. 447](https://lovdata.no/forskrift/2012-05-23-447) (i kraft 1 juli 2012), [30 mai 2013 nr. 555](https://lovdata.no/forskrift/2013-05-30-555) (i kraft 1 juli 2013), [17 des 2013 nr. 1571](https://lovdata.no/forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [25 mai 2014 nr. 680](https://lovdata.no/forskrift/2014-05-25-680) (i kraft 1 juli 2014), [19 mai 2015 nr. 543](https://lovdata.no/forskrift/2015-05-19-543) (i kraft 1 juli 2015), [17 des 2015 nr. 1734](https://lovdata.no/forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [6 juni 2016 nr. 580](https://lovdata.no/forskrift/2016-06-06-580) (i kraft 1 juli 2016), [20 des 2016 nr. 1945](https://lovdata.no/forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [30 mai 2017 nr. 678](https://lovdata.no/forskrift/2017-05-30-678) (i kraft 1 juli 2017), [19 des 2017 nr. 2241](https://lovdata.no/forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [5 juni 2018 nr. 843](https://lovdata.no/forskrift/2018-06-05-843) (i kraft 1 juli 2018), [20 des 2018 nr. 2244](https://lovdata.no/forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [21 mai 2019 nr. 678](https://lovdata.no/forskrift/2019-05-21-678) (i kraft 1 juli 2019), [29 juni 2020 nr. 1421](https://lovdata.no/forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [28 mai 2021 nr. 1746](https://lovdata.no/forskrift/2021-05-28-1746) (i kraft 1 juli 2021), [18 jan 2022 nr. 72](https://lovdata.no/forskrift/2022-01-18-72),[8 juni 2022 nr. 1000](https://lovdata.no/forskrift/2022-06-08-1000) (i kraft 1 juli 2022), [22 des 2022 nr. 2494](https://lovdata.no/forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [22 des 2022 nr. 2639](https://lovdata.no/forskrift/2022-12-22-2639) (i kraft 1 jan 2023), [23 juni 2023 nr. 1123](https://lovdata.no/forskrift/2023-06-23-1123) (i kraft 1 juli 2023), [18 des 2023 nr. 2099](https://lovdata.no/forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [4 juni 2024 nr. 914](https://lovdata.no/forskrift/2024-06-04-914) (i kraft 1 juli 2024), [16 des 2024 nr. 3138](https://lovdata.no/forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [28 mai 2025 nr. 917](https://lovdata.no/forskrift/2025-05-28-917) (i kraft 1 juli 2025), [22 des 2025 nr. 2863](https://lovdata.no/forskrift/2025-12-22-2863) (i kraft 1 jan 2026), [5 juni 2026 nr. 1011](https://lovdata.no/forskrift/2026-06-05-1011) (i kraft 1 juli 2026).*
+*Endra ved [forskrifter 3 juni 2003 nr. 691](https://lovdata.no/forskrift/2003-06-03-691) (i kraft 1 okt 2003), [18 des 2003 nr. 1656](https://lovdata.no/forskrift/2003-12-18-1656) (i kraft 1 jan 2004), [29 juni 2004 nr. 1056](https://lovdata.no/forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [31 mai 2005 nr. 502](https://lovdata.no/forskrift/2005-05-31-502) (i kraft 1 juli 2005), [7 juni 2006 nr. 599](https://lovdata.no/forskrift/2006-06-07-599) (i kraft 1 juli 2006), [12 juni 2007 nr. 610](https://lovdata.no/forskrift/2007-06-12-610) (i kraft 1 juli 2007), [8 juni 2008 nr. 553](https://lovdata.no/forskrift/2008-06-08-553) (i kraft 1 juli 2008), [15 des 2008 nr. 1367](https://lovdata.no/forskrift/2008-12-15-1367) (i kraft 1 jan 2009), [10 juni 2009 nr. 622](https://lovdata.no/forskrift/2009-06-10-622) (i kraft 1 juli 2009), [25 mai 2010 nr. 725](https://lovdata.no/forskrift/2010-05-25-725) (i kraft 1 juli 2010), [11 mai 2011 nr. 489](https://lovdata.no/forskrift/2011-05-11-489) (i kraft 1 juli 2011), [23 mai 2012 nr. 447](https://lovdata.no/forskrift/2012-05-23-447) (i kraft 1 juli 2012), [30 mai 2013 nr. 555](https://lovdata.no/forskrift/2013-05-30-555) (i kraft 1 juli 2013), [17 des 2013 nr. 1571](https://lovdata.no/forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [25 mai 2014 nr. 680](https://lovdata.no/forskrift/2014-05-25-680) (i kraft 1 juli 2014), [19 mai 2015 nr. 543](https://lovdata.no/forskrift/2015-05-19-543) (i kraft 1 juli 2015), [17 des 2015 nr. 1734](https://lovdata.no/forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [6 juni 2016 nr. 580](https://lovdata.no/forskrift/2016-06-06-580) (i kraft 1 juli 2016), [20 des 2016 nr. 1945](https://lovdata.no/forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [30 mai 2017 nr. 678](https://lovdata.no/forskrift/2017-05-30-678) (i kraft 1 juli 2017), [19 des 2017 nr. 2241](https://lovdata.no/forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [5 juni 2018 nr. 843](https://lovdata.no/forskrift/2018-06-05-843) (i kraft 1 juli 2018), [20 des 2018 nr. 2244](https://lovdata.no/forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [21 mai 2019 nr. 678](https://lovdata.no/forskrift/2019-05-21-678) (i kraft 1 juli 2019), [29 juni 2020 nr. 1421](https://lovdata.no/forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [28 mai 2021 nr. 1746](https://lovdata.no/forskrift/2021-05-28-1746) (i kraft 1 juli 2021), [18 jan 2022 nr. 72](https://lovdata.no/forskrift/2022-01-18-72),[8 juni 2022 nr. 1000](https://lovdata.no/forskrift/2022-06-08-1000) (i kraft 1 juli 2022), [22 des 2022 nr. 2494](https://lovdata.no/forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [22 des 2022 nr. 2639](https://lovdata.no/forskrift/2022-12-22-2639) (i kraft 1 jan 2023), [23 juni 2023 nr. 1123](https://lovdata.no/forskrift/2023-06-23-1123) (i kraft 1 juli 2023), [18 des 2023 nr. 2099](https://lovdata.no/forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [4 juni 2024 nr. 914](https://lovdata.no/forskrift/2024-06-04-914) (i kraft 1 juli 2024), [16 des 2024 nr. 3138](https://lovdata.no/forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [28 mai 2025 nr. 917](https://lovdata.no/forskrift/2025-05-28-917) (i kraft 1 juli 2025), [22 des 2025 nr. 2863](https://lovdata.no/forskrift/2025-12-22-2863) (i kraft 1 jan 2026), [5 juni 2026 nr. 1011](https://lovdata.no/forskrift/2026-06-05-1011) (i kraft 1 juli 2026), [4 des 2026 nr. 2677](https://lovdata.no/forskrift/2026-12-04-2677).*

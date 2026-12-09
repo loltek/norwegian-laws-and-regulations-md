@@ -35361,7 +35361,7 @@ Den sikkerhetssakkyndiges kvalifikasjoner skal dokumenteres (dvs. kopi av diplom
 *Henvisninger:*
 
 - ATSDR (2004). Guidance Manual for the assessment of joint toxic action of chemical mixtures. Atlanta, GA: ATSDR, U.S. Department of Health and Human Services, Public Health Service. EFSA (2008) EFSA-Q-2006-160.
-- Bremmer H.J., Prud'homme de Lodder L.C.H., van Engelen J.G.M., Cosmetics Fact Sheet to Assess the Risks for the Consumer, Updated version for ConsExpo 4, RIVM report 320104001/2006 ( [http://www.rivm.nl/bibliotheek/rapporten/320104001.pdf](https://www.rivm.nl/bibliotheek/rapporten/320104001.pdf)).
+- Bremmer H.J., Prud'homme de Lodder L.C.H., van Engelen J.G.M., Cosmetics Fact Sheet to Assess the Risks for the Consumer, Updated version for ConsExpo 4, RIVM report 320104001/2006 ([http://www.rivm.nl/bibliotheek/rapporten/320104001.pdf](https://www.rivm.nl/bibliotheek/rapporten/320104001.pdf)).
 - COSMED, Comment constituer le rapport de sécurité? (Règlement (CE) No 1223/2009), Collection: Les guides pratiques des entreprises – Editions 2011–2012,
 - CTFA & COLIPA, Guidelines On Stability Testing Of Cosmetic Products, March 2004.
 - European Chemicals Agency (ECHA), Guidance for identification and naming of substances under REACH and CLP, November 2011.
@@ -35370,7 +35370,7 @@ Den sikkerhetssakkyndiges kvalifikasjoner skal dokumenteres (dvs. kopi av diplom
 - European Chemicals Agency (ECHA), Guidance on information requirements and chemical safety assessment – Chapter R.7c: Endpoint specific guidance, May 2008.
 - ECHA, Practical guide 2: 'How to report weight of evidence', 2010, [http://echa.europa.eu/documents//10162/13655/pg_report_weight_of_evidence_en.pdf](https://echa.europa.eu/documents/10162/13655/pg_report_weight_of_evidence_en.pdf)
 - Europakommisjonen, Melding fra Kommisjonen til europaparlamentet og rådet om forbud mot dyreforsøk og markedsføring, og om situasjonen med hensyn til alternative metoder på kosmetikksektoren, COM(2013) 135 endelig.
-- European Commission, Composition and undesirable effects of cosmetic products to be made easily accessible to the public – practical implementation of Article 7a(1)(h), second subparagraph, of Directive [76/768/EEC](https://lovdata.no/eu/31976l0768*) ( [http://ec.europa.eu/consumers/sectors/cosmetics/files/doc/guide_access_info_en.pdf](https://ec.europa.eu/consumers/sectors/cosmetics/files/doc/guide_access_info_en.pdf)).
+- European Commission, Composition and undesirable effects of cosmetic products to be made easily accessible to the public – practical implementation of Article 7a(1)(h), second subparagraph, of Directive [76/768/EEC](https://lovdata.no/eu/31976l0768*) ([http://ec.europa.eu/consumers/sectors/cosmetics/files/doc/guide_access_info_en.pdf](https://ec.europa.eu/consumers/sectors/cosmetics/files/doc/guide_access_info_en.pdf)).
 - European Commission, Serious Undesirable Effects (SUE) Reporting Guidelines, [http://ec.europa.eu/consumers/sectors/cosmetics/files/pdf/sue_reporting_guidelines_en.pdf](https://ec.europa.eu/consumers/sectors/cosmetics/files/pdf/sue_reporting_guidelines_en.pdf).
 - Greim H. and Snyder R. (eds), Toxicology and Risk Assessment – A comprehensive Introduction. John Wiley & Sons Ltd, 2008.
 - Hall B., Tozer S., Safford B., Coroama M., Steiling W., Leneveu-Duchemin M.C., McNamara C. and Gibney M., European consumer exposure to cosmetic products, a framework for conducting population exposure assessments, Food and Chemical Toxicology, Volume 45, Issue 11, November 2007, side 2097–2108.

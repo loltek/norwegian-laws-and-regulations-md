@@ -7,7 +7,7 @@
 - **Hjemmel:** lov 08.06.1984 nr. 59/§2-7; lov 08.06.1984 nr. 59/§2-8; lov 08.06.1984 nr. 59/§2-11; forskrift 20.06.2025 nr. 1130
 - **Kunngjort:** 2025-07-10 13:45
 - **I kraft fra:** 2026-01-01
-- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. juli 2025 med hjemmel i lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett (dekningsloven) § 2-7 første ledd tredje og fjerde punktum, § 2-8 fjerde ledd og § 2-11 første ledd andre punktum, jf. delegeringsvedtak 20. juni 2025 nr. 1130.
+- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. juli 2025 med hjemmel i lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett (dekningsloven) § 2-7 første ledd tredje og fjerde punktum, § 2-8 fjerde ledd og § 2-11 første ledd andre punktum, jf. delegeringsvedtak 20. juni 2025 nr. 1130. Endres ved forskrift 4 des 2026 nr. 2678 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-07-09-1507>
 
 ## § 1. Fastsettelse av utleggstrekk
@@ -80,3 +80,5 @@ Forskriften trer i kraft 1. januar 2026. [§§ 1](for-2025-07-09-1507-forskrift-
 Frem til 1. januar 2027 fordeles trekkbeløp til krav med prioritet etter [dekningsloven § 2-8 første ledd bokstav a](../lover/lov-1984-06-08-59-dekningsloven.md) i samsvar med tidligere praksis.
 
 Frem til 1. januar 2027 gjelder ikke [§ 7](../lover/lov-1989-02-17-2-forskotteringsloven.md) for folketrygdens regresskrav etter [forskotteringsloven § 10](../lover/lov-1989-02-17-2-forskotteringsloven.md), jf. [forskrift 1. juli 2025 nr. 1418 om overgangsregler for innkrevingsloven og endringer i andre lover § 22](for-2025-07-01-1418-forskrift-om-overgangsregler-for-innkrevingsloven-og-endringer-i-andre-lover.md).
+
+***Endres** ved forskrift [4 des 2026 nr. 2678](https://lovdata.no/forskrift/2026-12-04-2678) (i kraft 1 jan 2027).*

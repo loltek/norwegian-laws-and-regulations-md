@@ -57,7 +57,7 @@ d. Dersom en student kan vise til tidligere gjennomført likeverdig utdanning, k
 e. Dersom en student kan vise til tidligere delvis gjennomført utdanning ved en annen fagskole kan det søkes om innpass i studiet ved CAE-OAA. Dette står beskrevet under innpass i [§ 2-4](for-2019-11-13-2285-forskrift-om-trafikkflyger-fagskoleutdanning-cae-oslo-aviation-academy.md).
 f. Alle kandidater til opptak må gjennomføre skolens eksterne og bransjegodkjente (EFPA/APA/ITC) opptaksprøve: Adapt-test.
 
-   Adapt testbatteri er utviklet av Symbiotics Ltd ( [www.symbioticsltd.co.uk](https://www.symbioticsltd.co.uk)) for seleksjon av pilotkandidater. Kandidaten blir testet på områder som simultankapasitet, situasjonsoppfatning, matematikk, fysikk, engelsk språk og teknisk forståelse. Obligatoriske intervju med kandidatene er også en del av opptaket.
+   Adapt testbatteri er utviklet av Symbiotics Ltd ([www.symbioticsltd.co.uk](https://www.symbioticsltd.co.uk)) for seleksjon av pilotkandidater. Kandidaten blir testet på områder som simultankapasitet, situasjonsoppfatning, matematikk, fysikk, engelsk språk og teknisk forståelse. Obligatoriske intervju med kandidatene er også en del av opptaket.
 
    Introduksjon til Adapt-test prosedyrer oversendes per e-post til kandidater ved påmelding.
 g. Opptak av søkere med utenlandsk utdanning. Språkkrav:

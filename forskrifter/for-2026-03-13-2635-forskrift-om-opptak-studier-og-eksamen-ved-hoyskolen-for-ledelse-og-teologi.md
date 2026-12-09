@@ -25,7 +25,7 @@ Studenten er forpliktet til å gjøre seg kjent med HLTs digitale systemer, og u
 
 ### § 1-3. Studie- og semesteravgift
 
-Hvert semester må studenten betale studie- og semesteravgift, innen gjeldende frister. Dersom studenten unnlater å betale, mister han/hun studieretten. Det er mulig å melde seg ut underveis i studiet, se [§ 3-4-1](https://lovdata.no/forskrift/2026-03-13-2635/§3-4-1), men betalt studie- og semesteravgift refunderes ikke.
+Hvert semester må studenten betale studie- og semesteravgift, innen gjeldende frister. Dersom studenten unnlater å betale, mister han/hun studieretten. Det er mulig å melde seg ut underveis i studiet, se [§ 3-4-1](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md), men betalt studie- og semesteravgift refunderes ikke.
 
 ### § 1-4. Fremvisning av dokumentasjon
 
@@ -70,7 +70,7 @@ Fristen for å søke bekjentgjøres ved utlysing av studietilbudet. Søkere som 
 
 ### § 2-7. Søknadsskjema
 
-Søknad om opptak gjøres digitalt via HLTs hjemmeside. Søknaden skal inneholde kopier av vitnemål og attester som dokumenterer kompetansekravene som angitt i [§ 2-3](https://lovdata.no/forskrift/2026-03-13-2635/§2-3) (generelle krav til bachelorgrad) eller [§ 2-4](https://lovdata.no/forskrift/2026-03-13-2635/§2-4) (opptakskrav til mastergrad).
+Søknad om opptak gjøres digitalt via HLTs hjemmeside. Søknaden skal inneholde kopier av vitnemål og attester som dokumenterer kompetansekravene som angitt i [§ 2-3](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md) (generelle krav til bachelorgrad) eller [§ 2-4](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md) (opptakskrav til mastergrad).
 
 ### § 2-8. Tilbud om studieplass
 
@@ -146,7 +146,7 @@ Med eksamen menes prøve som vurderes med karakter og angis på karakterutskrift
 
 I hvert emne skal studentenes kunnskaper og ferdigheter prøves i henhold til målene i emneplanen. Det er disse som danner utgangspunktet for eksamen og evaluering. Pensum-/litteraturlisten er et hjelpemiddel for studenten til å tilegne seg den beskrevne kompetansen. Det utarbeides sensorveiledning for alle eksamener.
 
-HLT skal sørge for at studentenes kunnskaper og ferdigheter blir prøvd og vurdert på en upartisk og faglig betryggende måte. Det skilles mellom ordinær eksamen og kontinuasjonseksamen (jf. [§ 4-6](https://lovdata.no/forskrift/2026-03-13-2635/§4-6)). Alle studenter som oppfyller vilkårene under [§ 4-2](https://lovdata.no/forskrift/2026-03-13-2635/§4-2), er automatisk meldt opp til ordinær eksamen.
+HLT skal sørge for at studentenes kunnskaper og ferdigheter blir prøvd og vurdert på en upartisk og faglig betryggende måte. Det skilles mellom ordinær eksamen og kontinuasjonseksamen (jf. [§ 4-6](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md)). Alle studenter som oppfyller vilkårene under [§ 4-2](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md), er automatisk meldt opp til ordinær eksamen.
 
 ### § 4-2. Eksamensrett
 
@@ -155,7 +155,7 @@ Studenten har adgang til å avlegge eksamen dersom samtlige av følgende betinge
 - registrert som eksamenspåmeldt ved fristens utløp
 - gjennomført færre enn 3 – tre – eksamensforsøk i det aktuelle emne/kurs
 - betalt forfalt studie- og semesteravgift og eventuell eksamensavgift
-- tilstrekkelig frammøte i henhold til [kapittel 5](https://lovdata.no/forskrift/2026-03-13-2635/kap5).
+- tilstrekkelig frammøte i henhold til [kapittel 5](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md).
 
 ### § 4-3. Eksamensformer
 
@@ -176,14 +176,14 @@ Rammer mv. for eksamen framgår av emneplanen. Faglig leder kan gi nærmere retn
 - Karakterene fastsettes enten som bokstavkarakterer fra A-F, eller som «Bestått / Ikke bestått». A er beste ståkarakter og E dårligste, mens F er strykkarakter. Bokstavkarakterene tilsvarer tallverdier slik at A=5; B=4; C=3; D=2; E=1. Tallverdiene brukes ved utregning av totalkarakter og ved rangering av søkere.
 - Studenten kan selv se karakterene sine digitalt i HLTs studieadministrative system. Karakterutskrift/vitnemål kan hentes ved personlig innlogging i [www.vitnemalsportalen.no](http://www.vitnemalsportalen.no). Ved behov for attestert karakterutskrift kontaktes HLTs administrasjon.
 - Studenter som ikke har fullført et studieprogram, kan få utstedt karakterutskrift for de eksamener eller prøver som han/hun har bestått. Vitnemål utstedes når alle eksamener er fullført og bestått.
-- Dersom en student har fått innvilget innpassing av annen ekstern utdanning (se [§ 2-8](https://lovdata.no/forskrift/2026-03-13-2635/§2-8).), vil dette fremgå av vitnemålet.
+- Dersom en student har fått innvilget innpassing av annen ekstern utdanning (se [§ 2-8](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md).), vil dette fremgå av vitnemålet.
 - Ved utstedelse av vitnemål ved fullført grad vil det automatisk bli vedlagt et vitnemålstillegg («Diploma Supplement») som gir en nærmere beskrivelse av kandidatens utdanning, og av høyere norsk utdanningssystem.
 
 ### § 4-5. Kontinuasjonseksamen
 
 Med kontinuasjonseksamen menes eksamen som en student går opp til når han/hun ikke har bestått eller gjennomført en tidligere eksamen, eller når studenten ønsker å forbedre karakteren.
 
-Studenten kan gjennomføre maksimalt 3 – tre – eksamensforsøk i samme kurs. Et eksamensforsøk regnes som gjennomført selv om studenten ikke leverer oppgaven eller møter opp til eksamen, så fremt studenten var påmeldt til den aktuelle eksamen og ikke dokumenterer gyldig fravær (se [§ 4-9](https://lovdata.no/forskrift/2026-03-13-2635/§4-9)).
+Studenten kan gjennomføre maksimalt 3 – tre – eksamensforsøk i samme kurs. Et eksamensforsøk regnes som gjennomført selv om studenten ikke leverer oppgaven eller møter opp til eksamen, så fremt studenten var påmeldt til den aktuelle eksamen og ikke dokumenterer gyldig fravær (se [§ 4-9](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md)).
 
 Når en student har brukt tre eksamensforsøk i samme emne, må hele emnet/kurset tas om igjen før ny eksamen kan avlegges. En student kan normalt bare ta et emne/kurs om igjen én gang.
 
@@ -191,13 +191,13 @@ Når en student har brukt tre eksamensforsøk i samme emne, må hele emnet/kurse
 
 *Engelsk studieprogram*
 
-Studentene meldes automatisk opp til ordinær eksamen, og om nødvendig til 1. og 2. kontinuasjon. På grunn av annen eksamensordning på dette programmet, har studentene ikke mulighet til å melde seg av eksamen, men det kan innvilges gyldig fravær ved f.eks. sykdom og andre tvingende grunner (se [§ 4-9](https://lovdata.no/forskrift/2026-03-13-2635/§4-9)).
+Studentene meldes automatisk opp til ordinær eksamen, og om nødvendig til 1. og 2. kontinuasjon. På grunn av annen eksamensordning på dette programmet, har studentene ikke mulighet til å melde seg av eksamen, men det kan innvilges gyldig fravær ved f.eks. sykdom og andre tvingende grunner (se [§ 4-9](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md)).
 
 *Norske studieprogram*
 
 Studentene meldes automatisk opp til ordinær eksamen og om nødvendig til 1. kontinuasjon. Dette gjelder likevel ikke dersom studenten selv har meldt seg av eksamen tidligere. Studenter som melder seg av en eksamen, må selv melde seg opp igjen til ny eksamen innen gjeldende oppmeldingsfrister.
 
-Ved norske studieprogram kan studentene melde seg av en eller flere eksamener som de er automatisk oppmeldt til, innen 1 måned før eksamens- eller innleveringsdato. Dette gjelder både ordinær eksamen og 1. kontinuasjonseksamen. Eksamen må imidlertid avvikles innen fullføringsfristen (se [§ 3-3](https://lovdata.no/forskrift/2026-03-13-2635/§3-3)). Dersom en student ikke melder seg av eksamen innen fristen, registreres ett – 1 – eksamensforsøk i det aktuelle kurset/emnet, uavhengig av om studenten avlegger eksamen eller ikke.
+Ved norske studieprogram kan studentene melde seg av en eller flere eksamener som de er automatisk oppmeldt til, innen 1 måned før eksamens- eller innleveringsdato. Dette gjelder både ordinær eksamen og 1. kontinuasjonseksamen. Eksamen må imidlertid avvikles innen fullføringsfristen (se [§ 3-3](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md)). Dersom en student ikke melder seg av eksamen innen fristen, registreres ett – 1 – eksamensforsøk i det aktuelle kurset/emnet, uavhengig av om studenten avlegger eksamen eller ikke.
 
 ### § 4-7. Desentralisert eksamen
 
@@ -280,7 +280,7 @@ Frammøte føres for alle kurs på skolens læringsplattform. Det er studenten s
 
 Maksimum fravær uten gyldig grunn kan ikke utgjøre mer enn 25 % av undervisningen i det enkelte kurs. Dette gjelder ikke studenter med redusert undervisning som må ha 100 % frammøte etter planen, samt levere og få godkjent et ekstra arbeidskrav. Om fraværet overstiger det tillatte maksimum, mister studenten eksamensrett i kurset.
 
-Fravær grunnet sykdom eller andre tvingende grunner kan godkjennes som gyldig fravær etter søknad (jf. [§ 4-9](https://lovdata.no/forskrift/2026-03-13-2635/§4-9)). Totalt fravær inkludert gyldig fravær kan likevel ikke utgjøre mer enn 50 % av obligatorisk undervisning i det enkelte kurs.
+Fravær grunnet sykdom eller andre tvingende grunner kan godkjennes som gyldig fravær etter søknad (jf. [§ 4-9](for-2026-03-13-2635-forskrift-om-opptak-studier-og-eksamen-ved-hoyskolen-for-ledelse-og-teologi.md)). Totalt fravær inkludert gyldig fravær kan likevel ikke utgjøre mer enn 50 % av obligatorisk undervisning i det enkelte kurs.
 
 I spesielle tilfeller kan HLT pålegge studenten ekstra arbeidsoppgaver, deltakelse i annen undervisning eller lignende for å kompensere for manglende tilstedeværelse. Dette skal avtales skriftlig.
 
@@ -288,4 +288,4 @@ Studenter som ikke har oppfylt kravene til nødvendig frammøte, har ikke rett t
 
 ## Kapittel 6: Iverksettelse
 
-Denne forskriften trer i kraft umiddelbart. Samtidig oppheves [forskrift 23. september 2019 nr. 1468 om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi](for-2019-09-23-1468-forskrift-om-opptak-studier-og-eksamen-ved-hlt.md).
+Denne forskriften trer i kraft umiddelbart. Samtidig oppheves [forskrift 23. september 2019 nr. 1468 om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi](https://lovdata.no/forskrift/2019-09-23-1468).

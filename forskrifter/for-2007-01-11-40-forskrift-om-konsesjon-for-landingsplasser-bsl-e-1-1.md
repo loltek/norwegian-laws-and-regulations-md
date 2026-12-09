@@ -261,7 +261,7 @@ Hensikten med avgrensningen i andre punktum er å hindre «hopping» mellom ulik
 
 *Annet ledd:* Gebyret må være innbetalt når søknaden sendes inn til Luftfartstilsynet. Luftfartstilsynet vil ikke påbegynne behandlingen av søknaden før korrekt gebyr er mottatt.
 
-Opplysning om korrekt gebyr finnes i det til enhver tid gjeldende gebyrregulativ (BSL A 1-2). Informasjon om gebyr finnes også på Luftfartstilsynets hjemmeside ( [www.luftfartstilsynet.no](https://www.luftfartstilsynet.no)).
+Opplysning om korrekt gebyr finnes i det til enhver tid gjeldende gebyrregulativ (BSL A 1-2). Informasjon om gebyr finnes også på Luftfartstilsynets hjemmeside ([www.luftfartstilsynet.no](https://www.luftfartstilsynet.no)).
 
 Gebyret betales inn til Luftfartstilsynets kontonr. 7694 05 07681. Det bør opplyses om hva gebyret gjelder, dvs. konsesjon for landingsplass og landingsplassens navn.
 
