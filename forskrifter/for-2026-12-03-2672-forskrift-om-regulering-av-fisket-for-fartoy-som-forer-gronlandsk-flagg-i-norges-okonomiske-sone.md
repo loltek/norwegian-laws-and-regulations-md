@@ -16,7 +16,7 @@ Det er forbudt å drive fiske og fangst for fartøy som fører grønlandsk flagg
 
 ## § 2. Kvoter i Norges økonomiske sone nord for 62° N
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-03-2672/§1) har fartøy som fører grønlandsk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
+Uten hinder av forbudet i [§ 1](for-2026-12-03-2672-forskrift-om-regulering-av-fisket-for-fartoy-som-forer-gronlandsk-flagg-i-norges-okonomiske-sone.md) har fartøy som fører grønlandsk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
 
 a. 3 550 tonn torsk
 b. 600 tonn hyse

@@ -118,7 +118,7 @@ Dersom fribeløpet til en person som mottar uføretrygd har endret seg i løpet 
 
 Fribeløpet for en kalendermåned er en tolvtedel av fribeløpet som gjaldt den aktuelle måneden uttrykt som en andel av grunnbeløpet som gjaldt den aktuelle måneden.
 
-*Tilføyd ved forskrift [26 juni 2026 nr. 1383](https://lovdata.no/forskrift/2026-06-26-1383) (i kraft 1 juli 2026 med virkning fra 1 jan 2026). **Endres** ved forskrift [4 des 2026 nr. 2675](https://lovdata.no/forskrift/2026-12-04-2675) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [26 juni 2026 nr. 1383](https://lovdata.no/forskrift/2026-06-26-1383) (i kraft 1 juli 2026 med virkning fra 1 jan 2026). **Endres** ved forskrift [4 des 2026 nr. 2675](for-2026-12-04-2675-forskrift-om-endring-i-forskrift-om-uforetrygd-fra-folketrygden.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 4. Etteroppgjør
 

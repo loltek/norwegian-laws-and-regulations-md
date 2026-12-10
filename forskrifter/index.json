@@ -1,5 +1,5 @@
 {
-  "count": 5149,
+  "count": 5156,
   "documents": [
     {
       "based_on": [
@@ -93709,6 +93709,36 @@
     },
     {
       "based_on": [
+        "lov/2016-06-17-73/§16"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-06-2703",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-06-2703-endr-i-anskaffelsesforskriften.md",
+      "slug": "for-2026-12-06-2703-endr-i-anskaffelsesforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-06-2703",
+      "title": "Forskrift om endring i forskrift om offentlige anskaffelser",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2016-06-17-73/§16"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-06-2704",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-06-2704-endr-i-forsyningsforskriften.md",
+      "slug": "for-2026-12-06-2704-endr-i-forsyningsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-06-2704",
+      "title": "Forskrift om endring i forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/1981-05-22-25/§78",
         "lov/1981-05-22-25/§107",
         "lov/1981-05-22-25/§107d",
@@ -93789,6 +93819,106 @@
       "slug": "for-2026-12-07-2681-overgangsregler-til-lov-19-juni-2026-nr-48-om-endringer-i-konkursloven-mv-rekonstruksjonsforhandling",
       "source_url": "https://lovdata.no/forskrift/2026-12-07-2681",
       "title": "Overgangsregler til lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1999-03-26-14/§19-5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-07-2688",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-07-2688-endr-i-fsfin-forskrift-til-skatteloven.md",
+      "slug": "for-2026-12-07-2688-endr-i-fsfin-forskrift-til-skatteloven",
+      "source_url": "https://lovdata.no/forskrift/2026-12-07-2688",
+      "title": "Forskrift om endring i forskrift til skatteloven",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2007-06-29-75/§9-38",
+        "lov/2015-04-10-17/§6-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-07-2689",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-07-2689-endr-i-verdipapirforskriften-og-finansforetaksforskriften.md",
+      "slug": "for-2026-12-07-2689-endr-i-verdipapirforskriften-og-finansforetaksforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-07-2689",
+      "title": "Forskrift om endring i verdipapirforskriften og finansforetaksforskriften",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2015-04-10-17/§1-7",
+        "forskrift/2022-03-29-484/§2"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-08-2690",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-08-2690-endr-i-crr-crd-forskriften.md",
+      "slug": "for-2026-12-08-2690-endr-i-crr-crd-forskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-08-2690",
+      "title": "Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1981-03-13-6/§52a",
+        "forskrift/2004-06-01-930/§1-13a",
+        "forskrift/2004-06-01-930/§1-13b",
+        "forskrift/2004-06-01-930/§4-5a",
+        "forskrift/2004-06-01-930/§4-5b",
+        "forskrift/2004-06-01-930/§5-7a",
+        "forskrift/2004-06-01-930/§6-11",
+        "forskrift/2004-06-01-930/§6-11a",
+        "forskrift/2004-06-01-930/§7-24",
+        "forskrift/2004-06-01-930/§7-24a",
+        "forskrift/2004-06-01-930/§7a-27",
+        "forskrift/2004-06-01-930/§7a-28",
+        "forskrift/2004-06-01-930/§7b-23",
+        "forskrift/2004-06-01-930/§7b-24",
+        "forskrift/2004-06-01-930/§14-4a",
+        "forskrift/2004-06-01-930/§14-4b"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-08-2691",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-08-2691-endr-i-avfallsforskriften.md",
+      "slug": "for-2026-12-08-2691-endr-i-avfallsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-08-2691",
+      "title": "Forskrift om endring i avfallsforskriften kapittel 1, 4, 5, 6, 7, 7A, 7B og 14 (indeksregulering av gebyrsatser)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "forskrift/2009-12-21-1743/§33",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§34",
+        "lov/2008-06-06-37/§35",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§39",
+        "lov/2008-06-06-37/§43",
+        "lov/2008-06-06-37/§59"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-08-2692",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis.md",
+      "slug": "for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis",
+      "source_url": "https://lovdata.no/forskrift/2026-12-08-2692",
+      "title": "Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy",
       "type": "regulation"
     }
   ]

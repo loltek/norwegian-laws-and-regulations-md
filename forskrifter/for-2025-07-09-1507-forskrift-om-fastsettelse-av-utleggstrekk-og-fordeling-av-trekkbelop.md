@@ -81,4 +81,4 @@ Frem til 1. januar 2027 fordeles trekkbeløp til krav med prioritet etter [dekni
 
 Frem til 1. januar 2027 gjelder ikke [§ 7](../lover/lov-1989-02-17-2-forskotteringsloven.md) for folketrygdens regresskrav etter [forskotteringsloven § 10](../lover/lov-1989-02-17-2-forskotteringsloven.md), jf. [forskrift 1. juli 2025 nr. 1418 om overgangsregler for innkrevingsloven og endringer i andre lover § 22](for-2025-07-01-1418-forskrift-om-overgangsregler-for-innkrevingsloven-og-endringer-i-andre-lover.md).
 
-***Endres** ved forskrift [4 des 2026 nr. 2678](https://lovdata.no/forskrift/2026-12-04-2678) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [4 des 2026 nr. 2678](for-2026-12-04-2678-forskrift-om-endring-i-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) (i kraft 1 jan 2027).*

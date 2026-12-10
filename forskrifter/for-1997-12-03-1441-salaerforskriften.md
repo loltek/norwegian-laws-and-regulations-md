@@ -51,7 +51,7 @@ Den salærberettigede har ikke krav på noe tillegg til det salær han er berett
 
 Den salærberettigede har ikke krav på godtgjøring for ventetid mellom hovedforhandling og domsavsigelse hvor domsavsigelsen finner sted samme dag.
 
-***Endres** ved forskrift [7 des 2026 nr. 2679](https://lovdata.no/forskrift/2026-12-07-2679) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [7 des 2026 nr. 2679](for-2026-12-07-2679-forskrift-om-endring-i-stykkprisforskriften-og-salaerforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 4. Hvem som fastsetter salæret
 
