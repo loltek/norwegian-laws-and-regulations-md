@@ -1713,7 +1713,7 @@ d. avlssertifikatets utstedelsesdato og -sted samt navn, stilling og underskrift
 - Republikken Finlands territorium
 - Kongeriket Sveriges territorium
 - Det forente kongerike Storbritannia og Nord-Irlands territorium
-- ►**EØS** 29. Kongeriket Norges territorium, unntatt Svalbard.◄**EØS**
+- 29. Kongeriket Norges territorium, unntatt Svalbard.◄**EØS**
 
 _________
 

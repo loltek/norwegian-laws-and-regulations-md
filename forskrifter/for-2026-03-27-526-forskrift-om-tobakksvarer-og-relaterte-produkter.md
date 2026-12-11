@@ -7,10 +7,10 @@
 - **Hjemmel:** lov 09.03.1973 nr. 14/§3; lov 09.03.1973 nr. 14/§30; lov 09.03.1973 nr. 14/§30a; lov 09.03.1973 nr. 14/§32; lov 09.03.1973 nr. 14/§32a; lov 09.03.1973 nr. 14/§33; lov 09.03.1973 nr. 14/§34d; lov 09.03.1973 nr. 14/§35; lov 09.03.1973 nr. 14/§38; lov 09.03.1973 nr. 14/§39; lov 09.03.1973 nr. 14/§40a; lov 09.03.1973 nr. 14/§42; lov 09.03.1973 nr. 14/§43; lov 09.03.1973 nr. 14/§45
 - **Kunngjort:** 2026-03-31 14:15
 - **I kraft fra:** 2026-03-30
-- **Siste endring i kraft:** 2026-08-26
-- **Sist endret ved:** forskrift 26.08.2026 nr. 1684
+- **Siste endring i kraft:** 2026-12-08
+- **Sist endret ved:** forskrift 08.12.2026 nr. 2706
 - **Endrer:** forskrift 06.02.2003 nr. 141; forskrift 17.06.2021 nr. 2131
-- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 27. mars 2026 med hjemmel i lov 9. mars 1973 nr. 14 om vern mot tobakksskader (tobakksskadeloven) §§ 3, 30, 30a, 32, 32a, 33, 34d, 35, 38, 39, 40a, 42, 43 og 45. EØS-henvisninger: EØS-avtalen vedlegg II kap. XXV nr. 3 (direktiv 2014/40/EU), nr. 3a (beslutning (EU) 2015/1735), nr. 3b (beslutning (EU) 2015/1842), nr. 3d (beslutning (EU) 2015/2186), nr. 3g (beslutning (EU) 2016/787), nr. 3h (forordning (EU) 2016/779) og nr. 4 (vedtak 2003/641/EF). Endret ved forskrifter 30 juni 2026 nr. 1447, 26 aug 2026 nr. 1684.
+- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 27. mars 2026 med hjemmel i lov 9. mars 1973 nr. 14 om vern mot tobakksskader (tobakksskadeloven) §§ 3, 30, 30a, 32, 32a, 33, 34d, 35, 38, 39, 40a, 42, 43 og 45. EØS-henvisninger: EØS-avtalen vedlegg II kap. XXV nr. 3 (direktiv 2014/40/EU), nr. 3a (beslutning (EU) 2015/1735), nr. 3b (beslutning (EU) 2015/1842), nr. 3d (beslutning (EU) 2015/2186), nr. 3g (beslutning (EU) 2016/787), nr. 3h (forordning (EU) 2016/779) og nr. 4 (vedtak 2003/641/EF). Endret ved forskrifter 30 juni 2026 nr. 1447, 26 aug 2026 nr. 1684, 8 des 2026 nr. 2706.
 - **Kilde:** <https://lovdata.no/forskrift/2026-03-27-526>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -491,9 +491,9 @@ Det er forbudt å innføre og bringe i omsetning i Norge elektroniske sigaretter
 
 Det er forbudt å innføre og bringe i omsetning i Norge vannpipetobakk.
 
-Denne bestemmelsen gjelder inntil 31. desember 2026.
+Denne bestemmelsen gjelder inntil 1. juli 2027.
 
-*Endret ved forskrift [30 juni 2026 nr. 1447](https://lovdata.no/forskrift/2026-06-30-1447).*
+*Endret ved forskrifter [30 juni 2026 nr. 1447](https://lovdata.no/forskrift/2026-06-30-1447), [8 des 2026 nr. 2706](https://lovdata.no/forskrift/2026-12-08-2706).*
 
 ## Kapittel 10. Administrative bestemmelser
 

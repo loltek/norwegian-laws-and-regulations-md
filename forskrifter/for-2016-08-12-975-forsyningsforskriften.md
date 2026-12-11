@@ -735,7 +735,7 @@ f. oppdragsgiveren kan anskaffe varer til en pris som ligger vesentlig under nor
 g. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en gjeldsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
 h. oppdragsgiveren skal inngå en tjenestekontrakt med vinneren av en plan- og designkonkurranse.
 
-***Endres** ved forskrift [6 des 2026 nr. 2704](https://lovdata.no/forskrift/2026-12-06-2704) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [6 des 2026 nr. 2704](for-2026-12-06-2704-endr-i-forsyningsforskriften.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 10. Konkurransegrunnlag
 

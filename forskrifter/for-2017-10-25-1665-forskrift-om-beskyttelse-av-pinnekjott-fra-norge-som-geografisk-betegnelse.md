@@ -26,10 +26,10 @@ Sammenslutningen Pinnekjøtt fra Norge
    Pinnekjøtt fra Norge er side av lam eller sau som er saltet, modnet og ferdig tørket. Pinnekjøttet kan være røkt. Pinnekjøtt fra Norge kan selges som hel side eller oppskåret. Fasong og størrelse avhenger av alder på råvare og skjæremønster. Pinnekjøtt fra Norge kan også selges ferdig utvannet.
 
    Ferdig produkt skal ha minst 33 % vekttap fra fersk eller frossen råvare, og aw på 0,9 eller lavere. Pinnekjøtt fra Norge er hardt, salt og tørt, og med en karakteristisk lukt og smak av får.
-2. *Geografisk område*
+2. ***Geografisk område***
 
    Pinnekjøtt fra Norge skal være produsert, bearbeidet og foredlet i Norge.
-3. *Produksjonsmetode*
+3. ***Produksjonsmetode***
 
    *Beskrivelse og dokumentasjon av produksjonsprosessen:*
 

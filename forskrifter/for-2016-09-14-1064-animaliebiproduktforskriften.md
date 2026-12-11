@@ -3024,10 +3024,10 @@ Krav til bearbeidingen
 
 *A. Alkalisk hydrolyse*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det anvendes animalske biprodukter av alle kategorier.
-2. *Bearbeidingsmetode*
+2. ***Bearbeidingsmetode***
 
    Alkalisk hydrolyse skal skje i samsvar med følgende krav til bearbeidingen:
    a. Det skal benyttes en løsning av enten natriumhydroksid (NaOH) eller kaliumhydroksid (KOH) (eller en blanding av de to), i en mengde som sikrer en omtrentlig molær likeverdighet til vekt, type og sammensetning av de animalske biproduktene som skal nedbrytes.
@@ -3045,10 +3045,10 @@ Krav til bearbeidingen
 
 *B. Hydrolyse under høyt trykk og høy temperatur*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det brukes kategori 2- og 3-materiale.
-2. *Bearbeidingsmetode*
+2. ***Bearbeidingsmetode***
 
    Hydrolyse under høyt trykk og høy temperatur skal skje i samsvar med følgende krav til bearbeidingen:
    a. de animalske biproduktene skal varmes opp til en kjernetemperatur på minst 180 °C i minst 40 sammenhengende minutter og med et trykk (absolutt) på minst 12 bar, og oppvarmingen skjer via indirekte damp til biolysereaktoren,
@@ -3057,10 +3057,10 @@ Krav til bearbeidingen
 
 *C. Framstilling av biogass fra hydrolyse under høyt trykk*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det anvendes animalske biprodukter av alle kategorier.
-2. *Bearbeidingsmetode*
+2. ***Bearbeidingsmetode***
 
    Framstilling av biogass fra hydrolyse under høyt trykk skal skje i samsvar med følgende krav til bearbeidingen:
    a. De animalske biproduktene skal først bearbeides med bearbeidingsmetode 1 (trykksterilisering) i samsvar med kapittel III, i et godkjent bearbeidingsanlegg.
@@ -3072,10 +3072,10 @@ Krav til bearbeidingen
 
 *D. Produksjon av biodiesel*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det anvendes en fettfraksjon fra animalske biprodukter av alle kategorier.
-2. *Bearbeidingsmetode*
+2. ***Bearbeidingsmetode***
 
    Produksjon av biodiesel skal skje i samsvar med følgende krav til bearbeidingen:
    a. Med mindre det anvendes fiskeolje eller smeltet fett framstilt i samsvar med henholdsvis avsnitt VIII eller XII i vedlegg III til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853*), skal fettfraksjonen fra animalske biprodukter først bearbeides med
@@ -3091,10 +3091,10 @@ Krav til bearbeidingen
 
 *E. Brookes forgassing*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det brukes kategori 2- og 3-materiale.
-2. *Bearbeidingsmetode*
+2. ***Bearbeidingsmetode***
 
    Brookes forgassing skal skje i samsvar med følgende krav til bearbeidingen:
    a. Etterbrenningskammeret skal varmes opp med naturgass.
@@ -3108,10 +3108,10 @@ Krav til bearbeidingen
 
 *F. Forbrenning av animalsk fett i dampkjel*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det anvendes en fettfraksjon fra animalske biprodukter av alle kategorier.
-2. *Bearbeidingsmetode*
+2. ***Bearbeidingsmetode***
 
    Forbrenning av animalsk fett i dampkjel skal skje i samsvar med følgende krav til bearbeidingen:
    a. Med mindre det anvendes fiskeolje eller smeltet fett framstilt i samsvar med henholdsvis avsnitt VIII eller XII i vedlegg III til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853*), skal fettfraksjonen fra animalske biprodukter først bearbeides på følgende måte:
@@ -3131,10 +3131,10 @@ Krav til bearbeidingen
 
 *G. Prosessen termomekanisk produksjon av biodrivstoff*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det brukes husdyrgjødsel, mage- og tarminnhold og kategori 3-materiale.
-2. *Bearbeidingsmetode*
+2. ***Bearbeidingsmetode***
 
    Termomekanisk produksjon av biodrivstoff skal skje i samsvar med følgende krav til bearbeidingen:
    a. De animalske biproduktene fylles i en varmeveksler og behandles deretter ved en temperatur på 80 °C i åtte timer I løpet av dette tidsrommet reduseres materialets partikkelstørrelse konstant ved hjelp av egnet mekanisk utstyr.
@@ -3151,7 +3151,7 @@ Krav til bearbeidingen
 
 *I. Kalkbehandling av svine- og fjørfegjødsel*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    I denne prosessen kan det anvendes husdyrgjødsel som nevnt i artikkel 9 bokstav a) i forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069), fra svin og fjøre.
 2. *Bearbeidingsmetode*
@@ -3209,7 +3209,7 @@ Krav til bearbeidingen
 
 *K. Ensilering av fiskemateriale*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen skal bare følgende biprodukter fra vanndyr anvendes:
    a. Kategori 2-materiale nevnt i artikkel 9 bokstav f) i) og iii) i forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069),
@@ -3225,7 +3225,7 @@ Krav til bearbeidingen
 
 *L. Flertrinnsprosess med katalytisk hydrobehandling for framstilling av fornybare drivstoffer*
 
-1. *Utgangsmaterialer*
+1. ***Utgangsmaterialer***
 
    Til denne prosessen kan følgende materialer brukes:
    a. Smeltet fett som er framstilt av kategori 1-materiale, og som er bearbeidet med bearbeidingsmetode 1 (trykksterilisering).►**M36**
@@ -3244,10 +3244,10 @@ Krav til bearbeidingen
 
 *M. Produksjon av biodiesel av bearbeidet fett avledet av animalske biprodukter i kategori 1, 2 og 3*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen kan det brukes smeltet fett av kategori 1-, 2- eller 3-materiale og brukt matolje av kategori 3-materiale.
-2. *Bearbeidingsmetoder*
+2. ***Bearbeidingsmetoder***
 
    Med mindre det brukes fiskeolje framstilt i samsvar med avsnitt VIII i vedlegg III til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853)[107] eller smeltet fett framstilt i samsvar med avsnitt XII i vedlegg III til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853), skal fettfraksjonen fra animalske biprodukter først bearbeides med
    a. bearbeidingsmetode 1 (trykksterilisering) i kapittel III i dette vedlegget dersom det gjelder kategori 1- eller 2-materiale, og
@@ -3260,7 +3260,7 @@ Krav til bearbeidingen
 
 *N. Produksjonsprosess for biodiesel ved bruk av smeltet fett av animalske biprodukter i kategori 1, 2 og 3*
 
-1. *Utgangsmateriale*
+1. ***Utgangsmateriale***
 
    Til denne prosessen skal det brukes en fettfraksjon fra animalske biprodukter i kategori 1, 2 eller 3.
 2. *Bearbeidingsmetoder*

@@ -5705,7 +5705,7 @@ Søksmål til prøving av gyldigheten av vedtak om skatteavregningspris kan ikke
 
 (2) Med slaktevolum menes kilogram sløyd fisk, omregnet etter [forskrift om særavgifter § 3-24-2](for-2001-12-11-1451-forskrift-om-saeravgifter.md).
 
-*Tilføyd ved forskrift [20 des 2023 nr. 2238](https://lovdata.no/forskrift/2023-12-20-2238) (med virkning fra inntektsåret 2024). **Endres** ved forskrift [7 des 2026 nr. 2688](https://lovdata.no/forskrift/2026-12-07-2688) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [20 des 2023 nr. 2238](https://lovdata.no/forskrift/2023-12-20-2238) (med virkning fra inntektsåret 2024). **Endres** ved forskrift [7 des 2026 nr. 2688](for-2026-12-07-2688-endr-i-fsfin-forskrift-til-skatteloven.md) (i kraft 1 jan 2027).*
 
 ### § 19-7. Rentebestemmelse for skattlegging av havbruksvirksomhet
 

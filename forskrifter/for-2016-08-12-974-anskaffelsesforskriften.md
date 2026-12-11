@@ -873,7 +873,7 @@ e. anskaffelsen gjelder varer som noteres og kjøpes på en varebørs;
 f. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en gjeldsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
 g. oppdragsgiveren skal inngå en tjenestekontrakt med vinneren av en plan- og designkonkurranse.
 
-***Endres** ved forskrift [6 des 2026 nr. 2703](https://lovdata.no/forskrift/2026-12-06-2703) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [6 des 2026 nr. 2703](for-2026-12-06-2703-endr-i-anskaffelsesforskriften.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 14. Konkurransegrunnlag
 

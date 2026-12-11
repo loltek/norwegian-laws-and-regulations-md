@@ -225,7 +225,7 @@ Samtidig oppheves [forskrift 27. mars 2012 nr. 261](https://lovdata.no/forskrift
 ## Vedlegg 1. Dyrearter som er tillatt i dyreparker og ved midlertidig fremvisning uten særlig tillatelse
 
 1. *Følgende dyrearter er tillatt for fremvisning:*
-   a. *Pattedyr*
+   a. ***Pattedyr***
 
       Dromedar, *Camelus dromedarius*
 
@@ -276,7 +276,7 @@ Samtidig oppheves [forskrift 27. mars 2012 nr. 261](https://lovdata.no/forskrift
       Rotte, domestiserte former av *Rattus norvegicus*
 
       Ørkenrotte *Meriones unquiculatus*.
-   b. *Fugler*
+   b. ***Fugler***
 
       And, rene tamformer av artene stokkand *Anas platyrhynchos* og moskusand *Cairina moschata*
 
@@ -289,14 +289,14 @@ Samtidig oppheves [forskrift 27. mars 2012 nr. 261](https://lovdata.no/forskrift
       Tamdue (artistduer, brevduer) av arten *Colomba livia domestica*
 
       Alle fuglearter det er lovlig å holde som husdyr eller hobby/selskapsdyr.
-   c. *Akvatiske dyr*
+   c. ***Akvatiske dyr***
 
       Fisk
 
       Tifotkreps
 
       Blekksprut.
-   d. *Reptiler*
+   d. ***Reptiler***
 
       Reptilarter som er lovlig å holde etter [forskrift 11. mai 2017 nr. 597 om forbud mot å innføre, omsette og holde eksotiske dyr](for-2017-05-11-597-forskrift-om-forbud-mot-eksotiske-dyr.md).
 

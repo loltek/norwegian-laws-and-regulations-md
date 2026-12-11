@@ -441,7 +441,7 @@ Et fartøys bruttotonnasje (GT) skal beregnes og fastsettes etter følgende form
       - d = dypgående midtskips som definert i punkt 2 i denne regelen, og målt i meter,
       - N1 = antall passasjerer i lugarer med ikke flere enn 8 køyer,
       - N2 = antall øvrige passasjerer,
-      - N1 + N2 = største antall passasjerer fartøyet har tillatelse til å føre i henhold til dets passasjersertifikat. Når N1 + N2 er mindre enn 13, skal N1 og N2 settes til ,
+      - N1 + N2 = største antall passasjerer fartøyet har tillatelse til å føre i henhold til dets passasjersertifikat. Når N1 + N2 er mindre enn 13, skal N1 og N2 settes til null,
       - GT = fartøyets bruttotonnasje beregnet og fastsatt i samsvar med bestemmelsene i regel 3.
 2. Det dypgående (d) som er nevnt i punkt 1 i denne regelen, skal være ett av følgende:
    a. for fartøyer for hvilke den gjeldende internasjonale konvensjon om lastelinjer skal anvendes, det dypgående som svarer til sommerlastelinjen (ikke trelastelinjer) fastsatt i samsvar med nevnte konvensjon,

@@ -38,7 +38,7 @@ Pensjonspoeng for omsorgsarbeid etter helt avsluttet yrkesaktivitet holdes utenf
 
 ## § 4. Økt tilleggspensjon på grunn av opptjening etter fylte 67 år
 
-1. *Personer født til og med 1942*
+1. ***Personer født til og med 1942***
 
    Samordningsfradraget ved fylte 70 år fastsettes etter bestemmelsene her når en pensjonist etter helt uttak av tjenestepensjon har fått økt tilleggspensjon i folketrygden på grunn av poengopptjening for årene da vedkommende fylte 67, 68 eller 69 år.
 
@@ -48,7 +48,7 @@ Pensjonspoeng for omsorgsarbeid etter helt avsluttet yrkesaktivitet holdes utenf
    a. Hvis sluttpoengtallet øker, legges det sluttpoengtallet som ble fastsatt ved fylte 67 år til grunn.
    b. Hvis sluttpoengtallet blir lavere, skal det lavere pensjonspoengtallet legges til grunn.
    c. Hvis sluttpoengtallet blir lavere når samordningsfradraget i utgangspunktet er fastsatt ut fra et beregnet sluttpoengtall etter [samordningsloven § 23](../lover/lov-1957-07-06-26-samordningsloven.md) nr. 2 første ledd, skal sluttpoengtallet settes ned med etter bestemmelsene i samordningsforskrift nr. 16 ([forskrift 9. april 1973 nr. 9549](for-1973-04-09-9549-forskr-om-fradrag-i-tjenestepensjon.md)) bokstav a andre ledd.
-2. *Personer født fra og med 1943*
+2. ***Personer født fra og med 1943***
 
    Samordningsfradraget fastsettes etter bestemmelsene her når en pensjonist etter helt uttak av tjenestepensjon har fått økt tilleggspensjon i folketrygden på grunn av poengopptjening for årene da vedkommende fylte 67–75 år.
 

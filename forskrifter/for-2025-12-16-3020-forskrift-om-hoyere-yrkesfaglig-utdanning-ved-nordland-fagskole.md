@@ -377,7 +377,7 @@ Leder og varamedlem for leder skal fylle de lovfestede kravene for lagdommere og
 
 (4) Nasjonal klagenemnd for fagskoleutdanning, jf. [forskrift om høyere yrkesfaglig utdanning § 43](for-2019-07-11-1005-fagskoleforskriften.md) er klageinstans for klager på enkeltvedtak truffet med hjemmel i følgende paragrafer i [lov om høyere yrkesfaglig utdanning](../lover/lov-2018-06-08-28-fagskoleloven.md):
 
-- [§ 24](../lover/lov-2018-06-08-28-fagskoleloven.md) Anering av eksamen eller prøve
+- [§ 24](../lover/lov-2018-06-08-28-fagskoleloven.md) Annullering av eksamen eller prøve
 - [§ 25](../lover/lov-2018-06-08-28-fagskoleloven.md) Bortvisning og utestenging
 - [§ 26](../lover/lov-2018-06-08-28-fagskoleloven.md) Vurdering av skikkethet
 - [§ 27](../lover/lov-2018-06-08-28-fagskoleloven.md) Krav om politiattest.

@@ -573,7 +573,7 @@ Finanstilsynet skal omgående skriftlig bekrefte at melding om erverv av kvalifi
 
 I saker som skal avgjøres av Finansdepartementet, skal Finanstilsynet ha avgitt sin tilrådning innen førti arbeidsdager etter at Finanstilsynet har bekreftet å ha mottatt melding som nevnt i første ledd, med mindre annet bestemmes av departementet.
 
-***Endres** ved forskrift [7 des 2026 nr. 2689](https://lovdata.no/forskrift/2026-12-07-2689) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [7 des 2026 nr. 2689](for-2026-12-07-2689-endr-i-verdipapirforskriften-og-finansforetaksforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 6-2. Erverver fra annen stat i Det europeisk økonomiske samarbeidsområde
 

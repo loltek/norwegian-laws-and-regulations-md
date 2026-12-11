@@ -8,10 +8,10 @@
 - **Publisert i:** I 2010 hefte 1
 - **Kunngjort:** 2010-01-08 14:45
 - **I kraft fra:** 2010-01-01
-- **Siste endring i kraft:** 2015-01-01
-- **Sist endret ved:** forskrift 02.12.2014 nr. 1501 fra 2015-01-01
+- **Siste endring i kraft:** 2026-12-08
+- **Sist endret ved:** forskrift 08.12.2026 nr. 2705
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Fornyings- og administrasjonsdepartementet 22. desember 2009 med hjemmel i lov 28. juli 1949 nr. 26 om Statens Pensjonskasse § 18 andre ledd. Endret ved forskrift 2 des 2014 nr. 1501.
+- **Merknad:** Hjemmel: Fastsatt av Fornyings- og administrasjonsdepartementet 22. desember 2009 med hjemmel i lov 28. juli 1949 nr. 26 om Statens Pensjonskasse § 18 andre ledd. Endret ved forskrifter 2 des 2014 nr. 1501, 8 des 2026 nr. 2705.
 - **Kilde:** <https://lovdata.no/forskrift/2009-12-22-1804>
 
 ## § 1. Virkeområde og retningslinjer
@@ -53,11 +53,11 @@ Premie for hendelser som ikke er forsikringsbare er premie som skal dekke den å
 
 Statens pensjonskasse foretar beregningen og fastsettelsen av premien etter første ledd. Beregningen skal skje etter forsikringstekniske prinsipper, og ut fra et beregningsgrunnlag som er godkjent av departementet.
 
-Statens pensjonskasse skal innen 1. juni sende informasjon om påfølgende års premie til virksomheten. Premien forfaller etterskuddsvis med avtalt antall terminer per år. Etter forfall kan Statens pensjonskasse kreve rente, jf. lov Statens pensjonskasse § 17 andre ledd andre punktum.
+Statens pensjonskasse skal hvert år sende informasjon om påfølgende års premie til virksomheten. Premien forfaller etterskuddsvis med avtalt antall terminer per år. Etter forfall kan Statens pensjonskasse kreve rente, jf. lov Statens pensjonskasse § 17 andre ledd andre punktum.
 
 Statens pensjonskasse kan bestemme at en virksomhet skal inngå i en fellesordning i forbindelse med fastsettelsen av premie.
 
-*Endret ved [forskrift 2 des 2014 nr. 1501](https://lovdata.no/forskrift/2014-12-02-1501) (i kraft 1 jan 2015).*
+*Endret ved forskrifter [2 des 2014 nr. 1501](https://lovdata.no/forskrift/2014-12-02-1501) (i kraft 1 jan 2015), [8 des 2026 nr. 2705](https://lovdata.no/forskrift/2026-12-08-2705).*
 
 ## § 5. Kontoutskrift og årsoppgjør
 

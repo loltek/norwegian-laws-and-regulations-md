@@ -505,7 +505,7 @@ Dersom samleprøven veier mindre enn 30 kg, skal den deles opp i laboratorieprø
 
 ****Prøvetakingsmetode for avledede/bearbeidede produkter og næringsmidler som er sammensatt av flere ingredienser****
 
-**C.5.1. Avledede/bearbeidede**
+**C.5.1.Avledede/bearbeidede**
 
 ***produkter med svært liten partikkelstørrelse (homogen fordeling av mykotoksinforurensningen)***
 
@@ -525,7 +525,7 @@ Dersom samleprøven veier mindre enn 30 kg, skal den deles opp i laboratorieprø
 - Enkeltprøven skal veie ca. 100 gram. For partier i forbrukerpakninger/enkeltemballasje avhenger enkeltprøvens vekt av forbrukerpakningens/enkeltemballasjens vekt.
 - Samleprøvens vekt = 1–10 kg, tilstrekkelig blandet.
 
-**C.5.2. Andre**
+**C.5.2.Andre**
 
 ***avledede/bearbeidede produkter med relativt stor partikkelstørrelse (heterogen fordeling av mykotoksinforurensningen)***
 
