@@ -556,7 +556,7 @@ Merket, den valfrie etiketten med tekstfelt og registreringsnummeret skal prenta
 
 #### Vedlegg III. Gebyr[19]
 
-1. *Søknadsgebyr*
+1. ***Søknadsgebyr***
 
    Det rette organet som tek imot ein søknad, skal krevje inn eit gebyr for handsaminga av søknaden. Dette gebyret skal vere på minst 200 euro og høgst 2 000 euro.
 
@@ -571,7 +571,7 @@ Merket, den valfrie etiketten med tekstfelt og registreringsnummeret skal prenta
    Dei rette organa kan påleggje eit gebyr for endring eller lenging av ein lisens. Eit slikt gebyr skal ikkje vere høgare enn søknadsgebyret, og dei reduksjonane som er nemnde ovanfor, skal òg nyttast.
 
    Søknadsgebyret omfattar ikkje kostnader til prøvingar og kontrollar som vert utførte av tredjemann, eller eventuelle inspeksjonar på staden som tredjemann eller eit rett organ kan krevje. Søkjarane skal sjølve betale kostnadene i samband med slike prøvingar, kontrollar og inspeksjonar.
-2. *Årleg gebyr*
+2. ***Årleg gebyr***
 
    Det rette organet kan krevje at kvar søkjar som har fått tildelt eit EU-miljømerke, skal betale eit årleg gebyr. Dette kan vere eit fast gebyr eller eit gebyr som er fastsett på grunnlag av den årlege salsverdien i Unionen av produktet som har fått tildelt EU-miljømerket.
 
@@ -584,7 +584,7 @@ Merket, den valfrie etiketten med tekstfelt og registreringsnummeret skal prenta
    Når det gjeld små og mellomstore føretak, svært små føretak eller søkjarar frå utviklingsland, skal det årlege gebyret reduserast med minst 25%.
 
    Det årlege gebyret omfattar ikkje kostnader i samband med prøvingar, kontrollar og eventuelle naudsynte inspeksjonar på staden. Søkjarane skal sjølve betale kostnadene i samband med slike prøvingar, kontrollar og inspeksjonar.
-3. *Inspeksjonsgebyr*
+3. ***Inspeksjonsgebyr***
 
    Det rette organet kan påleggje eit inspeksjonsgebyr.
 
