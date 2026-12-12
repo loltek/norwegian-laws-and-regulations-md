@@ -6,8 +6,8 @@
 - **Departement:** Helse- og omsorgsdepartementet
 - **Kunngjort:** 2017-02-10 15:10
 - **I kraft fra:** 2017-04-01, 2017-07-01, 2026-03-30, Kongen bestemmer
-- **Siste endring i kraft:** 2025-06-20
-- **Sist endret ved:** lov 20.06.2025 nr. 70
+- **Siste endring i kraft:** 2026-12-11
+- **Sist endret ved:** lov 11.12.2026 nr. 78
 - **Rettsområde:** EU/EØS-rett > Mattrygghet; Helse- og omsorgsrett; Næringsrett > Handel og tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg II kapittel XXV nr. 3 (direktiv 2014/40/EU).
 - **Endrer:** lov 09.03.1973 nr. 14
@@ -80,13 +80,7 @@ Departementet kan i forskrift gi nærmere bestemmelser om gjennomføringen av ra
 
 Ny [§ 37 a](lov-1973-03-09-14-tobakksskadeloven.md) skal lyde:
 
-**§ 37 a. Tilbakekall av registrering, godkjenning og omsetningsforbud**
-
-Tilsynsmyndighetene kan nekte registrering eller godkjenning etter [§§ 21 a](lov-1973-03-09-14-tobakksskadeloven.md), [34 a](lov-1973-03-09-14-tobakksskadeloven.md) og [34 d](lov-1973-03-09-14-tobakksskadeloven.md), eller trekke denne tilbake dersom virksomheten eller produktet ikke oppfyller kravene i denne lov eller bestemmelser gitt i medhold av den.
-
-Tilsynsmyndighetene kan fastsette omsetningsforbud for enkelte produkter eller produktpartier, dersom de har grunn til å anta at disse ikke oppfyller lovens bestemmelser eller bestemmelser gitt i medhold av denne lov.
-
-Departementet kan i forskrift gi nærmere bestemmelser til gjennomføring og utfylling av første og annet ledd.
+*Opphevet ved lov [11 des 2026 nr. 78](https://lovdata.no/lov/2026-12-11-78).*
 
 – – –
 

@@ -1,5 +1,5 @@
 {
-  "count": 656,
+  "count": 657,
   "documents": [
     {
       "date_code": "LOV-1687-04-15",
@@ -4865,7 +4865,7 @@
     },
     {
       "date_code": "LOV-2017-02-10-5",
-      "last_updated": "2025-06-20",
+      "last_updated": "2026-12-11",
       "legal_area": "EU/EØS-rett > Mattrygghet; Helse- og omsorgsrett; Næringsrett > Handel og tjenester",
       "ministry": "Helse- og omsorgsdepartementet",
       "path": "lover/lov-2017-02-10-5-endringslov-til-tobakksskadeloven.md",
@@ -7215,6 +7215,17 @@
       "slug": "lov-2026-06-23-75-lov-om-granskingskommisjon-epstein-dokumentene",
       "source_url": "https://lovdata.no/lov/2026-06-23-75",
       "title": "Lov om den uavhengige granskingskommisjonen oppnevnt av Stortinget for å undersøke forhold som har blitt aktualisert gjennom offentliggjøringen av Epstein-dokumentene",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-11-78",
+      "last_updated": null,
+      "legal_area": "Helse- og omsorgsrett; Næringsrett > Handel og tjenester; EU/EØS-rett > Mattrygghet",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "lover/lov-2026-12-11-78-endringslov-til-tobakksskadeloven.md",
+      "slug": "lov-2026-12-11-78-endringslov-til-tobakksskadeloven",
+      "source_url": "https://lovdata.no/lov/2026-12-11-78",
+      "title": "Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)",
       "type": "law"
     }
   ]

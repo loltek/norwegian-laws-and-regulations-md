@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2025-06-20-80
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2025-06-20 12:45
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2027-01-01
 - **Endrer:** lov/1961-02-03
 - **Merknad:** Prop. 74 LS (2024–2025), Innst. 475 L (2024–2025), Lovvedtak 120 (2024–2025). Stortingets første og andre gangs behandling hhv. 11. og 16. juni 2025. Fremmet av Justis- og beredskapsdepartementet.
 - **Kilde:** <https://lovdata.no/lov/2025-06-20-80>
@@ -36,4 +36,8 @@ a. trygding for motorvogner som blir ført inn til riket utan å vere registrert
 
 ## II
 
-Loven gjelder fra den tid Kongen bestemmer. Departementet kan gi overgangsregler.
+Loven gjelder fra den tid[1] Kongen bestemmer. Departementet kan gi overgangsregler.
+
+## Fotnoter
+
+**1.** Fra 1. januar 2027 iflg. [res. 11 des 2026 nr. 2763](https://lovdata.no/forskrift/2026-12-11-2763).
