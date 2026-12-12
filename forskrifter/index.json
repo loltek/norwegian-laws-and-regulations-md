@@ -1,5 +1,5 @@
 {
-  "count": 5156,
+  "count": 5167,
   "documents": [
     {
       "based_on": [
@@ -18968,7 +18968,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-1999-11-22-1160",
-      "last_updated": "2024-01-01",
+      "last_updated": "2026-12-09",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-1999-11-22-1160-fssd-skattedirektoratets-skatteforskrift.md",
@@ -93709,6 +93709,22 @@
     },
     {
       "based_on": [
+        "lov/2026-06-19-52/§2",
+        "forskrift/2026-11-27-2528"
+      ],
+      "category": "del",
+      "date_code": "FOR-2026-12-04-2717",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-04-2717-delegering-av-forskriftskompetanse-etter-cbam-loven-fra-klima-og-miljodepartementet-til-tolletaten.md",
+      "slug": "for-2026-12-04-2717-delegering-av-forskriftskompetanse-etter-cbam-loven-fra-klima-og-miljodepartementet-til-tolletaten",
+      "source_url": "https://lovdata.no/DEL/forskrift/2026-12-04-2717",
+      "title": "Delegering av forskriftskompetanse etter CBAM-loven fra Klima- og miljødepartementet til Tolletaten",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2016-06-17-73/§16"
       ],
       "category": "sf",
@@ -93735,6 +93751,43 @@
       "slug": "for-2026-12-06-2704-endr-i-forsyningsforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-12-06-2704",
       "title": "Forskrift om endring i forskrift om innkjøpsregler i forsyningssektorene (forsyningsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2019-06-21-70/§30"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-06-2718",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-06-2718-forskrift-om-endring-i-forskrift-om-sikring-av-havneanlegg.md",
+      "slug": "for-2026-12-06-2718-forskrift-om-endring-i-forskrift-om-sikring-av-havneanlegg",
+      "source_url": "https://lovdata.no/forskrift/2026-12-06-2718",
+      "title": "Forskrift om endring i forskrift om sikring av havneanlegg",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2007-02-16-9/§2",
+        "lov/2007-02-16-9/§6",
+        "lov/2007-02-16-9/§39",
+        "lov/2007-02-16-9/§40",
+        "lov/2007-02-16-9/§43",
+        "lov/2007-02-16-9/§47",
+        "forskrift/2007-02-16-171",
+        "forskrift/2007-05-31-590"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-06-2719",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-06-2719-endr-i-sikkerhetsforskriften-skip-mv.md",
+      "slug": "for-2026-12-06-2719-endr-i-sikkerhetsforskriften-skip-mv",
+      "source_url": "https://lovdata.no/forskrift/2026-12-06-2719",
+      "title": "Forskrift om endring i forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
       "type": "regulation"
     },
     {
@@ -93854,6 +93907,44 @@
     },
     {
       "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§14",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§20",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-07-2720",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-07-2720-forskrift-om-regulering-av-fisket-etter-oyepaal-i-2027.md",
+      "slug": "for-2026-12-07-2720-forskrift-om-regulering-av-fisket-etter-oyepaal-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-07-2720",
+      "title": "Forskrift om regulering av fisket etter øyepål i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§13-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-07-2721",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md",
+      "slug": "for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling",
+      "source_url": "https://lovdata.no/forskrift/2026-12-07-2721",
+      "title": "Forskrift for graden philosophiae doctor i kunstnerisk utviklingsarbeid (ph.d. i kunstnerisk utviklingsarbeid) ved Kunsthøgskolen i Oslo",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2015-04-10-17/§1-7",
         "forskrift/2022-03-29-484/§2"
       ],
@@ -93919,6 +94010,109 @@
       "slug": "for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis",
       "source_url": "https://lovdata.no/forskrift/2026-12-08-2692",
       "title": "Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§42",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-09-2722",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-09-2722-forskrift-om-regulering-av-fisket-etter-rognkjeks-i-2027.md",
+      "slug": "for-2026-12-09-2722-forskrift-om-regulering-av-fisket-etter-rognkjeks-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-09-2722",
+      "title": "Forskrift om regulering av fisket etter rognkjeks i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91/§4",
+        "forskrift/1977-05-13-2/§14",
+        "forskrift/1980-05-23-4",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-09-2724",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-09-2724-forskrift-om-regulering-av-fisket-for-fartoy-som-forer-faeroysk-flagg-i-norges-okonomiske-sone.md",
+      "slug": "for-2026-12-09-2724-forskrift-om-regulering-av-fisket-for-fartoy-som-forer-faeroysk-flagg-i-norges-okonomiske-sone",
+      "source_url": "https://lovdata.no/forskrift/2026-12-09-2724",
+      "title": "Forskrift om regulering av fisket for fartøy som fører færøysk flagg i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1989-06-02-27/§7-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-09-2725",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-09-2725-endr-i-alkoholforskriften.md",
+      "slug": "for-2026-12-09-2725-endr-i-alkoholforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-09-2725",
+      "title": "Forskrift om endring i forskrift om omsetning av alkoholholdig drikk mv.",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1973-03-09-14/§7"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-09-2726",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-09-2726-forskrift-om-endring-i-forskrift-om-registrerings-og-bevillingsordning-for-tobakksvarer-mv.md",
+      "slug": "for-2026-12-09-2726-forskrift-om-endring-i-forskrift-om-registrerings-og-bevillingsordning-for-tobakksvarer-mv",
+      "source_url": "https://lovdata.no/forskrift/2026-12-09-2726",
+      "title": "Forskrift om endring i forskrift om registrerings- og bevillingsordning for tobakksvarer mv.",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "forskrift/2007-06-28-814/§1b",
+        "lov/1997-02-28-19/§5-14",
+        "lov/1997-02-28-19/§21-2",
+        "lov/1994-08-05-55/§6-2"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-09-2727",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-09-2727-endr-i-blaareseptforskriften.md",
+      "slug": "for-2026-12-09-2727-endr-i-blaareseptforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-09-2727",
+      "title": "Forskrift om endring i forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-05-15-35/§83a",
+        "lov/2008-05-15-35/§101",
+        "lov/2008-05-15-35/§139",
+        "forskrift/2009-10-09-1260",
+        "forskrift/2009-12-18-1582"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-10-2729",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-10-2729-endr-i-utlendingsforskriften.md",
+      "slug": "for-2026-12-10-2729-endr-i-utlendingsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-10-2729",
+      "title": "Forskrift om endring i utlendingsforskriften (utvikling og testing av informasjonssystemer i utlendingsforvaltningen, herunder systemer basert på kunstig intelligens)",
       "type": "regulation"
     }
   ]

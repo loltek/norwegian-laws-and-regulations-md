@@ -10,7 +10,7 @@
 - **Siste endring i kraft:** 2024-08-01
 - **Sist endret ved:** forskrift 11.06.2024 nr. 970 fra 2024-08-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av styret for Kunsthøgskolen i Oslo 6. februar 2018 med hjemmel i lov 1. april 2005 nr. 15 om universiteter og høyskoler (universitets- og høyskoleloven) § 3-3. Tilføyd hjemmel: Lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 13-1. Endret ved forskrift 11 juni 2024 nr. 970 (i kraft 1 aug 2024).
+- **Merknad:** Hjemmel: Fastsatt av styret for Kunsthøgskolen i Oslo 6. februar 2018 med hjemmel i lov 1. april 2005 nr. 15 om universiteter og høyskoler (universitets- og høyskoleloven) § 3-3. Tilføyd hjemmel: Lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 13-1. Endret ved forskrift 11 juni 2024 nr. 970 (i kraft 1 aug 2024). Oppheves ved forskrift 7 des 2026 nr. 2721 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2018-02-06-177>
 
 ## Del I. Innledende bestemmelser

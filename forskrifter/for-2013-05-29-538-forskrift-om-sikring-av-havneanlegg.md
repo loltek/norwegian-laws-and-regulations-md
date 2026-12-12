@@ -13,7 +13,7 @@
 - **Endrer:** forskrift 03.07.2007 nr. 825
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-03-25 (§ 14 andre ledd)
-- **Merknad:** Hjemmel: Fastsatt av Fiskeri- og kystdepartementet 29. mai 2013 med hjemmel i lov 17. april 2009 nr. 19 om havner og farvann (havne- og farvannsloven) § 43. Tilføyd hjemmel: Lov 21. juni 2019 nr. 70 om havner og farvann (havne- og farvannsloven) § 30 andre ledd, jf. delegeringsvedtak 26. mars 2021 nr. 1180 EØS-henvisninger: EØS-avtalen vedlegg XIII kap. V nr. 56bb (forordning (EF) nr. 725/2004) og nr. 56r (forordning (EF) nr. 324/2008, som endret ved forordning (EU) 2016/462). Endret ved forskrifter 27 mars 2017 nr. 390, 6 juli 2022 nr. 1321. Rettelser: 22.03.2021 (endring tilbakeført), 25.03.2021 (§ 14 andre ledd).
+- **Merknad:** Hjemmel: Fastsatt av Fiskeri- og kystdepartementet 29. mai 2013 med hjemmel i lov 17. april 2009 nr. 19 om havner og farvann (havne- og farvannsloven) § 43. Tilføyd hjemmel: Lov 21. juni 2019 nr. 70 om havner og farvann (havne- og farvannsloven) § 30 andre ledd, jf. delegeringsvedtak 26. mars 2021 nr. 1180 EØS-henvisninger: EØS-avtalen vedlegg XIII kap. V nr. 56bb (forordning (EF) nr. 725/2004) og nr. 56r (forordning (EF) nr. 324/2008, som endret ved forordning (EU) 2016/462). Endret ved forskrifter 27 mars 2017 nr. 390, 6 juli 2022 nr. 1321. Endres ved forskrift 6 des 2026 nr. 2718 (i kraft 1 juli 2027). Rettelser: 22.03.2021 (endring tilbakeført), 25.03.2021 (§ 14 andre ledd).
 - **Kilde:** <https://lovdata.no/forskrift/2013-05-29-538>
 
 ## Kapittel 1 – Innledende bestemmelser
@@ -27,6 +27,8 @@ b. lasteskip, herunder hurtiggående lasteskip, med bruttotonnasje 500 eller mer
 c. flyttbare boreinnretninger som forflyttes ved hjelp av eget fremdriftsmaskineri.
 
 (2) Alle skip som har et internasjonalt sikringssertifikat (ISSC) regnes til enhver tid for å være i internasjonal fart.
+
+***Endres** ved forskrift [6 des 2026 nr. 2718](https://lovdata.no/forskrift/2026-12-06-2718) (i kraft 1 juli 2027).*
 
 ### § 2. Internasjonale regler om sikring av havneanlegg
 
