@@ -16,7 +16,7 @@ Det er forbudt for norske fartøy å fiske og lande øyepål i Norges territoria
 
 ## § 2. Totalkvote
 
-Uten hinder av [§ 1](https://lovdata.no/forskrift/2026-12-07-2720/§1) kan norske fartøy fiske og lande inntil 2 000 tonn øyepål som bifangst ved fiske etter andre arter.
+Uten hinder av [§ 1](for-2026-12-07-2720-forskrift-om-regulering-av-fisket-etter-oyepaal-i-2027.md) kan norske fartøy fiske og lande inntil 2 000 tonn øyepål som bifangst ved fiske etter andre arter.
 
 ## § 3. Bifangst
 

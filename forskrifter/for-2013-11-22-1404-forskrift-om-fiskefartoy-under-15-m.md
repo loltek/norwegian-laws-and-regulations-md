@@ -14,7 +14,7 @@
 - **Endrer:** forskrift 18.08.1978 nr. 9154; forskrift 04.09.1987 nr. 743; forskrift 15.10.1991 nr. 708; forskrift 15.10.1991 nr. 709; forskrift 15.10.1991 nr. 710; forskrift 22.12.1993 nr. 1242; forskrift 03.10.2000 nr. 985
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2023-09-06 (matematiske formler tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 22. november 2013 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 14, § 21, § 22, § 41, § 43 og § 47, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: Melding om tekniske regler er sendt på høring i EØS-området i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 4 og § 5, jf. forskrift 16 aug 2016 nr. 983. Stillstandsplikten oppheves 17. november 2016. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Endret ved forskrifter 4 mai 2015 nr. 445, 16 aug 2016 nr. 983 (EØS-høring), 30 aug 2017 nr. 1347 (stadfestelse etter gjennomført EØS-høring), 20 des 2017 nr. 2379, 13 juli 2018 nr. 1191, 26 okt 2020 nr. 2142, 6 des 2021 nr. 3415 som endret ved forskrift 29 des 2021 nr. 3914 (i kraft 1 jan 2022, bl.a. tittel), 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372. Rettet 05.01.2022 (begrepsendring utført i vedlegg), 06.09.2023 (matematiske formler tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 22. november 2013 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 14, § 21, § 22, § 41, § 43 og § 47, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. EØS-henvisninger: Melding om tekniske regler er sendt på høring i EØS-området i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 4 og § 5, jf. forskrift 16 aug 2016 nr. 983. Stillstandsplikten oppheves 17. november 2016. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Endret ved forskrifter 4 mai 2015 nr. 445, 16 aug 2016 nr. 983 (EØS-høring), 30 aug 2017 nr. 1347 (stadfestelse etter gjennomført EØS-høring), 20 des 2017 nr. 2379, 13 juli 2018 nr. 1191, 26 okt 2020 nr. 2142, 6 des 2021 nr. 3415 som endret ved forskrift 29 des 2021 nr. 3914 (i kraft 1 jan 2022, bl.a. tittel), 27 mars 2023 nr. 459, 26 juni 2025 nr. 1372. Endres ved forskrift 8 des 2026 nr. 2754 (i kraft 1 jan 2027). Rettet 05.01.2022 (begrepsendring utført i vedlegg), 06.09.2023 (matematiske formler tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2013-11-22-1404>
 
 ## 1. Generelle bestemmelser
@@ -42,7 +42,7 @@ i. «løfteutstyr»:
    - løfteredskap inkludert laste- og losseredskap
    - løftekomponenterbrukt sammen eller enkeltvis.
 
-*Endret ved [forskrifter 20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022).*
+*Endret ved [forskrifter 20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ## 2. Konstruksjon
 
@@ -77,7 +77,7 @@ d. Ståltau, kroker, sjakler, blokker, svivler, ringer osv. skal dimensjoneres m
 e. Tau skal ha en sikkerhetsfaktor mot brudd på 7.
 f. Tau kan brukes som mantel/heisetau når dette er spesifisert av kranprodusenten. Tau skal være egnet til formålet og følge leverandørens retningslinjer for bruk og kassering.
 
-*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022).*
+*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ### § 5. Krav til lasterom for føring av fisk i vann og i bulk
 
@@ -97,7 +97,7 @@ f. Tau kan brukes som mantel/heisetau når dette er spesifisert av kranprodusent
 
 (4) På arrangement installert etter 1. januar 2023 skal hydraulisk manøvrerbart opphengningsarrangement for kraftblokk være slik anordnet at svikt i oljetilførsel, slangebrudd e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022).*
+*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ### § 6. Skansekledninger, rekkverk og beskyttelsesanordninger
 
@@ -1127,7 +1127,7 @@ b. Det er sikkerhetsmessig forsvarlig, eventuelt med kompenserende tiltak som vi
 
 (2) Det skal gjennomføres et årlig ettersyn av løfteutstyret. Det årlige ettersynet skal omfatte funksjonstest og visuell kontroll for å avdekke strekk, slitasje, tæring, brudd og sprekkdannelser mv. Det årlige ettersynet kan gjennomføres av verksted, godkjent foretak eller annen virksomhet, eller av person med kompetanse til å utføre dette.
 
-*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022).*
+*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Oppheves** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ### § 100. Kontroll av det elektriske anlegget ved akseptert elektroforetak
 
@@ -1170,7 +1170,7 @@ e. for eksisterende fartøy over 8 meter bygget etter 1. juli 2014 skal det oppb
 
 (8) Dokumentasjon for trykkprøving/tetthetsprøving av redningsdrakt skal oppbevares om bord.
 
-*Endret ved [forskrifter 4 mai 2015 nr. 445](https://lovdata.no/forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](https://lovdata.no/forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022).*
+*Endret ved [forskrifter 4 mai 2015 nr. 445](https://lovdata.no/forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](https://lovdata.no/forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ## 10. Avsluttende bestemmelser
 
@@ -1245,7 +1245,7 @@ EPIRB uten innebygd posisjonsangivelse, som er anskaffet før dato 1. juli 2014 
 
 ## Vedlegg 2. Liste over dokumentasjon som skal oppbevares om bord på fartøyet
 
-*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022).*
+*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 (Se også kapittel 8 for dokumentasjon av radioutstyr.)
 

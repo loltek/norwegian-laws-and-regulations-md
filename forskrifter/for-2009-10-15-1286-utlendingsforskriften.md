@@ -160,9 +160,7 @@ f. tjenestemann eller annen representant for Den europeiske union (EU).
 
 For militærpersonell som tilhører medlemsstat i NATO, herunder militærpersonell tilknyttet et alliert hovedkvarter på tjenesteoppdrag, kan det i stedet for pass godtas personlig identitetskort sammen med individuell eller kollektiv reiseordre. Identitetskortet må være utstedt av senderstaten og inneholde fotografi av innehaveren og opplysninger om navn, fødselsdato, grad og eventuelt tjenestenummer. Reiseordren må være utstedt av vedkommende myndighet i senderstaten eller i NATO og bekrefte enkeltpersonens eller gruppens status som medlem eller som medlemmer av en styrke, og den reise det er gitt ordre om.
 
-*Endret ved forskrift [27 feb 2023 nr. 258](https://lovdata.no/forskrift/2023-02-27-258).*
-
-***Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Endret ved forskrift [27 feb 2023 nr. 258](https://lovdata.no/forskrift/2023-02-27-258). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 1-8. Særregler om visum
 
@@ -294,7 +292,7 @@ Passet skal ha tekst på dansk, engelsk, fransk, italiensk, norsk, spansk, svens
 
 Utlendingsdirektoratet kan beslutte at det skal gjøres unntak fra vilkårene i bestemmelsen her for å godta pass som reisedokument.
 
-***Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 2-5. Vilkår for å godta reisebevis og utlendingspass som reisedokument
 
@@ -322,7 +320,7 @@ a. utstederstaten har garantert tilbaketakelse selv om disse ikke returnerer sam
 b. navnene på de oppførte flyktninger og statsløse er adskilt fra navnene på utstederstatens egne borgere med tydelig angivelse av deres status, og
 c. overskriften i kollektivpasset angir tydelig at reiseselskapet ikke bare omfatter utstederstatens egne borgere.
 
-***Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 2-8. Sjøfolks identitetsbevis
 
@@ -350,7 +348,7 @@ Sertifikatet må angi det land som har utstedt det, samt nummer og art. Det skal
 
 Sertifikatet skal inneholde fotografi av innehaveren, fullt navn, fødselsdato, statsborgerforhold og underskrift.
 
-***Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 2-10. Andre legitimasjonsdokumenter som er gyldige reisedokumenter
 
@@ -591,7 +589,7 @@ Søknad om visum fremmes på fastsatt Schengenskjema eller ved elektronisk visum
 
 Utlendingsdirektoratet kan gi nærmere retningslinjer for fremgangsmåten ved søknad om visum, og kan i enkelttilfeller og for grupper av søkere samtykke i at søknaden fremmes på annen måte enn nevnt i første ledd.
 
-*Endret ved forskrift [11 juni 2021 nr. 1926](https://lovdata.no/forskrift/2021-06-11-1926) (i kraft 1 juli 2021). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Endret ved forskrift [11 juni 2021 nr. 1926](https://lovdata.no/forskrift/2021-06-11-1926) (i kraft 1 juli 2021). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 3-17. Behandling av søknad om visum
 
@@ -1760,7 +1758,7 @@ Utlendingsdirektoratet kan fastsette at søknader som ikke er riktig fremsatt, i
 
 Bestemmelsene i denne paragrafen gjelder også for søknad om oppholdstillatelse på nytt faktisk eller rettslig grunnlag og om permanent oppholdstillatelse. For søknader på nytt grunnlag gjelder [§ 10-1](for-2009-10-15-1286-utlendingsforskriften.md) med mindre søkeren har hatt lovlig opphold i medhold av tidligere tillatelse minst de siste ni månedene. Søknad om permanent oppholdstillatelse kan unntaksvis fremsettes fra utlandet. Utlendingsdirektoratet kan gi retningslinjer for når søknad om permanent oppholdstillatelse kan fremmes fra utlandet.
 
-*Endret ved forskrifter [17 des 2009 nr. 1655](https://lovdata.no/forskrift/2009-12-17-1655), [31 aug 2012 nr. 848](https://lovdata.no/forskrift/2012-08-31-848) (i kraft 3 sep 2012), [26 juni 2013 nr. 793](https://lovdata.no/forskrift/2013-06-26-793), [21 mars 2014 nr. 328](https://lovdata.no/forskrift/2014-03-21-328) (i kraft 31 mars 2014), [4 des 2014 nr. 1698](https://lovdata.no/forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [11 mars 2021 nr. 736](https://lovdata.no/forskrift/2021-03-11-736) (i kraft 15 april 2021), [11 juni 2021 nr. 1926](https://lovdata.no/forskrift/2021-06-11-1926) (i kraft 1 juli 2021), [29 april 2022 nr. 668](https://lovdata.no/forskrift/2022-04-29-668) (i kraft 1 mai 2022), [11 mars 2026 nr. 380](https://lovdata.no/forskrift/2026-03-11-380) (i kraft 1 mai 2026). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [17 des 2009 nr. 1655](https://lovdata.no/forskrift/2009-12-17-1655), [31 aug 2012 nr. 848](https://lovdata.no/forskrift/2012-08-31-848) (i kraft 3 sep 2012), [26 juni 2013 nr. 793](https://lovdata.no/forskrift/2013-06-26-793), [21 mars 2014 nr. 328](https://lovdata.no/forskrift/2014-03-21-328) (i kraft 31 mars 2014), [4 des 2014 nr. 1698](https://lovdata.no/forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [11 mars 2021 nr. 736](https://lovdata.no/forskrift/2021-03-11-736) (i kraft 15 april 2021), [11 juni 2021 nr. 1926](https://lovdata.no/forskrift/2021-06-11-1926) (i kraft 1 juli 2021), [29 april 2022 nr. 668](https://lovdata.no/forskrift/2022-04-29-668) (i kraft 1 mai 2022), [11 mars 2026 nr. 380](https://lovdata.no/forskrift/2026-03-11-380) (i kraft 1 mai 2026). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 10-3. Søknad som fremmes av arbeids- eller oppdragsgivere
 
@@ -2338,7 +2336,7 @@ h. innehaveren har fått sin permanente oppholdstillatelse tilbakekalt og er inn
 
 Foreløpig inndragning foretas av politiet, utenriksstasjon eller annen offentlig kontrollmyndighet, som oversender saken til Utlendingsdirektoratet til avgjørelse.
 
-*Endret ved [forskrifter 20 des 2010 nr. 1719](https://lovdata.no/forskrift/2010-12-20-1719) (i kraft 24 des 2010), [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [4 des 2014 nr. 1698](https://lovdata.no/forskrift/2014-12-04-1698) (i kraft 1 jan 2015). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 20 des 2010 nr. 1719](https://lovdata.no/forskrift/2010-12-20-1719) (i kraft 24 des 2010), [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [4 des 2014 nr. 1698](https://lovdata.no/forskrift/2014-12-04-1698) (i kraft 1 jan 2015). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 12-5. Vilkår for utstedelse av utlendingspass
 
@@ -2415,7 +2413,7 @@ Politiet skal om nødvendig forlange fremlagt de legitimasjonspapirene søkeren 
 
 Søknad om reisebevis for flyktningsjømann, jf. [§ 12-1](for-2009-10-15-1286-utlendingsforskriften.md) tredje ledd, sendes direkte til Utlendingsdirektoratet eller gjennom norsk utenriksstasjon.
 
-*Endret ved forskrifter [2 juni 2025 nr. 907](https://lovdata.no/forskrift/2025-06-02-907), [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [2 juni 2025 nr. 907](https://lovdata.no/forskrift/2025-06-02-907), [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 12-12. Om utstedelse av reisebevis og utlendingspass
 
@@ -3059,7 +3057,7 @@ Utlendingsdirektoratet kan treffe avgjørelser som utelukkende er basert på aut
 
 Utlendingsdirektoratet skal foreta jevnlige manuelle kontroller av bruken av automatiserte avgjørelser.
 
-*Tilføyd ved [forskrift 28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7d. Barnevernsmyndighetene
 
@@ -3077,7 +3075,7 @@ g. reisebevis for flyktninger og utlendingspass etter lovens § 64.
 
 Opplysninger etter bestemmelsen her kan gis uten hinder av reglene om taushetsplikt i [barnevernsloven § 13-1](../lover/lov-2021-06-18-97-barnevernsloven.md).
 
-*Tilføyd ved forskrift [22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7a), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7c), [18 sep 2024 nr. 2187](https://lovdata.no/forskrift/2024-09-18-2187), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7a), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7c), [18 sep 2024 nr. 2187](https://lovdata.no/forskrift/2024-09-18-2187), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7e. Kommunene
 
@@ -3092,7 +3090,7 @@ Første og annet ledd gjelder tilsvarende for opplysninger om referansepersonens
 
 Opplysningene kan innhentes fra nasjonale registre.
 
-*Tilføyd ved [forskrift 22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [16 des 2016 nr. 1602](https://lovdata.no/forskrift/2016-12-16-1602) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7b), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7d), [18 nov 2020 nr. 2402](https://lovdata.no/forskrift/2020-11-18-2402) (i kraft 1 jan 2021), [31 mai 2022 nr. 947](https://lovdata.no/forskrift/2022-05-31-947) (i kraft 1 juni 2022). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [16 des 2016 nr. 1602](https://lovdata.no/forskrift/2016-12-16-1602) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7b), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7d), [18 nov 2020 nr. 2402](https://lovdata.no/forskrift/2020-11-18-2402) (i kraft 1 jan 2021), [31 mai 2022 nr. 947](https://lovdata.no/forskrift/2022-05-31-947) (i kraft 1 juni 2022). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7f. Statens lånekasse for utdanning
 
@@ -3105,7 +3103,7 @@ d. permanent oppholdstillatelse etter lovens § 62,
 e. tilbakekall av oppholdstillatelse etter lovens § 63, og
 f. tildeling av ytelser til utlending som er innkvartert etter lovens § 95.
 
-*Tilføyd ved [forskrift 22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 4 des 2014 nr. 1698](https://lovdata.no/forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7c), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7e). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 4 des 2014 nr. 1698](https://lovdata.no/forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7c), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7e). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7g. Arbeids- og velferdsforvaltningen
 
@@ -3128,7 +3126,7 @@ e. oppholdsrett etter [lovens kapittel 13](for-2009-10-15-1286-utlendingsforskri
 f. utvisning etter [lovens kapittel 8](for-2009-10-15-1286-utlendingsforskriften.md) og § 122, og
 g. tildeling av ytelser til utlending som er innkvartert etter lovens § 95.
 
-*Tilføyd ved forskrift [22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7d), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7f), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7d), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7f), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7h. Skattemyndighetene
 
@@ -3145,7 +3143,7 @@ h. tildeling av ytelser til utlending som er innkvartert etter lovens § 95.
 
 Første ledd bokstav b til f gjelder tilsvarende for opplysninger om referanseperson og tredjemannsgarantist i sak om familieinnvandring.
 
-*Tilføyd ved [forskrift 22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 19 des 2016 nr. 1717](https://lovdata.no/forskrift/2016-12-19-1717) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7e), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7g). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 19 des 2016 nr. 1717](https://lovdata.no/forskrift/2016-12-19-1717) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7e), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7g). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7i. Politiet
 
@@ -3171,7 +3169,7 @@ Politiet skal etter anmodning fra Utlendingsdirektoratet eller Utlendingsnemnda 
 
 Politiet skal etter anmodning fra Utlendingsdirektoratet eller Utlendingsnemnda i sak om oppholdstillatelse etter lovens § 38, jf. forskriftens [§ 8-3](for-2009-10-15-1286-utlendingsforskriften.md) og [§ 8-4](for-2009-10-15-1286-utlendingsforskriften.md), gi opplysninger knyttet til straffesak der utlendingen har avgitt forklaring for retten eller for politiet, herunder om anmeldelse, etterforskningsskritt, henleggelse, rettsavgjørelser, samt vurdering av utlendingens samarbeid med politiet, troverdighet og sikkerhetssituasjon. Opplysningene må være nødvendige for avgjørelse av saken. Politiets plikt til å utlevere opplysninger etter leddet her gjelder bare der etterforskningshensyn ikke taler mot.
 
-*Tilføyd ved forskrift [22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [4 jan 2013 nr. 11](https://lovdata.no/forskrift/2013-01-04-11) (i kraft 15 jan 2013), [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [19 des 2014 nr. 1889](https://lovdata.no/forskrift/2014-12-19-1889) (i kraft 15 jan 2015), [17 juni 2016 nr. 712](https://lovdata.no/forskrift/2016-06-17-712) (i kraft 1 juli 2016), [31 jan 2018 nr. 155](https://lovdata.no/forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7f), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7h), [5 juni 2020 nr. 1137](https://lovdata.no/forskrift/2020-06-05-1137), [12 jan 2021 nr. 67](https://lovdata.no/forskrift/2021-01-12-67), [18 mai 2026 nr. 829](https://lovdata.no/forskrift/2026-05-18-829). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2012 nr. 636](https://lovdata.no/forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [4 jan 2013 nr. 11](https://lovdata.no/forskrift/2013-01-04-11) (i kraft 15 jan 2013), [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [19 des 2014 nr. 1889](https://lovdata.no/forskrift/2014-12-19-1889) (i kraft 15 jan 2015), [17 juni 2016 nr. 712](https://lovdata.no/forskrift/2016-06-17-712) (i kraft 1 juli 2016), [31 jan 2018 nr. 155](https://lovdata.no/forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7f), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7h), [5 juni 2020 nr. 1137](https://lovdata.no/forskrift/2020-06-05-1137), [12 jan 2021 nr. 67](https://lovdata.no/forskrift/2021-01-12-67), [18 mai 2026 nr. 829](https://lovdata.no/forskrift/2026-05-18-829). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7j. Folkeregistermyndigheten
 
@@ -3212,7 +3210,7 @@ f. utlendingens barn, foreldre, søsken, søskens barn, ektefelle, tidligere ekt
 
 Folkeregistermyndigheten skal, uten hinder av taushetsplikt, gi opplysninger registrert etter [folkeregisterloven § 3-1](../lover/lov-2016-12-09-88-folkeregisterloven.md) og [§ 3-2](../lover/lov-2016-12-09-88-folkeregisterloven.md) til de offentlige myndigheter nevnt i første ledd i forbindelse med utlendingsmyndighetenes rekvirering av d-nummer og innsending av opplysninger for tildeling av fødselsnummer til utlendinger som oppholder seg i Norge.
 
-*Tilføyd ved forskrift [31 juli 2013 nr. 952](https://lovdata.no/forskrift/2013-07-31-952), opphevet ved forskrift [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), tilføyd ved forskrift [18 sep 2017 nr. 1410](https://lovdata.no/forskrift/2017-09-18-1410) (i kraft 1 okt 2017), endret ved forskrifter [31 jan 2018 nr. 155](https://lovdata.no/forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7g), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7i), [29 april 2022 nr. 668](https://lovdata.no/forskrift/2022-04-29-668) (i kraft 1 mai 2022), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [31 juli 2013 nr. 952](https://lovdata.no/forskrift/2013-07-31-952), opphevet ved forskrift [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), tilføyd ved forskrift [18 sep 2017 nr. 1410](https://lovdata.no/forskrift/2017-09-18-1410) (i kraft 1 okt 2017), endret ved forskrifter [31 jan 2018 nr. 155](https://lovdata.no/forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](https://lovdata.no/forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7g), [28 feb 2020 nr. 212](https://lovdata.no/forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7i), [29 april 2022 nr. 668](https://lovdata.no/forskrift/2022-04-29-668) (i kraft 1 mai 2022), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 17-7k. Fylkeskommunene, universiteter, høyskoler, frittstående skoler, studentsamskipnadene og Direktoratet for høyere utdanning og kompetanse
 
@@ -3231,7 +3229,7 @@ Direktoratet for høyere utdanning og kompetanse skal etter anmodning fra politi
 
 Opplysningene kan innhentes fra nasjonale registre.
 
-*Tilføyd ved forskrift [31 mai 2022 nr. 947](https://lovdata.no/forskrift/2022-05-31-947) (i kraft 1 juni 2022). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [31 mai 2022 nr. 947](https://lovdata.no/forskrift/2022-05-31-947) (i kraft 1 juni 2022). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 ### Lovens § 85. Vandelskontroll i sak om familieinnvandring, jf. forvaltningsloven § 19 tredje ledd
 
@@ -3675,7 +3673,7 @@ I tillegg til dekning som omtalt i første ledd, dekkes nødvendige utgifter til
 
 ### Lovens § 100. Fotografi og fingeravtrykk
 
-***Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 18-1. Opptak og lagring av ansiktsfoto og fingeravtrykk, jf. lovens § 100
 
@@ -3707,7 +3705,7 @@ En utlending som oppholder seg i Norge og som blir innkalt til kontroll eller op
 
 For behandling av fingeravtrykk og ansiktsfoto i henhold til Eurodac-forordningen, jf. lovens [§ 101](../lover/lov-2008-05-15-35-utlendingsloven.md), gjelder reglene i [§ 18-5](for-2009-10-15-1286-utlendingsforskriften.md) til [§ 18-7](for-2009-10-15-1286-utlendingsforskriften.md).
 
-*Endret ved forskrifter [17 des 2013 nr. 1568](https://lovdata.no/forskrift/2013-12-17-1568) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](https://lovdata.no/forskrift/2021-03-11-736) (i kraft 15 april 2021), [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [17 des 2013 nr. 1568](https://lovdata.no/forskrift/2013-12-17-1568) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](https://lovdata.no/forskrift/2021-03-11-736) (i kraft 15 april 2021), [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 18-2. Registrering av ansiktsfoto og fingeravtrykk i utlendingsregisteret
 
@@ -3746,11 +3744,11 @@ Ansiktsfoto skal slettes når fortsatt lagring ikke lenger er nødvendig ut fra 
 
 Sletting skal skje i samsvar med [arkivloven](https://lovdata.no/lov/2025-06-20-96).
 
-*Endret ved forskrifter [9 des 2010 nr. 1644](https://lovdata.no/forskrift/2010-12-09-1644) (i kraft 1 jan 2011), [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](https://lovdata.no/forskrift/2021-03-11-736) (i kraft 15 april 2021), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025), [2 juni 2025 nr. 907](https://lovdata.no/forskrift/2025-06-02-907). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [9 des 2010 nr. 1644](https://lovdata.no/forskrift/2010-12-09-1644) (i kraft 1 jan 2011), [20 des 2013 nr. 1683](https://lovdata.no/forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](https://lovdata.no/forskrift/2021-03-11-736) (i kraft 15 april 2021), [25 april 2025 nr. 699](https://lovdata.no/forskrift/2025-04-25-699) (i kraft 2 juni 2025), [2 juni 2025 nr. 907](https://lovdata.no/forskrift/2025-06-02-907). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 ### Lovens § 100a. Innhenting og lagring av biometriske opplysninger (ansiktsfoto og fingeravtrykk) i standardisert oppholdskort, innsyn, retting og sletting
 
-*Tilføyd ved forskrift [11 mai 2012 nr. 418](https://lovdata.no/forskrift/2012-05-11-418) (i kraft 20 mai 2012), endret ved forskrift [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [11 mai 2012 nr. 418](https://lovdata.no/forskrift/2012-05-11-418) (i kraft 20 mai 2012), endret ved forskrift [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 18-4a. Standardisert oppholdskort, grenseboerbevis mv.
 
@@ -3784,7 +3782,7 @@ Den kontrollerende myndighet etter Eurodac-forordningen artikkel 6 nr. 1 ligger 
 
 Den registrerte kan påklage avgjørelse om innsyn, retting, sletting eller erstatning. Klage fremsettes for den behandlingsansvarlige, jf. [§ 18-5](for-2009-10-15-1286-utlendingsforskriften.md), som forbereder og oversender klagen til departementet for avgjørelse.
 
-*Opphevet ved [forskrift 30 juni 2015 nr. 813](https://lovdata.no/forskrift/2015-06-30-813) (i kraft 20 juli 2015), tilføyd ved forskrift [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](https://lovdata.no/forskrift/2026-12-10-2729) (i kraft 1 jan 2027).*
+*Opphevet ved [forskrift 30 juni 2015 nr. 813](https://lovdata.no/forskrift/2015-06-30-813) (i kraft 20 juli 2015), tilføyd ved forskrift [12 juni 2026 nr. 1060](https://lovdata.no/forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](for-2026-12-10-2729-endr-i-utlendingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 18-8. (Opphevet)
 

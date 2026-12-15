@@ -10,7 +10,7 @@
 - **I kraft fra:** 2024-07-01
 - **Siste endring i kraft:** 2026-01-01
 - **Sist endret ved:** forskrift 14.11.2025 nr. 2413 fra 2026-01-01
-- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet 17. april 2024 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 8a, jf. delegeringsvedtak 16. mai 1986 nr. 1094. Endret ved forskrifter 6 des 2024 nr. 3029 (i kraft 1 jan 2025), 14 nov 2025 nr. 2413 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet 17. april 2024 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 8a, jf. delegeringsvedtak 16. mai 1986 nr. 1094. Endret ved forskrifter 6 des 2024 nr. 3029 (i kraft 1 jan 2025), 14 nov 2025 nr. 2413 (i kraft 1 jan 2026). Endres ved forskrift 8 des 2026 nr. 2766 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2024-04-17-649>
 
 ## § 1. Virkeområde
@@ -55,7 +55,7 @@ Ved kontroll skal den ansvarlige for virksomheten betale gebyr etter følgende s
 | 5 | kr 10 800 | kr 64 600 | kr 10 200 | kr 4 100 |
 | 6 | kr 5 300 | kr 53 800 | kr 5 100 | kr 2 800 |
 
-*Endret ved forskrifter [6 des 2024 nr. 3029](https://lovdata.no/forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](https://lovdata.no/forskrift/2025-11-14-2413) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [6 des 2024 nr. 3029](https://lovdata.no/forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](https://lovdata.no/forskrift/2025-11-14-2413) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2766](https://lovdata.no/forskrift/2026-12-08-2766) (i kraft 1 jan 2027).*
 
 ## § 5. Tidsavgrensede kontrollaksjoner
 

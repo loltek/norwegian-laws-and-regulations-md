@@ -10,7 +10,7 @@
 - **Siste endring i kraft:** 2022-09-12
 - **Sist endret ved:** forskrift 22.03.2022 nr. 445 fra 2022-09-12
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 14. februar 2018 med hjemmel i lov 3. februar 1961 om ansvar for skade som motorvogn gjer (bilansvarslova) § 17a jf. delegeringsvedtak 4. januar 2018 nr. 12. Endret ved forskrifter 29 aug 2018 nr. 1277, 19 des 2019 nr. 2054 (i kraft 1 jan 2020), 22 mars 2022 nr. 445 (i kraft 12 sep 2022).
+- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 14. februar 2018 med hjemmel i lov 3. februar 1961 om ansvar for skade som motorvogn gjer (bilansvarslova) § 17a jf. delegeringsvedtak 4. januar 2018 nr. 12. Endret ved forskrifter 29 aug 2018 nr. 1277, 19 des 2019 nr. 2054 (i kraft 1 jan 2020), 22 mars 2022 nr. 445 (i kraft 12 sep 2022). Endres ved forskrift 11 sep 2026 nr. 2749 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2018-02-14-230>
 
 ## § 1. Formål
@@ -94,6 +94,8 @@ Utgifter ved innkreving av gebyr skal betales av den som har plikt til å betale
 ## § 11. Bruk av gebyrinntekter
 
 Inntektene fra gebyret skal tilfalle Trafikkforsikringsforeningen og skal utelukkende brukes til å dekke Trafikkforsikringsforeningens drifts- og inndrivingskostnader, kostnader for skader som forårsakes av uforsikrede motorvogner, kostnader for skader som forårsakes av uidentifiserte motorvogner, og avgifter til staten.
+
+***Endres** ved forskrift [11 sep 2026 nr. 2749](https://lovdata.no/forskrift/2026-09-11-2749) (i kraft 1 jan 2027).*
 
 ## § 12. Ikrafttredelse
 

@@ -11,7 +11,7 @@
 - **Sist endret ved:** forskrift 28.05.2025 nr. 1052 fra 2025-06-15
 - **Endrer:** forskrift 09.12.2022 nr. 2153
 - **Siste rettelse:** 2025-06-20 (§ 3)
-- **Merknad:** Hjemmel: Fastsatt av Tariffnemnda 21. oktober 2024 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5. Endret ved forskrift 28 mai 2025 nr. 1052 (i kraft 15 juni 2025).
+- **Merknad:** Hjemmel: Fastsatt av Tariffnemnda 21. oktober 2024 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5. Endret ved forskrift 28 mai 2025 nr. 1052 (i kraft 15 juni 2025). Oppheves ved forskrift 8 des 2026 nr. 2767 (i kraft 22 des 2026).
 - **Kilde:** <https://lovdata.no/forskrift/2024-10-21-2533>
 
 ## Kap. I. Innledende bestemmelser

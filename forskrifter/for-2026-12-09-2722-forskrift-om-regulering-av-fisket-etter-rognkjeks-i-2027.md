@@ -16,7 +16,7 @@ Det er forbudt å fiske og lande rognkjeks i Nordland, Troms og Finnmark.
 
 ## § 2. Maksimalkvote
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-09-2722/§1) kan fartøy med adgang til å delta i fisket etter rognkjeks kan fiske og lande en ubegrenset kvote rognkjeksrogn.
+Uten hinder av forbudet i [§ 1](for-2026-12-09-2722-forskrift-om-regulering-av-fisket-etter-rognkjeks-i-2027.md) kan fartøy med adgang til å delta i fisket etter rognkjeks kan fiske og lande en ubegrenset kvote rognkjeksrogn.
 
 Ved landing av selvtilvirket rogn er omregningsfaktoren 1,2, slik at 1 kg tilvirket rogn avregnes som 1,2 kg av kvoten.
 

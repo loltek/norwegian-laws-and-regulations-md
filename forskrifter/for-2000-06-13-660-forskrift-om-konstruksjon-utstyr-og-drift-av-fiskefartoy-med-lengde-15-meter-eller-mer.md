@@ -12,7 +12,7 @@
 - **Endrer:** forskrift 15.10.1991 nr. 712
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2012-05-01 (EØS-henvisningsfelt)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 13. juni 2000 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Tilføyd hjemmel: Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 14, § 15, § 16, § 19, § 20, § 21, § 22, § 25, § 26, § 28a, § 29, § 30 og § 43, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 55a (direktiv 2002/59/EF som endret ved direktiv 2009/17/EF og direktiv 2011/15/EU), nr. 56g (direktiv 97/70/EF og direktiv 1999/19/EF), vedlegg II kap. XXII nr. 1 (direktiv 89/686/EØF) og vedlegg XVIII nr. 16g (direktiv 93/103/EF og direktiv 2002/35/EF). Endret ved forskrifter 13 nov 2000 nr. 1135 (bl.a. tittel), 20 mars 2001 nr. 340 (bl.a. tittel), 27 sep 2002 nr. 1087, 30 des 2002 nr. 1847, 30 juni 2003 nr. 912, 1 okt 2003 nr. 1205, 17 des 2004 nr. 1858, 1 jan 2005 nr. 8, 30 juni 2005 nr. 747 (bl.a hjemmel), 29 juni 2007 nr. 1006 (bl.a. hjemmel), 26 nov 2008 nr. 1260, 28 nov 2008 nr. 1318, 26 mars 2012 nr. 283, 13 aug 2012 nr. 802, 14 aug 2012 nr. 805, 19 aug 2013 nr. 1036, 22 des 2014 nr. 1893, 10 nov 2017 nr. 1778, 20 des 2017 nr. 2379, 24 des 2020 nr. 3264 (i kraft 1 jan 2021, bl.a tittel), 23 jan 2024 nr. 165, 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586. Rettelser: 06.03.2002 (§ 1-1). 30.03.2006 (formel § 4-11 (2), § 5-17 (3), § 5-35 (7)). 01.05.2012 (EØS-henvisningsfelt).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 13. juni 2000 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Tilføyd hjemmel: Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 14, § 15, § 16, § 19, § 20, § 21, § 22, § 25, § 26, § 28a, § 29, § 30 og § 43, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 55a (direktiv 2002/59/EF som endret ved direktiv 2009/17/EF og direktiv 2011/15/EU), nr. 56g (direktiv 97/70/EF og direktiv 1999/19/EF), vedlegg II kap. XXII nr. 1 (direktiv 89/686/EØF) og vedlegg XVIII nr. 16g (direktiv 93/103/EF og direktiv 2002/35/EF). Endret ved forskrifter 13 nov 2000 nr. 1135 (bl.a. tittel), 20 mars 2001 nr. 340 (bl.a. tittel), 27 sep 2002 nr. 1087, 30 des 2002 nr. 1847, 30 juni 2003 nr. 912, 1 okt 2003 nr. 1205, 17 des 2004 nr. 1858, 1 jan 2005 nr. 8, 30 juni 2005 nr. 747 (bl.a hjemmel), 29 juni 2007 nr. 1006 (bl.a. hjemmel), 26 nov 2008 nr. 1260, 28 nov 2008 nr. 1318, 26 mars 2012 nr. 283, 13 aug 2012 nr. 802, 14 aug 2012 nr. 805, 19 aug 2013 nr. 1036, 22 des 2014 nr. 1893, 10 nov 2017 nr. 1778, 20 des 2017 nr. 2379, 24 des 2020 nr. 3264 (i kraft 1 jan 2021, bl.a tittel), 23 jan 2024 nr. 165, 26 juni 2025 nr. 1372, 25 nov 2026 nr. 2586. Endres ved forskrift 8 des 2026 nr. 2754 (i kraft 1 jan 2027). Rettelser: 06.03.2002 (§ 1-1). 30.03.2006 (formel § 4-11 (2), § 5-17 (3), § 5-35 (7)). 01.05.2012 (EØS-henvisningsfelt).
 - **Kilde:** <https://lovdata.no/forskrift/2000-06-13-660>
 
 ## Kapittel 1. Generelle bestemmelser
@@ -530,13 +530,13 @@ Med hensyn til plassering av innredning vises til kravene i [kapittel 11](for-20
 
 (5) Hydraulisk manøvrerbart opphengningsarrangement for kraftblokk skal være slik anordnet at svikt i oljetilførsel, slangebrudd, e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-*Endret ved [forskrift 28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009).*
+*Endret ved [forskrift 28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ### § 2-21. Personheis og kombinert vare- og personheis
 
 Bygging, installasjon og drift av personheis og kombinert vare- og personheis skal være i samsvar med regler fra et anerkjent klassifikasjonsselskap, men minst tilsvare kravene som nærmere angitt i vedlegg 2. Kontroll og utstedelse av dokumentasjon skal foretas av kvalifisert person i henhold til [§ 6-7](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md) fjerde ledd. Rene vareheiser skal tilfredsstille [forskrift av 17. januar 1978 nr. 4](for-1978-01-17-4-forskrift-om-laste-og-losseinnr-paa-skip.md) om laste- og losseinnretninger på skip.
 
-*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Oppheves** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ## Kapittel 3. Stabilitet og tilhørende sjødyktighet
 
@@ -2340,7 +2340,7 @@ For besetningens sikkerhet skal det anordnes trappeoppganger og leidere av tilst
 1. Heisanlegg skal holdes i god stand. Skipsføreren eller rederiet skal sørge for at en kvalifisert person årlig utfører heiskontroll i henhold til [§ 2-21](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md). Etter kontrollen skal kvalifisert person utstede et dokument som bekrefter at kontrollen er utført. Dette dokumentet skal være anbrakt i heisstolen.
 2. Med kvalifisert person menes her en person med kvalifikasjoner til å foreta beregninger, konstruksjon, kontroll, prøving og sertifisering av personheis og kombinert vare- og personheis som blir installert på fartøy.
 
-*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021).*
+*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ### § 6-8. Krav til opphengningsarrangement for fallrep mv.
 
@@ -4511,7 +4511,7 @@ Vedlegget gjengis ikke her, men kan anskaffes ved henvendelse til Sjøfartsdirek
 | *Kapittel 11* Bygging | § 11-3 (1) § 11-3 (5) | IMO Res. A.468 (XII) |  | NS 6033 og NS 6033 T |
 | Størrelse og inventar i soverom | § 11-9 (5) 1 |  |  | NS 2761 |
 
-*Tilføyd ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrift [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372).*
+*Tilføyd ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrift [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
 
 ## Vedlegg 3. Funksjonskrav for brovaktalarm
 

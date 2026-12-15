@@ -28,7 +28,7 @@ c. flyttbare boreinnretninger som forflyttes ved hjelp av eget fremdriftsmaskine
 
 (2) Alle skip som har et internasjonalt sikringssertifikat (ISSC) regnes til enhver tid for å være i internasjonal fart.
 
-***Endres** ved forskrift [6 des 2026 nr. 2718](https://lovdata.no/forskrift/2026-12-06-2718) (i kraft 1 juli 2027).*
+***Endres** ved forskrift [6 des 2026 nr. 2718](for-2026-12-06-2718-forskrift-om-endring-i-forskrift-om-sikring-av-havneanlegg.md) (i kraft 1 juli 2027).*
 
 ### § 2. Internasjonale regler om sikring av havneanlegg
 

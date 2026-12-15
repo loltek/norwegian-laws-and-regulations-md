@@ -11,7 +11,7 @@
 - **Merknad:** Hjemmel: Fastsatt av Kunsthøgskolen i Oslos styre 7. desember 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 13-1.
 - **Kilde:** <https://lovdata.no/forskrift/2026-12-07-2721>
 
-## [Del I](https://lovdata.no/forskrift/2026-12-07-2721/delI). Innledende bestemmelser
+## [Del I](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md). Innledende bestemmelser
 
 ### § 1. Forskriftens virkeområde
 
@@ -43,7 +43,7 @@ Doktorgradsutdanningens viktigste komponent er et selvstendig arbeid innen kunst
 
 Graden ph.d. i kunstnerisk utviklingsarbeid tildeles på grunnlag av
 
-- godkjent doktorgradsresultat, jf. [§ 11-1](https://lovdata.no/forskrift/2026-12-07-2721/§11-1)
+- godkjent doktorgradsresultat, jf. [§ 11-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md)
 - godkjent gjennomføring av opplæringsdelen, eventuelt annen godkjent faglig skolering eller kompetanse
 - godkjent offentlig forsvar av det kunstneriske doktorgradsresultatet (disputas).
 
@@ -55,7 +55,7 @@ Styret for Kunsthøgskolen har det overordnede ansvaret for doktorgradsutdanning
 
 Doktorgradsutdanningen omfattes av Kunsthøgskolens kvalitetssystem, jf. [UH-loven § 3-5](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og [forskrift til universitets- og høyskoleloven kapittel 1](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md).
 
-## [Del II](https://lovdata.no/forskrift/2026-12-07-2721/delII). Opptak
+## [Del II](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md). Opptak
 
 ### § 6. Opptak
 
@@ -88,7 +88,7 @@ Kandidaten har normalt tilstedeværelsesplikt ved Kunsthøgskolen, annen arbeids
 
 Det skal normalt søkes om opptak til doktorgradsutdanning innen tre (3) måneder etter oppstart av det prosjektet som skal lede frem til graden.
 
-Dersom det gjenstår mindre enn ett (1) års fulltidsarbeid med prosjektet ved søknadstidspunktet, skal søknaden avvises, jf. [§ 6-3](https://lovdata.no/forskrift/2026-12-07-2721/§6-3).
+Dersom det gjenstår mindre enn ett (1) års fulltidsarbeid med prosjektet ved søknadstidspunktet, skal søknaden avvises, jf. [§ 6-3](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 ### § 6-2. Infrastruktur
 
@@ -106,7 +106,7 @@ Søknad om opptak skal avslås om
 
 - avtaler med ekstern tredjepart er til hinder for offentliggjøring og offentlig forsvar av det kunstneriske doktorgradsresultatet,
 - de immaterialrettslige avtaler som er inngått er så urimelige at Kunsthøgskolen ikke bør medvirke i prosjektet,
-- søkeren ikke vil kunne oppfylle kravet om at minimum ett år av prosjektet skal gjennomføres etter at vedkommende er tatt opp i programmet, jf. [§ 6-1](https://lovdata.no/forskrift/2026-12-07-2721/§6-1).
+- søkeren ikke vil kunne oppfylle kravet om at minimum ett år av prosjektet skal gjennomføres etter at vedkommende er tatt opp i programmet, jf. [§ 6-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 - planlagt kunstnerisk utviklingsarbeid eller opplæringsdel er i strid med regelverket om eksportkontroll, jf. [§ 3](../lover/lov-1987-12-18-93-eksportkontrolloven.md) i [forskrift om eksport av forsvarsmateriell](../lover/lov-1987-12-18-93-eksportkontrolloven.md).
 
 ### § 7. Doktorgradsavtalen
@@ -157,7 +157,7 @@ Vedtak etter denne paragrafen fattes av det organet som styret bestemmer. Klager
 
 Ved fusk på eksamener eller prøver underveis i utdanningen, kan Kunsthøgskolen vedta annullering og ev. utestenging, jf. [UH-loven § 12-4](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md). Doktorgradskandidater som er ansatt ved et universitet eller en høyskole, er unntatt fra reglene om utestenging i [kapittel 12](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) m.m., jf. [UH-loven § 13-1](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md).
 
-Dersom forholdet er så alvorlig at det er å anse som vitenskapelig uredelighet, jf. [UH-loven § 13-2](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og [forskningsetikkloven § 8, andre ledd](../lover/lov-2017-04-28-23-forskningsetikkloven.md), kan Kunsthøgskolen vedta tvungen avslutning, jf. [§ 7-6](https://lovdata.no/forskrift/2026-12-07-2721/§7-6) nedenfor.
+Dersom forholdet er så alvorlig at det er å anse som vitenskapelig uredelighet, jf. [UH-loven § 13-2](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og [forskningsetikkloven § 8, andre ledd](../lover/lov-2017-04-28-23-forskningsetikkloven.md), kan Kunsthøgskolen vedta tvungen avslutning, jf. [§ 7-6](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md) nedenfor.
 
 Vedtak etter paragrafen her fattes av styret selv eller av Kunsthøgskolens nemnd for studentsaker. Klager behandles av Felles klagenemnd for studentsaker, jf. [UH-loven § 14-2](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og forskrift til denne.
 
@@ -167,7 +167,7 @@ Dersom en kandidat gjør seg skyldig i vitenskapelig uredelighet, jf. [UH-loven 
 
 Vedtak om tvungen avslutning på grunn av vitenskapelig uredelighet fattes av styret ved Kunsthøgskolen eller av det organet som styret bestemmer. Klage over slikt vedtak behandles av departementet.
 
-## [Del III](https://lovdata.no/forskrift/2026-12-07-2721/delIII). Gjennomføring
+## [Del III](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md). Gjennomføring
 
 ### § 8. Veiledning
 
@@ -195,7 +195,7 @@ Kandidat og veileder kan be Kunsthøgskolen om å oppnevne ny veileder for kandi
 
 ### § 8-2. Veiledningens innhold
 
-Kandidat og veiledere bør ha jevnlig kontakt. Kontakthyppigheten bør fremgå av den årlige fremdriftsrapporteringen, jf. [§ 10-1](https://lovdata.no/forskrift/2026-12-07-2721/§10-1).
+Kandidat og veiledere bør ha jevnlig kontakt. Kontakthyppigheten bør fremgå av den årlige fremdriftsrapporteringen, jf. [§ 10-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 Kandidat og hovedveileder bør snarest mulig og senest innen tre (3) måneder etter opptak sammen gå igjennom prosjektbeskrivelsen og vurdere eventuelle behov for justeringer. Betydelige endringer i prosjektbeskrivelsen skal godkjennes av Kunsthøgskolen.
 
@@ -203,7 +203,7 @@ Veiledere skal gi råd om avgrensing av tema og problemstillinger og vurdere met
 
 Kandidaten bør få veiledning i etiske spørsmål knyttet til doktorgradsarbeidet.
 
-Veilederne plikter å holde seg orientert om fremdriften i kandidatens arbeid og vurdere den i forhold til prosjektbeskrivelsens fremdriftsplan, jf. [§ 6-1](https://lovdata.no/forskrift/2026-12-07-2721/§6-1).
+Veilederne plikter å holde seg orientert om fremdriften i kandidatens arbeid og vurdere den i forhold til prosjektbeskrivelsens fremdriftsplan, jf. [§ 6-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 Veilederne plikter å følge opp faglige forhold som kan medføre forsinket gjennomføring, slik at kandidaten vil kunne fullføre innenfor normert tid.
 
@@ -233,7 +233,7 @@ Kandidater som har foreldrepermisjon fra doktorgradsutdanningen, kan likevel und
 
 I opptaksperioden skal kandidaten og oppnevnte veiledere på fastsatt måte og innen fastsatte frister rapportere om fremdriften i doktorgradsutdanningen.
 
-Kandidat og veileder har et likeverdig ansvar for rapportering. Manglende eller mangelfull rapportering fra kandidaten kan medføre tvungen avslutning før avtaleperiodens utløp, jf. [§ 7-4](https://lovdata.no/forskrift/2026-12-07-2721/§7-4). Veiledere som unnlater å følge opp rapporteringsplikten, kan bli fratatt veilederansvaret.
+Kandidat og veileder har et likeverdig ansvar for rapportering. Manglende eller mangelfull rapportering fra kandidaten kan medføre tvungen avslutning før avtaleperiodens utløp, jf. [§ 7-4](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md). Veiledere som unnlater å følge opp rapporteringsplikten, kan bli fratatt veilederansvaret.
 
 Kandidat og hovedveileder skal i forbindelse med rapportering gå gjennom prosjektbeskrivelsen og vurdere behov for justeringer. Betydelige endringer skal godkjennes av Kunsthøgskolen.
 
@@ -275,9 +275,9 @@ Med doktorgradsresultater hvor det inngår bidrag fra flere, skal det følge en 
 
 Arbeider eller deler av et arbeid som har vært godtatt som grunnlag for tidligere avlagte eksamener eller grader, kan ikke antas til bedømmelse med mindre de inngår som mindre deler av doktorgradsresultatet. Data, analyser eller metoder fra tidligere grader kan likevel benyttes som grunnlag for arbeid med prosjektet.
 
-Bruk av offentliggjorte arbeider som er eldre enn fem (5) år ved opptakstidspunktet, kan ikke godtas. Kunsthøgskolen kan dispensere fra dette kravet dersom ekstraordinære forhold tilsier det, jf. [§ 11-1](https://lovdata.no/forskrift/2026-12-07-2721/§11-1).
+Bruk av offentliggjorte arbeider som er eldre enn fem (5) år ved opptakstidspunktet, kan ikke godtas. Kunsthøgskolen kan dispensere fra dette kravet dersom ekstraordinære forhold tilsier det, jf. [§ 11-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
-Det kunstneriske doktorgradsresultatet kan bedømmes ved kun ett lærested, jf. [§ 13-2](https://lovdata.no/forskrift/2026-12-07-2721/§13-2).
+Det kunstneriske doktorgradsresultatet kan bedømmes ved kun ett lærested, jf. [§ 13-2](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 ### § 12. Meldeplikt om resultater som har potensial for næringsmessig utnyttelse
 
@@ -289,15 +289,15 @@ For kandidater med ekstern arbeidsgiver skal tilsvarende meldeplikt nedfelles i 
 
 For kandidater uten arbeidsgiver skal tilsvarende meldeplikt nedfelles i opptaksavtalen mellom Kunsthøgskolen og kandidaten.
 
-## [Del IV](https://lovdata.no/forskrift/2026-12-07-2721/delIV). Fullføring
+## [Del IV](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md). Fullføring
 
 ### § 13. Søknad om bedømmelse
 
 ### § 13-1. Grunnlag for bedømmelse
 
-Kravene for å tildele graden ph.d. i kunstnerisk utviklingsarbeid fremgår av [§ 3-2](https://lovdata.no/forskrift/2026-12-07-2721/§3-2).
+Kravene for å tildele graden ph.d. i kunstnerisk utviklingsarbeid fremgår av [§ 3-2](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
-Søknad om bedømmelse skjer ved innlevering av søknad om bedømmelse av kunstnerisk doktorgradsresultat, jf. [§ 13-2](https://lovdata.no/forskrift/2026-12-07-2721/§13-2).
+Søknad om bedømmelse skjer ved innlevering av søknad om bedømmelse av kunstnerisk doktorgradsresultat, jf. [§ 13-2](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 Det er hovedveileders ansvar å gjøre ansvarlig enhet ved Kunsthøgskolen oppmerksom på at søknad om bedømmelse er nært forestående, slik at nødvendige forberedelser kan iverksettes.
 
@@ -309,9 +309,9 @@ Som vedlegg til søknaden skal følge:
 
 - Redegjørelse for hva som skal danne grunnlaget for bedømmelsen, herunder plan for hvor, når og på hvilken måte det kunstneriske doktorgradsresultatet skal presenteres offentlig.
 - Redegjørelse for hvordan opplæringsdelen er eller vil bli oppfylt, og for eventuelt annen faglig skolering eller kompetanse
-- Dokumentasjon av nødvendige tillatelser, jf. [§ 6-1](https://lovdata.no/forskrift/2026-12-07-2721/§6-1).
+- Dokumentasjon av nødvendige tillatelser, jf. [§ 6-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 - Plan for godkjent dokumentasjon og arkivering i varig format av hele doktorgradsresultatet.
-- Erklæring fra samarbeidspartner der dette er påkrevd, jf. [§ 11-2](https://lovdata.no/forskrift/2026-12-07-2721/§11-2).
+- Erklæring fra samarbeidspartner der dette er påkrevd, jf. [§ 11-2](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 - Erklæring om arbeidet leveres inn til bedømmelse for første eller andre gang.
 - Erklæring om at arbeidet ikke er levert inn til bedømmelse ved annen institusjon.
 
@@ -319,7 +319,7 @@ Søknaden rettes til Kunsthøgskolen senest fem (5) måneder før det planlagte 
 
 ### § 13-3. Behandling av søknaden
 
-Kunsthøgskolen behandler søknad om å få det kunstneriske doktorgradsresultatet bedømt. Søknad som ikke fyller kravene i [§ 13-2](https://lovdata.no/forskrift/2026-12-07-2721/§13-2), skal avvises. Kunsthøgskolen kan på selvstendig grunnlag avvise søknad om å få doktorgradsresultatet bedømt dersom det er åpenbart at det ikke holder høy nok kvalitet og vil bli underkjent av en komité.
+Kunsthøgskolen behandler søknad om å få det kunstneriske doktorgradsresultatet bedømt. Søknad som ikke fyller kravene i [§ 13-2](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md), skal avvises. Kunsthøgskolen kan på selvstendig grunnlag avvise søknad om å få doktorgradsresultatet bedømt dersom det er åpenbart at det ikke holder høy nok kvalitet og vil bli underkjent av en komité.
 
 ### § 14. Oppnevning av bedømmelseskomité
 
@@ -350,7 +350,7 @@ Bedømmelseskomiteen skal gjøres kjent med denne forskrift og eventuelle retnin
 
 ### § 15-1. Bedømmelse av det kunstneriske doktorgradsresultatet
 
-Bedømmelseskomiteen skal få tilsendt en redegjørelse for hva som skal danne grunnlaget for bedømmelsen, herunder plan for hvor, når og på hvilken måte doktorgradsresultatet skal presenteres offentlig, jf. [§ 13-2](https://lovdata.no/forskrift/2026-12-07-2721/§13-2).
+Bedømmelseskomiteen skal få tilsendt en redegjørelse for hva som skal danne grunnlaget for bedømmelsen, herunder plan for hvor, når og på hvilken måte doktorgradsresultatet skal presenteres offentlig, jf. [§ 13-2](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 Før bedømmelseskomiteen starter sitt arbeid, skal Kunsthøgskolen i møte med komiteen gå igjennom doktorgradsprogrammets målsetting og profil samt bedømmelseskomiteens ansvar og oppgaver.
 
@@ -362,7 +362,7 @@ Dersom komiteen finner at dyptgripende endringer er nødvendige for at arbeidet 
 
 ### § 15-2. Bedømmelseskomiteens innstilling
 
-Bedømmelseskomiteen avgir en begrunnet innstilling hvorvidt doktorgradsresultatet er verdig til å forsvares for doktorgraden. Alle deler av den innleverte eller fremviste dokumentasjonen skal omtales ut fra kriteriene i [§ 11-1](https://lovdata.no/forskrift/2026-12-07-2721/§11-1). Innstillingen bør ha en drøftende form og avsluttes med en klar konklusjon om resultatet skal godkjennes eller ikke. Eventuelle dissenser eller individuelle uttalelser skal inngå i innstillingen, og de skal være begrunnet.
+Bedømmelseskomiteen avgir en begrunnet innstilling hvorvidt doktorgradsresultatet er verdig til å forsvares for doktorgraden. Alle deler av den innleverte eller fremviste dokumentasjonen skal omtales ut fra kriteriene i [§ 11-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md). Innstillingen bør ha en drøftende form og avsluttes med en klar konklusjon om resultatet skal godkjennes eller ikke. Eventuelle dissenser eller individuelle uttalelser skal inngå i innstillingen, og de skal være begrunnet.
 
 Bedømmelseskomiteens innstilling stiles til Kunsthøgskolen.
 
@@ -370,7 +370,7 @@ Komiteens innstilling skal foreligge senest innen tre (3) måneder etter at komi
 
 Komiteens innstilling oversendes Kunsthøgskolen som forelegger denne for kandidaten. Kandidaten gis en frist på ti (10) arbeidsdager til å fremme skriftlige merknader til innstillingen. Hvis kandidaten ikke ønsker å fremme merknader, skal Kunsthøgskolen snarest underrettes skriftlig om dette.
 
-Kandidatens eventuelle merknader skal sendes Kunsthøgskolen. Kunsthøgskolen fatter vedtak i saken, jf. [§ 16](https://lovdata.no/forskrift/2026-12-07-2721/§16).
+Kandidatens eventuelle merknader skal sendes Kunsthøgskolen. Kunsthøgskolen fatter vedtak i saken, jf. [§ 16](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 ### § 15-3. Retting av formelle feil
 
@@ -402,9 +402,9 @@ Et kunstnerisk doktorgradsresultat som ikke er funnet verdig til forsvar, kan be
 
 Siste frist for å fremme søknad om ny bedømmelse to (2) år etter at Kunsthøgskolen har fattet vedtak om ikke godkjent resultat første gang.
 
-Kandidaten skal ved ny søknad om bedømmelse opplyse om at arbeidet tidligere har vært bedømt og ikke blitt funnet verdig til å forsvares, jf. [§ 13-2](https://lovdata.no/forskrift/2026-12-07-2721/§13-2).
+Kandidaten skal ved ny søknad om bedømmelse opplyse om at arbeidet tidligere har vært bedømt og ikke blitt funnet verdig til å forsvares, jf. [§ 13-2](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
-Dersom ny innlevering skjer ved annen institusjon, skal det foretas nytt opptak, jf. [§ 6-3](https://lovdata.no/forskrift/2026-12-07-2721/§6-3).
+Dersom ny innlevering skjer ved annen institusjon, skal det foretas nytt opptak, jf. [§ 6-3](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 ### § 18. Offentliggjøring
 
@@ -416,11 +416,11 @@ Kandidaten skal levere en kortfattet skriftlig oppsummering eller fremstilling a
 
 ### § 18-2. Tilgjengelighet
 
-Doktorgradsresultatet skal være offentlig tilgjengelig senest to (2) uker før dato for offentlig forsvar. Materialet gjøres tilgjengelig i den form det ble innlevert til bedømmelse, jf. [§ 15-1](https://lovdata.no/forskrift/2026-12-07-2721/§15-1).
+Doktorgradsresultatet skal være offentlig tilgjengelig senest to (2) uker før dato for offentlig forsvar. Materialet gjøres tilgjengelig i den form det ble innlevert til bedømmelse, jf. [§ 15-1](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 Doktorgradsresultatet skal arkiveres i et varig format.
 
-Det kan ikke legges restriksjoner på offentliggjøring av det kunstneriske doktorgradsresultatet med unntak av en på forhånd avtalt utsettelse av datoen for offentliggjøring. Slik utsettelse kan finne sted for at Kunsthøgskolen og eventuelt ekstern part som helt eller delvis har finansiert doktorgradsutdanningen, skal kunne ta stilling til eventuell patentering eller lignende. Ekstern part kan ikke stille krav om at hele eller deler av doktorgradsresultatet ikke skal kunne offentliggjøres, jf. [§ 6](https://lovdata.no/forskrift/2026-12-07-2721/§6).
+Det kan ikke legges restriksjoner på offentliggjøring av det kunstneriske doktorgradsresultatet med unntak av en på forhånd avtalt utsettelse av datoen for offentliggjøring. Slik utsettelse kan finne sted for at Kunsthøgskolen og eventuelt ekstern part som helt eller delvis har finansiert doktorgradsutdanningen, skal kunne ta stilling til eventuell patentering eller lignende. Ekstern part kan ikke stille krav om at hele eller deler av doktorgradsresultatet ikke skal kunne offentliggjøres, jf. [§ 6](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md).
 
 Ved publisering eller offentliggjøring skal kandidaten følge gjeldende retningslinjer for kreditering av institusjoner. Hovedregelen er at en institusjon skal oppgis dersom den har gitt et nødvendig og vesentlig bidrag til eller grunnlag for det offentliggjorte arbeidet. Også andre institusjoner skal oppgis dersom disse i hvert enkelt tilfelle tilfredsstiller kravet til medvirkning.
 
@@ -462,7 +462,7 @@ Kunsthøgskolen kan oppheve vedtaket om kreering, jf. [forvaltningsloven § 35](
 
 Kunsthøgskolen skal utstede vedlegg til vitnemålet i tråd med gjeldende retningslinjer for Diploma Supplement.
 
-## [Del V](https://lovdata.no/forskrift/2026-12-07-2721/delV). Fellesgrader og cotutelle-avtaler
+## [Del V](for-2026-12-07-2721-forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ph-d-i-kunstnerisk-utvikling.md). Fellesgrader og cotutelle-avtaler
 
 ### § 23. Fellesgrader og cotutelle-avtaler
 

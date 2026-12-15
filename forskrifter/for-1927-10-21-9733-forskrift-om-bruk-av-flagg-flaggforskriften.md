@@ -1,4 +1,4 @@
-# Forskrift angående bruk av statsflagget og handelsflagget.
+# Forskrift angående bruk av statsflagget og handelsflagget
 
 - **Korttittel:** Forskrift om bruk av flagg [flaggforskriften]
 - **Datokode:** FOR-1927-10-21-9733
@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 03.12.2004 nr. 1542 fra 2005-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2003-12-10 (§ 4)
-- **Merknad:** Endret ved vedtak 2 juli 1948, 3 des 2004 nr. 1542.
+- **Merknad:** Endret ved vedtak 2 juli 1948, 3 des 2004 nr. 1542. Endres ved forskrift 11 des 2026 nr. 2731 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1927-10-21-9733>
 
 ## § 1.
@@ -40,6 +40,8 @@ Videre bør fartøier, leiet av tollvesenet og av statens havnevesen være beret
 Postførende fartøier kan bruke postflagg bare når skibet er norsk og rederiet har kontrakt med staten om postførsel, og kun i de ruter kontrakten om postførselen gjelder. Skib som bare fører skibsbrev eller kun har postkasse ombord, må bare bruke postflagg efter poststyrets spesielle tillatelse.
 
 Ved utstillinger, dyrskuer, fester o.lign., som ikke arrangeres av staten, må statsflagg ikke benyttes.
+
+***Endres** ved forskrift [11 des 2026 nr. 2731](https://lovdata.no/forskrift/2026-12-11-2731) (i kraft 1 jan 2027).*
 
 ## § 4.
 
@@ -70,7 +72,7 @@ Dessuten kan der også flagges med statsflagg ved andre høytidelige og festlige
 
 Derimot må statsflagget ikke heises ved høytideligheter av helt privat karakter uten i forbindelse med vedkommende statsinstitusjons utøvende virksomhet.
 
-*Endret ved [forskrift 3 des 2004 nr. 1542](https://lovdata.no/forskrift/2004-12-03-1542) (i kraft 1 jan 2005).*
+*Endret ved [forskrift 3 des 2004 nr. 1542](https://lovdata.no/forskrift/2004-12-03-1542) (i kraft 1 jan 2005). **Endres** ved forskrift [11 des 2026 nr. 2731](https://lovdata.no/forskrift/2026-12-11-2731) (i kraft 1 jan 2027).*
 
 ## § 5.
 

@@ -1,5 +1,5 @@
 {
-  "count": 5167,
+  "count": 5182,
   "documents": [
     {
       "based_on": [
@@ -187,7 +187,7 @@
       "path": "forskrifter/for-1927-10-21-9733-forskrift-om-bruk-av-flagg-flaggforskriften.md",
       "slug": "for-1927-10-21-9733-forskrift-om-bruk-av-flagg-flaggforskriften",
       "source_url": "https://lovdata.no/forskrift/1927-10-21-9733",
-      "title": "Forskrift angående bruk av statsflagget og handelsflagget.",
+      "title": "Forskrift angående bruk av statsflagget og handelsflagget",
       "type": "regulation"
     },
     {
@@ -45608,7 +45608,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2012-05-30-512",
-      "last_updated": "2026-09-28",
+      "last_updated": "2026-12-11",
       "legal_area": "",
       "ministry": "Helse- og omsorgsdepartementet; Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2012-05-30-512-forskrift-om-legemiddelrester-i-naeringsmidler-fra-dyr.md",
@@ -56892,7 +56892,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2016-12-12-1567",
-      "last_updated": "2022-07-01",
+      "last_updated": "2026-12-09",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet",
       "path": "forskrifter/for-2016-12-12-1567-forskrift-om-tilskudd-til-froavl.md",
@@ -71604,7 +71604,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2021-08-26-2617",
-      "last_updated": "2026-10-26",
+      "last_updated": "2026-12-09",
       "legal_area": "",
       "ministry": "Helse- og omsorgsdepartementet; Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2021-08-26-2617-forskrift-om-offentlig-kontroll-lister-over-tredjestater-det-er-tillatt-aa-innfore-visse-dyr-og-vare.md",
@@ -91842,6 +91842,22 @@
     },
     {
       "based_on": [
+        "lov/1961-02-03/§17a",
+        "forskrift/2018-01-04-12"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-09-11-2749",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-09-11-2749-forskrift-om-endring-i-forskrift-om-gebyr-paa-uforsikret-motorvogn-mv.md",
+      "slug": "for-2026-09-11-2749-forskrift-om-endring-i-forskrift-om-gebyr-paa-uforsikret-motorvogn-mv",
+      "source_url": "https://lovdata.no/forskrift/2026-09-11-2749",
+      "title": "Forskrift om endring i forskrift om gebyr på uforsikret motorvogn mv.",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/1965-06-18-4/§24",
         "lov/1965-06-18-4/§29",
         "forskrift/2003-09-29-1196",
@@ -92723,6 +92739,38 @@
     },
     {
       "based_on": [
+        "lov/2024-03-08-9/§8-1",
+        "forskrift/2026-08-21-1658/§3-2"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-10-26-2764",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-10-26-2764-opptaksforskrift-for-fhs.md",
+      "slug": "for-2026-10-26-2764-opptaksforskrift-for-fhs",
+      "source_url": "https://lovdata.no/forskrift/2026-10-26-2764",
+      "title": "Forskrift om opptak for Forsvarets høgskole (opptaksforskrift for FHS)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§11-6",
+        "forskrift/2026-08-21-1658/§2-6"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-10-26-2765",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-10-26-2765-studieforskrift-for-fhs.md",
+      "slug": "for-2026-10-26-2765-studieforskrift-for-fhs",
+      "source_url": "https://lovdata.no/forskrift/2026-10-26-2765",
+      "title": "Forskrift om studier og vurdering ved Forsvarets høgskole (studieforskrift for FHS)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2018-06-22-83/§16-1",
         "lov/1999-01-29-6/§42"
       ],
@@ -93123,6 +93171,26 @@
       "slug": "for-2026-11-18-2585-endr-i-naturgassforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-11-18-2585",
       "title": "Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§10-6",
+        "lov/2024-03-08-9/§10-7",
+        "lov/2024-03-08-9/§11-1",
+        "lov/2024-03-08-9/§11-4",
+        "lov/2024-03-08-9/§11-6",
+        "lov/2024-03-08-9/§11-7"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-18-2750",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md",
+      "slug": "for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder",
+      "source_url": "https://lovdata.no/forskrift/2026-11-18-2750",
+      "title": "Forskrift om studier og eksamen ved Universitetet i Agder",
       "type": "regulation"
     },
     {
@@ -93600,6 +93668,23 @@
     },
     {
       "based_on": [
+        "lov/1961-02-03/§17",
+        "lov/1961-02-03/§19",
+        "lov/1961-02-03/§21"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-02-2751",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-02-2751-forskrift-om-endring-i-forskrift-om-trafikktrygd-m-v.md",
+      "slug": "for-2026-12-02-2751-forskrift-om-endring-i-forskrift-om-trafikktrygd-m-v",
+      "source_url": "https://lovdata.no/forskrift/2026-12-02-2751",
+      "title": "Forskrift om endring i forskrift om trafikktrygd m.v.",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2015-04-10-17/§1-8"
       ],
       "category": "sf",
@@ -93945,6 +94030,22 @@
     },
     {
       "based_on": [
+        "lov/1981-03-13-6/§52a",
+        "forskrift/2004-06-01-931/§39-11"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-07-2753",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-07-2753-endr-i-forurensningsforskriften.md",
+      "slug": "for-2026-12-07-2753-endr-i-forurensningsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-07-2753",
+      "title": "Forskrift om endring i forurensningsforskriften kapittel 39 (indeksregulering av gebyrsatser)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2015-04-10-17/§1-7",
         "forskrift/2022-03-29-484/§2"
       ],
@@ -94010,6 +94111,69 @@
       "slug": "for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis",
       "source_url": "https://lovdata.no/forskrift/2026-12-08-2692",
       "title": "Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2007-02-16-9/§2",
+        "lov/2007-02-16-9/§6",
+        "lov/2007-02-16-9/§9",
+        "lov/2007-02-16-9/§11",
+        "lov/2007-02-16-9/§12",
+        "lov/2007-02-16-9/§13",
+        "lov/2007-02-16-9/§16",
+        "lov/2007-02-16-9/§17",
+        "lov/2007-02-16-9/§19",
+        "lov/2007-02-16-9/§20",
+        "lov/2007-02-16-9/§21",
+        "lov/2007-02-16-9/§22",
+        "lov/2007-02-16-9/§41",
+        "lov/2007-02-16-9/§43",
+        "lov/2007-02-16-9/§45",
+        "lov/2007-02-16-9/§47",
+        "forskrift/2007-02-16-171",
+        "forskrift/2007-05-31-590"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-08-2754",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md",
+      "slug": "for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip",
+      "source_url": "https://lovdata.no/forskrift/2026-12-08-2754",
+      "title": "Forskrift om løfteinnretninger, løst løfteutstyr og løfteoperasjoner på skip",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-06-11-79/§8a",
+        "forskrift/2024-04-17-649/§8"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-08-2766",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-08-2766-endr-i-produktgebyrforskriften.md",
+      "slug": "for-2026-12-08-2766-endr-i-produktgebyrforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-08-2766",
+      "title": "Forskrift om endring i produktgebyrforskriften (indeksregulering av gebyrsatser)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1993-06-04-58/§5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-08-2767",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Arbeids- og inkluderingsdepartementet",
+      "path": "forskrifter/for-2026-12-08-2767-forskrift-om-delvis-allmenngjoring-av-overenskomsten-for-jordbruks-og-gartnerinaeringene.md",
+      "slug": "for-2026-12-08-2767-forskrift-om-delvis-allmenngjoring-av-overenskomsten-for-jordbruks-og-gartnerinaeringene",
+      "source_url": "https://lovdata.no/forskrift/2026-12-08-2767",
+      "title": "Forskrift om delvis allmenngjøring av Overenskomsten for jordbruks- og gartnerinæringene",
       "type": "regulation"
     },
     {
@@ -94098,6 +94262,22 @@
     },
     {
       "based_on": [
+        "lov/2016-05-27-14/§9-8",
+        "forskrift/2023-12-20-2226"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-09-2755",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md",
+      "slug": "for-2026-12-09-2755-forskrift-om-takseringsregler-2026",
+      "source_url": "https://lovdata.no/forskrift/2026-12-09-2755",
+      "title": "Forskrift om taksering av formues-, inntekts og fradragsposter mv. som må fastsettes ved skjønn til bruk ved fastsettingen for 2026",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2008-05-15-35/§83a",
         "lov/2008-05-15-35/§101",
         "lov/2008-05-15-35/§139",
@@ -94113,6 +94293,86 @@
       "slug": "for-2026-12-10-2729-endr-i-utlendingsforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-12-10-2729",
       "title": "Forskrift om endring i utlendingsforskriften (utvikling og testing av informasjonssystemer i utlendingsforvaltningen, herunder systemer basert på kunstig intelligens)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "forskrift/2026-09-11-1770/§2",
+        "lov/2024-03-08-9/§1-2",
+        "lov/1995-08-04-53/§24a",
+        "lov/1995-08-04-53/§24b",
+        "lov/1995-08-04-53/§24c"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-10-2758",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md",
+      "slug": "for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen",
+      "source_url": "https://lovdata.no/forskrift/2026-12-10-2758",
+      "title": "Forskrift om opptak til bachelor – politiutdanning ved Politihøgskolen",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1981-03-13-6/§52a",
+        "forskrift/2004-06-01-930/§13-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-10-2760",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-10-2760-endr-i-avfallsforskriften.md",
+      "slug": "for-2026-12-10-2760-endr-i-avfallsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-10-2760",
+      "title": "Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1936-07-10-6/§5a"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-10-2761",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Landbruks- og matdepartementet",
+      "path": "forskrifter/for-2026-12-10-2761-forskrift-om-endring-i-forskrift-om-kvoteordningen-for-melk.md",
+      "slug": "for-2026-12-10-2761-forskrift-om-endring-i-forskrift-om-kvoteordningen-for-melk",
+      "source_url": "https://lovdata.no/forskrift/2026-12-10-2761",
+      "title": "Forskrift om endring i forskrift om kvoteordningen for melk",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1898-12-10-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-11-2731",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Utenriksdepartementet",
+      "path": "forskrifter/for-2026-12-11-2731-endr-i-flaggforskriften.md",
+      "slug": "for-2026-12-11-2731-endr-i-flaggforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-11-2731",
+      "title": "Forskrift om endring i forskrift 21. oktober 1927 nr. 9733 angående bruk av statsflagget og handelsflagget",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1972-05-12-28/§6"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-11-2732",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Arbeids- og inkluderingsdepartementet",
+      "path": "forskrifter/for-2026-12-11-2732-endr-i-internkontrollforskriften.md",
+      "slug": "for-2026-12-11-2732-endr-i-internkontrollforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-11-2732",
+      "title": "Forskrift om endring i forskrift 6. desember 1996 nr. 1127 om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter (internkontrollforskriften)",
       "type": "regulation"
     }
   ]

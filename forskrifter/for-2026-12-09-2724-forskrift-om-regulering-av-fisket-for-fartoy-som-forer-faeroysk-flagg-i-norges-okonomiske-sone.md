@@ -16,7 +16,7 @@ Det er forbudt å drive fiske og fangst for fartøy som fører færøysk flagg i
 
 ## § 2. Kvoter i Norges økonomiske sone nord for 62° N
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-09-2724/§1) har fartøy som fører færøysk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
+Uten hinder av forbudet i [§ 1](for-2026-12-09-2724-forskrift-om-regulering-av-fisket-for-fartoy-som-forer-faeroysk-flagg-i-norges-okonomiske-sone.md) har fartøy som fører færøysk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
 
 a. 3 482 tonn torsk
 b. 1 436 tonn hyse
@@ -25,7 +25,7 @@ d. 400 tonn andre arter, herunder uer og blåkveite, som bifangst.
 
 ## § 3. Kvoter tildelt av Russland
 
-Uten hensyn til forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-09-2724/§1) har fartøy som fører færøysk flagg adgang til å fiske følgende kvanta som er tildelt Færøyene av Russland i Norges økonomiske sone nord for 62° mellom 12 og 200 nautiske mil fra grunnlinjene:
+Uten hensyn til forbudet i [§ 1](for-2026-12-09-2724-forskrift-om-regulering-av-fisket-for-fartoy-som-forer-faeroysk-flagg-i-norges-okonomiske-sone.md) har fartøy som fører færøysk flagg adgang til å fiske følgende kvanta som er tildelt Færøyene av Russland i Norges økonomiske sone nord for 62° mellom 12 og 200 nautiske mil fra grunnlinjene:
 
 a. 7 300 tonn torsk
 b. 1 860 tonn hyse
@@ -41,7 +41,7 @@ Ved fiske etter andre arter er det tillatt å ha inntil 7 % bifangst av blåkvei
 
 ## § 6. Soneadgang ved fiske etter norsk vårgytende sild
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-09-2724/§1) har fartøy som fører færøysk flagg adgang til å fiske 58 800 tonn norsk vårgytende sild i Norges økonomiske sone nord for 62° N.
+Uten hinder av forbudet i [§ 1](for-2026-12-09-2724-forskrift-om-regulering-av-fisket-for-fartoy-som-forer-faeroysk-flagg-i-norges-okonomiske-sone.md) har fartøy som fører færøysk flagg adgang til å fiske 58 800 tonn norsk vårgytende sild i Norges økonomiske sone nord for 62° N.
 
 Det er kun adgang til å fiske i periodene fra og med 1. januar til og med 31. januar og 1. september til og med 31. desember.
 
