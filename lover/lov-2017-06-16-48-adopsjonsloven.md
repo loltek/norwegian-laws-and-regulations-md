@@ -193,7 +193,7 @@ Kommunen skal bistå med opplysninger til oppfølgningsrapportene og utarbeide o
 
 ### § 24. Likestilling mellom adoptivbarn og andre barn
 
-Et adoptivbarn og dets etterkommere får samme rettslige stilling som om adoptivbarnet var adoptivforeldrenes egenfødte barn, dersom ikke noe annet følger av [odelslova §§ 12](https://lovdata.no/lov/1974-06-28-58/§12) og [52](https://lovdata.no/lov/1974-06-28-58/§52), statsborgerloven [§ 5](https://lovdata.no/lov/1974-06-28-58/§5) og navneloven [§ 5](https://lovdata.no/lov/1974-06-28-58/§5).
+Et adoptivbarn og dets etterkommere får samme rettslige stilling som om adoptivbarnet var adoptivforeldrenes egenfødte barn, dersom ikke noe annet følger av [odelslova §§ 12](https://lovdata.no/lov/1974-06-28-58/§12) og [52](https://lovdata.no/lov/1974-06-28-58/§52), [statsborgerloven § 5](lov-2005-06-10-51-statsborgerloven.md) og [navneloven § 5](lov-2002-06-07-19-navneloven.md).
 
 Dersom en ektefelle eller samboer har adoptert den andre ektefellens eller samboerens barn, får barnet samme rettslige stilling som det ville ha fått om det var deres felles barn. Det samme gjelder dersom barnet adopteres av forelderens tidligere ektefelle eller samboer.
 
@@ -372,13 +372,13 @@ Brudd på taushetsplikten etter [§ 35](lov-2017-06-16-48-adopsjonsloven.md) and
 
 ### § 52. Ikrafttredelse
 
-Loven gjelder fra det tidspunktet[1] Kongen bestemmer. Fra samme tidspunkt oppheves [lov 28. februar 1986 nr. 8](https://lovdata.no/lov/1986-02-28-8) om adopsjon.
+Loven gjelder fra det tidspunktet[1] Kongen bestemmer. Fra samme tidspunkt oppheves [lov 28. februar 1986 nr. 8 om adopsjon](https://lovdata.no/lov/1986-02-28-8).
 
 Kongen kan bestemme at enkelte nye bestemmelser trer i kraft på et senere tidspunkt.
 
 ### § 53. Overgangsregler
 
-Loven gjelder for adopsjoner etter tidligere lovgivning, men for adopsjoner fra før 1. juli 1957 gjelder den bare dersom det er fastsatt utvidet arverett etter [lov 2. april 1917 nr. 1](https://lovdata.no/lov/1917-04-02-1) om adoption § 15 b, slik den lød etter [lov 24. mai 1935 nr. 2](https://lovdata.no/lov/1935-05-24-2) om endring i adopsjonsloven.
+Loven gjelder for adopsjoner etter tidligere lovgivning, men for adopsjoner fra før 1. juli 1957 gjelder den bare dersom det er fastsatt utvidet arverett etter [lov 2. april 1917 nr. 1 om adoption § 15 b](https://lovdata.no/lov/1917-04-02-1/§15b), slik den lød etter [lov 24. mai 1935 nr. 2 om endring i adopsjonsloven](https://lovdata.no/lov/1935-05-24-2).
 
 Loven gjelder bare for adopsjonssøknader som mottas av adopsjonsmyndigheten etter lovens ikrafttredelse.
 

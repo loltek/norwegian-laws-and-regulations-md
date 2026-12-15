@@ -34,9 +34,9 @@ Med samboer menes en person over 18 år som bor sammen med en annen person over 
 
 #### § 3. Hvordan arv fordeles. Skifte
 
-Rett til arv etter loven har arvelaterens slektninger og eventuelt ektefelle eller samboer etter reglene i [kapittel 2](lov-2019-06-14-21-arveloven.md) til 4. Arvelateren kan innenfor lovens rammer fastsette en annen fordeling av arven enn den som følger av loven, ved å opprette testament etter reglene i [kapittel 7](lov-2019-06-14-21-arveloven.md). Har ikke arvelateren arvinger som nevnt i første eller annet punktum, går arven til frivillig virksomhet til fordel for barn og unge etter reglene i [kapittel 10](lov-2019-06-14-21-arveloven.md).
+Rett til arv etter loven har arvelaterens slektninger og eventuelt ektefelle eller samboer etter reglene i [kapittel 2](lov-2019-06-14-21-arveloven.md) til [4](lov-2019-06-14-21-arveloven.md). Arvelateren kan innenfor lovens rammer fastsette en annen fordeling av arven enn den som følger av loven, ved å opprette testament etter reglene i [kapittel 7](lov-2019-06-14-21-arveloven.md). Har ikke arvelateren arvinger som nevnt i første eller annet punktum, går arven til frivillig virksomhet til fordel for barn og unge etter reglene i [kapittel 10](lov-2019-06-14-21-arveloven.md).
 
-Når en person er død, skal boet etter ham eller henne skiftes etter reglene i [kapittel 12](lov-2019-06-14-21-arveloven.md) til 17 om ikke ektefellen eller samboeren overtar boet uskiftet etter reglene i [kapittel 5](lov-2019-06-14-21-arveloven.md) eller 6.
+Når en person er død, skal boet etter ham eller henne skiftes etter reglene i [kapittel 12](lov-2019-06-14-21-arveloven.md) til [17](lov-2019-06-14-21-arveloven.md) om ikke ektefellen eller samboeren overtar boet uskiftet etter reglene i [kapittel 5](lov-2019-06-14-21-arveloven.md) eller [6](lov-2019-06-14-21-arveloven.md).
 
 ## Andre del. Retten til arv
 
@@ -48,7 +48,7 @@ De nærmeste slektsarvingene er arvelaterens livsarvinger.
 
 Arven deles likt mellom arvelaterens barn, om ikke noe annet følger av særskilte lovregler. Hvis et barn er død, går dette barnets del av arven til barnets livsarvinger med lik andel på hver gren. På samme måte arver fjernere livsarvinger. Hvis et barn er død og ikke etterlater seg livsarvinger, går dette barnets del av arven til de andre barna eller deres livsarvinger med lik andel på hver gren.
 
-Hvis arvelateren etterlater seg ektefelle eller samboer med arverett, gjelder reglene i [kapittel 3](lov-2019-06-14-21-arveloven.md) til 6.
+Hvis arvelateren etterlater seg ektefelle eller samboer med arverett, gjelder reglene i [kapittel 3](lov-2019-06-14-21-arveloven.md) til [6](lov-2019-06-14-21-arveloven.md).
 
 For livsarvingenes rett til arv når arvelateren har opprettet testament, gjelder reglene i [§§ 50](lov-2019-06-14-21-arveloven.md) til [56](lov-2019-06-14-21-arveloven.md).
 
@@ -60,15 +60,15 @@ Foreldrene arver likt. Hvis en forelder er død, går denne forelderens del av a
 
 Hvis den ene av foreldrene er død uten å etterlate seg livsarvinger, går hele arven til den andre forelderen eller til hans eller hennes livsarvinger med lik andel på hver gren. Dør arvelateren før fylte 25 år, går likevel halvparten av arven til besteforeldrene på den døde forelderens side eller til deres livsarvinger i samsvar med [§ 6](lov-2019-06-14-21-arveloven.md) dersom foreldrene verken var gift eller samboende med hverandre da den første døde, eller det forelå omstendigheter som nevnt i [§ 11](lov-2019-06-14-21-arveloven.md). Er heller ingen slike arvinger i live, gjelder reglene i første punktum.
 
-Hvis arvelateren etterlater seg ektefelle eller samboer med arverett, gjelder reglene i [kapittel 3](lov-2019-06-14-21-arveloven.md) til 6.
+Hvis arvelateren etterlater seg ektefelle eller samboer med arverett, gjelder reglene i [kapittel 3](lov-2019-06-14-21-arveloven.md) til [6](lov-2019-06-14-21-arveloven.md).
 
 #### § 6. Tredje arvegangsklasse
 
-Hvis arvelateren ikke har slektsarvinger som nevnt i [§§ 4](lov-2019-06-14-21-arveloven.md) og 5, går arven til besteforeldrene eller til livsarvinger etter dem, slik at reglene i [§ 5](lov-2019-06-14-21-arveloven.md) annet ledd gjelder tilsvarende. Fjernere livsarvinger etter besteforeldrene enn deres barnebarn har likevel ikke arverett etter loven.
+Hvis arvelateren ikke har slektsarvinger som nevnt i [§§ 4](lov-2019-06-14-21-arveloven.md) og [5](lov-2019-06-14-21-arveloven.md), går arven til besteforeldrene eller til livsarvinger etter dem, slik at reglene i [§ 5](lov-2019-06-14-21-arveloven.md) annet ledd gjelder tilsvarende. Fjernere livsarvinger etter besteforeldrene enn deres barnebarn har likevel ikke arverett etter loven.
 
 Hvis en av besteforeldrene er død, og ingen barn eller barnebarn er i live, går arven som ellers ville ha tilkommet ham eller henne, til den andre av besteforeldrene på samme side eller til dennes barn eller barnebarn. Hvis det ikke er arvinger på den ene siden, går hele arven til arvingene på den andre siden.
 
-Hvis arvelateren etterlater seg ektefelle eller samboer med arverett, gjelder reglene i [kapittel 3](lov-2019-06-14-21-arveloven.md) til 6.
+Hvis arvelateren etterlater seg ektefelle eller samboer med arverett, gjelder reglene i [kapittel 3](lov-2019-06-14-21-arveloven.md) til [6](lov-2019-06-14-21-arveloven.md).
 
 #### § 7. Når foreldreskap gir grunnlag for arverett
 
@@ -224,7 +224,7 @@ Er den lengstlevende eller arvingen mindreårig eller fratatt rettslig handleevn
 
 Ved skifte etter den lengstlevende ektefellens død skal uskifteformuen deles likt mellom den førstavdødes arvinger og den lengstlevendes arvinger om ikke noe annet er bestemt.
 
-Ved skifte mens den lengstlevende ektefellen lever, har han eller hun krav på arv etter [§§ 8](lov-2019-06-14-21-arveloven.md) eller 9. Den lengstlevende ektefellen kan også holde utenfor eiendeler som nevnt i [ekteskapsloven § 61](lov-1991-07-04-47-ekteskapsloven.md).
+Ved skifte mens den lengstlevende ektefellen lever, har han eller hun krav på arv etter [§§ 8](lov-2019-06-14-21-arveloven.md) eller [9](lov-2019-06-14-21-arveloven.md). Den lengstlevende ektefellen kan også holde utenfor eiendeler som nevnt i [ekteskapsloven § 61](lov-1991-07-04-47-ekteskapsloven.md).
 
 Har den lengstlevende ektefellen overtatt særeie i uskifte etter ektepakt, skal uskifteformuen deles på grunnlag av verdiforholdet mellom ektefellenes særeier på den tiden da uskiftet ble etablert, hvis det ikke er bestemt en mer lik fordeling i ektepakten, jf. [ekteskapsloven § 43](lov-1991-07-04-47-ekteskapsloven.md) tredje ledd. Hvis det i slike tilfeller også er felleseie, skal uskifteformuen deles på grunnlag av verdiforholdet mellom ektefellenes særeier, med tillegg av den halvparten hver av dem skal ha av felleseiet. Hvis den lengstlevende har overtatt særeie i uskifte etter samtykke fra arvingene, skal det skiftes på denne måten om ikke noe annet er avtalt.
 
@@ -406,7 +406,7 @@ Arvelateren kan bare rå over pliktdelsarven ved testament hvis det er særskilt
 
 Arvelateren kan bestemme ved testament at en livsarving skal få pliktdelsarven utbetalt i kontanter.
 
-Arvelateren kan ved testament gi en livsarving rett til å få arven utdelt som en bestemt eiendel, også om eiendelen er verd mer enn arvingens del av arven, forutsatt at livsarvingen betaler det overskytende til boet. En slik rett kan ikke gripe inn i ektefellens eller samboerens rettigheter etter [§§ 113](lov-2019-06-14-21-arveloven.md) og [114 i](lov-2019-06-14-21-arveloven.md) denne loven eller [husstandsfellesskapsloven § 2](lov-1991-07-04-45-husstandsfellesskapsloven.md).
+Arvelateren kan ved testament gi en livsarving rett til å få arven utdelt som en bestemt eiendel, også om eiendelen er verd mer enn arvingens del av arven, forutsatt at livsarvingen betaler det overskytende til boet. En slik rett kan ikke gripe inn i ektefellens eller samboerens rettigheter etter [§§ 113](lov-2019-06-14-21-arveloven.md) og [114](lov-2019-06-14-21-arveloven.md) i denne loven eller [husstandsfellesskapsloven § 2](lov-1991-07-04-45-husstandsfellesskapsloven.md).
 
 ##### § 52. Testators bestemmelse om formuesordningen for pliktdelsarven
 
@@ -485,7 +485,7 @@ Har den lengstlevende testatoren overtatt arven etter et felles testament eller 
 
 a. Den lengstlevende testatoren rår i levende live som en eier over hele formuen selv om testamentet gir den førstavdødes arvinger arverett. Den lengstlevende kan når som helst gi én eller flere av arvingene fullt eller delvis arveoppgjør.
 b. Hvis testamentet bestemmer noe om arverett for den førstavdødes arvinger, men ikke om den nærmere fordelingen mellom den førstavdødes arvinger og den lengstlevendes arvinger, skal på skiftet etter at den lengstlevende er død, den ene halvparten av den samlede formuen gå til den førstavdødes arvinger og den andre halvparten gå til den lengstlevendes arvinger.
-c. Hvis testamentet ikke bestemmer noe om arvefordelingen etter den lengstlevendes død, rår han eller hun som en eier over hele formuen også ved testament. Har den lengstlevende ikke bestemt annet ved testament, går halvparten av den samlede formuen til den førstavdødes arvinger etter [§§ 5](lov-2019-06-14-21-arveloven.md) og 6, med mindre den lengstlevende på dødsfallstidspunktet er gift på nytt eller har samboer med arverett etter loven.
+c. Hvis testamentet ikke bestemmer noe om arvefordelingen etter den lengstlevendes død, rår han eller hun som en eier over hele formuen også ved testament. Har den lengstlevende ikke bestemt annet ved testament, går halvparten av den samlede formuen til den førstavdødes arvinger etter [§§ 5](lov-2019-06-14-21-arveloven.md) og [6](lov-2019-06-14-21-arveloven.md), med mindre den lengstlevende på dødsfallstidspunktet er gift på nytt eller har samboer med arverett etter loven.
 
 #### VI. Oppbevaring og fremleggelse av testament mv.
 
@@ -532,7 +532,7 @@ Hvis en arving og en arvelater dør straks etter hverandre som følge av samme h
 
 #### § 68. Fraværende arving
 
-Hvis det er uvisst om en arving lever og dermed ikke sikkert at han eller hun har overlevd arvelateren, skal arvingen regnes for ikke å ha overlevd arvelateren. Hvis det senere blir klarlagt at arvingen har overlevd arvelateren, kan arvingen eller – om arvingen er død – hans eller hennes arvinger, innen foreldelsesfristen i [§ 71](lov-2019-06-14-21-arveloven.md), kreve arven fra dem som har mottatt den, etter reglene i [§ 70](lov-2019-06-14-21-arveloven.md). Er arvingen ved kjennelse regnet for å være død etter [lov om forsvunne personar §§ 8](https://lovdata.no/lov/2015-05-12-27/§8) eller 9, gjelder fristen i [samme lov § 18](lov-2019-06-14-21-arveloven.md) dersom denne fristen går ut før foreldelsesfristen i [§ 71](lov-2019-06-14-21-arveloven.md).
+Hvis det er uvisst om en arving lever og dermed ikke sikkert at han eller hun har overlevd arvelateren, skal arvingen regnes for ikke å ha overlevd arvelateren. Hvis det senere blir klarlagt at arvingen har overlevd arvelateren, kan arvingen eller – om arvingen er død – hans eller hennes arvinger, innen foreldelsesfristen i [§ 71](lov-2019-06-14-21-arveloven.md), kreve arven fra dem som har mottatt den, etter reglene i [§ 70](lov-2019-06-14-21-arveloven.md). Er arvingen ved kjennelse regnet for å være død etter [lov om forsvunne personar §§ 8](https://lovdata.no/lov/2015-05-12-27/§8) eller [9](https://lovdata.no/lov/2015-05-12-27/§9), gjelder fristen i [samme lov § 18](lov-2019-06-14-21-arveloven.md) dersom denne fristen går ut før foreldelsesfristen i [§ 71](lov-2019-06-14-21-arveloven.md).
 
 Hvis en arving er forsvunnet etter arvefallet eller er fraværende uten kjent oppholdssted, skal det settes av arv til arvingen i skifteoppgjøret etter reglene i [§§ 125](lov-2019-06-14-21-arveloven.md) og [146](lov-2019-06-14-21-arveloven.md).
 
@@ -540,7 +540,7 @@ Hvis en arving er forsvunnet etter arvefallet eller er fraværende uten kjent op
 
 Hvis en arving med urette er forbigått ved skiftet eller har fått for liten del av arven, kan arvingen innen foreldelsesfristen i [§ 71](lov-2019-06-14-21-arveloven.md) kreve arven fra dem som har mottatt den, etter reglene i [§ 70](lov-2019-06-14-21-arveloven.md).
 
-#### § 70. Krav om tilbakeføring av arv etter [§§ 67](lov-2019-06-14-21-arveloven.md), [68](lov-2019-06-14-21-arveloven.md) eller [69](lov-2019-06-14-21-arveloven.md)
+#### § 70. Krav om tilbakeføring av arv etter §§ 67, 68 eller 69
 
 Reises det krav etter [§§ 67](lov-2019-06-14-21-arveloven.md), [68](lov-2019-06-14-21-arveloven.md) eller [69](lov-2019-06-14-21-arveloven.md), er de arvingene som har mottatt for mye i arv, ansvarlige i samme forhold som deres andel av arven. Arvinger som kjente eller burde kjenne til at noen var forbigått, har solidarisk ansvar. Gjelder kravet en bestemt ting på grunnlag av et testament og rettes mot arvingen som har overtatt tingen, kan denne arvingen kreve at tapet fordeles også på de andre arvingene.
 
@@ -609,7 +609,7 @@ Hvis den avdøde ikke har arvinger etter loven eller etter testament, skal netto
 
 I særlige tilfeller kan departementet etter søknad bestemme at hele eller deler av formuen skal gå til slektninger eller andre som har stått den avdøde nær. Departementet kan i forskrift gi nærmere regler om slik fordeling av formuen.
 
-#### § 77. Avgjørelser ved skiftet når formuen skal fordeles etter [§ 76](lov-2019-06-14-21-arveloven.md)
+#### § 77. Avgjørelser ved skiftet når formuen skal fordeles etter § 76
 
 Når det er slått fast at den avdøde ikke har arvinger, jf. [§ 76](lov-2019-06-14-21-arveloven.md), treffer departementet de avgjørelsene under skiftet som ellers treffes av arvingene, slik som avgjørelser om salg av eiendeler. Departementet skal påse at utgiftene til bobehandling og gravferd blir dekket, og at det blir satt av midler til fremtidige utgifter til stell av graven. Departementet kan i forskrift gi nærmere regler om oppgavene etter denne paragrafen, herunder om utpeking av en ansvarlig for graven og bestiller av gravstellet.
 
@@ -693,7 +693,7 @@ Overtas boet til privat skifte, overlates testamentet til arvingene, men retten 
 Hvis arbeidsforholdene gjør det hensiktsmessig, kan domstollederen delegere følgende oppgaver etter denne loven til en saksbehandler ved domstolen:
 
 a. å utstede formuesfullmakter og bankboksfullmakter, jf. [§ 92](lov-2019-06-14-21-arveloven.md)
-b. å utstede skifteattester og uskifteattester, jf. [§§ 118](lov-2019-06-14-21-arveloven.md) og 97
+b. å utstede skifteattester og uskifteattester, jf. [§§ 118](lov-2019-06-14-21-arveloven.md) og [97](lov-2019-06-14-21-arveloven.md)
 c. å fastsette sikkerheten for skifteomkostningene, jf. [§ 132](lov-2019-06-14-21-arveloven.md)
 d. å oppnevne bostyrer, jf. [§ 134](lov-2019-06-14-21-arveloven.md) annet ledd.
 
@@ -787,7 +787,7 @@ Viser det seg senere at den avdøde hadde eiendeler av større verdi enn antatt,
 
 #### § 96. Melding om uskifte mv.
 
-En ektefelle eller samboer som vil gjøre bruk av retten til uskifte etter [kapittel 5](lov-2019-06-14-21-arveloven.md) eller 6, må sende melding til tingretten innen 60 dager etter dødsfallet. Retten kan fastsette en kortere eller lengre frist hvis den finner grunn til det, og forlenge en fastsatt frist. I meldingen til tingretten skal det opplyses om navn på arvingene og gis en oppstilling over arvelaterens og den lengstlevende ektefellens eller samboerens eiendeler og forpliktelser. Meldingen bør også inneholde opplysninger om arvingenes alder og adresse.
+En ektefelle eller samboer som vil gjøre bruk av retten til uskifte etter [kapittel 5](lov-2019-06-14-21-arveloven.md) eller [6](lov-2019-06-14-21-arveloven.md), må sende melding til tingretten innen 60 dager etter dødsfallet. Retten kan fastsette en kortere eller lengre frist hvis den finner grunn til det, og forlenge en fastsatt frist. I meldingen til tingretten skal det opplyses om navn på arvingene og gis en oppstilling over arvelaterens og den lengstlevende ektefellens eller samboerens eiendeler og forpliktelser. Meldingen bør også inneholde opplysninger om arvingenes alder og adresse.
 
 Hvis uskifteboet omfatter særeiemidler og ikke skal deles likt ved et senere skifte, jf. [§ 29](lov-2019-06-14-21-arveloven.md) tredje ledd første punktum, skal den lengstlevende ektefellen og arvingene gi en felles erklæring til tingretten om verdien av særeiemidlene og felleseiemidlene. Hvis den lengstlevende ektefellen og arvingene ikke blir enige om verdien, skal den lengstlevende kreve registrering og verdsettelse gjennom tingretten. I registreringen og verdsettelsen skal det også opplyses hvor mye som har vært felleseiemidler, hvor mye som har vært særeiemidler for hver av ektefellene, og hvilke forpliktelser ektefellene svarer for sammen og hver for seg. Reglene i [§ 91](lov-2019-06-14-21-arveloven.md) første ledd og tredje til sjette ledd gjelder tilsvarende.
 
@@ -811,7 +811,7 @@ Retten skal så snart det er avklart at vilkårene for uskifte er oppfylt, og st
 
 ##### § 98. Skifte av dødsbo. Skifteformene
 
-Skifte av dødsbo gjennomføres etter reglene i [kapittel 15](lov-2019-06-14-21-arveloven.md) til 17. Med dødsbo menes alle eiendelene og forpliktelsene arvelateren etterlater seg. Med skifte av dødsbo menes oppgavene som skal utføres frem til forpliktelsene i boet er dekket og eiendelene fordelt mellom arvingene.
+Skifte av dødsbo gjennomføres etter reglene i [kapittel 15](lov-2019-06-14-21-arveloven.md) til [17](lov-2019-06-14-21-arveloven.md). Med dødsbo menes alle eiendelene og forpliktelsene arvelateren etterlater seg. Med skifte av dødsbo menes oppgavene som skal utføres frem til forpliktelsene i boet er dekket og eiendelene fordelt mellom arvingene.
 
 Et dødsbo kan skiftes privat eller offentlig. Et dødsbo kan skiftes privat bare hvis ansvaret for arvelaterens forpliktelser er overtatt etter reglene i [§ 116](lov-2019-06-14-21-arveloven.md) og det ikke åpnes offentlig skifte etter reglene i [§§ 127](lov-2019-06-14-21-arveloven.md), [128](lov-2019-06-14-21-arveloven.md) eller [129](lov-2019-06-14-21-arveloven.md).
 
@@ -1258,7 +1258,7 @@ Er en arving forsvunnet eller fraværende uten kjent oppholdssted, skal det sett
 
 Tvangskraftig dom eller annet tvangsgrunnlag mot arvelateren kan tvangsfullbyrdes i boets eiendeler.
 
-I de første seks månedene etter dødsfallet kan tvangsdekning i boets eiendeler etter [tvangsfullbyrdelsesloven kapittel 8](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) til 12 bare skje med samtykke fra tingretten som behandler eller har behandlet boet.
+I de første seks månedene etter dødsfallet kan tvangsdekning i boets eiendeler etter [tvangsfullbyrdelsesloven kapittel 8](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) til [12](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) bare skje med samtykke fra tingretten som behandler eller har behandlet boet.
 
 #### III. Særlig om skiftebehandling med bostyrer
 
@@ -1509,7 +1509,7 @@ Når kjennelsen om stadfestelse er rettskraftig, skal retten dekke massekravene 
 
 Loven gjelder fra den tid[1] Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.
 
-Fra den tid loven trer i kraft, oppheves [lov 21. februar 1930](https://lovdata.no/lov/1930-02-21) om skifte og [lov 3. mars 1972 nr. 5](https://lovdata.no/lov/1972-03-03-5) om arv m.m. Forskrifter gitt i medhold av [lov 3. mars 1972 nr. 5](https://lovdata.no/lov/1972-03-03-5) om arv m.m. gjelder også etter at loven her har trådt i kraft.
+Fra den tid loven trer i kraft, oppheves [lov 21. februar 1930 om skifte](https://lovdata.no/lov/1930-02-21) og [lov 3. mars 1972 nr. 5 om arv m.m.](https://lovdata.no/lov/1972-03-03-5) Forskrifter gitt i medhold av [lov 3. mars 1972 nr. 5 om arv m.m.](https://lovdata.no/lov/1972-03-03-5) gjelder også etter at loven her har trådt i kraft.
 
 #### § 180. Overgangsregler
 
@@ -1519,11 +1519,11 @@ Reglene i [§§ 22](lov-2019-06-14-21-arveloven.md) til [25](lov-2019-06-14-21-a
 
 Et uskiftebo etter en arvelater som var død før lovens ikrafttredelse, skiftes etter reglene i denne loven hvis den lengstlevende dør eller det kreves skifte etter at loven har trådt i kraft. I et slikt uskiftebo skal også arven fordeles etter reglene i denne loven hvis den lengstlevende dør eller det kreves skifte etter at loven har trådt i kraft.
 
-Gyldigheten av en testamentarisk disposisjon skal avgjøres etter loven på det tidspunktet testamentet ble opprettet, tilbakekalt eller endret. Om en testamentarisk disposisjon ligger innenfor rammen av det arvelateren kan rå over etter reglene om pliktdelsarv, avgjøres likevel etter [§§ 50](lov-2019-06-14-21-arveloven.md) til [55 i](lov-2019-06-14-21-arveloven.md) denne loven når arvelateren dør senere enn ett år etter lovens ikrafttredelse. Dør arvelateren før dette tidspunktet, gjelder reglene i lov [3. mars 1972 nr. 5](https://lovdata.no/lov/1972-03-03-5) om arv m.m. kapittel IV.
+Gyldigheten av en testamentarisk disposisjon skal avgjøres etter loven på det tidspunktet testamentet ble opprettet, tilbakekalt eller endret. Om en testamentarisk disposisjon ligger innenfor rammen av det arvelateren kan rå over etter reglene om pliktdelsarv, avgjøres likevel etter [§§ 50](lov-2019-06-14-21-arveloven.md) til [55](lov-2019-06-14-21-arveloven.md) i denne loven når arvelateren dør senere enn ett år etter lovens ikrafttredelse. Dør arvelateren før dette tidspunktet, gjelder reglene i [lov 3. mars 1972 nr. 5 om arv m.m. kapittel IV](https://lovdata.no/lov/1972-03-03-5/kapiv).
 
-Reglene i [§ 72](lov-2019-06-14-21-arveloven.md) i denne loven og ny [§ 78](lov-2019-06-14-21-arveloven.md) a i ekteskapsloven gjelder bare når den straffbare handlingen foretas etter lovens ikrafttredelse.
+Reglene i [§ 72](lov-2019-06-14-21-arveloven.md) i denne loven og ny [§ 78 a i ekteskapsloven](lov-1991-07-04-47-ekteskapsloven.md) gjelder bare når den straffbare handlingen foretas etter lovens ikrafttredelse.
 
-Kapittel 9 i denne loven gjelder når avtalen inngås eller disposisjonen foretas etter lovens ikrafttredelse.
+[Kapittel 9](lov-2019-06-14-21-arveloven.md) i denne loven gjelder når avtalen inngås eller disposisjonen foretas etter lovens ikrafttredelse.
 
 Nytt [kapittel 18](lov-2019-06-14-21-arveloven.md) og endringen av [§ 69 i ekteskapsloven](lov-1991-07-04-47-ekteskapsloven.md) gjelder når krav om deling etter [ekteskapsloven § 57](lov-1991-07-04-47-ekteskapsloven.md) settes frem etter ikrafttredelsen av loven her.
 

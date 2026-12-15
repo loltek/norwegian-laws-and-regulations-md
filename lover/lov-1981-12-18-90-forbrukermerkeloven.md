@@ -80,7 +80,7 @@ Kongen bestemmer hvem som skal føre tilsyn med at bestemmelsene i denne lov og 
 
 Tilsynsmyndigheten skal ha adgang til ethvert sted hvor det produseres, lagres, transporteres eller omsettes varer som er merkepliktig etter forskrifter gitt i medhold av [§ 3](lov-1981-12-18-90-forbrukermerkeloven.md) og [§ 3 a](lov-1981-12-18-90-forbrukermerkeloven.md). Tilsynsmyndigheten har rett til å utta prøver til undersøkelse og kan kreve de opplysninger som er nødvendige for gjennomføring av tilsynet.
 
-Tilsyn med frivillig miljømerking av varer og tjenester er regulert i [EØS-avtalen vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20) nr. 2 a (forordning [(EF) nr. 66/2010](https://lovdata.no/eu/32010r0066*)) om EU-miljømerket artikkel 10, jf. [§ 9](lov-1992-11-27-109-eos-loven.md).
+Tilsyn med frivillig miljømerking av varer og tjenester er regulert i [EØS-avtalen vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20) nr. 2 a (forordning [(EF) nr. 66/2010](https://lovdata.no/eu/32010r0066)) om EU-miljømerket artikkel 10, jf. [§ 9](lov-1981-12-18-90-forbrukermerkeloven.md).
 
 Kongen[4] kan gi forskrifter om at prøver til undersøkelse skal stilles til rådighet og hvis nødvendig avstås vederlagsfritt til tilsynsmyndigheten. Kongen kan gi nærmere bestemmelser om at leverandør, forhandler eller importør kan pålegges å betale utgiftene til undersøkelse dersom produkter viser seg å være feilmerket.
 
@@ -108,7 +108,7 @@ For å gjennomføre Norges forpliktelser etter EØS-avtalen kan Kongen gi forskr
 
 ## § 9. EØS-ordning for frivillig miljømerking
 
-[EØS-avtalen vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20) nr. 2 a (forordning [(EF) nr. 66/2010](https://lovdata.no/eu/32010r0066*), kommisjonsforordning [(EU) nr. 782/2013](https://lovdata.no/eu/32013r0782) og kommisjonsforordning [(EU) nr. 1941/2017](https://lovdata.no/eu/32017r1941) om EU-miljømerket gjelder som lov med de tilpasninger som følger av vedlegg XX, protokoll 1 til avtalen og avtalen for øvrig.
+[EØS-avtalen vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20) nr. 2 a (forordning [(EF) nr. 66/2010](https://lovdata.no/eu/32010r0066), kommisjonsforordning [(EU) nr. 782/2013](https://lovdata.no/eu/32013r0782) og kommisjonsforordning [(EU) nr. 1941/2017](https://lovdata.no/eu/32017r1941) om EU-miljømerket gjelder som lov med de tilpasninger som følger av vedlegg XX, protokoll 1 til avtalen og avtalen for øvrig.
 
 Departementet kan ved forskrift gi nærmere bestemmelser til gjennomføring av forordningen.
 
@@ -146,7 +146,7 @@ Denne lov trer i kraft straks.
 
 ## Forordning[6]
 
-Nedenfor følger forordning [nr. 66/2010](https://lovdata.no/eu/32010r0066*) (jf. [lovens § 9](lov-1981-12-18-90-forbrukermerkeloven.md)). Forordningen foreligger ikke i EØS-tilpasset form. Som EØS-regelverk må forordningen sammenholdes med de EØS-tilpasninger som er nevnt i [lovens § 9](lov-1981-12-18-90-forbrukermerkeloven.md). I praksis innebærer det at «Fellesskapet» og «medlemsstat» i stor grad må forstås som «EØS» og «EØS-stat». Videre må det tas hensyn til at det for EFTA-statene i EØS kan gjelde særskilte prosedyrer og institusjonelle ordninger som legger kompetanse til Kommisjonen og Utvalget for miljømerking i EU (EUEB).
+Nedenfor følger forordning [nr. 66/2010](https://lovdata.no/eu/32010r0066) (jf. [lovens § 9](lov-1981-12-18-90-forbrukermerkeloven.md)). Forordningen foreligger ikke i EØS-tilpasset form. Som EØS-regelverk må forordningen sammenholdes med de EØS-tilpasninger som er nevnt i [lovens § 9](lov-1981-12-18-90-forbrukermerkeloven.md). I praksis innebærer det at «Fellesskapet» og «medlemsstat» i stor grad må forstås som «EØS» og «EØS-stat». Videre må det tas hensyn til at det for EFTA-statene i EØS kan gjelde særskilte prosedyrer og institusjonelle ordninger som legger kompetanse til Kommisjonen og Utvalget for miljømerking i EU (EUEB).
 
 ### EØS-avtalen vedlegg XX nr. 2 a (forordning (EF) nr. 66/2010 25. november 2009 om EU-miljømerket).
 
@@ -245,9 +245,9 @@ g. i størst mogleg grad prinsippet om å redusere omfanget av dyreforsøk.
 
 Kommisjonen skal avgjere, samstundes som han tek omsyn til resultatet av granskinga og fråsegna frå EUEB, kva næringsmiddel- og fôrvaregruppe som det eventuelt vil kunne utarbeidast kriterium for tildeling av EU-miljømerke for, i samsvar med framgangsmåten med forskriftsutval med kontroll som er nemnd i artikkel 16 nr. 2.
 
-6. EU-miljømerket kan ikkje tildelast varer som inneheld stoff eller preparat/blandingar som oppfyller kriteria for klassifisering som giftige, miljøfarlege, kreftframkallande, arvestoffskadelege eller reproduksjonsskadelege i samsvar med europaparlaments- og rådsforordning [(EF) nr. 1272/2008](https://lovdata.no/eu/32008r1272*) av 16. desember 2008 om klassifisering, merking og emballering av stoffer og stoffblandinger,[17] eller varer som inneheld stoff som er nemnde i artikkel 57 i europaparlaments- og rådsforordning [(EF) nr. 1907/2006](https://lovdata.no/eu/32006r1907*) av 18. desember 2006 om registrering, vurdering og godkjenning av samt begrensninger for kjemikalier (REACH), og om opprettelse av et europeisk kjemikaliebyrå.[18]
+6. EU-miljømerket kan ikkje tildelast varer som inneheld stoff eller preparat/blandingar som oppfyller kriteria for klassifisering som giftige, miljøfarlege, kreftframkallande, arvestoffskadelege eller reproduksjonsskadelege i samsvar med europaparlaments- og rådsforordning [(EF) nr. 1272/2008](https://lovdata.no/eu/32008r1272) av 16. desember 2008 om klassifisering, merking og emballering av stoffer og stoffblandinger,[17] eller varer som inneheld stoff som er nemnde i artikkel 57 i europaparlaments- og rådsforordning [(EF) nr. 1907/2006](https://lovdata.no/eu/32006r1907) av 18. desember 2006 om registrering, vurdering og godkjenning av samt begrensninger for kjemikalier (REACH), og om opprettelse av et europeisk kjemikaliebyrå.[18]
 
-7. For visse kategoriar av varer som inneheld stoff som er nemnde i nr. 6, og berre i tilfelle der det ikkje er teknisk mogleg å byte dei ut med tryggare stoff eller ta i bruk alternative materiale eller utformingar, eller for produkt som har ein vesentleg høgare samla miljøprestasjon jamført med andre varer i same kategori, kan Kommisjonen vedta tiltak med sikte på å gje unntak frå nr. 6. Det skal ikkje gjevast unntak for stoff som oppfyller kriteria i artikkel 57 i forordning [(EF) nr. 1907/2006](https://lovdata.no/eu/32006r1907*), og som er identifisert i samsvar med den framgangsmåten som det er gjort greie for i artikkel 59 nr. 1 i den nemnde forordninga, og som finst i blandingar, i ein artikkel eller i ein homogen del av ein samansett artikkel i konsentrasjonar på over 0,1 vektprosent. Dei tiltaka som er utarbeidde for å endre ikkje-grunnleggjande føresegner i denne forordninga, skal vedtakast i samsvar med framgangsmåten med forskriftsutval med kontroll som er nemnd i artikkel 16 nr. 2.
+7. For visse kategoriar av varer som inneheld stoff som er nemnde i nr. 6, og berre i tilfelle der det ikkje er teknisk mogleg å byte dei ut med tryggare stoff eller ta i bruk alternative materiale eller utformingar, eller for produkt som har ein vesentleg høgare samla miljøprestasjon jamført med andre varer i same kategori, kan Kommisjonen vedta tiltak med sikte på å gje unntak frå nr. 6. Det skal ikkje gjevast unntak for stoff som oppfyller kriteria i artikkel 57 i forordning [(EF) nr. 1907/2006](https://lovdata.no/eu/32006r1907), og som er identifisert i samsvar med den framgangsmåten som det er gjort greie for i artikkel 59 nr. 1 i den nemnde forordninga, og som finst i blandingar, i ein artikkel eller i ein homogen del av ein samansett artikkel i konsentrasjonar på over 0,1 vektprosent. Dei tiltaka som er utarbeidde for å endre ikkje-grunnleggjande føresegner i denne forordninga, skal vedtakast i samsvar med framgangsmåten med forskriftsutval med kontroll som er nemnd i artikkel 16 nr. 2.
 
 #### Art 7. Utarbeiding og revisjon av kriteria for tildeling av EU-miljømerke
 
@@ -436,7 +436,7 @@ Følgjande dokument må utarbeidast:
    - Vurdering av eventuelle spørsmål knytte til handel.
    - Analyse av kriteria for andre miljømerke.
    - Gjeldande regelverk og igangsette initiativ til regelverk knytte til produktgruppesektoren.
-   - Analyse av høve til å byte ut farlege stoff med tryggare stoff eller til å ta i bruk alternative materiale eller utformingar der dette er teknisk mogleg, særleg når det gjeld stoff som gjev svært stor grad av uro, slik det er nemnt i artikkel 57 i forordning [(EF) nr. 1907/2006](https://lovdata.no/eu/32006r1907*).
+   - Analyse av høve til å byte ut farlege stoff med tryggare stoff eller til å ta i bruk alternative materiale eller utformingar der dette er teknisk mogleg, særleg når det gjeld stoff som gjev svært stor grad av uro, slik det er nemnt i artikkel 57 i forordning [(EF) nr. 1907/2006](https://lovdata.no/eu/32006r1907).
    - Opplysningar om fellesskapsmarknaden for sektoren, medrekna salsvolum og omsetning.
    - Noverande og framtidig potensial for gjennomtrenging av marknaden for produkt som ber EU-miljømerket.
    - Omfang og overordna rekkjevidd av dei miljøverknadene som er knytte til produktgruppa, på grunnlag av nye eller eksisterande vurderingar av livssyklus. Annan vitskapleg dokumentasjon kan òg nyttast. Kritiske og kontroversielle spørsmål skal rapporterast i detalj og evaluerast.
@@ -594,7 +594,7 @@ Innleiing
 
 Det rette organet ................... (fullt namn), heretter kalla «det rette organet»,
 
-registrert i ................... (fullstendig adresse), som i denne avtala er representert av ............... ............ (namnet på den ansvarlege personen), og ....................... (fullt namn på innehavaren), i eigenskap av produsent, tilverkar, importør, tenesteytar, grossist eller detaljist med følgjande offisielle adresse ..... ............ ..... (fullstendig adresse), heretter kalla «innehavaren», representert av ....................... (namnet på den ansvarlege personen), er vortne samde om følgjande med omsyn til bruk av EU-miljømerket, i medhald av europaparlaments- og rådsforordning [(EU) nr. 66/2010](https://lovdata.no/eu/32010r0066*) av 25. november 2009 om EU-miljømerket,[22] heretter kalla «forordninga om EU-miljømerket»:
+registrert i ................... (fullstendig adresse), som i denne avtala er representert av ............... ............ (namnet på den ansvarlege personen), og ....................... (fullt namn på innehavaren), i eigenskap av produsent, tilverkar, importør, tenesteytar, grossist eller detaljist med følgjande offisielle adresse ..... ............ ..... (fullstendig adresse), heretter kalla «innehavaren», representert av ....................... (namnet på den ansvarlege personen), er vortne samde om følgjande med omsyn til bruk av EU-miljømerket, i medhald av europaparlaments- og rådsforordning [(EU) nr. 66/2010](https://lovdata.no/eu/32010r0066) av 25. november 2009 om EU-miljømerket,[22] heretter kalla «forordninga om EU-miljømerket»:
 
 **1.**
 
@@ -698,11 +698,11 @@ Etter at denne avtala har slutta å gjelde, kan innehavaren ikkje nytte EU-milj�
 
 **5.6.**
 
-Alle tvistar mellom det rette organet og innehavaren, eller alle innbyrdes klager mellom partane som vert sette fram innanfor ramma av denne avtala, og som ikkje er vortne avgjorde ved ei minneleg ordning, høyrer inn under den lovgjevinga som vert nytta i samsvar med europaparlaments- og rådsforordning [593/2008](https://lovdata.no/eu/32008r0593*) (EF) av 17. juni 2008 om hvilken lovgivning som får anvendelse på avtaleforpliktelser (Roma I)[23] og europaparlaments- og rådsforordning [(EF) nr. 864/2007](https://lovdata.no/eu/32007r0864) av 11. juli 2007 om hvilken lovgivning som får anvendelse på forpliktelser utenfor avtaleforhold (Roma II).[24]
+Alle tvistar mellom det rette organet og innehavaren, eller alle innbyrdes klager mellom partane som vert sette fram innanfor ramma av denne avtala, og som ikkje er vortne avgjorde ved ei minneleg ordning, høyrer inn under den lovgjevinga som vert nytta i samsvar med europaparlaments- og rådsforordning [593/2008](https://lovdata.no/eu/32008r0593) (EF) av 17. juni 2008 om hvilken lovgivning som får anvendelse på avtaleforpliktelser (Roma I)[23] og europaparlaments- og rådsforordning [(EF) nr. 864/2007](https://lovdata.no/eu/32007r0864) av 11. juli 2007 om hvilken lovgivning som får anvendelse på forpliktelser utenfor avtaleforhold (Roma II).[24]
 
 Dei følgjande vedlegga skal vere ein del av denne avtala:
 
-- Ein kopi av europaparlaments- og rådsforordning [(EF) nr. 66/2010](https://lovdata.no/eu/32010r0066*) av 25. november 2009 om EU-miljømerket (på det eller dei aktuelle fellesskapsspråka).
+- Ein kopi av europaparlaments- og rådsforordning [(EF) nr. 66/2010](https://lovdata.no/eu/32010r0066) av 25. november 2009 om EU-miljømerket (på det eller dei aktuelle fellesskapsspråka).
 - Produktspesifikasjonar, som minst skal innehalde detaljerte opplysningar om namnet på og/eller dei interne referansenumra til produsenten, om produksjonsstadene og om det eller dei aktuelle registreringsnumra til EU-miljømerket.
 - Ein kopi av kommisjonsvedtak (...................... om produktgruppekriterium).
 

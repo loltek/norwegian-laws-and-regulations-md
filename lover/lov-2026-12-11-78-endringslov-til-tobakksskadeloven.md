@@ -101,7 +101,7 @@ Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd.
 
 I [lov 10. februar 2017 nr. 5 om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)](lov-2017-02-10-5-endringslov-til-tobakksskadeloven.md) gjøres følgende endringer:
 
-[§ 37 a](lov-1973-03-09-14-tobakksskadeloven.md) oppheves.
+– – –
 
 ## III
 
@@ -111,4 +111,4 @@ I [lov 10. februar 2017 nr. 5 om endringer i tobakksskadeloven (gjennomføring a
 
 ## Fotnoter
 
-**1.** Fra 1. januar 2027 iflg. [res. 11 des 2026 nr. 2730](https://lovdata.no/forskrift/2026-12-11-2730) for loven [del I](https://lovdata.no/lov/2026-12-11-78/delI), med unntak av endringene i [§§ 15](lov-1973-03-09-14-tobakksskadeloven.md) og [32](lov-1973-03-09-14-tobakksskadeloven.md).
+**1.** Fra 1. januar 2027 iflg. [res. 11 des 2026 nr. 2730](https://lovdata.no/forskrift/2026-12-11-2730) for loven [del I](lov-2026-12-11-78-endringslov-til-tobakksskadeloven.md), med unntak av endringene i [§§ 15](lov-1973-03-09-14-tobakksskadeloven.md) og [32](lov-1973-03-09-14-tobakksskadeloven.md).

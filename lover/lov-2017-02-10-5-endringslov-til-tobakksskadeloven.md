@@ -80,7 +80,7 @@ Departementet kan i forskrift gi nærmere bestemmelser om gjennomføringen av ra
 
 Ny [§ 37 a](lov-1973-03-09-14-tobakksskadeloven.md) skal lyde:
 
-*Opphevet ved lov [11 des 2026 nr. 78](https://lovdata.no/lov/2026-12-11-78).*
+*Opphevet ved lov [11 des 2026 nr. 78](lov-2026-12-11-78-endringslov-til-tobakksskadeloven.md).*
 
 – – –
 
