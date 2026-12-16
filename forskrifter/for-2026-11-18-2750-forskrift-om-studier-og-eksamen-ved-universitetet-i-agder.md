@@ -37,13 +37,13 @@ s. *Praksis:* Planmessig opplæring på et praksissted hvor studenten tilegner s
 
 ### § 1-2. Virkeområde
 
-Denne forskrift gjelder alle studieprogram og emner ved Universitetet i Agder. [§ 3-9](https://lovdata.no/forskrift/2026-11-18-2750/§3-9) gjelder for doktorgradsutdanninger. [§§ 5-14](https://lovdata.no/forskrift/2026-11-18-2750/§5-14), [5-17](https://lovdata.no/forskrift/2026-11-18-2750/§5-17) og [5-18](https://lovdata.no/forskrift/2026-11-18-2750/§5-18) gjelder for eksamener eller obligatoriske aktiviteter underveis i doktorgradsutdanningen. Forskriften gjelder for forkurs for ingeniørutdanning så langt den passer uten å komme i konflikt med nasjonale bestemmelser for denne utdanningen. For eksamener som arrangeres i regi av Universitetsstudiene på Svalbard gjelder eget eksamensreglement.
+Denne forskrift gjelder alle studieprogram og emner ved Universitetet i Agder. [§ 3-9](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) gjelder for doktorgradsutdanninger. [§§ 5-14](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md), [5-17](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) og [5-18](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) gjelder for eksamener eller obligatoriske aktiviteter underveis i doktorgradsutdanningen. Forskriften gjelder for forkurs for ingeniørutdanning så langt den passer uten å komme i konflikt med nasjonale bestemmelser for denne utdanningen. For eksamener som arrangeres i regi av Universitetsstudiene på Svalbard gjelder eget eksamensreglement.
 
 ### § 1-3. Dispensasjon fra deler av forskriften
 
 (1) Universitetsstyret kan dispensere fra bestemmelser i denne forskriften i studieplan for eksternt finansierte studieprogram og emner.
 
-(2) I samsvar med universitetets strategi kan fakultetet etter søknad til universitetsstyret gis anledning til å fravike bestemmelsene i [§ 1-1 bokstav b](https://lovdata.no/forskrift/2026-11-18-2750/§1-1/bokstav/b) og [§ 5-1](https://lovdata.no/forskrift/2026-11-18-2750/§5-1) ved utprøving av nye vurderingsformer.
+(2) I samsvar med universitetets strategi kan fakultetet etter søknad til universitetsstyret gis anledning til å fravike bestemmelsene i [§ 1-1 bokstav b](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) og [§ 5-1](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) ved utprøving av nye vurderingsformer.
 
 (3) Universitetsstyret kan i andre særlige tilfelle dispensere fra andre bestemmelser i denne forskriften for ordinære studieprogram og emner.
 
@@ -75,7 +75,7 @@ I saker der beslutningsmyndighet er lagt til universitetet, treffes avgjørelser
 
 (2) Treårige studieprogram skal inneholde:
 
-a. Fordypningsenhet, jf. [§ 1-1 bokstav r](https://lovdata.no/forskrift/2026-11-18-2750/§1-1/bokstav/r) og breddeenhet, jf. [§ 1-1 bokstav q](https://lovdata.no/forskrift/2026-11-18-2750/§1-1/bokstav/q). Dette kravet gjelder likevel ikke for studieprogram med helhetlig, yrkes- eller profesjonsrettet utdanning.
+a. Fordypningsenhet, jf. [§ 1-1 bokstav r](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) og breddeenhet, jf. [§ 1-1 bokstav q](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md). Dette kravet gjelder likevel ikke for studieprogram med helhetlig, yrkes- eller profesjonsrettet utdanning.
 b. Bacheloroppgave på minst 10 studiepoeng. For bachelorprogram med fordypningsenhet skal bacheloroppgaven være inkludert i fordypningsenheten.
 c. Examen philosophicum og examen facultatum. Krav om examen facultatum gjelder ikke studieprogram med fordypning i realfag. Krav om examen philosophicum og examen facultatum kan for studieprogram med helhetlig, yrkes- eller profesjonsrettet utdanning erstattes med vitenskapsteori, etikk og innsikt i fagets/profesjonens samfunnsmessige rolle i et omfang av minst 10 studiepoeng.
 d. Kravet om bacheloroppgave gjelder ikke bachelorprogram i rettsvitenskap.
@@ -160,7 +160,7 @@ Emnene skal ha et omfang på 5, 7,5, 10, 15, 20, 25 eller 30 studiepoeng. Master
 
 ### § 3-7. Studierett
 
-(1) Med studierett menes adgang til all undervisning innen studieprogrammet eller emnet i henhold til studieplanen eller emnebeskrivelsen, samt rett og normal plikt til å gjennomføre eksamen i henhold til den vurderingsform som er fastsatt for studenter, jf. [§ 3-9 sjette ledd](https://lovdata.no/forskrift/2026-11-18-2750/§3-9/ledd/6).
+(1) Med studierett menes adgang til all undervisning innen studieprogrammet eller emnet i henhold til studieplanen eller emnebeskrivelsen, samt rett og normal plikt til å gjennomføre eksamen i henhold til den vurderingsform som er fastsatt for studenter, jf. [§ 3-9 sjette ledd](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md).
 
 (2) En student har studierett på et studieprogram vedkommende er tatt opp til når vedkommende er registrert som student eller har bekreftet sin utdanningsplan, og betalt semesteravgift første semester etter opptak. Studieretten gjelder obligatoriske emner og de valgfrie deler studenten gis adgang til.
 
@@ -168,7 +168,7 @@ Emnene skal ha et omfang på 5, 7,5, 10, 15, 20, 25 eller 30 studiepoeng. Master
 
 (4) Fakultetsstyret fastsetter kriterier for tildeling av øvrige valgemner og valgfri praksis ved adgangsbegrensning og fordeler praksisplasser.
 
-(5) Studenter beholder sin studierett inntil to år utover normert studietid. Etter søknad kan universitetet i særlige tilfelle innvilge ytterligere tre års studierett for studenter som er tatt opp til et gradsgivende studieprogram. Permisjon i henhold til [§ 3-11](https://lovdata.no/forskrift/2026-11-18-2750/§3-11) medregnes ikke. Når studieretten har gått ut, kan studenten søke nytt ordinært opptak.
+(5) Studenter beholder sin studierett inntil to år utover normert studietid. Etter søknad kan universitetet i særlige tilfelle innvilge ytterligere tre års studierett for studenter som er tatt opp til et gradsgivende studieprogram. Permisjon i henhold til [§ 3-11](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) medregnes ikke. Når studieretten har gått ut, kan studenten søke nytt ordinært opptak.
 
 (6) Studieretten opphører automatisk når studenten har fullført studieprogrammet. Etter søknad kan universitetet forlenge studieretten i ytterligere ett påfølgende år for studenter som ønsker å ta tilleggsemner eller forbedre karakter. Fakultetsstyret/styret for lærerutdanningene kan etter søknad gi studenter som har fullført et studieprogram mulighet til forbedring av karakter i emner som ikke tilbys som enkeltemne og under forutsetning av at det fortsatt tilbys eksamen i emnet.
 
@@ -181,8 +181,8 @@ Emnene skal ha et omfang på 5, 7,5, 10, 15, 20, 25 eller 30 studiepoeng. Master
 (1) En student kan miste sin studierett på et studieprogram vedkommende er tatt opp til i flg. tilfeller:
 
 a. Dersom studenten 2 år etter opptak eller senere i studieprogrammet over en periode på minst to år har bestått mindre enn 50 % av antall studiepoeng i sin utdanningsplan. Dersom studenten ikke har utdanningsplan for det aktuelle tidsrom, legges normert studieplan til grunn.
-b. Dersom en student har strøket tre ganger på samme emne og vedkommende ikke er innvilget dispensasjon til ytterligere eksamensforsøk, jf. [§ 5-2](https://lovdata.no/forskrift/2026-11-18-2750/§5-2).
-c. Dersom en student har strøket to ganger på samme praksisperiode / kliniske studieprogram, jf. [§ 5-2](https://lovdata.no/forskrift/2026-11-18-2750/§5-2), og vedkommende ikke er innvilget dispensasjon til et tredje forsøk.
+b. Dersom en student har strøket tre ganger på samme emne og vedkommende ikke er innvilget dispensasjon til ytterligere eksamensforsøk, jf. [§ 5-2](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md).
+c. Dersom en student har strøket to ganger på samme praksisperiode / kliniske studieprogram, jf. [§ 5-2](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md), og vedkommende ikke er innvilget dispensasjon til et tredje forsøk.
 d. Dersom en student etter forespørsel ikke framviser dokumenter som er grunnlag for opptak i originalversjon for kontroll.
 
 (2) Ved vurdering av om en student skal miste studieretten etter punkt 1 bokstav a, skal det legges vekt på hvilke grunner studenten har for ikke å ha avlagt eksamener i samsvar med utdanningsplanen eller studieplanen.
@@ -259,7 +259,7 @@ Eventuelt krav om obligatorisk frammøte til undervisning, gruppesamlinger og pr
 
 (4) Vedtak fattes før semesterstart eller snarest mulig etter at behovet oppsto. For studenter med permanent tilretteleggingsbehov kan vedtak fattes for hele studieløpet.
 
-(5) Tilrettelegging ved vurdering behandles etter [§ 5-14](https://lovdata.no/forskrift/2026-11-18-2750/§5-14).
+(5) Tilrettelegging ved vurdering behandles etter [§ 5-14](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md).
 
 ### § 4-4. Fritak fra obligatorisk undervisning
 
@@ -283,7 +283,7 @@ Eventuelt krav om obligatorisk frammøte til undervisning, gruppesamlinger og pr
 
 ### § 5-2. Antall eksamensforsøk
 
-(1) Det er ikke anledning til å fremstille seg til eksamen i samme emne mer enn tre ganger ved Universitetet i Agder. Dette gjelder selv om studenten har fått nytt opptak. Emner med tilsvarende faglig innhold, regnes som samme emne. I særlige tilfelle kan universitetet etter søknad gi dispensasjon til et fjerde eksamensforsøk. Bestemmelsen i dette ledd gjelder tilsvarende for obligatoriske aktiviteter som er vilkår for å gå opp til eksamen, jf. [§ 1-1](https://lovdata.no/forskrift/2026-11-18-2750/§1-1) f. For gjentak av masteroppgave gjelder [§ 5-11](https://lovdata.no/forskrift/2026-11-18-2750/§5-11). For gjentak av bacheloroppgaver og andre oppgaver, gjelder i tillegg [§ 5-11](https://lovdata.no/forskrift/2026-11-18-2750/§5-11).
+(1) Det er ikke anledning til å fremstille seg til eksamen i samme emne mer enn tre ganger ved Universitetet i Agder. Dette gjelder selv om studenten har fått nytt opptak. Emner med tilsvarende faglig innhold, regnes som samme emne. I særlige tilfelle kan universitetet etter søknad gi dispensasjon til et fjerde eksamensforsøk. Bestemmelsen i dette ledd gjelder tilsvarende for obligatoriske aktiviteter som er vilkår for å gå opp til eksamen, jf. [§ 1-1](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) f. For gjentak av masteroppgave gjelder [§ 5-11](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md). For gjentak av bacheloroppgaver og andre oppgaver, gjelder i tillegg [§ 5-11](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md).
 
 (2) Gjentakskvote for studieprogrammer i rettsvitenskap
 
@@ -303,11 +303,11 @@ c. For Examen philosophicum og spesialemner i tredje semester i masterprogrammet
 
 (1) Tid og sted for eksamen fastsettes og kunngjøres av universitetet. Alle eksamenskandidater er selv ansvarlige for å holde seg orientert om tid og sted for eksamen.
 
-(2) For å få adgang til eksamen må eksamenskandidatene være registrert og oppmeldt til eksamen, jf. [§ 3-9](https://lovdata.no/forskrift/2026-11-18-2750/§3-9), samt oppfylle eventuelle krav til forkunnskaper, progresjon og vilkår for å gå opp til eksamen som er fastsatt i studieplanen. Fakultetsstyret avgjør hvilke studenter som ikke gis adgang til eksamen på grunnlag av manglende forkunnskaper eller progresjon. Universitetet avgjør hvilke studenter som ikke gis adgang til eksamen på grunnlag av manglende godkjente vilkår for å gå opp til eksamen. Fakultetsstyret kan i særlige tilfelle etter søknad gjøre unntak fra bestemmelser om forkunnskapskrav og krav til progresjon. Vedtak om unntak fra eventuelle krav til progresjon i lærerutdanningene fattes av styret for lærerutdanningene.
+(2) For å få adgang til eksamen må eksamenskandidatene være registrert og oppmeldt til eksamen, jf. [§ 3-9](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md), samt oppfylle eventuelle krav til forkunnskaper, progresjon og vilkår for å gå opp til eksamen som er fastsatt i studieplanen. Fakultetsstyret avgjør hvilke studenter som ikke gis adgang til eksamen på grunnlag av manglende forkunnskaper eller progresjon. Universitetet avgjør hvilke studenter som ikke gis adgang til eksamen på grunnlag av manglende godkjente vilkår for å gå opp til eksamen. Fakultetsstyret kan i særlige tilfelle etter søknad gjøre unntak fra bestemmelser om forkunnskapskrav og krav til progresjon. Vedtak om unntak fra eventuelle krav til progresjon i lærerutdanningene fattes av styret for lærerutdanningene.
 
-(3) For å få adgang til justerende muntlig eksamen, jf. [§ 5-16 femte ledd](https://lovdata.no/forskrift/2026-11-18-2750/§5-16/ledd/5), må eksamenskandidaten ha bestått forutgående skriftlig eller utøvende eksamen.
+(3) For å få adgang til justerende muntlig eksamen, jf. [§ 5-16 femte ledd](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md), må eksamenskandidaten ha bestått forutgående skriftlig eller utøvende eksamen.
 
-(4) For adgang til ny, utsatt og ekstraordinær eksamen gjelder i tillegg bestemmelsene i [§ 5-10](https://lovdata.no/forskrift/2026-11-18-2750/§5-10).
+(4) For adgang til ny, utsatt og ekstraordinær eksamen gjelder i tillegg bestemmelsene i [§ 5-10](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md).
 
 ### § 5-4. Trekk fra eksamen
 
@@ -359,7 +359,7 @@ Ordinær eksamen gjennomføres med den vurderingsform og i det semester som er a
 
 (6) Sensorene i fellesskap er ansvarlig for planlegging og gjennomføring av muntlig eksamen i henhold til bestemmelser i denne forskriften, emnebeskrivelsen og eventuelle retningslinjer fastsatt av fakultetsstyret.
 
-(7) Der hvor endelig karakter fastsettes ved justerende muntlig eksamen, jf. [§ 5-16 femte ledd](https://lovdata.no/forskrift/2026-11-18-2750/§5-16/ledd/5), skal det gå minimum 24 timer fra sensuren for skriftlig eller utøvende del er offentliggjort til muntlig eksamen starter. Fakultetsstyret selv kan bestemme at for bachelor- eller masteroppgaver med justerende muntlig eksamen skal sensuren for skriftlig eller utøvende bachelor- eller masteroppgave offentliggjøres samtidig med den endelige karakteren. Det skal da kunngjøres minimum 24 timer før muntlig eksamen hvorvidt skriftlig eller utøvende del er vurdert til bestått karakter.
+(7) Der hvor endelig karakter fastsettes ved justerende muntlig eksamen, jf. [§ 5-16 femte ledd](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md), skal det gå minimum 24 timer fra sensuren for skriftlig eller utøvende del er offentliggjort til muntlig eksamen starter. Fakultetsstyret selv kan bestemme at for bachelor- eller masteroppgaver med justerende muntlig eksamen skal sensuren for skriftlig eller utøvende bachelor- eller masteroppgave offentliggjøres samtidig med den endelige karakteren. Det skal da kunngjøres minimum 24 timer før muntlig eksamen hvorvidt skriftlig eller utøvende del er vurdert til bestått karakter.
 
 ### § 5-8. Gjennomføring av praksis
 
@@ -385,7 +385,7 @@ Ordinær eksamen gjennomføres med den vurderingsform og i det semester som er a
 
 (1) Ny og utsatt eksamen
 
-a. Eksamenskandidater som ikke består ordinær eksamen, har krav på ny eksamen. Dokumentert trekk under eksamen, jf. [§ 5-4](https://lovdata.no/forskrift/2026-11-18-2750/§5-4), regnes som ikke bestått.
+a. Eksamenskandidater som ikke består ordinær eksamen, har krav på ny eksamen. Dokumentert trekk under eksamen, jf. [§ 5-4](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md), regnes som ikke bestått.
 b. Utsatt eksamen arrangeres for eksamenskandidater som har gyldig fravær ved ordinær eksamen. Som gyldig fravær regnes sykdom eller annen tvingende fraværsgrunn. Som gyldig fravær ved ordinær eksamen regnes også fravær som følge av gyldig fravær i praksis. Dette gjelder der praksis er et vilkår for å gå opp til eksamen i emnet og det ikke er mulig å fullføre påbegynt praksisperiode eller å gjennomføre ny praksisperiode før eksamen. Universitetet avgjør i hvert enkelt tilfelle hva som kan godkjennes som gyldig fravær. Annen fraværsgrunn enn sykdom godkjennes bare i særlige tilfelle. Fraværet skal være dokumentert med legeattest eller annen dokumentasjon som må være datert senest eksamensdagen. Dokumentasjonen skal være levert universitetet senest syv dager etter at eksamen skulle vært avlagt/syv dager etter frist for innlevering av skriftlig arbeid. Universitetet kan i særlige tilfelle dispensere fra disse fristene. Dersom en besvarelse er levert til sensurering, kan studenter i ettertid ikke påberope seg sykdom.
 c. Eksamenskandidater som bestod siste ordinære eksamen har adgang til ny eller utsatt eksamen dersom slik eksamen arrangeres. Studenter som ikke møtte ved siste ordinære eksamen, har ikke adgang til ny/utsatt eksamen.
 d. Eksamenskandidater har ikke krav på ny eller utsatt mappeeksamen. Det skal fremgå av emnebeskrivelse om, og eventuelt hvordan, det gjennomføres ny/utsatt eksamen ved mappeeksamen.
@@ -408,7 +408,7 @@ a. Det arrangeres inntil to ekstraordinære eksamener når et emne opphører. Si
 b. Det arrangeres ikke ny eller utsatt eksamen etter ekstraordinær eksamen.
 c. Reglene om ekstraordinær eksamen gjelder vilkår for å gå opp til eksamen så langt det er praktisk mulig.
 
-(4) Øvrige eksamener: Universitetet kan i andre særlige tilfelle vedta at det skal arrangeres ytterligere eksamener enn det som følger av denne paragrafen og [§ 5-5](https://lovdata.no/forskrift/2026-11-18-2750/§5-5). Avgjørelsen tas i samarbeid med berørte fakulteter. For adgang til slik eksamen gjelder tilsvarende bestemmelse som ved ordinær eksamen.
+(4) Øvrige eksamener: Universitetet kan i andre særlige tilfelle vedta at det skal arrangeres ytterligere eksamener enn det som følger av denne paragrafen og [§ 5-5](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md). Avgjørelsen tas i samarbeid med berørte fakulteter. For adgang til slik eksamen gjelder tilsvarende bestemmelse som ved ordinær eksamen.
 
 (5) Pensum. Vurderingsform: Eksamen etter denne paragrafen skal gjennomføres med samme pensum som ved siste ordinære eksamen. Så langt det er praktisk mulig, gjennomføres eksamen også med samme vurderingsform som ved siste ordinære eksamen. I særlige tilfeller kan fakultetsstyret vedta alternativ vurderingsform for ny, utsatt og ekstraordinær eksamen.
 
@@ -463,7 +463,7 @@ h. I særlige tilfelle kan andre ordninger enn de som er nevnt i denne paragraf 
 
 (5) Tilretteleggingen skal ikke redusere de faglige kravene.
 
-(6) Tilrettelegging ved undervisning og praksis behandles etter [§ 4-3](https://lovdata.no/forskrift/2026-11-18-2750/§4-3).
+(6) Tilrettelegging ved undervisning og praksis behandles etter [§ 4-3](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md).
 
 ### § 5-15. Ikke offentlige eksamener
 
@@ -577,7 +577,7 @@ Studenter kan klage individuelt på karakter ved gruppeeksamen. Eventuell endrin
 
 (1) Konsekvenser av fusk eller forsøk på fusk eller medvirkning til dette reguleres av [lov om universiteter og høyskoler § 12-4](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md).
 
-(2) Som fusk eller forsøk på fusk ved eksamen eller ved obligatoriske aktiviteter som vilkår for å gå opp til eksamen, jf. [§ 1-1](https://lovdata.no/forskrift/2026-11-18-2750/§1-1) f, regnes bl.a.:
+(2) Som fusk eller forsøk på fusk ved eksamen eller ved obligatoriske aktiviteter som vilkår for å gå opp til eksamen, jf. [§ 1-1](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) f, regnes bl.a.:
 
 - å ha ulovlige hjelpemidler tilgjengelig under eksamen
 - å presentere andres arbeid som sitt eget
@@ -609,7 +609,7 @@ Studenter kan klage individuelt på karakter ved gruppeeksamen. Eventuell endrin
 
 ### § 7-1. Vitnemål. Karakterutskrift
 
-(1) Universitetet utsteder vitnemål for fullført grad eller yrkesutdanning, med de begrensninger som framgår av [§ 2-4](https://lovdata.no/forskrift/2026-11-18-2750/§2-4) For øvrige studieprogram utstedes karakterutskrift. Utstedelse av vitnemål forutsetter at minst 60 av studiepoengene som skal inngå i beregningsgrunnlaget, er avlagt ved Universitetet i Agder, jf. [lov om universiteter og høyskoler § 11-12](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md). Universitetsstyret kan gjøre unntak fra dette kravet for fellesgrader. Vitnemål utstedes normalt på norsk. Universitetet avgjør om det for studieprogram som tilbys på engelsk, skal utstedes vitnemål på norsk eller engelsk.
+(1) Universitetet utsteder vitnemål for fullført grad eller yrkesutdanning, med de begrensninger som framgår av [§ 2-4](for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder.md) For øvrige studieprogram utstedes karakterutskrift. Utstedelse av vitnemål forutsetter at minst 60 av studiepoengene som skal inngå i beregningsgrunnlaget, er avlagt ved Universitetet i Agder, jf. [lov om universiteter og høyskoler § 11-12](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md). Universitetsstyret kan gjøre unntak fra dette kravet for fellesgrader. Vitnemål utstedes normalt på norsk. Universitetet avgjør om det for studieprogram som tilbys på engelsk, skal utstedes vitnemål på norsk eller engelsk.
 
 (2) Det kan bare gis hovedkarakter for gradsgivende studieprogram. Dersom det gis hovedkarakter, skal dette framgå av studieplanen. Det regnes ikke ut hovedkarakter når det i utregningsgrunnlaget inngår eksamener med ulike karakterskalaer eller dersom mer enn 10 % av studiepoengene er vurdert med bestått/ikke bestått.
 

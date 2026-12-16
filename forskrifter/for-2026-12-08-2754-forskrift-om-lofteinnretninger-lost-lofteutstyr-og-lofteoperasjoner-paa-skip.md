@@ -181,12 +181,12 @@ b. NDT av alle løfteører og bjelker utformet for løft, hvor det utføres stik
 
 ### § 14. Andre løfteinnretninger enn de som omfattes av §§ 4 til 13
 
-(1) Andre løfteinnretninger som ikke er omfattet av [§§ 4](https://lovdata.no/forskrift/2026-12-08-2754/§4) til [13](https://lovdata.no/forskrift/2026-12-08-2754/§13), skal være konstruert i samsvar med ett av følgende alternativer:
+(1) Andre løfteinnretninger som ikke er omfattet av [§§ 4](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) til [13](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md), skal være konstruert i samsvar med ett av følgende alternativer:
 
 a. standard fra et anerkjent klasseselskap
 b. annen anerkjent standard. Det skal gjøres tiltak for å hensynta et maritimt bruksområde dersom den anerkjente standarden ikke er utviklet for maritimt bruk.
 
-(2) Andre løfteinnretninger enn de som omfattes av [§§ 4](https://lovdata.no/forskrift/2026-12-08-2754/§4) til [13](https://lovdata.no/forskrift/2026-12-08-2754/§13), skal gjennomgå sakkyndig førstegangskontroll før de tas i bruk.
+(2) Andre løfteinnretninger enn de som omfattes av [§§ 4](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) til [13](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md), skal gjennomgå sakkyndig førstegangskontroll før de tas i bruk.
 
 ## Kapittel 3. Bruk av ståltau eller fibertau
 
@@ -246,7 +246,7 @@ h. bruke oppdaterte sjekklister og prosedyrer for kontroll av dekkskraner og and
 
 (5) Travers, kranbane, kranskinne og bæreplater og endekneplater for kranbanen skal gjennomgå førstegangskontroll etter at gravemaskinen er montert, og deretter årlig kontroll og 5-årlig kontroll av sakkyndig virksomhet type 1 eller type 2.
 
-(6) Andre løfteinnretninger enn de som omfattes av [§§ 4](https://lovdata.no/forskrift/2026-12-08-2754/§4) til [13](https://lovdata.no/forskrift/2026-12-08-2754/§13), skal gjennomgå førstegangskontroll, årlig kontroll og 5-årlig kontroll av sakkyndig virksomhet type 1 eller type 2.
+(6) Andre løfteinnretninger enn de som omfattes av [§§ 4](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) til [13](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md), skal gjennomgå førstegangskontroll, årlig kontroll og 5-årlig kontroll av sakkyndig virksomhet type 1 eller type 2.
 
 ### § 20. Rederiets ansvar knyttet til sakkyndige kontroller
 
@@ -278,7 +278,7 @@ h. bruke oppdaterte sjekklister og prosedyrer for kontroll av dekkskraner og and
 
 (2) Den 5-årlige kontrollen skal minst omfatte at alle komponenter skal kunne besiktiges for strekk, slitasje, tæring, brudd- og sprekkdannelser.
 
-(3) Etter undersøkelse i samsvar med første og andre ledd skal løfteinnretningen prøvebelastes og kontrolleres i samsvar med [§ 21](https://lovdata.no/forskrift/2026-12-08-2754/§21).
+(3) Etter undersøkelse i samsvar med første og andre ledd skal løfteinnretningen prøvebelastes og kontrolleres i samsvar med [§ 21](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md).
 
 ### § 24. Kontroll av løst løfteutstyr
 
@@ -301,15 +301,15 @@ b. verifikasjon av sertifikat fra produsenten som bekrefter et kontrollomfang i 
 
 ### § 25. Kontroll av løfteinnretninger etter skader eller overbelastning
 
-(1) Følgende løfteinnretninger skal gjennomgå ny sakkyndig kontroll etter [§ 21](https://lovdata.no/forskrift/2026-12-08-2754/§21) dersom disse har blitt utsatt for skade eller overbelastning:
+(1) Følgende løfteinnretninger skal gjennomgå ny sakkyndig kontroll etter [§ 21](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) dersom disse har blitt utsatt for skade eller overbelastning:
 
 a. dekkskraner
 b. offshorekraner
 c. traverskraner og A-rammer
 d. gravemaskinens travers, kranbane, kranskinne, bæreplater og endekneplater for kranbanen
-e. andre løfteinnretninger enn de som omfattes av [§§ 4](https://lovdata.no/forskrift/2026-12-08-2754/§4) til [13](https://lovdata.no/forskrift/2026-12-08-2754/§13).
+e. andre løfteinnretninger enn de som omfattes av [§§ 4](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) til [13](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md).
 
-(2) Dersom løftearrangement for ROV eller hivkompensert gangbro har blitt utsatt for skade eller overbelastning og det ikke foreligger spesifikke krav til førstegangskontroll fra anerkjent klasseselskap eller produsent, skal disse gjennomgå ny sakkyndig kontroll etter [§ 21](https://lovdata.no/forskrift/2026-12-08-2754/§21).
+(2) Dersom løftearrangement for ROV eller hivkompensert gangbro har blitt utsatt for skade eller overbelastning og det ikke foreligger spesifikke krav til førstegangskontroll fra anerkjent klasseselskap eller produsent, skal disse gjennomgå ny sakkyndig kontroll etter [§ 21](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md).
 
 (3) Etter skade eller overbelastning skal løfteinnretninger som ikke er underlagt krav om sakkyndig kontroll gjennomgå ny kontroll i samsvar med produsentens anbefaling. Kontrollen skal utføres av en person eller virksomhet som rederiet anser kompetent.
 
@@ -321,15 +321,15 @@ e. andre løfteinnretninger enn de som omfattes av [§§ 4](https://lovdata.no/f
 
 (2) Ved enhver modifisering av løfteinnretninger skal brukermanualen oppdateres.
 
-(3) Følgende løfteinnretninger skal gjennomgå ny kontroll etter [§ 21](https://lovdata.no/forskrift/2026-12-08-2754/§21) dersom disse har blitt modifisert:
+(3) Følgende løfteinnretninger skal gjennomgå ny kontroll etter [§ 21](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) dersom disse har blitt modifisert:
 
 a. dekkskraner
 b. offshorekraner
 c. traverskraner og A-rammer
 d. gravemaskinens travers, kranbane, kranskinne, bæreplater og endekneplater for kranbanen
-e. andre løfteinnretninger enn de som omfattes av [§§ 4](https://lovdata.no/forskrift/2026-12-08-2754/§4) til [13](https://lovdata.no/forskrift/2026-12-08-2754/§13).
+e. andre løfteinnretninger enn de som omfattes av [§§ 4](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) til [13](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md).
 
-(4) Dersom løftearrangement for ROV eller hivkompensert gangbro har blitt modifisert og det ikke foreligger spesifikke krav til førstegangskontroll fra anerkjent klasseselskap eller produsent, skal disse gjennomgå ny kontroll etter [§ 21](https://lovdata.no/forskrift/2026-12-08-2754/§21).
+(4) Dersom løftearrangement for ROV eller hivkompensert gangbro har blitt modifisert og det ikke foreligger spesifikke krav til førstegangskontroll fra anerkjent klasseselskap eller produsent, skal disse gjennomgå ny kontroll etter [§ 21](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md).
 
 (5) Etter modifisering skal løfteinnretninger som ikke er underlagt krav om sakkyndig kontroll, gjennomgå ny kontroll i samsvar med produsentens anbefaling. Kontrollen skal utføres av en person eller virksomhet som rederiet anser kompetent.
 
@@ -461,9 +461,9 @@ d. utløpsdatoen for en innvilget dispensasjon i tilfeller der 5-årlig sertifik
 
 ### § 39. Alternative krav for skip med sikkerhetssertifikat for passasjerskip eller lasteskip
 
-(1) Som alternativ til kravene i [§ 24 fjerde ledd](https://lovdata.no/forskrift/2026-12-08-2754/§24/ledd/4) kan årlig kontroll av løst løfteutstyr på skip med sikkerhetssertifikat for passasjerskip eller lasteskip utføres av en person som rederiet anser kompetent, og som har opplæring for å utføre en slik kontroll.
+(1) Som alternativ til kravene i [§ 24 fjerde ledd](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) kan årlig kontroll av løst løfteutstyr på skip med sikkerhetssertifikat for passasjerskip eller lasteskip utføres av en person som rederiet anser kompetent, og som har opplæring for å utføre en slik kontroll.
 
-(2) Som alternativ til kompetansebevis etter [§§ 27](https://lovdata.no/forskrift/2026-12-08-2754/§27) og [32](https://lovdata.no/forskrift/2026-12-08-2754/§32), kan dokumentert opplæring på skip med sikkerhetssertifikat for passasjerskip eller lasteskip utføres av en person som rederiet anser kompetent.
+(2) Som alternativ til kompetansebevis etter [§§ 27](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) og [32](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md), kan dokumentert opplæring på skip med sikkerhetssertifikat for passasjerskip eller lasteskip utføres av en person som rederiet anser kompetent.
 
 ### § 40. Lasteskip i havbruksnæringen
 
@@ -489,15 +489,15 @@ c. dimensjonert for alle laster i alle posisjoner. Begrensninger skal ha elektro
 
 ### § 42. Alternative krav for fiskefartøy med største lengde under 15 meter
 
-(1) Som alternativ til kravene i [§ 19](https://lovdata.no/forskrift/2026-12-08-2754/§19) om at årlig kontroll skal utføres av sakkyndig virksomhet, kan årlig kontroll av løfteinnretninger på fiskefartøy med største lengde under 15 meter utføres av skipsfører dersom rederiet anser personen som kompetent. Kontrollomfanget skal være i samsvar med [§ 22](https://lovdata.no/forskrift/2026-12-08-2754/§22).
+(1) Som alternativ til kravene i [§ 19](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) om at årlig kontroll skal utføres av sakkyndig virksomhet, kan årlig kontroll av løfteinnretninger på fiskefartøy med største lengde under 15 meter utføres av skipsfører dersom rederiet anser personen som kompetent. Kontrollomfanget skal være i samsvar med [§ 22](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md).
 
 (2) På fiskefartøy med største lengde 10,67 til 15 meter skal sakkyndig virksomhet utføre enten den andre eller den tredje årlige kontrollen dersom skipsfører har utført den årlige kontrollen etter første ledd.
 
-(3) Som alternativ til kravet i [§ 24 fjerde ledd](https://lovdata.no/forskrift/2026-12-08-2754/§24/ledd/4) om at løst løfteutstyr skal gjennomgå årlig kontroll utført av en person med kontrollørbeviset G11K, kan årlig kontroll av løst løfteutstyr på fiskefartøy med største lengde under 15 meter utføres av skipsfører dersom rederiet anser personen som kompetent.
+(3) Som alternativ til kravet i [§ 24 fjerde ledd](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) om at løst løfteutstyr skal gjennomgå årlig kontroll utført av en person med kontrollørbeviset G11K, kan årlig kontroll av løst løfteutstyr på fiskefartøy med største lengde under 15 meter utføres av skipsfører dersom rederiet anser personen som kompetent.
 
 (4) På fiskefartøy med største lengde 10,67 til 15 meter skal person med kontrollørbeviset G11K utføre enten den andre eller den tredje årlige kontrollen av løst løfteutstyr dersom skipsfører har utført den årlige kontrollen etter tredje ledd.
 
-(5) På fiskefartøy med største lengde under 15 meter er det ikke krav om kompetansebevis etter [§§ 27](https://lovdata.no/forskrift/2026-12-08-2754/§27) eller [28](https://lovdata.no/forskrift/2026-12-08-2754/§28) for fører av løfteinnretninger med løftekapasitet inntil 500 kg og 2 tonnmeter.
+(5) På fiskefartøy med største lengde under 15 meter er det ikke krav om kompetansebevis etter [§§ 27](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) eller [28](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) for fører av løfteinnretninger med løftekapasitet inntil 500 kg og 2 tonnmeter.
 
 (6) Det skal foreligge en sjekkliste etter alle kontroller som er utført av skipsfører, hvor det kommer frem hva som er utført. Sjekklistene skal kunne legges frem for sakkyndige virksomheter når de skal utføre kontroll.
 
@@ -560,7 +560,7 @@ Nåværende [§ 7 tredje ledd](for-1987-06-15-507-forskrift-om-sikkerhetstiltak-
 
 (2) Atkomsten skal så langt det er praktisk mulig være atskilt fra lukeåpninger.
 
-(3) I stedet for krav som følger av et anerkjent klassifikasjonsselskaps regler om skansekledning og rekkverk jf. [§ 3](https://lovdata.no/forskrift/2026-12-08-2754/§3) eller [§ 4](https://lovdata.no/forskrift/2026-12-08-2754/§4), kan Sjøfartsdirektoratet godta at skip med største lengde under 15 meter har 750 millimeter høyde på skansekledninger eller tilsvarende faste rekkverk på alle utsatte deler av fribords- og overbygningsdekk, når det godtgjøres at kompenserende tiltak vil opprettholde samme sikkerhetsnivå.
+(3) I stedet for krav som følger av et anerkjent klassifikasjonsselskaps regler om skansekledning og rekkverk jf. [§ 3](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) eller [§ 4](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md), kan Sjøfartsdirektoratet godta at skip med største lengde under 15 meter har 750 millimeter høyde på skansekledninger eller tilsvarende faste rekkverk på alle utsatte deler av fribords- og overbygningsdekk, når det godtgjøres at kompenserende tiltak vil opprettholde samme sikkerhetsnivå.
 
 (4) En bemannet lekter skal ha fast rekkverk på utsatte steder hvor personer ferdes.
 

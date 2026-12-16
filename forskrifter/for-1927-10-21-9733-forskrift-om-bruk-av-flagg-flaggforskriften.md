@@ -41,7 +41,7 @@ Postførende fartøier kan bruke postflagg bare når skibet er norsk og rederiet
 
 Ved utstillinger, dyrskuer, fester o.lign., som ikke arrangeres av staten, må statsflagg ikke benyttes.
 
-***Endres** ved forskrift [11 des 2026 nr. 2731](https://lovdata.no/forskrift/2026-12-11-2731) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [11 des 2026 nr. 2731](for-2026-12-11-2731-endr-i-flaggforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 4.
 
@@ -72,7 +72,7 @@ Dessuten kan der også flagges med statsflagg ved andre høytidelige og festlige
 
 Derimot må statsflagget ikke heises ved høytideligheter av helt privat karakter uten i forbindelse med vedkommende statsinstitusjons utøvende virksomhet.
 
-*Endret ved [forskrift 3 des 2004 nr. 1542](https://lovdata.no/forskrift/2004-12-03-1542) (i kraft 1 jan 2005). **Endres** ved forskrift [11 des 2026 nr. 2731](https://lovdata.no/forskrift/2026-12-11-2731) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 3 des 2004 nr. 1542](https://lovdata.no/forskrift/2004-12-03-1542) (i kraft 1 jan 2005). **Endres** ved forskrift [11 des 2026 nr. 2731](for-2026-12-11-2731-endr-i-flaggforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 5.
 

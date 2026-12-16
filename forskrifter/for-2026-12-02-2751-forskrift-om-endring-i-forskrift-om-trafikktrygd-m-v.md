@@ -45,7 +45,7 @@ Forsikringstakeren har rett til når som helst å anmode om en erklæring om tre
 
 Trafikkforsikringsforeningen anerkjennes som erstatningsorgan i henhold til direktiv [2009/103/EF](https://lovdata.no/eu/32009l0103) artikkel 24.
 
-Ny § 1h skal lyde:
+Ny [§ 1h](for-1974-04-01-3-forskrift-om-trafikktrygd.md) skal lyde:
 
 Trafikkforsikringsforeningen har oppgaven som erstatningsorgan i tilfeller av insolvens i forsikringsforetak etter direktiv [(EU) 2021/2118](https://lovdata.no/eu/32021l2118) artikkel 10a og artikkel 25a og har myndighet til å forhandle om og inngå slik avtale som nevnt i artikkel 10a nr. 13 og artikkel 25a nr. 13. Tidspunktet da forsikringsforetaket ble gjenstand for konkursbehandling, eller avvikling som definert i artikkel 268 nr. 1 bokstav d) i direktiv [2009/138/EF](https://lovdata.no/eu/32009l0138) (Solvens II-direktivet) er avgjørende for når erstatningsorganets ansvar inntrer.
 

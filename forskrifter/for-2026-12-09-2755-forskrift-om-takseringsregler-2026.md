@@ -21,7 +21,7 @@ Er ikke annet bestemt i [skatteloven](../lover/lov-1999-03-26-14-skatteloven.md)
 
 Boligeiendommer (herunder i boligselskap som omfattes av [skatteloven § 7-3](../lover/lov-1999-03-26-14-skatteloven.md)) formuesverdsettes etter reglene i [skatteloven § 4-10](../lover/lov-1999-03-26-14-skatteloven.md).
 
-Bolig- og fritidseiendommer i utlandet og på Svalbard verdsettes etter de regler som gjelder for fritidseiendommer i Norge. Om fritidseiendommer leid ut i eierens næringsvirksomhet, se [§ 2-1-1](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-1).
+Bolig- og fritidseiendommer i utlandet og på Svalbard verdsettes etter de regler som gjelder for fritidseiendommer i Norge. Om fritidseiendommer leid ut i eierens næringsvirksomhet, se [§ 2-1-1](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 For fritidseiendommer (herunder i boligselskap som omfattes av [skatteloven § 7-3](../lover/lov-1999-03-26-14-skatteloven.md)) skal det ikke foretas noen generell økning av formuesverdiene for inntektsåret 2026. Dette gjelder også for fritidseiendommer på Svalbard og i utlandet.
 
@@ -65,11 +65,11 @@ Har kjøretøyet av spesielle grunner gått særskilt ned i verdi, kan verdien s
 
 ### § 1-1-4. Campingvogner
 
-Campingvogner verdsettes med utgangspunkt i campingvognens listepris som ny etter skalaen i [§ 1-1-3](https://lovdata.no/forskrift/2026-12-09-2755/§1-1-3).
+Campingvogner verdsettes med utgangspunkt i campingvognens listepris som ny etter skalaen i [§ 1-1-3](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 1-1-5. Lystfartøy
 
-Båt med antatt salgsverdi (medregnet motor og fast utstyr) på kr 50 000 eller høyere, regnes som lystfartøy. Formuesverdien kan i utgangspunktet settes til 75 prosent av forsikringssummen eller antatt salgsverdi. For båt med antatt salgsverdi på mindre enn kr 50 000, se [§ 1-1-6](https://lovdata.no/forskrift/2026-12-09-2755/§1-1-6).
+Båt med antatt salgsverdi (medregnet motor og fast utstyr) på kr 50 000 eller høyere, regnes som lystfartøy. Formuesverdien kan i utgangspunktet settes til 75 prosent av forsikringssummen eller antatt salgsverdi. For båt med antatt salgsverdi på mindre enn kr 50 000, se [§ 1-1-6](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 1-1-6. Innbo og annet løsøre som ikke gir inntekt
 
@@ -81,13 +81,13 @@ Innbo og annet løsøre (unntatt motorkjøretøy, campingvogn og lystfartøy, so
 
 Er forsikringssummen ikke kjent, for eksempel ved kollektiv hjemforsikring, eller når innbo og løsøre ikke er forsikret, kan antatt gjenanskaffelsesverdi tre i stedet for forsikringssummen ved beregningen ovenfor.
 
-Formue som faller inn under [§ 1-1-6](https://lovdata.no/forskrift/2026-12-09-2755/§1-1-6), er bare skattepliktig med den del av samlet verdi som overstiger kr 100 000, jf. [skatteloven § 4-20 første ledd bokstav b](../lover/lov-1999-03-26-14-skatteloven.md).
+Formue som faller inn under [§ 1-1-6](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md), er bare skattepliktig med den del av samlet verdi som overstiger kr 100 000, jf. [skatteloven § 4-20 første ledd bokstav b](../lover/lov-1999-03-26-14-skatteloven.md).
 
 ### § 1-1-7. Festeavgift til bolig- og fritidsformål
 
-Formuesverdien av bortfesters krav på festeavgift beregnes ved å multiplisere den årlige festeavgiften med en kapitaliseringsfaktor, se [§ 2-1-5](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-5).
+Formuesverdien av bortfesters krav på festeavgift beregnes ved å multiplisere den årlige festeavgiften med en kapitaliseringsfaktor, se [§ 2-1-5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
-Fester kan kreve fradrag for beregnet festeavgift ved fastsettelse av formuen. Gjeldsfradraget beregnes ved å multiplisere den årlige festeavgiften med en kapitaliseringsfaktor, se [§ 2-1-5](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-5).
+Fester kan kreve fradrag for beregnet festeavgift ved fastsettelse av formuen. Gjeldsfradraget beregnes ved å multiplisere den årlige festeavgiften med en kapitaliseringsfaktor, se [§ 2-1-5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 1-2. Inntektssatser
 
@@ -154,7 +154,7 @@ Med opprinnelig kostpris menes arbeidsgivers faktiske anskaffelseskostnader inkl
 
 #### § 1-2-18. Leieverdi av kårbolig/-leilighet utenfor jord- og skogbruk
 
-Dersom en boligeiendom ved kjøpekontrakt er påheftet fri borett, skal denne ytelsen fastsettes etter reglene i [§ 3-2-4](https://lovdata.no/forskrift/2026-12-09-2755/§3-2-4).
+Dersom en boligeiendom ved kjøpekontrakt er påheftet fri borett, skal denne ytelsen fastsettes etter reglene i [§ 3-2-4](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 #### § 1-2-20. Tariffestet brenselstilskudd til prester
 
@@ -190,7 +190,7 @@ For den del av reisen som varer ut over hele døgn fastsettes fradrag etter tils
 
 Skattepliktige som har overnatting på hotell og frokost ikke er inkludert i romprisen, kan fastsette fradrag for merkostnader til kost med kr 693 per døgn. Når kostnader til frokost er inkludert i romprisen eller disse kostnadene blir refundert etter regning, settes fradragssatsen til kr 554.
 
-Kan ikke skattepliktige godtgjøre å ha bodd på hotell, kan fradrag fastsettes etter pensjonat-/brakkesatsen i [§ 1-3-3](https://lovdata.no/forskrift/2026-12-09-2755/§1-3-3), dersom slik overnatting kan sannsynliggjøres, eventuelt etter [§ 1-3-2](https://lovdata.no/forskrift/2026-12-09-2755/§1-3-2).
+Kan ikke skattepliktige godtgjøre å ha bodd på hotell, kan fradrag fastsettes etter pensjonat-/brakkesatsen i [§ 1-3-3](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md), dersom slik overnatting kan sannsynliggjøres, eventuelt etter [§ 1-3-2](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 For den del av reisen som varer ut over hele døgn fastsettes fradrag etter tilsvarende sats som for siste overnattingssted.
 
@@ -294,9 +294,9 @@ Omsetning av eiendommen gir i seg selv ikke grunnlag for endring av formuesverdi
 
 Kraftverk: Bestemmelsene over gjelder ikke kraftanlegg som verdsettes etter [skatteloven § 18-5](../lover/lov-1999-03-26-14-skatteloven.md).
 
-Skogbrukseiendommer verdsettes etter reglene i [§ 3-1-1](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-1).
+Skogbrukseiendommer verdsettes etter reglene i [§ 3-1-1](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
-Jordbrukseiendommer verdsettes etter reglene i [§ 3-1-2](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-2).
+Jordbrukseiendommer verdsettes etter reglene i [§ 3-1-2](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 2-1-2. Driftsløsøre
 
@@ -350,7 +350,7 @@ Generelt gjelder for tilfellene a–d:
   Dersom det på grunn av spesielle markedsforhold mv. godtgjøres at salgsverdien for et skip vil være lavere enn den beregnede skattemessige formuesverdien, kan salgsverdien legges til grunn, jf. [skatteloven § 4-1 første ledd](../lover/lov-1999-03-26-14-skatteloven.md). Med «salgsverdien» menes her verdien uten justering opp eller ned for påhvilende certepartier/konsesjoner.
 - ***Påkostninger***
 
-  Betydelige påkostninger skal vurderes for seg og verdsettes særskilt. Påkostninger på 20 prosent og over av skipets kostpris som nytt eller brukt, anses som betydelige. Slike påkostninger skal verdsettes til 85 prosent i år 1 med en årlig reduksjon på 15 prosent av gjenværende verdi i 15 år. Verdien kan ikke settes lavere enn 10 prosent av påkostningens kostpris. En betydelig påkostning vil etter dette behandles tilsvarende anskaffelsen av et nytt skip, jf. [§ 2-1-4](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-4) a.
+  Betydelige påkostninger skal vurderes for seg og verdsettes særskilt. Påkostninger på 20 prosent og over av skipets kostpris som nytt eller brukt, anses som betydelige. Slike påkostninger skal verdsettes til 85 prosent i år 1 med en årlig reduksjon på 15 prosent av gjenværende verdi i 15 år. Verdien kan ikke settes lavere enn 10 prosent av påkostningens kostpris. En betydelig påkostning vil etter dette behandles tilsvarende anskaffelsen av et nytt skip, jf. [§ 2-1-4](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md) a.
 
   Den skattemessige formuesverdien av det «opprinnelige» skipet må reduseres med eventuell forholdsmessig verdi av utstyr som tas ut i forbindelse med en ombygging.
 
@@ -361,7 +361,7 @@ Generelt gjelder for tilfellene a–d:
 
 ### § 2-1-5. Kapitaliseringsfaktor mas
 
-Kapitaliseringsfaktoren for 2026 er fastsatt til 10. Denne skal nyttes ved beregningen av formuesverdien på varige rettigheter, utleierettigheter (jf. [§§ 3-1-1](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-1) og [3-1-2](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-2)), formuesverdien på retten til å kreve festeavgift (jf. [§§ 1-1-7](https://lovdata.no/forskrift/2026-12-09-2755/§1-1-7) og [3-1-3](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-3)) og gjeldsfradrag (jf. [§ 1-1-7](https://lovdata.no/forskrift/2026-12-09-2755/§1-1-7)).
+Kapitaliseringsfaktoren for 2026 er fastsatt til 10. Denne skal nyttes ved beregningen av formuesverdien på varige rettigheter, utleierettigheter (jf. [§§ 3-1-1](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md) og [3-1-2](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md)), formuesverdien på retten til å kreve festeavgift (jf. [§§ 1-1-7](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md) og [3-1-3](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md)) og gjeldsfradrag (jf. [§ 1-1-7](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md)).
 
 ### § 2-2. Inntektssatser
 
@@ -422,20 +422,20 @@ For campingvogn, som er anskaffet til privat bruk, som også brukes til spisebra
 
 ### § 2-3-4. Diverse satser ved bruk av private formuesobjekter i virksomhet
 
-Der skattepliktige benytter egne private formuesobjekter i virksomhet, gis fradrag etter samme satser som for lønnstakere, se [kapittel 1](https://lovdata.no/forskrift/2026-12-09-2755/kap1).
+Der skattepliktige benytter egne private formuesobjekter i virksomhet, gis fradrag etter samme satser som for lønnstakere, se [kapittel 1](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 a. Bruk av privat bil/båt i virksomheten:
 
-   Se [§ 1-3-20](https://lovdata.no/forskrift/2026-12-09-2755/§1-3-20).
+   Se [§ 1-3-20](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 b. Campingvogn brukt av eieren til overnatting – i egen virksomhet:
 
-   Se [§ 1-3-1](https://lovdata.no/forskrift/2026-12-09-2755/§1-3-1).
+   Se [§ 1-3-1](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 c. Bruk av eget hjem til møte- og kursvirksomhet:
 
-   Se [§ 1-3-25](https://lovdata.no/forskrift/2026-12-09-2755/§1-3-25).
+   Se [§ 1-3-25](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 d. Bruk av bolig i ervervsvirksomhet (hjemmekontor):
 
-   Se [§ 1-3-26](https://lovdata.no/forskrift/2026-12-09-2755/§1-3-26).
+   Se [§ 1-3-26](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 2-3-5. (Opphevet)
 
@@ -451,7 +451,7 @@ Er ikke annet bestemt i denne forskriften, skal formuesobjektenes verdi settes t
 
 ### § 3-1-1. Skogbrukseiendommer
 
-Skogeiendommer verdsettes til avkastningsverdien skogen har på lengre sikt ved rasjonell skjøtsel og drift, jf. [skatteloven § 4-11, andre ledd](../lover/lov-1999-03-26-14-skatteloven.md) og [kapittel 4](https://lovdata.no/forskrift/2026-12-09-2755/kap4) i denne forskriften.
+Skogeiendommer verdsettes til avkastningsverdien skogen har på lengre sikt ved rasjonell skjøtsel og drift, jf. [skatteloven § 4-11, andre ledd](../lover/lov-1999-03-26-14-skatteloven.md) og [kapittel 4](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md) i denne forskriften.
 
 Verdien av skogbrukseiendom i inntektsgivende aktivitet, fastsettes til 70 prosent av skattemessig formuesverdi, jf. [skatteloven § 4-17 andre ledd](../lover/lov-1999-03-26-14-skatteloven.md). Formuesverdien for 2026 vil fremgå av forhåndsutfylt skattemelding.
 
@@ -459,13 +459,13 @@ Generell revisjon av de skattemessige formuesverdiene skal skje når Skattedirek
 
 Har skogverdien endret seg vesentlig i året (f.eks. pga. tilkjøp, frasalg, fredning, naturskade eller lignende), må verdien beregnes på nytt, og rapporteres i skattemeldingen.
 
-Skogfaktor som skal nyttes ved beregningen er satt til 5, jf. [§ 4-9](https://lovdata.no/forskrift/2026-12-09-2755/§4-9) i denne forskriften.
+Skogfaktor som skal nyttes ved beregningen er satt til 5, jf. [§ 4-9](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md) i denne forskriften.
 
-For å beregne den skattemessige formuesverdien av utleide rettigheter (jakt-, fiske- og fallrettigheter mv.) knyttet til skogeiendommen, kapitaliseres brutto leieverdi med kapitaliseringsfaktor 10, se [§ 2-1-5](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-5).
+For å beregne den skattemessige formuesverdien av utleide rettigheter (jakt-, fiske- og fallrettigheter mv.) knyttet til skogeiendommen, kapitaliseres brutto leieverdi med kapitaliseringsfaktor 10, se [§ 2-1-5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
-Om bortfestede tomter til bolig- og fritidsformål, se [§ 3-1-3](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-3).
+Om bortfestede tomter til bolig- og fritidsformål, se [§ 3-1-3](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
-Den skattemessige formuesverdien på jaktrettighet utnyttet av den skattepliktige selv, beregnes ved at antall felte dyr innen de forskjellige kategoriene som er nevnt under [§ 3-2-5](https://lovdata.no/forskrift/2026-12-09-2755/§3-2-5), multipliseres med de verdiene som er angitt der. Det totale produktet multipliseres med kapitaliseringsfaktoren, se [§ 2-1-5](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-5).
+Den skattemessige formuesverdien på jaktrettighet utnyttet av den skattepliktige selv, beregnes ved at antall felte dyr innen de forskjellige kategoriene som er nevnt under [§ 3-2-5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md), multipliseres med de verdiene som er angitt der. Det totale produktet multipliseres med kapitaliseringsfaktoren, se [§ 2-1-5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 3-1-2. Jordbrukseiendommer
 
@@ -485,15 +485,15 @@ Den skattemessige formuesverdien skal settes ned, dersom den for våningshus ove
 
 For den øvrige del av eiendommen skal formuesverdien før verdsettingsrabatt etter [skatteloven § 4-17 andre ledd](../lover/lov-1999-03-26-14-skatteloven.md), verken overstige 80 prosent av eiendommens kostpris (for nybygg inkludert grunn) eller 80 prosent av eiendommens markedsverdi.
 
-Den skattemessige formuesverdien på jakt-, fiske- og fallrettigheter skal inngå i jordbrukseiendommens totale skattemessige formuesverdi, jf. [skatteloven § 4-11, første ledd](../lover/lov-1999-03-26-14-skatteloven.md). Ved tilkjøp eller frasalg av rettigheter må formuesverdien vurderes på nytt og i slike tilfeller benyttes metoden som er beskrevet i [§ 3-1-1 åttende ledd](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-1/ledd/8).
+Den skattemessige formuesverdien på jakt-, fiske- og fallrettigheter skal inngå i jordbrukseiendommens totale skattemessige formuesverdi, jf. [skatteloven § 4-11, første ledd](../lover/lov-1999-03-26-14-skatteloven.md). Ved tilkjøp eller frasalg av rettigheter må formuesverdien vurderes på nytt og i slike tilfeller benyttes metoden som er beskrevet i [§ 3-1-1 åttende ledd](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
-Om bortfestede tomter til bolig- og fritidsformål, se [§ 3-1-3](https://lovdata.no/forskrift/2026-12-09-2755/§3-1-3).
+Om bortfestede tomter til bolig- og fritidsformål, se [§ 3-1-3](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
-Om driftsløsøre, se til [§ 2-1-2](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-2).
+Om driftsløsøre, se til [§ 2-1-2](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 3-1-3. Bortfestede tomter til bolig- og fritidsformål
 
-Formuesverdien av kravet på festeavgift beregnes ved å multiplisere den årlige festeavgiften med kapitaliseringsfaktor 10, se [§ 2-1-5](https://lovdata.no/forskrift/2026-12-09-2755/§2-1-5).
+Formuesverdien av kravet på festeavgift beregnes ved å multiplisere den årlige festeavgiften med kapitaliseringsfaktor 10, se [§ 2-1-5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 3-1-4. Varelager, buskap og oppdrettsfisk
 
@@ -501,7 +501,7 @@ Varebeholdning settes til anskaffelsesverdi, eller tilvirkningsverdi for egentil
 
 a. ***Buskap***
 
-   Reglene om verdsetting av buskap er gitt i [kapittel 5](https://lovdata.no/forskrift/2026-12-09-2755/kap5) i denne forskriften.
+   Reglene om verdsetting av buskap er gitt i [kapittel 5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md) i denne forskriften.
 
    Storfe
 
@@ -691,7 +691,7 @@ Tre normalårsverk jf. [FSFIN § 10-42-3](for-1999-11-19-1158-fsfin-forskrift-ti
 
 ### § 3-3-1. Kostnader til kost i forbindelse med gårdsturisme, grønn omsorg og forpleining
 
-Drives gårdsturisme, grønn omsorg eller forpleining som virksomhet, og virksomheten omfatter bespisning, kan det, som alternativ til fradrag for dokumenterte kostnader, fastsettes fradrag for kost tilsvarende satsene i [§ 2-3-1](https://lovdata.no/forskrift/2026-12-09-2755/§2-3-1) med et tillegg på 30 prosent.
+Drives gårdsturisme, grønn omsorg eller forpleining som virksomhet, og virksomheten omfatter bespisning, kan det, som alternativ til fradrag for dokumenterte kostnader, fastsettes fradrag for kost tilsvarende satsene i [§ 2-3-1](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md) med et tillegg på 30 prosent.
 
 ### § 3-3-2. Kostnader til kost mv. for ikke bokføringspliktige lottfiskere
 
@@ -731,7 +731,7 @@ Alle som eier økonomisk drivbar skog med tilvekst ut over det som er tilstrekke
 
 Fastsetting av formuesverdien på skogeiendommer skal skje ved å kapitalisere en soneberegnet nettoverdi av den årlige nyttbare tilveksten.
 
-Nettoverdien per kubikkmeter tilvekst fremkommer ved at det fra gjennomsnittspriser som nevnt i [§ 4-5](https://lovdata.no/forskrift/2026-12-09-2755/§4-5), gjøres fradrag for kostnader som nevnt i [§ 4-6](https://lovdata.no/forskrift/2026-12-09-2755/§4-6).
+Nettoverdien per kubikkmeter tilvekst fremkommer ved at det fra gjennomsnittspriser som nevnt i [§ 4-5](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md), gjøres fradrag for kostnader som nevnt i [§ 4-6](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md).
 
 ### § 4-4. Årlig nyttbar tilvekst
 
@@ -752,7 +752,7 @@ Ved verdsettingen legges til grunn at landets skogareal deles i tre prissoner, s
 
 ### § 4-6. Kostnader
 
-Ved verdsettingen legges til grunn at landets skogareal deles i tre kostnadssoner, se vedlegg. I hver sone fastsetter Skattedirektoratet en gjennomsnittskostnad (kostnadssjablong) som beregnes på grunnlag av erfaringstall for faste kostnader og driftskostnader. Det er ikke adgang til å avvike fra gjennomsnittskostnaden (kostnadssjablongen) med mindre dette følger av [§ 4-7](https://lovdata.no/forskrift/2026-12-09-2755/§4-7). Sjablong for kostnadssone hentes automatisk basert på kommune og gårds- og bruksnummer og verdien beregnes automatisk i skattemeldingen.
+Ved verdsettingen legges til grunn at landets skogareal deles i tre kostnadssoner, se vedlegg. I hver sone fastsetter Skattedirektoratet en gjennomsnittskostnad (kostnadssjablong) som beregnes på grunnlag av erfaringstall for faste kostnader og driftskostnader. Det er ikke adgang til å avvike fra gjennomsnittskostnaden (kostnadssjablongen) med mindre dette følger av [§ 4-7](for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md). Sjablong for kostnadssone hentes automatisk basert på kommune og gårds- og bruksnummer og verdien beregnes automatisk i skattemeldingen.
 
 ### § 4-7. Korreksjon for spesielt høye kostnader
 

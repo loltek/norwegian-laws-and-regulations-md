@@ -42,7 +42,7 @@ i. «løfteutstyr»:
    - løfteredskap inkludert laste- og losseredskap
    - løftekomponenterbrukt sammen eller enkeltvis.
 
-*Endret ved [forskrifter 20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 20 des 2017 nr. 2379](https://lovdata.no/forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ## 2. Konstruksjon
 
@@ -77,7 +77,7 @@ d. Ståltau, kroker, sjakler, blokker, svivler, ringer osv. skal dimensjoneres m
 e. Tau skal ha en sikkerhetsfaktor mot brudd på 7.
 f. Tau kan brukes som mantel/heisetau når dette er spesifisert av kranprodusenten. Tau skal være egnet til formålet og følge leverandørens retningslinjer for bruk og kassering.
 
-*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ### § 5. Krav til lasterom for føring av fisk i vann og i bulk
 
@@ -97,7 +97,7 @@ f. Tau kan brukes som mantel/heisetau når dette er spesifisert av kranprodusent
 
 (4) På arrangement installert etter 1. januar 2023 skal hydraulisk manøvrerbart opphengningsarrangement for kraftblokk være slik anordnet at svikt i oljetilførsel, slangebrudd e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ### § 6. Skansekledninger, rekkverk og beskyttelsesanordninger
 
@@ -1127,7 +1127,7 @@ b. Det er sikkerhetsmessig forsvarlig, eventuelt med kompenserende tiltak som vi
 
 (2) Det skal gjennomføres et årlig ettersyn av løfteutstyret. Det årlige ettersynet skal omfatte funksjonstest og visuell kontroll for å avdekke strekk, slitasje, tæring, brudd og sprekkdannelser mv. Det årlige ettersynet kan gjennomføres av verksted, godkjent foretak eller annen virksomhet, eller av person med kompetanse til å utføre dette.
 
-*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Oppheves** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Oppheves** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ### § 100. Kontroll av det elektriske anlegget ved akseptert elektroforetak
 
@@ -1170,7 +1170,7 @@ e. for eksisterende fartøy over 8 meter bygget etter 1. juli 2014 skal det oppb
 
 (8) Dokumentasjon for trykkprøving/tetthetsprøving av redningsdrakt skal oppbevares om bord.
 
-*Endret ved [forskrifter 4 mai 2015 nr. 445](https://lovdata.no/forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](https://lovdata.no/forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 4 mai 2015 nr. 445](https://lovdata.no/forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](https://lovdata.no/forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ## 10. Avsluttende bestemmelser
 
@@ -1245,7 +1245,7 @@ EPIRB uten innebygd posisjonsangivelse, som er anskaffet før dato 1. juli 2014 
 
 ## Vedlegg 2. Liste over dokumentasjon som skal oppbevares om bord på fartøyet
 
-*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved forskrift [6 des 2021 nr. 3415](https://lovdata.no/forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 (Se også kapittel 8 for dokumentasjon av radioutstyr.)
 

@@ -135,7 +135,7 @@ e. Håndlister, korridorer og ganger, døråpninger, dører, heiser, bildekk, pa
 
 (5) En bemannet lekter skal ha fast rekkverk på utsatte steder hvor personer ferdes.
 
-***Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ### § 11. Sikkerhetstiltak på støttefartøy
 

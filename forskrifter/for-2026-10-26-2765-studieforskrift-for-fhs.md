@@ -171,7 +171,7 @@ f. første dag av praksisperioden.
 
 ### § 5-5. Eksamensforsøk
 
-(1) En student har to tellende forsøk til å bestå eksamen i samme emne. Dersom studenten ikke består eksamen etter to eksamensforsøk i samme emne mister studenten studieretten til studieprogrammet, jf. [§ 4-3 første ledd bokstav c](https://lovdata.no/forskrift/2026-10-26-2765/§4-3/ledd/1/bokstav/c).
+(1) En student har to tellende forsøk til å bestå eksamen i samme emne. Dersom studenten ikke består eksamen etter to eksamensforsøk i samme emne mister studenten studieretten til studieprogrammet, jf. [§ 4-3 første ledd bokstav c](for-2026-10-26-2765-studieforskrift-for-fhs.md).
 
 (2) Studenter som har fullført og beståtte 60 studiepoeng kan søke om et tredje eksamensforsøk. Søknaden behandles av sjef studiestøtte.
 
@@ -241,7 +241,7 @@ e. eksamensbesvarelse som annulleres på grunn av fusk eller forsøk på fusk.
 
 ### § 6-3. Fravær fra obligatoriske aktiviteter og praksis
 
-(1) Som gyldig fravær regnes fravær som nevnt i [§ 5-8 tredje ledd](https://lovdata.no/forskrift/2026-10-26-2765/§5-8/ledd/3).
+(1) Som gyldig fravær regnes fravær som nevnt i [§ 5-8 tredje ledd](for-2026-10-26-2765-studieforskrift-for-fhs.md).
 
 (2) Fravær fra obligatoriske aktiviteter og praksis skal dokumenteres senest én uke etter aktivitetens siste dag eller annen fastsatt innleveringsfrist.
 

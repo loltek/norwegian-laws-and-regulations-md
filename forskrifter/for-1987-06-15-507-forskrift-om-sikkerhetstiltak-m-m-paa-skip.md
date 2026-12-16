@@ -86,7 +86,7 @@ b. Det godtgjøres at kompenserende tiltak vil opprettholde samme sikkerhetsniv�
 
 (3) Når det føres dekkslast, skal det settes opp holdetau eventuelt anordnes passasjer over lasten på steder der folk om bord må ferdes. Holdetau eller avsperringer skal ellers også settes opp når det er fare for at noen kan falle over bord, ned i rom, tanker o.l.
 
-***Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ### § 8. (Opphevet)
 
@@ -117,7 +117,7 @@ f. Største tillatte skråstilling for landganger er 35°. Største tillatte skr
 
 (8) Heisanlegg skal vedlikeholdes og kontrolleres i henhold til ISO-standard 8383–1985.
 
-*Endret ved [forskrift 5 sep 2014 nr. 1159](https://lovdata.no/forskrift/2014-09-05-1159) (i kraft 15 sep 2014). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 5 sep 2014 nr. 1159](https://lovdata.no/forskrift/2014-09-05-1159) (i kraft 15 sep 2014). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 3. Lukningsanordninger, plassering av last m.m.
 
@@ -405,7 +405,7 @@ d. ramper som danner et annet lukkesystem enn de som er definert i åttende ledd
 
 Besetningsmedlemmer som pålegges å kjøre truck eller kran, skal være opplært til dette, og skal være over 18 år.
 
-***Oppheves** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+***Oppheves** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 5. Sikkerhetstiltak under helikopteroperasjoner på skip med helikopterdekk/landingsdekk/landingsområde/nødlandingsområde/område for vinsjoperasjoner
 

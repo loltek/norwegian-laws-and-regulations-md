@@ -95,7 +95,7 @@ Utgifter ved innkreving av gebyr skal betales av den som har plikt til å betale
 
 Inntektene fra gebyret skal tilfalle Trafikkforsikringsforeningen og skal utelukkende brukes til å dekke Trafikkforsikringsforeningens drifts- og inndrivingskostnader, kostnader for skader som forårsakes av uforsikrede motorvogner, kostnader for skader som forårsakes av uidentifiserte motorvogner, og avgifter til staten.
 
-***Endres** ved forskrift [11 sep 2026 nr. 2749](https://lovdata.no/forskrift/2026-09-11-2749) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [11 sep 2026 nr. 2749](for-2026-09-11-2749-forskrift-om-endring-i-forskrift-om-gebyr-paa-uforsikret-motorvogn-mv.md) (i kraft 1 jan 2027).*
 
 ## § 12. Ikrafttredelse
 

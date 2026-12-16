@@ -530,13 +530,13 @@ Med hensyn til plassering av innredning vises til kravene i [kapittel 11](for-20
 
 (5) Hydraulisk manøvrerbart opphengningsarrangement for kraftblokk skal være slik anordnet at svikt i oljetilførsel, slangebrudd, e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-*Endret ved [forskrift 28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 28 nov 2008 nr. 1318](https://lovdata.no/forskrift/2008-11-28-1318) (i kraft 1 jan 2009). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ### § 2-21. Personheis og kombinert vare- og personheis
 
 Bygging, installasjon og drift av personheis og kombinert vare- og personheis skal være i samsvar med regler fra et anerkjent klassifikasjonsselskap, men minst tilsvare kravene som nærmere angitt i vedlegg 2. Kontroll og utstedelse av dokumentasjon skal foretas av kvalifisert person i henhold til [§ 6-7](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md) fjerde ledd. Rene vareheiser skal tilfredsstille [forskrift av 17. januar 1978 nr. 4](for-1978-01-17-4-forskrift-om-laste-og-losseinnr-paa-skip.md) om laste- og losseinnretninger på skip.
 
-*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Oppheves** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Oppheves** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 3. Stabilitet og tilhørende sjødyktighet
 
@@ -2340,7 +2340,7 @@ For besetningens sikkerhet skal det anordnes trappeoppganger og leidere av tilst
 1. Heisanlegg skal holdes i god stand. Skipsføreren eller rederiet skal sørge for at en kvalifisert person årlig utfører heiskontroll i henhold til [§ 2-21](for-2000-06-13-660-forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartoy-med-lengde-15-meter-eller-mer.md). Etter kontrollen skal kvalifisert person utstede et dokument som bekrefter at kontrollen er utført. Dette dokumentet skal være anbrakt i heisstolen.
 2. Med kvalifisert person menes her en person med kvalifikasjoner til å foreta beregninger, konstruksjon, kontroll, prøving og sertifisering av personheis og kombinert vare- og personheis som blir installert på fartøy.
 
-*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Endret ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ### § 6-8. Krav til opphengningsarrangement for fallrep mv.
 
@@ -4511,7 +4511,7 @@ Vedlegget gjengis ikke her, men kan anskaffes ved henvendelse til Sjøfartsdirek
 | *Kapittel 11* Bygging | § 11-3 (1) § 11-3 (5) | IMO Res. A.468 (XII) |  | NS 6033 og NS 6033 T |
 | Størrelse og inventar i soverom | § 11-9 (5) 1 |  |  | NS 2761 |
 
-*Tilføyd ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrift [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372). **Endres** ved forskrift [8 des 2026 nr. 2754](https://lovdata.no/forskrift/2026-12-08-2754) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [24 des 2020 nr. 3264](https://lovdata.no/forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrift [26 juni 2025 nr. 1372](https://lovdata.no/forskrift/2025-06-26-1372). **Endres** ved forskrift [8 des 2026 nr. 2754](for-2026-12-08-2754-forskrift-om-lofteinnretninger-lost-lofteutstyr-og-lofteoperasjoner-paa-skip.md) (i kraft 1 jan 2027).*
 
 ## Vedlegg 3. Funksjonskrav for brovaktalarm
 

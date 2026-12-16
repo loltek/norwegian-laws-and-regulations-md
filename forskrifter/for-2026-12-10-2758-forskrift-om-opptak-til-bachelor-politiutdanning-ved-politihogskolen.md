@@ -39,7 +39,7 @@ Opptakskrav etter dette kapittelet må være oppfylt innen søknadsfristen 1. ma
 
 ### § 3-1. Spesielle opptakskrav i tillegg til generell studiekompetanse
 
-Søkere til bachelorutdanningen må i tillegg til kravene i [kapittel 2](https://lovdata.no/forskrift/2026-12-10-2758/kap2), dekke følgende krav:
+Søkere til bachelorutdanningen må i tillegg til kravene i [kapittel 2](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md), dekke følgende krav:
 
 a. Norsk statsborgerskap
 b. Plettfri vandel dokumentert med utvidet og uttømmende politiattest
@@ -47,7 +47,7 @@ c. Hatt førerrett klasse B i minst ett år pr. 15. august i opptaksåret.
 d. Karakter 3 eller bedre i norsk hovedmål skriftlig (393 timer) fra norsk videregående skole, (gjennomsnitt av standpunkt og eksamenskarakter). For søkere som har samisk som første- eller andrespråk gjelder karakterkravet i norsk for gjennomsnittet av karakterene i norsk skriftlig (309 timer) og samisk skriftlig (309 timer). For søkere som har finsk som andre- språk, gjelder karakterkravet i norsk gjennomsnittet av karakterene i første- og andrespråk skriftlig.
 
    For øvrig gjelder regler fastsatt av Kunnskapsdepartementet om ekvivalente prøver og karakterer i norsk.
-e. Oppfylle fastsatte helsekrav, jf. [§ 5-4](https://lovdata.no/forskrift/2026-12-10-2758/§5-4)
+e. Oppfylle fastsatte helsekrav, jf. [§ 5-4](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md)
 f. Bestå fysiske krav
 g. Fremstå som egnet etter vurdering i opptaksnemnd.
 
@@ -72,7 +72,7 @@ Vurdering av søkers helse foretas på grunnlag av legeerklæring på fastlagt s
 
 Opptaksprøver består av fysiske krav og vurdering av egnethet. Politihøgskolen bestemmer hvert år antall søkere som skal innkalles til den fysiske opptaksprøven.
 
-Kun søkere som oppfyller de generelle opptakskravene i [kapittel 2](https://lovdata.no/forskrift/2026-12-10-2758/kap2) og de spesielle opptakskravene i [§ 3-1 bokstav a](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/a), [b](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/b), [c](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/c), [d](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/d) og [e](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/e) kan innkalles til fysisk opptaksprøve. Hvilke søkere som kalles inn avgjøres av søkernes konkurransepoeng ved innkalling.
+Kun søkere som oppfyller de generelle opptakskravene i [kapittel 2](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md) og de spesielle opptakskravene i [§ 3-1 bokstav a](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md), [b](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md), [c](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md), [d](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md) og [e](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md) kan innkalles til fysisk opptaksprøve. Hvilke søkere som kalles inn avgjøres av søkernes konkurransepoeng ved innkalling.
 
 Kun søkere som består fysisk opptaksprøve blir egnethetsvurdert av opptaksnemnd.
 
@@ -94,7 +94,7 @@ Til desentralisert bachelorutdanning i Nord-Norge er det fastsatt 75 prosent reg
 
 ### § 4-4. Kvote for søkere med regional tilknytning til Nord-Norge
 
-For å kunne bli tatt opp i regional kvote jf. [§ 4-3](https://lovdata.no/forskrift/2026-12-10-2758/§4-3), må søker legge frem dokumentasjon på tilknytning til Nord-Norge fra offentlig myndighet. Den skal vise at søker har bodd i regionen de siste ti årene, og fremdeles bor der. Dersom søker ikke har bodd i regionen de siste 10 årene, kan søker likevel konkurrerer i kvoten dersom søker kan dokumentere minst to av følgende punkter:
+For å kunne bli tatt opp i regional kvote jf. [§ 4-3](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md), må søker legge frem dokumentasjon på tilknytning til Nord-Norge fra offentlig myndighet. Den skal vise at søker har bodd i regionen de siste ti årene, og fremdeles bor der. Dersom søker ikke har bodd i regionen de siste 10 årene, kan søker likevel konkurrerer i kvoten dersom søker kan dokumentere minst to av følgende punkter:
 
 a. vitnemål fra videregående opplæring eller fag- eller svennebrev i regionen
 b. vitnemål fra grunnskoleopplæring i regionen
@@ -102,7 +102,7 @@ c. bodd i regionen minst 10 år totalt.
 
 ### § 4-5. Kvote for søkere med samisk språkkompetanse
 
-For å kunne bli tatt opp i kvoten for søkere med samisk språkkompetanse jf. [§ 4-3](https://lovdata.no/forskrift/2026-12-10-2758/§4-3), må ett av følgende kriterier være oppfylt:
+For å kunne bli tatt opp i kvoten for søkere med samisk språkkompetanse jf. [§ 4-3](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md), må ett av følgende kriterier være oppfylt:
 
 a. søker må ha hatt samisk som førstespråk i grunnskole eller videregående opplæring
 b. søker må ha hatt samisk som andrespråk nivå 2 i grunnskole eller videregående opplæring
@@ -116,7 +116,7 @@ Kvote for søkere med samisk språkkompetanse skal fylles sist.
 
 Opptak til bachelor – politiutdanning ved Politihøgskolen inngår i det nasjonale samordna opptaket, som administreres av Direktoratet for høyere utdanning og kompetanse.
 
-Ved endringer i spesielle opptakskrav i [§ 3-1](https://lovdata.no/forskrift/2026-12-10-2758/§3-1) eller i bestemmelsene om rangering i [kapittel 4](https://lovdata.no/forskrift/2026-12-10-2758/kap4), gjelder varslingsplikten ovenfor Direktoratet for høyere utdanning og kompetanse etter [forskrift om opptak til høgare utdanning § 6-1 annet ledd](https://lovdata.no/forskrift/2025-09-11-1850/§6-1) tilsvarende.
+Ved endringer i spesielle opptakskrav i [§ 3-1](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md) eller i bestemmelsene om rangering i [kapittel 4](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md), gjelder varslingsplikten ovenfor Direktoratet for høyere utdanning og kompetanse etter [forskrift om opptak til høgare utdanning § 6-1 annet ledd](https://lovdata.no/forskrift/2025-09-11-1850/§6-1) tilsvarende.
 
 ### § 5-2. Behandling av personopplysninger i opptaket
 
@@ -138,9 +138,9 @@ Politihøgskolen fastsetter nærmere retningslinjer for vurdering av helsekrav o
 
 ### § 5-5. Avgjørelsesmyndighet
 
-Politihøgskolen avgjør om søker oppfyller de generelle opptakskravene i [kapittel 2](https://lovdata.no/forskrift/2026-12-10-2758/kap2) og de spesielle opptakskravene i [§ 3-1 bokstav a](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/a)–[f](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/f).
+Politihøgskolen avgjør om søker oppfyller de generelle opptakskravene i [kapittel 2](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md) og de spesielle opptakskravene i [§ 3-1 bokstav a](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md)–[f](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md).
 
-Opptaksnemndene avgjør om søker oppfyller opptakskravet om egnethet i [§ 3-1 bokstav g](https://lovdata.no/forskrift/2026-12-10-2758/§3-1/bokstav/g). Egnethet skal vurderes ved bruk av standardiserte metoder og baseres på en helhetlig vurdering av personlige kvalifikasjoner. Det skal legges vekt på politiinstruksens krav til personlige forhold og opptreden.
+Opptaksnemndene avgjør om søker oppfyller opptakskravet om egnethet i [§ 3-1 bokstav g](for-2026-12-10-2758-forskrift-om-opptak-til-bachelor-politiutdanning-ved-politihogskolen.md). Egnethet skal vurderes ved bruk av standardiserte metoder og baseres på en helhetlig vurdering av personlige kvalifikasjoner. Det skal legges vekt på politiinstruksens krav til personlige forhold og opptreden.
 
 ## Kapittel 6. Opptaksnemnd
 

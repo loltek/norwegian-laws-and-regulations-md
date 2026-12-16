@@ -17,7 +17,7 @@ I [forskrift 14. februar 2018 nr. 230 om gebyr for uforsikret motorvogn mv](for-
 
 [§ 11](for-2018-02-14-230-forskrift-om-gebyr-for-uforsikret-motorvogn-mv.md) skal lyde:
 
-Inntektene fra gebyret skal tilfalle Trafikkforsikringsforeningen og skal utelukkende brukes til å dekke Trafikkforsikringsforeningens drifts- og inndrivingskostnader, kostnader for skader som forårsakes av uforsikrede motorvogner, kostnader for skader som forårsakes av uidentifiserte motorvogner, utbetalinger foretatt av Trafikkforsikringsforeningen i anledning skader som omfattes av § 1h i forskrift om trafikktrygd, og avgifter til staten.
+Inntektene fra gebyret skal tilfalle Trafikkforsikringsforeningen og skal utelukkende brukes til å dekke Trafikkforsikringsforeningens drifts- og inndrivingskostnader, kostnader for skader som forårsakes av uforsikrede motorvogner, kostnader for skader som forårsakes av uidentifiserte motorvogner, utbetalinger foretatt av Trafikkforsikringsforeningen i anledning skader som omfattes av [§ 1h i forskrift om trafikktrygd](for-1974-04-01-3-forskrift-om-trafikktrygd.md), og avgifter til staten.
 
 ## II
 

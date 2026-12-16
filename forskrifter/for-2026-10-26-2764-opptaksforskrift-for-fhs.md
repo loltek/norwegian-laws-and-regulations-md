@@ -20,7 +20,7 @@ Forskriften gjelder opptak til studiepoenggivende studier og emner. Forskriften 
 
 ### § 1-2. Regelverk om opptak fastsatt av Forsvarsdepartementet
 
-For opptak til utdanninger ved FHS gjelder, i tillegg til opptaksbestemmelser i denne forskriften, [kapittel](for-2026-08-21-1658-tilpasningsforskrift-for-fhs.md) 3 i [tilpasningsforskrift for FHS](for-2026-08-21-1658-tilpasningsforskrift-for-fhs.md).
+For opptak til utdanninger ved FHS gjelder, i tillegg til opptaksbestemmelser i denne forskriften, [kapittel 3](for-2026-08-21-1658-tilpasningsforskrift-for-fhs.md) i [tilpasningsforskrift for FHS](for-2026-08-21-1658-tilpasningsforskrift-for-fhs.md).
 
 ### § 1-3. Krav til opptak for studier ved FHS
 
@@ -73,7 +73,7 @@ d. emneansvarlig ved opptak til enkeltemner.
 
 ### § 2-1. Opptak til bachelorprogrammer
 
-(1) I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak til alle bachelorprogrammer ved FHS:
+(1) I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak til alle bachelorprogrammer ved FHS:
 
 a. norsk statsborgerskap
 b. tilfredsstillende allment evnenivå, og
@@ -81,7 +81,7 @@ c. fullført og bestått FOS.
 
 (2) Spesifikke krav, jf. første ledd bokstav b, framkommer av den enkelte studieplan eller emneplan.
 
-(3) I tillegg framkommer særskilte opptakskrav til enkelte utdanninger av [§ 2-6](https://lovdata.no/forskrift/2026-10-26-2764/§2-6) til [§ 2-14](https://lovdata.no/forskrift/2026-10-26-2764/§2-14).
+(3) I tillegg framkommer særskilte opptakskrav til enkelte utdanninger av [§ 2-6](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) til [§ 2-14](for-2026-10-26-2764-opptaksforskrift-for-fhs.md).
 
 (4) Søkere kan vurderes for opptak på grunnlag av realkompetanse, jf. [forskrift om opptak til høgare utdanning § 3-1](https://lovdata.no/forskrift/2025-09-11-1850/§3-1). Ved opptak på slikt grunnlag skal retningslinjer for realkompetansevurdering fastsettes i studieplanen.
 
@@ -111,7 +111,7 @@ Søkere til bachelorutdanninger, Offiserskonverteringsstudium, grunnleggende mil
 
 ### § 2-6. Bachelor i ingeniørfag – elektro og automasjon
 
-(1) I tillegg til kravene i [§ 1-3 annet](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/2) og [tredje ledd](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak:
+(1) I tillegg til kravene i [§ 1-3 annet](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [tredje ledd](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. gjennomført Forsvarets rekruttutdanning (FRU) eller tilsvarende,
 b. fagbrev elektriker eller tilsvarende, og
@@ -125,7 +125,7 @@ c. ett av følgende:
 
 ### § 2-7. Bachelor i militære ingeniørfag og ledelse – cyberingeniør
 
-(1) I tillegg til kravene i [§ 1-3 annet](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/2) og [tredje ledd](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak ett av følgende:
+(1) I tillegg til kravene i [§ 1-3 annet](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [tredje ledd](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak ett av følgende:
 
 a. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,
 b. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,
@@ -136,7 +136,7 @@ d. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.
 
 ### § 2-8. Bachelor i militære ingeniørfag og ledelse – ingeniøroffiser (studieretning bygg eller geomatikk)
 
-(1) I tillegg til kravene i [§ 1-3 annet](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/2) og [tredje ledd](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak ett av følgende:
+(1) I tillegg til kravene i [§ 1-3 annet](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [tredje ledd](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak ett av følgende:
 
 a. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,
 b. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,
@@ -147,7 +147,7 @@ d. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.
 
 ### § 2-9. Bachelor i militære ingeniørfag og ledelse – marineingeniør maskinoffiser
 
-(1) I tillegg til kravene i [§ 1-3 annet](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/2) og [tredje ledd](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak ett av følgende:
+(1) I tillegg til kravene i [§ 1-3 annet](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [tredje ledd](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak ett av følgende:
 
 a. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,
 b. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,
@@ -158,7 +158,7 @@ d. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.
 
 ### § 2-10. Bachelor i militære ingeniørfag og ledelse – marineingeniør våpen-, sensor- og informasjonsteknologi
 
-(1) I tillegg til kravene i [§ 1-3 annet](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/2) og [tredje ledd](https://lovdata.no/forskrift/2026-10-26-2764/§1-3/ledd/3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak ett av følgende:
+(1) I tillegg til kravene i [§ 1-3 annet](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [tredje ledd](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak ett av følgende:
 
 a. generell studiekompetanse med matematikk R1 og R2 og fysikk 1,
 b. generell studiekompetanse og halvårig realfagskurs med fordypning i matematikk og fysikk,
@@ -169,7 +169,7 @@ d. ettårig forkurs for ingeniørutdanning, som må bestås før studiestart.
 
 ### § 2-11. Bachelor i militære sikkerhetsoperasjoner og ledelse
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak gjennomført én av følgende spesialistgrunnutdanninger:
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak gjennomført én av følgende spesialistgrunnutdanninger:
 
 a. marinejeger,
 b. spesialjeger,
@@ -181,7 +181,7 @@ g. etterretningsspesialist/operatør.
 
 ### § 2-12. Bachelor i luftmilitære operasjoner og ledelse – flytjeneste
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak:
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. at søkeren ikke er eldre enn 24 år i det kalenderåret utdanningen påbegynnes,
 b. at søkeren er minst 157,5 cm høy,
@@ -190,11 +190,11 @@ d. gjennomført og bestått Luftforsvarets flygeskole.
 
 ### § 2-13. Bachelor i språk og etterretning – russisk
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak bestått språkperiode.
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak bestått språkperiode.
 
 ### § 2-14. Bachelor i militær etterretning – deltid
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) med unntak av første ledd bokstav c, krever opptak:
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) med unntak av første ledd bokstav c, krever opptak:
 
 a. fast ansettelse i Forsvaret,
 b. minst to års tjeneste i Forsvaret,
@@ -206,7 +206,7 @@ e. sikkerhetsklarering til HEMMELIG eller høyere.
 
 ### § 3-1. Opptakskrav master i militære studier
 
-(1) I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+(1) I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fast ansettelse i forsvarssektoren,
 b. minst to års tjenesteerfaring,
@@ -220,7 +220,7 @@ d. militært tilsatte, som ikke er spesielle kategorier militært ansatte, må i
 
 ### § 3-2. Opptakskrav til master i krigføring og militære operasjoner
 
-(1) I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+(1) I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fast ansettelse i forsvarssektoren,
 b. minst lavere akademisk grad med karaktersnitt C eller høyere. Lavere akademisk grad er:
@@ -245,7 +245,7 @@ c. attest om tjenstlig behov.
 
 ### § 4-1. Joint targeting
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fast ansettelse i Forsvaret,
 b. tjenesteerfaring fra joint targeting, og
@@ -253,11 +253,11 @@ c. attest om tjenstlige behov.
 
 ### § 4-2. Universitets- og høgskolepedagogikk
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak fast ansettelse i en undervisningsstilling på en institusjon i universitets- og høyskolesektoren.
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak fast ansettelse i en undervisningsstilling på en institusjon i universitets- og høyskolesektoren.
 
 ### § 4-3. Etterretning, politikk og samfunn
 
-(1) I tillegg til kravene [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+(1) I tillegg til kravene [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fast ansettelse i forsvarssektoren, eller i virksomheter som har en rolle i totalforsvaret,
 b. attest om tjenstlig behov,
@@ -271,7 +271,7 @@ d. ett av følgende:
 
 ### § 4-4. Nasjonal beredskap og krisehåndtering
 
-I tillegg til kravene [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+I tillegg til kravene [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. ett av følgende:
    I. bachelorgrad,
@@ -283,15 +283,15 @@ d. attest om tjenstlig behov.
 
 ### § 4-5. Grunnleggende militær profesjons- og lederutdanning – befal
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) kreves høyere fagskolegrad, bachelorgrad, mastergrad eller tilsvarende grad.
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) kreves høyere fagskolegrad, bachelorgrad, mastergrad eller tilsvarende grad.
 
 ### § 4-6. Grunnleggende militær profesjons- og lederutdanning – offiser
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) kreves bachelorgrad, mastergrad eller tilsvarende grad.
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) kreves bachelorgrad, mastergrad eller tilsvarende grad.
 
 ### § 4-7. Offiserskonverteringsstudium
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) og [§ 2-1](https://lovdata.no/forskrift/2026-10-26-2764/§2-1) krever opptak:
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) og [§ 2-1](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fullført og bestått grunnleggende befalsutdanning (GBU),
 b. normalt minst tre års tjenesteerfaring som befal ved oppstart av studiet,
@@ -300,7 +300,7 @@ d. blitt planlagt inn i, midlertidig disponert til eller fast tilsatt i OF-still
 
 ### § 4-8. Videregående befalsutdanning 1
 
-(1) I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+(1) I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fast ansettelse i Forsvaret,
 b. fullført og bestått grunnleggende befalsutdanning, og
@@ -310,7 +310,7 @@ c. normalt minst tre års tjenesteerfaring på OR5-nivå.
 
 ### § 4-9. Videregående befalsutdanning 2
 
-(1) I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+(1) I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fast ansettelse i Forsvaret,
 b. fullført og bestått videregående befalsutdanning 1,
@@ -320,7 +320,7 @@ c. normalt minst tre års tjenesteerfaring på OR6-nivå.
 
 ### § 4-10. Videregående befalsutdanning 3
 
-I tillegg til kravene i [§ 1-3](https://lovdata.no/forskrift/2026-10-26-2764/§1-3) krever opptak:
+I tillegg til kravene i [§ 1-3](for-2026-10-26-2764-opptaksforskrift-for-fhs.md) krever opptak:
 
 a. fast ansettelse i Forsvaret,
 b. fullført og bestått videregående befalsutdanning 2,

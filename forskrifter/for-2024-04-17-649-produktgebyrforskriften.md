@@ -55,7 +55,7 @@ Ved kontroll skal den ansvarlige for virksomheten betale gebyr etter følgende s
 | 5 | kr 10 800 | kr 64 600 | kr 10 200 | kr 4 100 |
 | 6 | kr 5 300 | kr 53 800 | kr 5 100 | kr 2 800 |
 
-*Endret ved forskrifter [6 des 2024 nr. 3029](https://lovdata.no/forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](https://lovdata.no/forskrift/2025-11-14-2413) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2766](https://lovdata.no/forskrift/2026-12-08-2766) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [6 des 2024 nr. 3029](https://lovdata.no/forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](https://lovdata.no/forskrift/2025-11-14-2413) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2766](for-2026-12-08-2766-endr-i-produktgebyrforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 5. Tidsavgrensede kontrollaksjoner
 

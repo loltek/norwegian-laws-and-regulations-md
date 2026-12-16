@@ -27,7 +27,7 @@ Forskriften gjelder også for Longyearbyen og Ny-Ålesund på Svalbard.
 
 ## § 3. Krav til lønn
 
-Arbeidstakere som utfører arbeid i henhold til [§ 2](https://lovdata.no/forskrift/2026-12-08-2767/§2), skal minst ha en lønn per time på kroner:
+Arbeidstakere som utfører arbeid i henhold til [§ 2](for-2026-12-08-2767-forskrift-om-delvis-allmenngjoring-av-overenskomsten-for-jordbruks-og-gartnerinaeringene.md), skal minst ha en lønn per time på kroner:
 
 a. Ferie og innhøstingshjelp
    - Arbeidstakere under 18 år: kr 153,40
