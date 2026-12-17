@@ -8,10 +8,10 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§3; lov 19.12.2003 nr. 124/§6; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§8; lov 19.12.2003 nr. 124/§10; lov 19.12.2003 nr. 124/§11; lov 19.12.2003 nr. 124/§12; lov 19.12.2003 nr. 124/§13; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§17; lov 19.12.2003 nr. 124/§19; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§28; lov 19.12.2003 nr. 124/§29; lov 19.12.2003 nr. 124/§33; forskrift 19.12.2003 nr. 1790; forskrift 05.05.2004 nr. 884; lov 15.06.2001 nr. 75/§17; lov 15.06.2001 nr. 75/§23; lov 15.06.2001 nr. 75/§24; lov 15.06.2001 nr. 75/§27; lov 15.06.2001 nr. 75/§37; forskrift 06.11.2006 nr. 1262
 - **Kunngjort:** 2022-04-28 16:00
 - **I kraft fra:** 2022-04-28
-- **Siste endring i kraft:** 2025-06-15
-- **Sist endret ved:** forskrift 15.06.2025 nr. 1033
+- **Siste endring i kraft:** 2026-12-11
+- **Sist endret ved:** forskrift 11.12.2026 nr. 2785
 - **Siste rettelse:** 2022-08-24 (tilføyd fulltekst forordning (EU) 2016/429)
-- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 6, § 7, § 8, § 10, § 11, § 12, § 13, § 14, § 15, § 17, § 19, § 23, § 28, § 29 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884 og lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 17, § 23, § 24, § 27 og § 37 jf. delegeringsvedtak 6. november 2006 nr. 1262. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13 (forordning (EU) 2016/429 som endret ved forordning (EU) 2017/625 og forordning (EU) 2018/1629) og nr. 13a (forordning (EU) 2018/1882 som endret ved forordning (EU) 2022/925 og forordning (EU) 2024/216). Endret ved forskrifter 1 juli 2022 nr. 1300, 20 mars 2023 nr. 363, 21 aug 2024 nr. 1995 (i kraft 1 sep 2024), 9 des 2024 nr. 2995, 15 juni 2025 nr. 1033. Rettelser: 24.08.2022 (tilføyd fulltekst forordning (EU) 2016/429).
+- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 6, § 7, § 8, § 10, § 11, § 12, § 13, § 14, § 15, § 17, § 19, § 23, § 28, § 29 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884 og lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 17, § 23, § 24, § 27 og § 37 jf. delegeringsvedtak 6. november 2006 nr. 1262. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13 (forordning (EU) 2016/429 som endret ved forordning (EU) 2017/625 og forordning (EU) 2018/1629) og nr. 13a (forordning (EU) 2018/1882 som endret ved forordning (EU) 2022/925, forordning (EU) 2024/216 og forordning (EU) 2026/169). Endret ved forskrifter 1 juli 2022 nr. 1300, 20 mars 2023 nr. 363, 21 aug 2024 nr. 1995 (i kraft 1 sep 2024), 9 des 2024 nr. 2995, 15 juni 2025 nr. 1033, 11 des 2026 nr. 2785. Rettelser: 24.08.2022 (tilføyd fulltekst forordning (EU) 2016/429).
 - **Kilde:** <https://lovdata.no/forskrift/2022-04-06-631>
 
 ## Kapittel I. Formål, virkeområde og gjennomføring
@@ -37,13 +37,19 @@ Forskriften gjelder for norsk land- og sjøterritorium, på norske luft- og sjø
 
 ### § 4. Dyrehelseforordningen
 
-[EØS-avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13 (forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som endret ved forordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) og forordning [(EU) 2018/1629](https://lovdata.no/eu/32018r1629)) om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen») gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet (dyrehelseforordningen), som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13, gjelder som forskrift. Forordningen gjelder med tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) og forordning [(EU) 2018/1629](https://lovdata.no/eu/32018r1629).
+
+*Endret ved forskrift [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
 ### § 5. Liste med kategorisering av sykdommer og relevante arter
 
-[EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13a (forordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) som endret ved forordning [(EU) 2022/925](https://lovdata.no/eu/32022r0925) og forordning [(EU) 2024/216](https://lovdata.no/eu/32024r0216)) om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13a, gjelder som forskrift. Forordningen gjelder med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-*Endret ved forskrifter [20 mars 2023 nr. 363](https://lovdata.no/forskrift/2023-03-20-363), [9 des 2024 nr. 2995](https://lovdata.no/forskrift/2024-12-09-2995).*
+- forordning [(EU) 2022/925](https://lovdata.no/eu/32022r0925)
+- forordning [(EU) 2024/216](https://lovdata.no/eu/32024r0216)
+- forordning [(EU) 2026/169](https://lovdata.no/eu/32026r0169).
+
+*Endret ved forskrifter [20 mars 2023 nr. 363](https://lovdata.no/forskrift/2023-03-20-363), [9 des 2024 nr. 2995](https://lovdata.no/forskrift/2024-12-09-2995), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
 ## Kapittel II. Utfyllende nasjonale bestemmelser for akvatiske dyr – listeføring og meldeplikt
 
@@ -419,7 +425,7 @@ Denne forskrift trer i kraft fra den dato den blir kunngjort i Norsk Lovtidend.
 
 ## Vedlegg – Nasjonal liste for sykdommer hos landdyr, reptiler og amfibier og sjøpattedyr
 
-*Hele vedlegget endret ved [forskrift 21 aug 2024 nr. 1995](https://lovdata.no/forskrift/2024-08-21-1995) (i kraft 1 sep 2024).*
+*Hele vedlegget endret ved forskrift [21 aug 2024 nr. 1995](https://lovdata.no/forskrift/2024-08-21-1995) (i kraft 1 sep 2024), endret ved forskrift [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
 ### Liste 1. Sykdommer
 
@@ -428,7 +434,7 @@ Denne forskrift trer i kraft fra den dato den blir kunngjort i Norsk Lovtidend.
 | **Afrikansk hestepest**[1] (AHP) | African horse sickness (AHS) | AHS-virus (Orbivirus, *Rheoviridae*) | A (*Equidae*) |
 | **Afrikansk svinepest**[1] (ASP) | African swine fever (ASF) | ASF-virus (ASF-virus, *Asfariviridae*) | A (*Suidae*) |
 | **Aviær influensa**[1] (AI) | Avian influenza (AI) | AI-virus (Infuensavirus A, *Orthomyxoviridae*) Gjelder høypatogen (HP) AI hos alle fugler og Lavpatogen (LP) AI subtype H5 eller H7 hos tamme fugler | HPAI = A (*Aves*) |
-| **Blåtunge**[1] | Bluetongue | Bluetongue-virus (Orbivirus, *Rheoviridae*) Serotype 1-24 | C (*Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae*) |
+| **Blåtunge**[1] | Bluetongue | Bluetongue-virus (Orbivirus, *Rheoviridae*) Serotype 1-24 | D (*Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae*) |
 | **Brucellose**[1] | Brucellosis | *Brucella* spp. | B/D/E (se forordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)) |
 | **Ebola- og Marburgvirus** | Ebola hemorrhagic fever and Marburg hemorrhagic fever | Ebolavirus (Ebolavirus, *Filoviridae*), Marburg virus (Marburgvirus, *Filoviridae*) | D (*Apes*) |
 | **Epizootisk hemoragisk sykdom**[1] hos hjortedyr | Epizootic haemorrahgic disease of deer (EHD) | EHD-virus (Orbivirus, *Rheoviridae*) | D (*Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae*) |
@@ -7052,13 +7058,15 @@ Reglene for forebygging og bekjempelse av sykdom nevnt i artikkel 9 nr. 1 boksta
 
 ### Forordning (EU) 2018/1882 om kategorisering av listeførte sykdommer
 
-*Endret ved forskrifter [20 mars 2023 nr. 363](https://lovdata.no/forskrift/2023-03-20-363), [9 des 2024 nr. 2995](https://lovdata.no/forskrift/2024-12-09-2995).*
+*Endret ved forskrifter [20 mars 2023 nr. 363](https://lovdata.no/forskrift/2023-03-20-363), [9 des 2024 nr. 2995](https://lovdata.no/forskrift/2024-12-09-2995), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
-Nedenfor gjengis til informasjon norsk konsolidert oversettelse av forordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882). Grunnrettsakten er endret ved forordning [(EU) 2022/925](https://lovdata.no/eu/32022r0925). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
+Nedenfor gjengis til informasjon norsk konsolidert oversettelse av forordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882). Grunnrettsakten er endret ved forordning [(EU) 2022/925](https://lovdata.no/eu/32022r0925), forordning [(EU) 2024/216](https://lovdata.no/eu/32024r0216) og forordning [(EU) 2026/169](https://lovdata.no/eu/32026r0169). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) som endret ved
 
-►**M1** Forordning [(EU) 2022/925](https://lovdata.no/eu/32022r0925)
+- ►**M1** Forordning [(EU) 2022/925](https://lovdata.no/eu/32022r0925)
+- ►**M2** Forordning [(EU) 2024/216](https://lovdata.no/eu/32024r0216)
+- ►**M3** Forordning [(EU) 2026/169](https://lovdata.no/eu/32026r0169)
 
 #### KOMMISJONENS GJENNOMFØRINGSFORORDNING [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene
 
@@ -7131,7 +7139,7 @@ Utferdiget i Brussel 3. desember 2018.
 | Infeksjon med rabiesvirus | B+D+E | Carnivora, Bovidae, Suidae, Equidae, Cervidae, Camelidae |  |
 |  | E | Chiroptera |  |
 | Infestasjon med *Echinococcus multilocularis* | C+D+E | Canidae |  |
-| Infeksjon med blåtungevirus (serotype 1-24) | C+D+E | Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae | *Culicoides* spp. |
+| ►**M3** Infeksjon med blåtungevirus (serotype 1–24) | D+E | *Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae* | *Culicoides* spp. ◄**M3** |
 | Infeksjon med hemoragisk epizooti-virus | D+E | Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Moschidae, Tragulidae | *Culicoides* spp. |
 | Miltbrann | D+E | Perissodactyla, Artiodactyla, Proboscidea |  |
 | Surra (*Trypanosoma evansi*) | D+E | Equidae, Artiodactyla | Tabanidae |

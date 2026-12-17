@@ -1,0 +1,47 @@
+# Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027
+
+- **Datokode:** FOR-2026-12-14-2802
+- **DokumentID:** SF/forskrift/2026-12-14-2802
+- **Departement:** Nærings- og fiskeridepartementet
+- **Etat:** Fiskeridirektoratet
+- **Hjemmel:** lov 06.06.2008 nr. 37/§11; lov 06.06.2008 nr. 37/§12; lov 06.06.2008 nr. 37/§16; lov 26.03.1999 nr. 15/§20; lov 26.03.1999 nr. 15/§21; forskrift 11.02.2000 nr. 99; forskrift 16.10.2001 nr. 4686
+- **Kunngjort:** 2026-12-15 15:20
+- **I kraft fra:** 2027-01-01 – 2027-12-31
+- **Merknad:** Hjemmel: Fastsatt av Fiskeridirektoratet 14. desember 2026 med hjemmel i lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) §§ 11, 12 og 16 og lov 26. mars 1999 nr. 15 om retten til å delta i fiske og fangst (deltakerloven) §§ 20 og 21, jf. delegeringsvedtak 11. februar 2000 nr. 99 og delegeringsvedtak 16. oktober 2001 nr. 4686
+- **Kilde:** <https://lovdata.no/forskrift/2026-12-14-2802>
+
+## § 1. Generelt forbud
+
+Det er forbudt for norske fartøy å fiske i Færøyenes fiskerisone i 2027.
+
+## § 2. Totalkvoter
+
+Uten hensyn til forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-14-2802/§1) kan fartøy med adgang til å delta i gruppen for konvensjonelle havfiskefartøy og fartøy som har adgang til å delta i lukket gruppe i kystfartøygruppens fiske etter lange og brosme, fiske og lande følgende kvanta:
+
+1. 2 300 tonn lange/blålange
+2. 2 050 tonn brosme
+3. 700 tonn andre arter som bifangst.
+
+## § 3. Bifangst
+
+Den samlede bifangsten av andre arter enn lange/blålange og brosme skal til enhver tid ikke overstige 25 % i vekt av hele fangsten om bord. Bifangsten pr. fangstdøgn kan ikke overstige 40 %.
+
+## § 4. Begrensninger i fisket
+
+Maksimalt 12 fartøy kan delta i fisket samtidig.
+
+Det er kun tillatt å fiske med line.
+
+Dersom færøyske myndigheter tillater fiske på Færøybanken, kan det enkelte fartøy fiske i dette området inntil 10 dager pr. tur, men ikke mer enn 27 dager i løpet av 2027.
+
+## § 5. Stopp i fisket
+
+Fisket vil bli stoppet når totalkvotene er beregnet oppfisket.
+
+## § 6. Straff
+
+Den som forsettlig eller uaktsomt overtrer bestemmelser gitt i eller i medhold av forskriften, straffes i henhold til [havressurslova §§ 60](https://lovdata.no/lov/2008-06-06-37/§60), [61](https://lovdata.no/lov/2008-06-06-37/§61), [64](https://lovdata.no/lov/2008-06-06-37/§64) og [65](https://lovdata.no/lov/2008-06-06-37/§65) og [deltakerloven § 31](../lover/lov-1999-03-26-15-deltakerloven.md). På samme måte straffes medvirkning og forsøk.
+
+## § 7. Ikrafttredelse
+
+Forskriften trer i kraft 1. januar 2027 og gjelder til og med 31. desember 2027.

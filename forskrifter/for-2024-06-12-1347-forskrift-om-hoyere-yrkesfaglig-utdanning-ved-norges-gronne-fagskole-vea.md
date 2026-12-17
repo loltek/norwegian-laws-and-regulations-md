@@ -8,7 +8,7 @@
 - **Kunngjort:** 2024-06-28 15:55
 - **I kraft fra:** 2024-08-01
 - **Endrer:** forskrift 25.02.2022 nr. 368
-- **Merknad:** Hjemmel: Fastsatt av styret ved Norges grønne fagskole – Vea 12. juni 2024 med hjemmel i lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning (fagskoleloven) § 14, § 15, § 16, § 19, § 20, § 21, § 22, § 23, § 24, § 25, § 26 og § 27 og forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) § 37, § 38 og § 39.
+- **Merknad:** Hjemmel: Fastsatt av styret ved Norges grønne fagskole – Vea 12. juni 2024 med hjemmel i lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning (fagskoleloven) § 14, § 15, § 16, § 19, § 20, § 21, § 22, § 23, § 24, § 25, § 26 og § 27 og forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) § 37, § 38 og § 39. Oppheves ved forskrift 11 des 2026 nr. 2789 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2024-06-12-1347>
 
 ## Kapittel 1: Generelle bestemmelser

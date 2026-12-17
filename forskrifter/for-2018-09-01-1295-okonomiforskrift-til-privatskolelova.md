@@ -12,7 +12,7 @@
 - **Endrer:** forskrift 19.12.2006 nr. 1503
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-04-26 (tegnsetting i lister tilpassa universell utforming)
-- **Merknad:** Heimel: Fastsett av Kunnskapsdepartementet 1. september 2018 med heimel i lov 4. juli 2003 nr. 84 om frittståande skolar (friskolelova) § 6-1 femte ledd, § 7-1 og § 7-2c. Endra ved forskrifter 3 des 2019 nr. 1642 (i kraft 1 jan 2020), 9 des 2019 nr. 1705 (i kraft 1 jan 2020), 11 des 2020 nr. 2746, 25 april 2022 nr. 604, 15 juni 2022 nr. 1024 (bl.a tittel), 27 juni 2024 nr. 1362 (i kraft 1 juli 2024), 17 juni 2024 nr. 1048 (i kraft 1 aug 2024), 27 sep 2024 nr. 2339, 20 des 2024 nr. 3331 (i kraft 1 jan 2025), 11 nov 2025 nr. 2261, 3 feb 2026 nr. 142, 18 mai 2026 nr. 831. Retta 26.04.2022 (tegnsetting i lister tilpassa universell utforming).
+- **Merknad:** Heimel: Fastsett av Kunnskapsdepartementet 1. september 2018 med heimel i lov 4. juli 2003 nr. 84 om frittståande skolar (friskolelova) § 6-1 femte ledd, § 7-1 og § 7-2c. Endra ved forskrifter 3 des 2019 nr. 1642 (i kraft 1 jan 2020), 9 des 2019 nr. 1705 (i kraft 1 jan 2020), 11 des 2020 nr. 2746, 25 april 2022 nr. 604, 15 juni 2022 nr. 1024 (bl.a tittel), 27 juni 2024 nr. 1362 (i kraft 1 juli 2024), 17 juni 2024 nr. 1048 (i kraft 1 aug 2024), 27 sep 2024 nr. 2339, 20 des 2024 nr. 3331 (i kraft 1 jan 2025), 11 nov 2025 nr. 2261, 3 feb 2026 nr. 142, 18 mai 2026 nr. 831. Vert endra ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027). Retta 26.04.2022 (tegnsetting i lister tilpassa universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2018-09-01-1295>
 
 ## Del 1. Verkeområde m.m.
@@ -273,6 +273,8 @@ c. disponering av overskot. Utrekninga skal vise kor mykje skolen har disponert 
 d. handel med eigarane til skolen eller deira nærståande. Spesifiseringa skal vise kven skolen handlar med, kva slags vare eller teneste som er kjøpt og totalbeløpa for dei ulike varene og tenestene. Skolar som ikkje har hatt handel med eigarar eller nærståande, skal spesifisere dette.
 e. tilleggsverksemd. Driv skolen tilleggsverksemd etter [§ 2-2](for-2018-09-01-1295-okonomiforskrift-til-privatskolelova.md) og [§ 7-1](for-2018-09-01-1295-okonomiforskrift-til-privatskolelova.md), skal skolen vise korleis felleskostnadene er fordelte på avdelingane.
 
+***Vert endra** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+
 #### § 8-3. Krav til revisor og revisjon
 
 Revisjonen skal utførast av ein statsautorisert eller registrert revisor i samsvar med [revisorlova](https://lovdata.no/lov/1999-01-15-2).
@@ -287,7 +289,7 @@ Dersom revisor seier frå seg revisjonsoppdraget for ein privatskole som følgje
 
 Utdanningsdirektoratet kan også krevje andre stadfestingar eller opplysningar frå revisor enn dei som er nemnde i denne paragrafen.
 
-*Endra ved forskrifter [11 des 2020 nr. 2746](https://lovdata.no/forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](https://lovdata.no/forskrift/2025-11-11-2261).*
+*Endra ved forskrifter [11 des 2020 nr. 2746](https://lovdata.no/forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](https://lovdata.no/forskrift/2025-11-11-2261). **Vert endra** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
 
 #### § 8-5. Skolen si informasjonsplikt overfor revisor
 

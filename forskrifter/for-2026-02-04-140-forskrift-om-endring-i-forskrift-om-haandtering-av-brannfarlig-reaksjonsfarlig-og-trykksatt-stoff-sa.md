@@ -10,7 +10,7 @@
 - **Siste endring i kraft:** 2026-02-20
 - **Sist endret ved:** forskrift 20.02.2026 nr. 244
 - **Endrer:** forskrift 08.06.2009 nr. 602
-- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 2. februar 2026 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) §§ 5, 6, 22 og 43, jf. delegeringsvedtak 1. september 2003 nr. 1161. Endret ved forskrift 20 feb 2026 nr. 244.
+- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 2. februar 2026 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) §§ 5, 6, 22 og 43, jf. delegeringsvedtak 1. september 2003 nr. 1161. Endret ved forskrift 20 feb 2026 nr. 244. Endres ved forskrift 13 des 2026 nr. 2800 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2026-02-04-140>
 
 ## I
@@ -406,6 +406,8 @@ Alkoholholdig drikk etter [lov 2. juni 1989 nr. 27](../lover/lov-1989-06-02-27-a
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 2 | Stoffer med fareklasse akutt giftighet kategori 2, med faresetning H330 |
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 3 | Stoffer med fareklasse akutt giftighet kategori 3, med faresetning H331 |
 
+***Endres** ved forskrift [13 des 2026 nr. 2800](https://lovdata.no/forskrift/2026-12-13-2800) (i kraft 1 jan 2027).*
+
 Vedlegg 2 skal lyde:
 
 **Vedlegg 2. Innmelding av farlig stoff**
@@ -454,6 +456,8 @@ Dersom et farlig stoff har flere klassifiseringer, skal klassifiseringen med lav
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 1, flytende | 3,0 m3 |
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 2 og 3, fast | 6,0 tonn |
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 2 og 3, flytende | 6,0 m3 |
+
+***Endres** ved forskrift [13 des 2026 nr. 2800](https://lovdata.no/forskrift/2026-12-13-2800) (i kraft 1 jan 2027).*
 
 ## II
 

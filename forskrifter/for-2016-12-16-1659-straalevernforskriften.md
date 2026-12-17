@@ -14,7 +14,7 @@
 - **Endrer:** forskrift 29.10.2010 nr. 1380
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2023-08-10 (matematisk formel tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 16. desember 2016 med hjemmel i lov 12. mai 2000 nr. 36 om strålevern og bruk av stråling § 6, § 7, § 8, § 9, § 10, § 12, § 13, § 14, § 15, § 17, § 18, § 19a og § 23a. Fremmet av Helse- og omsorgsdepartementet. Endret ved forskrifter 3 feb 2017 nr. 118, 15 sep 2017 nr. 1396, 20 des 2018 nr. 2067, 20 des 2018 nr. 2193, 2 nov 2025 nr. 2170 (i kraft 1 jan 2026), 26 juni 2026 nr. 1397 (i kraft 1 juli 2026). Endres 26 juni 2026 nr. 1397 (i kraft 1 juli 2027). Rettet 10.08.2023 (matematisk formel tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 16. desember 2016 med hjemmel i lov 12. mai 2000 nr. 36 om strålevern og bruk av stråling § 6, § 7, § 8, § 9, § 10, § 12, § 13, § 14, § 15, § 17, § 18, § 19a og § 23a. Fremmet av Helse- og omsorgsdepartementet. Endret ved forskrifter 3 feb 2017 nr. 118, 15 sep 2017 nr. 1396, 20 des 2018 nr. 2067, 20 des 2018 nr. 2193, 2 nov 2025 nr. 2170 (i kraft 1 jan 2026), 26 juni 2026 nr. 1397 (i kraft 1 juli 2026). Endres ved forskrifter 14 des 2026 nr. 2797 (i kraft 1 jan 2027), 14 des 2026 nr. 2797 (i kraft 1 april 2027), 26 juni 2026 nr. 1397 (i kraft 1 juli 2027). Rettet 10.08.2023 (matematisk formel tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2016-12-16-1659>
 
 ## Kapittel I. Innledende bestemmelser
@@ -513,7 +513,7 @@ c. Annen type forhåndskontroll og registrering kombinert med etterfølgende ele
 
 Virksomhetene skal redegjøre for alderskontrollsystemet i meldingen til Direktoratet for strålevern og atomsikkerhet, jf. [§ 13](for-2016-12-16-1659-straalevernforskriften.md). Systemet skal ivareta brukernes personvern.
 
-*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019).*
+*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](https://lovdata.no/forskrift/2026-12-14-2797) (i kraft 1 april 2027).*
 
 ### § 38. Andre krav til virksomhet som tilbyr soling i solarier
 
@@ -531,7 +531,7 @@ e. å ha egnede beskyttelsesbriller tilgjengelig for kunden.
 
 Virksomhetene skal ikke ha andre oppslag som tar oppmerksomheten bort fra den obligatoriske advarselsteksten, jf. tredje ledd bokstav d.
 
-*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019).*
+*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](https://lovdata.no/forskrift/2026-12-14-2797) (i kraft 1 april 2027).*
 
 ## Kapittel VI. Bestemmelser om medisinsk strålebruk
 
@@ -745,7 +745,7 @@ Direktoratet for strålevern og atomsikkerhet skal gi virksomheten skriftlig rap
 
 Direktoratet for strålevern og atomsikkerhets tilsynsmyndighet for solarier, herunder myndighet til å treffe nødvendige enkeltvedtak, delegeres til kommunene, jf. [lov 12. mai 2000 nr. 36](../lover/lov-2000-05-12-36-straalevernloven.md) om strålevern [§ 18](../lover/lov-2000-05-12-36-straalevernloven.md).
 
-*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019).*
+*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](https://lovdata.no/forskrift/2026-12-14-2797) (i kraft 1 jan 2027).*
 
 ### § 60a. Overtredelsesgebyr
 

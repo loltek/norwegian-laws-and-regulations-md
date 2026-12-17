@@ -10,7 +10,7 @@
 - **I kraft fra:** 2025-08-21
 - **Endrer:** forskrift 13.10.2006 nr. 1158
 - **Siste rettelse:** 2025-11-12 (tilføyd nordsamisk versjon)
-- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 21. august 2025 med hjemmel i lov 20. juni 2025 nr. 99 om folkehøgskoler (folkehøgskoleloven) §§ 4, 14, 15, 16 og 21. Rettet 12.11.2025 (tilføyd nordsamisk versjon).
+- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 21. august 2025 med hjemmel i lov 20. juni 2025 nr. 99 om folkehøgskoler (folkehøgskoleloven) §§ 4, 14, 15, 16 og 21. Endres ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027). Rettet 12.11.2025 (tilføyd nordsamisk versjon).
 - **Kilde:** <https://lovdata.no/forskrift/2025-08-21-1693>
 
 ## Kapittel 1. Virkeområde og definisjoner
@@ -166,6 +166,8 @@ Skolen skal føre avdelingsregnskap hvor det skilles mellom virksomhet etter [fo
 
 Årsregnskap, årsberetning og revisors beretning skal uten oppfordring sendes departementet innen 1. juni året etter regnskapsåret. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap.
 
+***Endres** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+
 ### § 16. Revisjon
 
 Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](../lover/lov-2020-11-20-128-revisorloven.md). Skoler som fører regnskap etter [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md), jf. [§ 15 andre ledd](../lover/lov-2018-06-22-83-kommuneloven.md), kan benytte revisor i tråd med [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md).
@@ -173,6 +175,8 @@ Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](.
 Revisor skal i tillegg til regnskapsrevisjon bekrefte elevtallet på skolen, herunder kontrollere om elevtallet er dokumentert i henhold til [§§ 12](for-2025-08-21-1693-folkehogskoleforskriften.md), [14](for-2025-08-21-1693-folkehogskoleforskriften.md) og [17](for-2025-08-21-1693-folkehogskoleforskriften.md). Bekreftelsen skal gis med standardtekst som departementet fastsetter.
 
 Styret skal gjøre revisor kjent med [folkehøgskoleloven](../lover/lov-2025-06-20-99-folkehogskoleloven.md), forskrift til folkehøgskoleloven og andre relevante dokumenter.
+
+***Endres** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
 
 ### § 17. Folkehøgskolens kontroll
 

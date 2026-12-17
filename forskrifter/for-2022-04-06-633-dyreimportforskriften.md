@@ -8,10 +8,10 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§3; lov 19.12.2003 nr. 124/§12; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§16; lov 19.12.2003 nr. 124/§19; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§33; forskrift 19.12.2003 nr. 1790; forskrift 05.05.2004 nr. 884; lov 04.07.2003 nr. 74/§19; forskrift 03.03.2023 nr. 304
 - **Kunngjort:** 2022-04-28 16:00
 - **I kraft fra:** 2022-04-28
-- **Siste endring i kraft:** 2026-12-03
-- **Sist endret ved:** forskrift 15.11.2026 nr. 2361 fra 2026-12-03, forskrift 01.12.2026 nr. 2614 fra 2026-12-02
+- **Siste endring i kraft:** 2026-12-12
+- **Sist endret ved:** forskrift 11.12.2026 nr. 2786 fra 2026-12-12
 - **Siste rettelse:** 2022-11-16 (EØS-henvisning)
-- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 12, § 15, § 16, § 19, § 23 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790. Tilføyd hjemmel: Delegeringsvedtak 5. mai 2004 nr. 884, lov 4. juli 2003 nr. 74 om forsvarlig hundehold (hundeloven) § 19 femte ledd, jf. delegeringsvedtak 3. mars 2023 nr. 304. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13f (forordning (EU) 2020/692 som endret ved forordning (EU) 2021/1703, forordning (EU) 2021/1705, forordning (EU) 2022/54 og forordning (EU) 2023/119) og innledende del nr. 7 (forordning (EU) 2021/404 sist endret ved forordning (EU) 2026/2503). Endret ved forskrifter 2 mai 2022 nr. 740, 16 mai 2022 nr. 866 (i kraft 17 mai 2022), 20 mai 2022 nr. 895 (i kraft 21 mai 2022), 3 juni 2022 nr. 968, 29 juni 2022 nr. 1358, 19 juli 2022 nr. 1377, 10 aug 2022 nr. 1415, 29 aug 2022 nr. 1508, 7 sep 2022 nr. 1550, 21 sep 2022 nr. 1617, 3 okt 2022 nr. 1707, 19 okt 2022 nr. 1774, 28 okt 2022 nr. 1887, 9 nov 2022 nr. 1936 (i kraft 10 nov 2022), 29 nov 2022 nr. 2043 (i kraft 30 nov 2022), 7 des 2022 nr. 2104, 19 des 2022 nr. 2339 (i kraft 20 des 2022), 20 jan 2023 nr. 63 (i kraft 21 jan 2023), 10 feb 2023 nr. 184, 7 mars 2023 nr. 308, 15 mars 2023 nr. 344, 10 mars 2023 nr. 330 (i kraft 29 mars 2023), 3 april 2023 nr. 467 (i kraft 4 april 2023), 20 april 2023 nr. 524 (i kraft 21 april 2023), 28 april 2023 nr. 630 (i kraft 29 april 2023), 19 mai 2023 nr. 712, 22 mai 2023 nr. 721, 1 juni 2023 nr. 786 (i kraft 2 juni 2023), 12 juni 2023 nr. 842, 13 juni 2023 nr. 848 (i kraft 14 juni 2023), 26 juni 2023 nr. 1107 (i kraft 27 juni 2023), 8 aug 2023 nr. 1314, 21 aug 2023 nr. 1347 (i kraft 22 aug 2023), 29 aug 2023 nr. 1369 (i kraft 30 aug 2023), 7 sep 2023 nr. 1402 (i kraft 8 sep 2023), 20 sep 2023 nr. 1463, 26 sep 2023 nr. 1517, 29 sep 2023 nr. 1532 (i kraft 30 sep 2023), 19 okt 2023 nr. 1675, 27 okt 2023 nr. 1712, 31 okt 2023 nr. 1746 (i kraft 1 nov 2023), 15 nov 2023 nr. 1850 (i kraft 16 nov 2023), 22 nov 2023 nr. 1891 (i kraft 23 nov 2023), 28 nov 2023 nr. 1923 (i kraft 29 nov 2023), 6 des 2023 nr. 1958 (i kraft 7 des 2023), 13 des 2023 nr. 2021 (i kraft 14 des 2023), 22 des 2023 nr. 2291 (i kraft 23 des 2023), 21 jan 2024 nr. 92, 23 jan 2024 nr. 101, 29 jan 2024 nr. 133 (i kraft 30 jan 2024), 2 feb 2024 nr. 186 (i kraft 3 feb 2024), 13 feb 2024 nr. 255, 26 feb 2024 nr. 319, 7 mars 2024 nr. 406 (i kraft 8 mars 2024), 15 mars 2024 nr. 450 (i kraft 16 mars 2024), 3 april 2024 nr. 557, 15 april 2024 nr. 620, 25 april 2024 nr. 675 (i kraft 26 april 2024), 6 mai 2024 nr. 737 (i kraft 20 mai 2024), 21 mai 2024 nr. 790 (i kraft 22 mai 2024), 4 juni 2024 nr. 912, 14 juni 2024 nr. 1005, 28 juni 2024 nr. 1387 (i kraft 29 juni 2024), 6 aug 2024 nr. 1907. 21 aug 2024 nr. 1996 (i kraft 22 aug 2024), 21 aug 2024 nr. 1995 (i kraft 1 sep 2024), 2 sep 2024 nr. 2060 (i kraft 3 sep 2024), 3 okt 2024 nr. 2391, 11 okt 2024 nr. 2479, 23 okt 2024 nr. 2538, 31 okt 2024 nr. 2603 (i kraft 1 nov 2024), 13 nov 2024 nr. 2754, 21 nov 2024 nr. 2824 (i kraft 22 nov 2024), 9 des 2024 nr. 2994 (i kraft 10 des 2024), 13 des 2024 nr. 3119, 23 des 2024 nr. 3440 (i kraft 24 des 2024), 19 des 2024 nr. 3538 (i kraft 8 jan 2025), 16 jan 2025 nr. 45, 22 jan 2025 nr. 63, 31 jan 2025 nr. 108, 8 feb 2025 nr. 161, 12 feb 2025 nr. 195 (i kraft 13 feb 2025), 18 feb 2025 nr. 230 (i kraft 19 feb 2025), 3 mars 2025 nr. 336 (i kraft 4 mars 2025), 14 mars 2025 nr. 444, 27 mars 2025 nr. 546, 4 april 2025 nr. 617, 10 april 2025 nr. 655 (i kraft 11 april 2025), 6 mai 2025 nr. 748, 15 mai 2025 nr. 811, 26 mai 2025 nr. 865 (i kraft 27 mai 2025), 9 juni 2025 nr. 984, 13 juni 2025 nr. 1018 (i kraft 14 juni 2025), 1 juli 2025 nr. 1398 (i kraft 2 juli 2025), 23 juli 2025 nr. 1553 (i kraft 24 juli 2025), 4 aug 2025 nr. 1585 (i kraft 5 aug 2025), 13 aug 2025 nr. 1641 (i kraft 14 aug 2025), 26 aug 2025 nr. 1716, 3 sep 2025 nr. 1771, 22 sep 2025 nr. 1911 (i kraft 23 sep 2025), 2 okt 2025 nr. 1983 (i kraft 3 okt 2025), 19 okt 2025 nr. 2057 (i kraft 20 okt 2025), 26 okt 2025 nr. 2097 (i kraft 27 okt 2025), 4 nov 2025 nr. 2196 (i kraft 5 nov 2025), 7 nov 2025 nr. 2232 (i kraft 10 nov 2025), 19 nov 2025 nr. 2296, 26 nov 2025 nr. 2330 (i kraft 27 nov 2025), 10 des 2025 nr. 2505, 22 des 2025 nr. 2847 (i kraft 23 des 2025, bl.a. EØS-henvisning), 30 des 2025 nr. 2923, 14 jan 2026 nr. 34 (i kraft 15 jan 2026, bl.a EØS-henvisning), 21 jan 2026 nr. 63 (i kraft 22 jan 2026, bl.a EØS-henvisning), 27 jan 2026 nr. 104 (i kraft 28 jan 2026, bl.a EØS-henvisning), 3 feb 2026 nr. 139 (i kraft 4 feb 2026), 9 feb 2026 nr. 171 (i kraft 10 feb 2026), 12 feb 2026 nr. 195, 20 feb 2026 nr. 243 (i kraft 21 feb 2026), 25 feb 2026 nr. 275, 6 mars 2026 nr. 344, 16 mars 2026 nr. 417 (i kraft 17 mars 2026), 24 mars 2026 nr. 458 (i kraft 25 mars 2026), 25 mars 2026 nr. 477 (i kraft 26 mars 2026), 30 mars 2026 nr. 515 (i kraft 31 mars 2026), 7 april 2026 nr. 556 (i kraft 8 april 2026), 13 april 2026 nr. 583 (i kraft 14 april 2026), 24 april 2026 nr. 650, 27 april 2026 nr. 674 (i kraft 28 april 2026), 15 mai 2026 nr. 815, 21 mai 2026 nr. 868 (i kraft 22 mai 2026), 3 juni 2026 nr. 995 (i kraft 4 juni 2026), 12 juni 2026 nr. 1073 (i kraft 13 juni 2026), 17 juni 2026 nr. 1113 (i kraft 19 juni 2026), 24 juni 2026 nr. 1258 (i kraft 25 juni 2026), 10 juni 2026 nr. 1437 (i kraft 30 juni 2026), 3 juli 2026 nr. 1509 (i kraft 4 juli 2026), 30 juli 2026 nr. 1594, 17 aug 2026 nr. 1637, 24 aug 2026 nr. 1666 (i kraft 25 aug 2026), 7 sep 2026 nr. 1743 (i kraft 8 sep 2026), 21 sep 2026 nr. 1851, 22 sep 2026 nr. 1860 (i kraft 23 sep 2026), 6 okt 2026 nr. 2006, 8 okt 2026 nr. 2027 (i kraft 9 okt 2026), 19 okt 2026 nr. 2084 (i kraft 20 okt 2026), 29 okt 2026 nr. 2204 (i kraft 30 okt 2026), 11 nov 2026 nr. 2333, 24 nov 2026 nr. 2475 (i kraft 25 nov 2026), 1 des 2026 nr. 2614 (i kraft 2 des 2026), 15 nov 2026 nr. 2361 (i kraft 3 des 2026). Rettet 16.11.2022 (EØS-henvisning).
+- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 12, § 15, § 16, § 19, § 23 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790. Tilføyd hjemmel: Delegeringsvedtak 5. mai 2004 nr. 884, lov 4. juli 2003 nr. 74 om forsvarlig hundehold (hundeloven) § 19 femte ledd, jf. delegeringsvedtak 3. mars 2023 nr. 304. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13f (forordning (EU) 2020/692 som endret ved forordning (EU) 2021/1703, forordning (EU) 2021/1705, forordning (EU) 2022/54, forordning (EU) 2023/119 og forordning (EU) 2026/1052) og innledende del nr. 7 (forordning (EU) 2021/404 sist endret ved forordning (EU) 2026/2779). Endret ved forskrifter 2 mai 2022 nr. 740, 16 mai 2022 nr. 866 (i kraft 17 mai 2022), 20 mai 2022 nr. 895 (i kraft 21 mai 2022), 3 juni 2022 nr. 968, 29 juni 2022 nr. 1358, 19 juli 2022 nr. 1377, 10 aug 2022 nr. 1415, 29 aug 2022 nr. 1508, 7 sep 2022 nr. 1550, 21 sep 2022 nr. 1617, 3 okt 2022 nr. 1707, 19 okt 2022 nr. 1774, 28 okt 2022 nr. 1887, 9 nov 2022 nr. 1936 (i kraft 10 nov 2022), 29 nov 2022 nr. 2043 (i kraft 30 nov 2022), 7 des 2022 nr. 2104, 19 des 2022 nr. 2339 (i kraft 20 des 2022), 20 jan 2023 nr. 63 (i kraft 21 jan 2023), 10 feb 2023 nr. 184, 7 mars 2023 nr. 308, 15 mars 2023 nr. 344, 10 mars 2023 nr. 330 (i kraft 29 mars 2023), 3 april 2023 nr. 467 (i kraft 4 april 2023), 20 april 2023 nr. 524 (i kraft 21 april 2023), 28 april 2023 nr. 630 (i kraft 29 april 2023), 19 mai 2023 nr. 712, 22 mai 2023 nr. 721, 1 juni 2023 nr. 786 (i kraft 2 juni 2023), 12 juni 2023 nr. 842, 13 juni 2023 nr. 848 (i kraft 14 juni 2023), 26 juni 2023 nr. 1107 (i kraft 27 juni 2023), 8 aug 2023 nr. 1314, 21 aug 2023 nr. 1347 (i kraft 22 aug 2023), 29 aug 2023 nr. 1369 (i kraft 30 aug 2023), 7 sep 2023 nr. 1402 (i kraft 8 sep 2023), 20 sep 2023 nr. 1463, 26 sep 2023 nr. 1517, 29 sep 2023 nr. 1532 (i kraft 30 sep 2023), 19 okt 2023 nr. 1675, 27 okt 2023 nr. 1712, 31 okt 2023 nr. 1746 (i kraft 1 nov 2023), 15 nov 2023 nr. 1850 (i kraft 16 nov 2023), 22 nov 2023 nr. 1891 (i kraft 23 nov 2023), 28 nov 2023 nr. 1923 (i kraft 29 nov 2023), 6 des 2023 nr. 1958 (i kraft 7 des 2023), 13 des 2023 nr. 2021 (i kraft 14 des 2023), 22 des 2023 nr. 2291 (i kraft 23 des 2023), 21 jan 2024 nr. 92, 23 jan 2024 nr. 101, 29 jan 2024 nr. 133 (i kraft 30 jan 2024), 2 feb 2024 nr. 186 (i kraft 3 feb 2024), 13 feb 2024 nr. 255, 26 feb 2024 nr. 319, 7 mars 2024 nr. 406 (i kraft 8 mars 2024), 15 mars 2024 nr. 450 (i kraft 16 mars 2024), 3 april 2024 nr. 557, 15 april 2024 nr. 620, 25 april 2024 nr. 675 (i kraft 26 april 2024), 6 mai 2024 nr. 737 (i kraft 20 mai 2024), 21 mai 2024 nr. 790 (i kraft 22 mai 2024), 4 juni 2024 nr. 912, 14 juni 2024 nr. 1005, 28 juni 2024 nr. 1387 (i kraft 29 juni 2024), 6 aug 2024 nr. 1907. 21 aug 2024 nr. 1996 (i kraft 22 aug 2024), 21 aug 2024 nr. 1995 (i kraft 1 sep 2024), 2 sep 2024 nr. 2060 (i kraft 3 sep 2024), 3 okt 2024 nr. 2391, 11 okt 2024 nr. 2479, 23 okt 2024 nr. 2538, 31 okt 2024 nr. 2603 (i kraft 1 nov 2024), 13 nov 2024 nr. 2754, 21 nov 2024 nr. 2824 (i kraft 22 nov 2024), 9 des 2024 nr. 2994 (i kraft 10 des 2024), 13 des 2024 nr. 3119, 23 des 2024 nr. 3440 (i kraft 24 des 2024), 19 des 2024 nr. 3538 (i kraft 8 jan 2025), 16 jan 2025 nr. 45, 22 jan 2025 nr. 63, 31 jan 2025 nr. 108, 8 feb 2025 nr. 161, 12 feb 2025 nr. 195 (i kraft 13 feb 2025), 18 feb 2025 nr. 230 (i kraft 19 feb 2025), 3 mars 2025 nr. 336 (i kraft 4 mars 2025), 14 mars 2025 nr. 444, 27 mars 2025 nr. 546, 4 april 2025 nr. 617, 10 april 2025 nr. 655 (i kraft 11 april 2025), 6 mai 2025 nr. 748, 15 mai 2025 nr. 811, 26 mai 2025 nr. 865 (i kraft 27 mai 2025), 9 juni 2025 nr. 984, 13 juni 2025 nr. 1018 (i kraft 14 juni 2025), 1 juli 2025 nr. 1398 (i kraft 2 juli 2025), 23 juli 2025 nr. 1553 (i kraft 24 juli 2025), 4 aug 2025 nr. 1585 (i kraft 5 aug 2025), 13 aug 2025 nr. 1641 (i kraft 14 aug 2025), 26 aug 2025 nr. 1716, 3 sep 2025 nr. 1771, 22 sep 2025 nr. 1911 (i kraft 23 sep 2025), 2 okt 2025 nr. 1983 (i kraft 3 okt 2025), 19 okt 2025 nr. 2057 (i kraft 20 okt 2025), 26 okt 2025 nr. 2097 (i kraft 27 okt 2025), 4 nov 2025 nr. 2196 (i kraft 5 nov 2025), 7 nov 2025 nr. 2232 (i kraft 10 nov 2025), 19 nov 2025 nr. 2296, 26 nov 2025 nr. 2330 (i kraft 27 nov 2025), 10 des 2025 nr. 2505, 22 des 2025 nr. 2847 (i kraft 23 des 2025, bl.a. EØS-henvisning), 30 des 2025 nr. 2923, 14 jan 2026 nr. 34 (i kraft 15 jan 2026, bl.a EØS-henvisning), 21 jan 2026 nr. 63 (i kraft 22 jan 2026, bl.a EØS-henvisning), 27 jan 2026 nr. 104 (i kraft 28 jan 2026, bl.a EØS-henvisning), 3 feb 2026 nr. 139 (i kraft 4 feb 2026), 9 feb 2026 nr. 171 (i kraft 10 feb 2026), 12 feb 2026 nr. 195, 20 feb 2026 nr. 243 (i kraft 21 feb 2026), 25 feb 2026 nr. 275, 6 mars 2026 nr. 344, 16 mars 2026 nr. 417 (i kraft 17 mars 2026), 24 mars 2026 nr. 458 (i kraft 25 mars 2026), 25 mars 2026 nr. 477 (i kraft 26 mars 2026), 30 mars 2026 nr. 515 (i kraft 31 mars 2026), 7 april 2026 nr. 556 (i kraft 8 april 2026), 13 april 2026 nr. 583 (i kraft 14 april 2026), 24 april 2026 nr. 650, 27 april 2026 nr. 674 (i kraft 28 april 2026), 15 mai 2026 nr. 815, 21 mai 2026 nr. 868 (i kraft 22 mai 2026), 3 juni 2026 nr. 995 (i kraft 4 juni 2026), 12 juni 2026 nr. 1073 (i kraft 13 juni 2026), 17 juni 2026 nr. 1113 (i kraft 19 juni 2026), 24 juni 2026 nr. 1258 (i kraft 25 juni 2026), 10 juni 2026 nr. 1437 (i kraft 30 juni 2026), 3 juli 2026 nr. 1509 (i kraft 4 juli 2026), 30 juli 2026 nr. 1594, 17 aug 2026 nr. 1637, 24 aug 2026 nr. 1666 (i kraft 25 aug 2026), 7 sep 2026 nr. 1743 (i kraft 8 sep 2026), 21 sep 2026 nr. 1851, 22 sep 2026 nr. 1860 (i kraft 23 sep 2026), 6 okt 2026 nr. 2006, 8 okt 2026 nr. 2027 (i kraft 9 okt 2026), 19 okt 2026 nr. 2084 (i kraft 20 okt 2026), 29 okt 2026 nr. 2204 (i kraft 30 okt 2026), 11 nov 2026 nr. 2333, 24 nov 2026 nr. 2475 (i kraft 25 nov 2026), 1 des 2026 nr. 2614 (i kraft 2 des 2026), 15 nov 2026 nr. 2361 (i kraft 3 des 2026), 10 des 2026 nr. 2784, 11 des 2026 nr. 2786 (i kraft 12 des 2026). Rettet 16.11.2022 (EØS-henvisning).
 - **Kilde:** <https://lovdata.no/forskrift/2022-04-06-633>
 
 ## Kapittel I. Virkeområde og gjennomføring
@@ -28,15 +28,21 @@ Forskriften gjelder for norsk land- og sjøterritorium, på norske luft- og sjø
 
 ### § 3. Import fra tredjestater
 
-[EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13f (forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) sist endret ved forordning [(EU) 2023/119](https://lovdata.no/eu/32023r0119)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for import til Unionen og forflytning og håndtering etter import av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) om utfylling av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for import til Unionen og forflytning og håndtering etter import av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse som inntatt i [EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13f gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-*Endret ved forskrifter [29 juni 2022 nr. 1358](https://lovdata.no/forskrift/2022-06-29-1358), [26 sep 2023 nr. 1517](https://lovdata.no/forskrift/2023-09-26-1517).*
+- forordning [(EU) 2021/1703](https://lovdata.no/eu/32021r1703)
+- forordning [(EU) 2021/1705](https://lovdata.no/eu/32021r1705)
+- forordning [(EU) 2022/54](https://lovdata.no/eu/32022r0054)
+- forordning [(EU) 2023/119](https://lovdata.no/eu/32023r0119)
+- forordning [(EU) 2026/1052](https://lovdata.no/eu/32026r1052).
+
+*Endret ved forskrifter [29 juni 2022 nr. 1358](https://lovdata.no/forskrift/2022-06-29-1358), [26 sep 2023 nr. 1517](https://lovdata.no/forskrift/2023-09-26-1517), [10 des 2026 nr. 2784](https://lovdata.no/forskrift/2026-12-10-2784).*
 
 ### § 4. Lister over tredjestater godkjent for import
 
-[EØS-avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) kapittel I innledende del nr. 7 (forordning [(EU) 2021/404](https://lovdata.no/eu/32021r0404) sist endret ved forordning [(EU) 2026/2503](https://lovdata.no/eu/32026r2503)) om fastsettelse av lister over tredjeland, territorier eller soner av disse som det er tillatt å innføre dyr, avlsmateriale og produkter av animalsk opprinnelse fra til Unionen i samsvar med europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), gjelder som forskrift med de tilpasninger som følger av protokoll 1 til avtalen og avtalen for øvrig.
+[EØS-avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) kapittel I innledende del nr. 7 (forordning [(EU) 2021/404](https://lovdata.no/eu/32021r0404) sist endret ved forordning [(EU) 2026/2779](https://lovdata.no/eu/32026r2779)) om fastsettelse av lister over tredjeland, territorier eller soner av disse som det er tillatt å innføre dyr, avlsmateriale og produkter av animalsk opprinnelse fra til Unionen i samsvar med europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), gjelder som forskrift med de tilpasninger som følger av protokoll 1 til avtalen og avtalen for øvrig.
 
-*Endret ved forskrifter [2 mai 2022 nr. 740](https://lovdata.no/forskrift/2022-05-02-740), [16 mai 2022 nr. 866](https://lovdata.no/forskrift/2022-05-16-866) (i kraft 17 mai 2022), [20 mai 2022 nr. 895](https://lovdata.no/forskrift/2022-05-20-895) (i kraft 21 mai 2022), [3 juni 2022 nr. 968](https://lovdata.no/forskrift/2022-06-03-968), [29 juni 2022 nr. 1358](https://lovdata.no/forskrift/2022-06-29-1358), [19 juli 2022 nr. 1377](https://lovdata.no/forskrift/2022-07-19-1377), [10 aug 2022 nr. 1415](https://lovdata.no/forskrift/2022-08-10-1415), [29 aug 2022 nr. 1508](https://lovdata.no/forskrift/2022-08-29-1508), [7 sep 2022 nr. 1550](https://lovdata.no/forskrift/2022-09-07-1550), [21 sep 2022 nr. 1617](https://lovdata.no/forskrift/2022-09-21-1617), [3 okt 2022 nr. 1707](https://lovdata.no/forskrift/2022-10-03-1707), [19 okt 2022 nr. 1774](https://lovdata.no/forskrift/2022-10-19-1774), [28 okt 2022 nr. 1887](https://lovdata.no/forskrift/2022-10-28-1887), [9 nov 2022 nr. 1936](https://lovdata.no/forskrift/2022-11-09-1936) (i kraft 10 nov 2022), [29 nov 2022 nr. 2043](https://lovdata.no/forskrift/2022-11-29-2043) (i kraft 30 nov 2022), [7 des 2022 nr. 2104](https://lovdata.no/forskrift/2022-12-07-2104), [19 des 2022 nr. 2339](https://lovdata.no/forskrift/2022-12-19-2339) (i kraft 20 des 2022), [20 jan 2023 nr. 63](https://lovdata.no/forskrift/2023-01-20-63) (i kraft 21 jan 2023), [10 feb 2023 nr. 184](https://lovdata.no/forskrift/2023-02-10-184), [7 mars 2023 nr. 308](https://lovdata.no/forskrift/2023-03-07-308), [15 mars 2023 nr. 344](https://lovdata.no/forskrift/2023-03-15-344), [10 mars 2023 nr. 330](https://lovdata.no/forskrift/2023-03-10-330) (i kraft 29 mars 2023), [3 april 2023 nr. 467](https://lovdata.no/forskrift/2023-04-03-467) (i kraft 4 april 2023), [20 april 2023 nr. 524](https://lovdata.no/forskrift/2023-04-20-524) (i kraft 21 april 2023), [28 april 2023 nr. 630](https://lovdata.no/forskrift/2023-04-28-630) (i kraft 29 april 2023), [19 mai 2023 nr. 712](https://lovdata.no/forskrift/2023-05-19-712), [22 mai 2023 nr. 721](https://lovdata.no/forskrift/2023-05-22-721), [1 juni 2023 nr. 786](https://lovdata.no/forskrift/2023-06-01-786) (i kraft 2 juni 2023), [12 juni 2023 nr. 842](https://lovdata.no/forskrift/2023-06-12-842), [13 juni 2023 nr. 848](https://lovdata.no/forskrift/2023-06-13-848) (i kraft 14 juni 2023), [26 juni 2023 nr. 1107](https://lovdata.no/forskrift/2023-06-26-1107) (i kraft 27 juni 2023), [8 aug 2023 nr. 1314](https://lovdata.no/forskrift/2023-08-08-1314), [21 aug 2023 nr. 1347](https://lovdata.no/forskrift/2023-08-21-1347) (i kraft 22 aug 2023), [29 aug 2023 nr. 1369](https://lovdata.no/forskrift/2023-08-29-1369) (i kraft 30 aug 2023), [7 sep 2023 nr. 1402](https://lovdata.no/forskrift/2023-09-07-1402) (i kraft 8 sep 2023), [20 sep 2023 nr. 1463](https://lovdata.no/forskrift/2023-09-20-1463), [29 sep 2023 nr. 1532](https://lovdata.no/forskrift/2023-09-29-1532) (i kraft 30 sep 2023), [27 okt 2023 nr. 1712](https://lovdata.no/forskrift/2023-10-27-1712), [31 okt 2023 nr. 1746](https://lovdata.no/forskrift/2023-10-31-1746) (i kraft 1 nov 2023), [15 nov 2023 nr. 1850](https://lovdata.no/forskrift/2023-11-15-1850) (i kraft 16 nov 2023), [22 nov 2023 nr. 1891](https://lovdata.no/forskrift/2023-11-22-1891) (i kraft 23 nov 2023), [28 nov 2023 nr. 1923](https://lovdata.no/forskrift/2023-11-28-1923) (i kraft 29 nov 2023), [6 des 2023 nr. 1958](https://lovdata.no/forskrift/2023-12-06-1958) (i kraft 7 des 2023), [13 des 2023 nr. 2021](https://lovdata.no/forskrift/2023-12-13-2021) (i kraft 14 des 2023), [22 des 2023 nr. 2291](https://lovdata.no/forskrift/2023-12-22-2291) (i kraft 23 des 2023), [21 jan 2024 nr. 92](https://lovdata.no/forskrift/2024-01-21-92), [23 jan 2024 nr. 101](https://lovdata.no/forskrift/2024-01-23-101), [29 jan 2024 nr. 133](https://lovdata.no/forskrift/2024-01-29-133) (i kraft 30 jan 2024), [2 feb 2024 nr. 186](https://lovdata.no/forskrift/2024-02-02-186) (i kraft 3 feb 2024), [13 feb 2024 nr. 255](https://lovdata.no/forskrift/2024-02-13-255), [26 feb 2024 nr. 319](https://lovdata.no/forskrift/2024-02-26-319), [7 mars 2024 nr. 406](https://lovdata.no/forskrift/2024-03-07-406) (i kraft 8 mars 2024), [15 mars 2024 nr. 450](https://lovdata.no/forskrift/2024-03-15-450) (i kraft 16 mars 2024), [3 april 2024 nr. 557](https://lovdata.no/forskrift/2024-04-03-557), [15 april 2024 nr. 620](https://lovdata.no/forskrift/2024-04-15-620), [25 april 2024 nr. 675](https://lovdata.no/forskrift/2024-04-25-675) (i kraft 26 april 2024), [6 mai 2024 nr. 737](https://lovdata.no/forskrift/2024-05-06-737) (i kraft 20 mai 2024), [21 mai 2024 nr. 790](https://lovdata.no/forskrift/2024-05-21-790) (i kraft 22 mai 2024), [4 juni 2024 nr. 912](https://lovdata.no/forskrift/2024-06-04-912), [14 juni 2024 nr. 1005](https://lovdata.no/forskrift/2024-06-14-1005), [28 juni 2024 nr. 1387](https://lovdata.no/forskrift/2024-06-28-1387) (i kraft 29 juni 2024), [6 aug 2024 nr. 1907](https://lovdata.no/forskrift/2024-08-06-1907), [21 aug 2024 nr. 1996](https://lovdata.no/forskrift/2024-08-21-1996) (i kraft 22 aug 2024), [2 sep 2024 nr. 2060](https://lovdata.no/forskrift/2024-09-02-2060) (i kraft 3 sep 2024), [3 okt 2024 nr. 2391](https://lovdata.no/forskrift/2024-10-03-2391), [11 okt 2024 nr. 2479](https://lovdata.no/forskrift/2024-10-11-2479), [23 okt 2024 nr. 2538](https://lovdata.no/forskrift/2024-10-23-2538), [31 okt 2024 nr. 2603](https://lovdata.no/forskrift/2024-10-31-2603) (i kraft 1 nov 2024), [13 nov 2024 nr. 2754](https://lovdata.no/forskrift/2024-11-13-2754), [21 nov 2024 nr. 2824](https://lovdata.no/forskrift/2024-11-21-2824) (i kraft 22 nov 2024), [9 des 2024 nr. 2994](https://lovdata.no/forskrift/2024-12-09-2994) (i kraft 10 des 2024), [13 des 2024 nr. 3119](https://lovdata.no/forskrift/2024-12-13-3119), [23 des 2024 nr. 3440](https://lovdata.no/forskrift/2024-12-23-3440) (i kraft 24 des 2024), [19 des 2024 nr. 3538](https://lovdata.no/forskrift/2024-12-19-3538) (i kraft 8 jan 2025), [16 jan 2025 nr. 45](https://lovdata.no/forskrift/2025-01-16-45), [22 jan 2025 nr. 63](https://lovdata.no/forskrift/2025-01-22-63), [31 jan 2025 nr. 108](https://lovdata.no/forskrift/2025-01-31-108), [8 feb 2025 nr. 161](https://lovdata.no/forskrift/2025-02-08-161), [12 feb 2025 nr. 195](https://lovdata.no/forskrift/2025-02-12-195) (i kraft 13 feb 2025), [18 feb 2025 nr. 230](https://lovdata.no/forskrift/2025-02-18-230) (i kraft 19 feb 2025), [3 mars 2025 nr. 336](https://lovdata.no/forskrift/2025-03-03-336) (i kraft 4 mars 2025), [14 mars 2025 nr. 444](https://lovdata.no/forskrift/2025-03-14-444), [27 mars 2025 nr. 546](https://lovdata.no/forskrift/2025-03-27-546), [4 april 2025 nr. 617](https://lovdata.no/forskrift/2025-04-04-617), [10 april 2025 nr. 655](https://lovdata.no/forskrift/2025-04-10-655) (i kraft 11 april 2025), [6 mai 2025 nr. 748](https://lovdata.no/forskrift/2025-05-06-748), [15 mai 2025 nr. 811](https://lovdata.no/forskrift/2025-05-15-811), [26 mai 2025 nr. 865](https://lovdata.no/forskrift/2025-05-26-865) (i kraft 27 mai 2025), [9 juni 2025 nr. 984](https://lovdata.no/forskrift/2025-06-09-984), [13 juni 2025 nr. 1018](https://lovdata.no/forskrift/2025-06-13-1018) (i kraft 14 juni 2025), [1 juli 2025 nr. 1398](https://lovdata.no/forskrift/2025-07-01-1398) (i kraft 2 juli 2025), [23 juli 2025 nr. 1553](https://lovdata.no/forskrift/2025-07-23-1553) (i kraft 24 juli 2025), [4 aug 2025 nr. 1585](https://lovdata.no/forskrift/2025-08-04-1585) (i kraft 5 aug 2025), [13 aug 2025 nr. 1641](https://lovdata.no/forskrift/2025-08-13-1641) (i kraft 14 aug 2025), [26 aug 2025 nr. 1716](https://lovdata.no/forskrift/2025-08-26-1716), [3 sep 2025 nr. 1771](https://lovdata.no/forskrift/2025-09-03-1771), [22 sep 2025 nr. 1911](https://lovdata.no/forskrift/2025-09-22-1911) (i kraft 23 sep 2025), [2 okt 2025 nr. 1983](https://lovdata.no/forskrift/2025-10-02-1983) (i kraft 3 okt 2025), [19 okt 2025 nr. 2057](https://lovdata.no/forskrift/2025-10-19-2057) (i kraft 20 okt 2025), [26 okt 2025 nr. 2097](https://lovdata.no/forskrift/2025-10-26-2097) (i kraft 27 okt 2025), [4 nov 2025 nr. 2196](https://lovdata.no/forskrift/2025-11-04-2196) (i kraft 5 nov 2025), [7 nov 2025 nr. 2232](https://lovdata.no/forskrift/2025-11-07-2232) (i kraft 10 nov 2025), [19 nov 2025 nr. 2296](https://lovdata.no/forskrift/2025-11-19-2296), [26 nov 2025 nr. 2330](https://lovdata.no/forskrift/2025-11-26-2330) (i kraft 27 nov 2025), [10 des 2025 nr. 2505](https://lovdata.no/forskrift/2025-12-10-2505), [22 des 2025 nr. 2847](https://lovdata.no/forskrift/2025-12-22-2847) (i kraft 23 des 2025), [30 des 2025 nr. 2923](https://lovdata.no/forskrift/2025-12-30-2923), [14 jan 2026 nr. 34](https://lovdata.no/forskrift/2026-01-14-34) (i kraft 15 jan 2026), [21 jan 2026 nr. 63](https://lovdata.no/forskrift/2026-01-21-63) (i kraft 22 jan 2026), [27 jan 2026 nr. 104](https://lovdata.no/forskrift/2026-01-27-104) (i kraft 28 jan 2026), [3 feb 2026 nr. 139](https://lovdata.no/forskrift/2026-02-03-139) (i kraft 4 feb 2026), [9 feb 2026 nr. 171](https://lovdata.no/forskrift/2026-02-09-171) (i kraft 10 feb 2026), [12 feb 2026 nr. 195](https://lovdata.no/forskrift/2026-02-12-195), [20 feb 2026 nr. 243](https://lovdata.no/forskrift/2026-02-20-243) (i kraft 21 feb 2026), [25 feb 2026 nr. 275](https://lovdata.no/forskrift/2026-02-25-275), [6 mars 2026 nr. 344](https://lovdata.no/forskrift/2026-03-06-344), [16 mars 2026 nr. 417](https://lovdata.no/forskrift/2026-03-16-417) (i kraft 17 mars 2026), [24 mars 2026 nr. 458](https://lovdata.no/forskrift/2026-03-24-458) (i kraft 25 mars 2026), [25 mars 2026 nr. 477](https://lovdata.no/forskrift/2026-03-25-477) (i kraft 26 mars 2026), [30 mars 2026 nr. 515](https://lovdata.no/forskrift/2026-03-30-515) (i kraft 31 mars 2026), [7 april 2026 nr. 556](https://lovdata.no/forskrift/2026-04-07-556) (i kraft 8 april 2026), [13 april 2026 nr. 583](https://lovdata.no/forskrift/2026-04-13-583) (i kraft 14 april 2026), [24 april 2026 nr. 650](https://lovdata.no/forskrift/2026-04-24-650), [27 april 2026 nr. 674](https://lovdata.no/forskrift/2026-04-27-674) (i kraft 28 april 2026), [15 mai 2026 nr. 815](https://lovdata.no/forskrift/2026-05-15-815), [21 mai 2026 nr. 868](https://lovdata.no/forskrift/2026-05-21-868) (i kraft 22 mai 2026), [3 juni 2026 nr. 995](https://lovdata.no/forskrift/2026-06-03-995) (i kraft 4 juni 2026), [12 juni 2026 nr. 1073](https://lovdata.no/forskrift/2026-06-12-1073) (i kraft 13 juni 2026), [17 juni 2026 nr. 1113](https://lovdata.no/forskrift/2026-06-17-1113) (i kraft 19 juni 2026), [24 juni 2026 nr. 1258](https://lovdata.no/forskrift/2026-06-24-1258) (i kraft 25 juni 2026), [10 juni 2026 nr. 1437](https://lovdata.no/forskrift/2026-06-10-1437) (i kraft 30 juni 2026), [3 juli 2026 nr. 1509](https://lovdata.no/forskrift/2026-07-03-1509) (i kraft 4 juli 2026), [30 juli 2026 nr. 1594](https://lovdata.no/forskrift/2026-07-30-1594), [17 aug 2026 nr. 1637](https://lovdata.no/forskrift/2026-08-17-1637), [24 aug 2026 nr. 1666](https://lovdata.no/forskrift/2026-08-24-1666) (i kraft 25 aug 2026), [7 sep 2026 nr. 1743](https://lovdata.no/forskrift/2026-09-07-1743) (i kraft 8 sep 2026), [21 sep 2026 nr. 1851](https://lovdata.no/forskrift/2026-09-21-1851), [22 sep 2026 nr. 1860](https://lovdata.no/forskrift/2026-09-22-1860) (i kraft 23 sep 2026), [6 okt 2026 nr. 2006](https://lovdata.no/forskrift/2026-10-06-2006), [8 okt 2026 nr. 2027](https://lovdata.no/forskrift/2026-10-08-2027) (i kraft 9 okt 2026), [19 okt 2026 nr. 2084](https://lovdata.no/forskrift/2026-10-19-2084) (i kraft 20 okt 2026), [29 okt 2026 nr. 2204](https://lovdata.no/forskrift/2026-10-29-2204) (i kraft 30 okt 2026), [11 nov 2026 nr. 2333](https://lovdata.no/forskrift/2026-11-11-2333), [24 nov 2026 nr. 2475](https://lovdata.no/forskrift/2026-11-24-2475) (i kraft 25 nov 2026), [1 des 2026 nr. 2614](https://lovdata.no/forskrift/2026-12-01-2614) (i kraft 2 des 2026), [15 nov 2026 nr. 2361](for-2026-11-15-2361-endr-i-dyreimportforskriften.md) (i kraft 3 des 2026).*
+*Endret ved forskrifter [2 mai 2022 nr. 740](https://lovdata.no/forskrift/2022-05-02-740), [16 mai 2022 nr. 866](https://lovdata.no/forskrift/2022-05-16-866) (i kraft 17 mai 2022), [20 mai 2022 nr. 895](https://lovdata.no/forskrift/2022-05-20-895) (i kraft 21 mai 2022), [3 juni 2022 nr. 968](https://lovdata.no/forskrift/2022-06-03-968), [29 juni 2022 nr. 1358](https://lovdata.no/forskrift/2022-06-29-1358), [19 juli 2022 nr. 1377](https://lovdata.no/forskrift/2022-07-19-1377), [10 aug 2022 nr. 1415](https://lovdata.no/forskrift/2022-08-10-1415), [29 aug 2022 nr. 1508](https://lovdata.no/forskrift/2022-08-29-1508), [7 sep 2022 nr. 1550](https://lovdata.no/forskrift/2022-09-07-1550), [21 sep 2022 nr. 1617](https://lovdata.no/forskrift/2022-09-21-1617), [3 okt 2022 nr. 1707](https://lovdata.no/forskrift/2022-10-03-1707), [19 okt 2022 nr. 1774](https://lovdata.no/forskrift/2022-10-19-1774), [28 okt 2022 nr. 1887](https://lovdata.no/forskrift/2022-10-28-1887), [9 nov 2022 nr. 1936](https://lovdata.no/forskrift/2022-11-09-1936) (i kraft 10 nov 2022), [29 nov 2022 nr. 2043](https://lovdata.no/forskrift/2022-11-29-2043) (i kraft 30 nov 2022), [7 des 2022 nr. 2104](https://lovdata.no/forskrift/2022-12-07-2104), [19 des 2022 nr. 2339](https://lovdata.no/forskrift/2022-12-19-2339) (i kraft 20 des 2022), [20 jan 2023 nr. 63](https://lovdata.no/forskrift/2023-01-20-63) (i kraft 21 jan 2023), [10 feb 2023 nr. 184](https://lovdata.no/forskrift/2023-02-10-184), [7 mars 2023 nr. 308](https://lovdata.no/forskrift/2023-03-07-308), [15 mars 2023 nr. 344](https://lovdata.no/forskrift/2023-03-15-344), [10 mars 2023 nr. 330](https://lovdata.no/forskrift/2023-03-10-330) (i kraft 29 mars 2023), [3 april 2023 nr. 467](https://lovdata.no/forskrift/2023-04-03-467) (i kraft 4 april 2023), [20 april 2023 nr. 524](https://lovdata.no/forskrift/2023-04-20-524) (i kraft 21 april 2023), [28 april 2023 nr. 630](https://lovdata.no/forskrift/2023-04-28-630) (i kraft 29 april 2023), [19 mai 2023 nr. 712](https://lovdata.no/forskrift/2023-05-19-712), [22 mai 2023 nr. 721](https://lovdata.no/forskrift/2023-05-22-721), [1 juni 2023 nr. 786](https://lovdata.no/forskrift/2023-06-01-786) (i kraft 2 juni 2023), [12 juni 2023 nr. 842](https://lovdata.no/forskrift/2023-06-12-842), [13 juni 2023 nr. 848](https://lovdata.no/forskrift/2023-06-13-848) (i kraft 14 juni 2023), [26 juni 2023 nr. 1107](https://lovdata.no/forskrift/2023-06-26-1107) (i kraft 27 juni 2023), [8 aug 2023 nr. 1314](https://lovdata.no/forskrift/2023-08-08-1314), [21 aug 2023 nr. 1347](https://lovdata.no/forskrift/2023-08-21-1347) (i kraft 22 aug 2023), [29 aug 2023 nr. 1369](https://lovdata.no/forskrift/2023-08-29-1369) (i kraft 30 aug 2023), [7 sep 2023 nr. 1402](https://lovdata.no/forskrift/2023-09-07-1402) (i kraft 8 sep 2023), [20 sep 2023 nr. 1463](https://lovdata.no/forskrift/2023-09-20-1463), [29 sep 2023 nr. 1532](https://lovdata.no/forskrift/2023-09-29-1532) (i kraft 30 sep 2023), [27 okt 2023 nr. 1712](https://lovdata.no/forskrift/2023-10-27-1712), [31 okt 2023 nr. 1746](https://lovdata.no/forskrift/2023-10-31-1746) (i kraft 1 nov 2023), [15 nov 2023 nr. 1850](https://lovdata.no/forskrift/2023-11-15-1850) (i kraft 16 nov 2023), [22 nov 2023 nr. 1891](https://lovdata.no/forskrift/2023-11-22-1891) (i kraft 23 nov 2023), [28 nov 2023 nr. 1923](https://lovdata.no/forskrift/2023-11-28-1923) (i kraft 29 nov 2023), [6 des 2023 nr. 1958](https://lovdata.no/forskrift/2023-12-06-1958) (i kraft 7 des 2023), [13 des 2023 nr. 2021](https://lovdata.no/forskrift/2023-12-13-2021) (i kraft 14 des 2023), [22 des 2023 nr. 2291](https://lovdata.no/forskrift/2023-12-22-2291) (i kraft 23 des 2023), [21 jan 2024 nr. 92](https://lovdata.no/forskrift/2024-01-21-92), [23 jan 2024 nr. 101](https://lovdata.no/forskrift/2024-01-23-101), [29 jan 2024 nr. 133](https://lovdata.no/forskrift/2024-01-29-133) (i kraft 30 jan 2024), [2 feb 2024 nr. 186](https://lovdata.no/forskrift/2024-02-02-186) (i kraft 3 feb 2024), [13 feb 2024 nr. 255](https://lovdata.no/forskrift/2024-02-13-255), [26 feb 2024 nr. 319](https://lovdata.no/forskrift/2024-02-26-319), [7 mars 2024 nr. 406](https://lovdata.no/forskrift/2024-03-07-406) (i kraft 8 mars 2024), [15 mars 2024 nr. 450](https://lovdata.no/forskrift/2024-03-15-450) (i kraft 16 mars 2024), [3 april 2024 nr. 557](https://lovdata.no/forskrift/2024-04-03-557), [15 april 2024 nr. 620](https://lovdata.no/forskrift/2024-04-15-620), [25 april 2024 nr. 675](https://lovdata.no/forskrift/2024-04-25-675) (i kraft 26 april 2024), [6 mai 2024 nr. 737](https://lovdata.no/forskrift/2024-05-06-737) (i kraft 20 mai 2024), [21 mai 2024 nr. 790](https://lovdata.no/forskrift/2024-05-21-790) (i kraft 22 mai 2024), [4 juni 2024 nr. 912](https://lovdata.no/forskrift/2024-06-04-912), [14 juni 2024 nr. 1005](https://lovdata.no/forskrift/2024-06-14-1005), [28 juni 2024 nr. 1387](https://lovdata.no/forskrift/2024-06-28-1387) (i kraft 29 juni 2024), [6 aug 2024 nr. 1907](https://lovdata.no/forskrift/2024-08-06-1907), [21 aug 2024 nr. 1996](https://lovdata.no/forskrift/2024-08-21-1996) (i kraft 22 aug 2024), [2 sep 2024 nr. 2060](https://lovdata.no/forskrift/2024-09-02-2060) (i kraft 3 sep 2024), [3 okt 2024 nr. 2391](https://lovdata.no/forskrift/2024-10-03-2391), [11 okt 2024 nr. 2479](https://lovdata.no/forskrift/2024-10-11-2479), [23 okt 2024 nr. 2538](https://lovdata.no/forskrift/2024-10-23-2538), [31 okt 2024 nr. 2603](https://lovdata.no/forskrift/2024-10-31-2603) (i kraft 1 nov 2024), [13 nov 2024 nr. 2754](https://lovdata.no/forskrift/2024-11-13-2754), [21 nov 2024 nr. 2824](https://lovdata.no/forskrift/2024-11-21-2824) (i kraft 22 nov 2024), [9 des 2024 nr. 2994](https://lovdata.no/forskrift/2024-12-09-2994) (i kraft 10 des 2024), [13 des 2024 nr. 3119](https://lovdata.no/forskrift/2024-12-13-3119), [23 des 2024 nr. 3440](https://lovdata.no/forskrift/2024-12-23-3440) (i kraft 24 des 2024), [19 des 2024 nr. 3538](https://lovdata.no/forskrift/2024-12-19-3538) (i kraft 8 jan 2025), [16 jan 2025 nr. 45](https://lovdata.no/forskrift/2025-01-16-45), [22 jan 2025 nr. 63](https://lovdata.no/forskrift/2025-01-22-63), [31 jan 2025 nr. 108](https://lovdata.no/forskrift/2025-01-31-108), [8 feb 2025 nr. 161](https://lovdata.no/forskrift/2025-02-08-161), [12 feb 2025 nr. 195](https://lovdata.no/forskrift/2025-02-12-195) (i kraft 13 feb 2025), [18 feb 2025 nr. 230](https://lovdata.no/forskrift/2025-02-18-230) (i kraft 19 feb 2025), [3 mars 2025 nr. 336](https://lovdata.no/forskrift/2025-03-03-336) (i kraft 4 mars 2025), [14 mars 2025 nr. 444](https://lovdata.no/forskrift/2025-03-14-444), [27 mars 2025 nr. 546](https://lovdata.no/forskrift/2025-03-27-546), [4 april 2025 nr. 617](https://lovdata.no/forskrift/2025-04-04-617), [10 april 2025 nr. 655](https://lovdata.no/forskrift/2025-04-10-655) (i kraft 11 april 2025), [6 mai 2025 nr. 748](https://lovdata.no/forskrift/2025-05-06-748), [15 mai 2025 nr. 811](https://lovdata.no/forskrift/2025-05-15-811), [26 mai 2025 nr. 865](https://lovdata.no/forskrift/2025-05-26-865) (i kraft 27 mai 2025), [9 juni 2025 nr. 984](https://lovdata.no/forskrift/2025-06-09-984), [13 juni 2025 nr. 1018](https://lovdata.no/forskrift/2025-06-13-1018) (i kraft 14 juni 2025), [1 juli 2025 nr. 1398](https://lovdata.no/forskrift/2025-07-01-1398) (i kraft 2 juli 2025), [23 juli 2025 nr. 1553](https://lovdata.no/forskrift/2025-07-23-1553) (i kraft 24 juli 2025), [4 aug 2025 nr. 1585](https://lovdata.no/forskrift/2025-08-04-1585) (i kraft 5 aug 2025), [13 aug 2025 nr. 1641](https://lovdata.no/forskrift/2025-08-13-1641) (i kraft 14 aug 2025), [26 aug 2025 nr. 1716](https://lovdata.no/forskrift/2025-08-26-1716), [3 sep 2025 nr. 1771](https://lovdata.no/forskrift/2025-09-03-1771), [22 sep 2025 nr. 1911](https://lovdata.no/forskrift/2025-09-22-1911) (i kraft 23 sep 2025), [2 okt 2025 nr. 1983](https://lovdata.no/forskrift/2025-10-02-1983) (i kraft 3 okt 2025), [19 okt 2025 nr. 2057](https://lovdata.no/forskrift/2025-10-19-2057) (i kraft 20 okt 2025), [26 okt 2025 nr. 2097](https://lovdata.no/forskrift/2025-10-26-2097) (i kraft 27 okt 2025), [4 nov 2025 nr. 2196](https://lovdata.no/forskrift/2025-11-04-2196) (i kraft 5 nov 2025), [7 nov 2025 nr. 2232](https://lovdata.no/forskrift/2025-11-07-2232) (i kraft 10 nov 2025), [19 nov 2025 nr. 2296](https://lovdata.no/forskrift/2025-11-19-2296), [26 nov 2025 nr. 2330](https://lovdata.no/forskrift/2025-11-26-2330) (i kraft 27 nov 2025), [10 des 2025 nr. 2505](https://lovdata.no/forskrift/2025-12-10-2505), [22 des 2025 nr. 2847](https://lovdata.no/forskrift/2025-12-22-2847) (i kraft 23 des 2025), [30 des 2025 nr. 2923](https://lovdata.no/forskrift/2025-12-30-2923), [14 jan 2026 nr. 34](https://lovdata.no/forskrift/2026-01-14-34) (i kraft 15 jan 2026), [21 jan 2026 nr. 63](https://lovdata.no/forskrift/2026-01-21-63) (i kraft 22 jan 2026), [27 jan 2026 nr. 104](https://lovdata.no/forskrift/2026-01-27-104) (i kraft 28 jan 2026), [3 feb 2026 nr. 139](https://lovdata.no/forskrift/2026-02-03-139) (i kraft 4 feb 2026), [9 feb 2026 nr. 171](https://lovdata.no/forskrift/2026-02-09-171) (i kraft 10 feb 2026), [12 feb 2026 nr. 195](https://lovdata.no/forskrift/2026-02-12-195), [20 feb 2026 nr. 243](https://lovdata.no/forskrift/2026-02-20-243) (i kraft 21 feb 2026), [25 feb 2026 nr. 275](https://lovdata.no/forskrift/2026-02-25-275), [6 mars 2026 nr. 344](https://lovdata.no/forskrift/2026-03-06-344), [16 mars 2026 nr. 417](https://lovdata.no/forskrift/2026-03-16-417) (i kraft 17 mars 2026), [24 mars 2026 nr. 458](https://lovdata.no/forskrift/2026-03-24-458) (i kraft 25 mars 2026), [25 mars 2026 nr. 477](https://lovdata.no/forskrift/2026-03-25-477) (i kraft 26 mars 2026), [30 mars 2026 nr. 515](https://lovdata.no/forskrift/2026-03-30-515) (i kraft 31 mars 2026), [7 april 2026 nr. 556](https://lovdata.no/forskrift/2026-04-07-556) (i kraft 8 april 2026), [13 april 2026 nr. 583](https://lovdata.no/forskrift/2026-04-13-583) (i kraft 14 april 2026), [24 april 2026 nr. 650](https://lovdata.no/forskrift/2026-04-24-650), [27 april 2026 nr. 674](https://lovdata.no/forskrift/2026-04-27-674) (i kraft 28 april 2026), [15 mai 2026 nr. 815](https://lovdata.no/forskrift/2026-05-15-815), [21 mai 2026 nr. 868](https://lovdata.no/forskrift/2026-05-21-868) (i kraft 22 mai 2026), [3 juni 2026 nr. 995](https://lovdata.no/forskrift/2026-06-03-995) (i kraft 4 juni 2026), [12 juni 2026 nr. 1073](https://lovdata.no/forskrift/2026-06-12-1073) (i kraft 13 juni 2026), [17 juni 2026 nr. 1113](https://lovdata.no/forskrift/2026-06-17-1113) (i kraft 19 juni 2026), [24 juni 2026 nr. 1258](https://lovdata.no/forskrift/2026-06-24-1258) (i kraft 25 juni 2026), [10 juni 2026 nr. 1437](https://lovdata.no/forskrift/2026-06-10-1437) (i kraft 30 juni 2026), [3 juli 2026 nr. 1509](https://lovdata.no/forskrift/2026-07-03-1509) (i kraft 4 juli 2026), [30 juli 2026 nr. 1594](https://lovdata.no/forskrift/2026-07-30-1594), [17 aug 2026 nr. 1637](https://lovdata.no/forskrift/2026-08-17-1637), [24 aug 2026 nr. 1666](https://lovdata.no/forskrift/2026-08-24-1666) (i kraft 25 aug 2026), [7 sep 2026 nr. 1743](https://lovdata.no/forskrift/2026-09-07-1743) (i kraft 8 sep 2026), [21 sep 2026 nr. 1851](https://lovdata.no/forskrift/2026-09-21-1851), [22 sep 2026 nr. 1860](https://lovdata.no/forskrift/2026-09-22-1860) (i kraft 23 sep 2026), [6 okt 2026 nr. 2006](https://lovdata.no/forskrift/2026-10-06-2006), [8 okt 2026 nr. 2027](https://lovdata.no/forskrift/2026-10-08-2027) (i kraft 9 okt 2026), [19 okt 2026 nr. 2084](https://lovdata.no/forskrift/2026-10-19-2084) (i kraft 20 okt 2026), [29 okt 2026 nr. 2204](https://lovdata.no/forskrift/2026-10-29-2204) (i kraft 30 okt 2026), [11 nov 2026 nr. 2333](https://lovdata.no/forskrift/2026-11-11-2333), [24 nov 2026 nr. 2475](https://lovdata.no/forskrift/2026-11-24-2475) (i kraft 25 nov 2026), [1 des 2026 nr. 2614](https://lovdata.no/forskrift/2026-12-01-2614) (i kraft 2 des 2026), [15 nov 2026 nr. 2361](for-2026-11-15-2361-endr-i-dyreimportforskriften.md) (i kraft 3 des 2026), [11 des 2026 nr. 2786](https://lovdata.no/forskrift/2026-12-11-2786) (i kraft 12 des 2026).*
 
 ## Kapittel II. Utfyllende nasjonale bestemmelser – forbud og krav om isolasjon og undersøkelser av visse importerte dyr
 
@@ -166,9 +172,9 @@ For å gjøre det lett å finne frem til ordlyden i de forordningene som blir gj
 
 ### Konsolidert forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) om import fra tredjestater
 
-*Endret ved forskrifter [29 juni 2022 nr. 1358](https://lovdata.no/forskrift/2022-06-29-1358), [15 mars 2023 nr. 344](https://lovdata.no/forskrift/2023-03-15-344), [26 sep 2023 nr. 1517](https://lovdata.no/forskrift/2023-09-26-1517).*
+*Endret ved forskrifter [29 juni 2022 nr. 1358](https://lovdata.no/forskrift/2022-06-29-1358), [15 mars 2023 nr. 344](https://lovdata.no/forskrift/2023-03-15-344), [26 sep 2023 nr. 1517](https://lovdata.no/forskrift/2023-09-26-1517), [10 des 2026 nr. 2784](https://lovdata.no/forskrift/2026-12-10-2784).*
 
-Nedenfor gjengis til informasjon norsk oversettelse forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EU) 2021/1703](https://lovdata.no/eu/32021r1703), forordning [(EU) 2021/1705](https://lovdata.no/eu/32021r1705), forordning [(EU) 2022/54](https://lovdata.no/eu/32022r0054) og forordning [(EU) 2023/119](https://lovdata.no/eu/32023r0119). Alle endringene av grunnrettsakten er innarbeidet nedenfor.
+Nedenfor gjengis til informasjon norsk oversettelse forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EU) 2021/1703](https://lovdata.no/eu/32021r1703), forordning [(EU) 2021/1705](https://lovdata.no/eu/32021r1705), forordning [(EU) 2022/54](https://lovdata.no/eu/32022r0054), forordning [(EU) 2023/119](https://lovdata.no/eu/32023r0119) og forordning [(EU) 2026/1052](https://lovdata.no/eu/32026r1052). Alle endringene av grunnrettsakten er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for innførsel til Unionen og forflytning og håndtering etter innførsel av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse
 
@@ -178,6 +184,7 @@ som endret ved:
 - ►**M2** Forordning [(EU) 2021/1705](https://lovdata.no/eu/32021r1705) av 14. juli 2021
 - ►**M3** Forordning [(EU) 2022/54](https://lovdata.no/eu/32022r0054) av 21. oktober 2021
 - ►**M4** Forordning [(EU) 2023/119](https://lovdata.no/eu/32023r0119) av 9. november 2022
+- ►**M5** Forordning [(EU) 2026/1052](https://lovdata.no/eu/32026r1052) av 12. mai 2026
 
 #### DELEGERT KOMMISJONSFORORDNING [(EU) 2020/692](https://lovdata.no/eu/32020r0692) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for innførsel til Unionen og forflytning og håndtering etter innførsel av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse
 
@@ -296,6 +303,15 @@ Formål og virkeområde**
 
 1. Denne forordningen fastsetter utfyllende dyrehelseregler for innførsel til Unionen av forsendelser av visse arter og kategorier av dyr, avlsmateriale og produkter av animalsk opprinnelse fra tredjeland eller territorier eller soner eller, når det gjelder akvakulturdyr, segmenter i disse. Den fastsetter også regler for forflytning og håndtering av disse forsendelsene etter at de er innført til Unionen.
 
+►**M5**
+
+Denne forordningen får ikke anvendelse på innførsel og forflytning og håndtering etter innførsel til Unionen av forsendelser av følgende produkter av animalsk opprinnelse:
+
+a. Gelatin og kollagen som definert i vedlegg I nr. 7.7 og 7.8 til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853).
+b. Høyt foredlede produkter av animalsk opprinnelse som er oppført i avsnitt XVI i vedlegg III til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853).
+
+◄**M5**
+
 2. I del I fastsettes
 
 a. medlemsstatenes vedkommende myndigheters forpliktelser til å tillate innførsel til Unionen av forsendelser av dyr, avlsmateriale og produkter av animalsk opprinnelse fra arter og kategorier av dyr som er omfattet av del II–IV (artikkel 3 og 4),
@@ -307,7 +323,11 @@ c. de alminnelige kravene til dyrehelse ved innførsel til Unionen og forflytnin
 I tillegg fastsettes det særlige krav til dyrehelse som også får anvendelse på hver av disse artene og kategoriene av landdyr, særlig
 
 a. holdte hov- og klovdyr av listeførte arter (avdeling 2),
-b. fjørfe og fugler i fangenskap, unntatt fugler i fangenskap som importeres som ledd i et bevaringsprogram godkjent av vedkommende myndighet i bestemmelsesmedlemsstaten (avdeling 3),
+
+   ►**M5**
+b. fjørfe og fugler i fangenskap (avdeling 3),
+
+   ◄**M5**
 c. honningbier (*Apis mellifera*) og humler (*Bombus* spp.) (avdeling 4),
 d. hunder, katter og ildrer (avdeling 5).
 
@@ -572,6 +592,17 @@ b. når det gjelder sykdommer som ikke hører inn under virkeområdet for delege
 a. skal vedkommende myndighet i opprinnelsestredjelandet eller opprinnelsesterritoriet tidligere ha garantert at vilkårene er oppfylt,
 b. skal Unionen på listen spesifikt ha fastsatt disse særlige vilkårene for det listeførte tredjelandet eller territoriet eller en sone eller et segment i disse, og for den bestemte arten og kategorien av dyr, avlsmateriale og produkter av animalsk opprinnelse.
 
+►**M5**
+
+**Artikkel 10a  
+Ytterligere særlige vilkår**
+
+1. I tillegg til de særlige vilkårene som er nevnt i artikkel 10 nr. 3 i denne forordningen, skal forsendelser av dyr, avlsmateriale og produkter av animalsk opprinnelse som omfattes av denne forordningen, og som kommer fra et tredjeland eller territorium eller en sone i disse, eller et segment i disse når det gjelder akvakulturdyr, tillates innført til Unionen dersom de oppfyller alle relevante krav til dyrehelse for innførsel til Unionen som er fastsatt i denne forordningen, samt, dersom det er relevant, eventuelle ytterligere særlige vilkår eller dyrehelsegarantier vedrørende listeførte sykdommer som Unionen har oppført for det listeførte tredjelandet, territoriet eller sonen i disse i samsvar med artikkel 231 bokstav c) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
+
+2. Eventuelle ytterligere særlige vilkår nevnt i nr. 1 skal fastsettes idet det tas hensyn til kriteriene fastsatt i artikkel 230 nr. 1 bokstav a), b), e), f) og h) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
+
+◄**M5**
+
 ##### DEL II KRAV TIL DYREHELSE VED INNFØRSEL TIL UNIONEN AV HOLDTE LANDDYR NEVNT I ARTIKKEL 3 OG 5
 
 ###### AVDELING 1 ALMINNELIGE KRAV TIL DYREHELSE FOR HOLDTE LANDDYR
@@ -589,8 +620,12 @@ b. Dyrene
    ii. oppholdt seg sammenhengende i opprinnelsesanlegget, og ingen dyr ble tatt inn i dette anlegget i perioden angitt i tredje kolonne i tabell 1 i vedlegg III, og i fjerde kolonne i tabell 2 i vedlegg III,
    iii. var ikke i kontakt med dyr med lavere helsestatus i perioden angitt i fjerde kolonne i tabell 1 i vedlegg III, og i femte kolonne i tabell 2 i vedlegg III.
 
+►**M5**
+
 **Artikkel 12  
-Unntak fra oppholdsperioden for registrerte hester med henblikk på konkurranser, veddeløp og kulturarrangementer**
+Unntak med hensyn til oppholdsperioden for visse hestedyr**
+
+◄**M5**
 
 1. Som unntak fra artikkel 11 bokstav b) i) skal andre hestedyr enn hestedyr beregnet på slakting anses som å overholde oppholdsperioden fastsatt i tabell 1 i vedlegg III dersom de før avsendelse til Unionen i perioden angitt i andre kolonne i tabell 1 i vedlegg III, i tillegg til opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse også har oppholdt seg i
 
@@ -749,32 +784,33 @@ b. Oppsamlingen fant sted i et anlegg
 c. Oppsamlingen i oppsamlingssentralen tok ikke mer enn seks dager; dette tidsrommet skal anses som en del av tidsrammen for prøvetaking for testing før avsendelse fra Unionen, dersom slik prøvetaking kreves i henhold til denne forordningen.
 d. Hov- og klovdyrene skal ha ankommet Unionen i løpet av et tidsrom på ti dager regnet fra avsendelsesdatoen fra opprinnelsesanlegget.
 
+►**M5**
+
 **Artikkel 21  
 Identifikasjon av hov- og klovdyr**
 
-1. Forsendelser av andre hov- og klovdyr enn hestedyr skal bare tillates innført til Unionen dersom dyrene i forsendelsen er identifisert individuelt før de ble sendt fra opprinnelsesanlegget, ved hjelp av et fysisk identifikasjonsmerke som på en tydelig, lett leselig og uslettelig måte viser
+1. Forsendelser av andre hov- og klovdyr enn hestedyr skal bare tillates innført til Unionen dersom dyrene i forsendelsen er identifisert individuelt før de ble sendt fra opprinnelsesanlegget, ved hjelp av minst ett av følgende identifikasjonsmerker som sikrer en entydig forbindelse mellom dyret og det ledsagende helsesertifikatet:
 
-a. dyrets identifikasjonskode, som sikrer en entydig forbindelse mellom dyret og det ledsagende helsesertifikatet,
-b. eksportlandets kode i form av to bokstaver i samsvar med ISO-standard 3166.
+a. Et konvesjonelt øremerke som er synlig og lesbart og som ikke kan fjernes, og som viser en identifikasjonskode som består av eksportlandets kode som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn.
+b. Et elektronisk øremerke som er synlig og lesbart og som ikke kan fjernes, og som viser en identifikasjonskode som består av koden til eksportlandet som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn. De synlige og de elektroniske identifikasjonskodene skal samsvare.
 
 2. Forsendelser av hestedyr skal bare tillates innført til Unionen dersom dyrene i forsendelsen er identifisert individuelt før de ble sendt fra opprinnelsesanlegget, ved hjelp av minst én av følgende metoder:
 
-a. En injiserbar signalgiver eller et øremerke som på en tydelig, lett leselig og uslettelig måte viser
-   i. dyrets identifikasjonskode, som sikrer en entydig forbindelse mellom dyret og det ledsagende helsesertifikatet,
-   ii. eksportlandets kode på to bokstaver eller tresifrede numeriske landkode i samsvar med ISO-standard 1366.
+a. Ett av følgende identifikasjonsmerker som sikrer en entydig forbindelse mellom dyret og det ledsagende helsesertifikatet:
+   i. En injiserbar signalgiver med en identifikasjonskode som består av koden til eksportlandet som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn.
+   ii. Et konvesjonelt øremerke som er synlig og lesbart og som ikke kan fjernes, og som viser en identifikasjonskode som består av eksportlandets kode som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn.
+   iii. Et elektronisk øremerke som er synlig og lesbart og som ikke kan fjernes, og som viser en identifikasjonskode som består av koden til eksportlandet som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn. De synlige og de elektroniske identifikasjonskodene skal samsvare.
 b. Når det gjelder andre hestedyr enn dem som er beregnet på slakting, et identifikasjonsdokument som er utstedt senest på attesteringstidspunktet for innførsel til Unionen, som
    i. beskriver og viser et bilde av dyret, herunder de alternative identifikasjonsmetodene, for å sikre en entydig forbindelse mellom dyret og det ledsagende identifikasjonsdokumentet,
-   ii. inneholder informasjon om den individuelle koden som sendes ut fra den implanterte injiserbare signalgiveren, dersom denne koden ikke er i samsvar med spesifikasjonene i bokstav a).
+   ii. inneholder informasjon om den individuelle koden som sendes ut fra den implanterte injiserbare signalgiveren, dersom denne koden ikke er i samsvar med spesifikasjonene nevnt i bokstav a).
 
 3. Som unntak fra nr. 1 kan forsendelser av hov- og klovdyr som er beregnet på lukkede anlegg, tillates innført til Unionen dersom disse dyrene identifiseres individuelt ved hjelp av en injiserbar signalgiver eller en alternativ identifikasjonsmetode som sikrer en entydig forbindelse mellom dyret og innførselsdokumentasjonen som ledsager det.
 
 4. Dersom hov- og klovdyr identifiseres ved hjelp av en elektronisk identifikator som ikke er i samsvar med ISO-standard 11784 og 11785, skal den driftsansvarlige som er ansvarlig for innførsel av forsendelsene av hov- og klovdyr til Unionen, framskaffe den leserenheten som til enhver tid gjør det mulig å kontrollere dyrets identifikasjon.
 
-►**M4**
+5. Som unntak fra nr. 1 kan eksportlandets kode som nevnt i nr. 1 og nr. 2 bokstav a), på anmodning fra et opprinnelsestredjeland eller -territorium til Kommisjonen og med dennes samtykke, erstattes med en kode som forskjellig fra ISO-standard 3166-1.
 
-5. Som unntak fra nr. 1 kan eksportlandets kode som nevnt i nr. 1 bokstav b), på anmodning fra et opprinnelsestredjeland eller opprinnelsesterritorium til Kommisjonen og med dennes samtykke, erstattes med en annen kode i form av en kode på to bokstaver.
-
-◄**M4**
+◄**M5**
 
 **Artikkel 22  
 Hov- og klovdyrenes opprinnelsestredjeland eller opprinnelsesterritorium eller en sone i disse**
@@ -857,7 +893,16 @@ b. I løpet av tiden fra de ble sendt fra sitt opprinnelsesanlegg til de ankom U
 
 5. I tillegg til kravene fastsatt i nr. 1 skal forsendelser av ukastrerte hanndyr av storfe og hov- og klovdyr av familien *Tayassuidae* bare tillates innført til Unionen dersom dyrene i forsendelsen oppfyller de relevante særlige kravene som gjelder for infeksjon med *Brucella* fastsatt i vedlegg X.
 
-6. I tillegg til kravene fastsatt i nr. 1 skal forsendelser av hestedyr bare tillates innført til Unionen dersom dyrene i forsendelsen oppfyller de særlige vilkårene angitt i nr. 2 i vedlegg XI, avhengig av helsegruppen, som fastsatt i samsvar med nr. 1 i vedlegg XI, som tredjelandet eller territoriet eller en sone i disse er oppført i på listen.
+►**M5**
+
+6. I tillegg til kravene fastsatt i nr. 1 i denne artikkelen skal forsendelser av hestedyr bare tillates innført til Unionen dersom dyrene i forsendelsen oppfyller de særlige kravene angitt i nr. 2 i vedlegg XI, enten
+
+a. avhengig av helsegruppen, som fastsatt i samsvar med nr. 1 i vedlegg XI, som tredjelandet eller territoriet eller en sone i disse er oppført i på listen, eller
+b. dersom afrikansk hestepest, venezuelansk encefalomyelitt hos hest, Burkholderia mallei (snive), ondartet beskjelersyke eller surra (Trypanosoma evansi) er rapportert i løpet av perioden som er angitt i del A nr. 2 eller 3 i vedlegg IV, i tredjelandet eller territoriet eller en sone i disse.
+
+7. Som unntak fra nr. 6 bokstav a) og fra de særlige kravene i nr. 2 i vedlegg XI skal forsendelser av hestedyr tillates innført til Unionen dersom en sykdom som er angitt i tabellen i nr. 1 i vedlegg XI, aldri har vært rapportert eller ikke har forekommet i løpet av den perioden som er angitt i del A nr. 2 eller 3 i vedlegg IV, i tredjelandet eller territoriet eller en sone i disse.
+
+◄**M5**
 
 **Artikkel 25  
 Unntak og ytterligere krav ved innførsel til Unionen av hov- og klovdyr beregnet på slakting**
@@ -947,10 +992,14 @@ h. Som unntak fra artikkel 9 bokstav c), har det enten
 **Artikkel 31  
 Unntak fra kravet om listeføring av tredjelandet eller territoriet og listeføring av det lukkede opprinnelsesanlegget for hov- og klovdyr**
 
-1. Som unntak fra kravene fastsatt i artikkel 3 nr. 1 og artikkel 28 nr. 1 skal forsendelser av hov- og klovdyr fra anlegg i tredjeland eller territorier som ikke oppfyller de nevnte kravene, tillates innført til Unionen dersom de er beregnet på et lukket anlegg og forutsatt at
+►**M5**
+
+1. Som unntak fra kravene fastsatt i artikkel 3 bokstav a) i) og artikkel 28 nr. 1 skal forsendelser av hov- og klovdyr fra anlegg i tredjeland eller territorier som ikke oppfyller de nevnte kravene, tillates innført til Unionen dersom de er beregnet på et lukket anlegg og forutsatt at
 
 a. ekstraordinære og uforutsette omstendigheter gjør det umulig å oppfylle disse kravene,
 b. disse forsendelsene oppfyller vilkårene fastsatt i artikkel 32.
+
+◄**M5**
 
 2. Medlemsstaten der bestemmelsesstedet for forsendelsen nevnt i nr. 1 ligger, skal underrette Kommisjonen og medlemsstatene innenfor rammen av Den faste komité for planter, dyr, næringsmidler og fôr, og skal underrette hov- og klovdyrenes innførselssted i Unionen direkte om tillatelsene som er gitt i henhold til nr. 1, før en eventuell forflytning gjennom andre medlemsstater, og før slike hov- og klovdyr ankommer deres territorium.
 
@@ -1139,13 +1188,19 @@ c. kommer fra et rugeri der arbeidsmetodene sikrer at eggene som daggamle kyllin
 AVSNITT 2  
 SÆRLIGE KRAV TIL DYREHELSE FOR AVLSFJØRFE OG PRODUKSJONSFJØRFE
 
+►**M5**
+
 **Artikkel 43  
 Identifikasjon av avls- og produksjonsdyr av strutsefugler**
 
-Forsendelser av avls- og produksjonsdyr av strutsefugler skal bare tillates innført til Unionen dersom dyrene i forsendelsen identifiseres individuelt ved hjelp av halsmerker eller en injiserbar signalgiver
+1. Forsendelser av avls- og produksjonsdyr av strutsefugler skal bare tillates innført til Unionen dersom dyrene i forsendelsen er identifisert individuelt før de ble sendt fra opprinnelsesanlegget, ved hjelp av minst ett av følgende identifikasjonsmerker som viser en identifikasjonskode som sikrer en entydig forbindelse mellom dyret og det ledsagende helsesertifikatet:
 
-a. med opprinnelsestredjelandets eller opprinnelsesterritoriets kode i form av to bokstaver i samsvar med ISO-standard 3166,
-b. som er i samsvar med ISO-standard 11784 og 11785.
+a. Et halsmerke som er synlig og lesbart og som ikke kan fjernes, og som viser en identifikasjonskode som består av opprinnelsestredjelandet eller -territoriets kode som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn.
+b. En injiserbar signalgiver som er lesbar og ikke kan fjernes, og som viser en identifikasjonskode som består av opprinnelsestredjelandet eller -territoriets kode som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn.
+
+2. Dersom den injiserbare signalgiveren ikke er i samsvar med ISO-standard 11784 og 11785, skal den driftsansvarlige som er ansvarlig for innførsel av forsendelsene av strutsefugler til Unionen, framskaffe den leserenheten som til enhver tid gjør det mulig å kontrollere dyrenes identifikasjon.
+
+◄**M5**
 
 **Artikkel 44  
 Særlige krav til dyrehelse for flokken som forsendelser av avlsfjørfe og produksjonsfjørfe kommer fra**
@@ -1311,18 +1366,27 @@ Særlige krav til dyrehelse for fugler i fangenskap
 AVSNITT 1  
 KRAV TIL DYREHELSE FOR FUGLER I FANGENSKAP
 
+►**M5**
+
 **Artikkel 53  
 Krav til identifikasjon av fugler i fangenskap**
 
-►**M4**
+1. Forsendelser av fugler i fangenskap skal bare tillates innført til Unionen dersom dyrene i forsendelsen er identifisert før de ble sendt fra opprinnelsesanlegget, ved hjelp av minst ett av følgende identifikasjonsmerker som sikrer en entydig forbindelse mellom dyret og det ledsagende helsesertifikatet:
 
-Forsendelser av fugler i fangenskap tillates innført til Unionen bare dersom dyrene i forsendelsen er identifisert med et individuelt identifikasjonsnummer ved hjelp av en unik merket lukket ring som er festet til minst det ene beinet på dyret med en synlig, leselig og uslettelig angivelse av en alfanumerisk kode eller en injiserbar transponder med en leselig og uslettelig angivelse av en alfanumerisk kode som inneholder minst følgende informasjon:
+a. En lukket ring festet til minst det ene beinet på fuglen som er synlig og lesbar og som ikke kan fjernes, og som viser en identifikasjonskode som består av koden til tredjelandet eller territoriet der de opprinnelig ble identifisert som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn.
+b. En injiserbar signalgiver som er lesbar og ikke kan fjernes, og som viser en identifikasjonskode som består av koden til tredjelandet eller territoriet der de opprinnelig ble identifisert som er i samsvar med ISO-standard 3166-1, og en unik kode med numeriske tegn.
 
-a. Koden til tredjelandet eller territoriet der de opprinnelig ble identifisert, i form av to eller tre bokstaver i samsvar med ISO-standard 3166.
+2. Dersom fugler i fangenskap identifiseres ved hjelp av en injiserbar signalgiver som nevnt i nr. 1 bokstav b), som ikke er i samsvar med ISO-standard 11784 og 11785, skal den driftsansvarlige som er ansvarlig for innførsel av forsendelsene av fugler i fangenskap til Unionen, framskaffe den leserenheten som til enhver tid gjør det mulig å kontrollere identifikasjonen til fuglene i fangenskap.
 
-◄**M4**
+3. Som unntak fra nr. 1 kan vedkommende myndighet unntaksvis godta fugler i fangenskap som ikke er i samsvar med bestemmelsene i nevnte nummer med hensyn til identifikasjonsmerket og det individuelle identifikasjonsnummeret, forutsatt at følgende vilkår er oppfylt:
 
-a. Et unikt serienummer.
+a. Det endelige bestemmelsesstedet til fuglen i fangenskap er et avgrenset anlegg.
+b. Fuglen i fangenskap ble opprinnelig identifisert i henhold til en annen internasjonalt anerkjent standard.
+c. Det ikke var mulig å identifisere fuglen i fangenskap på nytt i samsvar med reglene fastsatt i nr. 1.
+d. Det er ingen tvil om tredjelandet eller territoriet der fuglen i fangenskap opprinnelig ble identifisert.
+e. Identifikasjonsmerket med den individuelle koden til fuglen i fangenskap sikrer en entydig forbindelse mellom dyret og det ledsagende helsesertifikatet.
+
+◄**M5**
 
 **Artikkel 54  
 Særlige forebyggende tiltak for containere som fugler i fangenskap transporteres i**
@@ -1466,6 +1530,15 @@ a. er brevduer som innføres til Unionen fra et tredjeland eller territorium ell
 b. umiddelbart slippes løs, under vedkommende myndighets kontroll, for å fly tilbake til opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse.
 
 ◄**M2**
+
+►**M5**
+
+4. Som unntak fra kravene fastsatt i artikkel 53 til 61 og artikkel 115 og 116 kan vedkommende myndighet i innførsels-medlemsstaten tillate innførsel til Unionen av forsendelser av fugler i fangenskap eller rugeegg fra disse som ikke oppfyller disse kravene, dersom de
+
+a. er beregnet på innførsel til Unionen som ledd i et bevaringsprogram eller for formål som er godkjent av vedkommende myndighet i bestemmelsesmedlemsstaten, og
+b. vedkommende myndighet i bestemmelsesmedlemsstaten har gitt en særlig tillatelse til innførsel av hver forsendelse og fastsatt regler for slik innførsel.
+
+◄**M5**
 
 ###### AVDELING 4 KRAV TIL DYREHELSE FOR HONNINGBIER OG HUMLER
 
@@ -2592,25 +2665,33 @@ Behandling av kjøttprodukter**
 
 Forsendelser av kjøttprodukter skal bare tillates innført til Unionen dersom kjøttproduktene i forsendelsen er behandlet i samsvar med artikkel 121, som fastsatt i artikkel 148 eller 149.
 
+►**M5**
+
 **Artikkel 148  
 Kjøttprodukter som ikke er omfattet av risikoreduserende behandling**
 
 Forsendelser av kjøttprodukter skal bare tillates innført til Unionen dersom kjøttproduktene i forsendelsen ikke har gjennomgått risikoreduserende behandling i samsvar med vedlegg XXVI og
 
-a. tredjelandet eller territoriet eller en sone i disse er listeført for innførsel til Unionen av ferskt kjøtt fra de relevante artene, og de særlige vilkårene fastsatt i del IV avdeling 1 kapittel 1 og 2 ikke er påkrevd ved innførsel til Unionen av slikt ferskt kjøtt,
-b. det ferske kjøttet som brukes til foredling av kjøttproduktet, oppfylte alle krav som gjelder ved innførsel til Unionen av ferskt kjøtt, og oppfylte derfor kravene til innførsel til Unionen, og det kom fra
-   i. tredjelandet eller territoriet eller en sone i disse der kjøttproduktet ble foredlet,
-   ii. et tredjeland eller et territorium eller en sone i disse som er listeført for innførsel til Unionen av ferskt kjøtt fra de relevante artene,
-   iii. en medlemsstat.
+a. opprinnelsestredjelandet eller -territoriet eller en sone i disse er listeført for innførsel til Unionen av ferskt kjøtt fra de relevante artene, og de særlige vilkårene fastsatt i del IV avdeling 2 kapittel 1 og 2 ikke er påkrevd ved innførsel til Unionen av slikt ferskt kjøtt,
+b. det ferske kjøttet som brukes til foredling av kjøttproduktet, oppfylte alle krav som gjelder ved innførsel til Unionen av ferskt kjøtt, og oppfylte derfor kravene til innførsel til Unionen, og det kom fra minst ett av følgende:
+   i. Tredjelandet eller territoriet eller en sone i disse der kjøttproduktet ble foredlet.
+   ii. Et tredjeland eller et territorium eller en sone i disse som er listeført for innførsel til Unionen av ferskt kjøtt fra de relevante artene, uten pålegg om å anvende de særlige vilkårene nevnt i del B i vedlegg XXV.
+   iii. En medlemsstat.
+
+◄**M5**
 
 **Artikkel 149  
 Kjøttprodukter som er omfattet av risikoreduserende behandling**
 
-1. Forsendelser av kjøttprodukter som ikke oppfyller kravene fastsatt i artikkel 148, skal bare tillates innført til Unionen dersom de har gjennomgått minst den risikoreduserende behandlingen angitt i vedlegg XXVI som Unionen på listen særlig har fastsatt for tredjelandet eller territoriet eller en sone i disse som kjøttproduktet kommer fra, i samsvar med artikkel 121, dersom det ferske kjøttet som er brukt til foredling av kjøttproduktene, kommer fra
+►**M5**
 
-a. tredjelandet eller territoriet eller en sone i disse der kjøttproduktet er foredlet,
-b. et listeført tredjeland eller territorium eller en sone i disse som er godkjent for innførsel til Unionen av ferskt kjøtt fra de relevante artene,
-c. en medlemsstat.
+1. Forsendelser av kjøttprodukter som ikke oppfyller kravene fastsatt i artikkel 148, skal bare tillates innført til Unionen dersom de har gjennomgått minst den risikoreduserende behandlingen angitt i vedlegg XXVI som Unionen på listen spesifikt har angitt for tredjelandet eller territoriet eller en sone i disse som kjøttproduktet kommer fra, i samsvar med artikkel 121, og dersom det ferske kjøttet som er brukt til foredling av kjøttproduktene, kom fra minst ett av følgende:
+
+a. Tredjelandet eller territoriet eller en sone i disse der kjøttproduktet er foredlet.
+b. Et listeført tredjeland eller et territorium eller en sone i disse som er godkjent for innførsel til Unionen av ferskt kjøtt fra de relevante artene, uten pålegg om å anvende de særlige vilkårene nevnt i del B i vedlegg XXV.
+c. En medlemsstat.
+
+◄**M5**
 
 2. Forsendelser av kjøttprodukter skal bare tillates innført til Unionen dersom de har gjennomgått minst den risikoreduserende behandlingen «B» i samsvar med vedlegg XXVI, dersom det ferske kjøttet som er brukt til foredling av kjøttproduktene, kommer fra et tredjeland eller territorium eller en sone i disse
 
@@ -2680,10 +2761,14 @@ b. en medlemsstat.
 KAPITTEL 2  
 Særlige krav til dyrehelse for melkeprodukter
 
+►**M5**
+
 **Artikkel 155  
 Behandling av melkeprodukter**
 
-Forsendelser av melkeprodukter skal bare tillates innført til Unionen dersom melkeproduktene i forsendelsen er behandlet i samsvar med artikkel 156 eller 157.
+Forsendelser av melkeprodukter skal bare tillates innført til Unionen dersom melkeproduktene i forsendelsen er behandlet i samsvar med artikkel 121, som fastsatt i artikkel 156 eller 157.
+
+◄**M5**
 
 ►**M4**
 
@@ -2700,20 +2785,24 @@ b. Den rå melken, eller produktet av denne, som er brukt til foredling av melke
 
 ◄**M4**
 
+►**M5**
+
 **Artikkel 157  
 Melkeprodukter som er omfattet av risikoreduserende behandling**
 
-1. Forsendelser av melkeprodukter som ikke oppfyller kravene fastsatt i artikkel 156, skal bare tillates innført til Unionen dersom melkeproduktene i forsendelsen har gjennomgått minst én av de risikoreduserende behandlingene fastsatt i kolonne A i vedlegg XXVII, dersom
+1. Forsendelser av melkeprodukter som ikke oppfyller kravene fastsatt i artikkel 156, skal bare tillates innført til Unionen dersom melkeproduktene i forsendelsen har gjennomgått minst én av de risikoreduserende behandlingene fastsatt i kolonne A i tabellen i vedlegg XXVII, dersom
 
-a. de er foredlet av melk som kommer fra *Bos taurus, Ovis aries, Capra hircus, Bubalus bubalis* eller *Camelus dromedarius,*
-b. tredjelandet eller territoriet eller en sone i disse ikke har vært fri(tt) for munn- og klovsyke og infeksjon med kvegpestvirus i minst de siste tolv månedene før datoen for melking, eller dersom det i løpet av denne perioden er foretatt vaksinasjon mot disse sykdommene.
+a. de er foredlet av rå melk eller avledede melkeprodukter, som kommer fra artene Bos taurus, Ovis aries, Capra hircus, Bubalus bubalis eller Camelus dromedarius,
+b. opprinnelsestredjelandet eller -territoriet eller en sone i disse ikke var fri(tt) for munn- og klovsyke og infeksjon med kvegpestvirus i minst de siste tolv månedene før datoen for melking, eller dersom det ble gjennomført vaksinasjon mot disse sykdommene i løpet av denne perioden.
 
-2. Forsendelser av melkeprodukter skal bare tillates innført til Unionen dersom melkeproduktene i forsendelsen har gjennomgått minst én av de risikoreduserende behandlingene fastsatt i kolonne B i vedlegg XXVII, hvor de ble foredlet av melk som kommer fra andre dyrearter enn dem som er nevnt i nr. 1 bokstav a).
+2. Forsendelser av melkeprodukter skal bare tillates innført til Unionen dersom melkeproduktene i forsendelsen har gjennomgått minst én av de risikoreduserende behandlingene fastsatt i kolonne B i tabellen i vedlegg XXVII, dersom de ble foredlet av rå melk eller avledede melkeprodukter, som kommer fra andre dyrearter enn dem som er nevnt i nr. 1 bokstav a).
 
-3. Forsendelser av melkeprodukter som er foredlet av rå melk eller av melkeprodukter fra mer enn én dyreart, skal bare tillates innført til Unionen dersom disse melkeproduktene har gjennomgått enten
+3. Forsendelser av melkeprodukter som er foredlet av rå melk eller avledede melkeprodukter, som kommer fra mer enn én dyreart, skal bare tillates innført til Unionen dersom disse melkeproduktene har gjennomgått enten
 
-a. minst den strengeste av de risikoreduserende behandlingene som er fastsatt for hver enkelt opprinnelsesdyreart, dersom blandingen av rå melk eller melkeprodukter finner sted før den endelige foredlingen av produktet, eller
-b. den risikoreduserende behandlingen som er fastsatt for hver enkelt opprinnelsesart, dersom blandingen av produktene finner sted etter foredling av hver ingrediens i melkeproduktet.
+a. minst den strengeste av de risikoreduserende behandlingene som er fastsatt for hver enkelt opprinnelsesdyreart, dersom blandingen av rå melk eller melkeprodukter finner sted før den endelige foredlingen av melkeproduktet, eller
+b. den risikoreduserende behandlingen som er fastsatt for hver enkelt opprinnelsesdyreart, dersom blandingen av produktene finner sted etter foredling av hver ingrediens i melkeproduktet.
+
+◄**M5**
 
 ###### AVDELING 5 KRAV TIL DYREHELSE VED INNFØRSEL TIL UNIONEN AV EGG OG EGGPRODUKTER
 
@@ -2740,14 +2829,19 @@ b. Innenfor en radius på 10 km rundt dette anlegget, eventuelt innbefattet et n
 KAPITTEL 2  
 Særlige krav til dyrehelse for eggprodukter
 
+►**M5**
+
 **Artikkel 160  
-Eggproduktenes opprinnelsestredjeland eller opprinnelsesterritorium eller en sone i disse**
+Eggproduktenes opprinnelsestredjeland eller -territorium eller en sone i disse**
 
-Forsendelser av eggprodukter skal bare tillates innført til Unionen dersom eggproduktene i forsendelsen kommer fra et tredjeland eller territorium eller en sone i disse som bruker et sykdomsovervåkingsprogram for høypatogen aviær influensa som oppfyller kravene fastsatt i enten
+Forsendelser av eggprodukter skal bare tillates innført til Unionen dersom eggproduktene i forsendelsen enten
 
-a. vedlegg II til denne forordningen,  
-   eller
-b. det relevante kapittelet i Verdens dyrehelseorganisasjons (OIE) helseregelverk for landdyr.
+a. kommer fra et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av egg, og som bruker et sykdomsovervåkingsprogram for høypatogen aviær influensa som oppfyller kravene fastsatt i enten
+   i. vedlegg II til denne forordningen, eller
+   ii. det relevante kapittelet i Verdens dyrehelseorganisasjons (WOAH) helseregelverk for landdyr, eller dersom de.
+b. kommer fra et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av eggprodukter, og som har gjennomgått en egnet risikoreduserende behandling som fastsatt for det aktuelle eggproduktet i tabellene i nr. 1 og 2 i vedlegg XXVIII for å oppnå inaktivering av det høypatogene aviær influensaviruset og Newcastle disease-viruset.
+
+◄**M5**
 
 **Artikkel 161  
 Eggenes opprinnelsesanlegg**
@@ -2781,36 +2875,44 @@ c. Sammensatte produkter som inneholder råmelkbaserte produkter
 
 a. oppfyller
    i. de relevante alminnelige kravene til dyrehelse ved innførsel til Unionen av produkter av animalsk opprinnelse fastsatt i del 1 i denne forordningen,
-   ii. kravene til dyrehelse ved innførsel til Unionen av det bestemte produktet av animalsk opprinnelse, som fastsatt i avdeling 3–5 i denne delen,
+
+      ►**M5**
+   ii. kravene til dyrehelse ved innførsel til Unionen av det bestemte produktet av animalsk opprinnelse, som fastsatt i avdeling 1, 3, 4 og 5 i denne delen,
+
+       ◄**M5**
 b. er framstilt enten
    i. i det samme listeførte opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse som det sammensatte produktet,
-   ii. i Unionen, eller
+
+      ►**M5**
+   ii. i en medlemsstat, eller
+
+       ◄**M5**
    iii. i et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av disse produktene, uten å gjennomgå en bestemt risikoreduserende behandling i samsvar med artikkel 148 og 156, dersom tredjelandet eller territoriet eller en sone i disse der det sammensatte produktet er produsert, også er listeført for innførsel til Unionen av disse produktene uten forpliktelse om å anvende en bestemt risikoreduserende behandling.
 
-►**M4**
+►**M5**
 
 **Artikkel 163  
-Særlige krav til langtidsholdbare sammensatte produkter**
+Særlige krav til visse sammensatte produkter som inneholder melkeprodukter og/eller eggprodukter**
 
-1. Som unntak fra artikkel 3 bokstav c) i) kan forsendelser av sammensatte produkter som ikke inneholder kjøttprodukter, unntatt gelatin og kollagen, eller råmelkbaserte produkter, og som er behandlet for å bli langtidsholdbare ved omgivelsestemperatur, innføres til Unionen sammen med en erklæring i henhold til nr. 2 i denne artikkelen, dersom de inneholder
+1. Forsendelser av sammensatte produkter som ikke inneholder råmelkbaserte produkter eller kjøttprodukter, med unntak av gelatin, kollagen og høyt foredlede produkter av animalsk opprinnelse som er oppført i avsnitt XVI i vedlegg III til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853), og som er behandlet for å bli langtidsholdbare ved omgivelsestemperatur, skal tillates innført til Unionen dersom de inneholder
 
-a. melkeprodukter som oppfyller et av følgende vilkår:
-   i. De har gjennomgått en risikoreduserende behandling som fastsatt i vedlegg XXVII, forutsatt at melkeproduktene er framstilt i Unionen eller i et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av melkeprodukter, uten å gjennomgå en bestemt risikoreduserende behandling i samsvar med artikkel 156, og tredjelandet eller territoriet eller sonen i disse der det sammensatte produktet er produsert, dersom de er forskjellige, er også listeført for innførsel til Unionen av disse produktene uten krav om å anvende en bestemt risikoreduserende behandling.
-   ii. De har gjennomgått en risikoreduserende behandling som fastsatt i kolonne A eller B i vedlegg XXVII som er relevant for melkens opprinnelsesart, forutsatt at de er framstilt i Unionen eller i et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av melkeprodukter, uten å gjennomgå en bestemt risikoreduserende behandling i samsvar med artikkel 156, eller av melkeprodukter som har gjennomgått en bestemt risikoreduserende behandling i samsvar med artikkel 157, og tredjelandet eller territoriet eller sonen i disse der det sammensatte produktet er produsert, dersom de er forskjellige, er også listeført for innførsel til Unionen av disse produktene uten plikt til å anvende en bestemt risikoreduserende behandling.
-   iii. De har gjennomgått en risikoreduserende behandling som minst tilsvarer den som er nevnt i kolonne B i vedlegg XXVII, uavhengig av melkens opprinnelsesart, dersom melkeproduktene ikke oppfyller alle kravene i punkt i) eller ii), eller dersom de er framstilt i Unionen eller i et tredjeland eller territorium eller en sone i disse som ikke er godkjent for innførsel til Unionen av melkeprodukter, men som er godkjent for innførsel til Unionen av andre produkter av animalsk opprinnelse i samsvar med denne forordningen,
-b. eggprodukter som har gjennomgått en risikoreduserende behandling tilsvarende den som er fastsatt i vedlegg XXVIII.
+a. melkeprodukter som oppfyller ett av følgende vilkår:
+   i. Melkeproduktene er framstilt i en medlemsstat eller i et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av melkeprodukter som ikke har gjennomgått en bestemt risikoreduserende behandling, og tredjelandet eller territoriet eller sonen i disse der det sammensatte produktet er produsert, dersom de er forskjellige, er også listeført for innførsel til Unionen av melkeprodukter uten at de har gjennomgått en bestemt risikoreduserende behandling.
+   ii. Melkeproduktene har gjennomgått den risikoreduserende behandlingen nevnt i kolonne A eller B i tabellen i vedlegg XXVII som gjelder for den arten som melken kommer fra, forutsatt at melkeproduktene er framstilt enten i en medlemsstat eller i et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av melkeprodukter som ikke har gjennomgått en bestemt risikoreduserende behandling der nevnte risikoreduserende behandling ble anvendt, og tredjelandet eller territoriet eller sonen i disse der det sammensatte produktet er produsert, er listeført for innførsel til Unionen av melkeprodukter som har gjennomgått en bestemt risikoreduserende behandling.
+   iii. Melkeproduktene har gjennomgått den risikoreduserende behandlingen nevnt i kolonne A eller B i tabellen i vedlegg XXVII som gjelder for den arten som melken kommer fra, forutsatt at melkeproduktene er framstilt i et tredjeland eller et territorium eller en sone i disse som er listeført for innførsel til Unionen av melkeprodukter som har gjennomgått en bestemt risikoreduserende behandling der nevnte risikoreduserende behandling ble anvendt, og dersom tredjelandet eller territoriet eller en sone i disse der det sammensatte produktet er produsert, dersom de er forskjellige, også er listeført for innførsel til Unionen av melkeprodukter som har gjennomgått en bestemt risikoreduserende behandling.
+   iv. Melkeproduktene har gjennomgått den risikoreduserende behandlingen som nevnt i kolonne B i tabellen i vedlegg XXVII, uavhengig av hvilken art melken kommer fra, forutsatt at melkeproduktene er framstilt i en medlemsstat der den risikoreduserende behandlingen ble anvendt, eller i et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av melkeprodukter som ikke har gjennomgått en bestemt risikoreduserende behandling der den risikoreduserende behandlingen ble anvendt, eller i et tredjeland eller territorium eller en sone i disse som er listeført for innførsel til Unionen av melkeprodukter der den risikoreduserende behandlingen ble anvendt, og tredjelandet eller territoriet eller sonen i disse der det sammensatte produktet er produsert, er listeført for innførsel til Unionen av melkeprodukter.
+b. eggprodukter som har gjennomgått en egnet risikoreduserende behandling som fastsatt for det aktuelle eggproduktet i tabellene i nr. 1 og 2 i vedlegg XXVIII for å oppnå inaktivering av høypatogent aviær influensavirus og Newcastle disease-virus, og tredjelandet eller territoriet eller en sone i disse der det sammensatte produktet er produsert, dersom de er forskjellige, også er listeført for innførsel til Unionen av eggprodukter.
 
-2. Erklæringen nevnt i nr. 1 skal
+2. Som unntak fra artikkel 3 bokstav a) i) i denne forordningen og nr. 1 i denne artikkelen skal forsendelser av sammensatte produkter som inneholder melkeprodukter nevnt i nr. 1 bokstav a) iv), og forsendelser av sammensatte produkter som inneholder eggprodukter nevnt i nr. 1 bokstav b) i denne artikkelen, som er behandlet for å bli langtidsholdbare ved omgivelsestemperatur, tillates innført til Unionen dersom de sammensatte produktene er produsert i et tredjeland eller territorium eller en sone i disse som ikke er spesifikt listeført for innførsel til Unionen av disse produktene av animalsk opprinnelse, men som er listeført for innførsel til Unionen av enten kjøttprodukter, melkeprodukter eller eggprodukter i samsvar med denne forordningen, eller av fiskerivarer i samsvar med artikkel 127 i forordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625).
 
-a. følge forsendelser av sammensatte produkter bare dersom de sammensatte produktenes endelige bestemmelsessted er i Unionen,
-b. utstedes av den driftsansvarlige som er ansvarlig for innførsel til Unionen av forsendelsen av sammensatte produkter, og attestere at de sammensatte produktene i forsendelsen oppfyller kravene fastsatt i nr. 1.
+3. Som unntak fra artikkel 3 bokstav c) i) i denne forordningen skal forsendelser av sammensatte produkter nevnt i nr. 1 og 2 i denne artikkelen tillates innført til Unionen dersom de ledsages av en erklæring som tilsvarer en privat erklæring definert i artikkel 2 nr. 9 i delegert kommisjonsforordning [(EU) 2022/2292](https://lovdata.no/eu/32022r2292)[26].
 
-3. Som unntak fra artikkel 3 bokstav a) i) skal sammensatte produkter som inneholder melkeprodukter nevnt i nr. 1 bokstav a) iii) i denne artikkelen, og sammensatte produkter som inneholder eggprodukter som er behandlet for å bli langtidsholdbare ved omgivelsestemperatur, tillates innført til Unionen dersom de kommer fra et tredjeland eller territorium eller en sone i disse som ikke er særskilt listeført for innførsel til Unionen av produkter av animalsk opprinnelse, men som er listeført for innførsel til Unionen av enten
+4. Erklæringen nevnt i nr. 3 skal
 
-a. kjøttprodukter, melkeprodukter eller eggprodukter, eller
-b. fiskerivarer i samsvar med artikkel 127 i forordning (EU) nr. 2017/625.
+a. ledsage forsendelser av sammensatte produkter bare dersom de sammensatte produktenes endelige bestemmelsessted er i Unionen,
+b. være utarbeidet og undertegnet av den driftsansvarlige for næringsmiddelforetaket som definert i artikkel 3 nr. 3 i europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178)[27], som er ansvarlig for innførsel til Unionen av forsendelsen av sammensatte produkter, og som bekrefter at de sammensatte produktene i forsendelsen oppfyller kravene i nr. 1 eller 2, eller begge.
 
-◄**M4**
+◄**M5**
 
 ###### AVDELING 7 SÆRLIGE REGLER FOR INNFØRSEL TIL UNIONEN AV PRODUKTER AV ANIMALSK OPPRINNELSE BEREGNET PÅ PERSONLIG BRUK
 
@@ -2925,7 +3027,7 @@ a. Det skal være fritt for følgende listeførte sykdommer:
    iii. Kategori C-sykdommer i alle tilfeller der de akvatiske dyrene er beregnet på utsetting i naturen.
 
    ►**M4**
-   i. Sykdommer som visse medlemsstater har truffet de nasjonale tiltakene nevnt i artikkel 175 i denne forordningen for, når en forsendelse inneholder relevante arter som er oppført i vedlegg XXIX til denne forordningen, og den skal sendes til en medlemsstat, en sone eller et segment som er oppført i vedlegg I eller II til Kommisjonens gjennomføringsbeslutning [(EU) 2021/260](https://lovdata.no/eu/32021d0260).[27]
+   i. Sykdommer som visse medlemsstater har truffet de nasjonale tiltakene nevnt i artikkel 175 i denne forordningen for, når en forsendelse inneholder relevante arter som er oppført i vedlegg XXIX til denne forordningen, og den skal sendes til en medlemsstat, en sone eller et segment som er oppført i vedlegg I eller II til Kommisjonens gjennomføringsbeslutning [(EU) 2021/260](https://lovdata.no/eu/32021d0260).[29]
 
    ◄**M4**
 b. All innførsel av akvatiske dyr av listeførte arter til tredjelandet, territoriet, sonen eller segmentet som eksporterer til Unionen, skal komme fra et annet tredjeland eller territorium eller en sone eller et segment i disse som er fri(tt) for sykdommene nevnt i bokstav a).
@@ -2935,7 +3037,7 @@ c. Det er ikke foretatt vaksinasjon av akvatiske dyr av listeførte arter mot ka
 
 a. registrert i samsvar med krav som er minst like strenge som kravene fastsatt i del IV avdeling II kapittel 1 avsnitt 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429),  
    eller
-b. godkjent i samsvar med krav som er minst like strenge som kravene fastsatt i del IV avdeling II kapittel 1 avsnitt 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og del II avdeling I i delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691)[26].
+b. godkjent i samsvar med krav som er minst like strenge som kravene fastsatt i del IV avdeling II kapittel 1 avsnitt 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og del II avdeling I i delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691)[28].
 
 ►**M4**
 
@@ -3164,7 +3266,7 @@ b. Produktene av animalsk opprinnelse ledsages av
 
 ###### Artikkel 182a Overgangstiltak
 
-1. Sædstasjoner, sædlagre, embryouttaksgrupper og embryoproduksjonsgrupper som er godkjent før 21. april 2021 i samsvar med rådsdirektiv [88/407/EØF](https://lovdata.no/eu/31988l0407)[28], [89/556/EØF](https://lovdata.no/eu/31989l0556)[29], [90/429/EØF](https://lovdata.no/eu/31990l0429)[30] og [92/65/EØF](https://lovdata.no/eu/31992l0065)[31] nevnt i sjette, sjuende, åttende og tolvte strekpunkt i artikkel 270 nr. 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), skal anses å være godkjente anlegg for avlsmateriale som nevnt i artikkel 82 nr. 1 i denne forordningen.
+1. Sædstasjoner, sædlagre, embryouttaksgrupper og embryoproduksjonsgrupper som er godkjent før 21. april 2021 i samsvar med rådsdirektiv [88/407/EØF](https://lovdata.no/eu/31988l0407)[30], [89/556/EØF](https://lovdata.no/eu/31989l0556)[31], [90/429/EØF](https://lovdata.no/eu/31990l0429)[32] og [92/65/EØF](https://lovdata.no/eu/31992l0065)[33] nevnt i sjette, sjuende, åttende og tolvte strekpunkt i artikkel 270 nr. 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), skal anses å være godkjente anlegg for avlsmateriale som nevnt i artikkel 82 nr. 1 i denne forordningen.
 
 I alle andre henseender skal de være omfattet av reglene fastsatt i artikkel 82 nr. 2 i denne forordningen og i artikkel 233 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
 
@@ -3366,9 +3468,9 @@ g. Risikofaktorer som skal tas i betraktning ved utforming av en målrettet risi
 
 1. Minsteperioder med fravær av sykdom i opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse i samsvar med artikkel 22 nr. 1 for **hov- og klovdyr, unntatt hestedyr**:
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[32] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[34] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Munn- og klovsyke | 24 måneder[33] | 24 måneder[33] | 24 måneder[33] | 24 måneder[33] | 24 måneder[33] | 24 måneder[33] | 24 måneder[33] |
+| Munn- og klovsyke | 24 måneder[35] | 24 måneder[35] | 24 måneder[35] | 24 måneder[35] | 24 måneder[35] | 24 måneder[35] | 24 måneder[35] |
 | Infeksjon med kvegpestvirus | 12 måneder | 12 måneder | 12 måneder | 12 måneder | 12 måneder | 12 måneder | 12 måneder |
 | Infeksjon med Rift Valley Fever-virus | 12 måneder | 12 måneder | 12 måneder | NA | 12 måneder | 12 måneder | 12 måneder |
 | Infeksjon med *Mycoplasma mycoides* subsp. *mycoides* SC (ondartet lungesyke hos storfe) | 12 måneder | NA | NA | NA | NA | NA | 12 måneder |
@@ -3376,7 +3478,7 @@ g. Risikofaktorer som skal tas i betraktning ved utforming av en målrettet risi
 | Saue- og geitekopper | NA | 12 måneder | 12 måneder | NA | NA | NA | NA |
 | Ondartet lungesyke hos geit | NA | 12 måneder | 12 måneder | NA | NA | NA | 12 måneder |
 | Afrikansk svinepest | NA | NA | NA | 12 måneder | NA | NA | NA |
-| Klassisk svinepest | NA | NA | NA | 12 måneder[33] | NA | NA | 12 måneder |
+| Klassisk svinepest | NA | NA | NA | 12 måneder[35] | NA | NA | 12 måneder |
 | Infeksjon med lumpy skin disease | 12 måneder | NA | NA | NA | NA | NA | NA |
 
 NA = Ikke relevant.
@@ -3392,11 +3494,11 @@ NA = Ikke relevant.
 |  |  |
 | --- | --- |
 | Venezuelansk encefalomyelitt hos hest | 24 måneder |
-| Infeksjon med *Burkholderia mallei* (snive) | 36 måneder[36] |
-| Ondartet beskjelersyke | 24 måneder[36] |
-| Surra (*Trypanosoma evansi*) | 24 måneder[36] |
+| Infeksjon med *Burkholderia mallei* (snive) | 36 måneder[38] |
+| Ondartet beskjelersyke | 24 måneder[38] |
+| Surra (*Trypanosoma evansi*) | 24 måneder[38] |
 
-[36] Eller vedkommende myndighet i tredjelandet eller territoriet har fastsatt særlige vilkår i samsvar med del B, som fastsatt i artikkel 22 nr. 3.
+[38] Eller vedkommende myndighet i tredjelandet eller territoriet har fastsatt særlige vilkår i samsvar med del B, som fastsatt i artikkel 22 nr. 3.
 
 ###### DEL B
 
@@ -3407,8 +3509,8 @@ NA = Ikke relevant.
 | Munn- og klovsyke | Tilleggsopplysninger for å fastsette fra hvilken dato tredjelandet eller territoriet eller en sone i disse anses som fri(tt) for munn- og klovsyke. |
 | Klassisk svinepest | a) Tilleggsopplysninger for å fastsette fra hvilken dato tredjelandet eller territoriet eller en sone i disse anses som fri(tt) for klassisk svinepest. |
 |  | b) Dyrene som er beregnet på innførsel til Unionen, har reagert negativt på en test for påvisning av klassisk svinepest som er utført i løpet av de siste 30 dagene før datoen for avsendelse til Unionen. |
-| Infeksjon med *Burkholderia mallei* (snive) | a) Sykdommen er ikke rapportert i opprinnelsesanlegget i løpet av minst de siste seks månedene før datoen for avsendelse til Unionen. |
-|  | b) Kommisjonen har anerkjent overvåkingsprogrammet som er gjennomført hos avlsdyr av hest i opprinnelsesanlegget for å dokumentere fravær av infeksjon i løpet av dette tidsrommet på seks måneder. |
+| ►**M5** Infeksjon med *Burkholderia mallei* (snive) | a. Sykdommen er ikke rapportert i opprinnelsesanlegget i løpet av minst de siste seks månedene før datoen for avsendelse til Unionen. |
+|  | b. Kommisjonen har anerkjent overvåkingsprogrammet som er gjennomført for å dokumentere fravær av infeksjon i opprinnelsesanlegget i løpet av dette tidsrommet på seks måneder. ◄**M5** |
 | Ondartet beskjelersyke | a) Sykdommen er ikke rapportert i opprinnelsesanlegget i løpet av minst de siste seks månedene før datoen for avsendelse til Unionen. |
 |  | b) Kommisjonen har anerkjent overvåkingsprogrammet som er gjennomført for å dokumentere fravær av infeksjon i opprinnelsesanlegget i løpet av dette tidsrommet på seks måneder. |
 | Surra (*Trypanosoma evansi*) | a) Sykdommen er ikke rapportert i opprinnelsesanlegget i løpet av de siste seks månedene før datoen for avsendelse til Unionen. |
@@ -3418,7 +3520,7 @@ NA = Ikke relevant.
 
 1. Krav med hensyn til at det ikke er foretatt vaksinasjon i opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse når det gjelder **hov- og klovdyr, unntatt hestedyr**, som nevnt i artikkel 22 nr. 4 bokstav a).
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[34] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[36] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Munn- og klovsyke | NV/NVA | NV/NVA | NV/NVA | NV/NVA | NV/NVA | NV/NVA | NV/NVA |
 | Infeksjon med kvegpestvirus | NV/NVA | NV/NVA | NV/NVA | NV/NVA | NV/NVA | NV/NVA | NV/NVA |
@@ -3440,7 +3542,7 @@ NA = Ikke relevant.
 
 |  |  |
 | --- | --- |
-| Afrikansk hestepest | – Det er ikke foretatt systematisk vaksinasjon i opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse i løpet av minst de siste tolv månedene før datoen for avsendelse til Unionen, og hestedyrene er ikke vaksinert i løpet av minst de siste 40 dagene før avsendelse til Unionen. |
+| ►**M5** Afrikansk hestepest | – Det er ikke gjennomført vaksinasjon i opprinnelsestredjelandet eller -territoriet eller en sone i disse i løpet av de siste tolv månedene før datoen for avsendelse til Unionen, og hestedyrene er ikke vaksinert i løpet av minst de siste 40 dagene før datoen for avsendelse til Unionen. ◄**M5** |
 | Venezuelansk encefalomyelitt hos hest | – Hestedyrene er ikke vaksinert i løpet av minst de siste 60 dagene før avsendelse til Unionen. |
 
 ##### VEDLEGG V KRAV VED INNFØRSEL TIL UNIONEN MED HENSYN TIL FRAVÆR AV SYKDOM I OPPRINNELSESTREDJELANDET ELLER OPPRINNELSESTERRITORIET ELLER EN SONE I DISSE NÅR DET GJELDER INFEKSJON MED *MYCOBACTERIUM TUBERCULOSIS*-KOMPLEKS (*M. BOVIS, M.CAPRAE, M. TUBERCULOSIS*) OG INFEKSJON MED *BRUCELLA ABORTUS, B. MELITENSIS* OG *B. SUIS*
@@ -3554,7 +3656,7 @@ b. ha gjennomgått en serologisk test for påvisning av antistoffer mot helvirus
 
 1. Minsteområder (minsteradius) og minsteperioder (før avsendelse til Unionen) uten rapportert sykdom i området i og rundt opprinnelsesanlegget for **hov- og klovdyr, unntatt hestedyr**, som nevnt i artikkel 23 nr. 1 bokstav a) i).
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[35] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[37] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Munn- og klovsyke | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager |
 | Infeksjon med kvegpestvirus | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager |
@@ -3566,17 +3668,17 @@ b. ha gjennomgått en serologisk test for påvisning av antistoffer mot helvirus
 | Afrikansk svinepest | NA | NA | NA | 10 km/30 dager | NA | NA | NA |
 | Klassisk svinepest | NA | NA | NA | 10 km/30 dager | NA | NA | NA |
 | Infeksjon med lumpy skin disease | 10 km/30 dager | NA | NA | NA | NA | NA | NA |
-| Infeksjon med hemoragisk epizooti-virus | 150 km/2 år[36] | 150 km/2 år[36] | 150 km/2 år[36] | NA | 150 km/2 år[36] | 150 km/2 år[36] | 150 km/2 år[36] |
+| Infeksjon med hemoragisk epizooti-virus | 150 km/2 år[38] | 150 km/2 år[38] | 150 km/2 år[38] | NA | 150 km/2 år[38] | 150 km/2 år[38] | 150 km/2 år[38] |
 
 NA = Ikke relevant.
 
 2. Minsteperioder uten rapportert sykdom i opprinnelsesanlegget for **hov- og klovdyr, unntatt hestedyr**, som nevnt i artikkel 23 nr. 1 bokstav a) i).
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[37] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[39] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | *Burkholderia mallei* (snive) | NA |  | 6 måneder | NA | Samme som hestedyr (nr. 4) | NA |  |
 | Rabies | 30 dager |  |  |  |  |  |  |
-| Surra (*Trypanosoma evansi*) | 30 dager[38] | 30 dager[38] | 30 dager[38] | NA | 30 dager[38] | 30 dager[38] | 30 dager[38] |
+| Surra (*Trypanosoma evansi*) | 30 dager[40] | 30 dager[40] | 30 dager[40] | NA | 30 dager[40] | 30 dager[40] | 30 dager[40] |
 | Miltbrann | 15 dager |  |  |  |  |  |  |
 | Infeksjon med pseudorabiesvirus | NA |  |  | 30 dager | NA |  |  |
 
@@ -3742,7 +3844,7 @@ e. Det skal foreligge standardiserte framgangsmåter, herunder beskrivelser av r
 
 Minsteperioder uten rapportert sykdom i det lukkede opprinnelsesanlegget for **hov- og klovdyr beregnet på lukkede anlegg i Unionen**:
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[39] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[41] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Munn- og klovsyke | 6 måneder | 6 måneder | 6 måneder | 6 måneder | 6 måneder | 6 måneder | 6 måneder |
 | Infeksjon med Rift Valley Fever-virus | 6 måneder | 6 måneder | 6 måneder | NA | 6 måneder | 6 måneder | 6 måneder |
@@ -3768,7 +3870,7 @@ NA = Ikke relevant.
 
 Minsteområder (minsteradius) og minsteperioder uten rapportert sykdom i og rundt det lukkede opprinnelsesanlegget for **hov- og klovdyr beregnet på lukkede anlegg i Unionen**:
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[40] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[42] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Munn- og klovsyke | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager | 10 km/30 dager |
 | Infeksjon med Rift Valley Fever-virus | 150 km/30 dager | 150 km/30 dager | 150 km/30 dager | NA | 150 km/30 dager | 150 km/30 dager | 150 km/30 dager |
@@ -3781,7 +3883,7 @@ Minsteområder (minsteradius) og minsteperioder uten rapportert sykdom i og rund
 | Infeksjon med lumpy skin disease | 150 km/30 dager | NA | NA | NA | NA | NA | NA |
 | Infeksjon med blåtungevirus (serotype 1–24) | 150 km/30 dager | 150 km/30 dager | 150 km/30 dager | NA | 150 km/30 dager | 150 km/30 dager | 150 km/30 dager |
 | Infeksjon med hemoragisk epizooti-virus | 150 km/30 dager | 150 km/30 dager | 150 km/30 dager | NA | 150 km/30 dager | 150 km/30 dager | 150 km/30 dager |
-| Infeksjon med pseudorabiesvirus | NA | NA | NA | 5 km/12 måneder[41] | NA | NA | NA |
+| Infeksjon med pseudorabiesvirus | NA | NA | NA | 5 km/12 måneder[43] | NA | NA | NA |
 
 NA = Ikke relevant.
 
@@ -3789,16 +3891,16 @@ NA = Ikke relevant.
 
 Minsteperioder for fravær av sykdom i tredjelandet eller territoriet eller en sone i disse der det lukkede opprinnelsesanlegget for **hov- og klovdyr beregnet på lukkede anlegg i Unionen** ligger:
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[42] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[44] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Munn- og klovsyke | 12 måneder[43] | 12 måneder[43] | 12 måneder[43] | 12 md.[43] | 12 måneder[43] | 12 måneder[43] | 12 måneder[43] |
+| Munn- og klovsyke | 12 måneder[45] | 12 måneder[45] | 12 måneder[45] | 12 md.[45] | 12 måneder[45] | 12 måneder[45] | 12 måneder[45] |
 | Infeksjon med kvegpestvirus | 12 måneder | 12 måneder | 12 måneder | 12 måneder | 12 måneder | 12 måneder | 12 måneder |
-| Infeksjon med Rift Valley Fever-virus | 48 måneder[43] | 48 måneder[43] | 48 måneder[43] | NA | 48 måneder[43] | 48 måneder[43] | 48 måneder[43] |
-| Afrikansk svinepest | NA | NA | NA | 12 måneder[43] | NA | NA | NA |
-| Klassisk svinepest | NA | NA | NA | 12 måneder[43] | NA | NA | NA |
-| Infeksjon med *Brucella abortus, B. melitensis* og *B. suis* | 12 måneder[43] | 12 måneder[43] | 12 måneder[43] | 12 måneder[43] | 12 måneder[43] | 12 måneder[43] | 12 måneder[43] |
-| Infeksjon med blåtungevirus (serotype 1–24) | 24 måneder[43] | 24 måneder[43] | 24 måneder[43] | NA | 24 måneder[43] | 24 måneder[43] | 24 måneder[43] |
-| Infeksjon med hemoragisk epizooti-virus | 24 måneder[43] | 24 måneder[43] | 24 måneder[43] | NA | 24 måneder[43] | 24 måneder[43] | 24 måneder[43] |
+| Infeksjon med Rift Valley Fever-virus | 48 måneder[45] | 48 måneder[45] | 48 måneder[45] | NA | 48 måneder[45] | 48 måneder[45] | 48 måneder[45] |
+| Afrikansk svinepest | NA | NA | NA | 12 måneder[45] | NA | NA | NA |
+| Klassisk svinepest | NA | NA | NA | 12 måneder[45] | NA | NA | NA |
+| Infeksjon med *Brucella abortus, B. melitensis* og *B. suis* | 12 måneder[45] | 12 måneder[45] | 12 måneder[45] | 12 måneder[45] | 12 måneder[45] | 12 måneder[45] | 12 måneder[45] |
+| Infeksjon med blåtungevirus (serotype 1–24) | 24 måneder[45] | 24 måneder[45] | 24 måneder[45] | NA | 24 måneder[45] | 24 måneder[45] | 24 måneder[45] |
+| Infeksjon med hemoragisk epizooti-virus | 24 måneder[45] | 24 måneder[45] | 24 måneder[45] | NA | 24 måneder[45] | 24 måneder[45] | 24 måneder[45] |
 
 NA = Ikke relevant.
 
@@ -3831,12 +3933,12 @@ NA = Ikke relevant.
 
 Krav med hensyn til at det ikke er foretatt vaksinasjon mot visse sykdommer i opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse når det gjelder **hov- og klovdyr beregnet på lukkede anlegg**.
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[44] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[46] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Munn- og klovsyke | NVA | NVA | NVA | NVA | NVA | NVA | NVA |
-| Infeksjon med Rift Valley Fever-virus | NVA[45] | NVA[45] | NVA[45] | NA | NVA[45] | NVA[45] | NVA[45] |
+| Infeksjon med Rift Valley Fever-virus | NVA[47] | NVA[47] | NVA[47] | NA | NVA[47] | NVA[47] | NVA[47] |
 | Klassisk svinepest | NA | NA | NA | NVA | NA | NA | NA |
-| Infeksjon med *Brucella abortus*, *B. melitensis* og *B. suis.* | NVA[45] | NVA[45] | NVA[45] | NVA[45] | NVA[45] | NVA[45] | NVA[45] |
+| Infeksjon med *Brucella abortus*, *B. melitensis* og *B. suis.* | NVA[47] | NVA[47] | NVA[47] | NVA[47] | NVA[47] | NVA[47] | NVA[47] |
 | Infeksjon med pseudorabiesvirus | NA | NA | NA | NVA | NA | NA | NA |
 
 NVA = Hov- og klovdyrene som er beregnet på Unionen, er ikke vaksinert.
@@ -3855,29 +3957,35 @@ e. Det skal foreligge standardiserte framgangsmåter for drift av dent vektorbes
 
 ##### VEDLEGG XIII MINSTEKRAV TIL VAKSINASJONSPROGRAMMER OG YTTERLIGERE OVERVÅKING SOM GJENNOMFØRES I ET TREDJELAND ELLER TERRITORIUM ELLER EN SONE I DISSE DER DET VAKSINERES MOT HØYPATOGEN AVIÆR INFLUENSA
 
+►**M5**
+
 ###### 1. MINSTEKRAV TIL VAKSINASJONSPROGRAMMER SOM GJENNOMFØRES I ET TREDJELAND ELLER TERRITORIUM ELLER EN SONE I DISSE
 
 Vaksinasjonsprogrammer mot høypatogen aviær influensa som framlegges av et tredjeland eller territorium, skal inneholde minst følgende opplysninger:
 
-1. Mål for vaksinasjonsstrategien, utvalgt(e) fuglepopulasjon(er) og område.
+1. En beskrivelse av årsakene som ligger bak beslutningen om å innføre vaksinasjon.
 2. Data om sykdommens epidemiologiske utvikling, herunder tidligere utbrudd hos fjørfe eller viltlevende fugler.
-3. Beskrivelse av årsakene som ligger bak beslutningen om å innføre vaksinasjon.
-4. Risikovurdering basert på
-   - utbrudd av høypatogen aviær influensa i det aktuelle tredjelandet eller territoriet eller en sone i disse
-   - utbrudd av høypatogen aviær influensa i et naboland,
+3. Hovedmålet for vaksinasjonsstrategien, utvalgt(e) fuglepopulasjon(er) og område.
+4. En risikovurdering basert på
+   - utbrudd av høypatogen aviær influensa i det aktuelle tredjelandet eller territoriet eller en sone i disse,
+   - utbrudd av høypatogen aviær influensa i et naboland eller territorium eller en sone i disse,
    - andre risikofaktorer som visse områder, visse typer av fjørfehold eller visse kategorier av fjørfe eller fugler i fangenskap.
-5. Geografisk område der vaksinasjonen skal gjennomføres.
-6. Antall anlegg i vaksinasjonsområdet.
-7. Antall anlegg der vaksinasjon gjennomføres, dersom dette er et annet antall enn i nr. 6.
-8. Arter og kategorier av fjørfe eller fugler i fangenskap i det geografiske området der vaksinasjon gjennomføres.
-9. Omtrentlig antall fjørfe eller fugler i fangenskap i anleggene nevnt i nr. 7.
-10. Oversikt over vaksinens egenskaper, godkjenning og kvalitetskontroll.
-11. Håndtering, lagring, levering, distribusjon og salg av vaksiner mot aviær influensa på det nasjonale territoriet.
-12. Gjennomføring av en strategi for differensiering mellom smittede dyr og vaksinerte dyr (DIVA-strategi).
-13. Vaksinasjonskampanjens planlagte varighet.
-14. Bestemmelser om og restriksjoner på forflytning av vaksinert fjørfe og fjørfeprodukter fra vaksinert fjørfe eller vaksinerte fugler i fangenskap.
-15. Kliniske undersøkelser og laboratorieundersøkelser, for eksempel undersøkelse av virkning og testing av dyrene før de flyttes, som foretas i anlegg der det er foretatt vaksinasjon, eller anlegg som ligger i vaksinasjonsområdet.
-16. System for journalføring.
+5. En beskrivelse av det geografiske området, med kart, der vaksinasjon gjennomføres.
+6. Antall anlegg som holder fjørfe eller fugler i fangenskap i vaksinasjonsområdet.
+7. Antall anlegg som holder fjørfe eller fugler i fangenskap der vaksinasjon gjennomføres, dersom dette antallet er forskjellig fra antallet nevnt i nr. 6.
+8. Arter og kategorier av fjørfe eller fugler i fangenskap som er unntatt fra vaksinasjon, og begrunnelse for dette unntaket.
+9. Arter og kategorier av fjørfe eller fugler i fangenskap i det geografiske området der vaksinasjon gjennomføres.
+10. Det omtrentlige antallet fjørfe eller fugler i fangenskap i anleggene nevnt i nr. 7.
+11. Et sammendrag av vaksinens egenskaper, herunder navn på produkt og produsent og tilførselsveier, godkjenning og kvalitetskontroll og garantier for at vaksinen som brukes, ikke inneholder levende aviært influensavirus, uansett om det er svekket eller ikke.
+12. Håndtering, lagring, levering, distribusjon og salg av vaksiner mot aviær influensa på det nasjonale territoriet.
+13. Gjennomføringen av en strategi for differensiering mellom smittede dyr og vaksinerte dyr (DIVAstrategi).
+14. Vaksinasjonskampanjens planlagte varighet.
+15. Tiltenkt sluttbruk av vaksinert fjørfe eller vaksinerte fugler i fangenskap og produkter av disse. Det skal også tas hensyn til vaksinerte rugeegg, dersom det er relevant.
+16. Bestemmelser og restriksjoner på forflytning av vaksinert fjørfe eller vaksinerte fugler i fangenskap og produkter av disse. Det skal også tas hensyn til vaksinerte rugeegg, dersom det er relevant.
+17. Kliniske undersøkelser og laboratorieundersøkelser, for eksempel undersøkelse av virkning og testing av dyrene før de flyttes, som gjennomføres i anlegg der det er foretatt vaksinasjon, eller anlegg som ligger i vaksinasjonsområdet.
+18. Registreringssystemet for vaksinasjonen.
+
+◄**M5**
 
 ###### 2. YTTERLIGERE OVERVÅKING I TREDJELAND ELLER TERRITORIER ELLER SONER I DISSE DER DET FORETAS VAKSINASJON MOT HØYPATOGEN AVIÆR INFLUENSA
 
@@ -4128,11 +4236,15 @@ a. Preparatet skal gis av en veterinær tidligst 48 timer og senest 24 timer fø
 ◄**M4**
 
 i. Følgende opplysninger om behandlingen skal attesteres av den behandlende veterinæren i helsesertifikatet nevnt i artikkel 3 nr. 1 bokstav c) i):
-   i. Signalgiverens alfanumeriske kode eller hundens, kattens eller ilderens alfanumeriske tatovering.
-   ii. Navnet på preparatet som er gitt mot infestasjon med *Echinococcus multilocularis*.
-   iii. Navnet på produsenten av preparatet.
-   iv. Dato og tidspunkt for behandlingen.
-   v. Den behandlende veterinærens navn, stempel og underskrift.
+
+   ►**M5**
+   i. det individuelle identifikasjonsnummeret som vises på den elektroniske signalgiveren eller tatoveringen av hunden, katten eller ilderen.
+
+   ◄**M5**
+   i. Navnet på preparatet som er gitt mot infestasjon med *Echinococcus multilocularis*.
+   ii. Navnet på produsenten av preparatet.
+   iii. Dato og tidspunkt for behandlingen.
+   iv. Den behandlende veterinærens navn, stempel og underskrift.
 
 ##### VEDLEGG XXII KRAV SOM GJELDER OPPHOLDSPERIODENE FOR RUGEEGG FØR INNFØRSEL TIL UNIONEN
 
@@ -4156,12 +4268,12 @@ i. Følgende opplysninger om behandlingen skal attesteres av den behandlende vet
 
 Minsteperioder (i måneder) med fravær av sykdom i opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse i samsvar med artikkel 133 nr. 1.
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[46] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[48] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Munn- og klovsyke | 12 md.[47] | 12 md.[47] | 12 md.[47] | 12 mnd.[47] | 12 md.[47] | 12 md.[47] | 12 md.[47] |
+| Munn- og klovsyke | 12 md.[49] | 12 md.[49] | 12 md.[49] | 12 mnd.[49] | 12 md.[49] | 12 md.[49] | 12 md.[49] |
 | Infeksjon med kvegpestvirus | 12 md. | 12 md. | 12 md. | 12 md. | 12 md. | 12 md. | 12 md. |
 | Afrikansk svinepest | NA | NA | NA | 12 mnd. | NA | NA | NA |
-| Klassisk svinepest | NA | NA | NA | 12 md.[47] | NA | NA | NA |
+| Klassisk svinepest | NA | NA | NA | 12 md.[49] | NA | NA | NA |
 
 NA = Ikke relevant.
 
@@ -4179,10 +4291,10 @@ Særlige vilkår som skal fastsettes av vedkommende myndighet dersom tredjelande
 
 Krav til dyrehelse med hensyn til at det ikke er foretatt vaksinasjon i opprinnelsestredjelandet eller opprinnelsesterritoriet eller en sone i disse og i opprinnelsesanlegget for hov- og klovdyrene som det ferske kjøttet kommer fra:
 
-|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[48] |
+|  | *1. Storfe* | *2. Sau* | *3. Geit* | *4. Svin* | *5. Dyr av kamelfamilien* | *6. Hjortedyr* | *7. Andre hov- og klovdyr enn dem som er nevnt i kolonne 1, 2, 3, 4, 5, 6*[50] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Munn- og klovsyke | NV/NVE[49] | NV/NVE[49] | NV/NVE[49] | NV/NVE | NV/NVE[49] | NV/NVE[49] | NV/NVE[49] |
-| Infeksjon med kvegpestvirus | NV/NVE[49] | NV/NVE[49] | NV/NVE[49] | NV/NVE | NV/NVE[49] | NV/NVE[49] | NV/NVE[49] |
+| Munn- og klovsyke | NV/NVE[51] | NV/NVE[51] | NV/NVE[51] | NV/NVE | NV/NVE[51] | NV/NVE[51] | NV/NVE[51] |
+| Infeksjon med kvegpestvirus | NV/NVE[51] | NV/NVE[51] | NV/NVE[51] | NV/NVE | NV/NVE[51] | NV/NVE[51] | NV/NVE[51] |
 | Afrikansk svinepest | NA | NA | NA | NV/NVE | NA | NA | NA |
 | Klassisk svinepest | NA | NA | NA | NV/NVE | NA | NA | NA |
 
@@ -4271,17 +4383,20 @@ b. Garantier om anvendelsen av kravene til dyrehelse fastsatt i nr. 1 bokstav b)
 |  | Dyretarm 4 | = | Bleking |
 |  | Dyretarm 5 | = | Tørking etter skraping. |
 
+►**M5**
+
 ##### VEDLEGG XXVII RISIKOREDUSERENDE BEHANDLING AV MELK OG MELKEPRODUKTER
 
 |  | A | B |
 | --- | --- | --- |
-| Arten som melken og melkeproduktene kommer fra | *Bos Taurus, Ovis aries, Capra hircus, Bubalus bubalis* og *Camelus dromedarius* | Andre enn *Bos Taurus, Ovis aries, Capra hircus, Bubalus bubalis* og *Camelus dromedarius* |
+| Arten som melken og melkeproduktene kommer fra | *Bos taurus, Ovis aries, Capra hircus, Bubalus bubalis* og *Camelus dromedarius* | Andre enn *Bos taurus, Ovis aries, Capra hircus, Bubalus bubalis* og *Camelus dromedarius* |
 | **Tredjelandets dyrehelsestatus** | 1. **Tredjeland som ikke har vært offisielt frie for munn- og klovsyke i de siste tolv månedene** 2. **Tredjeland der det vaksineres mot munn- og klovsyke** | **Alle** |
-| Steriliseringsprosess som gir en F0-verdi på minst 3. | Ja | Ja |
-| Behandling ved ultrahøy temperatur (UHT) ved minst 135 °C i et passende tidsrom. | Ja | Ja |
-| Kortvarig pasteurisering ved høy temperatur (HTST) ved 72 °C i 15 sekunder i to omganger av melk med en pH på minst 7,0 som dersom det er relevant, gir en negativ reaksjon ved en alkalisk fosfataseprøve umiddelbart etter varmebehandlingen. | Ja | Nei |
-| HTST-behandling av melk med en pH på under 7,0. | Ja | Nei |
-| HTST-behandling kombinert med annen fysisk behandling ved enten i) senking av pH-verdien til under 6 i én time, eller ii) ytterligere oppvarming til minst 72 °C kombinert med uttørking. | Ja | Nei |
+| Varmebehandling, dvs. steriliseringsprosess, for å oppnå en F0-verdi på minst 3 | Ja | Ja |
+| Varmebehandling ved ultrahøy temperatur (UHT) ved minst 132 °C i minst ett sekund | Ja | Ja |
+| Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder i to omganger av melk med en pH-verdi på minst 7,0 | Ja | Nei |
+| Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder av melk med en pH-verdi under 7,0 | Ja | Nei |
+| Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C kombinert med en fysisk behandling for å oppnå en pH-verdi på under 6 i minst én time | Ja | Nei |
+| Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C, kombinert med uttørking | Ja | Nei |
 | Nei: behandling ikke tillatt. Ja: akseptabel behandling. |  |  |
 
 ##### VEDLEGG XXVIII RISIKOREDUSERENDE BEHANDLING AV EGGPRODUKTER
@@ -4290,13 +4405,15 @@ b. Garantier om anvendelsen av kravene til dyrehelse fastsatt i nr. 1 bokstav b)
 
 Følgende behandlinger er hensiktsmessige til inaktivering av høypatogen aviær influensa i følgende eggprodukter:
 
-| *Eggprodukt* | *Behandling* |  |
+| *Eggprodukt* | *Varmebehandling (der produktets kjernetemperaturer når minst den angitte verdien i minst den angitte tiden)* |  |
 | --- | --- | --- |
-|  | *Kjernetemperatur (i grader Celsius (°C))* | *Behandlingens varighet (i sekunder (s) eller timer (t))* |
+|  | *Kjernetemperatur* *(i grader Celsius (°C))* | *Behandlingens varighet* *(i sekunder (s) eller timer (t))* |
 | Flytende eggehvite | 55,6 °C | 870 s |
 |  | 56,7 °C | 232 s |
 | 10 % saltet eggeplomme | 62,2 °C | 138 s |
-| ►**M2** Tørket eggehvite | 67 °C 54,4 °C | 20 t 50,4 ◄**M2** |
+| Ren eggeplomme | 60 °C | 288 s |
+| Tørket eggehvite | 67 °C | 20 t |
+|  | 54,4 °C | 513 t |
 | Hele egg | 60 °C | 188 s |
 |  | Gjennomkokt |  |
 | Heleggmasse | 60 °C | 188 s |
@@ -4307,30 +4424,37 @@ Følgende behandlinger er hensiktsmessige til inaktivering av høypatogen aviær
 
 Følgende behandlinger er hensiktsmessige til inaktivering av infeksjon med Newcastle disease-virus i følgende eggprodukter:
 
-| *Eggprodukt* | *Behandling* |  |
+| *Eggprodukt* | *Varmebehandling (der produktets kjernetemperaturer når minst den angitte verdien i minst den angitte tiden)* |  |
 | --- | --- | --- |
-|  | *Kjernetemperatur (i grader Celsius (°C))* | *Behandlingens varighet (i sekunder (s) eller timer (t))* |
+|  | *Kjernetemperatur* *(i grader Celsius (°C))* | *Behandlingens varighet* *(i sekunder (s) eller timer (t))* |
 | Flytende eggehvite | 55 °C | 2 278 s |
 |  | 57 °C | 986 s |
 |  | 59 °C | 301 s |
 | 10 % saltet eggeplomme | 55 °C | 176 s |
-| Tørket eggehvite | 57 °C | 50,4 t |
+| Ren eggeplomme | 61,1 °C | 3 min og 30 s |
+|  | 60 °C | 6 min og 12 s |
+| Tørket eggehvite | 57 °C | 50 t og 24 min |
+| Beriket egg | 62,2 °C | 3 min og 30 s |
+|  | 61,1 °C | 6 min og 12 s |
+| Sukret/saltet egg | 63,3 °C | 3 min og 30 s |
+|  | 62,2 °C | 6 min og 12 s |
 | Hele egg | 55 °C | 2 521 s |
 |  | 57 °C | 1 596 s |
 |  | 59 °C | 674 s |
 |  | Gjennomkokt |  |
 
-##### VEDLEGG XXIX LISTE OVER ARTER SOM ER MOTTAKELIGE FOR SYKDOMMER SOM MEDLEMSSTATENE HAR TRUFFET NASJONALE TILTAK FOR I SAMSVAR MED ARTIKKEL 226 I FORORDNING (EU) 2016/429
+##### VEDLEGG XXIX LISTE OVER ARTER SOM ER MOTTAKELIGE FOR SYKDOMMER SOM MEDLEMSSTATENE HAR TRUFFET NASJONALE TILTAK FOR I SAMSVAR MED ARTIKKEL 226 I FORORDNING [(EU) 2016/429](https://lovdata.no/eu/32016r0429)
 
 | *Sykdom* | *Mottakelige arter* |
 | --- | --- |
-| ►**M2** Koi-herpesvirussykdom | Som oppført i kolonne 3 i tabellen i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) ◄**M2** |
-| Vårviremi hos karpe (SVC) | Marmorkarpe (*Aristichthys nobilis*), gullfisk (*Carassius auratus*), karuss (*C. carassius*), gresskarpe (*Ctenopharyngodon idellus*), karpe og koikarpe (*Cyprinus carpio*), sølvkarpe (*Hypophthalmichthys molitrix*), malle (*Silurus glanis*), suter (*Tinca tinca*) og vederbuk (*Leuciscus idus*) |
-| Bakteriell nyresyke (BKD) | Familie: Laksefisk |
-| Infeksiøs pankreasnekrose (IPN) | Bekkerøye (*Salvelinus fontinalis*), ørret (*Salmo trutta*), atlanterhavslaks (*Salmo salar*), (*Oncorhynchus* spp.) og sik (*Coregonus lavaretus*) |
-| Infeksjon med salmonid alfavirus (SAV) | Atlanterhavslaks (*Salmo salar)*, regnbueørret (*Oncorhynchus mykiss)*, ørret (*Salmo trutta*) |
-| Infeksjon med *Gyrodactylus salaris (GS)* | Atlanterhavslaks (*Salmo salar*), regnbueørret (*Oncorhynchus mykiss*), arktisk røye (*Salvelinus alpinus*), nordamerikansk bekkerøye (*Salvelinus fontinalis*), harr (*Thymallus thymallus*), canadarøye (*Salvelinus namaycush*) og ørret (*Salmo trutta*) Alle arter som har vært i kontakt med en mottakelig art, anses også som mottakelige |
-| Østersherpesvirus 1 μνar (OsHV-1 μVar) | Stillehavsøsters (*Crassostrea gigas*) |
+| Koiherpesvirussykdom (KHV) | Som oppført i kolonne 3 i tabellen i vedlegget til gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) |
+| Vårviremi hos karpe (SVC) | *Abramis brama, Aristichthys nobilis, Carassius auratus, Ctenopharyngodon idella, Cyprinus carpio, Cyprinus carpio koi, Cyprinus rubrofuscus, Danio rerio, Notemingonus crysoleucas, Percocypris pingi, Pimephales promelas, Rutilus kutum, Rutilus rutilus, Silurus glanis* |
+| Bakteriell nyresyke (BKD) | *Anoplopoma fimbria, Lota lota, Notropis cornutus, Onchorhynchus clarkii, Oncorhyncus gorbuscha, Oncorhynchus keta, Oncorhynchus kisutch, Oncorhynchus mykiss, Oncorhynchus nerka, Oncorhynchus tshawytscha, Pimephales promelas, Plecoglossus altivelis, Salvelinus alpinus, Salvelinus fontinalis, Salvelinus namaycush, Salmo salar, Salmo trutta, Thymallus thymallus* |
+| Infeksiøs pankreasnekrose (IPN) | *Anarhichas minor, Anguilla anguilla, Anguilla japonica, Brevoortia tyrannus, Channa striata, Coregonus lavaretus, Ctenolabrus rupestris, Danio rerio, Dicentrarchus labrax, Esox lucius, Gadus morhua, Hippoglossus hippoglossus, Limanda limanda, Morone saxatilis, Merluccius merluccius, Microstomus kitt, Oncorhynchus clarkii, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus kisutch, Oncorhynchus mykiss, Oncorhynchus rhodurus, Oncorhynchus tshawytscha, Pleuronectes platessa, Scophthalmus maximus, Salmo salar, Salmo trutta, Salvelinus alpinus, Salvelinus fontinalis, Salvelinus namaycush* |
+| Infeksjon med *Gyrodactylus salaris (GS)* | *Oncorhynchus mykiss, Salmo trutta, Salmo salar, Salvelinus alpinus, Salvelinus fontinalis, Salvelinus namaycush, Thymallus thymallus* |
+| Infeksjon med salmonid alfavirus (SAV) | *Limanda limanda, Oncorhynchus mykiss, Salmo salar, Salvelinus alpinus*. |
+
+◄**M5**
 
 ##### VEDLEGG XXX VILKÅR FOR NÅR ARTENE OPPFØRT I KOLONNE 4 I TABELLEN I VEDLEGGET TIL KOMMISJONENS GJENNOMFØRINGSFORORDNING (EU) 2018/1882 ANSES SOM VEKTORER
 
@@ -4340,7 +4464,7 @@ Følgende behandlinger er hensiktsmessige til inaktivering av infeksjon med Newc
 | Hemoragisk virusseptikemi |  | Anses som vektorer for hemoragisk virusseptikemi når de er i kontakt med arter oppført i kolonne 3 i tabellen i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) gjennom å dele habitat eller gjennom vannforsyningen. |
 | Infeksiøs hematopoietisk nekrose |  | Anses som vektorer for infeksiøs hematopoietisk nekrose når de er i kontakt med arter oppført i kolonne 3 i tabellen i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) gjennom å dele habitat eller gjennom vannforsyningen. |
 | Infeksjon med HPR-deletert infeksiøs lakseanemi-virus |  | Ingen vektorarter er oppført for infeksjon med HPR-deletert infeksiøs lakseanemi-virus. |
-| Infeksjon med *Microcytos mackini* |  | Ingen vektorarter er oppført for infeksjon med *Microcytos mackini.* |
+| ►**M5** Infeksjon med *Mikrocytos mackini* | Som oppført i kolonne 4 i tabellen i vedlegget til gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) | Anses som vektorer for *Mikrocytos mackini* når de er i kontakt med arter oppført i kolonne 3 i tabellen i vedlegget til gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) gjennom å dele habitat eller gjennom vannforsyningen. ◄**M5** |
 | Infeksjon med *Perkinsus marinus* | Som oppført i kolonne 4 i tabellen i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) | Anses som vektorer for *Perkinsus marinus* når de er i kontakt med arter oppført i kolonne 3 i tabellen i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) gjennom å dele habitat eller gjennom vannforsyningen. |
 | Infeksjon med *Bonamia ostreae* |  | Anses som vektorer for *Bonamia ostreae* når de er i kontakt med arter oppført i kolonne 3 i tabellen i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) gjennom å dele habitat eller gjennom vannforsyningen. |
 | Infeksjon med *Bonamia exitiosa* |  | Anses som vektorer for *Bonamia exitiosa* når de er i kontakt med arter oppført i kolonne 3 i tabellen i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) gjennom å dele habitat eller gjennom vannforsyningen. |
@@ -4351,13 +4475,13 @@ Følgende behandlinger er hensiktsmessige til inaktivering av infeksjon med Newc
 
 ### Konsolidert forordning [(EU) 2021/404](https://lovdata.no/eu/32021r0404) om lister over tredjestater godkjent for import
 
-*Endret ved forskrifter [2 mai 2022 nr. 740](https://lovdata.no/forskrift/2022-05-02-740), [16 mai 2022 nr. 866](https://lovdata.no/forskrift/2022-05-16-866) (i kraft 17 mai 2022), [20 mai 2022 nr. 895](https://lovdata.no/forskrift/2022-05-20-895) (i kraft 21 mai 2022), [3 juni 2022 nr. 968](https://lovdata.no/forskrift/2022-06-03-968), [19 juli 2022 nr. 1377](https://lovdata.no/forskrift/2022-07-19-1377), [10 aug 2022 nr. 1415](https://lovdata.no/forskrift/2022-08-10-1415), [29 aug 2022 nr. 1508](https://lovdata.no/forskrift/2022-08-29-1508), [7 sep 2022 nr. 1550](https://lovdata.no/forskrift/2022-09-07-1550), [21 sep 2022 nr. 1617](https://lovdata.no/forskrift/2022-09-21-1617), [3 okt 2022 nr. 1707](https://lovdata.no/forskrift/2022-10-03-1707), [19 okt 2022 nr. 1774](https://lovdata.no/forskrift/2022-10-19-1774), [28 okt 2022 nr. 1887](https://lovdata.no/forskrift/2022-10-28-1887), [9 nov 2022 nr. 1936](https://lovdata.no/forskrift/2022-11-09-1936) (i kraft 10 nov 2022), [29 nov 2022 nr. 2043](https://lovdata.no/forskrift/2022-11-29-2043) (i kraft 30 nov 2022), [7 des 2022 nr. 2104](https://lovdata.no/forskrift/2022-12-07-2104), [19 des 2022 nr. 2339](https://lovdata.no/forskrift/2022-12-19-2339) (i kraft 20 des 2022), [20 jan 2023 nr. 63](https://lovdata.no/forskrift/2023-01-20-63) (i kraft 21 jan 2023), [10 feb 2023 nr. 184](https://lovdata.no/forskrift/2023-02-10-184), [7 mars 2023 nr. 308](https://lovdata.no/forskrift/2023-03-07-308), [15 mars 2023 nr. 344](https://lovdata.no/forskrift/2023-03-15-344), [10 mars 2023 nr. 330](https://lovdata.no/forskrift/2023-03-10-330) (i kraft 29 mars 2023), [3 april 2023 nr. 467](https://lovdata.no/forskrift/2023-04-03-467) (i kraft 4 april 2023), [20 april 2023 nr. 524](https://lovdata.no/forskrift/2023-04-20-524) (i kraft 21 april 2023), [28 april 2023 nr. 630](https://lovdata.no/forskrift/2023-04-28-630) (i kraft 29 april 2023), [19 mai 2023 nr. 712](https://lovdata.no/forskrift/2023-05-19-712), [22 mai 2023 nr. 721](https://lovdata.no/forskrift/2023-05-22-721), [1 juni 2023 nr. 786](https://lovdata.no/forskrift/2023-06-01-786) (i kraft 2 juni 2023), [12 juni 2023 nr. 842](https://lovdata.no/forskrift/2023-06-12-842), [13 juni 2023 nr. 848](https://lovdata.no/forskrift/2023-06-13-848) (i kraft 14 juni 2023), [26 juni 2023 nr. 1107](https://lovdata.no/forskrift/2023-06-26-1107) (i kraft 27 juni 2023), [8 aug 2023 nr. 1314](https://lovdata.no/forskrift/2023-08-08-1314), [21 aug 2023 nr. 1347](https://lovdata.no/forskrift/2023-08-21-1347) (i kraft 22 aug 2023), [29 aug 2023 nr. 1369](https://lovdata.no/forskrift/2023-08-29-1369) (i kraft 30 aug 2023), [7 sep 2023 nr. 1402](https://lovdata.no/forskrift/2023-09-07-1402) (i kraft 8 sep 2023), [20 sep 2023 nr. 1463](https://lovdata.no/forskrift/2023-09-20-1463), [29 sep 2023 nr. 1532](https://lovdata.no/forskrift/2023-09-29-1532) (i kraft 30 sep 2023), [27 okt 2023 nr. 1712](https://lovdata.no/forskrift/2023-10-27-1712), [31 okt 2023 nr. 1746](https://lovdata.no/forskrift/2023-10-31-1746) (i kraft 1 nov 2023), [15 nov 2023 nr. 1850](https://lovdata.no/forskrift/2023-11-15-1850) (i kraft 16 nov 2023), [22 nov 2023 nr. 1891](https://lovdata.no/forskrift/2023-11-22-1891) (i kraft 23 nov 2023), [28 nov 2023 nr. 1923](https://lovdata.no/forskrift/2023-11-28-1923) (i kraft 29 nov 2023), [6 des 2023 nr. 1958](https://lovdata.no/forskrift/2023-12-06-1958) (i kraft 7 des 2023), [13 des 2023 nr. 2021](https://lovdata.no/forskrift/2023-12-13-2021) (i kraft 14 des 2023), [22 des 2023 nr. 2291](https://lovdata.no/forskrift/2023-12-22-2291) (i kraft 23 des 2023), [21 jan 2024 nr. 92](https://lovdata.no/forskrift/2024-01-21-92), [23 jan 2024 nr. 101](https://lovdata.no/forskrift/2024-01-23-101), [29 jan 2024 nr. 133](https://lovdata.no/forskrift/2024-01-29-133) (i kraft 30 jan 2024), [2 feb 2024 nr. 186](https://lovdata.no/forskrift/2024-02-02-186) (i kraft 3 feb 2024), [13 feb 2024 nr. 255](https://lovdata.no/forskrift/2024-02-13-255), [26 feb 2024 nr. 319](https://lovdata.no/forskrift/2024-02-26-319), [7 mars 2024 nr. 406](https://lovdata.no/forskrift/2024-03-07-406) (i kraft 8 mars 2024), [15 mars 2024 nr. 450](https://lovdata.no/forskrift/2024-03-15-450) (i kraft 16 mars 2024), [3 april 2024 nr. 557](https://lovdata.no/forskrift/2024-04-03-557), [15 april 2024 nr. 620](https://lovdata.no/forskrift/2024-04-15-620), [25 april 2024 nr. 675](https://lovdata.no/forskrift/2024-04-25-675) (i kraft 26 april 2024), [6 mai 2024 nr. 737](https://lovdata.no/forskrift/2024-05-06-737) (i kraft 20 mai 2024), [21 mai 2024 nr. 790](https://lovdata.no/forskrift/2024-05-21-790) (i kraft 22 mai 2024), [4 juni 2024 nr. 912](https://lovdata.no/forskrift/2024-06-04-912), [14 juni 2024 nr. 1005](https://lovdata.no/forskrift/2024-06-14-1005), [28 juni 2024 nr. 1387](https://lovdata.no/forskrift/2024-06-28-1387) (i kraft 29 juni 2024), [6 aug 2024 nr. 1907](https://lovdata.no/forskrift/2024-08-06-1907), [21 aug 2024 nr. 1996](https://lovdata.no/forskrift/2024-08-21-1996) (i kraft 22 aug 2024), [2 sep 2024 nr. 2060](https://lovdata.no/forskrift/2024-09-02-2060) (i kraft 3 sep 2024), [3 okt 2024 nr. 2391](https://lovdata.no/forskrift/2024-10-03-2391), [11 okt 2024 nr. 2479](https://lovdata.no/forskrift/2024-10-11-2479), [23 okt 2024 nr. 2538](https://lovdata.no/forskrift/2024-10-23-2538), [31 okt 2024 nr. 2603](https://lovdata.no/forskrift/2024-10-31-2603) (i kraft 1 nov 2024), [13 nov 2024 nr. 2754](https://lovdata.no/forskrift/2024-11-13-2754), [21 nov 2024 nr. 2824](https://lovdata.no/forskrift/2024-11-21-2824) (i kraft 22 nov 2024), [9 des 2024 nr. 2994](https://lovdata.no/forskrift/2024-12-09-2994) (i kraft 10 des 2024), [13 des 2024 nr. 3119](https://lovdata.no/forskrift/2024-12-13-3119), [23 des 2024 nr. 3440](https://lovdata.no/forskrift/2024-12-23-3440) (i kraft 24 des 2024), [19 des 2024 nr. 3538](https://lovdata.no/forskrift/2024-12-19-3538) (i kraft 8 jan 2025), [16 jan 2025 nr. 45](https://lovdata.no/forskrift/2025-01-16-45), [22 jan 2025 nr. 63](https://lovdata.no/forskrift/2025-01-22-63), [31 jan 2025 nr. 108](https://lovdata.no/forskrift/2025-01-31-108), [8 feb 2025 nr. 161](https://lovdata.no/forskrift/2025-02-08-161), [12 feb 2025 nr. 195](https://lovdata.no/forskrift/2025-02-12-195) (i kraft 13 feb 2025), [18 feb 2025 nr. 230](https://lovdata.no/forskrift/2025-02-18-230) (i kraft 19 feb 2025), [3 mars 2025 nr. 336](https://lovdata.no/forskrift/2025-03-03-336) (i kraft 4 mars 2025), [14 mars 2025 nr. 444](https://lovdata.no/forskrift/2025-03-14-444), [27 mars 2025 nr. 546](https://lovdata.no/forskrift/2025-03-27-546), [4 april 2025 nr. 617](https://lovdata.no/forskrift/2025-04-04-617), [10 april 2025 nr. 655](https://lovdata.no/forskrift/2025-04-10-655) (i kraft 11 april 2025), [6 mai 2025 nr. 748](https://lovdata.no/forskrift/2025-05-06-748), [15 mai 2025 nr. 811](https://lovdata.no/forskrift/2025-05-15-811), [26 mai 2025 nr. 865](https://lovdata.no/forskrift/2025-05-26-865) (i kraft 27 mai 2025), [9 juni 2025 nr. 984](https://lovdata.no/forskrift/2025-06-09-984), [13 juni 2025 nr. 1018](https://lovdata.no/forskrift/2025-06-13-1018) (i kraft 14 juni 2025), [1 juli 2025 nr. 1398](https://lovdata.no/forskrift/2025-07-01-1398) (i kraft 2 juli 2025), [23 juli 2025 nr. 1553](https://lovdata.no/forskrift/2025-07-23-1553) (i kraft 24 juli 2025), [4 aug 2025 nr. 1585](https://lovdata.no/forskrift/2025-08-04-1585) (i kraft 5 aug 2025), [13 aug 2025 nr. 1641](https://lovdata.no/forskrift/2025-08-13-1641) (i kraft 14 aug 2025), [26 aug 2025 nr. 1716](https://lovdata.no/forskrift/2025-08-26-1716), [3 sep 2025 nr. 1771](https://lovdata.no/forskrift/2025-09-03-1771), [22 sep 2025 nr. 1911](https://lovdata.no/forskrift/2025-09-22-1911) (i kraft 23 sep 2025), [2 okt 2025 nr. 1983](https://lovdata.no/forskrift/2025-10-02-1983) (i kraft 3 okt 2025), [19 okt 2025 nr. 2057](https://lovdata.no/forskrift/2025-10-19-2057) (i kraft 20 okt 2025), [26 okt 2025 nr. 2097](https://lovdata.no/forskrift/2025-10-26-2097) (i kraft 27 okt 2025), [4 nov 2025 nr. 2196](https://lovdata.no/forskrift/2025-11-04-2196) (i kraft 5 nov 2025), [7 nov 2025 nr. 2232](https://lovdata.no/forskrift/2025-11-07-2232) (i kraft 10 nov 2025), [19 nov 2025 nr. 2296](https://lovdata.no/forskrift/2025-11-19-2296), [26 nov 2025 nr. 2330](https://lovdata.no/forskrift/2025-11-26-2330) (i kraft 27 nov 2025), [10 des 2025 nr. 2505](https://lovdata.no/forskrift/2025-12-10-2505), [22 des 2025 nr. 2847](https://lovdata.no/forskrift/2025-12-22-2847) (i kraft 23 des 2025), [30 des 2025 nr. 2923](https://lovdata.no/forskrift/2025-12-30-2923), [14 jan 2026 nr. 34](https://lovdata.no/forskrift/2026-01-14-34) (i kraft 15 jan 2026), [21 jan 2026 nr. 63](https://lovdata.no/forskrift/2026-01-21-63) (i kraft 22 jan 2026), [27 jan 2026 nr. 104](https://lovdata.no/forskrift/2026-01-27-104) (i kraft 28 jan 2026), [3 feb 2026 nr. 139](https://lovdata.no/forskrift/2026-02-03-139) (i kraft 4 feb 2026), [9 feb 2026 nr. 171](https://lovdata.no/forskrift/2026-02-09-171) (i kraft 10 feb 2026), [12 feb 2026 nr. 195](https://lovdata.no/forskrift/2026-02-12-195), [20 feb 2026 nr. 243](https://lovdata.no/forskrift/2026-02-20-243) (i kraft 21 feb 2026), [25 feb 2026 nr. 275](https://lovdata.no/forskrift/2026-02-25-275), [6 mars 2026 nr. 344](https://lovdata.no/forskrift/2026-03-06-344), [16 mars 2026 nr. 417](https://lovdata.no/forskrift/2026-03-16-417) (i kraft 17 mars 2026), [24 mars 2026 nr. 458](https://lovdata.no/forskrift/2026-03-24-458) (i kraft 25 mars 2026), [25 mars 2026 nr. 477](https://lovdata.no/forskrift/2026-03-25-477) (i kraft 26 mars 2026), [30 mars 2026 nr. 515](https://lovdata.no/forskrift/2026-03-30-515) (i kraft 31 mars 2026), [7 april 2026 nr. 556](https://lovdata.no/forskrift/2026-04-07-556) (i kraft 8 april 2026), [13 april 2026 nr. 583](https://lovdata.no/forskrift/2026-04-13-583) (i kraft 14 april 2026), [24 april 2026 nr. 650](https://lovdata.no/forskrift/2026-04-24-650), [27 april 2026 nr. 674](https://lovdata.no/forskrift/2026-04-27-674) (i kraft 28 april 2026), [15 mai 2026 nr. 815](https://lovdata.no/forskrift/2026-05-15-815), [21 mai 2026 nr. 868](https://lovdata.no/forskrift/2026-05-21-868) (i kraft 22 mai 2026), [3 juni 2026 nr. 995](https://lovdata.no/forskrift/2026-06-03-995) (i kraft 4 juni 2026), [12 juni 2026 nr. 1073](https://lovdata.no/forskrift/2026-06-12-1073) (i kraft 13 juni 2026), [17 juni 2026 nr. 1113](https://lovdata.no/forskrift/2026-06-17-1113) (i kraft 19 juni 2026), [24 juni 2026 nr. 1258](https://lovdata.no/forskrift/2026-06-24-1258) (i kraft 25 juni 2026), [10 juni 2026 nr. 1437](https://lovdata.no/forskrift/2026-06-10-1437) (i kraft 30 juni 2026), [3 juli 2026 nr. 1509](https://lovdata.no/forskrift/2026-07-03-1509) (i kraft 4 juli 2026), [30 juli 2026 nr. 1594](https://lovdata.no/forskrift/2026-07-30-1594), [17 aug 2026 nr. 1637](https://lovdata.no/forskrift/2026-08-17-1637), [24 aug 2026 nr. 1666](https://lovdata.no/forskrift/2026-08-24-1666) (i kraft 25 aug 2026), [7 sep 2026 nr. 1743](https://lovdata.no/forskrift/2026-09-07-1743) (i kraft 8 sep 2026), [21 sep 2026 nr. 1851](https://lovdata.no/forskrift/2026-09-21-1851), [22 sep 2026 nr. 1860](https://lovdata.no/forskrift/2026-09-22-1860) (i kraft 23 sep 2026), [6 okt 2026 nr. 2006](https://lovdata.no/forskrift/2026-10-06-2006), [8 okt 2026 nr. 2027](https://lovdata.no/forskrift/2026-10-08-2027) (i kraft 9 okt 2026), [19 okt 2026 nr. 2084](https://lovdata.no/forskrift/2026-10-19-2084) (i kraft 20 okt 2026), [29 okt 2026 nr. 2204](https://lovdata.no/forskrift/2026-10-29-2204) (i kraft 30 okt 2026), [11 nov 2026 nr. 2333](https://lovdata.no/forskrift/2026-11-11-2333), [24 nov 2026 nr. 2475](https://lovdata.no/forskrift/2026-11-24-2475) (i kraft 25 nov 2026), [1 des 2026 nr. 2614](https://lovdata.no/forskrift/2026-12-01-2614) (i kraft 2 des 2026), [15 nov 2026 nr. 2361](for-2026-11-15-2361-endr-i-dyreimportforskriften.md) (i kraft 3 des 2026).*
+*Endret ved forskrifter [2 mai 2022 nr. 740](https://lovdata.no/forskrift/2022-05-02-740), [16 mai 2022 nr. 866](https://lovdata.no/forskrift/2022-05-16-866) (i kraft 17 mai 2022), [20 mai 2022 nr. 895](https://lovdata.no/forskrift/2022-05-20-895) (i kraft 21 mai 2022), [3 juni 2022 nr. 968](https://lovdata.no/forskrift/2022-06-03-968), [19 juli 2022 nr. 1377](https://lovdata.no/forskrift/2022-07-19-1377), [10 aug 2022 nr. 1415](https://lovdata.no/forskrift/2022-08-10-1415), [29 aug 2022 nr. 1508](https://lovdata.no/forskrift/2022-08-29-1508), [7 sep 2022 nr. 1550](https://lovdata.no/forskrift/2022-09-07-1550), [21 sep 2022 nr. 1617](https://lovdata.no/forskrift/2022-09-21-1617), [3 okt 2022 nr. 1707](https://lovdata.no/forskrift/2022-10-03-1707), [19 okt 2022 nr. 1774](https://lovdata.no/forskrift/2022-10-19-1774), [28 okt 2022 nr. 1887](https://lovdata.no/forskrift/2022-10-28-1887), [9 nov 2022 nr. 1936](https://lovdata.no/forskrift/2022-11-09-1936) (i kraft 10 nov 2022), [29 nov 2022 nr. 2043](https://lovdata.no/forskrift/2022-11-29-2043) (i kraft 30 nov 2022), [7 des 2022 nr. 2104](https://lovdata.no/forskrift/2022-12-07-2104), [19 des 2022 nr. 2339](https://lovdata.no/forskrift/2022-12-19-2339) (i kraft 20 des 2022), [20 jan 2023 nr. 63](https://lovdata.no/forskrift/2023-01-20-63) (i kraft 21 jan 2023), [10 feb 2023 nr. 184](https://lovdata.no/forskrift/2023-02-10-184), [7 mars 2023 nr. 308](https://lovdata.no/forskrift/2023-03-07-308), [15 mars 2023 nr. 344](https://lovdata.no/forskrift/2023-03-15-344), [10 mars 2023 nr. 330](https://lovdata.no/forskrift/2023-03-10-330) (i kraft 29 mars 2023), [3 april 2023 nr. 467](https://lovdata.no/forskrift/2023-04-03-467) (i kraft 4 april 2023), [20 april 2023 nr. 524](https://lovdata.no/forskrift/2023-04-20-524) (i kraft 21 april 2023), [28 april 2023 nr. 630](https://lovdata.no/forskrift/2023-04-28-630) (i kraft 29 april 2023), [19 mai 2023 nr. 712](https://lovdata.no/forskrift/2023-05-19-712), [22 mai 2023 nr. 721](https://lovdata.no/forskrift/2023-05-22-721), [1 juni 2023 nr. 786](https://lovdata.no/forskrift/2023-06-01-786) (i kraft 2 juni 2023), [12 juni 2023 nr. 842](https://lovdata.no/forskrift/2023-06-12-842), [13 juni 2023 nr. 848](https://lovdata.no/forskrift/2023-06-13-848) (i kraft 14 juni 2023), [26 juni 2023 nr. 1107](https://lovdata.no/forskrift/2023-06-26-1107) (i kraft 27 juni 2023), [8 aug 2023 nr. 1314](https://lovdata.no/forskrift/2023-08-08-1314), [21 aug 2023 nr. 1347](https://lovdata.no/forskrift/2023-08-21-1347) (i kraft 22 aug 2023), [29 aug 2023 nr. 1369](https://lovdata.no/forskrift/2023-08-29-1369) (i kraft 30 aug 2023), [7 sep 2023 nr. 1402](https://lovdata.no/forskrift/2023-09-07-1402) (i kraft 8 sep 2023), [20 sep 2023 nr. 1463](https://lovdata.no/forskrift/2023-09-20-1463), [29 sep 2023 nr. 1532](https://lovdata.no/forskrift/2023-09-29-1532) (i kraft 30 sep 2023), [27 okt 2023 nr. 1712](https://lovdata.no/forskrift/2023-10-27-1712), [31 okt 2023 nr. 1746](https://lovdata.no/forskrift/2023-10-31-1746) (i kraft 1 nov 2023), [15 nov 2023 nr. 1850](https://lovdata.no/forskrift/2023-11-15-1850) (i kraft 16 nov 2023), [22 nov 2023 nr. 1891](https://lovdata.no/forskrift/2023-11-22-1891) (i kraft 23 nov 2023), [28 nov 2023 nr. 1923](https://lovdata.no/forskrift/2023-11-28-1923) (i kraft 29 nov 2023), [6 des 2023 nr. 1958](https://lovdata.no/forskrift/2023-12-06-1958) (i kraft 7 des 2023), [13 des 2023 nr. 2021](https://lovdata.no/forskrift/2023-12-13-2021) (i kraft 14 des 2023), [22 des 2023 nr. 2291](https://lovdata.no/forskrift/2023-12-22-2291) (i kraft 23 des 2023), [21 jan 2024 nr. 92](https://lovdata.no/forskrift/2024-01-21-92), [23 jan 2024 nr. 101](https://lovdata.no/forskrift/2024-01-23-101), [29 jan 2024 nr. 133](https://lovdata.no/forskrift/2024-01-29-133) (i kraft 30 jan 2024), [2 feb 2024 nr. 186](https://lovdata.no/forskrift/2024-02-02-186) (i kraft 3 feb 2024), [13 feb 2024 nr. 255](https://lovdata.no/forskrift/2024-02-13-255), [26 feb 2024 nr. 319](https://lovdata.no/forskrift/2024-02-26-319), [7 mars 2024 nr. 406](https://lovdata.no/forskrift/2024-03-07-406) (i kraft 8 mars 2024), [15 mars 2024 nr. 450](https://lovdata.no/forskrift/2024-03-15-450) (i kraft 16 mars 2024), [3 april 2024 nr. 557](https://lovdata.no/forskrift/2024-04-03-557), [15 april 2024 nr. 620](https://lovdata.no/forskrift/2024-04-15-620), [25 april 2024 nr. 675](https://lovdata.no/forskrift/2024-04-25-675) (i kraft 26 april 2024), [6 mai 2024 nr. 737](https://lovdata.no/forskrift/2024-05-06-737) (i kraft 20 mai 2024), [21 mai 2024 nr. 790](https://lovdata.no/forskrift/2024-05-21-790) (i kraft 22 mai 2024), [4 juni 2024 nr. 912](https://lovdata.no/forskrift/2024-06-04-912), [14 juni 2024 nr. 1005](https://lovdata.no/forskrift/2024-06-14-1005), [28 juni 2024 nr. 1387](https://lovdata.no/forskrift/2024-06-28-1387) (i kraft 29 juni 2024), [6 aug 2024 nr. 1907](https://lovdata.no/forskrift/2024-08-06-1907), [21 aug 2024 nr. 1996](https://lovdata.no/forskrift/2024-08-21-1996) (i kraft 22 aug 2024), [2 sep 2024 nr. 2060](https://lovdata.no/forskrift/2024-09-02-2060) (i kraft 3 sep 2024), [3 okt 2024 nr. 2391](https://lovdata.no/forskrift/2024-10-03-2391), [11 okt 2024 nr. 2479](https://lovdata.no/forskrift/2024-10-11-2479), [23 okt 2024 nr. 2538](https://lovdata.no/forskrift/2024-10-23-2538), [31 okt 2024 nr. 2603](https://lovdata.no/forskrift/2024-10-31-2603) (i kraft 1 nov 2024), [13 nov 2024 nr. 2754](https://lovdata.no/forskrift/2024-11-13-2754), [21 nov 2024 nr. 2824](https://lovdata.no/forskrift/2024-11-21-2824) (i kraft 22 nov 2024), [9 des 2024 nr. 2994](https://lovdata.no/forskrift/2024-12-09-2994) (i kraft 10 des 2024), [13 des 2024 nr. 3119](https://lovdata.no/forskrift/2024-12-13-3119), [23 des 2024 nr. 3440](https://lovdata.no/forskrift/2024-12-23-3440) (i kraft 24 des 2024), [19 des 2024 nr. 3538](https://lovdata.no/forskrift/2024-12-19-3538) (i kraft 8 jan 2025), [16 jan 2025 nr. 45](https://lovdata.no/forskrift/2025-01-16-45), [22 jan 2025 nr. 63](https://lovdata.no/forskrift/2025-01-22-63), [31 jan 2025 nr. 108](https://lovdata.no/forskrift/2025-01-31-108), [8 feb 2025 nr. 161](https://lovdata.no/forskrift/2025-02-08-161), [12 feb 2025 nr. 195](https://lovdata.no/forskrift/2025-02-12-195) (i kraft 13 feb 2025), [18 feb 2025 nr. 230](https://lovdata.no/forskrift/2025-02-18-230) (i kraft 19 feb 2025), [3 mars 2025 nr. 336](https://lovdata.no/forskrift/2025-03-03-336) (i kraft 4 mars 2025), [14 mars 2025 nr. 444](https://lovdata.no/forskrift/2025-03-14-444), [27 mars 2025 nr. 546](https://lovdata.no/forskrift/2025-03-27-546), [4 april 2025 nr. 617](https://lovdata.no/forskrift/2025-04-04-617), [10 april 2025 nr. 655](https://lovdata.no/forskrift/2025-04-10-655) (i kraft 11 april 2025), [6 mai 2025 nr. 748](https://lovdata.no/forskrift/2025-05-06-748), [15 mai 2025 nr. 811](https://lovdata.no/forskrift/2025-05-15-811), [26 mai 2025 nr. 865](https://lovdata.no/forskrift/2025-05-26-865) (i kraft 27 mai 2025), [9 juni 2025 nr. 984](https://lovdata.no/forskrift/2025-06-09-984), [13 juni 2025 nr. 1018](https://lovdata.no/forskrift/2025-06-13-1018) (i kraft 14 juni 2025), [1 juli 2025 nr. 1398](https://lovdata.no/forskrift/2025-07-01-1398) (i kraft 2 juli 2025), [23 juli 2025 nr. 1553](https://lovdata.no/forskrift/2025-07-23-1553) (i kraft 24 juli 2025), [4 aug 2025 nr. 1585](https://lovdata.no/forskrift/2025-08-04-1585) (i kraft 5 aug 2025), [13 aug 2025 nr. 1641](https://lovdata.no/forskrift/2025-08-13-1641) (i kraft 14 aug 2025), [26 aug 2025 nr. 1716](https://lovdata.no/forskrift/2025-08-26-1716), [3 sep 2025 nr. 1771](https://lovdata.no/forskrift/2025-09-03-1771), [22 sep 2025 nr. 1911](https://lovdata.no/forskrift/2025-09-22-1911) (i kraft 23 sep 2025), [2 okt 2025 nr. 1983](https://lovdata.no/forskrift/2025-10-02-1983) (i kraft 3 okt 2025), [19 okt 2025 nr. 2057](https://lovdata.no/forskrift/2025-10-19-2057) (i kraft 20 okt 2025), [26 okt 2025 nr. 2097](https://lovdata.no/forskrift/2025-10-26-2097) (i kraft 27 okt 2025), [4 nov 2025 nr. 2196](https://lovdata.no/forskrift/2025-11-04-2196) (i kraft 5 nov 2025), [7 nov 2025 nr. 2232](https://lovdata.no/forskrift/2025-11-07-2232) (i kraft 10 nov 2025), [19 nov 2025 nr. 2296](https://lovdata.no/forskrift/2025-11-19-2296), [26 nov 2025 nr. 2330](https://lovdata.no/forskrift/2025-11-26-2330) (i kraft 27 nov 2025), [10 des 2025 nr. 2505](https://lovdata.no/forskrift/2025-12-10-2505), [22 des 2025 nr. 2847](https://lovdata.no/forskrift/2025-12-22-2847) (i kraft 23 des 2025), [30 des 2025 nr. 2923](https://lovdata.no/forskrift/2025-12-30-2923), [14 jan 2026 nr. 34](https://lovdata.no/forskrift/2026-01-14-34) (i kraft 15 jan 2026), [21 jan 2026 nr. 63](https://lovdata.no/forskrift/2026-01-21-63) (i kraft 22 jan 2026), [27 jan 2026 nr. 104](https://lovdata.no/forskrift/2026-01-27-104) (i kraft 28 jan 2026), [3 feb 2026 nr. 139](https://lovdata.no/forskrift/2026-02-03-139) (i kraft 4 feb 2026), [9 feb 2026 nr. 171](https://lovdata.no/forskrift/2026-02-09-171) (i kraft 10 feb 2026), [12 feb 2026 nr. 195](https://lovdata.no/forskrift/2026-02-12-195), [20 feb 2026 nr. 243](https://lovdata.no/forskrift/2026-02-20-243) (i kraft 21 feb 2026), [25 feb 2026 nr. 275](https://lovdata.no/forskrift/2026-02-25-275), [6 mars 2026 nr. 344](https://lovdata.no/forskrift/2026-03-06-344), [16 mars 2026 nr. 417](https://lovdata.no/forskrift/2026-03-16-417) (i kraft 17 mars 2026), [24 mars 2026 nr. 458](https://lovdata.no/forskrift/2026-03-24-458) (i kraft 25 mars 2026), [25 mars 2026 nr. 477](https://lovdata.no/forskrift/2026-03-25-477) (i kraft 26 mars 2026), [30 mars 2026 nr. 515](https://lovdata.no/forskrift/2026-03-30-515) (i kraft 31 mars 2026), [7 april 2026 nr. 556](https://lovdata.no/forskrift/2026-04-07-556) (i kraft 8 april 2026), [13 april 2026 nr. 583](https://lovdata.no/forskrift/2026-04-13-583) (i kraft 14 april 2026), [24 april 2026 nr. 650](https://lovdata.no/forskrift/2026-04-24-650), [27 april 2026 nr. 674](https://lovdata.no/forskrift/2026-04-27-674) (i kraft 28 april 2026), [15 mai 2026 nr. 815](https://lovdata.no/forskrift/2026-05-15-815), [21 mai 2026 nr. 868](https://lovdata.no/forskrift/2026-05-21-868) (i kraft 22 mai 2026), [3 juni 2026 nr. 995](https://lovdata.no/forskrift/2026-06-03-995) (i kraft 4 juni 2026), [12 juni 2026 nr. 1073](https://lovdata.no/forskrift/2026-06-12-1073) (i kraft 13 juni 2026), [17 juni 2026 nr. 1113](https://lovdata.no/forskrift/2026-06-17-1113) (i kraft 19 juni 2026), [24 juni 2026 nr. 1258](https://lovdata.no/forskrift/2026-06-24-1258) (i kraft 25 juni 2026), [10 juni 2026 nr. 1437](https://lovdata.no/forskrift/2026-06-10-1437) (i kraft 30 juni 2026), [3 juli 2026 nr. 1509](https://lovdata.no/forskrift/2026-07-03-1509) (i kraft 4 juli 2026), [30 juli 2026 nr. 1594](https://lovdata.no/forskrift/2026-07-30-1594), [17 aug 2026 nr. 1637](https://lovdata.no/forskrift/2026-08-17-1637), [24 aug 2026 nr. 1666](https://lovdata.no/forskrift/2026-08-24-1666) (i kraft 25 aug 2026), [7 sep 2026 nr. 1743](https://lovdata.no/forskrift/2026-09-07-1743) (i kraft 8 sep 2026), [21 sep 2026 nr. 1851](https://lovdata.no/forskrift/2026-09-21-1851), [22 sep 2026 nr. 1860](https://lovdata.no/forskrift/2026-09-22-1860) (i kraft 23 sep 2026), [6 okt 2026 nr. 2006](https://lovdata.no/forskrift/2026-10-06-2006), [8 okt 2026 nr. 2027](https://lovdata.no/forskrift/2026-10-08-2027) (i kraft 9 okt 2026), [19 okt 2026 nr. 2084](https://lovdata.no/forskrift/2026-10-19-2084) (i kraft 20 okt 2026), [29 okt 2026 nr. 2204](https://lovdata.no/forskrift/2026-10-29-2204) (i kraft 30 okt 2026), [11 nov 2026 nr. 2333](https://lovdata.no/forskrift/2026-11-11-2333), [24 nov 2026 nr. 2475](https://lovdata.no/forskrift/2026-11-24-2475) (i kraft 25 nov 2026), [1 des 2026 nr. 2614](https://lovdata.no/forskrift/2026-12-01-2614) (i kraft 2 des 2026), [15 nov 2026 nr. 2361](for-2026-11-15-2361-endr-i-dyreimportforskriften.md) (i kraft 3 des 2026), [11 des 2026 nr. 2786](https://lovdata.no/forskrift/2026-12-11-2786) (i kraft 12 des 2026).*
 
 Nedenfor gjengis til informasjon dansk konsolidert versjon av grunnrettsakten, forordning [(EU) 2021/404](https://lovdata.no/eu/32021r0404), da norsk oversettelse ikke foreligger per dags dato.
 
 Endringer av grunnrettsakten ved forordning [(EU) 2021/634](https://lovdata.no/eu/32021r0634), forordning [(EU) 2021/1178](https://lovdata.no/eu/32021r1178), forordning [(EU) 2021/1329](https://lovdata.no/eu/32021r1329), forordning [(EU) 2021/1469](https://lovdata.no/eu/32021r1469), forordning [(EU) 2021/1692](https://lovdata.no/eu/32021r1692), forordning [(EU) 2021/1727](https://lovdata.no/eu/32021r1727), forordning [(EU) 2021/1937](https://lovdata.no/eu/32021r1937), forordning [(EU) 2021/1977](https://lovdata.no/eu/32021r1977), forordning [(EU) 2021/2031](https://lovdata.no/eu/32021r2031), forordning [(EU) 2021/2107](https://lovdata.no/eu/32021r2107), forordning [(EU) 2021/2143](https://lovdata.no/eu/32021r2143), forordning [(EU) 2021/2172](https://lovdata.no/eu/32021r2172), forordning [(EU) 2021/2240](https://lovdata.no/eu/32021r2240), forordning [(EU) 2021/2291](https://lovdata.no/eu/32021r2291), forordning [(EU) 2022/35](https://lovdata.no/eu/32022r0035), forordning [(EU) 2022/38](https://lovdata.no/eu/32022r0038), forordning [(EU) 2022/55](https://lovdata.no/eu/32022r0055), forordning [(EU) 2022/80](https://lovdata.no/eu/32022r0080), forordning [(EU) 2022/104](https://lovdata.no/eu/32022r0104), forordning [(EU) 2022/194](https://lovdata.no/eu/32022r0194), forordning [(EU) 2022/215](https://lovdata.no/eu/32022r0215), forordning [(EU) 2022/249](https://lovdata.no/eu/32022r0249), forordning [(EU) 2022/250](https://lovdata.no/eu/32022r0250), forordning [(EU) 2022/305](https://lovdata.no/eu/32022r0305), forordning [(EU) 2022/364](https://lovdata.no/eu/32022r0364), forordning [(EU) 2022/416](https://lovdata.no/eu/32022r0416), forordning [(EU) 2022/424](https://lovdata.no/eu/32022r0424), forordning [(EU) 2022/441](https://lovdata.no/eu/32022r0441), forordning [(EU) 2022/479](https://lovdata.no/eu/32022r0479), forordning [(EU) 2022/528](https://lovdata.no/eu/32022r0528), forordning [(EU) 2022/588](https://lovdata.no/eu/32022r0588), forordning [(EU) 2022/649](https://lovdata.no/eu/32022r0649), forordning [(EU) 2022/678](https://lovdata.no/eu/32022r0678), forordning [(EU) 2022/704](https://lovdata.no/eu/32022r0704), forordning [(EU) 2022/742](https://lovdata.no/eu/32022r0742), forordning [(EU) 2022/792](https://lovdata.no/eu/32022r0792), forordning [(EU) 2022/845](https://lovdata.no/eu/32022r0845), forordning [(EU) 2022/914](https://lovdata.no/eu/32022r0914), forordning [(EU) 2022/928](https://lovdata.no/eu/32022r0928), forordning [(EU) 2022/976](https://lovdata.no/eu/32022r0976), forordning [(EU) 2022/1040](https://lovdata.no/eu/32022r1040), forordning [(EU) 2022/1197](https://lovdata.no/eu/32022r1197), forordning [(EU) 2022/1306](https://lovdata.no/eu/32022r1306), forordning [(EU) 2022/1385](https://lovdata.no/eu/32022r1385), forordning [(EU) 2022/1429](https://lovdata.no/eu/32022r1429), forordning [(EU) 2022/1454](https://lovdata.no/eu/32022r1454), forordning [(EU) 2022/1618](https://lovdata.no/eu/32022r1618), forordning [(EU) 2022/1619](https://lovdata.no/eu/32022r1619), forordning [(EU) 2022/1676](https://lovdata.no/eu/32022r1676), forordning [(EU) 2022/1961](https://lovdata.no/eu/32022r1961), forordning [(EU) 2022/2061](https://lovdata.no/eu/32022r2061), forordning [(EU) 2022/2183](https://lovdata.no/eu/32022r2183), forordning [(EU) 2022/2316](https://lovdata.no/eu/32022r2316), forordning [(EU) 2022/2329](https://lovdata.no/eu/32022r2329), forordning [(EU) 2022/2361](https://lovdata.no/eu/32022r2361), forordning [(EU) 2022/2487](https://lovdata.no/eu/32022r2487), forordning [(EU) 2023/139](https://lovdata.no/eu/32023r0139), forordning [(EU) 2023/268](https://lovdata.no/eu/32023r0268), forordning [(EU) 2023/462](https://lovdata.no/eu/32023r0462), forordning [(EU) 2023/513](https://lovdata.no/eu/32023r0513), forordning [(EU) 2023/573](https://lovdata.no/eu/32023r0573), forordning [(EU) 2023/725](https://lovdata.no/eu/32023r0725), forordning [(EU) 2023/824](https://lovdata.no/eu/32023r0824), forordning [(EU) 2023/868](https://lovdata.no/eu/32023r0868), forordning [(EU) 2023/954](https://lovdata.no/eu/32023r0954), forordning [(EU) 2023/973](https://lovdata.no/eu/32023r0973), forordning [(EU) 2023/1058](https://lovdata.no/eu/32023r1058), forordning [(EU) 2023/1125](https://lovdata.no/eu/32023r1125), forordning [(EU) 2023/1153](https://lovdata.no/eu/32023r1153), forordning [(EU) 2023/1226](https://lovdata.no/eu/32023r1226), forordning [(EU) 2023/1466](https://lovdata.no/eu/32023r1466), forordning [(EU) 2023/1603](https://lovdata.no/eu/32023r1603), forordning [(EU) 2023/1644](https://lovdata.no/eu/32023r1644), forordning [(EU) 2023/1664](https://lovdata.no/eu/32023r1664), forordning [(EU) 2023/1700](https://lovdata.no/eu/32023r1700), forordning [(EU) 2023/1788](https://lovdata.no/eu/32023r1788), forordning [(EU) 2023/2084](https://lovdata.no/eu/32023r2084), forordning [(EU) 2023/2437](https://lovdata.no/eu/32023r2437), forordning [(EU) 2023/2457](https://lovdata.no/eu/32023r2457), forordning [(EU) 2023/2580](https://lovdata.no/eu/32023r2580), forordning [(EU) 2023/2437](https://lovdata.no/eu/32023r2437), forordning [(EU) 2023/2457](https://lovdata.no/eu/32023r2457), forordning [(EU) 2023/2580](https://lovdata.no/eu/32023r2580), forordning [(EU) 2023/2629](https://lovdata.no/eu/32023r2629), forordning [(EU) 2023/2688](https://lovdata.no/eu/32023r2688), forordning [(EU) 2023/2755](https://lovdata.no/eu/32023r2755), forordning [(EU) 2023/2612](https://lovdata.no/eu/32023r2612), forordning [(EU) 2023/2809](https://lovdata.no/eu/32023r2809), forordning [(EU) 2023/2886](https://lovdata.no/eu/32023r2886), forordning [(EU) 2024/359](https://lovdata.no/eu/32024r0359), forordning [(EU) 2024/387](https://lovdata.no/eu/32024r0387), forordning [(EU) 2024/393](https://lovdata.no/eu/32024r0393), forordning [(EU) 2024/452](https://lovdata.no/eu/32024r0452), forordning [(EU) 2024/579](https://lovdata.no/eu/32024r0579), forordning [(EU) 2024/748](https://lovdata.no/eu/32024r0748), forordning [(EU) 2024/834](https://lovdata.no/eu/32024r0834), forordning [(EU) 2024/880](https://lovdata.no/eu/32024r0880), forordning [(EU) 2024/1020](https://lovdata.no/eu/32024r1020), forordning [(EU) 2024/1086](https://lovdata.no/eu/32024r1086), forordning [(EU) 2024/1219](https://lovdata.no/eu/32024r1219), forordning [(EU) 2024/1170](https://lovdata.no/eu/32024r1170), forordning [(EU) 2024/1453](https://lovdata.no/eu/32024r1453), forordning [(EU) 2024/1621](https://lovdata.no/eu/32024r1621), forordning [(EU) 2024/1694](https://lovdata.no/eu/32024r1694), forordning [(EU) 2024/1845](https://lovdata.no/eu/32024r1845), forordning [(EU) 2024/1893](https://lovdata.no/eu/32024r1893), forordning [(EU) 2024/2028](https://lovdata.no/eu/32024r2028), forordning [(EU) 2024/2111](https://lovdata.no/eu/32024r2111), forordning [(EU) 2024/2171](https://lovdata.no/eu/32024r2171), forordning [(EU) 2024/2213](https://lovdata.no/eu/32024r2213), forordning [(EU) 2024/2610](https://lovdata.no/eu/32024r2610), forordning [(EU) 2024/2677](https://lovdata.no/eu/32024r2677) forordning [(EU) 2024/2744](https://lovdata.no/eu/32024r2744), forordning [(EU) 2024/2817](https://lovdata.no/eu/32024r2817), forordning [(EU) 2024/2882](https://lovdata.no/eu/32024r2882), forordning [(EU) 2024/2922](https://lovdata.no/eu/32024r2922), forordning [(EU) 2024/3108](https://lovdata.no/eu/32024r3108), forordning [(EU) 2024/3141](https://lovdata.no/eu/32024r3141), forordning [(EU) 2024/3145](https://lovdata.no/eu/32024r3145), forordning [(EU) 2024/3239](https://lovdata.no/eu/32024r3239), forordning [(EU) 2025/80](https://lovdata.no/eu/32025r0080), forordning [(EU) 2025/125](https://lovdata.no/eu/32025r0125), forordning [(EU) 2025/203](https://lovdata.no/eu/32025r0203), forordning [(EU) 2025/259](https://lovdata.no/eu/32025r0259), forordning [(EU) 2025/267](https://lovdata.no/eu/32025r0267), forordning [(EU) 2025/320](https://lovdata.no/eu/32025r0320), forordning [(EU) 2025/361](https://lovdata.no/eu/32025r0361), forordning [(EU) 2025/446](https://lovdata.no/eu/32025r0446), forordning [(EU) 2025/499](https://lovdata.no/eu/32025r0499), forordning [(EU) 2025/641](https://lovdata.no/eu/32025r0641), forordning [(EU) 2025/678](https://lovdata.no/eu/32025r0678), forordning [(EU) 2025/728](https://lovdata.no/eu/32025r0728), forordning [(EU) 2025/830](https://lovdata.no/eu/32025r0830), forordning [(EU) 2025/899](https://lovdata.no/eu/32025r0899), forordning [(EU) 2025/900](https://lovdata.no/eu/32025r0900), forordning [(EU) 2025/1085](https://lovdata.no/eu/32025r1085), forordning [(EU) 2025/1200](https://lovdata.no/eu/32025r1200), forordning [(EU) 2025/1323](https://lovdata.no/eu/32025r1323), forordning [(EU) 2025/1510](https://lovdata.no/eu/32025r1510), forordning [(EU) 2025/1721](https://lovdata.no/eu/32025r1721), forordning [(EU) 2025/1749](https://lovdata.no/eu/32025r1749), forordning [(EU) 2025/1758](https://lovdata.no/eu/32025r1758), forordning [(EU) 2025/1772](https://lovdata.no/eu/32025r1772), forordning [(EU) 2025/1923](https://lovdata.no/eu/32025r1923), forordning [(EU) 2025/1934](https://lovdata.no/eu/32025r1934), forordning [(EU) 2025/2011](https://lovdata.no/eu/32025r2011), forordning [(EU) 2025/2085](https://lovdata.no/eu/32025r2085), forordning [(EU) 2025/2174](https://lovdata.no/eu/32025r2174), forordning [(EU) 2025/2220](https://lovdata.no/eu/32025r2220), forordning [(EU) 2025/2265](https://lovdata.no/eu/32025r2265), forordning [(EU) 2025/2332](https://lovdata.no/eu/32025r2332), forordning [(EU) 2025/2410](https://lovdata.no/eu/32025r2410), forordning [(EU) 2025/2515](https://lovdata.no/eu/32025r2515), forordning [(EU) 2025/2639](https://lovdata.no/eu/32025r2639), forordning [(EU) 2025/2658](https://lovdata.no/eu/32025r2658), forordning [(EU) 2026/111](https://lovdata.no/eu/32026r0111), forordning [(EU) 2026/173](https://lovdata.no/eu/32026r0173), forordning [(EU) 2026/227](https://lovdata.no/eu/32026r0227), forordning [(EU) 2026/281](https://lovdata.no/eu/32026r0281), forordning [(EU) 2026/278](https://lovdata.no/eu/32026r0278), forordning [(EU) 2026/279](https://lovdata.no/eu/32026r0279), forordning [(EU) 2026/342](https://lovdata.no/eu/32026r0342), forordning [(EU) 2026/425](https://lovdata.no/eu/32026r0425) og forordning [(EU) 2026/451](https://lovdata.no/eu/32026r0451), forordning [(EU) 2026/486](https://lovdata.no/eu/32026r0486), forordning [(EU) 2026/491](https://lovdata.no/eu/32026r0491), forordning [(EU) 2026/515](https://lovdata.no/eu/32026r0515), forordning [(EU) 2026/520](https://lovdata.no/eu/32026r0520), forordning [(EU) 2026/591](https://lovdata.no/eu/32026r0591), forordning [(EU) 2026/737](https://lovdata.no/eu/32026r0737), forordning [(EU) 2026/772](https://lovdata.no/eu/32026r0772), forordning [(EU) 2026/814](https://lovdata.no/eu/32026r0814), forordning [(EU) 2026/853](https://lovdata.no/eu/32026r0853), forordning [(EU) 2026/914](https://lovdata.no/eu/32026r0914), forordning [(EU) 2026/981](https://lovdata.no/eu/32026r0981), forordning [(EU) 2026/1088](https://lovdata.no/eu/32026r1088), forordning [(EU) 2026/1140](https://lovdata.no/eu/32026r1140), forordning [(EU) 2026/1207](https://lovdata.no/eu/32026r1207), forordning [(EU) 2026/1169](https://lovdata.no/eu/32026r1169), forordning [(EU) 2026/1220](https://lovdata.no/eu/32026r1220), forordning [(EU) 2026/1344](https://lovdata.no/eu/32026r1344), forordning [(EU) 2026/1404](https://lovdata.no/eu/32026r1404), forordning [(EU) 2026/1550](https://lovdata.no/eu/32026r1550), forordning [(EU) 2026/1820](https://lovdata.no/eu/32026r1820), forordning [(EU) 2026/1813](https://lovdata.no/eu/32026r1813), forordning [(EU) 2026/1889](https://lovdata.no/eu/32026r1889), forordning [(EU) 2026/1959](https://lovdata.no/eu/32026r1959), forordning [(EU) 2026/2020](https://lovdata.no/eu/32026r2020), forordning [(EU) 2026/2104](https://lovdata.no/eu/32026r2104), forordning [(EU) 2026/2149](https://lovdata.no/eu/32026r2149), forordning [(EU) 2026/2188](https://lovdata.no/eu/32026r2188), forordning [(EU) 2026/2227](https://lovdata.no/eu/32026r2227), forordning [(EU) 2026/2238](https://lovdata.no/eu/32026r2238), forordning [(EU) 2026/2268](https://lovdata.no/eu/32026r2268) og forordning [(EU) 2026/2328](https://lovdata.no/eu/32026r2328) er innarbeidet nedenfor.
 
-Senere endringer av grunnrettsakten ved forordning [(EU) 2026/2020](https://lovdata.no/eu/32026r2020), forordning [(EU) 2026/2104](https://lovdata.no/eu/32026r2104), forordning [(EU) 2026/2149](https://lovdata.no/eu/32026r2149), forordning [(EU) 2026/2188](https://lovdata.no/eu/32026r2188), forordning [(EU) 2026/2227](https://lovdata.no/eu/32026r2227), forordning [(EU) 2026/2238](https://lovdata.no/eu/32026r2238), forordning [(EU) 2026/2268](https://lovdata.no/eu/32026r2268), forordning [(EU) 2026/2328](https://lovdata.no/eu/32026r2328), forordning [(EU) 2026/2466](https://lovdata.no/eu/32026r2466), forordning [(EU) 2026/2523](https://lovdata.no/eu/32026r2523) og forordning [(EU) 2026/2503](https://lovdata.no/eu/32026r2503) er ikke innarbeidet i grunnrettsakten og gjengis derfor fortløpende nedenfor.
+Senere endringer av grunnrettsakten ved forordning [(EU) 2026/2466](https://lovdata.no/eu/32026r2466), forordning [(EU) 2026/2523](https://lovdata.no/eu/32026r2523), forordning [(EU) 2026/2624](https://lovdata.no/eu/32026r2624), forordning [(EU) 2026/2658](https://lovdata.no/eu/32026r2658), forordning [(EU) 2026/2503](https://lovdata.no/eu/32026r2503) og forordning [(EU) 2026/2779](https://lovdata.no/eu/32026r2779) er ikke innarbeidet i grunnrettsakten og gjengis derfor fortløpende nedenfor.
 
 - Forordning (EU) 2021/404: [pdf-fil](https://lovdata.no/static/SF/32021r0404d-k-32.pdf).
 
@@ -4369,6 +4493,14 @@ Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversette
 
 *Tilføyd ved forskrift [29 okt 2026 nr. 2204](https://lovdata.no/forskrift/2026-10-29-2204) (i kraft 30 okt 2026).*
 
+### Forordning (EU) 2026/2523 som endrer vedlegg IV, V og XIV av forordning (EU) 2021/404
+
+Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
+
+- Forordning [(EU) 2026/2523](https://lovdata.no/eu/32026r2523): [pdf-fil](https://lovdata.no/static/SF/32026r2523d-01.pdf).
+
+*Tilføyd ved forskrift [11 nov 2026 nr. 2333](https://lovdata.no/forskrift/2026-11-11-2333), endret ved forskrift [11 des 2026 nr. 2786](https://lovdata.no/forskrift/2026-12-11-2786) (i kraft 12 des 2026).*
+
 ### Forordning [(EU) 2026/2624](https://lovdata.no/eu/32026r2624) som endrer vedlegg V og XIV av forordning (EU) 2021/404
 
 Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
@@ -4377,22 +4509,6 @@ Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversette
 
 *Tilføyd ved forskrift [24 nov 2026 nr. 2475](https://lovdata.no/forskrift/2026-11-24-2475) (i kraft 25 nov 2026).*
 
-### Forordning (EU) 2026/2523 som endrer vedlegg IV, V og XIV av forordning (EU) 2021/404
-
-Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
-
-- Forordning [(EU) 2026/2523](https://lovdata.no/eu/32026r2523): [pdf-fil](https://lovdata.no/static/SF/32026r2523d-01.pdf).
-
-*Tilføyd ved forskrift [11 nov 2026 nr. 2333](https://lovdata.no/forskrift/2026-11-11-2333).*
-
-### Forordning [(EU) 2026/2503](https://lovdata.no/eu/32026r2503) som endrer vedlegg XIV og XV av forordning [(EU) 2021/404](https://lovdata.no/eu/32021r0404)
-
-Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
-
-- Forordning [(EU) 2026/2503](https://lovdata.no/eu/32026r2503): [pdf-fil](https://lovdata.no/static/SF/32026r2503d-01.pdf).
-
-*Tilføyd ved forskrift [15 nov 2026 nr. 2361](for-2026-11-15-2361-endr-i-dyreimportforskriften.md) (i kraft 3 des 2026).*
-
 ### Forordning (EU) 2026/2658 som endrer vedlegg V og XIV av forordning (EU) 2021/404
 
 Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
@@ -4400,6 +4516,22 @@ Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversette
 - Forordning [(EU) 2026/2658](https://lovdata.no/eu/32026r2658): [pdf-fil](https://lovdata.no/static/SF/32026r2658d-01.pdf).
 
 *Tilføyd ved forskrift [1 des 2026 nr. 2614](https://lovdata.no/forskrift/2026-12-01-2614) (i kraft 2 des 2026).*
+
+### Forordning [(EU) 2026/2503](https://lovdata.no/eu/32026r2503) som endrer vedlegg XIV og XV av forordning [(EU) 2021/404](https://lovdata.no/eu/32021r0404)
+
+Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
+
+- Forordning [(EU) 2026/2503](https://lovdata.no/eu/32026r2503): [pdf-fil](https://lovdata.no/static/SF/32026r2503d-01.pdf).
+
+*Tilføyd ved forskrift [15 nov 2026 nr. 2361](for-2026-11-15-2361-endr-i-dyreimportforskriften.md) (i kraft 3 des 2026), endret ved forskrift [11 des 2026 nr. 2786](https://lovdata.no/forskrift/2026-12-11-2786) (i kraft 12 des 2026).*
+
+### Forordning (EU) 2026/2779 som endrer vedlegg V, XIV og XV av forordning (EU) 2021/404
+
+Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
+
+- Forordning [(EU) 2026/2779](https://lovdata.no/eu/32026r2779): [pdf-fil](https://lovdata.no/static/SF/32026r2779d-01.pdf).
+
+*Tilføyd ved forskrift [11 des 2026 nr. 2786](https://lovdata.no/forskrift/2026-12-11-2786) (i kraft 12 des 2026).*
 
 ## Fotnoter
 
@@ -4453,59 +4585,63 @@ Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversette
 
 **25.** Kommisjonens gjennomføringsforordning [(EU) 2021/404](https://lovdata.no/eu/32021r0404) av 24. mars 2021 om fastsettelse av lister over tredjeland, territorier eller soner av disse som det er tillatt å innføre dyr, avlsmateriale og produkter av animalsk opprinnelse til Unionen fra i samsvar med europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) (EUT L 114 av 31.3.2021, s. 1).
 
-**26.** Delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for akvakulturanlegg og transportører av akvatiske dyr (EUT L 174 av 3.6.2020, s. 345).
+**26.** Delegert kommisjonsforordning [(EU) 2022/2292](https://lovdata.no/eu/32022r2292) av 6. september 2022 om utfylling av europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) med hensyn til krav ved innførsel til Unionen av forsendelser av dyr bestemt til næringsmiddelproduksjon og visse varer beregnet på konsum (EUT L 304 av 24.11.2022, s. 1, ELI: [https://data.europa.eu/eli/reg_del/2022/2292/oj](https://data.europa.eu/eli/reg_del/2022/2292/oj)).
 
-**27.** Kommisjonens gjennomføringsbeslutning [(EU) 2021/260](https://lovdata.no/eu/32021d0260) av 11. februar 2021 om godkjenning av nasjonale tiltak som har som formål å begrense virkningene av visse sykdommer hos akvatiske dyr i samsvar med artikkel 226 nr. 3 i europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), og om oppheving av kommisjonsbeslutning [2010/221/EU](https://lovdata.no/eu/32010d0221) (EUT L 59 av 19.2.2021, s. 1).
+**27.** Europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178) av 28. januar 2002 om fastsettelse av allmenne prinsipper og krav i næringsmiddelregelverket, om opprettelse av Den europeiske myndighet for næringsmiddeltrygghet og om fastsettelse av framgangsmåter i forbindelse med næringsmiddeltrygghet (EFT L 31 av 1.2.2002, s. 1, ELI: [https://data.europa.eu/eli/reg/2002/178/oj](https://data.europa.eu/eli/reg/2002/178/oj)).
 
-**28.** Rådsdirektiv [88/407/EØF](https://lovdata.no/eu/31988l0407) av 14. juni 1988 om fastsettelse av krav til dyrehelse ved handel med sæd fra storfe innenfor Fellesskapet og innførsel av slik sæd (EFT L 194 av 22.7.1988, s. 10).
+**28.** Delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for akvakulturanlegg og transportører av akvatiske dyr (EUT L 174 av 3.6.2020, s. 345).
 
-**29.** Rådsdirektiv [89/556/EØF](https://lovdata.no/eu/31989l0556) av 25. september 1989 om krav til dyrehelse ved handel med embryoer fra storfe innenfor Fellesskapet og innførsel av slike embryoer fra tredjestater (EFT L 302 av 19.10.1989, s. 1).
+**29.** Kommisjonens gjennomføringsbeslutning [(EU) 2021/260](https://lovdata.no/eu/32021d0260) av 11. februar 2021 om godkjenning av nasjonale tiltak som har som formål å begrense virkningene av visse sykdommer hos akvatiske dyr i samsvar med artikkel 226 nr. 3 i europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), og om oppheving av kommisjonsbeslutning [2010/221/EU](https://lovdata.no/eu/32010d0221) (EUT L 59 av 19.2.2021, s. 1).
 
-**30.** Rådsdirektiv [90/429/EØF](https://lovdata.no/eu/31990l0429) av 26. juni 1990 om fastsettelse av krav til dyrehelse ved handel med rånesæd innenfor Fellesskapet og innførsel av rånesæd (EFT L 224 av 18.8.1990, s. 62).
+**30.** Rådsdirektiv [88/407/EØF](https://lovdata.no/eu/31988l0407) av 14. juni 1988 om fastsettelse av krav til dyrehelse ved handel med sæd fra storfe innenfor Fellesskapet og innførsel av slik sæd (EFT L 194 av 22.7.1988, s. 10).
 
-**31.** Rådsdirektiv [92/65/EØF](https://lovdata.no/eu/31992l0065) av 13. juli 1992 om fastsettelse av krav til dyrehelse ved handel innenfor Fellesskapet med dyr, sæd, egg og embryoer som ikke omfattes av kravene til dyrehelse fastsatt i de særlige fellesskapsregler oppført i vedlegg A del I til direktiv [90/425/EØF](https://lovdata.no/eu/31990l0425), og ved innførsel av nevnte dyr, sæd, egg og embryoer til Fellesskapet (EFT L 268 av 14.9.1992, s. 54).
+**31.** Rådsdirektiv [89/556/EØF](https://lovdata.no/eu/31989l0556) av 25. september 1989 om krav til dyrehelse ved handel med embryoer fra storfe innenfor Fellesskapet og innførsel av slike embryoer fra tredjestater (EFT L 302 av 19.10.1989, s. 1).
 
-**32.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
+**32.** Rådsdirektiv [90/429/EØF](https://lovdata.no/eu/31990l0429) av 26. juni 1990 om fastsettelse av krav til dyrehelse ved handel med rånesæd innenfor Fellesskapet og innførsel av rånesæd (EFT L 224 av 18.8.1990, s. 62).
 
-**33.** Eller vedkommende myndighet i tredjelandet eller territoriet har fastsatt særlige vilkår i samsvar med del B, som fastsatt i artikkel 22 nr. 3.
+**33.** Rådsdirektiv [92/65/EØF](https://lovdata.no/eu/31992l0065) av 13. juli 1992 om fastsettelse av krav til dyrehelse ved handel innenfor Fellesskapet med dyr, sæd, egg og embryoer som ikke omfattes av kravene til dyrehelse fastsatt i de særlige fellesskapsregler oppført i vedlegg A del I til direktiv [90/425/EØF](https://lovdata.no/eu/31990l0425), og ved innførsel av nevnte dyr, sæd, egg og embryoer til Fellesskapet (EFT L 268 av 14.9.1992, s. 54).
 
 **34.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
-**35.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
+**35.** Eller vedkommende myndighet i tredjelandet eller territoriet har fastsatt særlige vilkår i samsvar med del B, som fastsatt i artikkel 22 nr. 3.
 
-►**M2**
-
-**36.** Gjelder ikke dersom dyrene kommer fra et tredjeland, territorium eller en sone i disse som er anerkjent som fri(tt) eller sesongmessig fri(tt) for sykdommen, i listen over tredjeland, territorier eller soner i disse som er godkjent med hensyn til innførsel til Unionen av forsendelser av hov- og klovdyr.
-
-◄**M2**
+**36.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
 **37.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
-**38.** Dersom sykdommen er rapportert i opprinnelsesanlegget i løpet av de siste to årene før datoen for avsendelse til Unionen, skal det rammede anlegget etter det siste utbruddet ha vært underlagt restriksjoner fram til
+►**M2**
+
+**38.** Gjelder ikke dersom dyrene kommer fra et tredjeland, territorium eller en sone i disse som er anerkjent som fri(tt) eller sesongmessig fri(tt) for sykdommen, i listen over tredjeland, territorier eller soner i disse som er godkjent med hensyn til innførsel til Unionen av forsendelser av hov- og klovdyr.
+
+◄**M2**
+
+**39.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
+
+**40.** Dersom sykdommen er rapportert i opprinnelsesanlegget i løpet av de siste to årene før datoen for avsendelse til Unionen, skal det rammede anlegget etter det siste utbruddet ha vært underlagt restriksjoner fram til
 
 a. de smittede dyrene ble fjernet fra anlegget,
 b. de gjenværende dyrene i anlegget gjennomgikk en test for surra (*Trypanosoma evansi*) som beskrevet i del 3 i vedlegg I til delegert forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688), og som er utført med negativt resultat på prøver som er tatt minst seks måneder etter at de smittede dyrene ble fjernet fra anlegget.
 
 NA = Ikke relevant.
 
-**39.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
-
-**40.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
-
-**41.** I tillegg skal det utføres en virologisk og serologisk test for å utelukke forekomst av sykdom 30 dager før avsendelse til Unionen.
+**41.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
 **42.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
-**43.** Eller vedkommende myndighet i tredjelandet eller territoriet har gitt alternative garantier i samsvar med del D.
+**43.** I tillegg skal det utføres en virologisk og serologisk test for å utelukke forekomst av sykdom 30 dager før avsendelse til Unionen.
 
-**44.** Gjelder bare for listeførte arter i samsvar med Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
+**44.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
-**45.** Eller vedkommende myndighet i tredjelandet eller territoriet har gitt alternative garantier i samsvar med del D i dette vedlegget.
+**45.** Eller vedkommende myndighet i tredjelandet eller territoriet har gitt alternative garantier i samsvar med del D.
 
-**46.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
+**46.** Gjelder bare for listeførte arter i samsvar med Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
-**47.** Denne perioden kan reduseres dersom vedkommende myndighet i tredjelandet eller territoriet fastsetter særlige vilkår i samsvar med del B.
+**47.** Eller vedkommende myndighet i tredjelandet eller territoriet har gitt alternative garantier i samsvar med del D i dette vedlegget.
 
 **48.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
 
-**49.** Eller vedkommende myndighet i tredjelandet eller territoriet har fastsatt særlige vilkår i samsvar med del B.
+**49.** Denne perioden kan reduseres dersom vedkommende myndighet i tredjelandet eller territoriet fastsetter særlige vilkår i samsvar med del B.
+
+**50.** Gjelder bare for listeførte arter i samsvar med vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
+
+**51.** Eller vedkommende myndighet i tredjelandet eller territoriet har fastsatt særlige vilkår i samsvar med del B.

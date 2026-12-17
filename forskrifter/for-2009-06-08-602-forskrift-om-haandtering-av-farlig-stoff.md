@@ -13,7 +13,7 @@
 - **Sist endret ved:** forskrift 26.06.2015 nr. 774 fra 2015-07-01
 - **Endrer:** forskrift 26.06.2002 nr. 744; forskrift 27.02.2004 nr. 490; forskrift 09.05.2000 nr. 421; forskrift 24.02.2004 nr. 456
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 8. juni 2009 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlige stoffer og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 5, § 6, § 22, § 26, § 27 og § 43, jf. delegeringsvedtak 1. september 2003 nr. 1161. Endret ved forskrifter 1 sep 2009 nr. 1142, 13 des 2013 nr. 1512, 26 juni 2015 nr. 774. Endres ved forskrift 4 feb 2026 nr. 140 (i kraft 1 jan 2027, endring endret ved forskrift 20 feb 2026 nr. 244).
+- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 8. juni 2009 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlige stoffer og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 5, § 6, § 22, § 26, § 27 og § 43, jf. delegeringsvedtak 1. september 2003 nr. 1161. Endret ved forskrifter 1 sep 2009 nr. 1142, 13 des 2013 nr. 1512, 26 juni 2015 nr. 774. Endres ved forskrift 4 feb 2026 nr. 140 (i kraft 1 jan 2027, endring endret ved forskrifter 20 feb 2026 nr. 244, 13 des 2026 nr. 2800).
 - **Kilde:** <https://lovdata.no/forskrift/2009-06-08-602>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -406,7 +406,7 @@ For å bestemme om et stoff eller en stoffblanding er en gass, væske eller et f
   | Giftig stoff med innåndingsfare av damp, støv eller tåke, kategori 2. | Stoff som avgir damp med 0,5 < LC50 ≤ 2,0 mg/l og stoff med 0,05 < LC50 ≤ 0,5 mg/l i støv eller tåkeform. Tilsvarende GHS kategori 2. |
   | Giftig stoff med innåndingsfare av damp, støv eller tåke, kategori 3. | Stoff som avgir damp med 2,0 < LC50 ≤ 10 mg/l og stoff med 0,5 < LC50 ≤ 1,0 mg/l i støv eller tåkeform. Tilsvarende GHS kategori 3. |
 
-***Endres** ved forskrift [4 feb 2026 nr. 140](for-2026-02-04-140-forskrift-om-endring-i-forskrift-om-haandtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-sa.md) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [4 feb 2026 nr. 140](for-2026-02-04-140-forskrift-om-endring-i-forskrift-om-haandtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-sa.md) (i kraft 1 jan 2027, endring endret ved forskrift [13 des 2026 nr. 2800](https://lovdata.no/forskrift/2026-12-13-2800)).*
 
 ## Vedlegg. 2 Melding av farlig stoff
 
@@ -454,7 +454,7 @@ For å bestemme om et stoff eller en stoffblanding er en gass, væske eller et f
 | Giftig stoff med innåndingsfare av damp, støv eller tåke, kategori 2 og 3, fast | 6,0 tonn |
 | Giftig stoff med innåndingsfare av damp, støv eller tåke, kategori 2 og 3, flytende | 6,0 m3 |
 
-***Endres** ved forskrift [4 feb 2026 nr. 140](for-2026-02-04-140-forskrift-om-endring-i-forskrift-om-haandtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-sa.md) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [4 feb 2026 nr. 140](for-2026-02-04-140-forskrift-om-endring-i-forskrift-om-haandtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-sa.md) (i kraft 1 jan 2027, endring endret ved forskrift [13 des 2026 nr. 2800](https://lovdata.no/forskrift/2026-12-13-2800)).*
 
 ## Fotnoter
 

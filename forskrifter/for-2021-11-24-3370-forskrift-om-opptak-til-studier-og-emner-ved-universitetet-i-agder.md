@@ -10,7 +10,7 @@
 - **Siste endring i kraft:** 2024-01-31
 - **Sist endret ved:** forskrift 31.01.2024 nr. 185
 - **Endrer:** forskrift 27.11.2013 nr. 1387
-- **Merknad:** Hjemmel: Fastsatt av universitetsstyret ved Universitetet i Agder 24. november 2021 med hjemmel i lov 1. april 2005 nr. 15 om universiteter- og høyskoler (universitets- og høyskoleloven) § 3-6 og § 3-7 og forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning. Tilføyd hjemmel: Lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 17-3. Endret ved forskrift 31 jan 2024 nr. 185.
+- **Merknad:** Hjemmel: Fastsatt av universitetsstyret ved Universitetet i Agder 24. november 2021 med hjemmel i lov 1. april 2005 nr. 15 om universiteter- og høyskoler (universitets- og høyskoleloven) § 3-6 og § 3-7 og forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning. Tilføyd hjemmel: Lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 17-3. Endret ved forskrift 31 jan 2024 nr. 185. Oppheves ved forskrift 18 nov 2026 nr. 2851 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2021-11-24-3370>
 
 ## Kapittel I – Generelle bestemmelser

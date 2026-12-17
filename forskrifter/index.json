@@ -1,5 +1,5 @@
 {
-  "count": 5182,
+  "count": 5202,
   "documents": [
     {
       "based_on": [
@@ -19251,13 +19251,13 @@
       ],
       "category": "sf",
       "date_code": "FOR-2000-01-05-4",
-      "last_updated": null,
+      "last_updated": "2026-12-11",
       "legal_area": "",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "forskrifter/for-2000-01-05-4-forskrift-om-aldersgrense-for-sykepleiere.md",
       "slug": "for-2000-01-05-4-forskrift-om-aldersgrense-for-sykepleiere",
       "source_url": "https://lovdata.no/forskrift/2000-01-05-4",
-      "title": "Forskrift om aldersgrenser for sykepleiere.",
+      "title": "Forskrift om aldersgrenser for sykepleiere",
       "type": "regulation"
     },
     {
@@ -29905,7 +29905,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2005-04-12-319",
-      "last_updated": "2026-10-26",
+      "last_updated": "2026-12-16",
       "legal_area": "",
       "ministry": "Helse- og omsorgsdepartementet; Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2005-04-12-319-forskrift-om-tilsetningsstoffer-i-forvarer.md",
@@ -72137,43 +72137,6 @@
     },
     {
       "based_on": [
-        "lov/2005-04-01-15/§3-2",
-        "lov/2005-04-01-15/§3-3",
-        "lov/2005-04-01-15/§3-9",
-        "forskrift/2005-12-16-1574/§8",
-        "lov/2024-03-08-9/§17-3"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2021-09-15-3067",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Kunnskapsdepartementet",
-      "path": "forskrifter/for-2021-09-15-3067-forskrift-om-dr-philos-uia.md",
-      "slug": "for-2021-09-15-3067-forskrift-om-dr-philos-uia",
-      "source_url": "https://lovdata.no/forskrift/2021-09-15-3067",
-      "title": "Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
-        "lov/2005-04-01-15/§3-3",
-        "lov/2005-04-01-15/§3-9",
-        "lov/2005-04-01-15/§4-13",
-        "lov/2024-03-08-9/§17-3"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2021-09-15-4051",
-      "last_updated": "2023-05-10",
-      "legal_area": "",
-      "ministry": "Kunnskapsdepartementet",
-      "path": "forskrifter/for-2021-09-15-4051-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md",
-      "slug": "for-2021-09-15-4051-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd",
-      "source_url": "https://lovdata.no/forskrift/2021-09-15-4051",
-      "title": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/1814-05-17/§12",
         "lov/1814-05-17/§53"
       ],
@@ -73378,23 +73341,6 @@
     },
     {
       "based_on": [
-        "lov/2005-04-01-15/§3-3",
-        "lov/2005-04-01-15/§3-9",
-        "lov/2024-03-08-9/§17-3"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2022-02-01-1149",
-      "last_updated": "2023-11-22",
-      "legal_area": "",
-      "ministry": "Kunnskapsdepartementet",
-      "path": "forskrifter/for-2022-02-01-1149-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md",
-      "slug": "for-2022-02-01-1149-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder",
-      "source_url": "https://lovdata.no/forskrift/2022-02-01-1149",
-      "title": "Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Agder",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/2022-01-28-2/§3",
         "lov/2022-01-28-2/§5",
         "lov/2022-01-28-2/§6",
@@ -73991,7 +73937,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-631",
-      "last_updated": "2025-06-15",
+      "last_updated": "2026-12-11",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-631-dyrehelseforskriften.md",
@@ -74021,7 +73967,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-632",
-      "last_updated": "2026-09-28",
+      "last_updated": "2026-12-11",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-632-dyrehelseovervaakningsforskriften.md",
@@ -74046,7 +73992,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-633",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-12",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-633-dyreimportforskriften.md",
@@ -74080,7 +74026,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-634",
-      "last_updated": "2024-01-01",
+      "last_updated": "2026-12-11",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-634-dyresykdomsbekjempelsesforskriften.md",
@@ -74396,7 +74342,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-05-19-902",
-      "last_updated": "2026-09-28",
+      "last_updated": "2026-12-14",
       "legal_area": "",
       "ministry": "Helse- og omsorgsdepartementet",
       "path": "forskrifter/for-2022-05-19-902-forskrift-om-offentlige-kontrollprogrammer-for-rester-av-plantevernmidler-i-naeringsmidler-og-forvar.md",
@@ -74712,7 +74658,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-06-11-1171",
-      "last_updated": "2026-07-23",
+      "last_updated": "2026-12-11",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-06-11-1171-okologiforskriften.md",
@@ -87438,24 +87384,6 @@
     },
     {
       "based_on": [
-        "lov/1992-12-04-132/§5",
-        "forskrift/1995-07-20-698",
-        "forskrift/1995-06-08-521",
-        "forskrift/1994-12-16-4659"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2025-12-12-2507",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Helse- og omsorgsdepartementet",
-      "path": "forskrifter/for-2025-12-12-2507-forskrift-om-norsk-farmakope.md",
-      "slug": "for-2025-12-12-2507-forskrift-om-norsk-farmakope",
-      "source_url": "https://lovdata.no/forskrift/2025-12-12-2507",
-      "title": "Forskrift om norsk farmakopé",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/2025-04-25-12/§40",
         "forskrift/2025-06-10-968",
         "forskrift/2025-06-12-1053"
@@ -92210,24 +92138,6 @@
     },
     {
       "based_on": [
-        "lov/2003-12-19-124/§16",
-        "lov/2003-12-19-124/§17",
-        "forskrift/2003-12-19-1790",
-        "forskrift/2004-05-05-884"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2026-10-01-1998",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Helse- og omsorgsdepartementet; Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
-      "path": "forskrifter/for-2026-10-01-1998-forskrift-om-endring-i-forskrift-om-tilsetningsstoffer-til-bruk-i-forvarer.md",
-      "slug": "for-2026-10-01-1998-forskrift-om-endring-i-forskrift-om-tilsetningsstoffer-til-bruk-i-forvarer",
-      "source_url": "https://lovdata.no/forskrift/2026-10-01-1998",
-      "title": "Forskrift om endring i forskrift om tilsetningsstoffer til bruk i fôrvarer",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/2005-06-17-79/§5",
         "lov/2005-06-17-79/§6",
         "lov/2005-06-17-79/§7",
@@ -93191,6 +93101,86 @@
       "slug": "for-2026-11-18-2750-forskrift-om-studier-og-eksamen-ved-universitetet-i-agder",
       "source_url": "https://lovdata.no/forskrift/2026-11-18-2750",
       "title": "Forskrift om studier og eksamen ved Universitetet i Agder",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§3-4",
+        "lov/2024-03-08-9/§11-1",
+        "lov/2024-03-08-9/§11-4",
+        "lov/2024-03-08-9/§11-6",
+        "lov/2024-03-08-9/§13-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-18-2783",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md",
+      "slug": "for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd",
+      "source_url": "https://lovdata.no/forskrift/2026-11-18-2783",
+      "title": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§3-4",
+        "lov/2024-03-08-9/§11-1",
+        "lov/2024-03-08-9/§11-4",
+        "lov/2024-03-08-9/§11-6",
+        "lov/2024-03-08-9/§13-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-18-2798",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md",
+      "slug": "for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder",
+      "source_url": "https://lovdata.no/forskrift/2026-11-18-2798",
+      "title": "Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Agder",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§3-4",
+        "lov/2024-03-08-9/§3-8",
+        "lov/2024-03-08-9/§11-4",
+        "lov/2024-03-08-9/§11-6",
+        "lov/2024-03-08-9/§13-1",
+        "forskrift/2024-06-28-1392/§2-13"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-18-2799",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder.md",
+      "slug": "for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder",
+      "source_url": "https://lovdata.no/forskrift/2026-11-18-2799",
+      "title": "Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§8-1",
+        "lov/2024-03-08-9/§8-2",
+        "lov/2024-03-08-9/§8-3",
+        "lov/2024-03-08-9/§8-4",
+        "lov/2024-03-08-9/§8-5",
+        "forskrift/2024-06-28-1392/§2-6",
+        "forskrift/2024-06-28-1392/§2-7",
+        "forskrift/2025-09-11-1850"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-18-2851",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md",
+      "slug": "for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder",
+      "source_url": "https://lovdata.no/forskrift/2026-11-18-2851",
+      "title": "Forskrift om opptak til studier og emner ved Universitetet i Agder",
       "type": "regulation"
     },
     {
@@ -94347,6 +94337,34 @@
     },
     {
       "based_on": [
+        "lov/2014-06-20-28/§2-2",
+        "lov/2014-06-20-28/§2-6",
+        "lov/2014-06-20-28/§2-7",
+        "lov/2011-11-25-44/§1-4",
+        "lov/2011-11-25-44/§1-5",
+        "lov/2011-11-25-44/§2-8",
+        "lov/2007-06-29-75/§9-40",
+        "lov/2007-06-29-75/§9-42",
+        "lov/2007-06-29-75/§9-46",
+        "lov/1998-07-17-56/§10-1",
+        "lov/2015-04-10-17/§14-1",
+        "lov/2015-04-10-17/§14-16",
+        "lov/2015-04-10-17/§18-2",
+        "lov/2015-04-10-17/§18-7"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-10-2853",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md",
+      "slug": "for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet",
+      "source_url": "https://lovdata.no/forskrift/2026-12-10-2853",
+      "title": "Forskrift om endring i forskrifter på finansmarkedsområdet",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/1898-12-10-1"
       ],
       "category": "sf",
@@ -94373,6 +94391,366 @@
       "slug": "for-2026-12-11-2732-endr-i-internkontrollforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-12-11-2732",
       "title": "Forskrift om endring i forskrift 6. desember 1996 nr. 1127 om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter (internkontrollforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2018-06-08-28/§8",
+        "lov/2018-06-08-28/§12",
+        "lov/2018-06-08-28/§14",
+        "lov/2018-06-08-28/§15",
+        "lov/2018-06-08-28/§16",
+        "lov/2018-06-08-28/§19",
+        "lov/2018-06-08-28/§20",
+        "lov/2018-06-08-28/§21",
+        "lov/2018-06-08-28/§22",
+        "lov/2018-06-08-28/§23",
+        "lov/2018-06-08-28/§24",
+        "lov/2018-06-08-28/§25",
+        "lov/2018-06-08-28/§26",
+        "lov/2018-06-08-28/§27",
+        "lov/2018-06-08-28/§28",
+        "lov/2018-06-08-28/§43",
+        "forskrift/2026-10-26-2162/§1-6",
+        "forskrift/2026-10-26-2162/§5-4",
+        "forskrift/2026-10-26-2162/§7-1",
+        "forskrift/2020-04-23-853/§2-7"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-11-2789",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md",
+      "slug": "for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea",
+      "source_url": "https://lovdata.no/forskrift/2026-12-11-2789",
+      "title": "Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-06-11-79/§4a",
+        "forskrift/1999-08-20-949",
+        "lov/2024-06-25-69/§3",
+        "forskrift/2024-12-20-3500"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-11-2790",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet; Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-11-2790-endr-i-okodesignforskriften.md",
+      "slug": "for-2026-12-11-2790-endr-i-okodesignforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-11-2790",
+      "title": "Forskrift om endring i forskrift om miljøvennlig utforming av energirelaterte produkter",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1990-06-29-50/§4-11",
+        "forskrift/2019-10-24-1413/§8-5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-11-2791",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-11-2791-endr-i-nettinntektsforskriften.md",
+      "slug": "for-2026-12-11-2791-endr-i-nettinntektsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-11-2791",
+      "title": "Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§3-8",
+        "lov/2024-03-08-9/§12-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-13-2854",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-13-2854-endr-i-universitets-og-hoyskoleforskriften.md",
+      "slug": "for-2026-12-13-2854-endr-i-universitets-og-hoyskoleforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-13-2854",
+      "title": "Forskrift om endring i forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1992-12-04-127/§2-1",
+        "forskrift/2025-02-28-332"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2792",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kultur- og likestillingsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2792-endr-i-kringkastingsforskriften.md",
+      "slug": "for-2026-12-14-2792-endr-i-kringkastingsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2792",
+      "title": "Forskrift om endring i forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1992-12-04-132/§5",
+        "forskrift/1995-07-20-698",
+        "forskrift/1995-06-08-521",
+        "forskrift/1994-12-16-4659"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2793",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2793-forskrift-om-norsk-farmakope.md",
+      "slug": "for-2026-12-14-2793-forskrift-om-norsk-farmakope",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2793",
+      "title": "Forskrift om norsk farmakopé",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1993-06-11-101/§7-2",
+        "forskrift/2019-12-20-2137/§10"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2794",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2794-forskrift-om-endring-i-forskrift-om-avgiftssatser-for-bruk-av-lufthavner-drevet-av-avinor-as.md",
+      "slug": "for-2026-12-14-2794-forskrift-om-endring-i-forskrift-om-avgiftssatser-for-bruk-av-lufthavner-drevet-av-avinor-as",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2794",
+      "title": "Forskrift om endring i forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2016-05-27-14/§9-8",
+        "forskrift/2023-12-20-2226"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2795",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-14-2795-forskrift-om-takseringsregler-til-bruk-ved-beskatningen-av-utenlandske-artister-for-inntektsaaret-20.md",
+      "slug": "for-2026-12-14-2795-forskrift-om-takseringsregler-til-bruk-ved-beskatningen-av-utenlandske-artister-for-inntektsaaret-20",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2795",
+      "title": "Forskrift om takseringsregler til bruk ved beskatningen av utenlandske artister for inntektsåret 2027 som skattlegges etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1982-12-17-86/§3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2796",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2796-endr-i-rettsgebyrforskriften.md",
+      "slug": "for-2026-12-14-2796-endr-i-rettsgebyrforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2796",
+      "title": "Forskrift om endring i rettsgebyrforskriften",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2000-05-12-36/§12",
+        "lov/2000-05-12-36/§18"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2797",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2797-endr-i-straalevernforskriften.md",
+      "slug": "for-2026-12-14-2797-endr-i-straalevernforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2797",
+      "title": "Forskrift om endring i forskrift om strålevern og bruk av stråling",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2802",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-14-2802-forskrift-om-regulering-av-fisket-etter-bunnfisk-i-faeroyenes-fiskerisone-i-2027.md",
+      "slug": "for-2026-12-14-2802-forskrift-om-regulering-av-fisket-etter-bunnfisk-i-faeroyenes-fiskerisone-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2802",
+      "title": "Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2016-05-27-14/§9-8",
+        "forskrift/2023-12-20-2226"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2803",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-14-2803-forskrift-om-takseringsregler-til-bruk-ved-beskatning-ved-trekk-i-lonn-mv-lonnstrekkordningen-av-per.md",
+      "slug": "for-2026-12-14-2803-forskrift-om-takseringsregler-til-bruk-ved-beskatning-ved-trekk-i-lonn-mv-lonnstrekkordningen-av-per",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2803",
+      "title": "Forskrift om takseringsregler til bruk ved beskatning ved trekk i lønn mv. (lønnstrekkordningen) av personer som skattlegges på Svalbard i inntektsåret 2027 etter lov 29. november 1996 nr. 68 om skatt til Svalbard",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91/§4",
+        "forskrift/1977-05-13-2/§14",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2804",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-14-2804-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-svensk-flagg-i-norges-okonomiske-sone-sor.md",
+      "slug": "for-2026-12-14-2804-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-svensk-flagg-i-norges-okonomiske-sone-sor",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2804",
+      "title": "Forskrift om regulering av fisket med fartøy som fører svensk flagg i Norges økonomiske sone sør for 62° N i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2805",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-14-2805-forskrift-om-regulering-av-fisket-etter-blaakveite-nord-for-62-n-i-2027.md",
+      "slug": "for-2026-12-14-2805-forskrift-om-regulering-av-fisket-etter-blaakveite-nord-for-62-n-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2805",
+      "title": "Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2003-07-04-84/§6a-7",
+        "lov/2003-07-04-84/§7-1",
+        "lov/2025-06-20-99/§21"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2806",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md",
+      "slug": "for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2806",
+      "title": "Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-05-15-35/§12",
+        "forskrift/2009-10-09-1260",
+        "forskrift/2009-12-18-1582"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2807",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2807-endr-i-utlendingsforskriften.md",
+      "slug": "for-2026-12-14-2807-endr-i-utlendingsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2807",
+      "title": "Forskrift om endring i utlendingsforskriften (innreisevisum)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2022-03-11-9/§5-11",
+        "forskrift/2022-10-19-1761"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2809",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-15-2809-endr-i-vareforselsforskriften.md",
+      "slug": "for-2026-12-15-2809-endr-i-vareforselsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2809",
+      "title": "Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2022-03-11-8/§3-1",
+        "lov/2022-03-11-8/§4-1",
+        "forskrift/2022-10-19-1760"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2810",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-15-2810-endr-i-tollavgiftsforskriften.md",
+      "slug": "for-2026-12-15-2810-endr-i-tollavgiftsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2810",
+      "title": "Forskrift om endring av forskrift om tollavgift (tollavgiftsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91/§4",
+        "forskrift/1977-05-13-2/§14",
+        "forskrift/1980-05-23-4",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2812",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio.md",
+      "slug": "for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2812",
+      "title": "Forskrift om regulering av fisket med fartøy som fører flagg fra medlemsstater i Den europeiske union (EU) i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "lov/1965-06-18-4/§14",
+        "lov/1965-06-18-4/§15",
+        "lov/1965-06-18-4/§16",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2813",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2813-endr-i-bilforskriften.md",
+      "slug": "for-2026-12-15-2813-endr-i-bilforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2813",
+      "title": "Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil",
       "type": "regulation"
     }
   ]

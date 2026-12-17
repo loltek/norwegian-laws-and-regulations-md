@@ -7,10 +7,10 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§9; lov 19.12.2003 nr. 124/§16; lov 19.12.2003 nr. 124/§17; lov 19.12.2003 nr. 124/§23; forskrift 19.12.2003 nr. 1790; forskrift 05.05.2004 nr. 884
 - **Kunngjort:** 2022-05-25 14:50
 - **I kraft fra:** 2022-05-19
-- **Siste endring i kraft:** 2026-09-28
-- **Sist endret ved:** forskrift 28.09.2026 nr. 1921
+- **Siste endring i kraft:** 2026-12-14
+- **Sist endret ved:** forskrift 14.12.2026 nr. 2801
 - **Endrer:** forskrift 16.12.2021 nr. 3644
-- **Merknad:** Hjemmel: Fastsatt av Mattilsynet 19. mai 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 9, § 16, § 17 og § 23, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. II nr. 40b og vedlegg II kap. XII nr. 54zzya (forordning (EU) 2021/1355), vedlegg I kap. I del 1.1 nr. 11e og nr. 31t og vedlegg II kap. XII nr. 164za (forordning (EU) 2021/2244), vedlegg II kap. XII nr. 278 (forordning (EU) 2025/854 og forordning (EU) 2026/824) og vedlegg I kap. II nr. 31y og vedlegg II kap. XII nr. 54zzzzzu (forordning (EU) 2026/765). Endret ved forskrifter 11 juli 2022 nr. 1347, 12 des 2022 nr. 2280 (i kraft 1 jan 2023), 5 feb 2024 nr. 192, 11 feb 2025 nr. 211, 9 juni 2026 nr. 1051, 13 juli 2026 nr. 1558, 28 sep 2026 nr. 1921.
+- **Merknad:** Hjemmel: Fastsatt av Mattilsynet 19. mai 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 9, § 16, § 17 og § 23, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. II nr. 40b og vedlegg II kap. XII nr. 54zzya (forordning (EU) 2021/1355), vedlegg I kap. I del 1.1 nr. 11e og nr. 31t og vedlegg II kap. XII nr. 164za (forordning (EU) 2021/2244), nr. 278 (forordning (EU) 2025/854 og forordning (EU) 2026/824), vedlegg I kap. II nr. 31y og vedlegg II kap. XII nr. 54zzzzzu (forordning (EU) 2026/765) og nr. 286 (forordning (EU) 2026/748). Endret ved forskrifter 11 juli 2022 nr. 1347, 12 des 2022 nr. 2280 (i kraft 1 jan 2023), 5 feb 2024 nr. 192, 11 feb 2025 nr. 211, 9 juni 2026 nr. 1051, 13 juli 2026 nr. 1558, 28 sep 2026 nr. 1921, 14 des 2026 nr. 2801.
 - **Kilde:** <https://lovdata.no/forskrift/2022-05-19-902>
 
 ## § 1. Flerårige nasjonale kontrollprogrammer
@@ -19,9 +19,9 @@
 
 ## § 2. Samordnet flerårig kontrollprogram i EØS
 
-[EØS-avtalen vedlegg II kapittel XII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXII) nr. 278 (forordning [(EU) 2025/854](https://lovdata.no/eu/32025r0854) og forordning [(EU) 2026/824](https://lovdata.no/eu/32026r0824)) om et samordnet flerårig kontrollprogram i Unionen for 2026, 2027 og 2028 for å sikre overholdelse av øvre grenseverdier for rester av plantevernmidler og for å vurdere forbrukernes eksponering for rester av plantevernmidler i og på næringsmidler av vegetabilsk og animalsk opprinnelse og om oppheving av gjennomføringsforordning [(EU) 2024/989](https://lovdata.no/eu/32024r0989) gjelder som forskrift med de tilpasninger som følger av [vedlegg II](https://lovdata.no/avtale/avt-1992-05-02-1-v2), protokoll 1 til avtalen og avtalen for øvrig.
+[EØS-avtalen vedlegg II kapittel XII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXII) nr. 286 (forordning [(EU) 2026/748](https://lovdata.no/eu/32026r0748)) om et samordnet flerårig kontrollprogram i Unionen for 2027, 2028 og 2029 for å sikre overholdelse av øvre grenseverdier for rester av plantevernmidler og for å vurdere forbrukernes eksponering for rester av plantevernmidler i og på næringsmidler av vegetabilsk og animalsk opprinnelse og om oppheving av gjennomføringsforordning [(EU) 2025/854](https://lovdata.no/eu/32025r0854) gjelder som forskrift med de tilpasninger som følger av [vedlegg II](https://lovdata.no/avtale/avt-1992-05-02-1-v2), [protokoll 1](https://lovdata.no/avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig.
 
-*Endret ved forskrifter [12 des 2022 nr. 2280](https://lovdata.no/forskrift/2022-12-12-2280) (i kraft 1 jan 2023), [5 feb 2024 nr. 192](https://lovdata.no/forskrift/2024-02-05-192), [11 feb 2025 nr. 211](https://lovdata.no/forskrift/2025-02-11-211), [9 juni 2026 nr. 1051](https://lovdata.no/forskrift/2026-06-09-1051), [28 sep 2026 nr. 1921](https://lovdata.no/forskrift/2026-09-28-1921).*
+*Endret ved forskrifter [12 des 2022 nr. 2280](https://lovdata.no/forskrift/2022-12-12-2280) (i kraft 1 jan 2023), [5 feb 2024 nr. 192](https://lovdata.no/forskrift/2024-02-05-192), [11 feb 2025 nr. 211](https://lovdata.no/forskrift/2025-02-11-211), [9 juni 2026 nr. 1051](https://lovdata.no/forskrift/2026-06-09-1051), [28 sep 2026 nr. 1921](https://lovdata.no/forskrift/2026-09-28-1921), [14 des 2026 nr. 2801](https://lovdata.no/forskrift/2026-12-14-2801).*
 
 ## § 2a. Prøvetakingsprosedyrer
 
@@ -41,15 +41,15 @@ Forskriften trer i kraft straks. Fra samme tidspunkt oppheves [forskrift 16. des
 
 ## Forordninger
 
-*Endret ved forskrifter [11 juli 2022 nr. 1347](https://lovdata.no/forskrift/2022-07-11-1347), [12 des 2022 nr. 2280](https://lovdata.no/forskrift/2022-12-12-2280) (i kraft 1 jan 2023), [5 feb 2024 nr. 192](https://lovdata.no/forskrift/2024-02-05-192), [11 feb 2025 nr. 211](https://lovdata.no/forskrift/2025-02-11-211), [9 juni 2026 nr. 1051](https://lovdata.no/forskrift/2026-06-09-1051), [13 juli 2026 nr. 1558](for-2026-07-13-1558-forskrift-om-endring-i-forskrift-om-offentlige-kontrollprogrammer-for-rester-av-plantevernmidler.md), [28 sep 2026 nr. 1921](https://lovdata.no/forskrift/2026-09-28-1921).*
+*Endret ved forskrifter [11 juli 2022 nr. 1347](https://lovdata.no/forskrift/2022-07-11-1347), [12 des 2022 nr. 2280](https://lovdata.no/forskrift/2022-12-12-2280) (i kraft 1 jan 2023), [5 feb 2024 nr. 192](https://lovdata.no/forskrift/2024-02-05-192), [11 feb 2025 nr. 211](https://lovdata.no/forskrift/2025-02-11-211), [9 juni 2026 nr. 1051](https://lovdata.no/forskrift/2026-06-09-1051), [13 juli 2026 nr. 1558](for-2026-07-13-1558-forskrift-om-endring-i-forskrift-om-offentlige-kontrollprogrammer-for-rester-av-plantevernmidler.md), [28 sep 2026 nr. 1921](https://lovdata.no/forskrift/2026-09-28-1921), [14 des 2026 nr. 2801](https://lovdata.no/forskrift/2026-12-14-2801).*
 
 Se her for å lese forordning [(EU) 2021/1355](https://lovdata.no/eu/32021r1355) (uoffisiell oversettelse):
 
 - [pdf-fil](https://lovdata.no/static/SF/32021r1355u-01.pdf)
 
-Se her for å lese forordning [(EU) 2025/854](https://lovdata.no/eu/32025r0854) (uoffisiell oversettelse). EØS-tilpasningen i samsvar med [EØS-avtalen vedlegg II kapittel XII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXII) er innarbeidet.
+Se her for å lese forordning [(EU) 2026/748](https://lovdata.no/eu/32026r0748) (uoffisiell oversettelse). EØS-tilpasningen i samsvar med [EØS-avtalen vedlegg II kapittel XII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXII) er innarbeidet.
 
-- [pdf-fil](https://lovdata.no/static/SF/32025r0854u-01.pdf)
+- Forordning [(EU) 2026/748](https://lovdata.no/eu/32026r0748) med EØS tilpasninger: [pdf-fil](https://lovdata.no/static/SF/32026r0748u-01.pdf).
 
 Se her for å lese forordning [(EU) 2021/2244](https://lovdata.no/eu/32021r2244) (uoffisiell oversettelse):
 

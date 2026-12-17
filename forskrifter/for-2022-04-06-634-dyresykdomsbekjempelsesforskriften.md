@@ -8,10 +8,10 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§3; lov 19.12.2003 nr. 124/§6; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§10; lov 19.12.2003 nr. 124/§11; lov 19.12.2003 nr. 124/§12; lov 19.12.2003 nr. 124/§13; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§17; lov 19.12.2003 nr. 124/§19; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§28; lov 19.12.2003 nr. 124/§33; forskrift 19.12.2003 nr. 1790; forskrift 05.05.2004 nr. 884; lov 15.06.2001 nr. 75/§17; lov 15.06.2001 nr. 75/§18; lov 15.06.2001 nr. 75/§24; lov 15.06.2001 nr. 75/§37
 - **Kunngjort:** 2022-04-28 16:00
 - **I kraft fra:** 2022-04-28
-- **Siste endring i kraft:** 2024-01-01
-- **Sist endret ved:** forskrift 20.12.2023 nr. 2165 fra 2024-01-01
+- **Siste endring i kraft:** 2026-12-11
+- **Sist endret ved:** forskrift 11.12.2026 nr. 2785
 - **Siste rettelse:** 2022-05-27 (pdf-versjon av konsolidert forordning erstattet med norsk oversettelse)
-- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 6, § 7, § 10, § 11, § 12, § 13, § 14, § 15, § 17, § 19, § 23, § 28 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884 og lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 17, § 18, § 24 og § 37. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13e (forordning (EU) 2020/687 endret ved forordning (EU) 2021/1140 og forordning (EU) 2023/751), nr. 13u (forordning (EU) 2022/139), nr. 13v (forordning (EU) 2022/140) og nr. 13w (forordning (EU) 2023/361). Endret ved forskrifter 1 juli 2022 nr. 1300, 21 mars 2023 nr. 406, 19 okt 2023 nr. 1675, 29 nov 2023 nr. 1956, 11 des 2023 nr. 1997, 20 des 2023 nr. 2165 (i kraft 1 jan 2024). Rettelser: 27.05.2022 (pdf-versjon av konsolidert forordning erstattet med norsk oversettelse).
+- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 6, § 7, § 10, § 11, § 12, § 13, § 14, § 15, § 17, § 19, § 23, § 28 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884 og lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 17, § 18, § 24 og § 37. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. nr. 13e (forordning (EU) 2020/687 endret ved forordning (EU) 2021/1140, forordning (EU) 2023/751 og forordning (EU) 2026/322), nr. 13u (forordning (EU) 2022/139), nr. 13v (forordning (EU) 2022/140) og nr. 13w (forordning (EU) 2023/361 endret ved forordning (EU) 2026/1073). Endret ved forskrifter 1 juli 2022 nr. 1300, 21 mars 2023 nr. 406, 19 okt 2023 nr. 1675, 29 nov 2023 nr. 1956, 11 des 2023 nr. 1997, 20 des 2023 nr. 2165 (i kraft 1 jan 2024), 10 des 2026 nr. 2784, 11 des 2026 nr. 2785. Rettelser: 27.05.2022 (pdf-versjon av konsolidert forordning erstattet med norsk oversettelse).
 - **Kilde:** <https://lovdata.no/forskrift/2022-04-06-634>
 
 ## Kapittel I. Virkeområde og gjennomføring
@@ -26,27 +26,31 @@ Forskriften gjelder for norsk land- og sjøterritorium, på norske luft- og sjø
 
 ### § 3. Bekjempelse av kategori A-sykdommer samt B- og C-sykdommer der det foreligger godkjent sykdomsfri status
 
-[EØS-avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13e (forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) som endret ved forordning [(EU) 2021/1140](https://lovdata.no/eu/32021r1140) og forordning [(EU) 2023/751](https://lovdata.no/eu/32023r0751)) om utfyllende bestemmelser til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med regler om forebygging og bekjempelse av visse listeførte sykdommer gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) med regler om forebygging og bekjempelse av visse listeførte sykdommer, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13e, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-*Endret ved forskrift [11 des 2023 nr. 1997](https://lovdata.no/forskrift/2023-12-11-1997).*
+- forordning [(EU) 2021/1140](https://lovdata.no/eu/32021r1140)
+- forordning [(EU) 2023/751](https://lovdata.no/eu/32023r0751)
+- forordning [(EU) 2026/322](https://lovdata.no/eu/32026r0322).
+
+*Endret ved forskrifter [11 des 2023 nr. 1997](https://lovdata.no/forskrift/2023-12-11-1997), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
 ### § 4. Vaksinasjon av landdyr og akvatiske dyr
 
-[EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13w (forordning [(EU) 2023/361](https://lovdata.no/eu/32023r0361)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for bruk av visse legemidler til dyr med henblikk på forebygging og bekjempelse av visse listeførte sykdommer gjelder som forskrift med de tilpasninger som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2023/361](https://lovdata.no/eu/32023r0361) om regler for bruk av visse legemidler til dyr med henblikk på forebygging og bekjempelse av visse listeførte sykdommer, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13w, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2026/1073](https://lovdata.no/eu/32026r1073).
 
-*Tilføyd ved forskrift [21 mars 2023 nr. 406](https://lovdata.no/forskrift/2023-03-21-406), endret ved forskrift [29 nov 2023 nr. 1956](https://lovdata.no/forskrift/2023-11-29-1956).*
+*Tilføyd ved forskrift [21 mars 2023 nr. 406](https://lovdata.no/forskrift/2023-03-21-406), endret ved forskrifter [29 nov 2023 nr. 1956](https://lovdata.no/forskrift/2023-11-29-1956), [10 des 2026 nr. 2784](https://lovdata.no/forskrift/2026-12-10-2784).*
 
 ### § 5. Opprettelse av vaksinebanker
 
-[EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13v (forordning [(EU) 2022/140](https://lovdata.no/eu/32022r0140)) om fastsettelse av regler for anvendelse av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til Unionens antigen-, vaksine- og diagnosereagensbanker gjelder som forskrift med de tilpasninger som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2022/140](https://lovdata.no/eu/32022r0140) om Unionens antigen-, vaksine- og diagnosereagensbanker, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13v, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.
 
-*Tilføyd ved forskrift [21 mars 2023 nr. 406](https://lovdata.no/forskrift/2023-03-21-406), endret ved forskrift [19 okt 2023 nr. 1675](https://lovdata.no/forskrift/2023-10-19-1675).*
+*Tilføyd ved forskrift [21 mars 2023 nr. 406](https://lovdata.no/forskrift/2023-03-21-406), endret ved forskrifter [19 okt 2023 nr. 1675](https://lovdata.no/forskrift/2023-10-19-1675), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
 ### § 6. Drift av vaksinebanker
 
-[EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13u (forordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til forvaltning, oppbevaring og erstatning av beholdninger i Unionens antigen-, vaksine- og diagnosereagensbanker og om kravene til biosikkerhet, biotrygghet og biologisk inneslutning ved drift av disse bankene gjelder som forskrift med de tilpasninger som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139) om forvaltning, oppbevaring og erstatning av beholdninger i Unionens antigen-, vaksine- og diagnosereagensbanker og om kravene til biosikkerhet, biotrygghet og biologisk inneslutning ved drift av disse bankene, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13u, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I, protokoll 1 til avtalen og avtalen for øvrig.
 
-*Tilføyd ved forskrift [21 mars 2023 nr. 406](https://lovdata.no/forskrift/2023-03-21-406), endret ved forskrift [19 okt 2023 nr. 1675](https://lovdata.no/forskrift/2023-10-19-1675).*
+*Tilføyd ved forskrift [21 mars 2023 nr. 406](https://lovdata.no/forskrift/2023-03-21-406), endret ved forskrifter [19 okt 2023 nr. 1675](https://lovdata.no/forskrift/2023-10-19-1675), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
 ## Kapittel II. Utfyllende nasjonale bestemmelser – vaksinasjon av landdyr
 
@@ -205,9 +209,9 @@ For å gjøre det lett å finne frem til ordlyden i forordningen som blir gjenno
 
 ### Konsolidert forordning (EU) 2020/687 om bekjempelse av kategori A-sykdommer samt B- og C-sykdommer der det foreligger godkjent sykdomsfri status
 
-*Endret ved forskrifter [29 nov 2023 nr. 1956](https://lovdata.no/forskrift/2023-11-29-1956), [11 des 2023 nr. 1997](https://lovdata.no/forskrift/2023-12-11-1997).*
+*Endret ved forskrifter [29 nov 2023 nr. 1956](https://lovdata.no/forskrift/2023-11-29-1956), [11 des 2023 nr. 1997](https://lovdata.no/forskrift/2023-12-11-1997), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
-Nedenfor gjengis til informasjon norsk oversettelse forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687). Dette er grunnrettsakten.
+Nedenfor gjengis til informasjon norsk oversettelse av grunnrettsaken, forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687). Rettsakten er endret ved forordning [(EU) 2021/1140](https://lovdata.no/eu/32021r1140), forordning [(EU) 2023/751](https://lovdata.no/eu/32023r0751) og forordning [(EU) 2026/322](https://lovdata.no/eu/32026r0322). Alle endringer av rettsakten er innarbeidet i nedenfor.
 
 ►**B** Forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for forebygging og bekjempelse av visse listeførte sykdommer
 
@@ -215,6 +219,7 @@ som endret ved:
 
 - ►**M1** Delegert kommisjonsforordning [(EU) 2021/1140](https://lovdata.no/eu/32021r1140) av 5. mai 2021
 - ►**M2** Kommisjonens gjennomføringsforordning [(EU) 2023/751](https://lovdata.no/eu/32023r0751) av 30. januar 2023
+- ►**M3** Forordning [(EU) 2026/322](https://lovdata.no/eu/32026r0322) av 12. februar 2026
 
 #### Delegert kommisjonsforordning (EU) 2020/687 av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning (EU) 2016/429 med hensyn til regler for forebygging og bekjempelse av visse listeførte sykdommer
 
@@ -403,6 +408,17 @@ a. forflytningen av dyr og produkter er i samsvar med alle vilkår og biosikkerh
 b. det ikke finnes noen andre holdte dyr av listeførte arter i bestemmelsesanlegget, og
 c. bestemmelsesanlegget ikke er et slakteri.
 
+►**M3**
+
+Første ledd bokstav c) får ikke anvendelse på forflytning av dyr av ikke-listeførte arter.
+
+2a. Som unntak fra nr. 1 bokstav b) kan vedkommende myndighet tillate forflytning av dyr av ikke-listeførte arter inn i et anlegg der det er mistanke om en kategori A-sykdom, etter at det er foretatt en risikovurdering og forutsatt at
+
+a. dyrene av ikke-listeførte arter ble forflyttet midlertidig ut av anlegget før det var mistanke om kategori A-sykdommen,
+b. det iverksettes hensiktsmessige biosikkerhetstiltak som er nødvendige for å unngå spredning av kategori A-sykdommen.
+
+◄**M3**
+
 3. Dersom det er gitt unntak som fastsatt i nr. 2, kan vedkommende myndighet pålegge tiltakene for sykdomsbekjempelse fastsatt i nr. 1 i bestemmelsesanlegget.
 
 4. Vedkommende myndighet kan pålegge forebyggende avliving i samsvar med artikkel 12 nr. 1 og 2 av dyr av listeførte arter i det anlegget der det er mistanke om en kategori A-sykdom, dersom den epidemiologiske situasjonen krever det.
@@ -524,22 +540,29 @@ Ytterligere tiltak for sykdomsbekjempelse ved et utbrudd av en kategori A-sykdom
 
 2. Vedkommende myndighet kan, etter å ha vurdert risikoen for ytterligere spredning av den aktuelle kategori A-sykdommen og idet det tas hensyn til muligheten for å iverksette andre risikoreduserende tiltak, pålegge avliving av holdte dyr av ikke-listeførte arter og viltlevende dyr på en slik måte at man unngår all risiko for spredning av kategori A-sykdommen under avliving, transport og inntil hele skrotter eller deler av de døde dyrene er blitt sluttbehandlet.
 
+►**M3**
+
 **Artikkel 15  
-Foreløpig rengjøring og desinfisering og bekjempelse av insekter og gnagere i det rammede anlegget**
+Rengjøring og desinfisering og bekjempelse av insekter og gnagere i det rammede anlegget**
 
-1. Så snart de tiltakene som er fastsatt i artikkel 12, og eventuelt i artikkel 14, er gjennomført, skal vedkommende myndighet pålegge og føre tilsyn med en foreløpig rengjøring og desinfisering og, dersom det er relevant, bekjempelse av insekter og gnagere i det rammede anlegget for å unngå spredning av kategori A-sykdommen.
+1. Vedkommende myndighet skal pålegge og føre tilsyn med rengjøring og desinfisering og, dersom det er relevant, bekjempelse av insekter og gnagere i det rammede anlegget som følger:
 
-2. Den foreløpige rengjøringen, desinfiseringen og bekjempelsen nevnt i nr. 1 skal
+a. En foreløpig rengjøring og desinfisering og, dersom det er relevant, bekjempelse av insekter og gnagere umiddelbart etter at tiltakene for sykdomsbekjempelse i samsvar med artikkel 12, 13 og 14 er gjennomført.
+b. Endelig rengjøring og desinfisering og, dersom det er relevant, bekjempelse av insekter og gnagere som fastsatt i artikkel 68 nr. 1 bokstav b) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) umiddelbart etter at den foreløpige rengjøringen og desinfiseringen er gjennomført.
 
-a. utføres i samsvar med framgangsmåtene fastsatt i punkt A og B i vedlegg IV ved bruk av passende biocidprodukter for å sikre at den aktuelle kategori A-sykdomsagensen destrueres, og
-b. dokumenteres på tilstrekkelig vis.
+2. Den foreløpige og endelige rengjøringen og desinfiseringen og bekjempelsen av insekter og gnagere nevnt i nr. 1 skal
 
-3. Når vedkommende myndighet gir ett av unntakene fastsatt i artikkel 13 nr. 2 og 4, skal den pålegge foreløpig rengjøring, desinfisering og bekjempelse nevnt i nr. 1 og tilpasse framgangsmåtene nevnt i nr. 2 bokstav a) til den aktuelle situasjonen uten at det går ut over bekjempelsen av spredning av kategori A-sykdommen fra de rammede dyrene og de rammede anleggene og stedene til andre dyr som ikke er rammet, eller til mennesker.
+a. utføres i samsvar med de generelle kravene i punkt A i vedlegg IV og de relevante framgangsmåtene i punkt B og C i samme vedlegg ved bruk av egnede biocidprodukter for å sikre at den aktuelle kategori A-sykdomsagensen destrueres, og
+b. dokumenteres på tilstrekkelig måte.
+
+3. Dersom vedkommende myndighet har gitt ett av de særlige unntakene fra tiltakene for sykdomsbekjempelse i artikkel 12 nr. 1 bokstav a), som angitt i artikkel 13 nr. 2 og 4, skal den tilpasse framgangsmåtene i vedlegg IV til den spesifikke situasjonen uten at det går ut over bekjempelsen av spredningen av kategori A-sykdommen fra de rammede dyrene og de rammede anleggene og stedene til andre dyr som ikke er rammet, eller til mennesker.
 
 4. I tillegg til tiltakene nevnt i nr. 1 og 2 skal vedkommende myndighet pålegge og føre tilsyn med at transportmidlene som brukes til transport av dyr til og fra det rammede anlegget, er rengjort og desinfisert på korrekt måte, og i relevante tilfeller er omfattet av tiltak som sikrer bekjempelse av insekter og gnagere.
 
 **Artikkel 16  
-Unntak fra og særlige regler for den foreløpige rengjøringen og desinfiseringen samt bekjempelsen av vektorer**
+Unntak fra og særlige regler for rengjøring og desinfisering samt bekjempelsen av vektorer**
+
+◄**M3**
 
 Vedkommende myndighet kan gi unntak fra kravet om rengjøring og desinfisering samt bekjempelse av insekter og gnagere som fastsatt i artikkel 15 når det gjelder
 
@@ -586,6 +609,12 @@ d. lagringsstedet når det gjelder husdyrgjødsel, herunder nytt og brukt strø.
 
 5. Vedkommende myndighet skal pålegge og føre tilsyn med at materialer eller stoffer som trolig er kontaminert med eller trolig kan overføre den aktuelle kategori A-sykdommen, er i samsvar med vedkommende myndighets instruksjoner om biosikkerhetsmessige forhold for å hindre spredning av kategori A-sykdomsagensen.
 
+►**M3**
+
+6. Vedkommende myndighet skal pålegge og føre tilsyn med at behandlingen eller foredlingen av produkter, som omhandlet i nr. 2 i denne artikkelen, utføres i samsvar med vedlegg VII eller VIII, alt etter hva som er relevant.
+
+◄**M3**
+
 **Artikkel 20  
 Tiltak som skal iverksettes ved offisiell bekreftelse av utbrudd av en kategori A-sykdom i næringsmiddel- og fôrforetak, på grensekontrollstasjoner, i anlegg for animalske biprodukter og på andre relevante steder, inkludert transportmidler**
 
@@ -608,7 +637,13 @@ Opprettelse av en restriksjonssone**
 
 a. en vernesone basert på den minsteradiusen fra utbruddet som er angitt for den aktuelle kategori A-sykdommen i vedlegg V,
 b. en overvåkingssone basert på den minsteradiusen fra utbruddet som er angitt for den aktuelle kategori A-sykdommen i vedlegg V, og
-c. om nødvendig på grunnlag av kriteriene i artikkel 64 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), ytterligere restriksjonssoner rundt eller tilgrensende til verne- og overvåkingssonene, der vedkommende myndighet skal iverksette de samme tiltakene som dem som er fastsatt i avsnitt 3 i dette kapittelet med hensyn til overvåkingssonen.
+
+   ►**M3**
+c. om nødvendig på grunnlag av kriteriene i artikkel 64 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), ytterligere restriksjonssoner der vedkommende myndighet skal iverksette de samme tiltakene som de som er fastsatt i avsnitt 3 i dette kapittelet med hensyn til overvåkingssonen.
+
+2. Vedkommende myndighet skal tilpasse restriksjonssonens grenser, herunder vernesonenes, overvåkingssonenes og de ytterligere restriksjonssonenes grenser, i samsvar med artikkel 64 nr. 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
+
+◄**M3**
 
 2. Vedkommende myndighet skal tilpasse den opprinnelige restriksjonssonens grenser, herunder vernesonenes, overvåkingssonenes og de ytterligere restriksjonssonenes grenser, ved overlapping mellom to eller flere restriksjonssoner som følge av ytterligere utbrudd av kategori A-sykdommen.
 
@@ -635,10 +670,14 @@ Tiltak som skal iverksettes i restriksjonssonen**
 
 2. Vedkommende myndighet kan for å hindre spredning av sykdommen og på grunnlag av epidemiologiske opplysninger eller andre bevis, gjennomføre forebyggende avliving i samsvar med artikkel 12 nr. 1 og 2 eller slakting av holdte dyr av listeførte arter i anlegg som ligger i restriksjonssonen.
 
-3. Vedkommende myndighet skal pålegge og føre tilsyn med at alle forflytninger av hele skrotter eller deler av døde viltlevende og holdte dyr av listeførte arter fra restriksjonssonen er beregnet på bearbeiding eller sluttbehandling i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) i et anlegg som er godkjent for disse formålene
+►**M3**
 
-a. innenfor medlemsstatens territorium, eller
-b. i en annen medlemsstat i samsvar med artikkel 48 nr. 1 og 3 i forordning (EF) nr. 1069/2009, dersom det ikke er mulig å bearbeide eller sluttbehandle de hele skrottene eller delene av døde dyr i et godkjent anlegg på territoriet til den medlemsstatens der utbruddet forekom.
+3. Vedkommende myndighet skal pålegge og føre tilsyn med at alle forflytninger av hele skrotter eller deler av døde viltlevende og holdte dyr av listeførte arter fra restriksjonssonen er beregnet på bearbeiding eller sluttbehandling i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069),
+
+a. innenfor medlemsstatens territorium eller
+b. i et anlegg godkjent for disse formålene i en annen medlemsstat i samsvar med artikkel 48 nr. 1 og 3 i forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069), dersom det ikke er mulig å bearbeide eller sluttbehandle de hele skrottene eller delene av døde dyr i et godkjent anlegg på territoriet til den medlemsstatens der utbruddet forekom.
+
+◄**M3**
 
 4. Vedkommende myndighet skal pålegge særlige vilkår for transport av dyr og produkter gjennom restriksjonssonen for å sikre at transporten gjennomføres
 
@@ -656,15 +695,18 @@ c. uten å komme i nærheten av anlegg der det holdes dyr av listeførte arter.
 
 7. All prøvetaking i anleggene i restriksjonssonen der det holdes dyr av listeførte arter for andre formål enn å bekrefte eller utelukke forekomst av de aktuelle kategori A-sykdommene, skal godkjennes av vedkommende myndighet.
 
+►**M3**
+
 **Artikkel 23  
 Unntak fra tiltak som skal iverksettes i restriksjonssonen**
 
-Vedkommende myndighet kan gi unntak fra bestemmelsene i dette kapittelet om tiltakene som skal iverksettes i restriksjonssoner, i den grad som er nødvendig og etter å ha foretatt en risikovurdering,
+Vedkommende myndighet kan gi unntak fra reglene i dette kapittelet om tiltakene som skal iverksettes i restriksjonssoner, i den grad som er nødvendig og etter å ha foretatt en risikovurdering som viser at risikoen for spredning av kategori A-sykdommen er ubetydelig,
 
 a. i de ytterligere restriksjonssonene nevnt i artikkel 21 nr. 1 bokstav c),
 b. dersom vedkommende myndighet beslutter å opprette en restriksjonssone når et utbrudd av en kategori A-sykdom forekommer i anlegg og på steder nevnt i artikkel 21 nr. 3,
-c. dersom utbruddet forekommer i et anlegg der det holdes inntil 50 fugler i fangenskap, eller
-d. i anlegg og på steder nevnt i artikkel 21 nr. 3 som ligger i en restriksjonssone.
+c. i anlegg og på steder nevnt i artikkel 21 nr. 3 bokstav a)–f) som ligger i en restriksjonssone.
+
+◄**M3**
 
 **Artikkel 24  
 Krav som gjelder transportmidler for holdte dyr av listeførte arter og produkter av disse**
@@ -708,7 +750,11 @@ Besøk av offentlige veterinærer i anlegg som ligger i vernesonen**
 a. Dokumentkontroll, herunder analyse av journaler over produksjon, helse og sporbarhet.
 b. Verifisering av gjennomføringen av tiltakene som er truffet for å hindre innføring eller spredning av den aktuelle kategori A-sykdommen i samsvar med artikkel 25.
 c. Klinisk undersøkelse av holdte dyr av listeførte arter.
-d. Om nødvendig prøvetaking av dyr til laboratorieundersøkelse for å bekrefte eller utelukke forekomst av den aktuelle kategori A-sykdommen.
+
+   ►**M3**
+d. Prøvetaking av dyr til laboratorieundersøkelse for å bekrefte eller utelukke forekomst av den aktuelle kategori A-sykdommen, med mindre, basert på relevant vitenskapelig dokumentasjon, en klinisk undersøkelse er tilstrekkelig til å utelukke forekomst av den aktuelle sykdommen.
+
+   ◄**M3**
 
 3. Vedkommende myndighet kan kreve ytterligere veterinærbesøk i anleggene i vernesonen for å følge opp situasjonen.
 
@@ -728,26 +774,44 @@ b. andre aktiviteter, herunder forflytninger, enn dem som er angitt i vedlegg VI
 
 3. Følgende produkter er unntatt fra forbudene fastsatt i nr. 1 og 2:
 
-a. Produkter av animalsk opprinnelse som anses som sikre varer i samsvar med vedlegg VII, når det gjelder den aktuelle sykdommen.
-b. Produkter av animalsk opprinnelse som har gjennomgått relevant behandling i samsvar med vedlegg VII.
+►**M3**
+
+a. Produkter av animalsk opprinnelse som angis som sikre varer i vedlegg VII, når det gjelder den aktuelle kategori A-sykdommen.
+b. Produkter av animalsk opprinnelse som har gjennomgått en av de relevante behandlingene i vedlegg VII del I for den aktuelle kategori A-sykdommen.
+
+   ◄**M3**
 c. Produkter eller andre materialer som trolig kan spre sykdommen, og som er framskaffet eller produsert før overvåkingsperioden fastsatt i vedlegg II for den aktuelle sykdommen, regnet bakover fra den datoen da det ble meldt om mistanken.
 d. Produkter som er produsert i vernesonen, og som kommer fra holdte dyr av listeførte arter
    i. som holdes utenfor vernesonen,
    ii. som holdes og slaktes utenfor vernesonen, eller
    iii. som holdes utenfor vernesonen og slaktes i vernesonen.
-e. Avledede produkter.
+
+   ►**M3**
+e. avledede produkter framstilt med standardmetoder for bearbeiding og standardparametrer for omdanning som fastsatt i kommisjonsforordning [(EU) 142/2011](https://lovdata.no/eu/32011r0142)[15] og i del II i vedlegg VII til denne forordningen for det aktuelle produktet.
+f. Gelatin og kollagen.
+
+   ◄**M3**
 
 4. Forbudene fastsatt i nr. 1 og 2 skal gjelde for produkter nevnt i nr. 3 dersom
 
 a. produktene under produksjonsprosessen, lagringen og transporten ikke ble holdt klart atskilt fra produkter som ikke kan sendes ut av restriksjonssonen i samsvar med denne forordningen, eller
 b. vedkommende myndighet har epidemiologiske bevis på spredning av sykdommen til, fra eller gjennom disse produktene.
 
+►**M3**
+
+◄**M3**
+
 **Artikkel 28  
 Alminnelige vilkår for å gi unntak fra forbud i vernesonen**
 
-1. Som unntak fra forbudene fastsatt i artikkel 27 kan vedkommende myndighet tillate forflytning av dyr og produkter i de tilfellene som omfattes av artikkel 29–38, og på de særlige vilkårene fastsatt i nevnte artikler og de alminnelige vilkårene fastsatt i nr. 2–7 i denne artikkelen.
+►**M3**
 
-Vedkommende myndighet skal før den gir tillatelse, vurdere risikoene som er forbundet med denne tillatelsen, og vurderingen skal vise at risikoen for spredning av kategori A-sykdommen er ubetydelig.
+1. Som unntak fra forbudene fastsatt i artikkel 27 kan vedkommende myndighet tillate forflytning av dyr og produkter dersom risikoen for spredning av kategori A-sykdommen forbundet med en slik forflytning er ubetydelig, og dersom de alminnelige vilkårene fastsatt i nr. 2 til 7 i denne artikkelen er oppfylt,
+
+a. i tilfellene omhandlet i artikkel 29 til 38 og i samsvar med de særlige vilkårene fastsatt i de artiklene, eller
+b. dersom dyr og produkter kommer fra segmenter som er godkjent i samsvar med artikkel 5 i delegert kommisjonsforordning [(EU) 2024/2623](https://lovdata.no/eu/32024r2623)[16] for den aktuelle kategori A-sykdommen og oppført i vedlegg XI til Kommisjonens gjennomføringsforordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620)[17].
+
+◄**M3**
 
 2. Alle tillatte forflytninger skal foregå
 
@@ -776,6 +840,10 @@ a. produktene under hele produksjonsprosessen og under lagringen holdes klart at
 b. produktene ikke blir transportert sammen med produkter som ikke kan sendes ut av restriksjonssonen i samsvar med denne forordningen.
 
 7. Når vedkommende myndighet gir en tillatelse i samsvar med nr. 1, skal den sikre at utfyllende biosikkerhetstiltak iverksettes fra lastetidspunktet, under hele transporten og fram til lossingen i det utpekte bestemmelsesanlegget i samsvar med instruksjonene.
+
+►**M3**
+
+◄**M3**
 
 **Artikkel 29  
 Særlige vilkår for tillatelse til forflytning for slakting av holdte dyr av listeførte arter i vernesonen**
@@ -862,7 +930,11 @@ Særlige vilkår for tillatelse til forflytning av ferskt kjøtt og rå melk fra
 
 1. Vedkommende myndighet kan tillate forflytning av ferskt kjøtt og rå melk fra dyr av listeførte arter som holdes i anlegg som ligger i vernesonen, dersom
 
-a. det/den flyttes til et foredlingsanlegg for å gjennomgå én av de relevante risikoreduserende behandlingene angitt i vedlegg VII, eller
+►**M3**
+
+a. det/den flyttes til et foredlingsanlegg for å gjennomgå én av de relevante risikoreduserende behandlingene angitt i vedlegg VII del I, eller
+
+   ◄**M3**
 b. når det gjelder ferskt kjøtt fra fjørfe,
    i. det er merket i samsvar med nr. 1 i vedlegg IX fra det tidspunktet det ble framskaffet på slakteriet, og
    ii. det ikke er beregnet på en annen medlemsstat.
@@ -881,12 +953,19 @@ Vedkommende myndighet kan tillate forflytning av egg beregnet på konsum fra anl
 a. Et pakkeri, forutsatt at de pakkes i
    i. engangsemballasje eller
    ii. emballasje som kan rengjøres og desinfiseres på en slik måte at den aktuelle kategori A-sykdomsagensen destrueres.
-b. Et anlegg som framstiller eggprodukter i samsvar med avsnitt X kapittel II i vedlegg III til forordning (EF) nr. 853/2004, for håndtering og behandling i samsvar med kapittel XI i vedlegg II til europaparlaments- og rådsforordning [(EF) nr. 852/2004](https://lovdata.no/eu/32004r0852)[15].
+b. Et anlegg som framstiller eggprodukter i samsvar med avsnitt X kapittel II i vedlegg III til forordning (EF) nr. 853/2004, for håndtering og behandling i samsvar med kapittel XI i vedlegg II til europaparlaments- og rådsforordning [(EF) nr. 852/2004](https://lovdata.no/eu/32004r0852)[18].
+
+►**M3**
 
 **Artikkel 35  
-Særlige vilkår for tillatelse til forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra anlegg som ligger i vernesonen, til en fyllplass**
+Særlige vilkår for tillatelse til forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra anlegg som ligger i vernesonen**
 
-Vedkommende myndighet kan bare tillate forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra anlegg som ligger i vernesonen med henblikk på sluttbehandling på en utpekt fyllplass som ligger i samme medlemsstat, etter bearbeiding i samsvar med artikkel 13 bokstav c) i forordning (EU) nr. 1069/2009.
+Vedkommende myndighet kan tillate forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra
+
+a. anlegg som ligger i vernesonen, med henblikk på sluttbehandling på en utpekt fyllplass som ligger i samme medlemsstat, bare etter at den er blitt behandlet i samsvar med behandlingen angitt i punkt C nr. 1 bokstav a) punkt i) i vedlegg IV, eller etter bearbeiding i samsvar med artikkel 13 bokstav c) i forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069),
+b. anlegg og steder i vernesonen til et anlegg som er godkjent for bearbeiding eller sluttbehandling av animalske biprodukter, der produktene sluttbehandles eller bearbeides i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) med de metodene som er relevante for bearbeiding av husdyrgjødsel angitt i del II i vedlegg VII til denne forordningen.
+
+◄**M3**
 
 **Artikkel 36  
 Særlige vilkår for tillatelse til forflytning av fôrmidler av vegetabilsk opprinnelse og strå fra vernesonen**
@@ -908,7 +987,11 @@ Særlige vilkår for tillatelse til forflytning av holdte dyr av listeførte art
 a. de holdte dyrene umiddelbart avlives, og
 b. de animalske biproduktene som er en følge av dette, sluttbehandles i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069).
 
-2. Vedkommende myndighet kan tillate forflytning av produkter fra anlegg og steder i vernesonen til et anlegg som er godkjent for bearbeiding eller sluttbehandling av animalske biprodukter, der produktene sluttbehandles eller bearbeides i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069).
+►**M3**
+
+2. Vedkommende myndighet kan tillate forflytning av produkter fra anlegg og steder i vernesonen til et anlegg som er godkjent for bearbeiding eller sluttbehandling av animalske biprodukter, der produktene sluttbehandles eller bearbeides i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) med den relevante metoden angitt i del II i vedlegg VII til denne forordningen.
+
+◄**M3**
 
 **Artikkel 38  
 Tiltak som skal iverksettes i næringsmiddel- og fôrforetak, på grensekontrollstasjoner, i anlegg for animalske biprodukter eller på andre relevante steder i vernesonen, inkludert transportmidler**
@@ -925,7 +1008,11 @@ Varighet av tiltak for sykdomsbekjempelse i vernesonen**
 1. Vedkommende myndighet kan oppheve tiltakene fastsatt i avsnitt 1 og 2 i dette kapittelet bare dersom
 
 a. den minste varigheten som er fastsatt i vedlegg X er utløpt etter at foreløpig rengjøring og desinfisering og, der det er relevant, bekjempelse av insekter og gnagere, utført i det rammede anlegget i samsvar med artikkel 15, er gjennomført, og
-b. i alle anlegg der det holdes dyr av listeførte arter i vernesonen, har dyrene av listeførte arter, med tilfredsstillende resultater, gjennomgått kliniske undersøkelser og om nødvendig laboratorieundersøkelser i samsvar med artikkel 26.
+
+   ►**M3**
+b. I alle anlegg der det holdes dyr av listeførte arter i vernesonen, skal dyrene av listeførte arter med tilfredsstillende resultater ha gjennomgått kliniske undersøkelser og ved behov laboratorieundersøkelser i samsvar med artikkel 26.
+
+◄**M3**
 
 ◄**M2**
 
@@ -935,6 +1022,12 @@ a. fastslå varigheten av tiltakene i vernesonen for hvert enkelt tilfelle, idet
 b. beslutte at det skal innføres kontrolldyr.
 
 3. Etter at tiltakene nevnt i nr. 1 er opphevet, skal tiltakene fastsatt i avsnitt 3 i dette kapittelet iverksettes i vernesonen i minst den ytterligere perioden som er angitt i vedlegg X.
+
+►**M3**
+
+4. Etter oppheving av tiltakene nevnt i avsnitt 3 i dette kapittelet, som nevnt i nr. 3, gjelder det at når vedkommende myndighet har opprettet en ytterligere restriksjonssone i samsvar med artikkel 21 nr. 1 bokstav c), skal tiltakene som er iverksatt i den ytterligere restriksjonssonen, også gjelde i vernesonen fram til tiltakene som er iverksatt i den aktuelle ytterligere restriksjonssonen, oppheves.
+
+◄**M3**
 
 Avsnitt 3  
 Tiltak for sykdomsbekjempelse i overvåkingssonen
@@ -957,9 +1050,14 @@ Vedkommende myndighet skal gi forbud, fritak og unntak for aktiviteter, herunder
 **Artikkel 43  
 Alminnelige vilkår for å gi unntak fra forbud fastsatt i artikkel 42**
 
-1. Som unntak fra artikkel 42 kan vedkommende myndighet tillate forflytning av dyr og produkter bare i de tilfellene som omfattes av artikkel 44–52, på de særlige vilkårene fastsatt i nevnte artikler og de alminnelige vilkårene fastsatt i nr. 2–7 i denne artikkelen.
+►**M3**
 
-Vedkommende myndighet skal før den gir tillatelse, vurdere risikoene forbundet med denne tillatelsen. Vurderingen skal vise at risikoen for spredning av kategori A-sykdommen er ubetydelig.
+1. Som unntak fra forbudene fastsatt i artikkel 42 kan vedkommende myndighet tillate forflytning av dyr og produkter dersom risikoen for spredning av kategori A-sykdommen forbundet med en slik forflytning er ubetydelig, og dersom de alminnelige vilkårene fastsatt i nr. 2 til 7 i denne artikkelen er oppfylt,
+
+a. i tilfellene omhandlet i artikkel 44 til 54 og i samsvar med de særlige vilkårene fastsatt i de artiklene, eller
+b. dersom dyrene eller produktene kommer fra segmenter som er godkjent i samsvar med artikkel 5 i delegert forordning [(EU) 2024/2623](https://lovdata.no/eu/32024r2623) for den aktuelle kategori A-sykdommen og oppført i vedlegg XI til gjennomføringsforordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620).
+
+◄**M3**
 
 2. Alle tillatte forflytninger skal foregå
 
@@ -1027,7 +1125,11 @@ a. til anlegg i samme medlemsstat dersom de ble utklekket fra egg som kommer fra
        ►**M2**
    iii. transportmiddelet plomberes på lastetidspunktet av vedkommende myndighet eller under dennes tilsyn,  
         ◄**M2**
-b. til anlegg i samme medlemsstat dersom de ble utklekket fra egg med opprinnelse utenfor restriksjonssonen, dersom avsenderrugeriet kan sikre at det ikke har vært noen kontakt mellom disse eggene og andre rugeegg eller daggamle kyllinger som kommer fra dyr som holdes i restriksjonssonen.
+
+   ►**M3**
+b. til et hvilket som helst anlegg dersom de ble utklekket fra egg med opprinnelse utenfor restriksjonssonen, og dersom avsenderrugeriet kan sikre at det ikke har vært noen kontakt mellom disse eggene og andre rugeegg eller daggamle kyllinger som kommer fra dyr som holdes i restriksjonssonen.
+
+   ◄**M3**
 
 2. Vedkommende myndighet kan tillate forflytning av verpeklare unghøner fra anlegg i overvåkingssonen til anlegg i den samme medlemsstaten, dersom  
 ►**M2**
@@ -1061,7 +1163,11 @@ Særlige vilkår for tillatelse til forflytning av ferskt kjøtt og rå melk fra
 
 1. Vedkommende myndighet kan tillate forflytning av ferskt kjøtt og rå melk fra dyr av listeførte arter som holdes i anlegg som ligger i overvåkingssonen, dersom
 
-a. det ferske kjøttet eller den rå melken flyttes til et foredlingsanlegg for å gjennomgå én av de risikoreduserende behandlingene angitt i vedlegg VII, eller
+►**M3**
+
+a. det ferske kjøttet eller den rå melken flyttes til et foredlingsanlegg for å gjennomgå én av de relevante risikoreduserende behandlingene angitt i vedlegg VII del I, eller
+
+   ◄**M3**
 b. det ferske kjøttet kommer fra fjørfe.
 
 2. Vedkommende myndighet skal sikre at ferskt kjøtt og rå melk som flyttes i samsvar med nr. 1 bokstav a), oppfyller følgende vilkår:
@@ -1082,13 +1188,19 @@ b. emballasje som kan rengjøres og desinfiseres på en slik måte at kategori A
 a. anlegget for framstilling av eggprodukter oppfyller kravene i avsnitt X kapittel II i vedlegg III til forordning (EF) nr. 853/2004, og
 b. eggene flyttes til anlegget for framstilling av eggprodukter med sikte på håndtering og behandling i samsvar med kapittel XI i vedlegg II til forordning [(EF) nr. 852/2004](https://lovdata.no/eu/32004r0852).
 
+►**M3**
+
 **Artikkel 51  
 Særlige vilkår for tillatelse til forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra anlegg som ligger i overvåkingssonen**
 
-Vedkommende myndighet kan tillate forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra anlegg som ligger i overvåkingssonen
+1. Vedkommende myndighet kan tillate forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra anlegg som ligger i overvåkingssonen
 
 a. uten bearbeiding, til en fyllplass som vedkommende myndighet tidligere har godkjent for dette formålet, og som ligger i samme overvåkingssone, eller
-b. etter bearbeiding, til en fyllplass som vedkommende myndighet tidligere har godkjent for dette formålet, og som ligger på medlemsstatens territorium.
+b. etter bearbeiding, til en fyllplass som vedkommende myndighet tidligere har godkjent for dette formålet, og som ligger på samme medlemsstats territorium.
+
+2. Vedkommende myndighet kan tillate forflytning av husdyrgjødsel, herunder nytt og brukt strø, fra anlegg og andre steder i overvåkingssonen til et anlegg som er godkjent for bearbeiding eller sluttbehandling av animalske biprodukter, der de sluttbehandles eller bearbeides i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) med de metodene som er relevante for bearbeiding av husdyrgjødsel angitt i del II i vedlegg VII til denne forordningen.
+
+◄**M3**
 
 **Artikkel 52  
 Særlige vilkår for tillatelse til forflytning av fôrmidler av vegetabilsk opprinnelse og strå fra overvåkingssonen**
@@ -1100,9 +1212,10 @@ b. er framstilt i fôrforedlingsanlegg der det ikke holdes dyr av listeførte ar
    i. kommer fra steder nevnt i bokstav a), eller
    ii. er produsert utenfor overvåkingssonen,
 
-   ►**M2**
-c. er beregnet på bruk i overvåkingssonen, eller  
-   ◄**M2**
+   ►**M3**
+c. er beregnet på bruk i verne- eller overvåkingssonen, eller
+
+   ◄**M3**
 d. har gjennomgått minst én av de risikoreduserende behandlingene angitt i vedlegg VIII.
 
 **Artikkel 53  
@@ -1113,7 +1226,11 @@ Særlige vilkår for tillatelse til forflytning av holdte dyr av listeførte art
 a. de holdte dyrene umiddelbart avlives, og
 b. de animalske biproduktene som er en følge av dette, sluttbehandles i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069).
 
-2. Vedkommende myndighet kan tillate forflytning av produkter fra anlegg og andre steder i overvåkingssonen til et anlegg som er godkjent for bearbeiding eller sluttbehandling av animalske biprodukter, der de sluttbehandles eller bearbeides i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069).
+►**M3**
+
+2. Vedkommende myndighet kan tillate forflytning av produkter fra anlegg og andre steder i overvåkingssonen til et anlegg som er godkjent for bearbeiding eller sluttbehandling av animalske biprodukter, der de sluttbehandles eller bearbeides i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) med de relevante metodene angitt i del II i vedlegg VII til denne forordningen.
+
+◄**M3**
 
 **Artikkel 54  
 Tiltak som skal iverksettes i næringsmiddel- og fôrforetak, på grensekontrollstasjoner, i anlegg for animalske biprodukter eller på andre relevante steder i overvåkingssonen, inkludert transportmidler**
@@ -1125,36 +1242,53 @@ Tiltak som skal iverksettes i næringsmiddel- og fôrforetak, på grensekontroll
 **Artikkel 55  
 Varighet av tiltak for sykdomsbekjempelse i overvåkingssonen**
 
-►**M2**
+►**M3**
 
 1. Vedkommende myndighet kan oppheve tiltakene for sykdomsbekjempelse som er innført i overvåkingssonen i samsvar med avsnitt 1 og 3, bare dersom
 
-a. den minste varigheten som er fastsatt i vedlegg XI er utløpt etter at foreløpig rengjøring og desinfisering og, der det er relevant, bekjempelse av insekter og gnagere, utført i det rammede anlegget i samsvar med artikkel 15, er gjennomført,
-b. kravene fastsatt i artikkel 39 nr. 1 bokstav b) er oppfylt i vernesonen og
-c. et representativt antall anlegg der det holdes dyr av listeførte arter, har med tilfredsstillende resultat vært gjenstand for regelmessige besøk av offentlige veterinærer i samsvar med artikkel 41.
+a. den minste varigheten angitt i vedlegg XI er utløpt etter at foreløpig rengjøring og desinfisering og, dersom det er relevant, bekjempelse av insekter og gnagere utført i det rammede anlegget i samsvar med artikkel 15, er gjennomført,
+b. kravene fastsatt i artikkel 39 nr. 1 bokstav b) er oppfylt i vernesonen,
+c. et representativt antall anlegg der det holdes dyr av listeførte arter, med tilfredsstillende resultat har vært gjenstand for regelmessige besøk av offentlige veterinærer i samsvar med artikkel 41,
+d. endelig rengjøring og desinfisering og, dersom det er relevant, bekjempelse av insekter og gnagere er utført i det rammede anlegget i samsvar med minst framgangsmåtene i punkt A og C i vedlegg IV, ved bruk av egnede biocidprodukter for å sikre at den aktuelle kategori A-sykdomsagensen destrueres.
 
-◄**M2**
+◄**M3**
 
 2. Dersom den aktuelle kategori A-sykdommen overføres av en listeført vektor som nevnt i forordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882), kan vedkommende myndighet
 
 a. fastslå varigheten av tiltakene i overvåkingssonen for hvert enkelt tilfelle, idet det tas hensyn til faktorer som påvirker risikoen for at sykdommen sprer seg, og
 b. beslutte at det skal innføres kontrolldyr.
 
+►**M3**
+
+3. Etter oppheving av tiltakene nevnt i nr. 1 i denne artikkelen gjelder det at når vedkommende myndighet har opprettet en ytterligere restriksjonssone i samsvar med artikkel 21 nr. 1 bokstav c), skal tiltakene som er iverksatt i den ytterligere restriksjonssonen, også gjelde i overvåkingssonen fram til tiltakene som er iverksatt i den ytterligere restriksjonssonen, oppheves.
+
+4. Dersom endelig rengjøring og desinfisering som nevnt i nr. 1 bokstav d) bare kan fullføres med betydelige forsinkelser sammenlignet med den minste varigheten som nevnt i nr. 1 bokstav a), kan vedkommende myndighet etter å ha foretatt en risikovurdering unntaksvis oppheve tiltakene for sykdomsbekjempelse som er iverksatt i overvåkingssonen, forutsatt at
+
+a. det ikke har forekommet andre utbrudd av den aktuelle kategori A-sykdommen i restriksjonssonen siden den ble opprettet,
+b. vilkårene i nr. 1 bokstav a), b) og c) er oppfylt,
+c. det iverksettes hensiktsmessige utfyllende biosikkerhetstiltak i det rammede anlegget for å forebygge risikoen for spredning av kategori A-sykdomsagensen,
+d. vedkommende myndighets risikovurdering viser at risikoen for spredning av kategori A-sykdommen er ubetydelig.
+
+5. Medlemsstatene skal underrette de andre medlemsstatene og Kommisjonen når tiltakene for sykdomsbekjempelse iverksatt i en overvåkingssone som er opprettet på deres territorium, oppheves i samsvar med nr. 4.
+
 Avsnitt 4  
-Unntak som gjelder i restriksjonssonen ved ytterligere sykdomsutbrudd
+Unntak som gjelder i restriksjonssonen ved forlenget varighet av restriksjonene
 
 **Artikkel 56  
-Unntak fra forbud mot forflytning av dyr innenfor restriksjonssoner når restriksjonstiltakene opprettholdes**
+Unntak fra forbud mot forflytning av dyr innenfor og inn i restriksjonssoner når restriksjonstiltakene opprettholdes**
 
-1. Når forbudene mot forflytning av dyr fastsatt i artikkel 27 og 42 opprettholdes etter den perioden som er angitt i vedlegg XI, på grunn av at ytterligere utbrudd av kategori A-sykdommen er blitt offisielt bekreftet, kan vedkommende myndighet under ekstraordinære omstendigheter tillate forflytning av holdte dyr av listeførte arter fra et anlegg innenfor restriksjonssonen i tilfeller som ikke omfattes av unntakene i artikkel 27 og 42, dersom
+1. Når forbudene mot forflytning av dyr fastsatt i artikkel 27 og 42 opprettholdes betydelig lenger enn perioden angitt i vedlegg XI, kan vedkommende myndighet under ekstraordinære omstendigheter tillate forflytning av holdte dyr av listeførte arter fra og inn i et anlegg innenfor restriksjonssonen i tilfeller som ikke omfattes av unntakene i artikkel 28 og 43, dersom
 
 a. den driftsansvarlige har inngitt en begrunnet søknad om slik tillatelse,
 b. risikoene forbundet med å tillate slik forflytning er blitt vurdert før tillatelsen gis, og vurderingen viser at risikoen for spredning av kategori A-sykdommen er ubetydelig,
-c. offentlige veterinærer har gjennomført kliniske undersøkelser og har tatt prøver til laboratorieundersøkelser fra dyr av listeførte arter, herunder de som skal flyttes, og resultatene har vært tilfredsstillende.
+c. det i bestemmelsesanlegget iverksettes forsterkede biosikkerhetstiltak for å forebygge risikoen for spredning av kategori A-sykdommen,
+d. offentlige veterinærer, ved forflytning fra anlegg i restriksjonssonen, har gjennomført kliniske undersøkelser og tatt prøver til laboratorieundersøkelse fra dyr av listeførte arter, herunder de som skal forflyttes, og resultatene har vært tilfredsstillende.
 
 2. Dersom forflytning av dyr tillates i henhold til nr. 1, skal vedkommende myndighet sikre at transporten oppfyller kravene i artikkel 24.
 
-###### KAPITTEL III Gjeninnsetting av landdyr i anlegg som ligger i restriksjonssoner
+###### KAPITTEL III Gjeninnsetting av landdyr og oppheving av tiltak for sykdomsbekjempelse i det rammede anlegget
+
+◄**M3**
 
 **Artikkel 57  
 Vilkår for tillatelse til gjeninnsetting i det rammede anlegget**
@@ -1175,8 +1309,12 @@ b. Overvåkingsperioden fastsatt i vedlegg II for den aktuelle sykdommen, regnet
 a. det har gått minst tre måneder siden den foreløpige rengjøringen og desinfiseringen nevnt i artikkel 15 ble utført, og
 b. vedkommende myndighet har før den gir tillatelse, vurdert risikoene forbundet med denne tillatelsen, og vurderingen viser at risikoen for spredning av kategori A-sykdommen er ubetydelig.
 
+►**M3**
+
 **Artikkel 58  
-Unntak fra kravet fastsatt i artikkel 55 nr. 1 bokstav b)**
+Unntak fra kravene fastsatt i artikkel 57 nr. 1 bokstav b)**
+
+◄**M3**
 
 Ved offisiell bekreftelse av et utbrudd av en kategori A-sykdom i næringsmiddel- og fôrforetak, på oppsamlingssentraler, på grensekontrollstasjoner, i anlegg for animalske biprodukter eller på andre relevante steder, inkludert transportmidler, kan vedkommende myndighet tillate gjeninnsetting av holdte dyr av listeførte arter til slakting, oppsamling, inspeksjon eller transport 24 timer etter gjennomføring av
 
@@ -1208,7 +1346,11 @@ a. i alle epidemiologiske enheter og bygninger i det rammede anlegget,
 b. fortrinnsvis samtidig eller i løpet av overvåkingsperioden fastsatt i vedlegg II for den aktuelle sykdommen, regnet fra den datoen da det første dyret ble tatt inn, eller
 c. når det gjelder anlegg med utedrift, eller dersom kravene i bokstav a) ikke er praktisk gjennomførbare, ved å bruke kontrolldyr som det er tatt prøver av til laboratorieundersøkelser med tilfredsstillende resultater for den aktuelle kategori A-sykdommen, før de tas inn i anlegget.
 
-5. Offentlige veterinærer skal foreta minst ett besøk i det rammede anlegget den siste dagen av den overvåkingsperioden som er fastsatt i vedlegg II for den aktuelle sykdommen, regnet fra den datoen da dyrene ble satt inn i anlegget, og i alle tilfeller før det har gått 30 dager fra denne dagen, og de skal minst utføre
+►**M3**
+
+5. Offentlige veterinærer skal foreta minst ett besøk i det rammede anlegget den siste dagen av overvåkingsperioden fastsatt i vedlegg II for den aktuelle kategori A-sykdommen, regnet fra den datoen da dyrene ble satt inn i anlegget. Dersom overvåkingsperioden i henhold til vedlegg II er lengre enn 30 dager, skal besøket foretas før det har gått 30 dager fra den datoen da dyrene ble satt inn i anlegget. Under besøkene skal de offentlige veterinærene minst utføre
+
+◄**M3**
 
 a. dokumentkontroll, herunder analyse av journaler over produksjon, helse og sporbarhet,
 b. klinisk undersøkelse av holdte dyr av listeførte arter, og
@@ -1239,7 +1381,16 @@ Avslutning av gjeninnsetting i det rammede anlegget og oppheving av tiltak for s
 
 1. Gjeninnsettingen i det rammede anlegget skal anses som avsluttet når tiltakene i artikkel 57 og 59, og eventuelt i artikkel 60, er fullført med tilfredsstillende resultat.
 
-2. Vedkommende myndighet skal oppheve alle tiltak for sykdomsbekjempelse i det berørte anlegget i samsvar med denne forordningen når gjeninnsettingen anses som avsluttet som fastsatt i nr. 1.
+►**M3**
+
+2. Vedkommende myndighet skal oppheve alle tiltak for sykdomsbekjempelse i det berørte anlegget i samsvar med denne forordningen når
+
+a. gjeninnsettingen anses som avsluttet som fastsatt i nr. 1, eller når
+b. kravene i artikkel 57 nr. 1 er oppfylt, enten
+   i. dersom den berørte driftsansvarlige eller det berørte anlegget innstiller sine dyreholdsrelaterte aktiviteter, eller
+   ii. dersom et særlig unntak fra artikkel 12 nr. 1 bokstav a) i henhold til artikkel 13 er innvilget i det rammede anlegget, og dyrene av listeførte arter med tilfredsstillende resultat har gjennomgått undersøkelsene nevnt i artikkel 59 nr. 5 bokstav b) og c), og som er utført på slutten av overvåkingsperioden nevnt i artikkel 57 nr. 1 bokstav b).
+
+◄**M3**
 
 ###### KAPITTEL IV Tiltak for bekjempelse av sykdom hos viltlevende dyr av listeførte arter
 
@@ -1286,7 +1437,7 @@ Tiltak som skal iverksettes i den infiserte sonen**
 2. I den infiserte sonen skal vedkommende myndighet minst
 
 a. gjennomføre risikoreduserende tiltak og forsterkede biosikkerhetstiltak for å hindre at kategori A-sykdommen spres fra de rammede dyrene og den infiserte sonen til dyr som ikke er rammet, eller til mennesker,
-b. forby forflytning av viltlevende dyr av listeførte arter og produkter av animalsk opprinnelse fra disse, i samsvar med delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688)[16], og
+b. forby forflytning av viltlevende dyr av listeførte arter og produkter av animalsk opprinnelse fra disse, i samsvar med delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688)[19], og
 c. sikre at alle skrotter av døde viltlevende dyr av listeførte arter, uansett om dyrene ble avlivet eller funnet døde, eller deler av disse, sluttbehandles eller bearbeides i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069).
 
 **Artikkel 65  
@@ -1406,7 +1557,11 @@ Midlertidige restriksjonssoner rundt anlegget**
 Vedkommende myndighet kan opprette en midlertidig restriksjonssone rundt det anlegget der det er mistanke om en kategori A-sykdom, og der det er iverksatt foreløpige tiltak for sykdomsbekjempelse som nevnt i artikkel 72 og 73, idet det tas hensyn til følgende omstendigheter:
 
 a. Beliggenheten til anlegget i et område med andre anlegg der det holdes akvakulturdyr av listeførte arter som det er mistanke om en kategori A-sykdom hos.
-b. Forflytning av dyr i nærheten av det mistenkte anlegget.
+
+   ►**M3**
+b. Forflytning av akvatiske dyr i nærheten av det mistenkte anlegget.
+
+   ◄**M3**
 c. Hvor lang tid det tar før kategori A-sykdommen bekreftes i samsvar med artikkel 77.
 d. Utilstrekkelige opplysninger om mulig opprinnelse for den mistenkte kategori A-sykdommen og hvilke måter den kan ha blitt innført på.
 e. Sykdomsprofilen, særlig hvordan og hvor raskt sykdommen overføres, og sykdommens persistens i den aktuelle populasjonen av akvakulturdyr av listeførte arter.
@@ -1441,11 +1596,13 @@ c. Tiltakene fastsatt i bokstav a) og b) skal gjennomføres enten
    ii. i et næringsmiddelforetak som gjennomfører tiltak for å bekjempe sykdom hos akvatiske dyr, eller i et anlegg som er godkjent i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) for bearbeiding eller sluttbehandling på en måte som hindrer risiko for spredning av kategori A-sykdommen.
 d. Akvakulturdyr av ikke-listeførte arter skal så snart som mulig avlives eller slaktes for konsum, eller når det gjelder bløtdyr, tas opp av vannet i samsvar med nr. 1 bokstav b).
 e. Det skal iverksettes passende tiltak for å begrense mulig spredning av kategori A-sykdommen til og fra viltlevende akvatiske dyr som muligens kan være i epidemiologisk kontakt med anlegget.
-f. Alle potensielt kontaminerte produkter, materialer og stoffer skal isoleres inntil
-   i. de sluttbehandles i samsvar med forordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069), når det gjelder animalske biprodukter,
-   ii. de som unntak fra artikkel 10 bokstav i) i forordning (EF) nr. 1069/2009 sluttbehandles eller bearbeides som kategori 1- eller kategori 2-materiale i samsvar med nevnte forordning, når det gjelder produkter av animalsk opprinnelse,
-   iii. tiltakene for rengjøring og desinfisering er gjennomført i samsvar med bestemmelsene i artikkel 80, når det gjelder materialer og stoffer som er egnet til rengjøring og desinfisering,
-   iv. de fjernes fra anlegget og sluttbehandles under tilsyn av offentlige veterinærer, når det gjelder fôrvarer og andre materialer som ikke er egnet til rengjøring og desinfisering.
+
+   ►**M3**
+f. Alle potensielt kontaminerte materialer og stoffer skal isoleres inntil
+   i. tiltakene for rengjøring og desinfisering er gjennomført i samsvar med artikkel 80, når det gjelder materialer og stoffer som er egnet til rengjøring og desinfisering,
+   ii. de fjernes fra anlegget og sluttbehandles under tilsyn av offentlige veterinærer, når det gjelder fôrvarer og andre materialer som ikke er egnet til rengjøring og desinfisering.
+
+   ◄**M3**
 
 2. Vedkommende myndighet skal pålegge og føre tilsyn med at
 
@@ -1456,7 +1613,11 @@ b. transporten fra det rammede anlegget av materialer eller stoffer nevnt i nr. 
 
 4. Som unntak fra nr. 1 bokstav d) kan vedkommende myndighet etter å ha foretatt en risikovurdering, beslutte å ikke avlive, slakte eller ta opp av vannet akvakulturdyr av ikke-listeførte arter, forutsatt at det iverksettes passende risikoreduserende tiltak for å hindre all risiko for at den aktuelle kategori A-sykdommen sprer seg fra anlegget.
 
-5. Som unntak fra nr. 1 bokstav f) ii) kan vedkommende myndighet etter å ha foretatt en risikovurdering, tillate at produkter av animalsk opprinnelse bringes i omsetning i samsvar med artikkel 83.
+►**M3**
+
+–
+
+◄**M3**
 
 **Artikkel 79  
 Særlige unntak fra bekjempelsestiltak i anlegg der listeførte arter holdes for vitenskapelige formål eller i forbindelse med bevaring av utryddelsestruede arter**
@@ -1500,20 +1661,24 @@ For å hindre spredning av en kategori A-sykdom skal vedkommende myndighet gjenn
 a. anlegg i samme segment eller som på grunn av avstand, hydrodynamiske forhold eller topografiske forhold, har økt risiko for å bli rammet av den aktuelle sykdomsagensen fra det mistenkte anlegget der sykdommen er bekreftet,
 b. alle anlegg som ifølge den undersøkelsen som er fastsatt i artikkel 57 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), har vist en direkte epidemiologisk forbindelse med anlegget der sykdommen er bekreftet.
 
+►**M3**
+
 **Artikkel 83  
 Bringe i omsetning produkter av animalsk opprinnelse fra akvakulturdyr av listeførte arter som er produsert i infiserte anlegg**
 
-1. Når vedkommende myndighet gir unntak i samsvar med artikkel 78 nr. 5, kan den tillate at produkter av animalsk opprinnelse bringes i omsetning bare dersom følgende vilkår er oppfylt:
+1. Når vedkommende myndighet gir unntak i samsvar med artikkel 78 nr. 3, kan den tillate at produkter av animalsk opprinnelse fra akvakulturdyr bringes i omsetning bare dersom følgende vilkår er oppfylt:
 
 a. Fisk skal være slaktet og sløyd før avsendelsen.
 b. Bløtdyr og krepsdyr skal være fullt ut sporbare og før avsendelsen være foredlet til ikke-levedyktige produkter som ikke overlever dersom de slippes ut i vann igjen.
 
-Når det er nødvendig med rensing før produktene foredles og bringes i omsetning, skal den utføres i et næringsmiddelforetak som gjennomfører tiltak for å bekjempe sykdom hos akvatiske dyr, eller i en biologisk sikker rensesentral.
+Når det er nødvendig med rensing før produktene foredles og bringes i omsetning, skal den utføres i et næringsmiddelforetak som gjennomfører tiltak for å bekjempe sykdom hos akvatiske dyr.
 
 2. De animalske biproduktene nevnt i nr. 1 skal være beregnet på
 
-a. sluttforbrukeren direkte, eller
+a. direkte levering til sluttforbrukeren, eller
 b. videreforedling ved et næringsmiddelforetak som gjennomfører tiltak for å bekjempe sykdom hos akvatiske dyr.
+
+◄**M3**
 
 **Artikkel 84  
 Tiltak som skal iverksettes ved bekreftelse av en kategori A-sykdom i næringsmiddel- og fôrforetak, i rensesentraler, i ekspedisjonssentraler, på grensekontrollstasjoner eller på andre relevante steder, inkludert transportmidler**
@@ -1551,7 +1716,11 @@ d. Kriterier fastsatt i vedlegg XIV til denne forordningen.
 4. Som unntak fra nr. 1 kan vedkommende myndighet på grunn av bestemte geografiske, hydrodynamiske og epidemiologiske omstendigheter, og etter å ha foretatt en risikovurdering som tar hensyn til sykdomsprofilen,
 
 a. unnlate å opprette en restriksjonssone som fastsatt i nr. 1 rundt det infiserte anlegget eller stedet,
-b. opprette en restriksjonssone som består av en vernesone uten noen tilgrensende overvåkingssone,
+
+   ►**M3**
+b. opprette en restriksjonssone som består av en vernesone uten noen tilgrensende overvåkingssone, eller
+
+   ◄**M3**
 c. unnlate å opprette en restriksjonssone når en kategori A-sykdom er bekreftet i næringsmiddel- og fôrforetak, i rensesentraler, i ekspedisjonssentraler, på grensekontrollstasjoner, i anlegg for animalske biprodukter eller på andre relevante steder, inkludert transportmidler.
 
 5. Vedkommende myndighet kan, i den grad det er nødvendig og etter å ha foretatt en risikovurdering som tar hensyn til geografiske, hydrodynamiske og epidemiologiske omstendigheter og sykdomsprofilen, gi unntak fra bestemmelsene i dette kapittelet
@@ -1619,11 +1788,19 @@ e. Avsendelse av ubearbeidede animalske biprodukter fra akvakulturdyr av alle ar
 **Artikkel 90  
 Alminnelige vilkår for å gi unntak fra forbud mot forflytning og transport av akvatiske dyr og produkter i vernesonen**
 
-1. Som unntak fra forbudene fastsatt i artikkel 89 nr. 1 kan vedkommende myndighet tillate forflytning og transport av akvatiske dyr og produkter i de tilfellene som omfattes av artikkel 91–94, på de særlige vilkårene fastsatt i nevnte artikler og de alminnelige vilkårene fastsatt i nr. 2 i denne artikkelen.
+►**M3**
+
+1. Som unntak fra forbudene fastsatt i artikkel 89 nr. 1 kan vedkommende myndighet tillate forflytning og transport av akvatiske dyr og produkter av disse i tilfellene nevnt i artikkel 91, 92 og 93 på de særlige vilkårene fastsatt i disse artiklene og de alminnelige vilkårene fastsatt i nr. 2 i denne artikkelen.
+
+◄**M3**
 
 2. Når vedkommende myndighet gir tillatelsene fastsatt i nr. 1, skal den sikre at følgende vilkår er oppfylt:
 
-a. Alle forflytninger skal foregå utelukkende via utpekte ruter, som avtalt med vedkommende myndighet, uten lossing eller opphold underveis.
+►**M3**
+
+a. Alle forflytninger skal foregå utelukkende via utpekte ruter, som avtalt med vedkommende myndighet, uten lossing eller opphold av andre årsaker enn utskifting eller utslipp av vann som fastsatt i bokstav b).
+
+   ◄**M3**
 b. Eventuell utskifting og utslipp av vann under transporten skal skje i områder, i anlegg eller på steder for vannutskifting som er godkjent av vedkommende myndighet.
 c. Transportmidlene skal være konstruert og vedlikeholdt på en slik måte at de kan rengjøres og desinfiseres på en grundig måte.
 d. Transportmiddelet er rengjort og desinfisert
@@ -1732,13 +1909,21 @@ Tiltak som skal iverksettes i anlegg som ligger i overvåkingssonen**
 **Artikkel 99  
 Tiltak i forbindelse med forflytning og transport av akvakulturdyr innenfor, fra eller til overvåkingssonen**
 
-1. Vedkommende myndighet skal forby forflytning av akvakulturdyr fra anlegg som ligger i overvåkingssonen, for slakting, videre oppdrett eller utsetting i naturen utenfor overvåkingssonen.
+►**M3**
 
-2. Vedkommende myndighet skal sikre at all transport av akvakulturdyr av listeførte arter innenfor eller til overvåkingssonen skal foregå på de vilkårene som er angitt i artikkel 90 bokstav a)–e) og i artikkel 91.
+1. Vedkommende myndighet skal forby forflytning av akvakulturdyr fra anlegg som ligger i overvåkingssonen, for slakting, fortsatt dyrehold eller utsetting i naturen utenfor overvåkingssonen.
+
+2. Vedkommende myndighet skal sikre at all transport av akvakulturdyr av listeførte arter innenfor eller inn i overvåkingssonen utføres i samsvar med vilkårene fastsatt i artikkel 90 nr. 2 bokstav a)–e) og artikkel 91.
+
+◄**M3**
 
 3. Vedkommende myndighet kan pålegge at det iverksettes hensiktsmessige utfyllende biosikkerhetstiltak ved transport, herunder lossing i det utpekte bestemmelsesanlegget, for å bekjempe og forebygge eventuell spredning av sykdommene.
 
-4. Som unntak fra nr. 1 og etter avtale med vedkommende myndighet på bestemmelsesstedet, kan vedkommende myndighet tillate forflytning av akvakulturdyr, forutsatt at det er iverksatt hensiktsmessige biosikkerhetstiltak for å hindre spredning av kategori A-sykdommen.
+►**M3**
+
+4. Som unntak fra nr. 1 og etter avtale med vedkommende myndighet på bestemmelsesstedet kan vedkommende myndighet tillate annen forflytning av akvakulturdyr enn utsetting i naturen, forutsatt at det er iverksatt hensiktsmessige biosikkerhetstiltak for å hindre spredning av kategori A-sykdommen.
+
+◄**M3**
 
 **Artikkel 100  
 Tiltak som skal iverksettes i næringsmiddel- og fôrforetak, i rensesentraler, i ekspedisjonssentraler, på grensekontrollstasjoner, i anlegg for animalske biprodukter eller på andre relevante steder i overvåkingssonen, inkludert transportmidler**
@@ -1764,8 +1949,12 @@ b. sikre at alle animalske biprodukter fra viltlevende akvatiske dyr av listefø
 c. sikre, om det er praktisk mulig, at alle materialer eller stoffer som trolig er blitt kontaminert av dyr som mistenkes å være rammet, eller av animalske biprodukter fra disse dyrene, rengjøres og desinfiseres eller sluttbehandles i samsvar med de offentlige veterinærenes instruksjoner og under disses tilsyn, og
 d. framlegge relevante opplysninger til de driftsansvarlige eller myndighetene som er ansvarlig for forvaltningen av den aktuelle dyrepopulasjonen.
 
+►**M3**
+
 **Artikkel 103  
-Tiltak ved et utbrudd av en kategori A-sykdom hos viltlevende akvatiske dyr av listeførte arter**
+Tiltak ved offisiell bekreftelse av en kategori A-sykdom hos viltlevende akvatiske dyr av listeførte arter**
+
+◄**M3**
 
 1. Ved et offisielt bekreftet tilfelle av en kategori A-sykdom hos viltlevende akvatiske dyr av listeførte arter skal vedkommende myndighet fastsette en infisert sone på grunnlag av
 
@@ -1789,7 +1978,11 @@ a. gjennomføre risikoreduserende tiltak og forsterkede biosikkerhetstiltak for 
 b. forby mennesker å flytte viltlevende akvatiske dyr av listeførte arter og produkter av animalsk opprinnelse fra disse dyrene fra den infiserte sonen,
 c. som unntak fra artikkel 10 bokstav i) i forordning (EF) nr. 1069/2009 sikre at alle animalske biprodukter fra viltlevende akvatiske dyr av listeførte arter i den infiserte sonen, herunder bløtdyrskall med kjøtt, bearbeides eller sluttbehandles som kategori 1- eller kategori 2-materiale i samsvar med nevnte forordning,
 d. sikre, om det er praktisk mulig, at alle materialer eller stoffer som trolig er blitt kontaminert av viltlevende akvatiske dyr av listeførte arter i den infiserte sonen, eller av animalske biprodukter fra disse dyrene, rengjøres og desinfiseres eller sluttbehandles i samsvar med de offentlige veterinærenes instruksjoner og under disses tilsyn, og
-e. forby at deler av akvatiske dyr av listeførte arter som er fisket, fanget, oppsamlet eller funnet døde i den infiserte sonen, samt produkter, materialer eller stoffer som trolig er blitt kontaminert med en kategori A-sykdom i den infiserte sonen, føres inn i anlegg der det holdes akvakulturdyr av listeførte arter både innenfor og utenfor den infiserte sonen, eller til nedbørfelt eller kystområder utenfor den infiserte sonen.
+
+   ►**M3**
+e. forby at deler av akvatiske dyr av listeførte arter som er fisket, fanget, oppsamlet eller funnet døde i den infiserte sonen, samt produkter, materialer eller stoffer som trolig er blitt kontaminert med en kategori A-sykdom, føres inn i anlegg der det holdes akvakulturdyr av listeførte arter, i den infiserte sonen.
+
+   ◄**M3**
 
 2. Som unntak fra nr. 1 bokstav b) og for å bevare verdifullt genetisk materiale kan vedkommende myndighet tillate forflytning av viltlevende akvatiske dyr av listeførte arter fra den infiserte sonen til et anlegg som vedkommende myndighet har godkjent for dette formålet, forutsatt at det er iverksatt hensiktsmessige biosikkerhetstiltak for å hindre spredning av kategori A-sykdommen. Bestemmelsesanlegget skal anses som et anlegg som ligger i den infiserte sonen i henhold til artikkel 108.
 
@@ -1883,63 +2076,64 @@ Den får anvendelse fra 21. april 2021.
 |  |  |
 |  | *President* |
 
-##### VEDLEGG I KLINISKE UNDERSØKELSER, PRØVETAKINGSMETODER OG DIAGNOSTISKE METODER FOR KATEGORI A-SYKDOMMER SAMT TRANSPORT AV PRØVER
+►**M3**
 
-(som nevnt i artikkel 3 i denne forordningen)
+##### VEDLEGG I KLINISKE UNDERSØKELSER, PRØVETAKINGSPROSEDYRER OG DIAGNOSTISKE METODER FOR KATEGORI A-SYKDOMMER SAMT TRANSPORT AV PRØVER
+
+(som nevnt i artikkel 3)
 
 **A.**
 
-****Prøvetakingsmetoder****
+****Prøvetakingsprosedyrer****
 
-**A.1**
+**A.1.**
 
 PRØVETAKING AV DYR TIL KLINISKE UNDERSØKELSER
 
 1. Kliniske undersøkelser skal om mulig omfatte
    a. dyr som viser kliniske tegn på kategori A-sykdommer,
-   b. dyr som nylig har dødd, trolig som følge av den mistenkte/bekreftede sykdommen,
-   c. dyr med epidemiologisk forbindelse til et mistenkt eller bekreftet tilfelle, og
-   d. dyr som med positive eller tvetydige resultater har gjennomgått tidligere laboratorieundersøkelser.
-2. Dyrene som skal undersøkes, skal velges ut tilfeldig i et stort nok antall til å gjøre det mulig å påvise sykdommen, dersom den forekommer, om det ikke er noen åpenbare tegn på sykdommen eller skader post mortem som tyder på kategori A-sykdommer.
-3. Dyrene som skal undersøkes og prøvetakingsmetoden skal velges i samsvar med vedkommende myndighets instruksjoner og med den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Dyrene som skal undersøkes og prøvetakingsmetoden skal fastsettes med hensyn til sykdomsprofilen og
+   b. dyr som nylig har dødd, trolig som følge av den mistenkte eller bekreftede kategori A-sykdommen,
+   c. dyr med en epidemiologisk forbindelse til et mistenkt eller bekreftet tilfelle av en kategori A-sykdom,
+   d. dyr med positive eller tvetydige resultater i tidligere laboratorieundersøkelser.
+2. Dyrene som skal undersøkes, skal velges ut tilfeldig i et stort nok antall til å gjøre det mulig å påvise kategori A-sykdommen, dersom den forekommer, når det ikke er noen åpenbare tegn på sykdommen eller skader post mortem som tyder på forekomst av kategori A-sykdommer.
+3. Dyrene som skal undersøkes, og prøvetakingsmetodene skal velges i samsvar med vedkommende myndighets instruksjoner, relevant vitenskapelig evidens for den relevante kategori A-sykdommen og den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Dyrene som skal undersøkes, og prøvetakingsmetoden skal fastsettes ved at det tas hensyn til sykdomsprofilen og
    a. formålet med prøvetakingen,
    b. de listeførte artene som holdes i anlegget,
    c. antallet dyr av listeførte arter som holdes i anlegget,
    d. kategorien av holdte dyr,
-   e. de tilgjengelige journalene over produksjon, helse og sporbarhet for de holdte dyrene som er relevante for undersøkelsen,
+   e. den tilgjengelige dokumentasjonen om produksjon, helse og sporbarhet for de holdte dyrene som er relevante for undersøkelsen,
    f. type anlegg og praksis med hensyn til dyrehold,
-   g. grad av eksponeringsrisiko:
-      i. sannsynlighet for eksponering for sykdomsagensen eller vektoren,
-      ii. manglende immunisering av dyrene som følge av vaksinasjon eller mordyrets immunitet, og
+   g. graden av eksponeringsrisiko, idet det tas hensyn til
+      i. sannsynligheten for eksponering for kategori A-sykdomsagensen eller -vektoren,
+      ii. manglende immunisering hos dyrene som følge av vaksinasjon eller mordyrets immunitet,
       iii. lengden på oppholdet i anlegget,
    h. andre relevante epidemiologiske faktorer.
-4. Det minste antallet dyr som skal undersøkes, skal være i samsvar med vedkommende myndighets instruksjoner og med den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Det minste antallet dyr som skal undersøkes, skal fastsettes med hensyn til sykdomsprofilen, og særlig
-   a. forventet prevalens i anlegget,
-   b. ønsket konfidensnivå for undersøkelsesresultatene, som ikke i noe tilfelle skal være under 95 %, og
-   c. internasjonale standarder og tilgjengelige vitenskapelige bevis.
+4. Det minste antallet dyr som skal undersøkes, skal være i samsvar med vedkommende myndighets instruksjoner og den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Det minste antallet dyr som skal undersøkes, skal fastsettes ved at det tas hensyn til den relevante kategori A-sykdomsprofilen, og særlig
+   a. den forventede prevalensen av den relevante kategori A-sykdommen i anlegget,
+   b. ønsket konfidensnivå for undersøkelsesresultatene, som aldri skal være lavere enn 95 %,
+   c. internasjonale standarder og relevant vitenskapelig evidens for den relevante kategori A-sykdommen.
 
-**A.2**
+**A.2.**
 
-PRØVETAKING AV DYR TIL LABORATORIEUNDERSØKELSER
+PRØVETAKING AV DYR TIL LABORATORIEUNDERSØKELSE
 
-1. Det skal ved prøvetaking til laboratorieundersøkelser tas hensyn til resultatet av de kliniske undersøkelsene nevnt i punkt A.1 og skal om mulig omfatte dyrene som er nevnt i punkt A.1 nr. 1.
-2. Dersom det ikke er noen åpenbare tegn på sykdom eller skader post mortem som tyder på kategori A-sykdommer, skal det tas stikkprøver i hver epidemiologiske enhet i anlegget, og prøvene skal gjøre det mulig å påvise sykdommen dersom den forekommer.
-3. Dyrene som det skal tas prøver av, arten av de prøvene som skal tas samt prøvetakingsmetoden skal være i samsvar med vedkommende myndighets instruksjoner og med den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Dyrene som det skal tas prøver av, arten av de prøvene som skal tas samt prøvetakingsmetoden skal fastsettes med hensyn til sykdomsprofilen og kriteriene i punkt A.1 nr. 3.
-4. Det minste antallet dyr som det skal tas prøver av, skal være i samsvar med vedkommende myndighets instruksjoner og med den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Det minste antallet dyr som det skal tas prøver av, skal fastsettes med hensyn til kriteriene i punkt A.1 nr. 4 og de testmetodene som brukes.
-5. Når det gjelder viltlevende dyr, skal prøvene tas fra dyr som er skutt, funnet døde eller bevisst fanget i feller, eller innsamles på grunnlag av ikke-invasive metoder som saltsteiner, tyggetau eller lokkestoff. Det minste antallet og arten av prøvene skal fastsettes med hensyn til den viltlevende populasjonens anslåtte størrelse og de relevante kriteriene i punkt A.1 nr. 3 og 4.
+1. Ved prøvetaking til laboratorieundersøkelse skal det tas hensyn til resultatet av de kliniske undersøkelsene nevnt i punkt A.1, og prøvetakingen skal om mulig omfatte dyrene nevnt i punkt A.1 nr. 1.
+2. Dersom det ikke er noen åpenbare tegn på sykdom eller skader post mortem som tyder på kategori A-sykdommer, skal det tas stikkprøver i hver epidemiologiske enhet i anlegget som skal gjøre det mulig å påvise den relevante kategori A-sykdommen dersom den forekommer.
+3. Dyrene som det skal tas prøver av, typen prøver som skal tas, og prøvetakingsmetoden skal være i samsvar med vedkommende myndighets instruksjoner, relevant vitenskapelig evidens for den relevante kategori A-sykdommen, relevant informasjon og veiledning fra Den europeiske unions referanselaboratorier (EURL) og Kommisjonen og den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Dyrene som det skal tas prøver av, typen prøver som skal tas, og prøvetakingsmetoden skal fastsettes ved at det tas hensyn til den relevante kategori A-sykdomsprofilen og kriteriene i punkt A.1 nr. 3.
+4. Det minste antallet dyr som det skal tas prøver av, skal være i samsvar med vedkommende myndighets instruksjoner, relevant vitenskapelig evidens for den relevante kategori A-sykdommen, relevant informasjon og veiledning fra EURL og Kommisjonen og den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Det minste antallet dyr som det skal tas prøver av, skal fastsettes ved at det tas hensyn til kriteriene i punkt A.1 nr. 4 og ytelsen til testene som brukes.
+5. Når det gjelder viltlevende dyr, skal prøvene tas fra dyr som er skutt, funnet døde eller bevisst fanget i feller, eller samles inn ved hjelp av ikke-invasive metoder som saltsteiner, tyggetau eller lokkestoff. Det minste antallet og typen prøver skal fastsettes ved at det tas hensyn til den viltlevende populasjonens anslåtte størrelse og de relevante kriteriene i punkt A.1 nr. 3 og 4.
 
 **A.3.**
 
 PRØVETAKING I ANLEGG SOM SKAL BESØKES
 
-1. Valget av anlegg hvor det skal tas prøver og prøvetakingsmetoden skal være i samsvar med vedkommende myndighets instruksjoner og med den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Ved valget av anlegg hvor det skal tas prøver og prøvetakingsmetoden skal det tas hensyn til sykdomsprofilen og kriteriene i punkt A1 nr. 3.
-2. Det minste antallet anlegg som skal besøkes, skal være i samsvar med vedkommende myndighets instruksjoner og med den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
+Valget av anlegg der det skal tas prøver, det minste antallet anlegg som skal besøkes, og prøvetakingsmetoden skal være i samsvar med vedkommende myndighets instruksjoner, relevant vitenskapelig evidens for den relevante kategori A-sykdommen og den relevante beredskapsplanen nevnt i artikkel 43 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Ved valg av anlegg der det skal tas prøver, og prøvetakingsmetoden skal det tas hensyn til den relevante kategori A-sykdomsprofilen og kriteriene i punkt A1 nr. 3.
 
 **B.**
 
 ****Diagnostiske metoder****
 
-Teknikkene, referansematerialene, standardiseringen av dem og fortolkningen av resultatene av tester som er utført ved hjelp av de relevante diagnostiske metodene for kategori A-sykdommer, skal være i samsvar med artikkel 6 og del III i vedlegg VI til delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689).
+Teknikkene, referansematerialene, standardiseringen av dem og fortolkningen av resultatene av tester som er utført ved hjelp av de relevante diagnostiske metodene for kategori A-sykdommer, skal være i samsvar med artikkel 6 og med del III i vedlegg VI til delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689).
 
 De diagnostiske metodene skal ha som mål å sikre høyest mulig følsomhet ved overvåkingen. Under visse omstendigheter kan denne overvåkingen omfatte bruk av laboratorieundersøkelser for å vurdere tidligere eksponering for sykdommen.
 
@@ -1947,18 +2141,21 @@ De diagnostiske metodene skal ha som mål å sikre høyest mulig følsomhet ved 
 
 ****Transport av prøver****
 
-1. Alle prøver som er tatt for å bekrefte eller utelukke forekomst av en kategori A-sykdom, skal sendes, med korrekt merking og identifisering, til et offisielt laboratorium som er blitt informert om deres ankomst. Disse prøvene skal ledsages av de riktige skjemaene i samsvar med kravene fastsatt av vedkommende myndighet og laboratoriet som skal motta prøvene. Disse skjemaene skal minst omfatte
-   a. opprinnelsesanlegg for de dyrene det er tatt prøver av,
+1. Alle prøver som er tatt for å bekrefte eller utelukke forekomst av en kategori A-sykdom, skal sendes, med korrekt merking og identifisering, til et offisielt laboratorium som er blitt informert om at de kommer. Prøvene skal ledsages av de riktige skjemaene i samsvar med kravene fastsatt av vedkommende myndighet og laboratoriet som skal motta prøvene. Skjemaene skal minst omfatte
+   a. opplysninger om opprinnelsesanlegg for dyrene det er tatt prøver av,
    b. opplysninger om art, alder og kategori av dyrene det er tatt prøver av,
    c. dyrenes kliniske historie, dersom den er tilgjengelig og relevant,
-   d. kliniske tegn og funn post mortem, og
-   e. eventuelle andre relevante opplysninger.
+   d. kliniske tegn og funn post mortem,
+   e. andre relevante opplysninger.
 2. Alle prøver skal
-   a. oppbevares i vanntette og bruddsikre containere og pakninger og i samsvar med gjeldende internasjonale standarder,
+   a. oppbevares i vanntette og bruddsikre beholdere og pakninger og i samsvar med gjeldende internasjonale standarder,
    b. oppbevares ved den mest hensiktsmessige temperaturen og under andre hensiktsmessige forhold under transporten, idet det tas hensyn til faktorer som kan påvirke prøvens kvalitet.
-3. Utsiden av pakningen skal være merket med det mottakende laboratoriets adresse, og følgende opplysninger skal være godt synlig:  
-   *«Patologisk materiale fra dyr. Lett bedervelig. Skjørt. Må ikke åpnes utenfor bestemmelseslaboratoriet.»*
-4. Den ansvarlige personen ved det offisielle laboratoriet som mottar prøvene, skal informeres i god tid om prøvenes ankomst.
+3. Utsiden av pakningen skal være merket med det mottakende laboratoriets adresse, og følgende opplysninger skal være godt synlige:
+
+   «Patologisk materiale fra dyr. Lett bedervelig. Skjørt. Må ikke åpnes utenfor bestemmelseslaboratoriet.»
+4. Den ansvarlige personen ved det offisielle laboratoriet som mottar prøvene, skal informeres i god tid om at prøvene kommer.
+
+◄**M3**
 
 ##### VEDLEGG II OVERVÅKINGSPERIODE
 
@@ -1970,13 +2167,13 @@ De diagnostiske metodene skal ha som mål å sikre høyest mulig følsomhet ved 
 | Infeksjon med kvegpestvirus (RP) | 21 dager |
 | Infeksjon med Rift Valley Fever-virus (RVFV) | 30 dager |
 | Infeksjon med lumpy skin disease-virus (LSD) | 28 dager |
-| Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) (CBPP) | 45 dager |
+| ►**M3** Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) (CBPP) | 90 dager ◄**M3** |
 | Saue- og geitekopper (SPGP) | 21 dager |
 | Infeksjon med småfepestvirus (PPR) | 21 dager |
 | Ondartet lungesyke hos geit (CCPP) | 45 dager |
 | Afrikansk hestepest (AHS) | 14 dager |
 | Infeksjon med *Burkholderia mallei* (snive) | 6 måneder |
-| Klassisk svinepest (CSF) | 15 dager |
+| ►**M3** Klassisk svinepest (CSF) | 25 dager ◄**M3** |
 | Afrikansk svinepest (ASF) | 15 dager |
 | Høypatogen aviær influensa (HPAI) | 21 dager |
 | Infeksjon med Newcastle disease-virus (NCD) | 21 dager |
@@ -1993,7 +2190,13 @@ De diagnostiske metodene skal ha som mål å sikre høyest mulig følsomhet ved 
    b. rengjøringen og desinfiseringen av anlegget etter avlivingen er gjennomført i samsvar med artikkel 15, og
    c. de gjenværende dyrene har gjennomgått en komplementbindingstest, utført med negativt resultat ved en serumfortynning på 1:5 på prøver som er tatt minst seks måneder etter rengjøringen og desinfiseringen nevnt i bokstav b).
 
+►**M3**
+
 ##### VEDLEGG IV FRAMGANGSMÅTER FOR RENGJØRING, DESINFISERING OG OM NØDVENDIG BEKJEMPELSE AV INSEKTER OG GNAGERE
+
+(som nevnt i artikkel 12, 15, 16, 39, 45, 55 og 57)
+
+◄**M3**
 
 (som nevnt i artikkel 12, 15, 16, 39, 45 og 57 i denne forordningen)
 
@@ -2020,7 +2223,11 @@ a. Hele skrotter eller deler av døde holdte dyr av listeførte arter skal sprø
 b. Alt vev og blod fra avliving, slakting eller kontroll post mortem skal omhyggelig samles opp og sluttbehandles.
 c. Så snart de hele skrottene eller delene av døde holdte dyr av listeførte arter er blitt fjernet med sikte på bearbeiding eller sluttbehandling, skal de delene av anleggene der disse dyrene er blitt holdt, samt alle deler av andre bygninger, overflater eller utstyr som er blitt kontaminert under avlivingen eller ved kontrollen post mortem, sprøytes med desinfeksjonsmiddel.
 d. Husdyrgjødsel, herunder nytt og brukt strø, skal gjennombløtes grundig med desinfeksjonsmiddel.
-e. Desinfeksjonsmiddelet skal virke på den behandlede overflaten i minst 24 timer.
+
+   ►**M3**
+e. Desinfeksjonsmiddelet skal virke på den behandlede overflaten i minst 24 timer, med mindre vedkommende myndighet tillater noe annet, idet det tas hensyn til den påkrevde minste kontakttiden angitt av produsenten.
+
+   ◄**M3**
 f. Utstyr, containere, fôringsredskaper, overflater eller andre materialer som kan være kontaminert etter vasking og desinfisering, skal destrueres.
 
 **C.**
@@ -2031,30 +2238,41 @@ Ved endelig rengjøring og desinfisering som fastsatt i artikkel 57, gjelder fø
 
 1. Husdyrgjødsel, herunder nytt og brukt strø, skal fjernes og behandles som følger:
    a. Fast husdyrgjødsel, herunder nytt og brukt strø, skal enten
-      i. gjennomgå en dampbehandling ved en temperatur på minst 70 °C,
-      ii. destrueres ved brenning,
-      iii. graves ned så dypt at dyr ikke kan komme til, eller
-      iv. stables slik at den varmes opp, sprøytes med desinfeksjonsmiddel og stå slik i minst 42 dager, og i dette tidsrommet skal stabelen enten tildekkes eller stables om for å sikre at alle lag varmebehandles.
+
+      ►**M3**
+      i. gjennomgå en dampbehandling ved en temperatur på minst 70 °C i minst 60 minutter,
+
+      ◄**M3**
+      i. destrueres ved brenning,
+      ii. graves ned så dypt at dyr ikke kan komme til, eller
+      iii. stables slik at den varmes opp, sprøytes med desinfeksjonsmiddel og stå slik i minst 42 dager, og i dette tidsrommet skal stabelen enten tildekkes eller stables om for å sikre at alle lag varmebehandles.
    b. Flytende husdyrgjødsel skal lagres i minst 42 dager, og i 60 dager når det gjelder høypatogen aviær influensa, etter den siste tilsetningen av infeksiøst materiale.
 2. Bygninger, overflater og utstyr skal vaskes og rengjøres grundig ved å fjerne gjenværende fett og skitt, og sprøytes med desinfeksjonsmiddel.
-3. Etter sju dager skal anleggene rengjøres og desinfiseres igjen.
+
+►**M3**
+
+1. Etter sju dager, eller tidligere dersom bygningene, overflatene og utstyret har tørket helt etter at aktivitetene som kreves i samsvar med nr. 2, er avsluttet, skal anleggene rengjøres og desinfiseres på nytt.
+
+◄**M3**
+
+►**M3**
 
 ##### VEDLEGG V MINSTERADIUS FOR VERNESONER OG OVERVÅKINGSSONER
 
-(som nevnt i artikkel 21 i denne forordningen)
+(som nevnt i artikkel 21)
 
 Angitt som radius av en sirkel med sentrum i anlegget
 
 | *Kategori A-sykdommer* | *Vernesone* | *Overvåkingssone* |
 | --- | --- | --- |
 | Munn- og klovsyke | 3 km | 10 km |
-| Infeksjon med kvegpestvirus | 3 km | 10 km |
+| Infeksjon med kvegpestvirus | 4 km | 10 km |
 | Infeksjon med Rift Valley Fever-virus | 20 km | 50 km |
 | Infeksjon med lumpy skin disease-virus | 20 km | 50 km |
-| Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) | Anlegg | 3 km |
-| Saue- og geitekopper | 3 km | 10 km |
-| Infeksjon med småfepestvirus | 3 km | 10 km |
-| Ondartet lungesyke hos geit | Anlegg | 3 km |
+| Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) | 1 km | 3 km |
+| Saue- og geitekopper | 5 km | 20 km |
+| Infeksjon med småfepestvirus | 5 km | 20 km |
+| Ondartet lungesyke hos geit | 1 km | 3 km |
 | Afrikansk hestepest | 100 km | 150 km |
 | Infeksjon med *Burkholderia mallei* (snive) | Anlegg | Anlegg |
 | Klassisk svinepest | 3 km | 10 km |
@@ -2064,125 +2282,347 @@ Angitt som radius av en sirkel med sentrum i anlegget
 
 ##### VEDLEGG VI FORBUD I RESTRIKSJONSSONEN
 
-(som nevnt i artikkel 27 i denne forordningen)
+(som nevnt i artikkel 27)
 
-Tabell: Forbud som gjelder aktiviteter med hensyn til dyr av listeførte arter og produkter fra disse dyrene
+Tabell: Forbud mot aktiviteter som gjelder dyr av listeførte arter og produkter fra disse
 
-| ►**M1** *FORBUD SOM GJELDER AKTIVITETER MED HENSYN TIL DYR OG PRODUKTER KNYTTET TIL KATEGORI A-SYKDOMMER[17]* |  | *FMD* | *RP* | *RVFV* | *LSD* | *CBPP* | *SPGP* | *PPR* | *CCPP* | *CSF* | *ASF* | *AHS* | *SNIVE* | *HPAI* | *NCD* |
+| ►**M1** *Forbud mot aktiviteter som gjelder dyr og produkter knyttet til kategori A-sykdommer[20]* |  | *FMD* | *RP* | *RVFV* | *LSD* | *CBPP* | *SPGP* | *PPR* | *CCPP* | *CSF* | *ASF* | *AHS* | *SNIVE* | *HPAI* | *NCD* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Forflytning av holdte dyr av listeførte arter fra anlegg i restriksjonssonen |  | X | X | X | X | X | X | X | X | X | X | X | NA | X | X |
 | Forflytning av holdte dyr av listeførte arter til anlegg i restriksjonssonen |  | X | X | X | X | X | X | X | X | X | X | X | NA | X | X |
 | Gjeninnsetting av vilt av listeførte arter |  | X | X | X | X | X | X | X | X | X | X | X | NA | X | X |
 | Messer, markeder, utstillinger og andre samlinger av holdte dyr av listeførte arter, herunder oppsamling og fordeling av disse artene |  | X | X | X | X | X | X | X | X | X | X | X | NA | X | X |
-| Forflytning av sæd, oocytter og embryoer fra holdte dyr av listeførte arter fra anlegg i restriksjonssonen |  | X | X | X | X[18] | X | X | X | X | X | X | X | NA | NA | NA |
+| Forflytning av sæd, oocytter og embryoer fra holdte dyr av listeførte arter fra anlegg i restriksjonssonen |  | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA |
 | Uttak av sæd, oocytter og embryoer fra holdte dyr av listeførte arter |  | X | X | X | X | X | X | X | X | X | X | NP | NA | NA | NA |
 | Ambulerende kunstig sædoverføring til holdte dyr av listeførte arter |  | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA |
-| Ambulerende naturlig bedekning av holdte dyr av listeførte arter |  | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA |
-| ►**M2** Forflytning av rugeegg til og fra anlegg i restriksjonssonen ◄**M2** |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | X |
-| Forflytning av ferskt kjøtt, unntatt slaktebiprodukter, fra holdte og viltlevende dyr av listeførte arter fra slakterier eller viltbehandlingsanlegg i restriksjonssonen |  | X | X | X | NP | NP | X | X | NP | X | X | NP | NA | X | X |
+| Ambulerende naturlig bedekning for oppdrett av holdte dyr av listeførte arter |  | X | X | X | X | X | X | X | X | X | X | X | NA | NA | NA |
+| Forflytning av rugeegg til og fra anlegg i restriksjonssonen |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | X |
+| Forflytning av ferskt kjøtt, unntatt slaktebiprodukter, fra holdte og viltlevende dyr av listeførte arter fra slakterier eller viltbehandlingsanlegg i restriksjonssonen |  | X | X | X | NP | NP | NP | X | NP | X | X | NP | NA | X | X |
 | Forflytning av slaktebiprodukter fra holdte og viltlevende dyr av listeførte arter fra slakterier eller viltbehandlingsanlegg i restriksjonssonen |  | X | X | X | X | X | X | X | X | X | X | NP | NA | X | X |
 | Forflytning av kjøttprodukter framstilt av ferskt kjøtt fra dyr av listeførte arter fra anlegg i restriksjonssonen |  | X | X | X | NP | NP | NP | X | NP | X | X | NP | NA | X | X |
 | Forflytning av rå melk og råmelk fra holdte dyr av listeførte arter fra anlegg i restriksjonssonen |  | X | X | X | X | NP | X | X | NP | NA | NA | NP | NA | NA | NA |
-| Forflytning av melkeprodukter og råmelkbaserte produkter fra anlegg i restriksjonssonen |  | X | X | X | X | NP | X | X | NP | NA | NA | NP | NA | NA | NA |
+| Forflytning av melkeprodukter og råmelkbaserte produkter fra anlegg i restriksjonssonen |  | X | X | X | NP | NP | NP | X | NP | NA | NA | NP | NA | NA | NA |
 | Forflytning av egg beregnet på konsum fra anlegg i restriksjonssonen |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | X |
 | Forflytning av animalske biprodukter fra holdte dyr av listeførte arter fra anlegg i restriksjonssonen, unntatt hele kropper eller deler av døde dyr | Husdyrgjødsel, herunder nytt og brukt strø | X | X | X | X | NP | X | X | NP | X | X | NP | NA | X | X |
-|  | Huder, skinn, ull, bust og fjør | X | X | X | X | NP | X | X | NP | X | X | NP | NA | X | X |
-|  | Animalske biprodukter unntatt husdyrgjødsel, herunder nytt og brukt strø, og unntatt huder, skinn, ull, bust og fjør | X | X | X | X | X | X | X | X | X | X | X | NA | X | X |
-| ►**M2** Forflytning av fôrmidler av vegetabilsk opprinnelse og strå fra restriksjonssonen ◄**M2** |  | X | X | NP | NP | NP | NP | NP | NP | NP | NP | NP | NA | NP | NP |
+|  | Huder, skinn, ull, bust og fjør | X | X | NP | X | NP | X | X | NP | X | X | NP | NA | X | X |
+|  | Animalske biprodukter unntatt husdyrgjødsel, herunder nytt og brukt strø, og unntatt huder, skinn, ull, bust og fjør | X | X | X | X | X | X | X | X | X | X | NP | NA | X | X |
+| Forflytning av fôrmidler av vegetabilsk opprinnelse og strå fra restriksjonssonen |  | X | X | NP | NP | NP | NP | NP | NP | NP | NP | NP | NA | NP | NP |
 
-MERKNADER
+- NA = ikke relevant.
+- X = forbudt.
+- NP = ikke forbudt.
 
-- NA = ikke relevant
-- X = forbudt
-- NP = ikke forbudt
+##### VEDLEGG VII
 
-◄**M1**
+###### DEL I RISIKOREDUSERENDE BEHANDLINGER FOR PRODUKTER AV ANIMALSK OPPRINNELSE FRA RESTRIKSJONSSONEN
 
-##### VEDLEGG VII RISIKOREDUSERENDE BEHANDLINGER FOR PRODUKTER AV ANIMALSK OPPRINNELSE FRA RESTRIKSJONSSONEN
+(som nevnt i artikkel 27, 33 og 49)
 
-(som nevnt i artikkel 27, 33 og 49 i denne forordningen)
+1. ****Behandling mot munn- og klovsyke****
 
-►**M2**
+   *Kjøtt*
 
-| *Behandling* | *FMD*[19] | *RP* | *RVFV* | *LSD* | *CBPP* | *SPGP* | *PPR* | *CCPP* | *CSF* | *ASF* | *AHS* | *HPAI* | *NCD* |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| *KJØTT* |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Varmebehandling i en hermetisk lukket beholder for å oppnå en F0[20]-verdi på minst 3 | x |  |  |  |  |  | X |  | X | X |  | X | X |
-| Varmebehandling for å oppnå en kjernetemperatur på 80 °C | X |  |  |  |  |  | X |  | X | X |  | X | X |
-| Varmebehandling for å oppnå en kjernetemperatur på 70 °C | X |  |  |  |  |  | X |  | X |  |  | X | X |
-| Varmebehandling (av utbeinet og avfettet kjøtt) for å oppnå en kjernetemperatur på 70 °C i minst 30 minutter | X |  |  |  |  |  | X |  | X | X |  |  |  |
-| I en hermetisk lukket beholder med oppvarming til 60 °C i minst fire timer | X |  |  |  |  |  | X |  | X | X |  |  |  |
-| Kjernetemperatur på 73,9 °C i minst 0,51 sekunder[21] | X |  |  |  |  |  |  |  |  |  |  | X | X |
-| Kjernetemperatur på 70,0 °C i minst 3,5 sekunder[21] |  |  |  |  |  |  |  |  |  |  |  | X | X |
-| Kjernetemperatur på 65,0 °C i minst 42 sekunder[21] |  |  |  |  |  |  |  |  |  |  |  | X | X |
-| Kjernetemperatur på 60 °C i minst 507 sekunder[21] |  |  |  |  |  |  |  |  |  |  |  | X | X |
-| Varmebehandling for å oppnå uttørking med verdier på høyst 0,93 aw og pH på høyst 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Varmebehandling for å oppnå en kjernetemperatur på 65 °C i tilstrekkelig lang tid for å oppnå en pasteuriseringsverdi på minst 40 |  |  |  |  |  |  | X |  |  |  |  |  |  |
-| Naturlig gjæring og modning for ikke-utbeinet kjøtt: minst ni måneder, for å oppnå verdier på høyst 0,93 aw og pH på høyst 6 | X |  |  |  |  |  |  |  | X |  |  |  |  |
-| Naturlig gjæring og modning for utbeinet kjøtt: minst ni måneder, for å oppnå verdier på høyst 0,93 aw og pH på høyst 6 | X |  |  |  |  |  |  |  | X | X |  |  |  |
-| Naturlig gjæring for kammer: minst 140 dager, for å oppnå verdier på høyst 0,93 aw og pH på høyst 6[22] |  |  |  |  |  |  |  |  | X | X |  |  |  |
-| Naturlig gjæring for skinker: minst 190 dager, for å oppnå verdier på høyst 0,93 aw og pH på høyst 6[22] |  |  |  |  |  |  |  |  | X | X |  |  |  |
-| Tørking etter salting av ikke-utbeinet skinke av italiensk type: minst 313 dager[22] |  |  |  |  |  |  |  |  | X |  |  |  |  |
-| Tørking etter salting av ikke-utbeinet skinke og kammer av spansk type[22]: – Iberisk skinke: minst 252 dager – Iberisk bog: minst 140 dager – Iberisk kam: minst 126 dager – Serranoskinke: minst 140 dager | X |  |  |  |  |  |  |  | X | X |  |  |  |
-| Modning av skrotter ved en minstetemperatur på 2 °C i minst 24 timer etter slakting |  |  | X |  |  |  |  |  |  |  |  |  |  |
-| Fjerning av slaktebiprodukter |  |  |  | X | X | X |  | X |  |  |  |  |  |
-| *DYRETARMER* |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Salting med natriumklorid (NaCl), enten tørr eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C | X |  |  | SC[23] |  |  | X |  | X | X |  |  |  |
-| Salting med salt tilsatt fosfat som inneholder 86,5 % NaCl, 10,7 % Na2HPO4 og 2,8 % Na3PO4, enten tørr eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C | X |  |  |  |  |  | X |  | X | X |  |  |  |
-| Salting med natriumklorid (NaCI) i minst 30 dager[24] |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Bleking[24] |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Tørr[24] |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| *MELK* |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Varmebehandling (steriliseringsprosess) for å oppnå en F0-verdi på minst 3 | X |  |  |  | SC[23] |  |  | SC[23] |  |  |  |  |  |
-| Varmebehandling ved ultrahøy temperatur (UHT): minst 132 °C i minst 1 sekund | X |  |  |  |  |  | X |  |  |  |  |  |  |
-| Varmebehandling ved ultrahøy temperatur (UHT): minst 135 °C i et passende tidsrom | X |  |  |  |  |  |  |  |  |  |  |  |  |
-| Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) dersom melkens pH er lavere enn 7, minst 72 °C i minst 15 sekunder | X |  |  |  |  |  | X |  |  |  |  |  |  |
-| Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) dersom melkens pH er minst 7, minst 72 °C i minst 15 sekunder, i to omganger | X |  |  |  |  |  | X |  |  |  |  |  |  |
-| Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST), kombinert med en fysisk behandling for å oppnå en pH-verdi på under 6 i minst én time, eller for å oppnå minst 72 °C, kombinert med uttørking | X |  |  |  |  |  |  |  |  |  |  |  |  |
-| Pasteurisering som består av en enkelt varmebehandling med en virkning som minst tilsvarer den som oppnås ved pasteurisering ved 72 °C i 15 sekunder | X |  | X | X |  | X |  |  |  |  |  |  |  |
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0[21]-verdi på minst 3.
 
-◄**M2**
+   Varmebehandling for å oppnå en kjernetemperatur på minst 80 °C.
 
-| *Behandling* | *HPAI* | *NCD* |
-| --- | --- | --- |
-| *EGG* |  |  |
-| Varmebehandling: – Hele egg:   – 60,0 °C – 188 sekunder   – gjennomkokt – Heleggmasse:   – 60 °C – 188 sekunder   – gjennomkokt   – 61,1 °C – 94 sekunder – Flytende eggehvite:   – 55,6 °C – 870 sekunder   – 56,7 °C – 232 sekunder – Ren eggeplomme:   – 60 °C – 288 sekunder – 10 % saltet eggeplomme:   – 62,2 °C – 138 sekunder – Tørket eggehvite:   – 67 °C – 20 timer   – 54,4 °C – 50,4 timer   – 51,7 °C – 73,2 timer | X |  |
-| Varmebehandling: – Hele egg:   – 55 °C – 2 521 sekunder   – 57 °C – 1 596 sekunder   – 59 °C – 674 sekunder   – gjennomkokt – Flytende eggehvite:   – 55 °C – 2 278 sekunder   – 57 °C – 986 sekunder   – 59 °C – 301 sekunder – 10 % saltet eggeplomme:   – 55 °C – 176 sekunder – Tørket eggehvite:   – 57 °C – 54,0 timer |  | X |
+   Varmebehandling for å oppnå en kjernetemperatur på 70 °C i minst 30 minutter.
+
+   Varmebehandling i en hermetisk forseglet beholder med oppvarming til minst 60 °C i minst fire timer.
+
+   Naturlig gjæring og modning i minst ni måneder for å oppnå verdier på høyst 0,93 aw og pH på høyst 6 i hele produktet.
+
+   Tørking etter salting i minst 182 dager, bare for svinekjøtt.
+
+   *Dyretarmer*
+
+   Salting med natriumklorid (NaCl), enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+
+   Salting med salt tilsatt fosfat som inneholder 86,5 % NaCl, 10,7 % Na2HPO4 og 2,8 % Na3PO4, enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+
+   *Melk*
+
+   Varmebehandling, dvs. steriliseringsprosess, for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling ved ultrahøy temperatur (UHT) ved minst 132 °C i minst ett sekund.
+
+   Dersom melkens pH-verdi er lavere enn 7, varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder.
+
+   Dersom melkens pH-verdi er 7 eller høyere, varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder i to omganger.
+
+   Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C kombinert med en fysisk behandling for å oppnå en pH-verdi på under 6 i minst én time.
+
+   Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C kombinert med uttørking.
+
+1. ****Behandling mot kvegpest****
+
+   Det finnes ingen risikoreduserende behandling mot kvegpest.
+2. ****Behandling mot Rift Valley Fever****
+
+   *Kjøtt uten slaktebiprodukter*
+
+   Modning av skrotter ved en minstetemperatur på 2 °C i minst 24 timer etter slakting.
+
+   *Slaktebiprodukter og kjøtt fra skrotter som ikke er modnet*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+   *Melk*
+
+   Varmebehandling, dvs. steriliseringsprosess, for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder.
+3. ****Behandling mot lumpy skin disease****
+
+   *Slaktebiprodukter*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+   *Dyretarmer*
+
+   Sikker vare.
+
+   *Melk*
+
+   Varmebehandling, dvs. steriliseringsprosess, for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling ved ultrahøy temperatur (UHT) ved minst 132 °C i minst ett sekund.
+
+   Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder.
+
+   Behandling for å oppnå en pH-verdi på under 6 i minst én time.
+4. ****Behandling mot ondartet lungesyke hos storfe****
+
+   *Slaktebiprodukter*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+5. ****Behandling mot saue- og geitekopper****
+
+   *Slaktebiprodukter*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+   *Melk*
+
+   Varmebehandling, dvs. steriliseringsprosess, for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling ved ultrahøy temperatur (UHT) ved minst 132 °C i minst ett sekund.
+
+   Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder.
+
+   Behandling for å oppnå en pH-verdi på under 6 i minst én time.
+6. ****Behandling mot småfepest****
+
+   *Kjøtt*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling for å oppnå en kjernetemperatur på minst 80 °C.
+
+   Varmebehandling for å oppnå en kjernetemperatur på 70 °C i minst 30 minutter.
+
+   Varmebehandling for å oppnå en kjernetemperatur på 65 °C i tilstrekkelig lang tid for å oppnå en pasteuriseringsverdi på minst 40.
+
+   Varmebehandling i en hermetisk forseglet beholder med oppvarming til minst 60 °C i minst 4 timer.
+
+   *Dyretarmer*
+
+   Salting med natriumklorid (NaCl), enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+
+   Salting med salt tilsatt fosfat som inneholder 86,5 % NaCl, 10,7 % Na2HPO4 og 2,8 % Na3PO4, enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+
+   *Melk*
+
+   Varmebehandling, dvs. steriliseringsprosess, for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling ved ultrahøy temperatur (UHT) ved minst 132 °C i minst ett sekund.
+
+   Dersom melkens pH-verdi er lavere enn 7, varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder.
+
+   Dersom melkens pH-verdi er 7 eller høyere, varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C i minst 15 sekunder i to omganger.
+
+   Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C kombinert med en fysisk behandling for å oppnå en pH-verdi på under 6 i minst én time.
+
+   Varmebehandling med kortvarig pasteurisering ved høy temperatur (HTST) ved minst 72 °C kombinert med uttørking.
+7. ****Behandling mot ondartet lungesyke hos geit****
+
+   *Slaktebiprodukter*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+8. ****Behandling mot klassisk svinepest****
+
+   *Kjøtt*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling for å oppnå en kjernetemperatur på minst 80 °C.
+
+   Varmebehandling for å oppnå en kjernetemperatur på 70 °C i minst 30 minutter.
+
+   Varmebehandling i en hermetisk forseglet beholder med oppvarming til minst 60 °C i minst fire timer.
+
+   Naturlig gjæring og modning i minst ni måneder (unntatt for kammer: minst 140 dager og for skinker: minst 190 dager) for å oppnå verdier på høyst 0,93 aw og pH på høyst 6.
+
+   Tørking etter salting i minst 182 dager.
+
+   *Dyretarmer*
+
+   Salting med natriumklorid (NaCl), enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+
+   Salting med salt tilsatt fosfat som inneholder 86,5 % NaCl, 10,7 % Na2HPO4 og 2,8 % Na3PO4, enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+
+   Salting med salt tilsatt sitrat som inneholder 89,2 % NaCl, 8,9 % trinatriumsitratdihydrat og 1,9 % sitronsyremonohydrat (vekt/vekt/vekt) med pH 4,5, i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+9. ****Behandling mot afrikansk svinepest****
+
+   *Kjøtt*
+
+   Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+   Varmebehandling for å oppnå en kjernetemperatur på minst 80 °C.
+
+   Varmebehandling for å oppnå en kjernetemperatur på minst 70 °C i minst 30 minutter.
+
+   Varmebehandling i en hermetisk forseglet beholder med oppvarming til minst 60 °C i minst fire timer.
+
+   For utbeinet kjøtt: Naturlig gjæring og modning i minst ni måneder (unntatt for kammer: minst 140 dager og for skinker: minst 190 dager) for å oppnå verdier på høyst 0,93 aw og pH på høyst 6.
+
+   Tørking etter salting i minst 182 dager.
+
+   *Dyretarmer*
+
+   Salting med natriumklorid (NaCl), enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+
+   Salting med salt tilsatt fosfat som inneholder 86,5 % NaCl, 10,7 % Na2HPO4 og 2,8 % Na3PO4, enten i tørrform eller som mettet saltlake (aw < 0,80), i en sammenhengende periode på minst 30 dager ved en omgivelsestemperatur på minst 20 °C.
+10. ****Behandling mot afrikansk hestepest****
+
+    Kjøtt, dyretarmer og melk er sikre varer.
+11. ****Behandling mot høypatogen aviær influensa****
+
+    *Kjøtt*
+
+    Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+    Varmebehandling for å oppnå en kjernetemperatur på minst 70 °C.
+
+    Varmebehandling for å oppnå en kjernetemperatur på minst 65 °C i minst 42 sekunder.
+
+    Varmebehandling for å oppnå en kjernetemperatur på minst 60 °C i minst 507 sekunder.
+
+    *Egg*
+
+    Varmebehandling der produktets kjernetemperaturer når minst den angitte verdien i minst den angitte tiden:
+
+    Hele egg:
+    - Gjennomkokt
+    - 60 °C – 188 sekunder
+
+    Heleggmasse:
+    - Gjennomkokt
+    - 61,1 °C – 94 sekunder
+    - 60 °C – 188 sekunder
+
+    Flytende eggehvite:
+    - 56,7 °C – 232 sekunder
+    - 55,6 °C – 870 sekunder
+
+    Ren eggeplomme:
+    - 60 °C – 288 sekunder
+
+    10 % saltet eggeplomme:
+    - 62,2 °C – 138 sekunder
+
+    Tørket eggehvite:
+    - 67 °C – 20 timer
+    - 54,4 °C – 513 timer
+12. ****Behandling mot Newcastle disease****
+
+    *Kjøtt*
+
+    Varmebehandling i en hermetisk lukket beholder for å oppnå en F0-verdi på minst 3.
+
+    Varmebehandling for å oppnå en kjernetemperatur på minst 70 °C.
+
+    Varmebehandling for å oppnå en kjernetemperatur på 60 °C i minst 507 sekunder.
+
+    Varmebehandling for å oppnå en kjernetemperatur på 57,8 °C i minst 63 minutter og 18 sekunder.
+
+    *Egg*
+
+    Varmebehandling der produktets kjernetemperaturer når minst den angitte verdien i minst den angitte tiden:
+
+    Hele egg:
+    - Gjennomkokt
+    - 59 °C – 674 sekunder
+    - 57 °C – 1 596 sekunder
+    - 55 °C – 2 521 sekunder
+
+    Berikede egg:
+    - 62,2 °C – 3 minutter og 30 sekunder
+    - 61,1 °C – 6 minutter og 12 sekunder
+
+    Sukrede/saltede egg:
+    - 63,3 °C – 3 minutter og 30 sekunder
+    - 62,2 °C – 6 minutter og 12 sekunder
+
+    Flytende eggehvite:
+    - 59 °C – 301 sekunder
+    - 57 °C – 986 sekunder
+    - 55 °C – 2 278 sekunder
+
+    Ren eggeplomme:
+    - 61,1 °C – 3 minutter og 30 sekunder
+    - 60 °C – 6 minutter og 12 sekunder
+
+    10 % saltet eggeplomme:
+    - 55 °C – 176 sekunder
+
+    Tørket eggehvite:
+    - 57 °C – 50 timer og 24 minutter
+
+###### DEL II METODER FOR Å REDUSERE RISIKOEN FOR SPREDNING AV KATEGORI A-SYKDOMMER FOR ANIMALSKE BIPRODUKTER OG AVLEDEDE PRODUKTER FRA RESTRIKSJONSSONEN
+
+(som nevnt i artikkel 27, 35, 37, 51 og 53)
+
+Følgende metoder for behandling, omdanning eller bearbeiding som beskrevet i følgende kapitler og vedlegg i forordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142):
+
+1. Bearbeiding av avledede produkter med standardmetoder for bearbeiding 1–5 i som omhandlet i vedlegg IV kapittel III.
+2. Omdanning eller kompostering ved hjelp av standardparametrer for omdanning for omdanning til biogass eller kompostering som omhandlet i vedlegg V kapittel III avsnitt 1.
+3. Dobbel varmebehandling for bearbeiding av melkebaserte produkter eller produkter framstilt av melk som omhandlet i vedlegg X kapittel II avsnitt 4 del 1 punkt B.
+4. Varmebehandling for bearbeiding av husdyrgjødsel som omhandlet i vedlegg XI kapittel I avsnitt 2 bokstav b).
+5. Varmebehandling for framstilling av fôr til kjæledyr (dvs. bearbeidet fôr til kjæledyr, tyggesaker til hunder og animalske smaksforsterkere) som omhandlet i vedlegg XIII kapittel II nr. 3 bokstav a) og nr. 3 bokstav b) punkt i), ii) og iii).
+6. Behandling av blodprodukter fra hestedyr ved en av behandlingene etterfulgt av en effektivitetskontroll som omhandlet i vedlegg XIII kapittel IV nr. 2 bokstav b) punkt ii).
+7. Behandling av huder og skinn som omhandlet i vedlegg I nr. 28 og behandling av huder og skinn som omhandlet i vedlegg XIII kapittel V punkt C2.
+8. Behandling eller bearbeiding av jakttrofeer som omhandlet i vedlegg XIII kapittel VI punkt C.
+9. Behandling av grisebust som omhandlet i vedlegg XIII kapittel VII punkt A2 bokstav a).
+10. Behandling av ull og hår som omhandlet i vedlegg XIII kapittel VII punkt B tredje ledd.
+11. Behandling av fjør og dun som omhandlet i vedlegg XIII kapittel VII punkt C.
+12. Behandling av fettderivater som omhandlet i vedlegg XIII kapittel XI nr. 1 og 2.
+
+◄**M3**
 
 ##### VEDLEGG VIII ►M2 RISIKOREDUSERENDE BEHANDLINGER FOR PRODUKTER AV IKKE-ANIMALSK OPPRINNELSE FRA RESTRIKSJONSSONEN ◄M2
 
 (som nevnt i artikkel 36 og 52 i denne forordningen)
 
-| *Behandling* | *FMD[25]* | *RP* |
+| *Behandling* | *FMD[22]* | *RP* |
 | --- | --- | --- |
 | Varmebehandling ved en temperatur på minst 80 °C i minst 10 minutter, damp i et lukket kammer | X | X |
-| Lagring i pakninger eller baller under tak i lokaler som ligger minst 2 km fra det nærmeste utbruddet, og ingen utsendelse fra lokalene finner sted før det har gått minst tre måneder etter at rengjøring og desinfisering er gjennomført som fastsatt i artikkel 15 | X | X |
+| ►**M3** Lagring i pakninger eller baller under tak i lokaler som ligger minst to km fra det nærmeste utbruddet, og ingen utsendelse av fôrmidler av vegetabilsk opprinnelse og strå fra lokalene finner sted før det har gått minst fire måneder etter at det er gjennomført rengjøring og desinfisering i samsvar med artikkel 15. | X | X ◄**M3** |
 
-##### VEDLEGG IX MERKING AV FERSKT KJØTT FRA VERNESONEN
+►**M3**
 
-(som nevnt i artikkel 33 og 49 i denne forordningen)
+##### VEDLEGG IX MERKING AV FERSKT KJØTT FRA RESTRIKSJONSSONEN
 
-1. Merkingen som skal påføres ferskt kjøtt fra fjørfe som kommer fra vernesonen, og som ikke er beregnet på en annen medlemsstat i henhold til artikkel 33 nr. 1 bokstav b), skal oppfylle følgende krav:
-   a. Form og innhold:
+(Særlige stempel- eller identifikasjonsmerker)
 
-      «XY» viser til den relevante landkoden fastsatt i avsnitt I del B nr. 6 i vedlegg II til forordning (EF) nr. 853/2004, og «1234» viser til anleggets godkjenningsnummer nevnt i avsnitt I del B nr. 7 i vedlegg II til forordning (EF) nr. 853/2004.
-   b. Mål:
-      - «XY»: bredde 8 mm.
-      - «1234»: bredde 11 mm.
-      - Ytre diameter minst 30 mm.
-      - Kvadratets strektykkelse: 3 mm.
-2. Merkingen som skal påføres ferskt kjøtt beregnet på behandling i et foredlingsanlegg i samsvar med artikkel 33 nr. 2 bokstav a), skal bestå av enten
-   a. identifikasjonsmerket fastsatt i forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853) med et diagonalt kryss i tillegg bestående av to rette linjer som krysser hverandre midt i stempelet, men på en slik måte at opplysningene på dette fortsatt er lett leselige, eller
-   b. et enkelt ovalt stempel som er 6,5 cm bredt og 4,5 cm høyt, som skal ha følgende opplysninger med lett leselige bokstaver:
-      - I den øvre delen, medlemsstatens fulle navn eller ISO-kode med store bokstaver.
-      - I midten, slakteriets godkjenningsnummer.
-      - Nederst, ett av følgende initialpar: CE, EC, EF, EG, EK, EY, EO, ES, EU, EB, WE eller EZ.
-      - To rette linjer som krysser hverandre midt i stempelet på en slik måte at opplysningene ikke blir uleselige.
-      - Bokstavene skal være minst 0,8 cm høye og tallene minst 1 cm høye.
+(som nevnt i artikkel 33 og 49)
+
+1. Det særlige identifikasjonsmerket som skal påføres ferskt kjøtt fra fjørfe som kommer fra vernesonen, og som ikke er beregnet på en annen medlemsstat som nevnt i artikkel 33 nr. 1 bokstav b) i denne forordningen, skal være identifikasjonsmerket nevnt i artikkel 5 nr. 1 bokstav b) i forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853) med to ekstra diagonale parallelle linjer samtidig som opplysningene på merket er fullt ut leselige.
+2. Det særlige stempelmerket eller, dersom det er relevant, det særlige identifikasjonsmerket som skal påføres ferskt kjøtt beregnet på behandling i et foredlingsanlegg i samsvar med artikkel 33 nr. 2 bokstav a) og artikkel 49 nr. 2 bokstav a) i denne forordningen, skal bestå av stempelmerket nevnt i artikkel 48 og [vedlegg II til gjennomføringsforordning (EU) 2019/627](https://lovdata.no/eu/32019r0627/vedleggII) eller, dersom det er relevant, identifikasjonsmerket nevnt i avsnitt I i [vedlegg II til forordning (EF) nr. 853/2004](https://lovdata.no/eu/32004r0853/vedleggII), med et ekstra diagonalt kryss bestående av to rette linjer som krysser hverandre i midten av stempelet, samtidig som opplysningene på merket er fullt ut leselige.
 
 ##### VEDLEGG X VARIGHET AV TILTAKENE I VERNESONEN
 
-(som nevnt i artikkel 39 i denne forordningen)
+(som nevnt i artikkel 39)
 
 | *Kategori A-sykdommer* | *Minste varighet av tiltak i vernesonen (artikkel 39 nr. 1)* | *Ytterligere periode med overvåkingstiltak i vernesonen (artikkel 39 nr. 3)* |
 | --- | --- | --- |
@@ -2190,20 +2630,20 @@ MERKNADER
 | Infeksjon med kvegpestvirus | 21 dager | 9 dager |
 | Infeksjon med Rift Valley Fever-virus | 30 dager | 15 dager |
 | Infeksjon med lumpy skin disease-virus | 28 dager | 17 dager |
-| Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) | 45 dager | Ikke relevant |
+| Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) | 90 dager | Ikke relevant |
 | Saue- og geitekopper | 21 dager | 9 dager |
-| Infeksjon med småfepestvirus | 21 dager | 9 dager |
+| Infeksjon med småfepestvirus | 21 dager | 12 dager |
 | Ondartet lungesyke hos geit | 45 dager | Ikke relevant |
 | Afrikansk hestepest | 12 måneder | Ikke relevant |
 | Infeksjon med *Burkholderia mallei* (snive) | 6 måneder | Ikke relevant |
-| Klassisk svinepest | 15 dager | 15 dager |
+| Klassisk svinepest | 25 dager | 15 dager |
 | Afrikansk svinepest | 15 dager | 15 dager |
 | Høypatogen aviær influensa | 21 dager | 9 dager |
 | Infeksjon med Newcastle disease-virus | 21 dager | 9 dager |
 
 ##### VEDLEGG XI VARIGHET AV TILTAKENE I OVERVÅKINGSSONEN
 
-(som nevnt i artikkel 55 og 56 i denne forordningen)
+(som nevnt i artikkel 55 og 56)
 
 | *Kategori A-sykdommer* | *Minste varighet av tiltak i overvåkingssonen* |
 | --- | --- |
@@ -2211,32 +2651,38 @@ MERKNADER
 | Infeksjon med kvegpestvirus | 30 dager |
 | Infeksjon med Rift Valley Fever-virus | 45 dager |
 | Infeksjon med lumpy skin disease-virus | 45 dager |
-| Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) | 45 dager |
+| Infeksjon med *Mycoplasma mycoides* subsp. *mycoides SC* (ondartet lungesyke hos storfe) | 90 dager |
 | Saue- og geitekopper | 30 dager |
-| Infeksjon med småfepestvirus | 30 dager |
+| Infeksjon med småfepestvirus | 33 dager |
 | Ondartet lungesyke hos geit | 45 dager |
 | Afrikansk hestepest | 12 måneder |
 | Infeksjon med *Burkholderia mallei* (snive) | Ikke relevant |
-| Klassisk svinepest | 30 dager |
+| Klassisk svinepest | 40 dager |
 | Afrikansk svinepest | 30 dager |
 | Høypatogen aviær influensa | 30 dager |
 | Infeksjon med Newcastle disease-virus | 30 dager |
 
+◄**M3**
+
 ##### VEDLEGG XII PRØVETAKINGSMETODER OG DIAGNOSTISKE METODER FOR KATEGORI A-SYKDOMMER HOS AKVATISKE DYR
 
 1. Følgende gjelder for klinisk undersøkelse og prøvetaking:
-   a. Den kliniske undersøkelsen og prøvetakingen til laboratorieundersøkelser skal omfatte
-      i. akvakulturdyr av listeførte arter som viser kliniske tegn på den aktuelle kategori A-sykdommen, og
-      ii. akvakulturdyr som nylig har dødd, trolig som følge av den mistenkte/bekreftede kategori A-sykdommen, og
-      iii. akvakulturdyr med epidemiologisk forbindelse til et mistenkt eller bekreftet tilfelle av en kategori A-sykdom.
-   b. Minste antall prøver som skal tas:
 
-      |  | *Scenario* |  |  |  |
-      | --- | --- | --- | --- | --- |
-      | *Type dyr* | *Rapportering av økt dødelighet* | *Innførsel av smittede dyr* | *Observerte kliniske tegn eller tegn post mortem* | *Mistanke på grunnlag av andre omstendigheter* |
-      | Bløtdyr (hele dyret) | 30 | 30 | – | 150 |
-      | Krepsdyr | 10 |  | 10 | 150 |
-      | Fisk | – | – | 10 | 30 |
+   ►**M3**
+   a. Den kliniske undersøkelsen og prøvetakingen til laboratorieundersøkelse skal, alt etter hva som er relevant, omfatte
+      i. akvakulturdyr av listeførte arter som viser kliniske tegn på den aktuelle kategori A-sykdommen,
+      ii. akvakulturdyr som nylig har dødd, trolig som følge av den mistenkte eller bekreftede kategori A-sykdommen,
+      iii. akvakulturdyr som er mistenkt for å være smittet med en kategori A-sykdom.
+   b. Det minste antallet prøver som skal tas, er angitt i følgende tabell:
+
+      |  | *Scenario* |  |  |
+      | --- | --- | --- | --- |
+      | *Type dyr* | *Rapportering av økt dødelighet* | *Observerte kliniske tegn eller tegn post mortem* | *Mistanke basert på epidemiologisk forbindelse eller andre omstendigheter* |
+      | Bløtdyr (hele dyret) | 30 | – | 150 |
+      | Krepsdyr | 30 | 10 | 150 |
+      | Fisk | 30 | 10 | 150 |
+
+      ◄**M3**
    c. Følgende ytterligere kriterier gjelder ved prøvetaking av bløtdyr:
       i. Dyr som mistenkes å være smittet, skal velges ut for prøvetaking. Dersom det forekommer listeførte arter i den dyrepopulasjonen som berøres av mistanken, skal de velges ut for prøvetaking.
       ii. Dersom det forekommer svake bløtdyr, bløtdyr med åpne skall eller nylig døde bløtdyr, men som ikke har gått i oppløsning, skal slike bløtdyr velges først. Dersom det ikke forekommer slike bløtdyr, skal de utvalgte bløtdyrene omfatte de eldste friske bløtdyrene.
@@ -2316,38 +2762,53 @@ Overvåkingsordning som omfatter helsebesøk og prøvetaking i anlegg og grupper
 | Infeksjon med Taura-syndromvirus | 2 | 2 | 150 | Den tiden av året når vanntemperaturen forventes å være høyest | 2 måneder |
 | Infeksjon med Yellow head disease-virus | 2 | 2 | 150 | Den tiden av året når vanntemperaturen forventes å være høyest | 2 måneder |
 
-Tabell 2  
-Særlig ordning for overvåking som omfatter helsebesøk og prøvetaking i anlegg for epizootisk hematopoietisk nekrose (EHN) hos akvatiske dyr[26]
+►**M3**
 
-| *Type anlegg* | *Antall helsekontroller per år (2 år)* | *Antall prøvetakinger per år (2 år)* | *Antall fisk i prøven* |  |
+Tabell 2
+
+**1.**
+
+Særlig ordning for overvåking som omfatter helsebesøk og prøvetaking i anlegg for epizootisk hematopoietisk nekrose (EHN) hos akvakulturdyr[24]
+
+| *Type anlegg* | *Antall helsebesøk per år* | *Antall prøvetakinger per år* | *Antall fisk i prøven* |  |
 | --- | --- | --- | --- | --- |
-|  |  |  | Antall fisk i vekst | Antall stamfisk[27] |
-| a. Anlegg med stamfisk | 2 | 2 | 150 (første og andre kontroll) | 150 (første eller andre kontroll) |
-| b. Anlegg med utelukkende stamfisk | 2 | 1 | 0 | 150[27] (første eller andre kontroll) |
-| c. Anlegg uten stamfisk | 2 | 2 | 150 (første og andre kontroll) | 0 |
+|  |  |  | Antall fisk i vekst | Antall stamfisk[23] |
+| a. Anlegg med stamfisk | 2 | 2 | 150 (første og andre besøk) | 150 (første eller andre besøk) |
+| b. Anlegg med utelukkende stamfisk | 2 | 1 | 0 | 150 (første eller andre besøk) |
+| c. Anlegg uten stamfisk | 2 | 2 | 150 (første og andre besøk) | 0 |
 | Høyeste antall fisk per samleprøve: 10 |  |  |  |  |
 
 **2.**
 
-**Varighet av bekjempelsestiltakene i overvåkingssonen**
+Varighet av bekjempelsestiltakene i overvåkingssonen
 
 | *Kategori A-sykdom* | *Minste overvåkingstid* |
 | --- | --- |
-| Infeksjon med*Microcytos mackini* | 3 år |
+| Infeksjon med *Microcytos mackini* | 3 år |
 | Infeksjon med *Perkinsus marinus* | 3 år |
 | Infeksjon med Taura-syndromvirus | 2 år |
 | Infeksjon med Yellow head disease-virus | 2 år |
-| *Epizootisk hematopoietisk nekrose* | 2 år |
+| Epizootisk hematopoietisk nekrose | 2 år |
+
+◄**M3**
 
 Når overvåkingsperioden er utløpt og det ikke er blitt påvist noen ny infeksjon med den aktuelle kategori A-sykdommen, skal tiltakene i overvåkingssonen oppheves som fastsatt i artikkel 101 i denne forordningen.
 
+►**M3**
+
+◄**M3**
+
 ### Forordning [(EU) 2023/361](https://lovdata.no/eu/32023r0361) om vaksinasjon av landdyr og akvatiske dyr
 
-*Tilføyd ved forskrift [29 nov 2023 nr. 1956](https://lovdata.no/forskrift/2023-11-29-1956).*
+*Tilføyd ved forskrift [29 nov 2023 nr. 1956](https://lovdata.no/forskrift/2023-11-29-1956), endret ved forskrift [10 des 2026 nr. 2784](https://lovdata.no/forskrift/2026-12-10-2784).*
 
-Nedenfor gjengis til informasjon norsk oversettelse av forordning [(EU) 2023/361](https://lovdata.no/eu/32023r0361). Dette er grunnrettsakten.
+Nedenfor gjengis til informasjon norsk oversettelse forordning [(EU) 2023/361](https://lovdata.no/eu/32023r0361). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EU) 2026/1073](https://lovdata.no/eu/32026r1073). Alle endringene av grunnrettsakten er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2023/361](https://lovdata.no/eu/32023r0361) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for bruk av visse legemidler til dyr med henblikk på forebygging og bekjempelse av visse listeførte sykdommer
+
+som endret ved
+
+- ►**M1** Forordning [(EU) 2026/1073](https://lovdata.no/eu/32026r1073) av 6. mars 2026
 
 #### Delegert kommisjonsforordning [(EU) 2023/361](https://lovdata.no/eu/32023r0361) av 28. november 2022 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for bruk av visse legemidler til dyr med henblikk på forebygging og bekjempelse av visse listeførte sykdommer
 
@@ -2355,19 +2816,19 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til [traktaten om Den europeiske unions virkemåte](https://lovdata.no/eu/12016e),
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[28], særlig artikkel 47 nr. 1, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[25], særlig artikkel 47 nr. 1, og
 
 ut fra følgende betraktninger:
 
-1. Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter regler for forebygging og bekjempelse av dyresykdommer som kan overføres til dyr eller mennesker, blant annet regler for bevissthet om, beredskap mot og bekjempelse av sykdom. Særlig fastsettes det i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) sykdomsspesifikke regler for forebygging og bekjempelse av sykdommer nevnt i forordningens artikkel 5. Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter også at disse sykdomsspesifikke reglene gjelder for dyrearter og grupper av dyrearter som utgjør en betydelig risiko for spredning av bestemte sykdommer, og som er listeført som dette i Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[29].
+1. Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter regler for forebygging og bekjempelse av dyresykdommer som kan overføres til dyr eller mennesker, blant annet regler for bevissthet om, beredskap mot og bekjempelse av sykdom. Særlig fastsettes det i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) sykdomsspesifikke regler for forebygging og bekjempelse av sykdommer nevnt i forordningens artikkel 5. Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter også at disse sykdomsspesifikke reglene gjelder for dyrearter og grupper av dyrearter som utgjør en betydelig risiko for spredning av bestemte sykdommer, og som er listeført som dette i Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[26].
 2. I samsvar med artikkel 46 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) kan medlemsstatene treffe hensiktsmessige og nødvendige tiltak som gjelder bruk av legemidler til dyr for listeførte sykdommer for å sikre at forebyggingen og bekjempelsen av disse sykdommene skjer så effektivt som mulig. Visse legemidler til dyr kan påvirke påvisning og diagnostisering av sykdommer og dermed forebyggingen og kontrollen av dem. Dette er særlig relevant for de listeførte sykdommene som er underlagt strengere tiltak for forebygging og bekjempelse i samsvar med forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Det er nødvendig å identifisere de legemidlene til dyr som det må utarbeides utfyllende regler for i henhold til artikkel 47 i nevnte forordning, og å fastsette restriksjoner på eller forbud mot bruk av dem for å sikre trygg og effektiv forebygging og bekjempelse av visse listeførte sykdommer.
 3. I gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) fastsettes definisjonene av kategori A-, B-, C-, D- og E-sykdommer, med utgangspunkt i reglene for forebygging og bekjempelse av sykdommer i artikkel 9 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). De listeførte sykdommene nevnt i artikkel 5 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som normalt ikke forekommer i Unionen, og som det må treffes umiddelbare utryddelsestiltak for så snart de påvises («kategori A-sykdommer»), er underlagt særlige regler fastsatt i forordningens artikkel 9 nr. 1 bokstav a). For å unngå de potensielt ødeleggende virkningene av kategori A-sykdommer på dyrehelsen i Unionen er det nødvendig å harmonisere reglene for hvordan medlemsstatene kan bruke legemidler til dyr for å forebygge og bekjempe disse sykdommene. Disse reglene bør ha som mål å sikre effektiv forebygging av kategori A-sykdommer og umiddelbar utryddelse av dem ved et eventuelt utbrudd, samt å hindre at bruken av legemidlene til dyr utgjør en risiko for spredning av disse sykdommene.
 4. Det er nødvendig å fastsette regler som utfyller reglene om bevissthet om og beredskap mot sykdom fastsatt i del III avdeling I kapittel 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) for visse listeførte sykdommer, særlig reglene for bruk av legemidler til dyr til forebygging og bekjempelse av sykdom. Disse utfyllende reglene og reglene fastsatt i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er nært forbundet med hverandre og bør anvendes parallelt.
 5. Ettersom både landdyr og akvatiske dyr kan bli rammet av kategori A-sykdommer som er listeført i samsvar med artikkel 5 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), bør visse generelle regler fastsatt i denne forordningen omfatte landdyr og akvatiske dyr. Dette vil hjelpe medlemsstater som står overfor en overhengende fare for spredning av en kategori A-sykdom på sitt territorium, til om nødvendig å reagere umiddelbart innenfor en harmonisert ramme. Dette er særlig viktig for akvatiske dyr, ettersom sykdomsspesifikke regler for bruk av vaksiner mot kategori A-sykdommer, på grunn av mangel på vitenskapelig kunnskap i kombinasjon med mangel på erfaring med og tilgang til vaksiner mot akvatiske kategori A-sykdommer, for øyeblikket bare kan utvikles for landdyr.
 6. De listeførte sykdommene nevnt i artikkel 5 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som skal bekjempes i alle medlemsstater, med mål om at de skal utryddes i hele Unionen («kategori B-sykdommer»), er underlagt særlige regler fastsatt i forordningens artikkel 9 nr. 1 bokstav b). Det er derfor nødvendig å harmonisere reglene for hvordan medlemsstatene kan bruke visse legemidler til dyr til dette formålet. Disse reglene bør ha som mål å sikre effektiv utryddelse av kategori B-sykdommer uten at et legemiddel til dyr virker forstyrrende inn på påvisnings- og diagnostiseringsarbeidet.
-7. For listeførte sykdommer nevnt i artikkel 5 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som har betydning for enkelte medlemsstater, og som det er nødvendig å innføre tiltak mot for å forhindre spredning til deler av Unionen som er offisielt sykdomsfrie, eller som har utryddelsesprogrammer for de aktuelle listeførte sykdommene, som nevnt i forordningens artikkel 9 nr. 1 bokstav c) («kategori C-sykdommer»), er det fastsatt regler for bruk av visse legemidler til dyr, særlig for bruk av vaksiner i forbindelse med utryddelsesprogrammer, i delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[30]. For listeførte sykdommer nevnt i artikkel 5 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som det er nødvendig å innføre tiltak mot for å forhindre spredning i forbindelse med innførsel til Unionen eller forflytning mellom medlemsstater, som nevnt i forordningens artikkel 9 nr. 1 bokstav d) («kategori D-sykdommer»), er det fastsatt regler for bruk av visse legemidler til dyr ved forflytning av dyr innenfor Unionen i delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688)[31]. Det er derfor ikke nødvendig å gjenta disse reglene i denne forordningen.
+7. For listeførte sykdommer nevnt i artikkel 5 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som har betydning for enkelte medlemsstater, og som det er nødvendig å innføre tiltak mot for å forhindre spredning til deler av Unionen som er offisielt sykdomsfrie, eller som har utryddelsesprogrammer for de aktuelle listeførte sykdommene, som nevnt i forordningens artikkel 9 nr. 1 bokstav c) («kategori C-sykdommer»), er det fastsatt regler for bruk av visse legemidler til dyr, særlig for bruk av vaksiner i forbindelse med utryddelsesprogrammer, i delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[27]. For listeførte sykdommer nevnt i artikkel 5 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som det er nødvendig å innføre tiltak mot for å forhindre spredning i forbindelse med innførsel til Unionen eller forflytning mellom medlemsstater, som nevnt i forordningens artikkel 9 nr. 1 bokstav d) («kategori D-sykdommer»), er det fastsatt regler for bruk av visse legemidler til dyr ved forflytning av dyr innenfor Unionen i delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688)[28]. Det er derfor ikke nødvendig å gjenta disse reglene i denne forordningen.
 8. I samsvar med artikkel 46 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) skal medlemsstatene treffe hensiktsmessige forebyggende tiltak for å verne dyrehelsen og folkehelsen når legemidler til dyr brukes i vitenskapelige undersøkelser, eller når de utvikles og prøves under kontrollerte forhold. Det er nødvendig å legge til rette for forskning og innovasjon når det gjelder utvikling av mer effektive og tryggere legemidler til dyr for å forebygge og bekjempe listeførte sykdommer. Reglene fastsatt i denne forordningen bør derfor ikke få anvendelse på bruk av legemidler til dyr i forbindelse med vitenskapelige undersøkelser eller med henblikk på utvikling og testing av dem under kontrollerte forhold for å verne dyrs og menneskers helse, for å unngå unødige byrder som kan påvirke utviklingen av nye muligheter, tatt i betraktning de særlige risikoreduserende forholdene som legemidler til dyr brukes under i slike tilfeller.
-9. Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006)[32] fastsetter regler for omsetning, tilvirkning, import, eksport, utlevering, distribusjon, legemiddelovervåking, kontroll og bruk av legemidler til dyr. Forordningen fastsetter en definisjon av legemiddel til dyr og definisjoner av visse kategorier av legemidler til dyr. Den fastsetter også på hvilke vilkår en vedkommende myndighet kan tillate bruk av et immunologisk legemiddel til dyr som ikke er godkjent i Unionen. Reglene fastsatt i denne forordningen bør være i samsvar med nevnte definisjoner og med kravene fastsatt i forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) for omsetning, tilvirkning, import, eksport, utlevering, distribusjon, legemiddelovervåking, kontroll og bruk av legemidler til dyr. Videre bør reglene fastsatt i denne forordningen bare ta sikte på å fastsette særlige vilkår for hensiktsmessig bruk eller forbud mot bruk av legemidler til dyr for å forebygge og bekjempe kategori A-sykdommer og visse kategori B-sykdommer i Unionen, uavhengig av legemidlenes opprinnelse, markedsføringstillatelse eller andre egenskaper.
+9. Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006)[29] fastsetter regler for omsetning, tilvirkning, import, eksport, utlevering, distribusjon, legemiddelovervåking, kontroll og bruk av legemidler til dyr. Forordningen fastsetter en definisjon av legemiddel til dyr og definisjoner av visse kategorier av legemidler til dyr. Den fastsetter også på hvilke vilkår en vedkommende myndighet kan tillate bruk av et immunologisk legemiddel til dyr som ikke er godkjent i Unionen. Reglene fastsatt i denne forordningen bør være i samsvar med nevnte definisjoner og med kravene fastsatt i forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) for omsetning, tilvirkning, import, eksport, utlevering, distribusjon, legemiddelovervåking, kontroll og bruk av legemidler til dyr. Videre bør reglene fastsatt i denne forordningen bare ta sikte på å fastsette særlige vilkår for hensiktsmessig bruk eller forbud mot bruk av legemidler til dyr for å forebygge og bekjempe kategori A-sykdommer og visse kategori B-sykdommer i Unionen, uavhengig av legemidlenes opprinnelse, markedsføringstillatelse eller andre egenskaper.
 10. I samsvar med artikkel 47 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) kan Kommisjonen vedta regler, når dette er hensiktsmessig og nødvendig, for å forby bruk av et bestemt legemiddel til dyr for en spesifikk sykdom. Kvegpest er erklært som en globalt utryddet sykdom av Verdens dyrehelseorganisasjon (WOAH, grunnlagt som OIE), og all vaksinasjon mot kvegpest er avsluttet over hele verden. Vaksinasjon mot kvegpest bør derfor forbys ved denne forordningen.
 11. I tillegg gir de nåværende tilgjengelige vaksinene mot infeksjon med *Mycobacterium tuberculosis*-kompleks (*Mycobacterium bovis, Mycobacterium tuberculosis* og *Mycobacterium caprae*) (MTBC) ikke full beskyttelse hos vaksinerte dyr og kompromitterer tuberkulin-hudtester eller andre immunologiske tester som bygger på bruk av tuberkulin, for skillet mellom vaksinerte og smittede dyr. Bruk av disse vaksinene til holdte dyr av listeførte arter kan derfor sette de gjeldende retningslinjene for bekjempelse og utryddelse av storfetuberkulose i fare, ettersom det kanskje ikke er mulig å skille mellom vaksinerte og smittede dyr. Vaksinasjon mot MTBC av holdte dyr av listeførte arter bør derfor også forbys ved denne forordningen.
 12. Noen medlemsstater tillater i dag regelmessig forebyggende bruk av vaksiner mot Newcastle disease, for andre formål enn som en reaksjon på et utbrudd. I tillegg kommer bruk av vaksiner mot Newcastle disease som et krav ved forflytning innenfor Unionen og ved innførsel til Unionen fra tredjeland eller territorier. Disse bruksområdene har vist seg å være trygge og effektive for å forebygge sykdommen, ettersom det ikke har vært utbrudd av Newcastle disease knyttet til bruk av vaksiner for slike formål. De generelle forbudene mot og restriksjonene på bruk av vaksiner mot kategori A-sykdommer som er fastsatt i denne forordningen, bør derfor ikke få anvendelse på nevnte bruk av vaksiner mot Newcastle disease i disse sammenhengene.
@@ -2376,7 +2837,7 @@ ut fra følgende betraktninger:
 15. Ettersom vaksinasjon under noen omstendigheter kan være et hensiktsmessig verktøy for å bekjempe eller utrydde en kategori A-sykdom, men ikke under andre omstendigheter, og ettersom bruk av vaksinasjon i noen tilfeller kan ha negative virkninger (f.eks. på handelen), bør vedkommende myndighet foreta en risikovurdering på forhånd, før vaksinasjon tas i bruk. Kriterier for en slik vurdering bør fastsettes i denne forordningen.
 16. For å sikre en samordnet tilnærming i EU bør medlemsstatene framlegge for Kommisjonen og de andre medlemsstatene et sett med foreløpige opplysninger før de bruker vaksinasjon mot en kategori A-sykdom. Kommisjonen bør gjennomgå disse opplysningene fra medlemsstatene i samsvar med artikkel 71 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
 17. I henhold til artikkel 69 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) kan vedkommende myndighet i en medlemsstat bruke nødvaksinasjon dersom det er relevant for effektiv bekjempelse av en listeført sykdom hos holdte dyr. Vedkommende myndighet bør i den forbindelse utarbeide en offisiell vaksinasjonsplan for gjennomføring av vaksinasjonen og opprette vaksinasjonssoner som tar hensyn til visse krav. Denne forordningen bør derfor fastsette disse kravene for nødvaksinasjon, bruk av vaksiner og opprettelse av vaksinasjonssoner.
-18. Vedkommende myndighet kan gjennomføre slik nødvaksinasjon i rammede anlegg eller i anlegg som ikke er rammet, som fastsatt i delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687)[33]. Slike anlegg vil vanligvis ligge i restriksjonssoner, men de kan imidlertid også være plassert utenfor slike soner. I slike situasjoner bør det brukes ulike nødvaksinasjonsstrategier. Vaksinasjon som gjennomføres i rammede anlegg der vaksinerte dyr skal avlives, anses som dempende nødvaksinasjon. Nødvaksinasjon kan også gjøres for å hindre spredning av sykdommen i dyrepopulasjoner med risiko for smitte som holdes i anlegg der sykdommen ikke er mistenkt eller bekreftet i samsvar med delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687). I slike tilfeller kan dyrene avlives eller holdes i live under særlige forhold. Nødvaksinasjon kan også brukes for viltlevende landdyr når risikoen for spredning av sykdommen i populasjoner av holdte eller viltlevende landdyr gjør det nødvendig. Denne forordningen bør derfor utarbeide nevnte strategier og fastsette regler for gjennomføring av strategiene og for krav til registrering og rapportering, som får anvendelse i alle disse ulike situasjonene.
+18. Vedkommende myndighet kan gjennomføre slik nødvaksinasjon i rammede anlegg eller i anlegg som ikke er rammet, som fastsatt i delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687)[30]. Slike anlegg vil vanligvis ligge i restriksjonssoner, men de kan imidlertid også være plassert utenfor slike soner. I slike situasjoner bør det brukes ulike nødvaksinasjonsstrategier. Vaksinasjon som gjennomføres i rammede anlegg der vaksinerte dyr skal avlives, anses som dempende nødvaksinasjon. Nødvaksinasjon kan også gjøres for å hindre spredning av sykdommen i dyrepopulasjoner med risiko for smitte som holdes i anlegg der sykdommen ikke er mistenkt eller bekreftet i samsvar med delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687). I slike tilfeller kan dyrene avlives eller holdes i live under særlige forhold. Nødvaksinasjon kan også brukes for viltlevende landdyr når risikoen for spredning av sykdommen i populasjoner av holdte eller viltlevende landdyr gjør det nødvendig. Denne forordningen bør derfor utarbeide nevnte strategier og fastsette regler for gjennomføring av strategiene og for krav til registrering og rapportering, som får anvendelse i alle disse ulike situasjonene.
 19. For å hindre spredning av en kategori A-sykdom eller unngå potensielle tap og behovet for å iverksette drastiske tiltak for sykdomsbekjempelse kan medlemsstatene beslutte å bruke forebyggende vaksinasjon mot en kategori A-sykdom som ikke forekommer i et bestemt land eller en bestemt sone. Det bør derfor fastsettes særskilte regler for dette i denne forordningen.
 20. Vaksinasjon kan beviselig være til hjelp med å forebygge, bekjempe og utrydde flere sykdommer, men kan også, avhengig av sykdom og type vaksine som brukes, under visse omstendigheter skjule en underliggende infeksjon og ha en negativ innvirkning på hvor pålitelig sykdomsovervåkingen er. Når det gjennomføres vaksinasjon, bør det derfor treffes visse risikoreduserende tiltak i forbindelse med forflytning av vaksinerte dyr og produkter av disse.
 21. Når en beskyttende nødvaksinasjonen er gjennomført, bør en exit-strategi gjøre det mulig for medlemsstatene å dokumentere fravær av infeksjon og gjenvinne den helsestatusen de hadde før utbruddene av den aktuelle kategori A-sykdommen og vaksinebruken. En slik exit-strategi bør bestå av en særskilt styrket klinisk overvåking og laboratorieovervåking i løpet av den forhåndsdefinerte restitusjonsperioden for hver enkelt kategori A-sykdom.
@@ -2410,7 +2871,11 @@ f. «forebyggende vaksinasjon» en vaksinasjonsstrategi som gjennomføres av ved
 g. «vaksinasjonssone» en sone der en vaksine administreres til listeførte arter for å forebygge og bekjempe kategori A-sykdommer,
 h. «randsone» en sone som omgir vaksinasjonssonen, der vaksinasjon for å forebygge og bekjempe kategori A-sykdommer ikke er tillatt, og der det gjennomføres forsterket overvåking for å påvise disse sykdommene,
 i. «bekreftet utbrudd» et utbrudd bekreftet i samsvar med artikkel 9 nr. 2, 3 og 4 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689),
-j. «restitusjonsperiode» den tiden som er nødvendig for at en vaksinasjonssone, ved å dokumentere fravær av kategori A-sykdom etter at det er foretatt nødvaksinasjon mot sykdommen, skal kunne gjenvinne dyrehelsestatusen den hadde før gjennomføringen av vaksinasjonen mot kategori A-sykdommen,
+
+   ►**M1**
+j. «venteperiode»: tiden som kreves for å kunne dokumentere at det ikke foreligger noen kategori A-sykdom etter at det er utført nødvaksinasjon mot sykdommen i en vaksinasjonssone,
+
+   ◄**M1**
 k. «vernesone» en vernesone som er opprettet på grunnlag av artikkel 21 nr. 1 bokstav a) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
 l. «overvåkingssone» en overvåkingssone som er opprettet på grunnlag av artikkel 21 nr. 1 bokstav b) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
 m. «storfe» dyr av artene av hov- og klovdyr som tilhører slektene *Bison, Bos*, (herunder underslektene *Bos, Bibos, Novibos, Poephagus)* og *Bubalus* (herunder underslekten *Anoa*) og avkom framkommet ved kryssing av disse,
@@ -2430,13 +2895,21 @@ s. «daggamle kyllinger» alt fjørfe som er yngre enn 72 timer.
 a. som en del av de offisielle tiltakene som vedkommende myndighet har iverksatt for å forebygge og bekjempe disse sykdommene,
 b. i henhold til vilkårene fastsatt i denne forordningen.
 
-2. Vilkårene for bruk av vaksiner mot kategori A-sykdommer som er fastsatt i første ledd, får ikke anvendelse på visse bruk av vaksiner mot infeksjon med Newcastle disease-virus, særlig rutinemessig forebyggende bruk eller bruk i forbindelse med handel, som medlemsstatene kan tillate utenfor de offisielle forebyggings- og bekjempelsestiltakene nevnt i nr. 1 for andre formål enn som en reaksjon på et utbrudd.
+►**M1**
+
+2. Vilkårene for bruk av vaksiner mot kategori A-sykdommer får ikke anvendelse på visse former for bruk av vaksiner mot infeksjon med Newcastle disease-virus, herunder rutinemessig forebyggende bruk eller bruk i forbindelse med handel, som medlemsstatene kan tillate uavhengig av de offisielle tiltakene for sykdomsforebygging og sykdomsbekjempelse nevnt i nr. 1 for andre formål enn som en reaksjon på et utbrudd
+
+◄**M1**
 
 3. Medlemsstatene kan tillate bruk av vaksiner til dyr for å forebygge og bekjempe kategori B-sykdommer, unntatt de sykdommene som er oppført i vedlegg I del 2, for de listeførte artene der de tilsvarende sykdommene er klassifisert som kategori B.
 
 ###### Artikkel 4 Forbud mot og restriksjoner på bruk av visse legemidler til dyr, bortsett fra vaksiner, som gis til dyr for å forebygge og bekjempe kategori A- og B-sykdommer
 
-Medlemsstatene skal forby bruk av følgende legemidler til dyr som gis til dyr for å forebygge og bekjempe kategori A- og B-sykdommer, med mindre de brukes til å forebygge og bekjempe sykdommene som er oppført i vedlegg I del 3, og bruken av dem er i samsvar med vilkårene som er fastsatt der:
+►**M1**
+
+Medlemsstatene skal forby bruk av følgende legemidler til dyr som gis til dyr for å forebygge og bekjempe kategori A- og kategori B-sykdommer, med mindre disse legemidlene brukes til å forebygge og bekjempe sykdommene angitt i vedlegg I del 3, og deres type og bruk er i samsvar med vilkårene fastsatt der:
+
+◄**M1**
 
 a. Immunologiske legemidler til dyr for å bestemme dyrs immunstatus.
 b. Hyperimmunserum.
@@ -2488,14 +2961,24 @@ Vaksinasjonsstrategier for å forebygge og bekjempe kategori A-sykdommer hos lan
 
 a. Nødvaksinasjon, som nevnt i artikkel 69 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), kan være av følgende typer:
    i. Dempende nødvaksinasjon, som gjennomføres som følge av et utbrudd av en kategori A-sykdom for å bekjempe spredning av den, og begrenses til holdte landdyr som skal avlives i samsvar med artikkel 12 nr. 1 bokstav a) og artikkel 18 nr. 1 bokstav b) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), men som er underlagt unntaket fastsatt i artikkel 12 nr. 4 bokstav b) i nevnte forordning.
-   ii. Beskyttende nødvaksinasjon, som gjennomføres som følge av et utbrudd av en kategori A-sykdom, og som utføres i følgende tilfeller:
-       - For landdyr med risiko for smitte og som holdes i anlegg i rammede medlemsstater eller soner i medlemsstater der forekomst av kategori A-sykdommer verken er mistenkt eller bekreftet, i samsvar med artikkel 6 nr. 1 og artikkel 11 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
-       - Som følge av en endring i risikoen for innføring av en kategori A-sykdom i en medlemsstat eller en sone i en medlemsstat som ikke er rammet av sykdommen.
-       - For rammede hestedyr som omfattes av unntaket fastsatt i nr. 1 i vedlegg III til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+      ►**M1**
+   ii. Beskyttende nødvaksinasjon som gjennomføres som følge av et utbrudd av en kategori A-sykdom, og som utføres i følgende tilfeller:
+       - For landdyr med risiko for smitte holdes i anlegg i rammede medlemsstater eller soner i disse, der forekomst av kategori A-sykdommer verken er bekreftet eller mistenkt i samsvar med artikkel 6 nr. 1 og artikkel 11 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+       - Som følge av en endring i risikoen for at en kategori A-sykdom skal innføres i en medlemsstat eller en sone i denne som ikke er rammet av sykdommen.
+       - For hestedyr som omfattes av unntaket fastsatt i nr. 1 i vedlegg III til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+       ◄**M1**
    iii. Nødvaksinasjon av viltlevende landdyr, som gjennomføres som følge av et utbrudd av en kategori A-sykdom.
 b. Forebyggende vaksinasjon, når en vaksine mot en kategori A-sykdom administreres til landdyr i geografiske områder som ikke er rammet, for andre forebyggende formål enn de tilfellene som omfattes av beskyttende nødvaksinasjon.
 
-2. Vedkommende myndighet kan gjennomføre strategiene nevnt i nr. 1 samtidig eller fortløpende i ulike populasjoner av holdte og viltlevende landdyr, i ulike geografiske soner og på ulike tidspunkter i løpet av et utbrudd, og kan variere strategiene som anvendes, avhengig av sone, rammet art eller andre særlige forhold. I slike tilfeller skal vedkommende myndighet ta med alle strategiene som anvendes, samtidig eller fortløpende, i den offisielle vaksinasjonsplanen etter vurderingen nevnt i artikkel 5 nr. 1 bokstav a).
+►**M1**
+
+2. Vedkommende myndighet kan gjennomføre strategiene nevnt i nr. 1 samtidig eller fortløpende i ulike populasjoner av holdte og viltlevende landdyr, i ulike soner og geografiske områder og på ulike tidspunkter i løpet av et utbrudd, og kan variere strategiene som anvendes, avhengig av sone, rammet art eller andre særlige forhold. I slike tilfeller skal vedkommende myndighet innlemme alle strategiene som anvendes samtidig eller fortløpende, i den offisielle vaksinasjonsplanen etter at vurderingen nevnt i artikkel 5 nr. 1 bokstav a) er foretatt.
+
+Når et område der forebyggende vaksinasjon gjennomføres i samsvar med nr. 1 bokstav b), rammes av den relevante kategori A-sykdommen og blir omfattet av en restriksjonssone opprettet i samsvar med artikkel 21 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), kan planen for forebyggende vaksinasjon fortsatt gjennomføres med mindre vedkommende myndighet beslutter å gjennomføre en nødvaksinasjon for å håndtere den økte risikoen.
+
+◄**M1**
 
 **Artikkel 8  
 Regler for gjennomføring av dempende nødvaksinasjon**
@@ -2524,19 +3007,19 @@ c. gjennomføre forsterket klinisk overvåking og laboratorieovervåking i vaksi
 
 3. Dersom vaksinasjonssonene eller randsonene i henhold til nr. 1 bokstav b) ligger på mer enn én medlemsstats territorium, skal vedkommende myndigheter i de berørte medlemsstatene samarbeide om å opprette dem.
 
-4. Dersom det er fastsatt sykdomsspesifikke vilkår i del 1 og 2 i vedlegg VII-XIV, skal vedkommende myndighet gjennomføre tiltakene fastsatt i nr. 1 i samsvar med disse vilkårene.
+4. Dersom det er fastsatt sykdomsspesifikke vilkår i del 1 og 2 i vedlegg ►**M1**VII–XVIII◄**M1**, skal vedkommende myndighet gjennomføre tiltakene fastsatt i nr. 1 i samsvar med disse vilkårene.
 
 **Artikkel 10  
 Regler for gjennomføring av forebyggende vaksinasjon**
 
-1. Forebyggende vaksinasjon kan bare gjennomføres for å forebygge kategori A-sykdommer som det er fastsatt særlige vilkår for forebyggende vaksinasjon for i del 5 i vedlegg VII–XIV, og skal gjennomføres i samsvar med disse vilkårene.
+1. Forebyggende vaksinasjon kan bare gjennomføres for å forebygge kategori A-sykdommer som det er fastsatt særlige vilkår for forebyggende vaksinasjon for i del 5 i vedlegg ►**M1**VII–XVIII◄**M1**, og skal gjennomføres i samsvar med disse vilkårene.
 
 2. Når vedkommende myndighet gjennomfører forebyggende vaksinasjon, som nevnt i artikkel 7 nr. 1 bokstav b), skal den
 
 a. angi hvilken type vaksine som skal brukes eller prioriteres,
 b. gjennomføre forsterket klinisk overvåking og laboratorieovervåking,
 
-i samsvar med de relevante sykdomsspesifikke vilkårene fastsatt i del 5 i vedlegg VII–XIV, dersom disse er fastsatt.
+i samsvar med de relevante sykdomsspesifikke vilkårene fastsatt i del 5 i vedlegg ►**M1**VII–XVIII◄**M1**, dersom disse er fastsatt.
 
 **Artikkel 11  
 Registrerings- og rapporteringskrav ved nødvaksinasjon og forebyggende vaksinasjon**
@@ -2546,7 +3029,7 @@ Registrerings- og rapporteringskrav ved nødvaksinasjon og forebyggende vaksinas
 2. Vedkommende myndighet skal gi de andre medlemsstatene og Kommisjonen en rapport om gjennomføring av vaksinen som minst inneholder de relevante opplysningene angitt i nr. 1 i vedlegg VI på de tidspunktene og med den minimumsfrekvensen som er fastsatt i nr. 2 i nevnte vedlegg.
 
 Avsnitt 2  
-Risikoreduserende tiltak, sertifiseringskrav og restitusjonsperioder
+Risikoreduserende tiltak, sertifiseringskrav og ►M1 venteperiode ◄M1
 
 **Artikkel 12  
 Biosikkerhetsregler ved nødvaksinasjon og forebyggende vaksinasjon**
@@ -2558,50 +3041,40 @@ b. Tilbakeføring av eventuelle restmengder av vaksinen til distribusjonsstedet 
 
 2. Når vaksinen administreres og restmengder av produktet returneres, skal vedkommende myndighet treffe alle nødvendige tiltak for å unngå en mulig spredning av sykdomsagenser.
 
+►**M1**
+
 **Artikkel 13  
 Risikoreduserende tiltak i vaksinasjonssonen ved gjennomføring av beskyttende nødvaksinasjon og nødvaksinasjon av viltlevende dyr**
 
 1. Når vedkommende myndighet gjennomfører beskyttende nødvaksinasjon, skal den forby
 
-a. forflytninger av dyr og produkter av disse fastsatt i del 3 nr. 1 i vedlegg VII–XIV,
-b. uttak av følgende avlsmateriale fra dyr av listeførte arter, fastsatt i del 3 nr. 2 i vedlegg VII–XIV:
-   i. Sæd.
-   ii. Oocytter.
-   iii. Embryoer.
-c. dersom de sykdomsspesifikke vilkårene fastsatt i del 3 i vedlegg VII–XIV ikke foreligger, forflytning av
+a. forflytning av dyr og produkter av disse, som fastsatt i del 3 nr. 1 i vedlegg VII til XVIII,
+b. uttak av avlsmateriale fra dyr, som fastsatt i del 3 nr. 2 i vedlegg VII til XVIII,
+c. dersom de sykdomsspesifikke vilkårene fastsatt i del 3 i vedlegg VII til XVIII ikke foreligger, forflytning av
    i. vaksinerte dyr fra anlegget der de ble vaksinert,
    ii. produkter fra vaksinerte dyr fra produksjons- og/eller bearbeidingsanleggene.
 
-2. Vedkommende myndighet kan som unntak fra nr. 1 bokstav a) tillate forflytning av vaksinerte dyr fra anlegget der de ble vaksinert, dersom
+2. Vedkommende myndighet kan som unntak fra nr. 1 bokstav a) tillate forflytning av dyr enten
 
-a. de er underlagt obligatorisk avliving etter vaksinasjon, i samsvar med den offisielle vaksinasjonsplanen nevnt i artikkel 5 nr. 1 bokstav b), og flyttes til nærmeste egnede sted for avliving,  
+a. dersom de er underlagt obligatorisk avliving etter vaksinasjon i samsvar med den offisielle vaksinasjonsplanen nevnt i artikkel 5 nr. 1 bokstav b), og de flyttes til nærmeste egnede sted for avliving,  
    eller
-b. de ikke er underlagt obligatorisk avliving etter vaksinasjon, i samsvar med den offisielle vaksinasjonsplanen nevnt i artikkel 5 nr. 1 bokstav b), og de er enten
-   i. ikke underlagt forbud mot forflytninger,  
-      eller
-   ii. de er underlagt forbud mot forflytninger, men de oppfyller de relevante vilkårene, og vedkommende myndighet har godkjent forflytningen i samsvar med vilkårene fastsatt i del 3 nr. 3 i vedlegg VII–XIV.
+b. dersom de ikke er underlagt obligatorisk avliving etter vaksinasjon i samsvar med den offisielle vaksinasjonsplanen nevnt i artikkel 5 nr. 1 bokstav b), og de oppfyller vilkårene fastsatt i del 3 nr. 3 i vedlegg VII til XVIII.
 
-3. Vedkommende myndighet kan som unntak fra nr. 1 bokstav a) tillate forflytning av produkter fra vaksinerte dyr fra produksjons- og/eller bearbeidingsanlegget, dersom
+3. Vedkommende myndighet kan som unntak fra nr. 1 bokstav a) tillate forflytning av produkter av dyr fra produksjons- og/eller bearbeidingsanlegget i samsvar med vilkårene fastsatt i del 3 nr. 3 i vedlegg VII til XVIII.
 
-a. de ikke er underlagt forbud mot forflytninger,  
-   eller
-b. vedkommende myndighet har godkjent forflytningen i samsvar med vilkårene fastsatt i del 3 nr. 3 i vedlegg VII–XIV.
+4. Vedkommende myndighet kan som unntak fra nr. 1 bokstav b) tillate uttak av avlsmateriale i samsvar med vilkårene fastsatt i del 3 nr. 3 i vedlegg VII til XVIII.
 
-4. Vedkommende myndighet kan som unntak fra nr. 1 bokstav b) tillate uttak av avlsmaterialet som er oppført der, dersom
+5. Når vedkommende myndighet gjennomfører nødvaksinasjon av viltlevende dyr, skal den i vaksinasjonssonen anvende de sykdomsspesifikke restriksjonene og andre risikoreduserende tiltak som er fastsatt i del 3 i vedlegg VII til XVIII for den relevante sykdommen, når dette er fastsatt særlig for nødvaksinasjon av viltlevende dyr.
 
-a. de ikke er underlagt forbud mot uttak,  
-   eller
-b. vedkommende myndighet har godkjent uttaket i samsvar med vilkårene fastsatt i del 3 nr. 3 i vedlegg VII–XIV.
+6. I vaksinasjonssoner som ligger i en restriksjonssone i samsvar med delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), får restriksjonene og andre risikoreduserende tiltak fastsatt i nr. 1 og 5 anvendelse i tillegg til de tiltakene som gjelder for
 
-5. Når vedkommende myndighet gjennomfører nødvaksinasjon av viltlevende dyr, skal den i vaksinasjonssonen anvende de sykdomsspesifikke restriksjonene og andre risikoreduserende tiltak som er fastsatt i del 3 i vedlegg VII–XIV for den relevante sykdommen, når dette er fastsatt særlig for nødvaksinasjon av viltlevende dyr.
-
-6. Restriksjonene og andre risikoreduserende tiltak fastsatt i nr. 1 og 5 får anvendelse i vaksinasjonssonene i tillegg til de tiltakene som gjelder for
-
-a. verne- og overvåkingssoner og eventuelt ytterligere restriksjonssoner, opprettet i samsvar med artikkel 21 nr. 1 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) ved utbrudd av en kategori A-sykdom hos holdte landdyr, til de oppheves i samsvar med artikkel 39 og 55 i nevnte forordning,
+a. verne- og overvåkingssoner og ytterligere restriksjonssoner, dersom det er relevant, opprettet i samsvar med artikkel 21 nr. 1 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) ved utbrudd av en kategori A-sykdom hos holdte landdyr, til de oppheves i samsvar med artikkel 39 og 55 i nevnte forordning,
 b. infiserte soner fastsatt i samsvar med artikkel 63 nr. 1 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) ved utbrudd av en kategori A-sykdom hos viltlevende dyr, til de oppheves i samsvar med artikkel 67 i nevnte forordning,
 c. restriksjonssoner opprettet i henhold til nødtiltakene fastsatt i artikkel 71, 257 og 258 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), og eventuelle regler vedtatt i henhold til artikkel 71 nr. 3 og artikkel 259 i nevnte forordning, til disse tiltakene oppheves.
 
 7. Tiltakene nevnt i nr. 1 og 5 får fortsatt anvendelse etter at tiltakene nevnt i nr. 6 er opphevet.
+
+◄**M1**
 
 **Artikkel 14  
 Risikoreduserende tiltak ved gjennomføring av forebyggende vaksinasjon**
@@ -2610,10 +3083,14 @@ Risikoreduserende tiltak ved gjennomføring av forebyggende vaksinasjon**
 
 2. Vedkommende myndighet kan som unntak fra nr. 1 tillate forflytning av vaksinerte dyr fra anlegget der de ble vaksinert, og produkter av disse fra produksjons- og/eller bearbeidingsanlegget, dersom
 
-a. de ikke står på listen over dyr og produkter som er underlagt forbud mot forflytninger,
+►**M1**
+
+a. de ikke står på listen over dyr og produkter nevnt i artikkel 13 nr. 1 bokstav a) og b).
+
+   ◄**M1**
 b. de er underlagt forbud mot forflytninger, men de oppfyller de relevante vilkårene, og vedkommende myndighet har godkjent forflytningen,
 
-i samsvar med vilkårene fastsatt i del 5 i vedlegg VII–XIV, dersom disse er fastsatt.
+i samsvar med vilkårene fastsatt i del 5 i vedlegg ►**M1**VII–XVIII◄**M1**, dersom disse er fastsatt.
 
 **Artikkel 15  
 Sertifiseringskrav for forflytning av holdte dyr og produkter av disse fra vaksinasjonssoner**
@@ -2626,14 +3103,14 @@ c. artikkel 167 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0
 d. artikkel 22 nr. 5 og 6 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) for animalske biprodukter.
 
 **Artikkel 16  
-Restitusjonsperioder etter beskyttende nødvaksinasjon**
+►M1 Venteperiode ◄M1 etter beskyttende nødvaksinasjon**
 
-1. Etter at den beskyttende nødvaksinasjonen er fullført, skal vedkommende myndighet overholde de relevante sykdomsspesifikke restitusjonsperiodene fastsatt i del 4 i vedlegg VII–XIV, og i disse periodene skal det gjennomføres klinisk overvåking og/eller laboratorieovervåking som dokumenterer fravær av infeksjon med det relevante patogenet i vaksinasjons- og randsonene.
+1. Etter at den beskyttende nødvaksinasjonen er fullført, skal vedkommende myndighet overholde de relevante sykdomsspesifikke restitusjonsperiodene fastsatt i del 4 i vedlegg ►**M1**VII–XVIII◄**M1**, og i disse periodene skal det gjennomføres klinisk overvåking og/eller laboratorieovervåking som dokumenterer fravær av infeksjon med det relevante patogenet i vaksinasjons- og randsonene.
 
 2. Overvåkingen nevnt i nr. 1 skal gjennomføres
 
 a. i samsvar med
-   i. de sykdomsspesifikke vilkårene fastsatt i del 4 i vedlegg VII–XIV,
+   i. de sykdomsspesifikke vilkårene fastsatt i del 4 i vedlegg ►**M1**VII–XVIII◄**M1**,
    ii. vedlegg I til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), med hensyn til framgangsmåter for prøvetaking, diagnostiske metoder og transport av prøver,
 b. idet det tas hensyn til type vaksine som er administrert.
 
@@ -2657,22 +3134,30 @@ Denne forordningen trer i kraft 20 dager etter at den er kunngjort i *Den europe
 |  |  |
 |  | *President* |
 
+►**M1**
+
 ##### LISTE OVER VEDLEGG
 
-1. Vedlegg I om kategori A- og B-sykdommer som medlemsstatene skal forby bruk av vaksiner mot, og om bruk av visse andre legemidler til dyr enn vaksiner for å forebygge og bekjempe kategori A- og B-sykdommer.
+1. Vedlegg I om kategori A- og kategori B-sykdommer som medlemsstatene skal forby bruk av vaksiner mot, og om bruk av visse andre legemidler til dyr enn vaksiner for å forebygge og bekjempe kategori A- og kategori B-sykdommer.
 2. Vedlegg II om kriteriene for bruk av en vaksine for å forebygge og bekjempe en kategori A-sykdom hos dyr.
 3. Vedlegg III om opplysningene som skal tas med i den offisielle vaksinasjonsplanen.
 4. Vedlegg IV om de foreløpige opplysningene som skal framlegges for andre medlemsstater og Kommisjonen før vaksinasjon.
 5. Vedlegg V om minstekrav til vaksinasjonsregistreringer.
 6. Vedlegg VI om minstekrav til opplysninger som vedkommende myndighet skal framlegge for andre medlemsstater og Kommisjonen om gjennomføring av vaksinasjon.
-7. Vedlegg VII om vaksinasjon mot munn- og klovsyke.
+7. Vedlegg VII om vaksinasjon mot munn- og klovsyke (MKS).
 8. Vedlegg VIII om vaksinasjon mot infeksjon med Rift Valley Fever-virus (RVF).
 9. Vedlegg IX om vaksinasjon mot infeksjon med lumpy skin disease-virus (LSD).
-10. Vedlegg X om vaksinasjon mot infeksjon med småfepest-virus (PPR).
+10. Vedlegg X om vaksinasjon mot infeksjon med småfepestvirus (PPR).
 11. Vedlegg XI om vaksinasjon mot afrikansk hestepest (AHS).
-12. Vedlegg XII om vaksinasjon mot klassisk svinepest (CSF).
+12. Vedlegg XII om vaksinasjon mot klassisk svinepest (CSF) hos holdte svin.
 13. Vedlegg XIII om vaksinasjon mot høypatogen aviær influensa (HPAI).
 14. Vedlegg XIV om vaksinasjon mot infeksjon med Newcastle disease-virus (NCD).
+15. Vedlegg XV om vaksinasjon mot klassisk svinepest (CSF) hos viltlevende svin.
+16. Vedlegg XVI om vaksinasjon mot afrikansk svinepest (ASF) hos holdte svin.
+17. Vedlegg XVII om vaksinasjon mot afrikansk svinepest (ASF) hos viltlevende svin.
+18. Vedlegg XVIII om vaksinasjon mot saue- og geitekopper (SPGP).
+
+◄**M1**
 
 ##### VEDLEGG I
 
@@ -2844,45 +3329,65 @@ g. Beskrivelse av den antatte vaksinasjonssonen.
 | Innen sju dager etter at vaksinen er administrert til alle dyr som inngår i den offisielle vaksinasjonsplanen | Minst én gang annenhver uke i den første vaksinasjonsmåneden og én gang i måneden i resten av vaksinasjonens varighet for vaksinasjonskampanjer som varer i høyst ett år | Minst én gang i måneden for vaksinasjonskampanjer som varer i høyst ett år | Én gang i året |
 | Innen sju dager etter at vaksinen er administrert til alle dyr som inngår i den offisielle vaksinasjonsplanen | Minst én gang ved avslutningen av den årlige vaksinasjonen for flerårige vaksinasjonskampanjer | Minst hver sjette måned for flerårige vaksinasjonskampanjer | Én gang i året |
 
-##### VEDLEGG VII Munn- og klovsyke (FMD)
+►**M1**
 
-###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE FMD
+##### VEDLEGG VII Munn- og klovsyke (MKS)
 
-1. Type vaksine som skal brukes eller prioriteres: inaktiverte vaksiner (svekkede levende vaksiner skal ikke brukes).
-2. Størrelse på randsonen: randsonen skal være minst 10 km bred fra vaksinasjonssonens omkrets.
-3. Minste dekning: tilpasses i henhold til stammen som er i omløp, biosikkerhetens effektivitet i anlegg som ligger i vaksinasjonssonen og dyretetthet. Som utgangspunkt bør målet for vaksinasjonsdekningen være minst 80 % av anleggene i vaksinasjonssonen og 80 % av måldyrene for hver art som holdes i anleggene som er utvalgt for bruk av vaksinasjon.
-4. Måldyr/-arter: listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
-
-###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE FMD
-
-Følgende kliniske overvåking og laboratorieovervåking skal gjennomføres i vaksinasjonssonen for å identifisere anlegg som holder dyr av listeførte arter som har hatt kontakt med FMD-viruset, uten å vise kliniske tegn på sykdommen i perioden som begynner tidligst 30 dager etter at beskyttende nødvaksinasjon er fullført. Denne overvåkingen skal omfatte
-
-1. en klinisk undersøkelse av en av følgende typer:
-   a. Klinisk undersøkelse av alle dyr av listeførte arter som holdes i alle anlegg i vaksinasjonssonen.
-   b. Klinisk undersøkelse rettet mot bestemte arter som sannsynligvis vil vise tydelige kliniske tegn, dersom vedkommende myndighet beslutter det, på grunnlag av det positive resultatet av en risikovurdering.
-2. laboratorieundersøkelse i tråd med følgende vilkår:
-   a. For antistoffer mot ikke-strukturelle proteiner av FMD-virus som er utført på prøver tatt fra vaksinerte dyr av listeførte arter og deres ikke-vaksinerte avkom i alle anlegg i vaksinasjonssonen.
-   b. For å påvise infeksjon med FMD-viruset, enten ved en test for antistoffer mot ikke-strukturelle proteiner av FMD-viruset eller ved en annen godkjent metode, i prøver som er tatt i samsvar med vedlegg I til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), fra alle anlegg i vaksinasjonssonen der vaksinasjon ikke er utført.
-   c. Utført for hvert anlegg som er undersøkt i henhold til bokstav a), i samsvar med en stikkprøvestørrelse som skal beregnes for å påvise en prevalens hos dyrene i anlegget på høyst 5 %, med et konfidensnivå på 95 %, hos både vaksinerte og ikke-vaksinerte dyr.
-   d. Dersom vedkommende myndighet i tillegg bruker kontrolldyr som er innført i rammede anlegg som en del av gjeninnsettingen, skal det tas hensyn til vilkårene for gjeninnsetting i rammede anlegg fastsatt i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
-
-###### DEL 3 SÆRLIGE VILKÅR FOR FORBUD MOT FORFLYTNING AV DYR OG PRODUKTER OG FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I VAKSINASJONSSONER DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE FMD
+###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE MKS
 
 **1.**
 
-Dyr og produkter som er underlagt forbud mot forflytninger: vaksinerte dyr og produkter av disse som skal flyttes til andre medlemsstater, fram til restitusjonsperioden fastsatt i del 4 er avsluttet:
-
-a. dyr av listeførte arter fra anlegg som ligger i vaksinasjonssonen,
-b. ferskt kjøtt, rå melk og råmelk fra vaksinerte dyr,
-c. melkeprodukter og råmelkbaserte produkter framstilt av melk og råmelk fra vaksinerte dyr.
+*Type vaksine som skal brukes:* Inaktiverte vaksiner. Svekkede levende vaksiner skal ikke brukes.
 
 **2.**
 
-Avlsmateriale som er underlagt forbud mot uttak: sæd til kunstig befruktning fra donordyr av listeførte arter som holdes i godkjente anlegg for avlsmateriale i vaksinasjonssonen, fram til restitusjonsperioden fastsatt i del 4 er avsluttet.
+***Størrelse på vaksinasjonssonen og randsonen:***
+
+**2.1.**
+
+Vaksinasjonssone: Ingen særlige regler.
+
+**2.2.**
+
+Randsone: Randsonen skal ha en bredde på minst 10 km fra vaksinasjonssonens yttergrense.
 
 **3.**
 
-Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b).
+*Minste dekning:* Skal tilpasses ut fra stammen som er i omløp, biosikkerhetens effektivitet i anlegg og dyretettheten i vaksinasjonssonen. Som utgangspunkt bør målet for vaksinasjonsdekningen være minst 80 % av anleggene i vaksinasjonssonen og 80 % av måldyrene for hver art som holdes i anleggene som er utvalgt for vaksinasjon.
+
+**4.**
+
+*Måldyr/-arter:* Listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882).
+
+###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE MKS
+
+Det skal gjennomføres forsterket klinisk overvåking og laboratorieovervåking i vaksinasjonssonen, med start tidligst 30 dager etter at den beskyttende nødvaksinasjonen er fullført. Denne overvåkingen skal omfatte
+
+1. en klinisk undersøkelse av en av følgende typer:
+   a. Klinisk undersøkelse av alle dyr av listeførte arter i alle anlegg i vaksinasjonssonen.
+   b. Klinisk undersøkelse rettet mot bestemte arter som sannsynligvis vil vise tydelige kliniske symptomer, dersom vedkommende myndighet beslutter det, på grunnlag av et positivt resultat av en risikovurdering.
+2. laboratorieundersøkelse som følger:
+   a. Tester for antistoffer mot ikke-strukturelle proteiner av MKS-viruset som utføres på prøver tatt fra vaksinerte dyr av listeførte arter og deres ikke-vaksinerte avkom i alle anlegg i vaksinasjonssonen der vaksinasjonen er utført. Beregningen av utvalgsstørrelsen skal gjøre det mulig å påvise en prevalens hos dyrene i anlegget på høyst 5 %, med et konfidensnivå på 95 %, hos både vaksinerte og ikke-vaksinerte dyr.
+   b. Tester, enten ved en test for antistoffer mot ikke-strukturelle proteiner av MKS-viruset eller ved en annen godkjent metode, utført på prøver tatt i samsvar med vedlegg I til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) fra alle anlegg i vaksinasjonssonen der vaksinasjon ikke har blitt utført.
+   c. Hvis dyr innført i rammede anlegg som en del av gjeninnsettingen brukes som kontrolldyr, skal det tas hensyn til vilkårene for gjeninnsetting i rammede anlegg fastsatt i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+###### DEL 3 SÆRLIGE VILKÅR FOR FORBUD MOT FORFLYTNING AV DYR OG PRODUKTER OG FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I VAKSINASJONSSONER DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE MKS
+
+**1.**
+
+***Dyr og produkter av disse som er underlagt forbud mot forflytning***
+
+a. Dyr av listeførte arter fra anlegg som ligger i vaksinasjonssonen.
+b. Ferskt kjøtt, rå melk og råmelk fra vaksinerte dyr.
+c. Melkeprodukter og råmelkbaserte produkter framstilt av melk og råmelk fra vaksinerte dyr.
+
+**2.**
+
+*Avlsmateriale som er underlagt forbud mot uttak:* Sæd til kunstig befruktning fra donordyr av listeførte arter som holdes i godkjente anlegg for avlsmateriale i vaksinasjonssonen.
+
+**3.**
+
+***Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4.***
 
 **3.1.**
 
@@ -2890,13 +3395,13 @@ Fra den beskyttende nødvaksinasjonen er påbegynt til det har gått minst 30 da
 
 a. Forflytning for slakting av holdte dyr av listeførte arter fra anlegg i vaksinasjonssonen til et slakteri i eller så nær vaksinasjonssonen som mulig, i samme medlemsstat, på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 og artikkel 29 nr. 1 og 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
 b. Forflytning av ferskt kjøtt og rå melk fra vaksinerte dyr på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 6 og 7 og artikkel 33 nr. 1 bokstav a) samt artikkel 33 nr. 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
-c. Forflytning av melkeprodukter framstilt av melk fra vaksinerte dyr dersom de har gjennomgått en effektiv behandling for FMD i samsvar med vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og bare dersom de under produksjonsprosessen, lagringen og transporten har vært adskilt fra produkter som ikke kan sendes utenfor vaksinasjonssonen i henhold til denne forordningen.
+c. Forflytning av melkeprodukter framstilt av melk fra vaksinerte dyr dersom de har gjennomgått en effektiv behandling for MKS i samsvar med vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og bare dersom de under produksjonsprosessen, lagringen og transporten har vært atskilt fra produkter som ikke kan sendes utenfor vaksinasjonssonen i henhold til denne forordningen.
 d. Uttak av sæd til kunstig befruktning fra donordyr av listeførte arter som holdes i godkjente anlegg for avlsmateriale i vaksinasjonssonen for produksjon av frossen sæd, under følgende vilkår:
    i. Det sikres at sæden som samles inn i løpet av denne perioden, lagres separat i minst 30 dager.
-   ii. Før sæden sendes, enten
-       - donordyret ikke er vaksinert, og de samme vilkårene som dem som er fastsatt i artikkel 32 bokstav b) og c) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) er oppfylt, eller
-       - donordyret er vaksinert etter et negativt resultat fra en laboratorieundersøkelse for påvisning av antistoffer mot FMD-viruset utført før vaksinasjon, og
-       - et negativt resultat er oppnådd i en laboratorieundersøkelse for påvisning av enten virus eller virusgenom, eller i en godkjent prøve for påvisning av antistoffer mot ikke-strukturelle proteiner av FMD-viruset, utført på slutten av karanteneperioden for sæden på prøver tatt fra alle dyr av listeførte arter som på det tidspunktet befant seg i det godkjente anlegget for avlsmateriale, og
+   ii. Før sæden sendes har enten
+       - donordyret ikke blitt vaksinert, og de samme vilkårene som dem som er fastsatt i artikkel 32 bokstav b) og c) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), er oppfylt, eller
+       - donordyret blitt vaksinert etter et negativt resultat fra en laboratorieundersøkelse for påvisning av antistoffer mot MKS-viruset utført før vaksinasjon, og
+       - et negativt resultat har blitt oppnådd i en laboratorieundersøkelse for påvisning av enten virus eller virusgenom eller i en godkjent test for påvisning av antistoffer mot ikke-strukturelle proteiner av MKS-viruset, utført på slutten av karanteneperioden for sæden på prøver tatt fra alle dyr av listeførte arter som på det aktuelle tidspunktet befant seg i det godkjente anlegget for avlsmateriale, og
        - sæden oppfyller vilkårene fastsatt i del 5 kapittel I nr. 3 i vedlegg II til delegert forordning [(EU) 2020/686](https://lovdata.no/eu/32020r0686).
 
 **3.2.**
@@ -2907,43 +3412,50 @@ a. Forflytning for slakting av holdte dyr av listeførte arter som holdes i vaks
 b. Forflytning av ferskt kjøtt, unntatt slaktebiprodukt, fra vaksinerte hov- og klovdyr av listeførte arter, unntatt svin, dersom det ferske kjøttet
    - oppfyller de samme kravene som dem som er fastsatt i artikkel 28 nr. 6 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
    - er utbeinet og de viktigste tilgjengelige lymfeknutene er fjernet,
-   - er, eller er framstilt av, skrotter som har gjennomgått en modningsprosess ved en temperatur på over 2 °C i minst 24 timer, og pH-verdien som er registrert i midten av *Longissimus dorsi*-muskelen, er mindre enn 6,0.
+   - er, eller er framstilt av, skrotter som har gjennomgått en modningsprosess ved en temperatur på over 2 °C i minst 24 timer, og pH-verdien som er registrert i midten av *Longissimus dorsi*-muskelen, er lavere enn 6,0.
 c. Forflytning av ferskt kjøtt fra hov- og klovdyr av listeførte arter, unntatt svin, som holdes og slaktes utenfor vaksinasjonssonen.
 d. Forflytning av ferskt kjøtt, unntatt slaktebiprodukt, fra vaksinerte svin slaktet i denne perioden, dersom det ferske kjøttet ble produsert i henhold til vilkårene fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 6 og 7 og artikkel 33 nr. 1 bokstav a) samt artikkel 33 nr. 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
 e. Forflytning av rå melk fra vaksinerte dyr på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 6 og 7 og artikkel 33 nr. 1 bokstav a) samt artikkel 33 nr. 2 bokstav b) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
-f. Forflytning av melkeprodukter framstilt av melk fra vaksinerte dyr dersom melkeproduktene har gjennomgått en effektiv behandling for FMD i samsvar med vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og bare dersom de under produksjonsprosessen, lagringen og transporten har vært adskilt fra produkter som ikke kan sendes utenfor vaksinasjonssonen i henhold til denne forordningen.
+f. Forflytning av melkeprodukter framstilt av melk fra vaksinerte dyr dersom melkeproduktene har gjennomgått en effektiv behandling for MKS i samsvar med vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og bare dersom de under produksjonsprosessen, lagringen og transporten har vært atskilt fra produkter som ikke kan sendes utenfor vaksinasjonssonen i henhold til denne forordningen.
 g. Uttak av sæd til kunstig befruktning fra donordyr av listeførte arter som holdes i godkjente anlegg for avlsmateriale i vaksinasjonssonen i henhold til vilkårene fastsatt i nr. 3.1 bokstav d).
 
 **3.3.**
 
-Etter at den særlige overvåkingen fastsatt i del 2 i dette vedlegget er fullført, og fram til restitusjonsperioden fastsatt i del 4 i dette vedlegget er avsluttet, kan følgende godkjennes:
+Etter at den særlige overvåkingen fastsatt i del 2 i dette vedlegget er fullført kan følgende godkjennes:
 
-a. Forflytning for slakting av dyr av listeførte arter som er holdt i vaksinasjonssonen til et slakteri i eller utenfor vaksinasjonssonen, men innenfor samme medlemsstat, på samme vilkår som dem som er fastsatt i artikkel 24 og artikkel 28 nr. 5 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
-b. Forflytning av uvaksinerte dyr av listeførte arter i samsvar med følgende bestemmelser:
-   i. Alle dyr av listeførte arter i anlegget har innen 24 timer før lasting gjennomgått en klinisk undersøkelse og har ikke vist kliniske tegn på FMD.
+a. Forflytning for slakting av dyr av listeførte arter holdt i vaksinasjonssonen til et slakteri i eller utenfor vaksinasjonssonen, men innenfor samme medlemsstat, på samme vilkår som dem som er fastsatt i artikkel 24 og artikkel 28 nr. 5 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+b. Forflytning av uvaksinerte dyr av listeførte arter i eller utenfor vaksinasjonssonen, men innenfor samme medlemsstat, i samsvar med følgende bestemmelser:
+   i. Alle dyr av listeførte arter i anlegget har innen 24 timer før lasting gjennomgått en klinisk undersøkelse og har ikke vist kliniske symptomer på MKS.
    ii. Dyrene har ikke vært flyttet fra opprinnelsesanlegget i en periode på minst 30 dager, og i denne perioden er ingen dyr av listeførte arter innført i anlegget.
-   iii. Dyrene som er beregnet på transport, ble enten individuelt testet, med negativt resultat, for påvisning av antistoffer mot FMD-viruset ved slutten av isolasjonsperioden, eller det ble gjennomført en serologisk kontroll av dette anlegget, uavhengig av hvilke arter det gjelder.
-   iv. Dyrene har ikke vært utsatt for noen smittekilde under transporten fra opprinnelsesanlegget til bestemmelsesstedet, som skal ligge i samme medlemsstat.
-c. Forflytning av ikke-vaksinerte kalver, avkom av vaksinerte kyr til
+   iii. Dyrene som skal forflyttes, ble enten individuelt testet, med negativt resultat, for påvisning av antistoffer mot MKS-viruset ved utløpet av isolasjonsperioden på 30 dager fastsatt i ii), eller det ble gjennomført en serologisk kontroll av dette anlegget uavhengig av hvilke arter det er snakk om.
+   iv. Dyrene skal ikke utsettes for noen smittekilde under transporten fra opprinnelsesanlegget til bestemmelsesstedet.
+c. Forflytning av uvaksinerte kalver, avkom av vaksinerte kyr til
    i. et anlegg i vaksinasjonssonen med samme helsestatus som opprinnelsesanlegget,
    ii. et slakteri for umiddelbar slakting,
    iii. et anlegg som er utpekt av vedkommende myndighet, og som avkommet skal sendes direkte til et slakteri fra,
-   iv. ethvert anlegg, etter å ha oppnådd et negativt resultat i en serologisk test for påvisning av antistoff mot FMD-viruset, utført på en blodprøve tatt før forsendelse fra opprinnelsesanlegget.
-d. Forflytning av ferskt kjøtt, kjøttprodukter, rå melk og melkeprodukter i samsvar med nr. 3.2 bokstav b)–f).
+   iv. ethvert anlegg, etter å ha oppnådd et negativt resultat i en test for påvisning av antistoff mot MKS-viruset utført på en blodprøve tatt før forsendelse fra opprinnelsesanlegget.
+d. Forflytning av ferskt kjøtt, kjøttprodukter, rå melk og melkeprodukter i samsvar med nr. 3.2 bokstav b) til f).
 e. Uttak av sæd i samsvar med nr. 3.1 bokstav d).
 
-###### DEL 4 RESTITUSJONSPERIODER FOR FMD ETTER BESKYTTENDE NØDVAKSINASJON
+###### DEL 4 VENTEPERIODE FOR MKS ETTER BESKYTTENDE NØDVAKSINASJON
 
-| *Restitusjonsperiode* | *Type overvåking for å dokumentere fravær av forekomst av FMD* |
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av MKS i venteperioden* |
 | --- | --- |
-| Tre måneder etter at det siste gjenværende vaksinerte dyret i vaksinasjonssonen er avlivet eller slaktet, unntatt dyr nevnt i artikkel 13 nr. 2 i forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) | Klinisk og laboratorium |
-| De relevante anbefalingene i FMD-kapittelet, 30. utgave 2022, i Verdens dyrehelseorganisasjons (OIE) helseregelverk for landdyr er oppfylt |  |
+| Tre måneder etter at det siste gjenværende vaksinerte dyret i vaksinasjonssonen er avlivet eller slaktet, unntatt dyr nevnt i artikkel 13 nr. 2 i forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget |
+
+◄**M1**
 
 ##### VEDLEGG VIII Infeksjon med Rift Valley Fever-virus (RVF)
 
 ###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE RVF
 
-1. Størrelse på vaksinasjonssonen: 50 km radius rundt rammede anlegg eller ringvaksinasjon mellom 20 og 50 km.
+►**M1**
+
+1. Størrelse på vaksinasjonssonen: minst 50 km radius rundt rammede anlegg eller ringvaksinering mellom 20 og 50 km.
+
+   ◄**M1**
 2. Størrelse på randsonen: Ingen særlige regler.
 3. Type vaksine som skal brukes eller prioriteres: Inaktiverte vaksiner. Svekkede levende vaksiner kan bare brukes i endemiske områder.
 4. Minstekrav til dekning: Ingen særlige regler.
@@ -2957,13 +3469,17 @@ Passiv overvåking: i vaksinasjons- og randsonene, økt passiv overvåking av ab
 
 1. Dyr og produkter som er underlagt forbud mot forflytninger: vaksinerte dyr og produkter av disse, herunder sæd, embryoer og oocytter som er beregnet på forflytning til andre medlemsstater.
 2. Avlsmateriale som er underlagt forbud mot uttak: sæd, oocytter og embryoer fra dyr av listeførte arter.
-3. Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b). Forflytninger som kan tillates.
+3. ►**M1** Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4. Forflytning av dyr og produkter av disse som kan tillates:
+
+   ◄**M1**
 
    Forflytning av vaksinerte dyr og produkter av disse, herunder sæd, embryoer og oocytter, til en annen medlemsstat der vedkommende myndighet i bestemmelsesmedlemsstaten gir en særlig tillatelse til innførsel av hver sending vaksinerte dyr eller produkter av disse. Denne tillatelsen kan baseres på resultatene av laboratorieundersøkelser.
 
-###### DEL 4 RESTITUSJONSPERIODER FOR RVF
+###### DEL 4 ►M1 VENTEPERIODE ◄M1 FOR RVF
 
 Ingen ytterligere sykdomsspesifikke krav.
+
+►**M1**
 
 ##### VEDLEGG IX Infeksjon med lumpy skin disease-virus (LSD)
 
@@ -2971,166 +3487,124 @@ Ingen ytterligere sykdomsspesifikke krav.
 
 **1.**
 
-Typer vaksinasjonssoner:
+***Typer vaksinasjonssoner***
 
 **1.1.**
 
-Vaksinasjonssone I: vaksinasjonssone der det gjennomføres beskyttende nødvaksinasjon i områder der LSD ikke er bekreftet.
+Vaksinasjonssone I: Vaksinasjonssone der det ikke er noen restriksjoner knyttet til utbrudd av LSD.
 
 **1.2.**
 
-Vaksinasjonssone II: vaksinasjonssone der det gjennomføres beskyttende nødvaksinasjon i områder der utbrudd av LSD er bekreftet.
+Vaksinasjonssone II: Vaksinasjonssone der det er restriksjoner knyttet til utbrudd av LSD.
 
 **2.**
 
-Størrelse på vaksinasjonssone II: vaksinasjonssone II skal dekke minst de områdene som omfattes av vernesonen, overvåkingssonen og den ytterligere restriksjonssonen som er opprettet etter at sykdommen er bekreftet, i samsvar med artikkel 21 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+***Størrelse på vaksinasjonssonene og randsonen***
+
+**2.1.**
+
+Vaksinasjonssone I: Ingen særlige regler.
+
+**2.2.**
+
+Vaksinasjonssone II: Som minimum de områdene som inngår i vernesonene, overvåkingssonene og ytterligere restriksjonssoner som opprettes etter at LSD er bekreftet i samsvar med artikkel 21 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+**2.3.**
+
+Randsone: Ingen særlige regler.
 
 **3.**
 
-Størrelse på randsonen: minst 20 km bredde fra omkretsen av vaksinasjonssonene I og II.
+*Type vaksine som skal brukes eller prioriteres:* Bruk av svekkede levende homologe vaksiner skal prioriteres.
 
 **4.**
 
-Type vaksine som skal brukes eller prioriteres: bruk av homologe vaksiner skal prioriteres.
+*Minimumsdekning:* Vaksinasjonsdekningen må være på minst 90 % av anleggene som representerer minst 75 % av målpopulasjonen i vaksinasjonssonen.
 
 **5.**
 
-Minimumsdekning: vaksinasjonsdekning for minst 95 % av anleggene som holder storfe og som representerer minst 75 % av storfepopulasjonen i vaksinasjonssonen.
-
-**6.**
-
-Måldyr/-arter: alle storfe og deres avkom som holdes i vaksinasjonssonen.
+*Måldyr/-arter:* Holdt storfe.
 
 ###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE LSD
 
-Ingen ytterligere sykdomsspesifikke krav.
+Ingen ytterligere særlige krav.
 
-###### DEL 3 SÆRLIGE VILKÅR FOR FORBUD MOT FORFLYTNING AV DYR OG PRODUKTER OG FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I VAKSINASJONSSONER DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE LSD
+###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING, OG VILKÅR FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE LSD
 
 **1.**
 
-Dyr og produkter som er underlagt forbud mot forflytning fra anlegg i vaksinasjonssone I og II fram til restitusjonsperioden fastsatt i del 4 er avsluttet:
+***Dyr og produkter av disse som er underlagt forbud mot forflytning fra vaksinasjonssoner***
 
-a. storfe,
-b. avlsmateriale fra storfe,
-c. ubearbeidede animalske biprodukter fra storfe, unntatt melk, råmelk, melkeprodukter og råmelkbaserte produkter beregnet til fôrvarer.
+a. Storfe som ikke skal sendes direkte til slakting.
+b. Avlsmateriale fra storfe.
+c. Huder og skinn fra storfe.
 
 **2.**
 
-Avlsmateriale som er underlagt forbud mot uttak: ingen.
+*Avlsmateriale som er underlagt forbud mot uttak:* Ingen.
 
 **3.**
 
-Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b). Forflytninger som kan tillates.
+***Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4 bokstav b)***
+
+Uten at det berører restriksjonene på forflytning som gjelder i samsvar med artikkel 27 nr. 1 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og uten hensyn til vilkårene for å innvilge unntak fastsatt i artikkel 28 nr. 2 til 5 og artikkel 28 nr. 7 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), kan forflytning av følgende storfe og produkter av disse tillates:
 
 **3.1.**
 
-Forflytning av storfe fra vaksinasjonssone I:
+Forflytning av storfe fra vaksinasjonssone II til
 
-Forflytning av forsendelser av storfe kan tillates fra anlegg i vaksinasjonssone I til
-
-a. vaksinasjonssone I eller II i samme eller en annen medlemsstat, forutsatt at alle følgende vilkår er oppfylt:
-   i. Storfeene i forsendelsen skal være vaksinert mot LSD minst 28 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen.
-   ii. Alle andre storfe som holdes i samme opprinnelsesanlegg som storfeene i forsendelsen, skal være vaksinert mot LSD minst 28 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller være innenfor immunitetsperioden som følge av tidligere vaksinasjon eller mødreimmunitet på datoen for avsendelse.
-   iii. Storfeene i forsendelsen skal ha vært holdt i opprinnelsesanlegget siden fødselen eller i en sammenhengende periode på minst 28 dager før datoen for avsendelse, og
-        - det er utført en klinisk undersøkelse med tilfredsstillende resultat av alle storfeene som holdes i opprinnelsesanlegget for slike forsendelser, herunder storfeene i slike forsendelser,
-        - om nødvendig er det utført en laboratorieundersøkelse med tilfredsstillende resultat av storfe som holdes i opprinnelsesanlegget for slike forsendelser, herunder storfeene i slike forsendelser.
-b. ethvert bestemmelsessted, i samme medlemsstat eller i andre medlemsstater, dersom samtlige av følgende vilkår, i tillegg til vilkårene fastsatt i bokstav a) ii) og iii), er oppfylt:
-   i. Storfeene i forsendelsen skal være vaksinert mot LSD minst 60 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på datoen for avsendelse.
-   ii. I løpet av et tidsrom på minst tre måneder før datoen for avsendelse har det ikke vært noen utbrudd av LSD innenfor en radius på minst 20 km rundt opprinnelsesanlegget til slike forsendelser.
-   iii. Alle storfe som holdes innenfor 50 km rundt forsendelsens opprinnelsesanlegg, skal være vaksinert eller revaksinert mot LSD minst 60 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller være innenfor immunitetsperioden som følge av mødreimmunitet.
-c. ethvert bestemmelsessted, i andre medlemsstater eller territorier i tredjeland, dersom samtlige av følgende vilkår, i tillegg til vilkårene fastsatt i bokstav a), er oppfylt:
-   i. Dyrene oppfyller alle dyrehelsegarantier basert på et tilfredsstillende resultat av en risikovurdering av de tiltak mot spredning av LSD som er påkrevd av vedkommende myndighet i opprinnelsesstaten og godkjent av vedkommende myndigheter i transitt- og bestemmelsesstaten, før datoen for avsendelse.
-   ii. Det må ikke ha vært noen bekreftede utbrudd av LSD innenfor en radius på minst 20 km rundt opprinnelsesanlegget til slike forsendelser i et tidsrom på minst tre måneder før datoen for avsendelse.
-   iii. Alle storfe som holdes innenfor 50 km rundt forsendelsens opprinnelsesanlegg, skal være vaksinert eller revaksinert mot LSD minst 60 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller være innenfor immunitetsperioden som følge av mødreimmunitet.
+a. ethvert bestemmelsessted i samme medlemsstat dersom
+   i. storfeet har vært holdt i opprinnelsesanlegget siden fødselen eller i en sammenhengende periode på minst 28 dager før datoen for avsendelse,
+   ii. storfeet har blitt vaksinert mot LSD minst 28 dager før datoen for avsendelse og er omfattet av immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller er omfattet av immunitetsperioden som følge av immunitet overført fra mordyr,
+   iii. alt annet storfe som holdes i samme opprinnelsesanlegg som storfeet som skal forflyttes, har blitt vaksinert mot LSD minst 28 dager før datoen for avsendelse og er omfattet av immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller er omfattet av immunitetsperioden som følge av immunitet overført fra mordyr,
+   iv. det er utført en klinisk undersøkelse med tilfredsstillende resultat av alt storfeet som holdes i opprinnelsesanlegget, herunder storfeet som skal forflyttes,
+b. ethvert bestemmelsessted i andre medlemsstater dersom vilkårene nedenfor er oppfylt i tillegg til vilkårene fastsatt i bokstav a)
+   i. LSD-vaksinasjonsprogrammet er fullført i samsvar med vaksinasjonsplanen i vaksinasjonssonen som storfeet kommer fra, minst 28 dager før datoen for avsendelse,
+   ii. storfeet oppfyller dyrehelsegarantier basert på et tilfredsstillende resultat av en risikovurdering av de tiltakene mot spredning av LSD som er påkrevd av vedkommende myndighet i opprinnelsesmedlemsstaten og godkjent av vedkommende myndighet i bestemmelsesmedlemsstaten.
 
 **3.2.**
 
-Forflytning av storfe fra vaksinasjonssone II:
+Forflytning av storfe fra vaksinasjonssone I til ethvert bestemmelsessted i samme medlemsstat eller i andre medlemsstater dersom
 
-Forflytning av forsendelser av storfe kan tillates fra anlegg i vaksinasjonssone II til
-
-a. ethvert bestemmelsessted i samme medlemsstat og i andre medlemsstater, forutsatt at alle følgende vilkår er oppfylt:
-   i. Storfeene i forsendelsen skal oppfylle alle dyrehelsegarantier basert på et tilfredsstillende resultat av en risikovurdering av de tiltak mot spredning av LSD som er påkrevd av vedkommende myndighet i opprinnelsesstaten og godkjent av vedkommende myndigheter i transitt- og bestemmelsesstaten, før datoen for avsendelse.
-   ii. Storfeene i forsendelsen skal være vaksinert mot LSD minst 28 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen.
-   iii. Alle andre storfe som holdes i samme opprinnelsesanlegg som storfeene i forsendelsen, skal være vaksinert mot LSD minst 28 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller være innenfor immunitetsperioden som følge av tidligere vaksinasjon eller mødreimmunitet på denne datoen.
-   iv. Følgende undersøkelser ble utført:
-       - En klinisk undersøkelse, med tilfredsstillende resultat, av alle storfeene som holdes i opprinnelsesanlegget for slike forsendelser, herunder storfeene i slike forsendelser.
-       - Om nødvendig, en laboratorieundersøkelse med tilfredsstillende resultat av storfe som holdes i opprinnelsesanlegget for slike forsendelser, herunder storfeene i slike forsendelser.
-   v. Storfeene skal siden fødselen, eller i en periode på minst 28 dager før forsendelse, ha vært holdt i et anlegg der det innenfor en radius på minst 20 km ikke er bekreftet noe utbrudd av LSD de tre siste månedene før forsendelse.
-   vi. Alle storfe innenfor 50 km rundt forsendelsens opprinnelsesanlegg skal være vaksinert eller revaksinert mot LSD minst 60 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller være innenfor immunitetsperioden som følge av mødreimmunitet.
-b. ethvert bestemmelsessted som ligger innenfor en annen vaksinasjonssone II i samme medlemsstat, forutsatt at alle følgende vilkår er oppfylt:
-   i. Alle andre storfe som holdes i opprinnelsesanlegget til forsendelsene, skal være vaksinert mot LSD minst 28 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller være innenfor immunitetsperioden som følge av tidligere vaksinasjon eller mødreimmunitet på denne datoen.
-   ii. Storfeene skal være vaksinert mot LSD minst 28 dager før datoen for avsendelse og være innenfor immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller være uvaksinerte avkom som er mindre enn fire måneder gamle, født av mordyr som var vaksinert minst 28 dager før nedkomst, og som ifølge vaksineprodusenten var innenfor immunitetsperioden på datoen for nedkomst, og kan flyttes til et annet anlegg.
+a. det er utført en klinisk undersøkelse med tilfredsstillende resultat av alt storfeet som holdes i opprinnelsesanlegget, herunder storfeet som skal forflyttes,
+b. storfeet
+   i. har blitt vaksinert mot LSD minst 28 dager før datoen for avsendelse eller fortsatt omfattes av immunitetsperioden som følge av immunitet overført fra mordyr før datoen for avsendelse, eller
+   ii. ikke har blitt vaksinert mot LSD og ikke er omfattet av immunitetsperioden som følge av immunitet fra mordyr, LSD-vaksinasjon har opphørt i vaksinasjonssonen storfeet kommer fra i tråd med vaksinasjonsplanen, og storfeet har gjennomgått, med negative resultater, en test for påvisning av LSD-virus eller en serologisk test for påvisning av spesifikke antistoffer mot LSD-virus.
 
 **3.3.**
 
-Forflytning av forsendelser av storfe fra vaksinasjonssone I og II til et slakteri utenfor disse sonene:
+Forflytning av avlsmateriale fra storfe fra vaksinasjonssoner til ethvert bestemmelsessted, forutsatt at donordyrene ble klinisk undersøkt 28 dager før uttaksdato og også gjennom hele uttaksperioden, ikke viste noen kliniske symptomer på LSD og enten
 
-Forflytning av forsendelser av storfe fra vaksinasjonssone I og II til et slakteri utenfor disse sonene på samme medlemsstats territorium kan tillates, forutsatt at storfeet flyttes for umiddelbar slakting i samsvar med de alminnelige vilkårene fastsatt i artikkel 28 nr. 2–5 og artikkel 28 nr. 7 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+a. har blitt vaksinert mot LSD minst 28 dager før uttaksdatoen og er omfattet av immunitetsperioden i samsvar med vaksineprodusentens instruksjoner på denne datoen, eller
+b. har gjennomgått, med negativt resultat,
+   i. en serologisk test for å påvise spesifikke antistoffer mot LSD-virus, utført på blodprøver som er tatt
+      - på den første dagen for uttak og minst 28 dager etter uttaksperioden når det gjelder sæd, eller
+      - på dagen for uttak når det gjelder embryoer og oocytter.
+   ii. hvis de holdes i vaksinasjonssone II, en polymerasekjedereaksjonstest (PCR) for å påvise LSD utført på blodprøver som er tatt
+       - på den første dagen for uttak og minst hver 14. dag deretter i uttaksperioden når det gjelder sæd, eller
+       - på dagen for uttak når det gjelder embryoer og oocytter.
 
 **3.4.**
 
-Forflytning av forsendelser av sæd, oocytter og embryoer fra storfe fra vaksinasjonssone I og II:
+Forflytning av huder og skinn fra vaksinasjonssoner til ethvert bestemmelsessted, forutsatt at de har gjennomgått en risikoreduserende behandling som fastsatt i vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
 
-**3.4.1.**
+**4.**
 
-Forflytning av forsendelser av sæd, oocytter og embryoer fra storfe kan tillates fra godkjente anlegg for avlsmateriale eller andre anlegg i vaksinasjonssone I til
+***Krav til transportmidler som brukes til forflytning av storfe fra vaksinasjonssoner***
 
-a. vaksinasjonssone I eller II i samme medlemsstat, forutsatt at alle følgende vilkår er oppfylt:
-   i. Donordyrene ble enten
-      - vaksinert og revaksinert mot LSD i samsvar med produsentens instruksjoner for vaksinen som ble brukt, og den første vaksinasjonen skal være administrert minst 60 dager før datoen for uttaket av sæd, oocytter eller embryoer, eller
-      - underlagt en serologisk prøve, med negativt resultat, for å påvise bestemte antistoffer mot LSD-virus på uttaksdagen og minst 28 dager etter uttaksperioden med hensyn til sæd, eller på uttaksdagen med hensyn til embryoer og oocytter.
-   ii. Donordyrene har, i 60 dager før datoen for uttak av sæd, oocytter eller embryoer, vært holdt på en sædstasjon eller i et annen egnet anlegg der det innenfor en radius på minst 20 km ikke har vært bekreftet utbrudd av LSD de tre siste månedene før datoen for uttak av sæd, oocytter eller embryoer.
-   iii. Donordyrene er blitt undersøkt klinisk 28 dager før uttaksdatoen og i løpet av hele uttaksperioden, og viste ingen kliniske symptomer på LSD.
-b. ethvert bestemmelsessted som ligger i en annen vaksinasjonssone I eller II i en annen medlemsstat, dersom samtlige av følgende vilkår, i tillegg til vilkårene fastsatt i bokstav a), er oppfylt:
-   i. Donordyrene har med negativt resultat gjennomgått en test for å påvise LSD med polymerasekjedereaksjon (PCR) utført på blodprøver tatt ved starten av uttaksperioden og deretter minst hver 14. dag i uttaksperioden med hensyn til sæd, eller på uttaksdagen med hensyn til embryoer og oocytter.
-   ii. Sæden har med negativt resultat blitt undersøkt med en PCR-test for å påvise LSD.
-c. ethvert bestemmelsessted som ligger i den samme eller en annen medlemsstat eller, for vaksinasjonssone I, i et tredjeland, forutsatt at donordyrene oppfyller, i tillegg til vilkårene i bokstav a), alle andre hensiktsmessige dyrehelsegarantier basert på et positivt resultat av en risikovurdering av virkningen av en slik forsendelse, og av tiltakene mot spredning av LSD, som er påkrevd av vedkommende myndighet i opprinnelsesanleggets medlemsstat og godkjent av vedkommende myndigheter i transitt- og bestemmelsesstaten, før sæden, oocyttene eller embryoene sendes.
+a. Transportmidlene brukes bare for storfe med samme helsestatus.
+b. Transportmidlene oppfyller kravene fastsatt i artikkel 24 nr. 1 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+c. Transportmidlene rengjøres og desinfiseres i samsvar med artikkel 24 nr. 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) under kontroll eller tilsyn av vedkommende myndighet i medlemsstaten.
 
-**3.4.2.**
+###### DEL 4 VENTEPERIODER FOR LSD ETTER BESKYTTENDE NØDVAKSINASJON
 
-Forflytning av forsendelser av sæd, oocytter og embryoer fra storfe kan tillates fra godkjente anlegg for avlsmateriale eller andre anlegg i vaksinasjonssone II til ethvert bestemmelsessted i en annen vaksinasjonssone II i samme medlemsstat.
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 av dette vedlegget til
 
-**3.5.**
-
-Forflytning av forsendelser av ubearbeidede animalske biprodukter fra storfe fra vaksinasjonssone I:
-
-Forflytning av forsendelser av ubearbeidede animalske biprodukter fra storfe kan tillates fra anlegg i vaksinasjonssone I til
-
-a. ethvert bestemmelsessted i samme medlemsstat eller enhver destinasjon i vaksinasjonssone I eller II i en annen medlemsstat,
-b. når det gjelder forsendelser av huder og skinn, ethvert bestemmelsessted som ligger i et område i den samme eller en annen medlemsstat eller et tredjeland, forutsatt at ett av følgende vilkår er oppfylt:
-   i. De behandlede huder og skinn har gjennomgått en av behandlingene nevnt i nr. 28 bokstav b)–e) i vedlegg I til kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142)[34], eller
-   ii. de behandlede huder og skinn har gjennomgått en av behandlingene nevnt i avsnitt XIV kapittel I nr. 4 bokstav b) ii) i vedlegg III til europaparlaments- og rådsforordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853)[35], og har vært omfattet av alle nødvendige forholdsregler for å unngå rekontaminering med patogener etter behandling.
-
-**3.6.**
-
-Forflytning av forsendelser av ubearbeidede animalske biprodukter fra storfe fra vaksinasjonssone II:
-
-Forflytning av forsendelser av ubearbeidede animalske biprodukter fra storfe kan tillates fra anlegg i vaksinasjonssone II til
-
-a. når det gjelder andre ubearbeidede animalske biprodukter enn huder og skinn, ethvert bestemmelsessted i samme medlemsstat eller ethvert bestemmelsessted i vaksinasjonssone I eller II i en annen medlemsstat, forutsatt at de ubearbeidede animalske biproduktene sendes under vedkommende myndigheters offentlige tilsyn til bearbeiding eller fjerning i et anlegg som er godkjent i samsvar med artikkel 24 i europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069)[36],
-b. når det gjelder huder og skinn av storfe
-   i. ethvert bestemmelsessted i vaksinasjonssone II i samme eller en annen medlemsstat, forutsatt at de er ubehandlede rå huder og skinn beregnet på konsum, eller ubehandlede huder og skinn som ikke er beregnet på konsum, og som sendes under vedkommende myndigheters offentlige tilsyn til bearbeiding eller fjerning i et anlegg som er godkjent i samsvar med artikkel 24 i forordning (EF) nr. 1069/2009,
-   ii. ethvert bestemmelsessted som ligger i samme eller en annen medlemsstat, forutsatt at vilkårene fastsatt i nr. 3.5 bokstav b) er oppfylt,
-c. når det gjelder råmelk, melk og melkeprodukter, ethvert bestemmelsessted som ligger i et område i samme eller en annen medlemsstat, forutsatt at de har gjennomgått en risikoreduserende behandling for LSD, som fastsatt i vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
-
-**3.7.**
-
-Krav til transportmiddelet som brukes til forflytning av forsendelser av storfe og ubearbeidede animalske biprodukter fra vaksinasjonssone I og II utenfor disse sonene når relevante unntak innvilges
-
-a. når det gjelder transport av storfe, skal transportmiddelet
-   i. oppfylle kravene fastsatt i artikkel 24 nr. 1 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og
-   ii. være rengjort og desinfisert i samsvar med artikkel 24 nr. 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) under kontroll eller tilsyn av vedkommende myndighet i medlemsstaten,
-b. utelukkende omfatte storfe eller ubearbeidede animalske biprodukter eller ubehandlede huder og skinn med samme helsestatus.
-
-###### DEL 4 RESTITUSJONSPERIODER FOR LSD ETTER BESKYTTENDE NØDVAKSINASJON
-
-| *Restitusjonsperiode* | *Type overvåking for å dokumentere fravær av forekomst av LSD* |
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av LSD i venteperioden* |
 | --- | --- |
-| 14 måneder etter slakting eller avliving av det siste tilfellet, eller etter siste vaksinasjon dersom beskyttende nødvaksinasjon er blitt brukt (i vaksinasjonssone II), avhengig av hva som skjedde sist, og klinisk overvåking og laboratorieovervåking ikke har dokumentert forekomst av LSD i løpet av denne perioden | Klinisk og laboratorium (virologisk og serologisk) |
-| 26 måneder etter slakting eller avliving av det siste tilfellet, eller etter siste vaksinasjon dersom beskyttende nødvaksinasjon er blitt brukt (i vaksinasjonssone II), avhengig av hva som skjedde sist, og klinisk overvåking alene ikke har dokumentert forekomst av LSD i løpet av denne perioden | Klinisk |
-| 8 måneder etter siste vaksinasjon dersom beskyttende nødvaksinasjon er blitt brukt (i vaksinasjonssone II), og klinisk overvåking og laboratorieovervåking ikke har dokumentert forekomst av LSD i løpet av denne perioden | Klinisk og laboratorium (virologisk og serologisk) |
+| Åtte måneder etter siste vaksinasjon eller desinfisering av det sist rammede anlegget, avhengig av hva som utføres sist | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer hos uvaksinerte dyr) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) |
+
+◄**M1**
 
 ##### VEDLEGG X Infeksjon med småfepest-virus (PPR)
 
@@ -3146,40 +3620,46 @@ b. utelukkende omfatte storfe eller ubearbeidede animalske biprodukter eller ube
 
 Passiv overvåking: i vaksinasjons- og randsonene, økt passiv overvåking for å se etter tegn og symptomer på PPR og økt dødelighet hos små drøvtyggere.
 
+►**M1**
+
 ###### DEL 3 SÆRLIGE VILKÅR FOR FORBUD MOT FORFLYTNING AV DYR OG PRODUKTER OG FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE PPR
 
 **1.**
 
-Dyr og produkter som er underlagt forbud mot forflytning fram til restitusjonsperioden fastsatt i del 4 er avsluttet.
+Dyr og produkter av disse som er underlagt forbud mot forflytning
 
-Samme dyr og produkter i vaksinasjonssonene som dem som er underlagt restriksjoner i anlegg i verne- og overvåkingssoner opprettet ved utbrudd av PPR som fastsatt i artikkel 27 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og med de samme restriksjonene.
+De samme dyrene og produktene i vaksinasjonssonene som dem som er underlagt restriksjoner i anlegg i verne- og overvåkingssoner opprettet ved utbrudd av PPR som fastsatt i artikkel 27 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og med de samme restriksjonene.
 
 **2.**
 
-Avlsmateriale som er underlagt forbud mot uttak: sæd, oocytter og embryoer fra dyr av listeførte arter, fram til restitusjonsperioden er avsluttet.
+Avlsmateriale som er underlagt forbud mot uttak: Sæd, oocytter og embryoer fra dyr av listeførte arter.
 
 **3.**
 
-Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b). Forflytninger som kan tillates.
+Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4. Forflytning av dyr og produkter av disse som kan tillates:
 
 **3.1.**
 
-Forflytninger av vaksinerte dyr og produkter av disse fra anlegg i vaksinasjonssonen på de samme alminnelige vilkårene som dem som er fastsatt i artikkel 43 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og bare i de tilfellene som omfattes av, og på de samme særlige vilkårene, som dem som er fastsatt i artikkel 44, 45, 48, 49, 51 og 53 i nevnte forordning med hensyn til overvåkingssonen.
+Forflytning av vaksinerte dyr og produkter av disse fra anlegg i vaksinasjonssonen på de samme alminnelige vilkårene som dem som er fastsatt i artikkel 43 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), og bare i tilfellene omfattet av og på de samme særlige vilkårene som dem som er fastsatt i artikkel 44, 45, 48, 49, 51 og 53 i nevnte forordning med hensyn til overvåkingssonen.
 
 **3.2.**
 
-Forflytninger av vaksinerte dyr og produkter av disse fra anlegg i vaksinasjonssonen, forutsatt at disse anleggene ikke lenger holder vaksinerte dyr.
+Forflytninger av vaksinerte dyr og produkter av disse fra anlegg i vaksinasjonssonen, forutsatt at disse anleggene ikke holder vaksinerte dyr lenger.
 
 **3.3.**
 
 Forflytninger av vaksinerte dyr og produkter av disse fra anlegg i vaksinasjonssonen etter at det har gått to år siden vaksinasjonens opphør.
 
-###### DEL 4 RESTITUSJONSPERIODER FOR PPR ETTER BESKYTTENDE NØDVAKSINASJON
+###### DEL 4 VENTEPERIODER FOR PPR ETTER BESKYTTENDE NØDVAKSINASJON
 
-| *Restitusjonsperiode* | *Type overvåking for å dokumentere fravær av forekomst av PPR* |
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av PPR i venteperioden* |
 | --- | --- |
-| 6 måneder etter slakting eller avliving av det siste tilfellet og av alle vaksinerte dyr dersom beskyttende nødvaksinasjon er blitt brukt, og klinisk overvåking og laboratorieovervåking ikke har dokumentert forekomst av PPR i løpet av denne perioden | Klinisk og laboratorium (virologisk og serologisk) |
-| 24 måneder etter slakting eller avliving av det siste tilfellet, eller etter siste vaksinasjon dersom beskyttende nødvaksinasjon er blitt brukt, avhengig av hva som skjedde sist, og klinisk overvåking og laboratorieovervåking ikke har dokumentert forekomst av PPR i løpet av denne perioden | Klinisk og laboratorium (virologisk og serologisk) |
+| 6 måneder etter slakting eller avliving av alle vaksinerte dyr | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) |
+| 24 måneder etter siste vaksinasjon | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) |
+
+◄**M1**
 
 ##### VEDLEGG XI Afrikansk hestepest (AHS)
 
@@ -3199,175 +3679,246 @@ Klinisk overvåking og laboratorieovervåking skal utføres i vaksinasjonssonen.
 2. laboratorieovervåking av hestedyr (det bør utføres undersøkelser av prøver som tas med tre til sju dagers mellomrom som det minste tidsrommet som er påkrevd for å fange opp den minste inkubasjonsperioden for at et smittet dyr kan teste positivt), og den diagnostiske protokollen skal utarbeides i samsvar med den vaksinen som brukes (serologisk overvåking, dersom det brukes en DIVA-vaksine, eller virologisk overvåking). Overvåkingen er nødvendig for å påvise AHS-virustypene som sirkulerer, for å sikre at alle sirkulerende serotyper tas med i den offisielle vaksinasjonsplanen.
 3. overvåking av *Culicoides*.
 
-###### DEL 3 SÆRLIGE VILKÅR FOR FORBUD MOT FORFLYTNING AV DYR OG PRODUKTER OG FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I VAKSINASJONSSONER DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE AHS
+►**M1**
 
-1. Dyr og produkter som er underlagt forbud mot forflytninger:
-   - hestedyr og avlsmateriale fra disse fra vaksinasjonssonen til restitusjonsperioden er avsluttet.
-2. Avlsmateriale som er underlagt forbud mot uttak: ingen.
-3. Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b).
-   1. Hestedyret som skal flyttes fra anlegget der det ble holdt på tidspunktet for vaksinasjonen, ble vaksinert mer enn 40 dager før forflytning.
-   2. Dyret nevnt i nr. 1
-      a. har gjennomgått en forutgående identitetskontroll og klinisk undersøkelse nevnt i artikkel 91 nr. 1 bokstav a) i delegert forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688),
-      b. viste ingen kliniske symptomer på AHS på dagen for den kliniske undersøkelsen,
-      c. er identifisert ved hjelp av en transponder, og vaksinasjon mot AHS er registrert i det enkelte identifikasjonsdokumentet som er gyldig i hele dyrets levetid og i databasen nevnt i artikkel 109 nr. 1 bokstav d) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429),
-      d. holdes i et vektorbeskyttet anlegg som definert i artikkel 2 nr. 18 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) i minst 14 dager før forflytning og gjennomgår ved utgangen av denne perioden en test for identifisering av agens for AHS med negativt resultat, eller holdes i et vektorbeskyttet anlegg i minst 40 dager før forflytning,
-      e. er beskyttet mot angrep fra vektorer.
+###### DEL 3 SÆRLIGE VILKÅR FOR FORBUD MOT FORFLYTNING AV DYR OG PRODUKTER OG FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE AHS
 
-###### DEL 4 RESTITUSJONSPERIODER FOR AHS ETTER BESKYTTENDE NØDVAKSINASJON
+**1.**
 
-| *Restitusjonsperiode* | *Type overvåking som skal gjennomføres i løpet av restitusjonsperioden* |
+Dyr og produkter av disse som er underlagt forbud mot forflytning
+
+- Hestedyr og avlsmateriale fra disse.
+
+**2.**
+
+Avlsmateriale som er underlagt forbud mot uttak: Ingen.
+
+**3.**
+
+Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4. Forflytning av dyr og produkter av disse som kan tillates:
+
+**3.1.**
+
+Forflytning av vaksinerte hestedyr fra anlegget der de ble holdt på tidspunktet for vaksinasjonen, forutsatt at
+
+a. de er blitt vaksinert mer enn 40 dager før forflytning,
+b. de har gjennomgått en forutgående identitetskontroll og klinisk undersøkelse som nevnt i artikkel 91 nr. 1 bokstav a) i delegert forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688),
+c. de ikke viste noen kliniske symptomer på AHS på dagen for den kliniske undersøkelsen,
+d. de er identifisert ved hjelp av en signalgiver og vaksinasjon mot AHS er registrert i identifikasjonsdokumentet som følger dyret gjennom hele dyrets levetid, samt i databasen nevnt i artikkel 109 nr. 1 bokstav d) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429),
+e. i. de har blitt holdt i et vektorbeskyttet anlegg som definert i artikkel 2 nr. 18 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689), i minst 14 dager før forflytning og har ved utgangen av denne perioden gjennomgått en test for identifisering av agens for AHS med tilfredsstillende resultat,eller
+   i. de har blitt holdt i et vektorbeskyttet anlegg i minst 40 dager før forflytning.
+f. de er beskyttet mot angrep fra vektorer.
+
+###### DEL 4 VENTEPERIODER FOR AHS ETTER BESKYTTENDE NØDVAKSINASJON
+
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av AHS i venteperioden* |
 | --- | --- |
-| 12 måneder siden det siste dyret ble vaksinert, og 2 år siden det siste utbruddet | Klinisk og serologisk |
-| De relevante anbefalingene i AHS-kapittelet, 30. utgave 2022, i Verdens dyrehelseorganisasjons (OIE) helseregelverk for landdyr |  |
+| 12 måneder etter at det siste dyret ble vaksinert, og 2 år etter det siste utbruddet | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer dersom det brukes DIVA-vaksiner) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) |
 
-##### VEDLEGG XII Klassisk svinepest (CSF)
+##### VEDLEGG XII Klassisk svinepest (CSF) hos holdte svin
 
 ###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE CSF
 
-1. Størrelse på vaksinasjonssonen: ingen særlige vilkår.
-2. Størrelse på randsonen: ingen særlige vilkår.
-3. Type vaksine som skal brukes eller prioriteres: svekkede levende vaksiner skal prioriteres, andre vaksiner kan brukes bare av behørig begrunnede grunner.
-4. Minstekrav til dekning: ingen særlige vilkår.
-5. Måldyr/-arter: dyr av listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882), som holdes i vaksinasjonssonen.
+1. *Størrelse på vaksinasjonssonen:* Ingen særlige vilkår.
+2. *Størrelse på randsonen:* Ingen særlige vilkår.
+3. *Type vaksine som skal brukes eller prioriteres:* Svekkede levende vaksiner skal prioriteres. Andre vaksiner kan brukes bare av behørig begrunnede årsaker.
+4. *Minstekrav til dekning:* Vaksinasjonsdekningen må være på minst 95 % av anleggene i vaksinasjonssonen og representere 80 % av egnede måldyr ved hvert av disse anleggene.
+5. *Måldyr/-arter:* Dyr av listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882), som holdes i vaksinasjonssonen.
 
 ###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE CSF
 
-Ingen ytterligere sykdomsspesifikke krav.
+Det skal gjennomføres forsterket klinisk overvåking og laboratorieovervåking i rand- og vaksinasjonssonene for å identifisere anlegg som holder dyr av listeførte arter som har hatt kontakt med CSF-viruset uten å vise kliniske tegn på sykdommen.
 
-###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING OG VILKÅR FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE CSF
+Når det har gått minst 30 dager siden den beskyttende nødvaksinasjonen ble fullført, skal følgende overvåking igangsettes:
 
-*1. Dyr og produkter som er underlagt forbud mot forflytninger*
+- I randsonen: Hvert anlegg som holder dyr av listeførte arter, skal besøkes minst én gang av en offentlig veterinær som skal ta prøver av døde holdte svin som er eldre enn 60 dager, for laboratorieovervåking med tester for identifisering av patogener. Hvis det ikke finnes slike døde dyr som er eldre enn 60 dager, kan det tas prøver av alle holdte svin som har dødd eller blitt slaktet etter avvenning.
+- I vaksinasjonssonen: Alle anlegg hvor det er utført vaksinasjon, skal besøkes av en offentlig veterinær som skal ta prøver
+  i. fra vaksinerte dyr av listeførte arter for serologisk testing og vurdering av vaksinasjonens effektivitet,
+  ii. hver uke fra minst de to første døde holdte svinene som er eldre enn 60 dager, for å identifisere patogener. Hvis det ikke finnes slike døde dyr som er eldre enn 60 dager, kan det tas prøver av alle holdte svin som har dødd eller blitt slaktet etter avvenning.
 
-Følgende dyr, avlsmateriale og produkter av animalsk opprinnelse fra anlegg i vaksinasjonssonen til utenfor vaksinasjonssonen:
+###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING, OG VILKÅR FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE CSF
+
+**1.**
+
+***Dyr og produkter av disse som er underlagt forbud mot forflytning***
+
+Følgende dyr, avlsmateriale og produkter av animalsk opprinnelse fra anlegg i vaksinasjonssonen er underlagt forbud mot forflytning utenfor vaksinasjonssonen:
 
 a. Vaksinerte svin.
-b. Avkom av seropositive purker.
-c. Sæd, oocytter og embryoer til kunstig befruktning fra donordyr av svin som holdes i godkjente anlegg for avlsmateriale.
-d. Ferskt kjøtt fra vaksinerte svin.
+b. Sæd, oocytter og embryoer fra vaksinerte donorsvin.
+c. Ferskt kjøtt og kjøttprodukter, herunder tarm, fra vaksinerte svin.
 
-*2. Avlsmateriale som er underlagt forbud mot uttak*
+**2.**
 
-Sæd, oocytter og embryoer til kunstig befruktning fra seropositive donordyr av svin som holdes i godkjente anlegg for avlsmateriale som ligger i vaksinasjonssonen.
+***Avlsmateriale som er underlagt forbud mot uttak***
 
-*3. Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b)*
+Sæd, oocytter og embryoer til kunstig befruktning fra vaksinerte donordyr av svin som holdes i godkjente anlegg for avlsmateriale i vaksinasjonssonen.
+
+**3.**
+
+***Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4***
 
 Forflytning av dyr og produkter av disse som kan tillates:
 
-1. forflytning av vaksinerte svin, direkte fra opprinnelsesanlegget, til
-   a. et slakteri som ligger så nær vaksinasjonssonen som mulig, i samme medlemsstat, på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 og artikkel 29 nr. 1 og 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
-   b. et anlegg som er godkjent for animalske biprodukter, på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 og artikkel 37 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
-2. forflytning av ferskt kjøtt fra vaksinerte dyr i samsvar med artikkel 33 nr. 1 bokstav a) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
-3. alle forflytninger av dyr og produkter av disse fastsatt i nr. 1, forutsatt at
-   a. alle vaksinerte svin som holdes i vaksinasjonssonen, er slaktet eller avlivet, og det ferske kjøttet fra disse dyrene er fjernet eller bearbeidet i samsvar med artikkel 33 nr. 1 bokstav a) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
-   b. alle anlegg der det ble holdt vaksinerte svin, er rengjort og desinfisert i samsvar med artikkel 57 nr. 1 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
-   c. gjeninnsetting av anlegget nevnt over er ikke gjennomført før minst ti dager etter at rengjørings- og desinfeksjonsprosessene er avsluttet, og etter at alle svin i anlegget der det er foretatt vaksinasjon, er blitt slaktet eller avlivet,
-   d. etter gjeninnsetting har svin i alle anlegg i vaksinasjonssonen gjennomgått kliniske undersøkelser og laboratorieundersøkelser i samsvar med vedlegg I til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) for å påvise mulig forekomst av CSF-virus, og disse undersøkelsene ble ikke gjennomført før det hadde gått minst 40 dager etter gjeninnsettingen, og i denne perioden er det ikke tillatt å flytte svin fra anlegget.
+**3.1.**
 
-###### DEL 4 RESTITUSJONSPERIODER FOR CSF ETTER BESKYTTENDE NØDVAKSINASJON
+Forflytning av vaksinerte svin direkte fra opprinnelsesanlegget til
 
-| *Restitusjonsperiode* | *Type overvåking som skal gjennomføres i løpet av restitusjonsperioden* |
+a. et slakteri som ligger så nær vaksinasjonssonen som mulig, på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 og artikkel 29 nr. 1 og 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), eller
+b. et anlegg som ligger så nær vaksinasjonssonen som mulig, dersom det som følge av forbudet i nr. 1 oppstår dyrevelferdsproblemer i et anlegg der det holdes svin, forutsatt at
+   i. de generelle vilkårene fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) er oppfylt,
+   ii. bestemmelsesanlegget tilhører samme forsyningskjede og
+   iii. de vaksinerte svinene skal forflyttes for å fullføre produksjonssyklusen.
+c. et anlegg som er godkjent for animalske biprodukter, på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 og artikkel 37 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+**3.2.**
+
+Forflytning av ferskt kjøtt fra vaksinerte svin i samsvar med artikkel 33 nr. 1 bokstav a) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) og kjøttprodukter, herunder tarm, dersom de har gjennomgått en av de risikoreduserende behandlingene fastsatt i vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+###### DEL 4 VENTEPERIODER FOR CSF ETTER BESKYTTENDE NØDVAKSINASJON
+
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 av dette vedlegget til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av CSF i venteperioden* |
 | --- | --- |
-| Tre måneder etter at alle vaksinerte svin er slaktet eller avlivet, unntatt holdte svin som nevnt i artikkel 13 nr. 2 i forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), når det finnes muligheter, som er godkjent i samsvar med Verdens dyrehelseorganisasjons landdyrhåndbok, for å skille mellom vaksinerte og smittede holdte svin | Klinisk og serologisk |
-| De relevante anbefalingene i CSF-kapittelet, 30. utgave 2022, i Verdens dyrehelseorganisasjons (OIE) helseregelverk for landdyr |  |
+| Tre måneder etter at alle vaksinerte svin er slaktet eller avlivet, unntatt holdte svin nevnt i artikkel 13 nr. 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), når det finnes muligheter, som er godkjent i samsvar med WOAHs landdyrhelsekode, for å skille mellom vaksinerte og smittede holdte svin | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget |
 
 ##### VEDLEGG XIII Høypatogen aviær influensa (HPAI)
 
 ###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE HPAI
 
-1. Størrelse på vaksinasjonssonen: ingen særlige vilkår.
-2. Størrelse på randsonen: ingen særlige vilkår.
-3. Type vaksine som skal brukes: vaksiner som ikke inneholder levende aviært influensavirus (vaksiner som inneholder levende aviært influensavirus, svekket eller ikke, skal ikke brukes).
-4. Minstekrav til dekning: ingen særlige vilkår.
-5. Måldyr/-arter: fjørfe eller fugler i fangenskap som holdes i de anleggene som inngår i den offisielle vaksinasjonsplanen.
+1. *Størrelse på vaksinasjonssonen:* en radius på minst 3 km rundt de rammede anleggene.
+2. *Størrelse på randsonen:* en bredde på minst 7 km fra vaksinasjonssonens yttergrense.
+3. *Type vaksine som skal brukes:* Vaksiner som ikke inneholder levende aviært influensavirus (vaksiner som inneholder levende aviært influensavirus, svekket eller ikke, skal ikke brukes).
+4. *Minstekrav til dekning:* Ingen særlige vilkår.
+5. *Måldyr/-arter:* Fjørfe og/eller fugler i fangenskap som holdes i anleggene som inngår i den offisielle vaksinasjonsplanen.
 
-###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE HPAI
+###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE HPAI
 
-Laboratorieovervåking ved innsamling av prøver for virologisk undersøkelse skal gjennomføres annenhver uke i anlegg der det er utført beskyttende nødvaksinasjon for å påvise forekomst av infeksjon med HPAI-feltvirus. Overvåkingen skal gjøre det mulig å påvise en prevalens av infeksjon med HPAI-viruset i det vaksinerte anlegget på høyst 5 % med et konfidensnivå på 95 %.
+Ved forsterket overvåking som fastsatt i denne delen skal «flokk» bety alt fjørfe eller alle fugler i fangenskap med samme helsestatus som holdes i samme innhegning og deler samme luftrom.
 
-###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING OG VILKÅR FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE HPAI
+Laboratorieovervåking for å sikre tidlig påvisning av forekomst av infeksjon med HPAI-feltvirus skal gjennomføres ved hjelp av metoder for identifisering av patogener i vaksinasjons- og randsonene, på følgende måte:
 
-1. Dyr og produkter som er underlagt forbud mot forflytninger: vaksinert fjørfe eller vaksinerte fugler i fangenskap og produkter av disse i og utenfor vaksinasjonssonen.
-2. Avlsmateriale som er underlagt forbud mot uttak: ikke relevant.
-3. Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b).
+1. I anlegg der vaksinasjon er utført:
+   a. Minst hver tredje uke, ved minst å ta prøver av alle døde fugler, opp til 15 stykker, som samles inn fra hver flokk innen 48 timer før prøvetakingen. Antall fugler det tas prøver av per flokk, typen fugler det tas prøver av og prøvetakingshyppigheten skal gjøre det mulig å påvise infeksjon med HPAI-viruset i den vaksinerte flokken med en sannsynlighet på minst 99 % og et konfidensnivå på minst 95 %.
+   b. Ved å ta prøver av alle døde fugler, opp til 15 stykker per flokk, når den forventede daglige dødelighetsraten for flokken overskrides.
+2. I fjørfeanlegg der vaksinasjon ikke er utført:
+   a. Ved passiv overvåking av arter i ordenen Galliformes, og
+   b. Ved ukentlig prøvetaking av alle døde fugler, opp til 15 stykker per flokk, av arter i ordenen Anseriformes som samles inn i løpet av en uke.
+
+###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING, OG VILKÅR FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE HPAI
+
+1. *Dyr og produkter av disse som er underlagt forbud mot forflytning:* Vaksinert fjørfe eller vaksinerte fugler i fangenskap og produkter av disse i og utenfor vaksinasjonssonen.
+2. *Avlsmateriale som er underlagt forbud mot uttak:* Ikke relevant.
+3. ***Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4:***
 
    Forflytning av vaksinert fjørfe eller vaksinerte fugler i fangenskap og produkter av disse i og utenfor vaksinasjonssonen kan tillates bare i de tilfellene som omfattes av og på de samme alminnelige og særlige vilkårene som dem som er fastsatt i artikkel 28, 29 og 30, artikkel 31 nr. 1 og artikkel 33, 34 og 37 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
 
-   Etter utgangen av restitusjonsperioden skal tiltakene fastsatt i del 5 nr. 2–4 opprettholdes i anlegg som holder vaksinerte dyr, så lenge de holder vaksinerte dyr.
+   Etter utgangen av venteperioden skal tiltakene fastsatt i del 5 nr. 2 til 4 opprettholdes i anlegg som holder vaksinerte dyr, så lenge de holder vaksinerte dyr.
 
-###### DEL 4 RESTITUSJONSPERIODER FOR HPAI ETTER BESKYTTENDE NØDVAKSINASJON
+###### DEL 4 VENTEPERIODER FOR HPAI ETTER BESKYTTENDE NØDVAKSINASJON
 
-| *Restitusjonsperiode* | *Type overvåking som skal gjennomføres i løpet av restitusjonsperioden* |
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 av dette vedlegget til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av HPAI i venteperioden* |
 | --- | --- |
-| 28 dager etter at den beskyttende nødvaksinasjonen er fullført, eller på tidspunktet for oppheving av restriksjonssonene som er opprettet i samsvar med artikkel 21 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), dersom dette skjer senere | Forsterket overvåking i samsvar med artikkel 9 nr. 1 bokstav c) og del 2 |
+| 28 dager etter at den beskyttende nødvaksinasjonen er fullført, eller på tidspunktet for oppheving i samsvar med artikkel 55 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) av restriksjonssonene opprettet i samsvar med artikkel 21 i nevnte delegerte forordning, avhengig av hva som skjer sist. | Klinisk overvåking og laboratorieovervåking (identifisering av patogener) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget. |
 
 ###### DEL 5 SÆRLIGE VILKÅR FOR FOREBYGGENDE VAKSINASJON MOT HPAI
 
 **1.**
 
-*Type vaksine som skal brukes:* vaksiner som ikke inneholder levende aviært influensavirus (vaksiner som inneholder levende aviært influensavirus, svekket eller ikke, skal ikke brukes).
+*Type vaksine som skal brukes:* Vaksiner som ikke inneholder levende aviært influensavirus (vaksiner som inneholder levende aviært influensavirus, svekket eller ikke, skal ikke brukes).
 
 **2.**
 
-Forsterket overvåking som skal gjennomføres ved forebyggende vaksinasjon:
+***Forsterket overvåking som skal gjennomføres ved forebyggende vaksinasjon:***
 
-- Det skal gjennomføres økt passiv overvåking i de vaksinerte anleggene ved ukentlig virologisk undersøkelse av et representativt utvalg av døde fugler som er samlet inn i løpet av én uke.
-- Etter at vaksinasjonen er påbegynt, skal følgende aktive overvåking utføres av en offentlig veterinær i vaksinerte anlegg minst hver 30. dag for å påvise forekomst av infeksjon med HPAI-feltvirus:
-  a. En klinisk undersøkelse som skal omfatte en kontroll av produksjonsregistrene og helsejournalene til anlegget i hver epidemiologiske enhet, herunder en evaluering av dens kliniske historie og kliniske undersøkelser av fjørfe eller fugler i fangenskap.
-  b. En samling av representative prøver for laboratorieovervåking ved serologisk eller virologisk undersøkelse for å gjøre det mulig å påvise en prevalens av HPAI-virusinfeksjon i den epidemiologiske enheten på 5 % med et konfidensnivå på 95 %, ved hjelp av egnede metoder og protokoller som gjør det mulig å påvise viruset tidlig, og som tar hensyn til de særlige egenskapene til den vaksinen som brukes.
-- Vaksinerte fugler i fangenskap fra lukkede anlegg er unntatt fra overvåkingen som det anmodes om i nr. 2.2 bokstav b).
-- Tiltakene fastsatt i nr. 2.1 og 2.2 skal opprettholdes i anlegg som holder vaksinerte dyr, så lenge de holder vaksinerte dyr.
+**2.1.**
+
+Ved forsterket overvåking som fastsatt i nr. 2.2 og 2.3, skal «flokk» bety alt fjørfe eller alle fugler i fangenskap med samme helsestatus som holdes i samme innhegning og deler samme luftrom.
+
+**2.2.**
+
+Det skal gjennomføres passiv overvåking i alle anlegg der det holdes fjørfe eller fugler i fangenskap i området der det er gjennomført forebyggende vaksinasjon mot HPAI dersom det observeres kliniske symptomer eller skader post mortem som tyder på HPAI, eller når det skjer en endring i normale produksjons- og helseparametere, herunder dødelighet og fôr- og vanninntak.
+
+**2.3.**
+
+Når vaksinasjonen er påbegynt, skal følgende aktive overvåking utføres minst hver 30. dag av en offentlig veterinær eller under dennes ansvar i alle anlegg der det holdes vaksinert fjørfe eller vaksinerte fugler i fangenskap, for å påvise forekomst av infeksjon med HPAI-feltvirus:
+
+a. En klinisk undersøkelse som omfatter kontroll av anleggets produksjonsregistre og helsejournaler for hver flokk, herunder en evaluering av anleggets kliniske historie og kliniske undersøkelser av fjørfe eller fugler i fangenskap.
+b. Prøvetaking for å teste alle døde fugler, opp til 15 stykker per flokk, innsamlet innen 48 timer før prøvetakingen ved hjelp av metoder for identifisering av patogener.
+c. Utenfor høyrisikoperioden for infeksjon med HPAI-virus er det nok å utføre testingen fastsatt i bokstav b) ved et tilstrekkelig representativt utvalg av anlegg der vaksinert fjørfe eller vaksinerte fugler i fangenskap holdes.
+d. Antall anlegg der det skal foretas prøvetaking for overvåking i henhold til bokstav b) og c) samt hyppigheten av prøvetakingen skal være i samsvar med
+   i. følgende minstekrav:
+
+      | *Arter* | *% av vaksinerte anlegg der det skal tas prøver* | *Prøvetakingshyppighet* *(dager)* |
+      | --- | --- | --- |
+      | Verpehøner | 100 | 30 |
+      |  | 25 | 7 |
+      | Ender | 100 | 30 |
+      |  | 50 | 7 |
+      | Kalkuner | 100 | 30 |
+      |  | 25 | 7 |eller
+   i. enhver vitenskapelig gyldig prøvetakingsdesign som sikrer med minst 95 % konfidens at bestanden av vaksinert fjørfe og vaksinerte fugler i fangenskap er fri for HPAI, med en følsomhet på minst 90 % for tidlig påvisning av infeksjon med HPAI-virus.
+
+**2.4.**
+
+Vaksinerte fugler i fangenskap fra avgrensede anlegg og anlegg som holder opptil 50 fugler i fangenskap, er unntatt fra overvåkingen fastsatt i nr. 2.3 bokstav b), c) og d).
+
+**2.5.**
+
+Overvåkingen fastsatt i nr. 2.2 og 2.3 skal opprettholdes i anlegg som holder vaksinerte dyr, så lenge de holder vaksinerte dyr. Som unntak når det gjelder langlivede vaksinerte fugler i fangenskap eller fugler fra avgrensede anlegg, skal overvåkingen fastsatt i nr. 2.2 og 2.3 opprettholdes i 12 måneder fra datoen da den siste vaksinasjonen ble foretatt.
 
 **3.**
 
-Dyr og produkter som er underlagt forbud mot forflytninger i samsvar med artikkel 14 nr. 1: vaksinert fjørfe eller vaksinerte fugler i fangenskap og produkter av disse.
+***Dyr og produkter av disse som er underlagt forbud mot forflytning i samsvar med artikkel 14 nr. 1: Vaksinert fjørfe eller fugler i fangenskap og rugeegg og produkter av animalsk opprinnelse av disse.***
 
 **4.**
 
-Vilkår for å innvilge unntak i samsvar med artikkel 14 nr. 2 bokstav b.
+***Vilkår for å innvilge unntak i samsvar med artikkel 14 nr. 2 bokstav b):***
 
 **4.1.**
 
 Vilkår for å innvilge unntak for forflytning av vaksinert fjørfe eller vaksinerte fugler i fangenskap, herunder daggamle kyllinger og rugeegg fra slikt fjørfe eller slike vaksinerte fugler i fangenskap:
 
-a. de er vaksinert fjørfe eller vaksinerte fugler i fangenskap der resultatene av den forsterkede passive og aktive overvåkingen, gjennomført i samsvar med nr. 2, er negative for påvisning av infeksjon med HPAI-feltvirus, eller daggamle kyllinger og rugeegg fra slikt fjørfe eller slike fugler i fangenskap  
-   og
-   i. når det gjelder fjørfe, flyttes disse til et slakteri for umiddelbar slakting, eller de flyttes fra sine anlegg til andre anlegg
-   ii. der det utføres vaksinasjon, eller
-   iii. der bare vaksinert fjørfe eller vaksinerte fugler i fangenskap holdes, eller
-   iv. der det kan sørges for fullstendig atskillelse mellom vaksinert og ikke-vaksinert fjørfe eller vaksinerte og ikke-vaksinerte fugler i fangenskap,  
-       og
-   v. flyttet fjørfe eller fugler i fangenskap skal holdes på mottakeranlegget nevnt i punkt ii), iii) eller iv) i minst 21 dager, med mindre det dreier seg om fjørfe som er flyttet fra mottakeranlegget til et slakteri for umiddelbar slakting,
-   vi. fjørfe eller fugler i fangenskap, herunder daggamle kyllinger og rugeegg fra slikt fjørfe eller slike fugler i fangenskap, som nevnt i punkt i), ii), iii) eller iv), flyttes ikke til en annen medlemsstat,  
-       eller
-b. de er vaksinerte fugler i fangenskap fra lukkede anlegg som flyttes til et lukket anlegg i en annen medlemsstat, forutsatt at
-   i. godkjenning for denne typen forflytninger er gitt av vedkommende myndighet i bestemmelsesmedlemsstaten,
-   ii. de har gjennomgått en virologisk prøve med negativt resultat innen 72 timer før forflytning,  
-       eller
-c. de er vaksinert fjørfe som sendes til umiddelbar slakting til en annen medlemsstat, forutsatt at
-   i. den overvåkingen som er foretatt i opprinnelsesanlegget i samsvar med nr. 2, har gitt tilfredsstillende resultater,
-   ii. fjørfe fra forsendelsen som skal sendes, er klinisk undersøkt med tilfredsstillende resultat av en offentlig veterinær innen 72 timer før lasting og, når det gjelder fjørfe av ordenen *Anseriformes*, er det oppnådd tilfredsstillende resultat ved virologiske undersøkelser av prøver som er tatt innen 72 timer før avreise fra 20 fugler fra denne forsendelsen,  
-       eller
-d. de er rugeegg fra vaksinert fjørfe eller vaksinerte fugler i fangenskap som
-   i. kommer fra en vaksinert flokk av avlsfjørfe der den forsterkede passive og aktive overvåkingen i samsvar med nr. 2 har gitt tilfredsstillende resultater,
-   ii. ble desinfisert før avsendelse i samsvar med en metode som er godkjent av vedkommende myndighet,
-   iii. transporteres direkte til bestemmelsesrugeriet,
-   iv. kan spores på rugeriet,
-   v. dersom de flyttes til en annen medlemsstat, i tillegg til kravene i punkt i)–iv), har bestemmelsesmedlemsstaten underrettet Kommisjonen og de andre medlemsstatene om at slike forflytninger er tillatt,  
-      eller
-e. de er daggamle kyllinger fra vaksinert fjørfe som
-   i. kommer fra en vaksinert flokk av avlsfjørfe der den forsterkede passive og aktive overvåkingen i samsvar med nr. 2 har gitt tilfredsstillende resultater,
-   ii. plasseres i et fjørfehus eller et lokale som ikke allerede rommer fjørfe,
-   iii. blir i bestemmelsesanlegget i minst 21 dager,
-   iv. dersom de flyttes til en annen medlemsstat, i tillegg til kravene i punkt i)–iii), har bestemmelsesmedlemsstaten underrettet Kommisjonen og de andre medlemsstatene om at slike forflytninger er tillatt.
+a. De er vaksinert fjørfe eller vaksinerte fugler i fangenskap der resultatene av den passive og aktive overvåkingen som er gjennomført i samsvar med nr. 2 i denne delen, er negative for påvisning av infeksjon med HPAI-feltvirus, eller de er daggamle kyllinger og rugeegg fra slikt fjørfe eller slike fugler i fangenskap, og
+   i. når det gjelder fjørfe, de flyttes til et slakteri for umiddelbar slakting, eller
+   ii. de flyttes fra sine anlegg til andre anlegg
+       - der det utføres vaksinasjon, eller
+       - der bare vaksinert fjørfe eller vaksinerte fugler i fangenskap holdes, eller
+       - der det kan sikres at vaksinert og ikke-vaksinert fjørfe eller vaksinerte og ikke-vaksinerte fugler i fangenskap kan holdes fullstendig atskilt fra hverandre,og
+   i. fjørfeet eller fuglene i fangenskap, herunder daggamle kyllinger og rugeegg fra slikt fjørfe eller slike fugler i fangenskap, nevnt i i) og ii), ikke flyttes til en annen medlemsstat.eller
+b. De er vaksinerte fugler i fangenskap fra avgrensede anlegg som flyttes til et avgrenset anlegg i en annen medlemsstat, forutsatt at
+   i. godkjenning for denne typen forflytning er gitt av vedkommende myndighet i bestemmelsesmedlemsstaten,
+   ii. de innen 72 timer før forflytning, med tilfredsstillende resultat, har gjennomgått prøvetaking for testing ved hjelp av metoder for identifisering av patogener.eller
+c. De er vaksinert fjørfe som sendes til umiddelbar slakting til en annen medlemsstat, forutsatt at
+   i. overvåkingen i opprinnelsesanlegget i samsvar med nr. 2 i denne delen, har gitt tilfredsstillende resultat,
+   ii. fjørfe fra forsendelsen som skal sendes, er klinisk undersøkt med tilfredsstillende resultat av en offentlig veterinær innen 72 timer før lasting, og det er oppnådd tilfredsstillende resultat ved testing ved hjelp av metoder for identifisering av patogener utført på prøver tatt fra opprinnelsesflokken innen 72 timer før sending av nevnte forsendelse av alle døde fugler opp til 15 stykker.eller
+d. De er rugeegg fra vaksinert fjørfe eller vaksinerte fugler i fangenskap
+   i. som kommer fra en vaksinert flokk av avlsfjørfe der den passive og aktive overvåkingen i samsvar med nr. 2 i denne delen har gitt tilfredsstillende resultat,
+   ii. som ble desinfisert før sending i samsvar med en metode som er godkjent av vedkommende myndighet,
+   iii. som transporteres direkte til bestemmelsesrugeriet,
+   iv. som kan spores på rugeriet,
+   v. og som, i tilfelle forflytning til en annen medlemsstat, vedkommende myndighet i opprinnelsesmedlemsstaten har underrettet vedkommende myndighet i bestemmelsesmedlemsstaten om.eller
+e. de er daggamle kyllinger fra vaksinert fjørfe
+   i. som kommer fra en vaksinert flokk av avlsfjørfe der den forsterkede passive og aktive overvåkingen i samsvar med nr. 2 i denne delen har gitt tilfredsstillende resultat,
+   ii. som plasseres i et fjørfehus eller et lokale som ikke allerede rommer fjørfe,
+   iii. og som, i tilfelle forflytning til en annen medlemsstat, vedkommende myndighet i opprinnelsesmedlemsstaten har underrettet vedkommende myndighet i bestemmelsesmedlemsstaten om.
+f. som unntak fra nr. 4.1 bokstav a) ii) tredje strekpunkt, kan vaksinerte fugler i fangenskap fra avgrensede anlegg som flyttes til et annet avgrenset anlegg for avl, holdes sammen med ikke-vaksinerte fugler i fangenskap som inngår i samme avlsprogram.
 
 **4.2.**
 
-Vilkår for å innvilge unntak for forflytning av egg beregnet på konsum og kjøtt fra vaksinert fjørfe
+Vilkår for å innvilge unntak for forflytning av egg beregnet på konsum og kjøtt fra vaksinert fjørfe:
 
-a. eggene kommer fra en vaksinert flokk der overvåkingen i nr. 2 har gitt tilfredsstillende resultater, og transporteres direkte til
-   i. et pakkeri som vedkommende myndighet har utpekt, forutsatt at de pakkes i engangsemballasje eller i en emballasje som kan rengjøres og desinfiseres på en slik måte at HPAI-viruset inaktiveres,
-   ii. et anlegg som framstiller eggprodukter, i samsvar med avsnitt X kapittel II i vedlegg III til forordning (EF) nr. 853/2004, og håndteres og behandles i samsvar med kapittel XI i vedlegg II til forordning (EF) nr. 852/2004,
-b. forflytning av kjøtt fra fjørfe i samsvar med vilkårene fastsatt i nr. 4.1 bokstav a) i) og v) og 4.1 bokstav c) kan tillates uten ytterligere vilkår.
+a. Eggene kommer fra en vaksinert flokk der overvåkingen i nr. 2 har gitt tilfredsstillende resultat, og transporteres direkte til
+   i. et pakkeri som vedkommende myndighet har utpekt, forutsatt at de pakkes i engangsemballasje eller i en emballasje som kan rengjøres og desinfiseres på en slik måte at HPAI-viruset inaktiveres, eller
+   ii. en virksomhet som framstiller eggprodukter, i samsvar med avsnitt X kapittel II i vedlegg III til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853), og vil bli håndtert og behandlet i samsvar med kapittel XI i vedlegg II til forordning [(EF) nr. 852/2004](https://lovdata.no/eu/32004r0852).
+b. Forflytning av kjøtt fra fjørfe i samsvar med vilkårene fastsatt i nr. 4.1 bokstav a i), 4.1 bokstav a) iii) og 4.1 bokstav c) kan tillates uten ytterligere vilkår.
+
+◄**M1**
 
 ##### VEDLEGG XIV Infeksjon med Newcastle disease-virus (NCD)
 
@@ -3387,15 +3938,273 @@ Ingen særlige vilkår i tillegg til den forsterkede overvåkingen i samsvar med
 
 1. Dyr og produkter som er underlagt forbud mot forflytninger: vaksinert fjørfe eller vaksinerte fugler i fangenskap og produkter av disse i og utenfor vaksinasjonssonen.
 2. Avlsmateriale som er underlagt forbud mot uttak: ikke relevant.
-3. Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b) ii), artikkel 13 nr. 3 bokstav b) og artikkel 13 nr. 4 bokstav b).
 
-   Forflytning av vaksinerte fjørfe eller vaksinerte fugler i fangenskap og produkter av disse i og utenfor vaksinasjonssonen kan tillates bare i de tilfellene som omfattes av og på de samme alminnelige og særlige vilkårene som dem som er fastsatt i artikkel 28, 29, 30, 31, 33, 34 og 37 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+   ►**M1**
+3. Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4. Forflytning av dyr og produkter av disse som kan tillates:
 
-###### DEL 4 RESTITUSJONSPERIODER FOR NCD ETTER BESKYTTENDE NØDVAKSINASJON
+   Forflytning av vaksinerte fjørfe eller vaksinerte fugler i fangenskap og produkter av disse i og utenfor vaksinasjonssonen bare i de tilfellene som omfattes av og på de samme alminnelige og særlige vilkårene som dem som er fastsatt i artikkel 28, 29, 30, 31, 33, 34 og 37 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
 
-| *Restitusjonsperiode* | *Type overvåking som skal gjennomføres i løpet av restitusjonsperioden* |
+   ◄**M1**
+
+►**M1**
+
+###### DEL 4 VENTEPERIODER FOR NCD ETTER BESKYTTENDE NØDVAKSINASJON
+
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av NCD i venteperioden* |
 | --- | --- |
-| Tre måneder etter at den beskyttende nødvaksinasjonen er fullført, eller på tidspunktet for oppheving av restriksjonssonene som er opprettet i samsvar med artikkel 21 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), dersom dette skjer senere | Forsterket overvåking i samsvar med artikkel 9 nr. 1 bokstav c) |
+| 3 måneder etter at den beskyttende nødvaksinasjonen er fullført, eller på tidspunktet for oppheving i samsvar med artikkel 55 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), av restriksjonssonene som er opprettet i samsvar med artikkel 21 i nevnte delegerte forordning, alt etter hva som kommer sist | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) |
+
+##### VEDLEGG XV Klassisk svinepest (CSF) hos viltlevende svin
+
+###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE CSF
+
+1. ***Størrelse på vaksinasjonssonen:***
+
+   Vedkommende myndighet skal fastsette vaksinasjonssonen på grunnlag av
+   a. den anslåtte populasjonen av viltlevende svin, populasjonens geografiske spredning og landskapets struktur,
+   b. risikofaktorene som bidrar til spredning av CSF, særlig risikoen for at sykdommen innføres i anlegg med holdte svin,
+   c. prøvetakingsresultatene.
+2. *Størrelse på randsonen:* Ingen særlige vilkår.
+3. *Type vaksine som skal brukes eller prioriteres:* Svekkede levende vaksiner skal prioriteres. Andre vaksiner kan brukes bare av behørig begrunnede årsaker.
+4. *Minstekrav til dekning:* Skal tilpasses vaksinen som brukes, de lokale forholdene og egenskapene til den anslåtte populasjonen av viltlevende svin, populasjonens geografiske spredning og landskapets struktur.
+5. *Måldyr/-arter:* Viltlevende svin av listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882), som holdes i vaksinasjonssonen.
+6. *Jakt og andre aktiviteter som sannsynligvis kan føre til at populasjoner av viltlevende svin fordrives:* Skal reguleres i vaksinasjonssonen minst fram til utløpet av ventetiden fastsatt i del 4. Viltlevende svin som er felt, skal gjennomgå testing for identifisering av patogener og antistoffpåvisning.
+
+###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONSSONEN UNDER NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE CSF HOS VILTLEVENDE SVIN
+
+I vaksinasjonssonen, etter fullført oral immunisering, bestemmes aldersgruppen av viltlevende svin som skal undersøkes serologisk for å påvise en ny eller gjenoppstått infeksjon, av hvilken sesong vaksinasjonen ble fullført i og hvor lang tid det har gått siden vaksinasjonen ble fullført.
+
+Det skal gjennomføres særlig overvåking av viltlevende svin i vaksinasjonssonen for å kontrollere om vaksinasjonen har vært vellykket. Denne overvåkingen skal omfatte forsterket laboratorieovervåking for å vurdere immunitetsnivåer og påvise eventuell viruspersistens i populasjonen av viltlevende svin. Dette omfatter identifisering av patogener og påvisning av antistoffer i alle felte og avlivede viltlevende svin og viltlevende svin som er funnet døde eller syke.
+
+###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE CSF HOS VILTLEVENDE SVIN
+
+**1.**
+
+***Dyr som er underlagt forbud mot forflytning***
+
+Viltlevende svin.
+
+**2.**
+
+***Produkter som er underlagt forbud mot forflytning***
+
+Ferskt kjøtt, kjøttprodukter og alle andre produkter av animalsk opprinnelse, animalske biprodukter og avledede produkter fra viltlevende svin og kropper av viltlevende svin.
+
+**3.**
+
+***Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 3***
+
+**3.1.**
+
+Vedkommende myndighet kan som unntak fra restriksjonene på forflytning fastsatt i nr. 2, tillate forflytning av ferskt kjøtt, kjøttprodukter og alle andre produkter av animalsk opprinnelse, animalske biprodukter og avledede produkter innenfor og utenfor vaksinasjonssonen, forutsatt at følgende vilkår er oppfylt:
+
+a. En risikovurdering utført av vedkommende myndighet viser at slik forflytning ikke utgjør en risiko for spredning av CSF.
+b. Kropper av viltlevende svin testes for forekomst av CSF-viruset, med negative resultater før eventuell videre forflytning for bearbeiding eller behandling.
+c. Forflytning av kropper av viltlevende svin til foredlings- og lagringsanlegg skjer i henhold til strenge biosikkerhetstiltak.
+d. Bearbeiding og lagring av kropper av viltlevende svin og avledede produkter av disse finner sted i anlegg utpekt av vedkommende myndighet, slik at biosikkerhetstiltak og CSF-kontrolltiltak overholdes.
+e. Enten:
+   i. Produktene gjennomgår de risikoreduserende behandlingene som er fastsatt i vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), eller
+   ii. Det ferske kjøttet, kjøttproduktene og alle andre produkter av animalsk opprinnelse fra viltlevende svin og kropper av viltlevende svin flyttes innenfor restriksjonssonen
+       - til bruk i private husholdninger, eller
+       - av jegere som leverer små mengder vilt fra viltlevende svin eller kjøtt fra viltlevende svin direkte til sluttforbrukeren eller til lokale detaljister som leverer direkte til sluttforbrukeren, som fastsatt i artikkel 1 nr. 3 bokstav e) i forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853).
+
+**3.2.**
+
+Vedkommende myndighet skal dokumentere og overvåke alle godkjente forflytninger underlagt dette unntaket og sikre overholdelse av vilkårene fastsatt i nr. 3.1.
+
+###### DEL 4 VENTEPERIODER FOR CSF ETTER BESKYTTENDE NØDVAKSINASJON
+
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 av dette vedlegget til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å påvise fravær av forekomst av CSF i venteperioden* |
+| --- | --- |
+| 12 måneder etter sluttdatoen for siste vaksinasjonskampanje for viltlevende svin og støttet av positive konklusjoner fra gjennomføringen av en exit-strategi som viste at det ikke var CSF-virus i omløp. | Klinisk overvåking og laboratorieovervåking (identifisering av patogener hos viltlevende svin som er funnet døde eller avlivet) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget. |
+
+##### VEDLEGG XVI Afrikansk svinepest (ASF) hos holdte svin
+
+###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE ASF HOS HOLDTE SVIN
+
+1. *Størrelse på vaksinasjonssonen:* Ingen særlige vilkår.
+2. *Størrelse på randsonen:* Ingen særlige vilkår.
+3. *Type vaksine som skal brukes:* ASF-vaksiner med en sentralisert markedsføringstillatelse utstedt av Kommisjonen i samsvar med artikkel 44 nr. 9 i forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006).
+4. *Minstekrav til dekning:* Vaksinasjonsdekningen må være på minst 95 % av anleggene i vaksinasjonssonen og representere 80 % av måldyrene ved hvert av disse anleggene.
+5. *Måldyr/-arter:* Dyr av listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882), som holdes i vaksinasjonssonen.
+
+###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE ASF
+
+Det skal gjennomføres forsterket klinisk overvåking og laboratorieovervåking i rand- og vaksinasjonssonene for å identifisere anlegg som holder dyr av listeførte arter som har hatt kontakt med ASF-viruset (ASFV) uten å vise kliniske symptomer på sykdommen.
+
+Når det har gått minst 30 dager siden den beskyttende nødvaksinasjonen ble fullført, skal følgende overvåking igangsettes:
+
+I randsonen skal hvert anlegg besøkes minst én gang av en offentlig veterinær som skal ta prøver av døde holdte svin som er eldre enn 60 dager, for laboratorieovervåking med tester for identifisering av patogener. Hvis det ikke finnes slike døde dyr som er eldre enn 60 dager, kan det tas prøver av alle holdte svin som har dødd eller blitt slaktet etter avvenning.
+
+I vaksinasjonssonen skal alle anlegg der det er utført vaksinasjon besøkes av en offentlig veterinær som skal ta prøver
+
+i. for serologisk testing av vaksinerte dyr av listeførte arter for å vurdere vaksinasjonens effektivitet,
+ii. hver uke fra minst de to første døde holdte svinene som er eldre enn 60 dager, for å identifisere patogener. Hvis det ikke finnes slike døde dyr som er eldre enn 60 dager, kan det tas prøver av alle holdte svin som har dødd eller blitt slaktet etter avvenning.
+
+###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING, OG VILKÅR FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE ASF
+
+**1.**
+
+***Dyr og produkter av disse som er underlagt forbud mot forflytning***
+
+Følgende dyr, avlsmateriale og produkter av animalsk opprinnelse fra anlegg i vaksinasjonssonen, innenfor og utenfor vaksinasjonssonen:
+
+a. Holdte svin.
+b. Sæd, oocytter og embryoer fra holdte donorsvin.
+c. Ferskt kjøtt og kjøttprodukter, herunder tarm, fra holdte svin.
+
+**2.**
+
+***Avlsmateriale som er underlagt forbud mot uttak***
+
+Sæd, oocytter og embryoer til kunstig befruktning fra vaksinerte donordyr av svin som holdes i godkjente anlegg for avlsmateriale i vaksinasjonssonen.
+
+**3.**
+
+***Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4***
+
+Forflytning av dyr og produkter av disse som kan tillates:
+
+**3.1.**
+
+Forflytning av holdte svin, direkte fra opprinnelsesanlegget i vaksinasjonssonen
+
+a. til et slakteri i vaksinasjonssonen for umiddelbar slakting, eller
+b. til et slakteri for umiddelbar slakting så nær vaksinasjonssonen som mulig, i samme medlemsstat, på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 og artikkel 29 nr. 1 og 2 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687),
+c. til et anlegg for avliving og sluttbehandling av dyr godkjent for animalske biprodukter, på samme vilkår som dem som er fastsatt i artikkel 24, artikkel 28 nr. 2, 3, 4, 5 og 7 og artikkel 37 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+**3.2.**
+
+Forflytning av ferskt kjøtt fra holdte svin i samsvar med bestemmelsene i artikkel 33 nr. 1 bokstav a) i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) og kjøttprodukter fra holdte svin, herunder tarm, dersom de har gjennomgått en av de risikoreduserende behandlingene fastsatt i vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+###### DEL 4 VENTEPERIODER FOR ASF ETTER BESKYTTENDE NØDVAKSINASJON
+
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 av dette vedlegget til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å påvise fravær av forekomst av ASF i venteperioden* |
+| --- | --- |
+| Tre måneder etter at alle vaksinerte svin er slaktet eller avlivet, unntatt holdte svin nevnt i artikkel 13 nr. 2 i forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) når det finnes muligheter, som er godkjent i samsvar med WOAHs landdyrhelsekode, for å skille mellom vaksinerte og smittede holdte svin | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget |
+
+##### VEDLEGG XVII Afrikansk svinepest (ASF) hos viltlevende svin
+
+###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE ASF HOS VILTLEVENDE SVIN
+
+1. *Størrelse på vaksinasjonssonen:* Vedkommende myndighet skal fastsette vaksinasjonssonen på grunnlag av
+   a. den anslåtte populasjonen av viltlevende svin, populasjonens geografiske spredning og landskapets struktur,
+   b. risikofaktorene som bidrar til spredning av ASF, særlig risikoen for at sykdommen innføres i anlegg med holdte svin,
+   c. prøvetakingsresultatene.
+2. *Størrelse på randsonen:* Ingen særlige vilkår.
+3. *Type vaksine som skal brukes eller prioriteres:* ASF-vaksiner med en sentralisert markedsføringstillatelse utstedt av Kommisjonen i samsvar med artikkel 44 nr. 9 i forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006).
+4. *Minstekrav til dekning:* Skal tilpasses vaksinen som brukes, de lokale forholdene og egenskapene til den anslåtte populasjonen av viltlevende svin, populasjonens geografiske spredning og landskapets struktur.
+5. *Måldyr/-arter:* Viltlevende svin av listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882), som holdes i vaksinasjonssonen.
+6. *Jakt og andre aktiviteter som sannsynligvis kan føre til at populasjoner av viltlevende svin fordrives:* Skal reguleres i vaksinasjonssonen minst fram til utløpet av ventetiden fastsatt i del 4. Viltlevende svin som er felt, skal gjennomgå testing for påvisning av antistoffer og identifisering av patogener.
+
+###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONSSONEN UNDER NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE ASF HOS VILTLEVENDE SVIN
+
+I vaksinasjonssonen, etter fullført oral immunisering, bestemmes aldersgruppen av viltlevende svin som skal undersøkes serologisk for å påvise en ny eller gjenoppstått infeksjon, av hvilken sesong vaksinasjonen ble fullført i og hvor lang tid det har gått siden vaksinasjonen ble fullført.
+
+Det skal gjennomføres særlig overvåking av viltlevende svin i vaksinasjonssonen for å kontrollere om vaksinasjonen har vært vellykket.
+
+Denne overvåkingen skal omfatte forsterket laboratorieovervåking for å vurdere immunitetsnivåer og påvise eventuell viruspersistens i populasjonen av viltlevende svin. Dette omfatter identifisering av patogener og påvisning av antistoffer i alle felte og avlivede viltlevende svin og viltlevende svin som er funnet syke eller døde.
+
+###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE ASF HOS VILTLEVENDE SVIN
+
+**1.**
+
+***Dyr som er underlagt forbud mot forflytning***
+
+Viltlevende svin.
+
+**2.**
+
+***Produkter som er underlagt forbud mot forflytning***
+
+Ferskt kjøtt, kjøttprodukter og alle andre produkter av animalsk opprinnelse, animalske biprodukter og avledede produkter fra viltlevende svin og kropper av viltlevende svin.
+
+**3.**
+
+***Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 3***
+
+**3.1.**
+
+Vedkommende myndighet kan som unntak fra restriksjonene på forflytning fastsatt i nr. 2, tillate forflytning av ferskt kjøtt, kjøttprodukter og alle andre produkter av animalsk opprinnelse, animalske biprodukter og avledede produkter innenfor og utenfor vaksinasjonssonen, forutsatt at følgende vilkår er oppfylt:
+
+a. En risikovurdering utført av vedkommende myndighet viser at slik forflytning ikke utgjør en risiko for spredning av ASF.
+b. Kropper av viltlevende svin testes for forekomst av ASF-viruset med negative resultater før eventuell videre forflytning for bearbeiding eller behandling.
+c. Forflytning av kropper av viltlevende svin til foredlings- og lagringsanlegg skjer i henhold til strenge biosikkerhetstiltak.
+d. Bearbeiding og lagring av kropper av viltlevende svin og avledede produkter av disse finner sted i anlegg som er utpekt av vedkommende myndighet, og som sikrer overholdelse av biosikkerhetstiltak og ASF-kontrolltiltak.
+e. Enten:
+   i. Produktene gjennomgår de risikoreduserende behandlingene som er fastsatt i vedlegg VII til delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687), eller
+   ii. Det ferske kjøttet, kjøttproduktene og alle andre produkter av animalsk opprinnelse fra viltlevende svin og kropper av viltlevende svin flyttes innenfor restriksjonssonen
+       - til bruk i private husholdninger, eller
+       - av jegere som leverer små mengder vilt fra viltlevende svin eller kjøtt fra viltlevende svin direkte til sluttforbrukeren eller til lokale detaljister som leverer direkte til sluttforbrukeren, som fastsatt i artikkel 1 nr. 3 bokstav e) i forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853).
+
+**3.2.**
+
+Vedkommende myndighet skal dokumentere og overvåke alle godkjente forflytninger underlagt dette unntaket og sikre overholdelse av vilkårene fastsatt i nr. 3.1.
+
+###### DEL 4 VENTEPERIODER FOR ASF ETTER BESKYTTENDE NØDVAKSINASJON
+
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 av dette vedlegget til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av ASF i venteperioden* |
+| --- | --- |
+| 12 måneder etter sluttdatoen for siste vaksinasjonskampanje for viltlevende svin og støttet av positive konklusjoner fra gjennomføringen av en exit-strategi som viste at det ikke var ASF-virus i omløp. | Klinisk overvåking og laboratorieovervåking (identifisering av patogener hos viltlevende svin som er funnet døde eller avlivet) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget. |
+
+##### VEDLEGG XVIII Saue- og geitekopper (SPGP)
+
+###### DEL 1 SÆRLIGE VILKÅR FOR GJENNOMFØRING AV BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE SAUE- OG GEITEKOPPER
+
+1. *Størrelse på vaksinasjonssonen:* Ingen særlige regler.
+2. *Størrelse på randsonen:* Ingen særlige vilkår.
+3. *Type vaksine som skal brukes:* Ingen særlige regler.
+4. *Minstekrav til dekning:* Vaksinasjonsdekningen må være på minst 95 % av anleggene i vaksinasjonssonen og representere minst 80 % av måldyrene i vaksinasjonssonen.
+5. *Måldyr/-arter:* Dyr av listeførte arter i samsvar med gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) som holdes i vaksinasjonssonen, herunder minst sau og geit.
+
+###### DEL 2 SÆRLIGE VILKÅR FOR FORSTERKET KLINISK OVERVÅKING OG LABORATORIEOVERVÅKING SOM SKAL GJENNOMFØRES I VAKSINASJONS- OG RANDSONENE UNDER BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE SAUEKOPPER OG GEITEKOPPER
+
+Forsterket klinisk overvåking: Overvåking av kliniske symptomer på saue- og geitekopper samt økt dødelighet hos små drøvtyggere.
+
+###### DEL 3 DYR OG PRODUKTER SOM ER UNDERLAGT FORBUD MOT FORFLYTNING, OG VILKÅR FOR Å INNVILGE UNNTAK I SAMSVAR MED ARTIKKEL 13 I EN VAKSINASJONSSONE DER DET UTFØRES BESKYTTENDE NØDVAKSINASJON FOR Å FOREBYGGE OG BEKJEMPE SAUEKOPPER OG GEITEKOPPER
+
+**1.**
+
+Dyr og produkter av disse som er underlagt forbud mot forflytning:
+
+De samme dyrene og produktene i vaksinasjonssonene som dem som er underlagt restriksjoner i anlegg i verne- og overvåkingssoner opprettet ved utbrudd av saue- og geitekopper, som fastsatt i artikkel 27 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+**2.**
+
+Avlsmateriale som er underlagt forbud mot uttak: Sæd, oocytter og embryoer fra dyr av listeførte arter.
+
+**3.**
+
+Vilkår for å innvilge unntak i samsvar med artikkel 13 nr. 2 bokstav b), artikkel 13 nr. 3 og artikkel 13 nr. 4.
+
+Forflytning som kan tillates:
+
+**3.1.**
+
+Forflytning av vaksinerte dyr og produkter av disse, på samme vilkår som dem som er fastsatt i artikkel 43 i delegert forordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687).
+
+**3.2.**
+
+Forflytning av uvaksinerte dyr og produkter av disse, forutsatt at deres opprinnelsesanlegg ikke lenger holder vaksinerte dyr.
+
+###### DEL 4 VENTEPERIODER FOR SAUE- OG GEITEKOPPER ETTER BESKYTTENDE NØDVAKSINASJON
+
+Vedkommende myndighet skal i vaksinasjonssonen opprettholde vilkårene fastsatt i del 3 av dette vedlegget til
+
+| *Venteperiode* | *Type overvåking som skal gjennomføres for å dokumentere fravær av forekomst av saue- og geitekopper i venteperioden* |
+| --- | --- |
+| 30 dager etter desinfisering av det sist rammede anlegget og slakting eller avliving av alle vaksinerte dyr | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget |
+| 8 måneder etter siste vaksinasjon eller desinfisering av det sist rammede anlegget, alt etter hva som kommer sist | Klinisk overvåking og laboratorieovervåking (identifisering av patogener og påvisning av antistoffer) i samsvar med artikkel 9 nr. 1 bokstav c) ii) til iv) og del 2 i dette vedlegget |
+
+◄**M1**
 
 ### Forordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139) om drift av EUs vaksinebanker
 
@@ -3409,20 +4218,20 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til [traktaten om Den europeiske unions virkemåte](https://lovdata.no/eu/12016e),
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[37], særlig artikkel 48 nr. 3, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[31], særlig artikkel 48 nr. 3, og
 
 ut fra følgende betraktninger:
 
-1. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsettes regler for forebygging og bekjempelse av sykdommer som kan overføres til dyr eller mennesker, blant annet regler for opprettelse og forvaltning av Unionens antigen-, vaksine- og diagnosereagensbanker. I samsvar med artikkel 48 nr. 1 i den nevnte forordningen kan Kommisjonen opprette og ha ansvar for forvaltningen av Unionens antigen-, vaksine- og diagnosereagensbanker for oppbevaring og erstatning av beholdninger av antigener, vaksiner, partier av virusstammer for produksjon av vaksiner samt diagnosereagenser for de listeførte sykdommene nevnt i forordningens artikkel 9 nr. 1 bokstav a) som det ikke er forbudt å vaksinere mot i henhold til en delegert rettsakt vedtatt i henhold til forordningens artikkel 47. I samsvar med den nevnte forordningen vil opprettelsen av Unionens antigen-, vaksine- og diagnosereagensbanker kunne bidra til å oppnå Unionens dyrehelsemål ved å legge til rette for en rask og effektiv innsats når det er behov for bankenes ressurser ved et eventuelt utbrudd av en kategori A-sykdom, som definert og kategorisert ved Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[38], og til en effektiv utnyttelse av begrensede ressurser.
-2. Videre gis Kommisjonen ved artikkel 47 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) myndighet til å vedta gjennomføringsrettsakter som fastsetter regler for bruk av legemidler til dyr, herunder vaksiner, for å forhindre og bekjempe listeførte sykdommer hos landdyr. I disse delegerte rettsaktene vil det bli angitt hvilke kategori A-sykdommer som vil kunne forhindres eller bekjempes ved bruk av vaksiner til holdte og viltlevende landdyr. Ved denne forordningen bør det derfor fastsettes regler som utfyller dem som er fastsatt i del III i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), samt bestemmelser om opprettelse av antigen- og -vaksinebanker i Unionen for kategori A-sykdommer som det ikke er forbudt å vaksinere mot, og om opprettelse av diagnosereagensbanker i Unionen for kategori A-sykdommer som er omfattet av de delegerte rettsaktene som skal vedtas i henhold til artikkel 47 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). I tillegg er det i Kommisjonens gjennomføringsforordning [(EU) 2022/140](https://lovdata.no/eu/32022r0140)[39] fastsatt en liste over kategori A-sykdommer som det er opprettet og vedlikeholdt antigen-, vaksine- og diagnosereagensbanker for i Unionen.
-3. Kommisjonen bør kjøpe inn de antigenene, vaksinene og diagnosereagensene som skal inngå i Unionens antigen-, vaksine- og diagnosereagensbanker, og bør dekke utgiftene til oppbevaring av antigenene, vaksinene og diagnosereagensene i bankene. For å opprette og vedlikeholde disse bankene bør Kommisjonen inngå passende kontrakter med utvalgte produsenter for å kjøpe inn, levere, oppbevare og erstatte antigener, vaksiner eller diagnosereagenser. For dette formålet bør det gjennomføres en anskaffelsesprosedyre i samsvar med reglene fastsatt i europaparlaments- og rådsforordning [(EU, Euratom) 2018/1046](https://lovdata.no/eu/32018r1046)[40].
+1. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsettes regler for forebygging og bekjempelse av sykdommer som kan overføres til dyr eller mennesker, blant annet regler for opprettelse og forvaltning av Unionens antigen-, vaksine- og diagnosereagensbanker. I samsvar med artikkel 48 nr. 1 i den nevnte forordningen kan Kommisjonen opprette og ha ansvar for forvaltningen av Unionens antigen-, vaksine- og diagnosereagensbanker for oppbevaring og erstatning av beholdninger av antigener, vaksiner, partier av virusstammer for produksjon av vaksiner samt diagnosereagenser for de listeførte sykdommene nevnt i forordningens artikkel 9 nr. 1 bokstav a) som det ikke er forbudt å vaksinere mot i henhold til en delegert rettsakt vedtatt i henhold til forordningens artikkel 47. I samsvar med den nevnte forordningen vil opprettelsen av Unionens antigen-, vaksine- og diagnosereagensbanker kunne bidra til å oppnå Unionens dyrehelsemål ved å legge til rette for en rask og effektiv innsats når det er behov for bankenes ressurser ved et eventuelt utbrudd av en kategori A-sykdom, som definert og kategorisert ved Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[32], og til en effektiv utnyttelse av begrensede ressurser.
+2. Videre gis Kommisjonen ved artikkel 47 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) myndighet til å vedta gjennomføringsrettsakter som fastsetter regler for bruk av legemidler til dyr, herunder vaksiner, for å forhindre og bekjempe listeførte sykdommer hos landdyr. I disse delegerte rettsaktene vil det bli angitt hvilke kategori A-sykdommer som vil kunne forhindres eller bekjempes ved bruk av vaksiner til holdte og viltlevende landdyr. Ved denne forordningen bør det derfor fastsettes regler som utfyller dem som er fastsatt i del III i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), samt bestemmelser om opprettelse av antigen- og -vaksinebanker i Unionen for kategori A-sykdommer som det ikke er forbudt å vaksinere mot, og om opprettelse av diagnosereagensbanker i Unionen for kategori A-sykdommer som er omfattet av de delegerte rettsaktene som skal vedtas i henhold til artikkel 47 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). I tillegg er det i Kommisjonens gjennomføringsforordning [(EU) 2022/140](https://lovdata.no/eu/32022r0140)[33] fastsatt en liste over kategori A-sykdommer som det er opprettet og vedlikeholdt antigen-, vaksine- og diagnosereagensbanker for i Unionen.
+3. Kommisjonen bør kjøpe inn de antigenene, vaksinene og diagnosereagensene som skal inngå i Unionens antigen-, vaksine- og diagnosereagensbanker, og bør dekke utgiftene til oppbevaring av antigenene, vaksinene og diagnosereagensene i bankene. For å opprette og vedlikeholde disse bankene bør Kommisjonen inngå passende kontrakter med utvalgte produsenter for å kjøpe inn, levere, oppbevare og erstatte antigener, vaksiner eller diagnosereagenser. For dette formålet bør det gjennomføres en anskaffelsesprosedyre i samsvar med reglene fastsatt i europaparlaments- og rådsforordning [(EU, Euratom) 2018/1046](https://lovdata.no/eu/32018r1046)[34].
 4. I tillegg må det innføres en «hybrid» ordning som tilsvarer rammeavtalene mellom Kommisjonen og utvalgte produsenter, for levering av vaksiner eller diagnosereagenser til medlemsstater, tredjeland eller territorier når Kommisjonen anmoder om dette. Unionens antigen-, vaksine- og diagnosereagensbanker bør være virtuelle, ettersom Kommisjonen ikke oppbevarer fysiske beholdninger, men heller benytter seg av en rammeavtale med en eller flere vaksineprodusenter om frigivelse, frakt og levering av de nødvendige vaksinene eller diagnosereagensene. Rammeavtalene for levering bør kunne omfatte leasingkostnader. Rammeavtalenes vilkår bør gjøre det mulig for Kommisjonen umiddelbart å kreve at produsenten frigir, frakter og leverer vaksiner eller diagnosereagenser til en medlemsstat, et tredjeland eller et territorium som har fått tilgang til Unionens antigen- og vaksinebanker. Tilgjengeligheten av rullende beholdninger av vaksiner eller diagnosereagenser, sammen med en rask beslutningsprosess fra Kommisjonens side, vil sikre en tjeneste som raskt kan stille til rådighet vaksiner eller diagnosereagenser av høy kvalitet.
-5. I tillegg til rammeavtaler for levering bør Kommisjonen, innenfor rammen av en tilskuddsavtale, få tillatelse til å bygge opp beholdninger av viktige diagnosereagenser i de årlige eller flerårige arbeidsprogrammene til de av EUs referanselaboratorier som er utpekt for de relevante sykdommene i samsvar med artikkel 93 nr. 1 i europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625)[41]. Slike diagnosereagensbanker er velegnet for de av EU-referanselaboratorienes oppgaver som nevnes i artikkel 94 nr. 2 i forordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625), og især i artikkelens bokstav f), bokstav k) punkt iii) og bokstav l). EU-referanselaboratoriene referanselaboratorier har den nødvendige erfaringen når det gjelder kvalitetstesting, oppbevaring samt overholdelse av frister for fornyelse og sluttbehandling av diagnosereagenser, og dette vil være en passende bruk av en allerede foreliggende infrastruktur. De årlige eller flerårige arbeidsprogrammer til EU-referanselaboratoriene er opprettet i samordning med målene og prioriteringene for de relevante arbeidsprogrammene nevnt i artikkel 3 nr. 2 bokstav e) i europaparlaments- og rådsforordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690)[42] og vedtatt av Kommisjonen, og gir dermed mulighet for regelmessig revisjon av tiltakene.
+5. I tillegg til rammeavtaler for levering bør Kommisjonen, innenfor rammen av en tilskuddsavtale, få tillatelse til å bygge opp beholdninger av viktige diagnosereagenser i de årlige eller flerårige arbeidsprogrammene til de av EUs referanselaboratorier som er utpekt for de relevante sykdommene i samsvar med artikkel 93 nr. 1 i europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625)[35]. Slike diagnosereagensbanker er velegnet for de av EU-referanselaboratorienes oppgaver som nevnes i artikkel 94 nr. 2 i forordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625), og især i artikkelens bokstav f), bokstav k) punkt iii) og bokstav l). EU-referanselaboratoriene referanselaboratorier har den nødvendige erfaringen når det gjelder kvalitetstesting, oppbevaring samt overholdelse av frister for fornyelse og sluttbehandling av diagnosereagenser, og dette vil være en passende bruk av en allerede foreliggende infrastruktur. De årlige eller flerårige arbeidsprogrammer til EU-referanselaboratoriene er opprettet i samordning med målene og prioriteringene for de relevante arbeidsprogrammene nevnt i artikkel 3 nr. 2 bokstav e) i europaparlaments- og rådsforordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690)[36] og vedtatt av Kommisjonen, og gir dermed mulighet for regelmessig revisjon av tiltakene.
 6. Når Kommisjonen fastsetter prinsippene for å velge ut stammer og varianter av antigener og vaksiner som skal tilføres Unionens antigen-, vaksine- og diagnosereagensbanker for å sikre tilstrekkelige mengder, nødvendig kvalitet og passende typer beholdninger i bankene, bør den ta hensyn til råd fra sakkyndige, blant annet fra institusjoner som for eksempel EU-referanselaboratoriene eller andre internasjonale standardiseringsorganer som er relevante for den aktuelle sykdommen, herunder Den europeiske kommisjon for bekjempelse av munn- og klovsyke (EuFMD).
 7. Avtalene som inngås med en utvalgt produsent, bør garantere passende vilkår for destruering og trygg sluttbehandling av eventuelle ubrukte antigener, vaksiner eller diagnosereagenser som oppbevares i Unionens antigen-, vaksine- og diagnosereagensbanker etter at holdbarhetsperioden har utløpt. I tilfeller der et antigen leveres til en antigenbank i Unionen og forblir i denne banken etter at dens holdbarhetsperiode har utløpt, kan avtalen inneholde vilkår for at produsenten som avtalen er inngått med, kan kjøpe tilbake antigenet.
 8. Krav til biosikkerhet, biotrygghet og biologisk inneslutning for drift av Unionens antigen-, vaksine- og diagnosereagensbanker bør opprettes ved denne forordningen, idet det tas hensyn til anbefalingene i kapittel 1.1.4. «Biosafety and biosecurity: Standard for managing biological risk in the veterinary laboratory and animal facilities» i 1921-utgaven av Verdens dyrehelseorganisasjons landdyrhåndbok («OIEs landdyrhåndbok»). Antigenene, vaksinene og diagnosereagensene bør også oppfylle anerkjente kvalitetsstandarder, for eksempel dem som er fastsatt i kapittel 1.1.5 «Quality management in veterinary testing laboratories», kapittel 1.1.8 «Principles of veterinary vaccine production», kapittel 1.1.10 «Vaccine banks» og i håndbokens sykdomsspesifikke kapitler.
 9. Det er viktig å gjennomføre kontroll for å verifisere at den virksomheten som EUs antigen-, vaksine- og diagnosereagensbanker utfører, oppfyller kravene til biosikkerhet, biotrygghet og biologisk inneslutning. I tillegg til regelmessige og risikobaserte kontrollene med produsenter og laboratorier som utføres av medlemsstatenes vedkommende myndigheter, bør Kommisjonen derfor utføre kontroller hos Unionens antigen-, vaksine- og diagnosereagensbanker for å sikre at disse til enhver tid oppfyller de relevante standardene i avtalene som er inngått mellom Kommisjonen og produsentene. Inspeksjonene bør gjennomføres i samsvar med forordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625).
-10. Innen anvendelsesdatoen for forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), dvs. 21. april 2021, har Kommisjonen allerede opprettet og vedlikeholdt følgende banker i Unionen: antigen- og vaksinebanken for munn- og klovsyke i samsvar med rådsvedtak [91/666/EØF](https://lovdata.no/eu/31991d0666)[43] og artikkel 80 nr. 1 i rådsdirektiv [2003/85/EF](https://lovdata.no/eu/32003l0085)[44], vaksinebanken for klassisk svinepest i samsvar med artikkel 18 nr. 2 i rådsdirektiv [2001/89/EF](https://lovdata.no/eu/32001l0089)[45] og kommisjonsvedtak [2007/682/EF](https://lovdata.no/eu/32007d0682)[46] samt vaksinebanken for lumpy skin disease, vaksinebanken for småfepest og vaksinebanken for saue- og geitekopper i samsvar med artikkel 6 nr. 5 i europaparlaments- og rådsforordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652)[47]. Direktiv [2001/89/EF](https://lovdata.no/eu/32001l0089) og [2003/85/EF](https://lovdata.no/eu/32003l0085) samt vedtak [91/666/EØF](https://lovdata.no/eu/31991d0666) ble opphevet ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med virkning fra 21. april 2021. I delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687)[48] fastsettes dessuten at direktiv [2001/89/EF](https://lovdata.no/eu/32001l0089) og [2003/85/EF](https://lovdata.no/eu/32003l0085) samt rettsaktene som er vedtatt på grunnlag av dem, herunder vedtak [2007/682/EF](https://lovdata.no/eu/32007d0682), skal opphøre å gjelde fra og med 21. april 2021. Forordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652) oppheves ved europaparlaments- og rådsforordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690) med virkning fra 1. januar 2021. Artikkel 24 nr. 1 i forordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690) sikrer at Unionens finansielle bidrag til opprettelsen av disse bankene, som er tildelt i henhold til artikkel 6 nr. 5 i forordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), skal fortsatt gjelde fra og med 1. januar 2021. De EU-bankene som er opprettet på grunnlag av disse opphevede rettsaktene, bør derfor vedlikeholdes etter anvendelsesdatoen for denne forordningen, inntil de relevante avtalene utløper.
+10. Innen anvendelsesdatoen for forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), dvs. 21. april 2021, har Kommisjonen allerede opprettet og vedlikeholdt følgende banker i Unionen: antigen- og vaksinebanken for munn- og klovsyke i samsvar med rådsvedtak [91/666/EØF](https://lovdata.no/eu/31991d0666)[37] og artikkel 80 nr. 1 i rådsdirektiv [2003/85/EF](https://lovdata.no/eu/32003l0085)[38], vaksinebanken for klassisk svinepest i samsvar med artikkel 18 nr. 2 i rådsdirektiv [2001/89/EF](https://lovdata.no/eu/32001l0089)[39] og kommisjonsvedtak [2007/682/EF](https://lovdata.no/eu/32007d0682)[40] samt vaksinebanken for lumpy skin disease, vaksinebanken for småfepest og vaksinebanken for saue- og geitekopper i samsvar med artikkel 6 nr. 5 i europaparlaments- og rådsforordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652)[41]. Direktiv [2001/89/EF](https://lovdata.no/eu/32001l0089) og [2003/85/EF](https://lovdata.no/eu/32003l0085) samt vedtak [91/666/EØF](https://lovdata.no/eu/31991d0666) ble opphevet ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med virkning fra 21. april 2021. I delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687)[42] fastsettes dessuten at direktiv [2001/89/EF](https://lovdata.no/eu/32001l0089) og [2003/85/EF](https://lovdata.no/eu/32003l0085) samt rettsaktene som er vedtatt på grunnlag av dem, herunder vedtak [2007/682/EF](https://lovdata.no/eu/32007d0682), skal opphøre å gjelde fra og med 21. april 2021. Forordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652) oppheves ved europaparlaments- og rådsforordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690) med virkning fra 1. januar 2021. Artikkel 24 nr. 1 i forordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690) sikrer at Unionens finansielle bidrag til opprettelsen av disse bankene, som er tildelt i henhold til artikkel 6 nr. 5 i forordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), skal fortsatt gjelde fra og med 1. januar 2021. De EU-bankene som er opprettet på grunnlag av disse opphevede rettsaktene, bør derfor vedlikeholdes etter anvendelsesdatoen for denne forordningen, inntil de relevante avtalene utløper.
 11. For å sikre den tiden som er nødvendig for å opprette Unionens antigen-, vaksine- og diagnosereagensbanker på grunnlag av de nye reglene, bør denne forordningen anvendes fra 1. mai 2022.
 
 VEDTATT DENNE FORORDNINGEN:
@@ -3558,19 +4367,19 @@ Den får anvendelse fra 1. mai 2022.
 
 1. Antigener, vaksiner eller diagnosereagenser skal oppbevares ved anlegget og være underlagt ansvarsområdet til de utvalgte produsentene nevnt i artikkel 3 nr. 1 eller artikkel 4 nr. 1, eller til EU-referanselaboratoriene nevnt i artikkel 5.
 2. Når det gjelder vaksiner som produseres og oppbevares i Unionen, skal prinsippene og retningslinjene for god framstillingspraksis opprettholdes gjennom hele produksjonsprosessen, som omhandlet i
-   a. kommisjonsdirektiv [91/412/EØF](https://lovdata.no/eu/31991l0412)[49], eller
-   b. gjennomføringsrettsaktene vedtatt i henhold til artikkel 93 nr. 2 i europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006)[50], fra og med deres anvendelsesdato.Prinsippene og retningslinjene for god framstillingspraksis skal også opprettholdes under oppbevaring og ferdigstilling, det vil si ved fylling på glass og ferdigstilling av emballeringsprosessen før distribusjon, av den vaksinen som er rekonstituert fra lagrede antigener.
+   a. kommisjonsdirektiv [91/412/EØF](https://lovdata.no/eu/31991l0412)[43], eller
+   b. gjennomføringsrettsaktene vedtatt i henhold til artikkel 93 nr. 2 i europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006)[44], fra og med deres anvendelsesdato.Prinsippene og retningslinjene for god framstillingspraksis skal også opprettholdes under oppbevaring og ferdigstilling, det vil si ved fylling på glass og ferdigstilling av emballeringsprosessen før distribusjon, av den vaksinen som er rekonstituert fra lagrede antigener.
 3. Som minstekrav skal antigenet eller vaksinen framstilles og oppbevares i samsvar med prinsippene i 2021-utgaven av Verdens dyrehelseorganisasjons landdyrhåndbok («OIEs landdyrhåndbok»).
 4. Vaksinen må være omfattet av en markedsføringstillatelse utstedt av Kommisjonen eller av en vedkommende myndighet i minst én medlemsstat, alt etter hva som er relevant, i samsvar med henholdsvis
-   a. enten kapittel 3 og 4 i avdeling III i direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082), eller kapittel 1 i avdeling III i europaparlaments- og rådsforordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726)[51], eller
+   a. enten kapittel 3 og 4 i avdeling III i direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082), eller kapittel 1 i avdeling III i europaparlaments- og rådsforordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726)[45], eller
    b. kapittel III i forordning (EU) 2019/6, fra og med 28. januar 2022.Dersom det skulle oppstå en alvorlig epidemi, særlig som følge av en ny sykdom, og det ikke er utstedt markedsføringstillatelse for en vaksine mot denne i Unionen, skal produsenten imidlertid framlegge for Kommisjonen en markedsføringstillatelse eller et annet tilsvarende dokument som er utstedt i vaksinens produksjonsland.
 
 ##### VEDLEGG II TILLEGGSVILKÅR FOR LEVERING OG OPPBEVARING AV KONSENTRERTE INAKTIVERTE ANTIGENER AV MUNN- OG KLOVSYKEVIRUS SOM NEVNT I ARTIKKEL 6 NR. 2
 
 1. Hvert antigen skal bestå av ett homogent parti.
 2. Hvert parti skal deles opp, slik at det kan oppbevares i separate lageranlegg for å hindre at hele partiet blir forringet eller går tapt i tilfelle tekniske problemer.
-3. Vaksinen som framstilles av antigenene som skal leveres, skal oppfylle kravene i posisjonsdokumentet om krav til vaksiner mot munn- og klovsyke fra Det europeiske legemiddelbyrås komité for veterinærpreparater[52].
-4. Antigenene skal som minimum oppfylle kravene i Den europeiske farmakopé[53] og de relevante bestemmelsene i kapittel 3.1.8 «Foot and mouth disease (infection with foot and mouth disease virus)» i 2021-utgaven av Verdens dyrehelseorganisasjons landdyrhåndbok («OIEs landdyrhåndbok»).
+3. Vaksinen som framstilles av antigenene som skal leveres, skal oppfylle kravene i posisjonsdokumentet om krav til vaksiner mot munn- og klovsyke fra Det europeiske legemiddelbyrås komité for veterinærpreparater[46].
+4. Antigenene skal som minimum oppfylle kravene i Den europeiske farmakopé[47] og de relevante bestemmelsene i kapittel 3.1.8 «Foot and mouth disease (infection with foot and mouth disease virus)» i 2021-utgaven av Verdens dyrehelseorganisasjons landdyrhåndbok («OIEs landdyrhåndbok»).
 5. Dersom ikke annet er angitt i dokumentene nevnt i nr. 4, skal antigenet være renset slik at ikke-overflateassosierte proteiner fra munn- og klovsykeviruset er fjernet. Rensingen skal som minimum sikre at restinnholdet av ikke-overflateassosierte proteiner i vaksiner som er rekonstituert fra slike antigener, ikke fører til påviselige nivåer av antistoffer mot ikke-overflateassosierte proteiner i dyr som har fått én første dose og én oppfølgingsdose ved vaksinasjon.
 6. Vaksinen som er rekonstitutert fra antigener som oppbevares i Unionens antigenbank, må være omfattet av en markedsføringstillatelse utstedt av Kommisjonen eller av en vedkommende myndighet i minst én medlemsstat, i samsvar med henholdsvis
    a. enten kapittel 3 og 4 i avdeling III i direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082), eller kapittel 1 i avdeling III i europaparlaments- og rådsforordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726), eller
@@ -3589,13 +4398,13 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til [traktaten om Den europeiske unions virkemåte](https://lovdata.no/eu/12016e),
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[54], særlig artikkel 50 nr. 1, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[48], særlig artikkel 50 nr. 1, og
 
 ut fra følgende betraktninger:
 
-1. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsettes regler for forebygging og bekjempelse av sykdommer som kan overføres til dyr eller mennesker, blant annet regler for opprettelse og forvaltning av Unionens antigen-, vaksine- og diagnosereagensbanker. I samsvar med artikkel 48 nr. 1 i nevnte forordning kan Kommisjonen opprette og ha ansvar for forvaltningen av Unionens antigen-, vaksine- og diagnosereagensbanker for oppbevaring og erstatning av beholdninger av antigener, vaksiner, partier av virusstammer for produksjon av vaksiner samt diagnosereagenser for de listeførte sykdommene nevnt i forordningens artikkel 9 nr. 1 bokstav a) som det ikke er forbudt å vaksinere mot i henhold til en delegert rettsakt vedtatt i henhold til forordningens artikkel 47. Opprettelsen av Unionens antigen-, vaksine- og diagnosereagensbanker vil bidra til å oppnå Unionens dyrehelsemål ved å legge til rette for en rask og effektiv innsats når det er behov for bankens ressurser ved en eventuell forekomst av en kategori A-sykdom, som definert og kategorisert i Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[55], og til effektiv utnyttelse av begrensede ressurser.
+1. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsettes regler for forebygging og bekjempelse av sykdommer som kan overføres til dyr eller mennesker, blant annet regler for opprettelse og forvaltning av Unionens antigen-, vaksine- og diagnosereagensbanker. I samsvar med artikkel 48 nr. 1 i nevnte forordning kan Kommisjonen opprette og ha ansvar for forvaltningen av Unionens antigen-, vaksine- og diagnosereagensbanker for oppbevaring og erstatning av beholdninger av antigener, vaksiner, partier av virusstammer for produksjon av vaksiner samt diagnosereagenser for de listeførte sykdommene nevnt i forordningens artikkel 9 nr. 1 bokstav a) som det ikke er forbudt å vaksinere mot i henhold til en delegert rettsakt vedtatt i henhold til forordningens artikkel 47. Opprettelsen av Unionens antigen-, vaksine- og diagnosereagensbanker vil bidra til å oppnå Unionens dyrehelsemål ved å legge til rette for en rask og effektiv innsats når det er behov for bankens ressurser ved en eventuell forekomst av en kategori A-sykdom, som definert og kategorisert i Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[49], og til effektiv utnyttelse av begrensede ressurser.
 2. I tillegg gir artikkel 47 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) Kommisjonen myndighet til å vedta delegerte rettsakter som fastsetter regler om bruk av legemidler til dyr, herunder vaksiner, for å forhindre og bekjempe listeførte sykdommer hos landdyr. Når medlemsstatene tillater bruk av vaksiner hos holdte og ville landdyr mot kategori A-sykdommer, under hensyn til kriteriene i artikkel 46 nr. 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), skal de også ta hensyn til reglene fastsatt i disse delegerte rettsaktene.
-3. I samsvar med artikkel 48 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) har Kommisjonen vedtatt delegert forordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139)[56], som utfyller forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) når det gjelder regler for forvaltning, oppbevaring og erstatning av beholdninger av antigener, vaksiner og, der det er relevant, andre biologiske produkter i Unionens antigen-, vaksine- og diagnosereagensbanker. Den fastsetter også krav til biosikkerhet, biotrygghet og biologisk inneslutning ved drift av disse bankene.
+3. I samsvar med artikkel 48 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) har Kommisjonen vedtatt delegert forordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139)[50], som utfyller forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) når det gjelder regler for forvaltning, oppbevaring og erstatning av beholdninger av antigener, vaksiner og, der det er relevant, andre biologiske produkter i Unionens antigen-, vaksine- og diagnosereagensbanker. Den fastsetter også krav til biosikkerhet, biotrygghet og biologisk inneslutning ved drift av disse bankene.
 4. Denne forordningen bør fastsette de nødvendige gjennomføringsreglene som skal anvendes sammen med reglene fastsatt i del III i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og delegert forordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139) om forvaltning, oppbevaring og erstatning av beholdninger av antigener, vaksiner og diagnosereagenser i Unionens antigen-, vaksine- og diagnosereagensbanker samt krav til biosikkerhet, biotrygghet og biologisk inneslutning ved drift av disse bankene.
 5. Denne forordningen bør fastsette de nødvendige kravene vedrørende hvilke typer, stammer og mengder av de biologiske produktene som skal finnes i Unionens antigen-, vaksine- og diagnosereagensbanker. Den bør også fastsette de nødvendige kravene vedrørende levering, oppbevaring og erstatning av biologiske produkter i Unionens antigen-, vaksine- og diagnosereagensbanker samt vedrørende formulering av antigener fra munn- og klovsykevirus som oppbevares i Unionens antigenbanker, til vaksiner.
 6. Medlemsstatene bør ha tilgang til Unionens antigen-, vaksine- og diagnosereagensbanker. I tillegg bør Kommisjonen kunne levere eller låne ut antigener, vaksiner eller diagnosereagenser fra Unionens antigen-, vaksine- og diagnosereagensbanker til tredjeland eller territorier. Derfor er det nødvendig at de prosedyremessige og tekniske kravene ved anmodning om tilgang til Unionens antigen-, vaksine- og diagnosereagensbanker, fastsettes i denne forordningen.
@@ -3697,7 +4506,7 @@ Den får anvendelse fra 1. mai 2022.
 
 ###### A. Antigener fra munn- og klovsykevirus
 
-1. Antigener fra munn- og klovsykevirus skal oppbevares på et anlegg som er spesielt utformet for oppbevaring av dypfryste antigener, og som oppfyller prinsippene og retningslinjene for god framstillingspraksis for legemidler til dyr, i samsvar med kommisjonsdirektiv [91/412/EØF](https://lovdata.no/eu/31991l0412)[57] og, fra og med deres anvendelsesdato, i samsvar med gjennomføringsrettsakter vedtatt i henhold til artikkel 93 nr. 2 i europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006)[58], herunder regelmessige kontroller og om nødvendig justeringer av temperaturforholdene. Antigenene skal oppbevares ved eller under –70 °C.
+1. Antigener fra munn- og klovsykevirus skal oppbevares på et anlegg som er spesielt utformet for oppbevaring av dypfryste antigener, og som oppfyller prinsippene og retningslinjene for god framstillingspraksis for legemidler til dyr, i samsvar med kommisjonsdirektiv [91/412/EØF](https://lovdata.no/eu/31991l0412)[51] og, fra og med deres anvendelsesdato, i samsvar med gjennomføringsrettsakter vedtatt i henhold til artikkel 93 nr. 2 i europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006)[52], herunder regelmessige kontroller og om nødvendig justeringer av temperaturforholdene. Antigenene skal oppbevares ved eller under –70 °C.
 2. Produsenten som det er inngått avtale med, skal overholde de tekniske kravene nevnt i den særlige monografien «Foot-and-mouth disease (ruminants) vaccine (inactivated)» (nummer 63) i den gjeldende europeiske farmakopeen, og særlig de tekniske kravene vedrørende vaksinenes trygghet, uskadelighet og sterilitet.
 3. Produsenten som det er inngått avtale med, skal underrette Kommisjonen så snart som mulig og under alle omstendigheter senest sju dager etter datoen for enhver ekstraordinær hendelse som gjelder oppbevaring av antigenene, og som kan føre til forringelse av antigenene.
 4. Produsenten som det er inngått avtale med, skal utarbeide en detaljert årlig rapport om mengdene og undertypene av antigener som oppbevares i Unionens antigen-, vaksine- og diagnosereagensbanker, og om resultatene av stabilitetstester utført på disse antigenene.
@@ -3732,7 +4541,7 @@ Den får anvendelse fra 1. mai 2022.
    c. I ekstremt hastende tilfeller: Produsenten som det er inngått avtale med, skal levere raskere enn innen fristene nevnt i bokstav a) og b), med forbehold om nødvendig dokumentasjon, for eksempel et sertifikat for tidlig frigivelse eller en innføringstillatelse utstedt av medlemsstaten, tredjelandet eller territoriet som sendingen skal til, og med forbehold om eventuelle forsinkelser forårsaket eller restriksjoner pålagt av fraktselskapet.Produsenten som det er inngått avtale med, skal treffe de nødvendige tiltakene for å lette innhentingen av en eventuell tillatelse eller lisens som kreves for å oppfylle avtalen i henhold til gjeldende lover og forskrifter på det stedet der avtalen nevnt i artikkel 3 nr. 1 eller artikkel 4 nr. 1 i delegert forordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139) skal gjennomføres.  
    Produsenten som det er inngått avtale med, skal imidlertid ikke holdes ansvarlig for å innhente dokumenter som avhenger av andre juridiske enheter og myndigheter som ikke har direkte kontroll over eller innflytelse på produsenten.
 2. Ved sending til bestemmelsesstedet skal vaksinene være pakket i isolerte pappesker som inneholder 6 kjølepakker per eske av standardstørrelse (45 x 42 x 45 cm), eller tilsvarende emballasje. Denne kombinasjonen skal sikre at kjølekjeden holdes ubrutt i opptil 72 timer.  
-   Dersom Kommisjonen uttrykkelig anmoder om det, skal produsenten som det er inngått avtale med, utstyre hver av standardeskene med vaksiner som inngår i i sendingen, med WHO-godkjente innretninger for overvåking av kjølekjeden[59]. Kortet for overvåking av kjølekjeden skal ha en tidstemperaturindikator der terskeltemperaturene for utslag er +10 °C og +34 °C. Indikatoren skal vise blå farge dersom temperaturen er blitt overskredet under transport eller oppbevaring.
+   Dersom Kommisjonen uttrykkelig anmoder om det, skal produsenten som det er inngått avtale med, utstyre hver av standardeskene med vaksiner som inngår i i sendingen, med WHO-godkjente innretninger for overvåking av kjølekjeden[53]. Kortet for overvåking av kjølekjeden skal ha en tidstemperaturindikator der terskeltemperaturene for utslag er +10 °C og +34 °C. Indikatoren skal vise blå farge dersom temperaturen er blitt overskredet under transport eller oppbevaring.
 
 ##### VEDLEGG V Prosedyrer for levering av vaksiner som oppbevares i Unionens vaksinebanker, som nevnt i artikkel 6 nr. 3
 
@@ -3779,92 +4588,80 @@ Den får anvendelse fra 1. mai 2022.
 
 **14.** Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg (EUT L 314 av 5.12.2019, s. 115).
 
-**15.** Europaparlaments- og rådsforordning [(EF) nr. 852/2004](https://lovdata.no/eu/32004r0852) av 29. april 2004 om næringsmiddelhygiene (EUT L 139 av 30.4.2004, s. 1).
+**15.** Kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142) av 25. februar 2011 om gjennomføring av europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om gjennomføring av rådsdirektiv [97/78/EF](https://lovdata.no/eu/31997l0078) med hensyn til visse prøver og produkter som er unntatt fra veterinærkontroll på grensen i henhold til nevnte direktiv (EUT L 54 av 26.2.2011, s. 1, ELI: [https://data.europa.eu/eli/reg/2011/142/oj](https://data.europa.eu/eli/reg/2011/142/oj)).
 
-**16.** Delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140).
+**16.** Delegert kommisjonsforordning [(EU) 2024/2623](https://lovdata.no/eu/32024r2623) av 30. juli 2024 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for godkjenning og anerkjennelse av sykdomsfri status for segmenter der det holdes landdyr (EUT L, 2024/2623, 4.10.2024, ELI: [https://data.europa.eu/eli/reg_del/2024/2623/oj](https://data.europa.eu/eli/reg_del/2024/2623/oj)).
 
-**17.** Forkortelser for kategori A-sykdommer i samsvar med vedlegg II
+**17.** Kommisjonens gjennomføringsforordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620) av 15. april 2021 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til godkjenning av sykdomsfri status og ikke-vaksinert status for visse medlems stater eller for soner eller segmenter i disse medlemsstatene med hensyn til visse listeførte sykdommer og godkjenning av utryddelsesprogrammer for disse listeførte sykdommene (EUT L 131 av 16.4.2021, s. 78, ELI: [https://data.europa.eu/eli/reg_impl/2021/620/oj](https://data.europa.eu/eli/reg_impl/2021/620/oj)).
 
-**18.** Bare oocytter og embryoer
+**18.** Europaparlaments- og rådsforordning [(EF) nr. 852/2004](https://lovdata.no/eu/32004r0852) av 29. april 2004 om næringsmiddelhygiene (EUT L 139 av 30.4.2004, s. 1).
 
-**19.** Sykdomsforkortelser i samsvar med vedlegg II.
+**19.** Delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140).
 
-**20.** F0 er beregnet dødelig virkning på bakteriesporer. En F0-verdi på 3 betyr at det kaldeste punktet i produktet er tilstrekkelig oppvarmet til at det oppnås samme dødelige virkning som ved 121 °C (250 °F) i tre minutter med øyeblikkelig oppvarming og nedkjøling.
+**20.** Forkortelser for kategori A-sykdommer i samsvar med vedlegg II.
 
-**21.** Bare for fjørfekjøtt.
+**21.** Forkortelser for kategori A-sykdommer i samsvar med vedlegg II.
 
-**22.** Bare for svin.
+**22.** Sykdomsforkortelser i samsvar med vedlegg II.
 
-**23.** Sikker vare.
+**23.** Prøver fra stamfisk skal ikke inneholde væske fra kjønnskjertler, melke eller rogn, ettersom det ikke finnes bevis på at EHN forårsaker infeksjon i forplantningsorganene.
 
-**24.** Gjelder ikke for tarmer fra storfe, sau, geit og svin.
+**24.** Det skal tas prøver av fisk til laboratorieundersøkelse når vanntemperaturen er mellom 11 og 20 °C. Kravet til vanntemperatur gjelder også for helsebesøk. I anlegg der vanntemperaturen ikke når 11 °C i løpet av året, skal prøvetaking og helsebesøk gjennomføres når vanntemperaturen er på sitt høyeste nivå.
 
-**25.** Sykdomsforkortelser i samsvar med vedlegg II.
+**25.** EUT L 84 av 31.3.2016, s. 1.
 
-**26.** Det skal tas prøver av fisk til laboratorieundersøkelse på den tiden da vanntemperaturen er mellom 11 og 20 °C. Kravet til vanntemperatur skal også gjelde for helsekontroller. I anlegg der vanntemperaturen ikke når 11 °C i løpet av året, skal prøvetaking og helsebesøk gjennomføres når vanntemperaturen har nådd sitt høyeste nivå.
+**26.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
 
-**27.** Prøver fra stamfisk skal ikke inneholde væske fra kjønnskjertler, melke eller rogn, ettersom det ikke finnes bevis på at EHN forårsaker infeksjon i forplantningsorganene.
+**27.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
 
-**28.** EUT L 84 av 31.3.2016, s. 1.
+**28.** Delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140).
 
-**29.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
+**29.** Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082) (EUT L 4 av 7.1.2019, s. 43).
 
-**30.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
+**30.** Delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for forebygging og bekjempelse av visse listeførte sykdommer (EUT L 174 av 3.6.2020, s. 64).
 
-**31.** Delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140).
+**31.** EUT L 84 av 31.3.2016, s. 1.
 
-**32.** Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082) (EUT L 4 av 7.1.2019, s. 43).
+**32.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
 
-**33.** Delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for forebygging og bekjempelse av visse listeførte sykdommer (EUT L 174 av 3.6.2020, s. 64).
+**33.** Kommisjonens gjennomføringsforordning [(EU) 2022/140](https://lovdata.no/eu/32022r0140) av 16. november 2021 om fastsettelse av regler for anvendelse av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til Unionens antigen-, vaksine- og diagnosereagensbanker (EUT L 23 av 2.2.2022, s. 11).
 
-**34.** Kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142) av 25. februar 2011 om gjennomføring av europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om gjennomføring av rådsdirektiv [97/78/EF](https://lovdata.no/eu/31997l0078) med hensyn til visse prøver og produkter som er unntatt fra veterinærkontroll på grensen i henhold til nevnte direktiv (EUT L 54 av 26.2.2011, s. 1).
+**34.** Europaparlaments- og rådsforordning [(EU, Euratom) 2018/1046](https://lovdata.no/eu/32018r1046) av 18. juli 2018 om finansielle regler for Unionens alminnelige budsjett, om endring av forordning [(EU) nr. 1296/2013](https://lovdata.no/eu/32013r1296), [(EU) nr. 1301/2013](https://lovdata.no/eu/32013r1301), [(EU) nr. 1303/2013](https://lovdata.no/eu/32013r1303), [(EU) nr. 1304/2013](https://lovdata.no/eu/32013r1304), [(EU) nr. 1309/2013](https://lovdata.no/eu/32013r1309), [(EU) nr. 1316/2013](https://lovdata.no/eu/32013r1316), [(EU) nr. 223/2014](https://lovdata.no/eu/32014r0223), [(EU) nr. 283/2014](https://lovdata.no/eu/32014r0283) og beslutning nr. [541/2014/EU](https://lovdata.no/eu/32014d0541) og om oppheving av forordning [(EU, Euratom) nr. 966/2012](https://lovdata.no/eu/32012r0966) (EUT L 193 av 30.7.2018, s. 1).
 
-**35.** Europaparlaments- og rådsforordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853) av 29. april 2004 om fastsettelse av særlige hygieneregler for næringsmidler av animalsk opprinnelse (EUT L 139 av 30.4.2004, s. 55).
+**35.** Europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) av 15. mars 2017 om offentlig kontroll og annen offentlig virksomhet som gjennomføres for å sikre anvendelsen av næringsmiddel- og fôrvareregelverket samt regler for dyrs helse og velferd, plantehelse og plantevernmidler, om endring av europaparlaments- og rådsforordning [(EF) nr. 999/2001](https://lovdata.no/eu/32001r0999), [(EF) nr. 396/2005](https://lovdata.no/eu/32005r0396), [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069), [(EF) nr. 1107/2009](https://lovdata.no/eu/32009r1107), [(EU) nr. 1151/2012](https://lovdata.no/eu/32012r1151), [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2016/2031](https://lovdata.no/eu/32016r2031), rådsforordning (EF) nr. 1/2005 og [(EF) nr. 1099/2009](https://lovdata.no/eu/32009r1099) samt rådsdirektiv [98/58/EF](https://lovdata.no/eu/31998l0058), [1999/74/EF](https://lovdata.no/eu/31999l0074), [2007/43/EF](https://lovdata.no/eu/32007l0043), [2008/119/EF](https://lovdata.no/eu/32008l0119) og [2008/120/EF](https://lovdata.no/eu/32008l0120) og om oppheving av europaparlaments- og rådsforordning [(EF) nr. 854/2004](https://lovdata.no/eu/32004r0854) og [(EF) nr. 882/2004](https://lovdata.no/eu/32004r0882), rådsdirektiv [89/608/EØF](https://lovdata.no/eu/31989l0608), [89/662/EØF](https://lovdata.no/eu/31989l0662), [90/425/EØF](https://lovdata.no/eu/31990l0425), [91/496/EØF](https://lovdata.no/eu/31991l0496), [96/23/EF](https://lovdata.no/eu/31996l0023), [96/93/EF](https://lovdata.no/eu/31996l0093) og [97/78/EF](https://lovdata.no/eu/31997l0078) og rådsvedtak [92/438/EØF](https://lovdata.no/eu/31992d0438) (forordningen om offentlig kontroll) (EUT L 95 av 7.4.2017, s. 1).
 
-**36.** Europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) av 21. oktober 2009 om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om oppheving av forordning [(EF) nr. 1774/2002](https://lovdata.no/eu/32002r1774) (forordningen om animalske biprodukter) (EUT L 300 av 14.11.2009, s. 1).
+**36.** Europaparlaments- og rådsforordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690) av 28. april 2021 om opprettelse av et program for det indre marked, foretaks konkurranseevne, herunder små og mellomstore bedrifter, området planter, dyr, næringsmidler og fôr, og europeisk statistikk (programmet for det indre marked) og om oppheving av forordning [(EU) nr. 99/2013](https://lovdata.no/eu/32013r0099), [(EU) nr. 1287/2013](https://lovdata.no/eu/32013r1287), [(EU) nr. 254/2014](https://lovdata.no/eu/32014r0254) og [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652) (EUT L 153 av 3.5.2021, s. 1).
 
-**37.** EUT L 84 av 31.3.2016, s. 1.
+**37.** Rådsvedtak [91/666/EØF](https://lovdata.no/eu/31991d0666) av 11. desember 1991 om opprettelse av fellesskapsreserver av munn- og klovsykevaksiner (EFT L 368 av 31.12.1991, s. 21).
 
-**38.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
+**38.** Rådsdirektiv [2003/85/EF](https://lovdata.no/eu/32003l0085) av 29. september 2003 om fellesskapstiltak for å bekjempe munn- og klovsyke, om oppheving av direktiv [85/511/EØF](https://lovdata.no/eu/31985l0511) og vedtak [89/531/EØF](https://lovdata.no/eu/31989d0531) og [91/665/EØF](https://lovdata.no/eu/31991d0665), og om endring av direktiv [92/46/EØF](https://lovdata.no/eu/31992l0046) (EUT L 306 av 22.11.2003, s. 1).
 
-**39.** Kommisjonens gjennomføringsforordning [(EU) 2022/140](https://lovdata.no/eu/32022r0140) av 16. november 2021 om fastsettelse av regler for anvendelse av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til Unionens antigen-, vaksine- og diagnosereagensbanker (EUT L 23 av 2.2.2022, s. 11).
+**39.** Rådsdirektiv [2001/89/EF](https://lovdata.no/eu/32001l0089) av 23. oktober 2001 om fellesskapstiltak for bekjempelse av klassisk svinepest (EFT L 316 av 1.12.2001, s. 5).
 
-**40.** Europaparlaments- og rådsforordning [(EU, Euratom) 2018/1046](https://lovdata.no/eu/32018r1046) av 18. juli 2018 om finansielle regler for Unionens alminnelige budsjett, om endring av forordning [(EU) nr. 1296/2013](https://lovdata.no/eu/32013r1296), [(EU) nr. 1301/2013](https://lovdata.no/eu/32013r1301), [(EU) nr. 1303/2013](https://lovdata.no/eu/32013r1303), [(EU) nr. 1304/2013](https://lovdata.no/eu/32013r1304), [(EU) nr. 1309/2013](https://lovdata.no/eu/32013r1309), [(EU) nr. 1316/2013](https://lovdata.no/eu/32013r1316), [(EU) nr. 223/2014](https://lovdata.no/eu/32014r0223), [(EU) nr. 283/2014](https://lovdata.no/eu/32014r0283) og beslutning nr. [541/2014/EU](https://lovdata.no/eu/32014d0541) og om oppheving av forordning [(EU, Euratom) nr. 966/2012](https://lovdata.no/eu/32012r0966) (EUT L 193 av 30.7.2018, s. 1).
+**40.** Kommisjonsvedtak [2007/682/EF](https://lovdata.no/eu/32007d0682) av 18. oktober 2007 om godkjenning av visse beredskapsplaner for kontroll med klassisk svinepest (EFT L 281 av 8.4.1999, s. 25).
 
-**41.** Europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) av 15. mars 2017 om offentlig kontroll og annen offentlig virksomhet som gjennomføres for å sikre anvendelsen av næringsmiddel- og fôrvareregelverket samt regler for dyrs helse og velferd, plantehelse og plantevernmidler, om endring av europaparlaments- og rådsforordning [(EF) nr. 999/2001](https://lovdata.no/eu/32001r0999), [(EF) nr. 396/2005](https://lovdata.no/eu/32005r0396), [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069), [(EF) nr. 1107/2009](https://lovdata.no/eu/32009r1107), [(EU) nr. 1151/2012](https://lovdata.no/eu/32012r1151), [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2016/2031](https://lovdata.no/eu/32016r2031), rådsforordning (EF) nr. 1/2005 og [(EF) nr. 1099/2009](https://lovdata.no/eu/32009r1099) samt rådsdirektiv [98/58/EF](https://lovdata.no/eu/31998l0058), [1999/74/EF](https://lovdata.no/eu/31999l0074), [2007/43/EF](https://lovdata.no/eu/32007l0043), [2008/119/EF](https://lovdata.no/eu/32008l0119) og [2008/120/EF](https://lovdata.no/eu/32008l0120) og om oppheving av europaparlaments- og rådsforordning [(EF) nr. 854/2004](https://lovdata.no/eu/32004r0854) og [(EF) nr. 882/2004](https://lovdata.no/eu/32004r0882), rådsdirektiv [89/608/EØF](https://lovdata.no/eu/31989l0608), [89/662/EØF](https://lovdata.no/eu/31989l0662), [90/425/EØF](https://lovdata.no/eu/31990l0425), [91/496/EØF](https://lovdata.no/eu/31991l0496), [96/23/EF](https://lovdata.no/eu/31996l0023), [96/93/EF](https://lovdata.no/eu/31996l0093) og [97/78/EF](https://lovdata.no/eu/31997l0078) og rådsvedtak [92/438/EØF](https://lovdata.no/eu/31992d0438) (forordningen om offentlig kontroll) (EUT L 95 av 7.4.2017, s. 1).
+**41.** Europaparlaments- og rådsforordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652) av 15. mai 2014 om bestemmelser om forvaltningen av utgifter i forbindelse med næringsmiddelkjeden og dyrs helse og velferd og i forbindelse med plantehelse og planteformeringsmateriale, om endring av rådsdirektiv [98/56/EF](https://lovdata.no/eu/31998l0056), [2000/29/EF](https://lovdata.no/eu/32000l0029) og [2008/90/EF](https://lovdata.no/eu/32008l0090), europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178), [(EF) nr. 882/2004](https://lovdata.no/eu/32004r0882) og [(EF) nr. 396/2005](https://lovdata.no/eu/32005r0396), europaparlaments- og rådsdirektiv [2009/128/EF](https://lovdata.no/eu/32009l0128) og europaparlaments- og rådsforordning [(EF) nr. 1107/2009](https://lovdata.no/eu/32009r1107) og om oppheving av rådsbeslutning [66/399/EØF](https://lovdata.no/eu/31966d0399), [76/894/EØF](https://lovdata.no/eu/31976d0894) og [2009/470/EF](https://lovdata.no/eu/32009d0470) (EUT L 189 av 27.6.2014, s. 1).
 
-**42.** Europaparlaments- og rådsforordning [(EU) 2021/690](https://lovdata.no/eu/32021r0690) av 28. april 2021 om opprettelse av et program for det indre marked, foretaks konkurranseevne, herunder små og mellomstore bedrifter, området planter, dyr, næringsmidler og fôr, og europeisk statistikk (programmet for det indre marked) og om oppheving av forordning [(EU) nr. 99/2013](https://lovdata.no/eu/32013r0099), [(EU) nr. 1287/2013](https://lovdata.no/eu/32013r1287), [(EU) nr. 254/2014](https://lovdata.no/eu/32014r0254) og [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652) (EUT L 153 av 3.5.2021, s. 1).
+**42.** Delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for forebygging og bekjempelse av visse listeførte sykdommer (EUT L 174 av 3.6.2020, s. 64).
 
-**43.** Rådsvedtak [91/666/EØF](https://lovdata.no/eu/31991d0666) av 11. desember 1991 om opprettelse av fellesskapsreserver av munn- og klovsykevaksiner (EFT L 368 av 31.12.1991, s. 21).
+**43.** Kommisjonsdirektiv [91/412/EF](https://lovdata.no/eu/31991l0412) av 23. juli 1991 om prinsipper og retningslinjer for god framstillingspraksis for legemidler for mennesker og prøvingspreparater for mennesker (EFT L 228 av 14.10.2003, s. 70).
 
-**44.** Rådsdirektiv [2003/85/EF](https://lovdata.no/eu/32003l0085) av 29. september 2003 om fellesskapstiltak for å bekjempe munn- og klovsyke, om oppheving av direktiv [85/511/EØF](https://lovdata.no/eu/31985l0511) og vedtak [89/531/EØF](https://lovdata.no/eu/31989d0531) og [91/665/EØF](https://lovdata.no/eu/31991d0665), og om endring av direktiv [92/46/EØF](https://lovdata.no/eu/31992l0046) (EUT L 306 av 22.11.2003, s. 1).
+**44.** Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082) (EUT L 4 av 7.1.2019, s. 43).
 
-**45.** Rådsdirektiv [2001/89/EF](https://lovdata.no/eu/32001l0089) av 23. oktober 2001 om fellesskapstiltak for bekjempelse av klassisk svinepest (EFT L 316 av 1.12.2001, s. 5).
+**45.** Europaparlaments- og rådsforordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726) av 31. mars 2004 om fastsettelse av framgangsmåter i Fellesskapet for godkjenning og overvåking av legemidler for mennesker og veterinærpreparater og om opprettelse av et europeisk legemiddelkontor (EUT L 136 av 30.4.2004, s. 1).
 
-**46.** Kommisjonsvedtak [2007/682/EF](https://lovdata.no/eu/32007d0682) av 18. oktober 2007 om godkjenning av visse beredskapsplaner for kontroll med klassisk svinepest (EFT L 281 av 8.4.1999, s. 25).
+**46.** Det europeiske legemiddelbyrå (2004). Posisjonsdokument om krav til vaksiner mot munn- og klovsyke, EMEA/CVMP/775/02-FINAL 01/12/2004.
 
-**47.** Europaparlaments- og rådsforordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652) av 15. mai 2014 om bestemmelser om forvaltningen av utgifter i forbindelse med næringsmiddelkjeden og dyrs helse og velferd og i forbindelse med plantehelse og planteformeringsmateriale, om endring av rådsdirektiv [98/56/EF](https://lovdata.no/eu/31998l0056), [2000/29/EF](https://lovdata.no/eu/32000l0029) og [2008/90/EF](https://lovdata.no/eu/32008l0090), europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178), [(EF) nr. 882/2004](https://lovdata.no/eu/32004r0882) og [(EF) nr. 396/2005](https://lovdata.no/eu/32005r0396), europaparlaments- og rådsdirektiv [2009/128/EF](https://lovdata.no/eu/32009l0128) og europaparlaments- og rådsforordning [(EF) nr. 1107/2009](https://lovdata.no/eu/32009r1107) og om oppheving av rådsbeslutning [66/399/EØF](https://lovdata.no/eu/31966d0399), [76/894/EØF](https://lovdata.no/eu/31976d0894) og [2009/470/EF](https://lovdata.no/eu/32009d0470) (EUT L 189 av 27.6.2014, s. 1).
+**47.** https://www.edqm.eu/en
 
-**48.** Delegert kommisjonsforordning [(EU) 2020/687](https://lovdata.no/eu/32020r0687) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for forebygging og bekjempelse av visse listeførte sykdommer (EUT L 174 av 3.6.2020, s. 64).
+**48.** EUT L 84 av 31.3.2016, s. 1.
 
-**49.** Kommisjonsdirektiv [91/412/EF](https://lovdata.no/eu/31991l0412) av 23. juli 1991 om prinsipper og retningslinjer for god framstillingspraksis for legemidler for mennesker og prøvingspreparater for mennesker (EFT L 228 av 14.10.2003, s. 70).
+**49.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
 
-**50.** Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082) (EUT L 4 av 7.1.2019, s. 43).
+**50.** Delegert kommisjonsforordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139) av 16. november 2021 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til forvaltning, oppbevaring og erstatning av beholdninger i Unionens antigen-, vaksine- og diagnosereagensbanker og om kravene til biosikkerhet, biotrygghet og biologisk inneslutning ved drift av disse bankene (EUT L 23 av 2.2.2022, s. 1).
 
-**51.** Europaparlaments- og rådsforordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726) av 31. mars 2004 om fastsettelse av framgangsmåter i Fellesskapet for godkjenning og overvåking av legemidler for mennesker og veterinærpreparater og om opprettelse av et europeisk legemiddelkontor (EUT L 136 av 30.4.2004, s. 1).
+**51.** Kommisjonsdirektiv [91/412/EF](https://lovdata.no/eu/31991l0412) av 23. juli 1991 om prinsipper og retningslinjer for god tilvirkningspraksis for veterinærpreparater (EFT L 228 av 17.8.1991, s. 70).
 
-**52.** Det europeiske legemiddelbyrå (2004). Posisjonsdokument om krav til vaksiner mot munn- og klovsyke, EMEA/CVMP/775/02-FINAL 01/12/2004.
+**52.** Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082) (EUT L 4 av 7.1.2019, s. 43).
 
-**53.** https://www.edqm.eu/en
-
-**54.** EUT L 84 av 31.3.2016, s. 1.
-
-**55.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
-
-**56.** Delegert kommisjonsforordning [(EU) 2022/139](https://lovdata.no/eu/32022r0139) av 16. november 2021 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til forvaltning, oppbevaring og erstatning av beholdninger i Unionens antigen-, vaksine- og diagnosereagensbanker og om kravene til biosikkerhet, biotrygghet og biologisk inneslutning ved drift av disse bankene (EUT L 23 av 2.2.2022, s. 1).
-
-**57.** Kommisjonsdirektiv [91/412/EF](https://lovdata.no/eu/31991l0412) av 23. juli 1991 om prinsipper og retningslinjer for god tilvirkningspraksis for veterinærpreparater (EFT L 228 av 17.8.1991, s. 70).
-
-**58.** Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082) (EUT L 4 av 7.1.2019, s. 43).
-
-**59.** WHO, Verdens helseorganisasjon, «Temperature monitors for vaccines and the cold chain», dokument WHO/V&B/99.15 (1999).
+**53.** WHO, Verdens helseorganisasjon, «Temperature monitors for vaccines and the cold chain», dokument WHO/V&B/99.15 (1999).

@@ -10,7 +10,7 @@
 - **I kraft fra:** 2023-01-01
 - **Siste endring i kraft:** 2026-12-01
 - **Sist endret ved:** forskrift 15.10.2026 nr. 2077 fra 2026-12-01
-- **Merknad:** Hjemmel: Fastsatt av Tolletaten 27. oktober 2022 med hjemmel i lov 11. mars 2022 nr. 8 om tollavgift (tollavgiftsloven) § 2-4, § 2-7, § 3-1, § 3-3, § 3-4, § 4-1, § 4-2, § 6-3, § 6-4, § 7-1, § 7-2, § 7-3, § 7-4, § 7-5, § 8-2, § 8-5, § 9-2, § 9-4, § 12-2 og § 13-2, jf. delegeringsvedtak 19. oktober 2022 nr. 1760. Endret ved forskrifter 2 des 2022 nr. 2080 (i kraft 1 jan 2023), 19 des 2022 nr. 2288 (i kraft 1 jan 2023), 25 mars 2024 nr. 531 (i kraft 1 april 2024), 24 sep 2025 nr. 1919 (i kraft 1 okt 2025), 19 des 2025 nr. 2804 (i kraft 1 jan 2026), 19 des 2025 nr. 2804 (i kraft 1 feb 2026), 17 feb 2026 nr. 228 (i kraft 1 mars 2026), 21 aug 2026 nr. 1659 (i kraft 1 sep 2026), 15 okt 2026 nr. 2077 (i kraft 1 nov 2026), 15 okt 2026 nr. 2077 (i kraft 1 des 2026). Endres ved forskrift 15 okt 2026 nr. 2077 (i kraft 1 feb 2027).
+- **Merknad:** Hjemmel: Fastsatt av Tolletaten 27. oktober 2022 med hjemmel i lov 11. mars 2022 nr. 8 om tollavgift (tollavgiftsloven) § 2-4, § 2-7, § 3-1, § 3-3, § 3-4, § 4-1, § 4-2, § 6-3, § 6-4, § 7-1, § 7-2, § 7-3, § 7-4, § 7-5, § 8-2, § 8-5, § 9-2, § 9-4, § 12-2 og § 13-2, jf. delegeringsvedtak 19. oktober 2022 nr. 1760. Endret ved forskrifter 2 des 2022 nr. 2080 (i kraft 1 jan 2023), 19 des 2022 nr. 2288 (i kraft 1 jan 2023), 25 mars 2024 nr. 531 (i kraft 1 april 2024), 24 sep 2025 nr. 1919 (i kraft 1 okt 2025), 19 des 2025 nr. 2804 (i kraft 1 jan 2026), 19 des 2025 nr. 2804 (i kraft 1 feb 2026), 17 feb 2026 nr. 228 (i kraft 1 mars 2026), 21 aug 2026 nr. 1659 (i kraft 1 sep 2026), 15 okt 2026 nr. 2077 (i kraft 1 nov 2026), 15 okt 2026 nr. 2077 (i kraft 1 des 2026). Endres ved forskrifter 15 des 2026 nr. 2810 (i kraft 1 jan 2027), 15 okt 2026 nr. 2077 (i kraft 1 feb 2027) og 15 des 2026 nr. 2810 (i kraft 1 april 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2022-10-27-1938>
 
 ## Kapittel 2. Plikt til å beregne tollavgift
@@ -165,7 +165,7 @@ Ved gjeninnførsel av industrivarer kan tollmyndighetene dispensere fra vilkåre
 
 (2) Bilaterale landbruksavtaler som er inngått i henhold til frihandelsavtalene, kan inneholde avvikende regler. Disse vil i tilfelle gjelde foran bestemmelsene i første ledd. Vilkårene i henhold til første ledd gjelder også for bilaterale avtaler om landbruksvarer, i den utstrekning disse ikke inneholder egne vilkår.
 
-*Endret ved forskrifter [24 sep 2025 nr. 1919](https://lovdata.no/forskrift/2025-09-24-1919) (i kraft 1 okt 2025), [19 des 2025 nr. 2804](https://lovdata.no/forskrift/2025-12-19-2804) (i kraft 1 jan 2026), [19 des 2025 nr. 2804](https://lovdata.no/forskrift/2025-12-19-2804) (i kraft 1 feb 2026), [17 feb 2026 nr. 228](https://lovdata.no/forskrift/2026-02-17-228) (i kraft 1 mars 2026), [21 aug 2026 nr. 1659](https://lovdata.no/forskrift/2026-08-21-1659) (i kraft 1 sep 2026), [15 okt 2026 nr. 2077](for-2026-10-15-2077-endr-i-tollavgiftsforskriften.md) (i kraft 1 nov 2026).*
+*Endret ved forskrifter [24 sep 2025 nr. 1919](https://lovdata.no/forskrift/2025-09-24-1919) (i kraft 1 okt 2025), [19 des 2025 nr. 2804](https://lovdata.no/forskrift/2025-12-19-2804) (i kraft 1 jan 2026), [19 des 2025 nr. 2804](https://lovdata.no/forskrift/2025-12-19-2804) (i kraft 1 feb 2026), [17 feb 2026 nr. 228](https://lovdata.no/forskrift/2026-02-17-228) (i kraft 1 mars 2026), [21 aug 2026 nr. 1659](https://lovdata.no/forskrift/2026-08-21-1659) (i kraft 1 sep 2026), [15 okt 2026 nr. 2077](for-2026-10-15-2077-endr-i-tollavgiftsforskriften.md) (i kraft 1 nov 2026). **Endres** ved forskrift [15 des 2026 nr. 2810](https://lovdata.no/forskrift/2026-12-15-2810) (i kraft 1 jan 2027).*
 
 ### § 4-1-2. Preferansetollavgift
 
@@ -799,7 +799,7 @@ Ved levering av endringsmelding etter § 9-4-1 gjelder overgangsregelen i [forsk
 - Vietnam
 - Wallis og Futuna.[3]
 
-*Endret ved forskrifter [19 des 2022 nr. 2288](https://lovdata.no/forskrift/2022-12-19-2288) (i kraft 1 jan 2023), [24 sep 2025 nr. 1919](https://lovdata.no/forskrift/2025-09-24-1919) (i kraft 1 okt 2025), [19 des 2025 nr. 2804](https://lovdata.no/forskrift/2025-12-19-2804) (i kraft 1 jan 2026). **Endres** ved forskrift [15 okt 2026 nr. 2077](for-2026-10-15-2077-endr-i-tollavgiftsforskriften.md) (i kraft 1 feb 2027).*
+*Endret ved forskrifter [19 des 2022 nr. 2288](https://lovdata.no/forskrift/2022-12-19-2288) (i kraft 1 jan 2023), [24 sep 2025 nr. 1919](https://lovdata.no/forskrift/2025-09-24-1919) (i kraft 1 okt 2025), [19 des 2025 nr. 2804](https://lovdata.no/forskrift/2025-12-19-2804) (i kraft 1 jan 2026). **Endres** ved forskrifter [15 okt 2026 nr. 2077](for-2026-10-15-2077-endr-i-tollavgiftsforskriften.md) (i kraft 1 feb 2027), [15 des 2026 nr. 2810](https://lovdata.no/forskrift/2026-12-15-2810) (i kraft 1 april 2027),*
 
 ### Vedlegg 2. Liste over den bearbeiding eller foredling som kreves utført på ikke-opprinnelsesmaterialer for at det fremstilte produkt skal oppnå opprinnelsesstatus (jf. § 4-1-10 første ledd)
 

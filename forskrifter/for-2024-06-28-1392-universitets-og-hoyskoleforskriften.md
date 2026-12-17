@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 19.06.2026 nr. 1251 fra 2026-08-01
 - **Endrer:** forskrift 06.01.2017 nr. 13; forskrift 24.08.1973 nr. 5; forskrift 01.11.1979 nr. 8852; forskrift 24.06.2005 nr. 676; forskrift 10.10.2005 nr. 1192; forskrift 01.12.2005 nr. 1391; forskrift 15.12.2005 nr. 1506; forskrift 31.01.2006 nr. 102; forskrift 09.02.2006 nr. 129; forskrift 30.06.2006 nr. 859; forskrift 01.03.2007 nr. 270; forskrift 27.06.2016 nr. 820; forskrift 13.10.2017 nr. 1616; forskrift 16.12.2019 nr. 1846; forskrift 27.10.2023 nr. 1714
 - **Siste rettelse:** 2025-12-03 (hjemmelsfelt)
-- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 28. juni 2024 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) §§ 2-5, 2-3, 2-6, 2-8, 3-2, 3-5, 3-6, 3-7, 3-8, 3-10, 3-11, 6-1, 6-2, 7-2, 7-6, 7-7, 8-5, 9-10, 11-5, 12-2, 12-3, 12-9, 12-11, 14-2, 15-1, 15-2 og 15-3. Endret ved forskrifter 9 des 2024 nr. 3006 (i kraft 1 jan 2025), 16 juni 2025 nr. 1021, 4 juli 2025 nr. 1452 (i kraft 1 aug 2025, endringens overgangsregel endret ved forskrift 25 juli 2025 nr. 1557), 12 des 2025 nr. 2609 (i kraft 1 jan 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026). Rettet 03.12.2025 (hjemmelsfelt).
+- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 28. juni 2024 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) §§ 2-5, 2-3, 2-6, 2-8, 3-2, 3-5, 3-6, 3-7, 3-8, 3-10, 3-11, 6-1, 6-2, 7-2, 7-6, 7-7, 8-5, 9-10, 11-5, 12-2, 12-3, 12-9, 12-11, 14-2, 15-1, 15-2 og 15-3. Endret ved forskrifter 9 des 2024 nr. 3006 (i kraft 1 jan 2025), 16 juni 2025 nr. 1021, 4 juli 2025 nr. 1452 (i kraft 1 aug 2025, endringens overgangsregel endret ved forskrift 25 juli 2025 nr. 1557), 12 des 2025 nr. 2609 (i kraft 1 jan 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026). Endres ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027). Rettet 03.12.2025 (hjemmelsfelt).
 - **Kilde:** <https://lovdata.no/forskrift/2024-06-28-1392>
 
 ## Kapittel 1. Krav til akkreditering, studiekvalitet mv.
@@ -403,7 +403,7 @@ b. nautikk.
 
 I en bachelorgrad skal det inngå enten fordypning i emne eller emnegruppe på minst 80 studiepoeng innenfor et fagområde, eller helhetlig yrkes- eller profesjonsrettet utdanning på minst 120 studiepoeng.
 
-*Tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025).*
+*Tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](https://lovdata.no/forskrift/2026-12-13-2854) (i kraft 1 jan 2027).*
 
 #### § 2-6. Mastergrad
 
@@ -1038,7 +1038,7 @@ Universiteter og høyskoler skal gjøre skikkethetsvurdering etter [universitets
 
 Institusjonene skal også gjøre skikkethetsvurderinger i master- og videreutdanninger som fører til en spesialisering, og som bygger på én eller flere av utdanningene som er nevnt i første ledd.
 
-*Endret ved forskrifter [12 des 2025 nr. 2609](https://lovdata.no/forskrift/2025-12-12-2609) (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), [19 juni 2026 nr. 1251](https://lovdata.no/forskrift/2026-06-19-1251) (i kraft 1 aug 2026).*
+*Endret ved forskrifter [12 des 2025 nr. 2609](https://lovdata.no/forskrift/2025-12-12-2609) (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), [19 juni 2026 nr. 1251](https://lovdata.no/forskrift/2026-06-19-1251) (i kraft 1 aug 2026). **Endres** ved forskrift [13 des 2026 nr. 2854](https://lovdata.no/forskrift/2026-12-13-2854) (i kraft 1 jan 2027).*
 
 ### § 7-2. Formålet med skikkethetsvurdering
 
@@ -1367,7 +1367,7 @@ Begrensningene i [§ 12-3](for-2024-06-28-1392-universitets-og-hoyskoleforskrift
 
 ## Vedlegg I. Institusjonenes rett til å gi grader og yrkesutdanninger med beskyttet tittel
 
-*Vedlegg I tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025).*
+*Vedlegg I tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](https://lovdata.no/forskrift/2026-12-13-2854) (i kraft 1 jan 2027).*
 
 Universiteter og høyskoler har rett til å gi følgende grader og yrkesutdanninger med tilhørende beskyttet tittel, jf. § 2-13:
 
