@@ -12,7 +12,7 @@
 - **Endrer:** forskrift 20.12.1995 nr. 1135; forskrift 22.12.2004 nr. 1758; forskrift 12.03.2014 nr. 273; forskrift 21.12.2015 nr. 1851
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2023-08-10 (matematisk formel tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. november 2019 med hjemmel i lov 29. mai 2009 nr. 30 om Husbanken § 1, § 8 og § 10 til oppfølging av Stortingets budsjettvedtak. Endret ved forskrifter 1 des 2019 nr. 1639, 14 april 2020 nr. 795, 25 juni 2024 nr. 1318 (i kraft 1 juli 2024), 17 feb 2025 nr. 233. Rettet 10.08.2023 (matematisk formel tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. november 2019 med hjemmel i lov 29. mai 2009 nr. 30 om Husbanken § 1, § 8 og § 10 til oppfølging av Stortingets budsjettvedtak. Endret ved forskrifter 1 des 2019 nr. 1639, 14 april 2020 nr. 795, 25 juni 2024 nr. 1318 (i kraft 1 juli 2024), 17 feb 2025 nr. 233. Endres ved forskrift 15 des 2026 nr. 2878 (i kraft 1 jan 2027). Rettet 10.08.2023 (matematisk formel tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2019-11-18-1546>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -47,6 +47,8 @@ Husbanken kan gi lån til boligkvalitet til enkeltpersoner, foretak, kommuner og
 
 Ved oppføring av bolig for salg kan utbyggeren søke om tilsagn om lånefinansiering. Kjøperen av boligen kan søke Husbanken om å få overta lånetilsagnet.
 
+***Endres** ved forskrift [15 des 2026 nr. 2878](https://lovdata.no/forskrift/2026-12-15-2878) (i kraft 1 jan 2027).*
+
 ### § 2-3. Lån til oppføring av miljøvennlige boliger
 
 Husbanken kan gi lån til oppføring av boliger med godt inneklima og miljøvennlige materialer og byggemetoder.
@@ -64,7 +66,7 @@ e. Fossilt brensel kan ikke brukes til oppvarming og tørking av bygninger under
 
 Husbanken kan også gi lån til bygg som ikke oppfyller vilkårene i annet ledd, men som har Svanemerke-sertifikat eller BREEAM-NOR-sertifikat «Very good», «Excellent» eller «Outstanding».
 
-*Endret ved [forskrift 1 des 2019 nr. 1639](https://lovdata.no/forskrift/2019-12-01-1639).*
+*Endret ved [forskrift 1 des 2019 nr. 1639](https://lovdata.no/forskrift/2019-12-01-1639). **Endres** ved forskrift [15 des 2026 nr. 2878](https://lovdata.no/forskrift/2026-12-15-2878) (i kraft 1 jan 2027).*
 
 ### § 2-4. Lån til oppføring av livsløpsboliger
 
@@ -120,6 +122,12 @@ d. utbedring av baderom
 e. Enovas krav for oppgradering av bolig.
 
 Før Husbanken kan gi lån til oppgradering, skal det gjøres en helhetlig vurdering av oppgraderingsbehov. Tiltak skal ikke hindre gjennomføring av andre viktige oppgraderingstiltak i fremtiden.
+
+***Endres** ved forskrift [15 des 2026 nr. 2878](https://lovdata.no/forskrift/2026-12-15-2878) (i kraft 1 jan 2027).*
+
+### § 2-6. Lån til transformasjon av bygg til boliger
+
+***Tilføyes** ved forskrift [15 des 2026 nr. 2878](https://lovdata.no/forskrift/2026-12-15-2878) (i kraft 1 jan 2027).*
 
 ## Kapittel 3. Lån til utleieboliger til vanskeligstilte
 

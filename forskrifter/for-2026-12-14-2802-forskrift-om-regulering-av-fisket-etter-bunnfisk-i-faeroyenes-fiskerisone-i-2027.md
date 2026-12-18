@@ -16,7 +16,7 @@ Det er forbudt for norske fartøy å fiske i Færøyenes fiskerisone i 2027.
 
 ## § 2. Totalkvoter
 
-Uten hensyn til forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-14-2802/§1) kan fartøy med adgang til å delta i gruppen for konvensjonelle havfiskefartøy og fartøy som har adgang til å delta i lukket gruppe i kystfartøygruppens fiske etter lange og brosme, fiske og lande følgende kvanta:
+Uten hensyn til forbudet i [§ 1](for-2026-12-14-2802-forskrift-om-regulering-av-fisket-etter-bunnfisk-i-faeroyenes-fiskerisone-i-2027.md) kan fartøy med adgang til å delta i gruppen for konvensjonelle havfiskefartøy og fartøy som har adgang til å delta i lukket gruppe i kystfartøygruppens fiske etter lange og brosme, fiske og lande følgende kvanta:
 
 1. 2 300 tonn lange/blålange
 2. 2 050 tonn brosme

@@ -7,7 +7,7 @@
 - **Hjemmel:** lov 20.06.2025 nr. 44/§27; lov 20.06.2025 nr. 44/§3; lov 20.06.2025 nr. 44/§8; lov 20.06.2025 nr. 44/§9; lov 20.06.2025 nr. 44/§24; lov 20.06.2025 nr. 44/§25
 - **Kunngjort:** 2025-09-09 14:30
 - **I kraft fra:** 2025-09-15 – 2029-12-31
-- **Merknad:** Hjemmel: Fastsatt av Energidepartementet 8. september 2025 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 27, § 3 femte ledd, § 8 fjerde, femte og sjette ledd, § 9 femte ledd, § 24 tredje ledd og § 25 første og femte ledd.
+- **Merknad:** Hjemmel: Fastsatt av Energidepartementet 8. september 2025 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 27, § 3 femte ledd, § 8 fjerde, femte og sjette ledd, § 9 femte ledd, § 24 tredje ledd og § 25 første og femte ledd. Endres ved forskrift 15 des 2026 nr. 2868 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-09-08-1790>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -71,6 +71,8 @@ Nettselskapet skal informere om hvordan nettkunden kan bestille ordning for sikr
 
 Nettselskapet kan åpne for bestilling av ordning for sikring av strømpris etter at referansepris er vedtatt og før referanseprisen trer i kraft.
 
+***Endres** ved forskrift [15 des 2026 nr. 2868](https://lovdata.no/forskrift/2026-12-15-2868) (i kraft 1 jan 2027).*
+
 ### § 6. Nærmere om bestillingsskjema
 
 Bestillingsskjema skal inneholde nødvendig informasjon om ordning for sikring av strømpris, inkludert nettselskapenes adgang til å kreve inn og betale ut netto prissikringsbeløp, og informasjon om referansepris, avbestillingsrett, bindingstid og forbrukstak.
@@ -116,6 +118,8 @@ Ved bindingstidens utløp, er ikke lenger nettkundens målepunkt bundet til ordn
 ### § 10. Referansepris
 
 Referansepris for perioden 1. oktober 2025 til 31. desember 2026 er 40 øre per kWh, eksklusiv merverdiavgift.
+
+***Endres** ved forskrift [15 des 2026 nr. 2868](https://lovdata.no/forskrift/2026-12-15-2868) (i kraft 1 jan 2027).*
 
 ### § 11. Beregning av prissikringsverdi og prissikringsbeløp
 

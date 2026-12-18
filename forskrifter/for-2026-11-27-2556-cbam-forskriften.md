@@ -8,7 +8,7 @@
 - **Hjemmel:** lov 19.06.2026 nr. 52/§2; lov 19.06.2026 nr. 52/§3; lov 19.06.2026 nr. 52/§5; forskrift 27.11.2026 nr. 2528; forskrift 27.11.2026 nr. 2527
 - **Kunngjort:** 2026-11-30 15:30
 - **I kraft fra:** 2026-12-01
-- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet og Finansdepartementet 27. november 2026 med hjemmel i lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2, 3 og 5, jf. delegeringsvedtak 27. november 2026 nr. 2528 og delegeringsvedtak 27. november 2026 nr. 2527. EØS-henvisninger: EØS-avtalen vedlegg XX kap. III nr. 21azua (forordning (EU) 2024/3210 som endret ved forordning (EU) 2025/2550) og nr. 21azub (forordning (EU) 2025/486 som endret ved forordning (EU) 2025/2549).
+- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet og Finansdepartementet 27. november 2026 med hjemmel i lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2, 3 og 5, jf. delegeringsvedtak 27. november 2026 nr. 2528 og delegeringsvedtak 27. november 2026 nr. 2527. EØS-henvisninger: EØS-avtalen vedlegg XX kap. III nr. 21azua (forordning (EU) 2024/3210 som endret ved forordning (EU) 2025/2550) og nr. 21azub (forordning (EU) 2025/486 som endret ved forordning (EU) 2025/2549). Endres ved forskrift 16 des 2026 nr. 2913 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2026-11-27-2556>
 
 ## § 1. Klassifisering av varer og fastsettelse av opprinnelsesland
@@ -56,6 +56,8 @@ Vedtak truffet av Miljødirektoratet, kan påklages til Klima- og miljødepartem
 Forskriften trer i kraft 1. desember 2026.
 
 ## Vedlegg 1. Varekoder
+
+***Endres** ved forskrift [16 des 2026 nr. 2913](https://lovdata.no/forskrift/2026-12-16-2913) (i kraft 1 jan 2027).*
 
 Sement
 

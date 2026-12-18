@@ -31,4 +31,4 @@ Samtidig erstattes NLS 2027.2 med oppdatert versjon, NLS 2027.3.
 
 NLS 2027.1–NLS 2027.3 opptar endringer til Ph. Eur. som følge av vedtak i Den europeiske farmakopékommisjon fra Komiteen for legemidler og legemiddelbehandling.
 
-[Forskrift 14. desember 2026 nr. 2793 om norsk farmakopé](https://lovdata.no/forskrift/2026-12-14-2793) opphever [forskrift 12. desember 2025 nr. 2507](for-2025-12-12-2507-forskrift-om-norsk-farmakope.md).
+[Forskrift 14. desember 2026 nr. 2793 om norsk farmakopé](for-2026-12-14-2793-forskrift-om-norsk-farmakope.md) opphever [forskrift 12. desember 2025 nr. 2507](https://lovdata.no/forskrift/2025-12-12-2507).

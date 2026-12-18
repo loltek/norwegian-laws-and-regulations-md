@@ -205,7 +205,7 @@ Avbruddskostnader som følge av rasjonering, jf. [energiloven § 6-2](../lover/l
 
 Hvem som er ansvarlig og berørt konsesjonær ved avbrutt effekt, ikke levert energi og KILE er definert i [forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet § 2A-3](for-2004-11-30-1557-leveringskvalitetsforskriften.md).
 
-***Endres** ved forskrift [11 des 2026 nr. 2791](https://lovdata.no/forskrift/2026-12-11-2791) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [11 des 2026 nr. 2791](for-2026-12-11-2791-endr-i-nettinntektsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 4-2. Avbruddskostnader
 

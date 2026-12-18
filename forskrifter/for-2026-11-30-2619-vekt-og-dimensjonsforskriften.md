@@ -8,7 +8,7 @@
 - **Hjemmel:** lov 18.06.1965 nr. 4/§13; forskrift 24.11.1980 nr. 1
 - **Kunngjort:** 2026-12-03 14:15
 - **I kraft fra:** 2027-01-01
-- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 30. november 2026 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 13, jf. delegeringsvedtak 24. november 1980 nr. 1. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 15a (direktiv 96/53/EF som senest endret ved beslutning (EU) 2019/984) og nr. 15c (forordning (EU) 2019/1916).
+- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 30. november 2026 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 13, jf. delegeringsvedtak 24. november 1980 nr. 1. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 15a (direktiv 96/53/EF som senest endret ved beslutning (EU) 2019/984) og nr. 15c (forordning (EU) 2019/1916). Endres ved forskrift 14 des 2026 nr. 2856 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2026-11-30-2619>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -347,6 +347,8 @@ c. transport av returgods på tømmervogntog, der den forutgående tømmertransp
 
 (3) Tømmervogntog med vogntoglengde over 19,50 meter skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
+***Endres** ved forskrift [14 des 2026 nr. 2856](https://lovdata.no/forskrift/2026-12-14-2856) (i kraft 1 jan 2027).*
+
 ### § 4-5. Høydebegrensninger ved utvidede lengder for tømmertransport
 
 For slepvogn som inngår i tømmervogntog med lengde større enn 19,50 meter, er tillatt høyde som følger:
@@ -382,6 +384,8 @@ a. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 5 som angitt i [Ta
 b. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) på vegstrekninger som er tillatt for modulvogntog i vegliste for tømmertransport.
 c. Modulvogntog type 3 skal oppfylle sporingskrav klasse 3 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) på vegstrekninger som inngår i vegliste for modulvogntog.
 
+***Endres** ved forskrift [14 des 2026 nr. 2856](https://lovdata.no/forskrift/2026-12-14-2856) (i kraft 1 jan 2027).*
+
 ### § 4-10. Utvidede vekter for modulvogntog
 
 (1) På vegstrekninger i Bk10/60 og BkT8/60, er tillatt totalvekt som angitt i [Tabell 4.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md) for
@@ -402,6 +406,8 @@ b. modulvogntog type 2 og 3 uavhengig av minsteavstander.
 (3) 24-metersvogntog skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md).
 
 (4) Gods kan stikke ut maksimalt 2,50 meter bak slepvognens bakerste punkt.
+
+***Endres** ved forskrift [14 des 2026 nr. 2856](https://lovdata.no/forskrift/2026-12-14-2856) (i kraft 1 jan 2027).*
 
 ### § 4-12. Utvidede vekter for 24-metersvogntog
 
@@ -694,6 +700,8 @@ b. Ved transport på både motorvogn og slepvogn eller påhengsvogn, skal tillat
 
 (7) Ved transport av gods etter denne paragrafen kan godset plasseres i høyden, så langt det er forsvarlig.
 
+***Endres** ved forskrift [14 des 2026 nr. 2856](https://lovdata.no/forskrift/2026-12-14-2856) (i kraft 1 jan 2027).*
+
 ### § 8-5. Utvidede lengder og bredder for vogntog for spesialtransport og ordinært vogntog med dispensasjon med tidsbegrensning
 
 (1) Det kan gis dispensasjon med tidsbegrensning til vogntog for spesialtransport og ordinært vogntog med større lengde eller bredde enn tillatt i [§ 8-4](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md). Dispensasjonen kan gis for følgende kjøring:
@@ -969,6 +977,8 @@ d. mobilkran, betongpumpebil og liftbil som er lenger enn 16,00 meter og bredere
 a. Transportøren plikter å sørge for at alle berørte politidistrikter er informert om transporten.
 b. Politiet skal vurdere om det på grunn av transportens størrelse, trafikkforholdene eller andre forhold på vegruten skal overvåke eller lede transporten.
 
+***Endres** ved forskrift [14 des 2026 nr. 2856](https://lovdata.no/forskrift/2026-12-14-2856) (i kraft 1 jan 2027).*
+
 ### § 10-7. Krav til ledsagerbilen
 
 (1) Når kjøretøyet eller transporten skal ha ledsagelse i henhold til [§ 10-6](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md), gjelder følgende krav:
@@ -1236,6 +1246,8 @@ h. klasse 6 for kjøretøy eller transporter som ikke utløser krav om ledsagerb
    | 4 | 15,00 | 7,00 | 360 |
    | 5 | 12,50 | 2,00 | 180 |
    | 6 | 14,50 | 6,50 | 120 |
+
+***Endres** ved forskrift [14 des 2026 nr. 2856](https://lovdata.no/forskrift/2026-12-14-2856) (i kraft 1 jan 2027).*
 
 ### Tabeller til [kapittel 2](for-2026-11-30-2619-vekt-og-dimensjonsforskriften.md)
 

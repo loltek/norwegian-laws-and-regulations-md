@@ -21,11 +21,11 @@ Del A i denne forskrift gjelder for forvaltningsselskaper for verdipapirfond og 
 
 Del B i denne forskrift gjelder for banker, kredittforetak, finansieringsforetak, holdingforetak i finanskonsern som ikke er forsikringskonsern, verdipapirforetak og forvaltningsselskaper for verdipapirfond og forvaltere av alternative investeringsfond som har tillatelse til å drive aktiv forvaltning, og angir hvordan den ansvarlige kapital i disse foretakene defineres og beregnes i samsvar med de lovmessige minstekrav og krav om forsvarlig kapitaldekning.
 
-*Endret ved [forskrifter 17 juli 1996 nr. 781](https://lovdata.no/forskrift/1996-07-17-781) (i kraft 31 des 1996), [7 nov 1997 nr. 1153](https://lovdata.no/forskrift/1997-11-07-1153) (i kraft 1 des 1997), [14 des 2006 nr. 1507](https://lovdata.no/forskrift/2006-12-14-1507) (i kraft 1 jan 2007), [22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014), [9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017). **Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 17 juli 1996 nr. 781](https://lovdata.no/forskrift/1996-07-17-781) (i kraft 31 des 1996), [7 nov 1997 nr. 1153](https://lovdata.no/forskrift/1997-11-07-1153) (i kraft 1 des 1997), [14 des 2006 nr. 1507](https://lovdata.no/forskrift/2006-12-14-1507) (i kraft 1 jan 2007), [22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014), [9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017). **Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## Del A
 
-*Tilføyd ved [forskrift 22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014). Overskriften **oppheves** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014). Overskriften **oppheves** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ### § 2. Ansvarlig kapital
 
@@ -172,7 +172,7 @@ Fondsobligasjonskapital opptatt før 31. desember 2010 som teller med som kjerne
 
 ## Del B
 
-*Tilføyd ved [forskrift 22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014), opphevet ved [forskrift 19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019, unntatt § 22). Overskrifen **oppheves** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014), opphevet ved [forskrift 19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019, unntatt § 22). Overskrifen **oppheves** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 **§ 12 – § 21** (Opphevet)
 
@@ -182,4 +182,4 @@ Fondsobligasjonskapital opptatt før 31. desember 2010 som teller med som kjerne
 
 Denne forskrift trer i kraft samtidig med forskrift om minstekrav til kapitaldekning i finansinstitusjoner, jf. [lov 10. juni 1988 nr. 40](https://lovdata.no/lov/1988-06-10-40) om finansieringsvirksomhet og finansinstitusjoner [§§ 2-9](https://lovdata.no/lov/1988-06-10-40/§2-9) tredje ledd og [3-17](https://lovdata.no/lov/1988-06-10-40/§3-17).
 
-*Endret ved [forskrifter 14 des 2006 nr. 1507](https://lovdata.no/forskrift/2006-12-14-1507) (i kraft 1 jan 2007, tidligere § 9), [22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014, tidligere § 10). **Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 14 des 2006 nr. 1507](https://lovdata.no/forskrift/2006-12-14-1507) (i kraft 1 jan 2007, tidligere § 9), [22 aug 2014 nr. 1103](https://lovdata.no/forskrift/2014-08-22-1103) (i kraft 30 sep 2014, tidligere § 10). **Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*

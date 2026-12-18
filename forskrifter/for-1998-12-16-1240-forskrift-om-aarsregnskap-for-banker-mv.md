@@ -5,15 +5,15 @@
 - **DokumentID:** SF/forskrift/1998-12-16-1240
 - **Departement:** Finansdepartementet
 - **Etat:** Finansmarkedsavd.
-- **Hjemmel:** lov 17.07.1998 nr. 56/§1-5; lov 17.07.1998 nr. 56/§8-1; lov 17.07.1998 nr. 56/§10-1
+- **Hjemmel:** lov 17.07.1998 nr. 56/§1-5; lov 17.07.1998 nr. 56/§8-1; lov 17.07.1998 nr. 56/§10-1; forskrift 29.03.2022 nr. 484/§6
 - **Publisert i:** I 1998 1898
 - **I kraft fra:** 1999-01-01
-- **Siste endring i kraft:** 2024-11-01
-- **Sist endret ved:** forskrift 01.11.2024 nr. 2609
+- **Siste endring i kraft:** 2026-12-15
+- **Sist endret ved:** forskrift 15.12.2026 nr. 2857
 - **Endrer:** forskrift 13.09.1996 nr. 920
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-09-13 (tilbakeført til versjon før endring 17 aug 2022 nr. 1453)
-- **Merknad:** Hjemmel: Fastsatt av Finans- og tolldepartementet (nå Finansdepartementet) 16. desember 1998 med hjemmel i lov av 17. juli 1998 nr. 56 om årsregnskap m.v. (regnskapsloven) § 1-5 trettende ledd, § 8-1 tredje ledd og § 10-1 første ledd. EØS-henvisninger: EØS-avtalen vedlegg IX nr. 21 (direktiv 2001/65/EF). Endret ved forskrifter 28 mai 1999 nr. 657, 9 mars 2000 nr. 267, 19 des 2003 nr. 1643, 20 des 2005 nr. 1597, 21 feb 2006 nr. 232, 30 mars 2007 nr. 370, 29 juni 2007 nr. 876, 13 nov 2008 nr. 1210, 12 des 2008 nr. 1323, 30 jan 2009 nr. 89, 18 des 2009 nr. 1688, 18 des 2009 nr. 1726, 25 feb 2011 nr. 198, 23 juni 2011 nr. 634, 20 des 2011 nr. 1422, 17 jan 2013 nr. 44, 19 des 2013 nr. 1680, 22 aug 2014 nr. 1098, 3 nov 2014 nr. 1415, 19 des 2013 nr. 1680, 16 des 2016 nr. 1658, 20 des 2018 nr. 2206 (i kraft 1 jan 2020, se endringsforskriften for overgangsregler, se historisk versjon av forskriften for bestemmelse om opprinnelig forskrifts ikrafttredelse), 12 feb 2021 nr. 441, 2 mars 2022 nr. 334, 17 aug 2022 nr. 1453 (i kraft 1 jan 2023), 4 juli 2023 nr. 1243, 1 nov 2024 nr. 2609. Rettelser: 01.05.2011 (§ 1-1 nr. 6), 13.09.2022 (tilbakeført til versjon før endring 17 aug 2022 nr. 1453).
+- **Merknad:** Hjemmel: Fastsatt av Finans- og tolldepartementet 16. desember 1998 med hjemmel i lov 17. juli 1998 nr. 56 om årsregnskap m.v. (regnskapsloven) § 1-5 trettende ledd, § 8-1 tredje ledd og § 10-1 første ledd, jf. delegeringsvedtak 29. mars 2022 nr. 484 § 6 første ledd nr. 2. EØS-henvisninger: EØS-avtalen vedlegg IX nr. 21 (direktiv 2001/65/EF). Endret ved forskrifter 28 mai 1999 nr. 657, 9 mars 2000 nr. 267, 19 des 2003 nr. 1643, 20 des 2005 nr. 1597, 21 feb 2006 nr. 232, 30 mars 2007 nr. 370, 29 juni 2007 nr. 876, 13 nov 2008 nr. 1210, 12 des 2008 nr. 1323, 30 jan 2009 nr. 89, 18 des 2009 nr. 1688, 18 des 2009 nr. 1726, 25 feb 2011 nr. 198, 23 juni 2011 nr. 634, 20 des 2011 nr. 1422, 17 jan 2013 nr. 44, 19 des 2013 nr. 1680, 22 aug 2014 nr. 1098, 3 nov 2014 nr. 1415, 19 des 2013 nr. 1680, 16 des 2016 nr. 1658, 20 des 2018 nr. 2206 (i kraft 1 jan 2020, se endringsforskriften for overgangsregler, se historisk versjon av forskriften for bestemmelse om opprinnelig forskrifts ikrafttredelse), 12 feb 2021 nr. 441, 2 mars 2022 nr. 334, 17 aug 2022 nr. 1453 (i kraft 1 jan 2023), 4 juli 2023 nr. 1243, 1 nov 2024 nr. 2609, 15 des 2026 nr. 2857 (bl.a. hjemmel). Rettelser: 01.05.2011 (§ 1-1 nr. 6), 13.09.2022 (tilbakeført til versjon før endring 17 aug 2022 nr. 1453).
 - **Kilde:** <https://lovdata.no/forskrift/1998-12-16-1240>
 
 ## Kapittel 1. Alminnelige bestemmelser
@@ -29,11 +29,11 @@ Forskriften gjelder
 5. finansstiftelser som har bestemmende innflytelse i institusjoner som nevnt i [punkt 1](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md), [2](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) eller 3, og
 6. filialer av utenlandske kredittinstitusjoner og finansieringsforetak, med unntak av [kapittel 8](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) om delårsregnskap.
 
-Regnskapslovens bestemmelser om små foretak gjelder ikke institusjoner som nevnt i første ledd. [Regnskapsloven § 3-1 fjerde ledd](../lover/lov-1998-07-17-56-regnskapsloven.md) om unntak fra bestemmelser i regnskapsloven, gjelder for alle institusjoner underlagt denne forskrift
+Regnskapslovens bestemmelser om små foretak gjelder ikke institusjoner som nevnt i første ledd. [Regnskapsloven § 3-1 tredje ledd](../lover/lov-1998-07-17-56-regnskapsloven.md) om unntak fra bestemmelser i [regnskapsloven](../lover/lov-1998-07-17-56-regnskapsloven.md), gjelder for alle institusjoner underlagt denne forskrift.
 
 Salgsinntekter i [regnskapsloven § 1-5](../lover/lov-1998-07-17-56-regnskapsloven.md) skal, for institusjoner som nevnt i første ledd, forstås som summen av postene 1, 3, 5, 6 og 7 i [§ 4-1](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) i denne forskrift.
 
-*Endret ved [forskrifter 21 feb 2006 nr. 232](https://lovdata.no/forskrift/2006-02-21-232) (fom regnskapsår 2006), [30 jan 2009 nr. 89](https://lovdata.no/forskrift/2009-01-30-89), [25 feb 2011 nr. 198](https://lovdata.no/forskrift/2011-02-25-198) (fom regnskapsår 1 jan 2010) [23 juni 2011 nr. 634](https://lovdata.no/forskrift/2011-06-23-634) (fom tredje kvartal 2011), [17 jan 2013 nr. 44](https://lovdata.no/forskrift/2013-01-17-44) (fom regnskapsår 2012), [16 des 2016 nr. 1658](https://lovdata.no/forskrift/2016-12-16-1658) (med virkning fra regnskapsåret 2016), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [12 feb 2021 nr. 441](https://lovdata.no/forskrift/2021-02-12-441), [1 nov 2024 nr. 2609](https://lovdata.no/forskrift/2024-11-01-2609).*
+*Endret ved [forskrifter 21 feb 2006 nr. 232](https://lovdata.no/forskrift/2006-02-21-232) (fom regnskapsår 2006), [30 jan 2009 nr. 89](https://lovdata.no/forskrift/2009-01-30-89), [25 feb 2011 nr. 198](https://lovdata.no/forskrift/2011-02-25-198) (fom regnskapsår 1 jan 2010) [23 juni 2011 nr. 634](https://lovdata.no/forskrift/2011-06-23-634) (fom tredje kvartal 2011), [17 jan 2013 nr. 44](https://lovdata.no/forskrift/2013-01-17-44) (fom regnskapsår 2012), [16 des 2016 nr. 1658](https://lovdata.no/forskrift/2016-12-16-1658) (med virkning fra regnskapsåret 2016), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [12 feb 2021 nr. 441](https://lovdata.no/forskrift/2021-02-12-441), [1 nov 2024 nr. 2609](https://lovdata.no/forskrift/2024-11-01-2609), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857).*
 
 ### § 1-2. Definisjoner
 
@@ -76,13 +76,15 @@ Selskapsregnskapet til institusjoner som nevnt i første ledd skal utarbeides:
 a. i samsvar med IFRS, jf. [regnskapsloven § 3-9](../lover/lov-1998-07-17-56-regnskapsloven.md) fjerde ledd annet punktum, eller
 b. i samsvar med IFRS med mindre annet følger av denne forskrift.
 
-*Tilføyd ved [forskrift 30 jan 2009 nr. 89](https://lovdata.no/forskrift/2009-01-30-89) (fom regnskapsår 2009), endret ved [forskrifter 17 jan 2013 nr. 44](https://lovdata.no/forskrift/2013-01-17-44) (fom regnskapsår 2012, tidligere § 1-3a), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+Institusjoner som nevnt i første ledd bokstav b og annet ledd bokstav b, kan i stedet for oppstillingsplanene i [kapittel 4](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) velge å anvende kravene til presentasjon i IFRS 18.
+
+*Tilføyd ved [forskrift 30 jan 2009 nr. 89](https://lovdata.no/forskrift/2009-01-30-89) (fom regnskapsår 2009), endret ved [forskrifter 17 jan 2013 nr. 44](https://lovdata.no/forskrift/2013-01-17-44) (fom regnskapsår 2012, tidligere § 1-3a), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ### § 1-5. Regnskap utarbeidet etter internasjonale regnskapsstandarder
 
-For konsernregnskap og selskapsregnskap utarbeidet i samsvar med [regnskapsloven § 3-9](../lover/lov-1998-07-17-56-regnskapsloven.md) første til fjerde ledd, gjelder kun følgende bestemmelser i denne forskrift: [§ 2-1](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 2-2](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 2-4](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 2-8](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-4](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-5](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-6](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-7](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-9](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 8-1](../lover/lov-1998-07-17-56-regnskapsloven.md) og [§ 8-4](../lover/lov-1998-07-17-56-regnskapsloven.md).
+For konsernregnskap og selskapsregnskap utarbeidet i samsvar med [regnskapsloven § 3-9](../lover/lov-1998-07-17-56-regnskapsloven.md) første til fjerde ledd, gjelder kun følgende bestemmelser i denne forskrift: [§ 2-1](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 2-2](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 2-4](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 2-8](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-4](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-5](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-6](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-7](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-9](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 7-10](../lover/lov-1998-07-17-56-regnskapsloven.md), [§ 8-1](../lover/lov-1998-07-17-56-regnskapsloven.md) og [§ 8-4](../lover/lov-1998-07-17-56-regnskapsloven.md).
 
-*Tilføyd ved [forskrift 30 mars 2007 nr. 370](https://lovdata.no/forskrift/2007-03-30-370) (fom regnskapsår 2007), endret ved [forskrifter 17 jan 2013 nr. 44](https://lovdata.no/forskrift/2013-01-17-44) (fom regnskapsår 2012, tidligere § 1-4), [22 aug 2014 nr. 1098](https://lovdata.no/forskrift/2014-08-22-1098) (i kraft 30 sep 2014), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Tilføyd ved [forskrift 30 mars 2007 nr. 370](https://lovdata.no/forskrift/2007-03-30-370) (fom regnskapsår 2007), endret ved [forskrifter 17 jan 2013 nr. 44](https://lovdata.no/forskrift/2013-01-17-44) (fom regnskapsår 2012, tidligere § 1-4), [22 aug 2014 nr. 1098](https://lovdata.no/forskrift/2014-08-22-1098) (i kraft 30 sep 2014), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ### § 1-6. (Opphevet)
 
@@ -146,11 +148,11 @@ Første ledd gjelder ikke for filialer av utenlandske institusjoner, jf. [regnsk
 
 ## Kapittel 3. Vurderingsregler
 
-### § 3-1. Utbytte og konsernbidrag fra datterselskap
+### § 3-1. Utbytte og konsernbidrag
 
-Utbytte og konsernbidrag fra datterselskap kan, i mottakende og avgivende foretak, regnskapsføres i samsvar med [regnskapslovens](../lover/lov-1998-07-17-56-regnskapsloven.md) bestemmelser.
+IFRS kan fravikes i samsvar med [forskrift 7. februar 2022 nr. 182 om forenklet anvendelse av internasjonale regnskapsstandarder § 3-1 nr. 3](for-2022-02-07-182-forskrift-om-forenklet-anvendelse-av-internasjonale-regnskapsstandarder.md).
 
-*Endret ved forskrifter [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [12 feb 2021 nr. 441](https://lovdata.no/forskrift/2021-02-12-441).*
+*Endret ved forskrifter [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [12 feb 2021 nr. 441](https://lovdata.no/forskrift/2021-02-12-441), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857).*
 
 ### § 3-2. Forsikringskontrakter
 
@@ -248,11 +250,11 @@ Inntekter av aksjer, andeler og andre egenkapitalinstrumenter
 
 **5.2**
 
-Inntekter av eierinteresser i tilknyttede selskaper og felleskontrollerte virksomheter
+Inntekter av eierinteresser i tilknyttede selskaper og felleskontrollerte virksomheter som regnskapsføres til kost eller virkelig verdi
 
 **5.3**
 
-Inntekter av eierinteresser i konsernselskaper
+Inntekter av eierinteresser i konsernselskaper som regnskapsføres til kost eller virkelig verdi
 
 *Sum utbytte og andre inntekter av egenkapitalinstrumenter*
 
@@ -350,75 +352,111 @@ Kredittap på rentebærende verdipapirer målt til virkelig verdi over resultat
 
 *Sum kredittap på utlån, garantier og rentebærende verdipapirer*
 
-*II Resultat for skatt fra videreført virksomhet*
+*II Driftsresultat*
+
+Ny delsum II Driftsresultat, skal være sum av resultatpostene 1 til 11.
 
 **12**
 
-****Skatt på resultat fra videreført virksomhet****
+****Inntekter og kostnader fra investeringer****
 
-*III Resultat etter skatt fra videreført virksomhet*
+**12.1**
+
+Resultatandeler fra eierinteresser i tilknyttede selskaper, felleskontrollerte virksomheter og datterselskaper som regnskapsføres etter egenkapitalmetoden
+
+**12.2**
+
+Inntekter og kostnader fra investeringer i finansielle eiendeler
+
+**12.3**
+
+Inntekter og kostnader fra investeringer i tilknyttede selskaper, felleskontrollerte virksomheter og datterselskaper som regnskapsføres til kost eller virkelig verdi
+
+**12.4**
+
+Andre inntekter og kostnader fra investeringer
 
 **13**
 
-****Resultat fra virksomhet under avvikling etter skatt****
+****Netto kostnader fra finansiering****
 
-*IV Resultat før andre inntekter og kostnader*
+**13.1**
+
+Rentekostnader på pensjonsforpliktelser
+
+**13.2**
+
+Andre inntekter og kostnader fra finansiering
+
+*III Resultat før skatt fra videreført virksomhet*
 
 **14**
 
+****Skatt på resultat fra videreført virksomhet****
+
+*IV Resultat etter skatt fra videreført virksomhet*
+
+**15**
+
+****Resultat fra virksomhet under avvikling etter skatt****
+
+*V Resultat før andre inntekter og kostnader*
+
+**16**
+
 ****Andre inntekter og kostnader****
 
-**14.1**
+**16.1**
 
 Andre inntekter og kostnader som ikke blir omklassifisert til resultatet
 
-**14.1.1**
+**16.1.1**
 
 Andre inntekter og kostnader knyttet til investeringer i egenkapitalinstrumenter
 
-**14.1.2**
+**16.1.2**
 
 Estimatendringer knyttet til ytelsesbaserte pensjonsordninger
 
-**14.1.3**
+**16.1.3**
 
 Endringer i virkelig verdi på finansielle forpliktelser som skyldes egen kredittrisiko
 
-**14.1.4**
+**16.1.4**
 
 Øvrige andre inntekter og kostnader
 
-**14.1.5**
+**16.1.5**
 
 Skatt på andre inntekter og kostnader som ikke blir omklassifisert til resultatet
 
-**14.2**
+**16.2**
 
 Andre inntekter og kostnader som kan bli omklassifisert til resultatet
 
-**14.2.1**
+**16.2.1**
 
 Andre inntekter og kostnader knyttet til investeringer i rentebærende verdipapirer
 
-**14.2.2**
+**16.2.2**
 
 Effektiv andel av gevinster og tap på sikringsinstrumenter i kontantstrømsikring
 
-**14.2.3**
+**16.2.3**
 
 Øvrige andre inntekter og kostnader
 
-**14.2.4**
+**16.2.4**
 
 Skatt på andre inntekter og kostnader som kan bli omklassifisert til resultatet
 
 *Sum andre inntekter og kostnader*
 
-**15**
+**17**
 
 ****Totalresultat for regnskapsåret****
 
-*Endret ved [forskrifter 28 mai 1999 nr. 657](https://lovdata.no/forskrift/1999-05-28-657) (i kraft 1 juli 1999), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Endret ved [forskrifter 28 mai 1999 nr. 657](https://lovdata.no/forskrift/1999-05-28-657) (i kraft 1 juli 1999), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ### § 4-2. Balanse
 
@@ -491,6 +529,14 @@ Rentebærende verdipapirer til amortisert kost
 **9**
 
 ****Immaterielle eiendeler****
+
+**9.1**
+
+Goodwill
+
+**9.2**
+
+Andre immaterielle eiendeler
 
 **10**
 
@@ -722,7 +768,7 @@ SUM EGENKAPITAL
 
 SUM GJELD OG EGENKAPITAL
 
-*Endret ved [forskrifter 19 des 2003 nr. 1643](https://lovdata.no/forskrift/2003-12-19-1643) (i kraft 1 jan 2004), [21 feb 2006 nr. 232](https://lovdata.no/forskrift/2006-02-21-232) (fom regnskapsår 2006), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Endret ved [forskrifter 19 des 2003 nr. 1643](https://lovdata.no/forskrift/2003-12-19-1643) (i kraft 1 jan 2004), [21 feb 2006 nr. 232](https://lovdata.no/forskrift/2006-02-21-232) (fom regnskapsår 2006), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ### § 4-3. Oppdeling eller sammenslåing av poster
 
@@ -730,11 +776,11 @@ Når institusjonens forhold tilsier det, skal det i resultatregnskap og balanse 
 
 Hovedposter kan ikke slås sammen. Underposter skal slås sammen dersom sammenslåingen fører til et mer oversiktlig årsregnskap. Underposter kan bare slås sammen innenfor samme hovedpost. Poster i oppstillingsplanene som er slått sammen skal spesifiseres i noter.
 
-Underposter i resultatregnskapet som gjelder andre inntekter og kostnader (post 14) kan ikke slås sammen.
+Underposter i resultatregnskapet som gjelder andre inntekter og kostnader (post 16) kan ikke slås sammen.
 
 Underposter i balansen som gjelder egenkapital (post 23 og 24) kan ikke slås sammen.
 
-*Endret ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Endret ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ### § 4-4. Konsernregnskapets oppstillingsplan
 
@@ -748,9 +794,9 @@ Underposter i balansen som gjelder egenkapital (post 23 og 24) kan ikke slås sa
 
 ### § 5-1. Renteinntekter og lignende inntekter – Resultatpost 1
 
-Under resultatpost 1 føres alle renteinntekter fra eiendeler ført under eiendelspostene 1, 2, 3 og 4. Rentelignende inntekter i forbindelse med dekkede termintransaksjoner fordelt over transaksjonens reelle løpetid og rentelignende provisjoner utregnet på grunnlag av fordringens varighet eller størrelse føres også her.
+Under resultatpost 1 føres alle renteinntekter fra eiendeler ført under eiendelspostene 1, 2, 3 og 4, med mindre annet følger av denne forskrift. Rentelignende inntekter i forbindelse med dekkede termintransaksjoner fordelt over transaksjonens reelle løpetid og rentelignende provisjoner utregnet på grunnlag av fordringens varighet eller størrelse føres også her.
 
-*Endret ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Endret ved [forskrifter 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ### § 5-2. Rentekostnader og lignende kostnader – Resultatpost 2
 
@@ -782,23 +828,33 @@ Netto verdiendring i resultatpost 6.4 omfatter annet enn verdiendringer som før
 
 ### § 5-6. Kredittap på utlån, garantier mv. og rentebærende verdipapirer – Resultatpost 11
 
-Kredittap på utlån, garantier mv. og rentebærende verdipapirer som måles til virkelig verdi over resultat, skal resultatføres på resultatpost 11 dersom det er relevant for forståelsen av institusjonens finansielle stilling, jf. IAS 1.85.
+Kredittap på utlån, garantier mv. og rentebærende verdipapirer som måles til virkelig verdi over resultat, skal resultatføres på resultatpost 11 dersom det har betydning for brukernes forståelse av institusjonens finansielle stilling.
 
 Resultatpost 11 omfatter innbetalinger på tidligere konstaterte tap.
 
-*Endret ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere, tidligere § 5-7).*
+*Endret ved [forskrifter 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere, tidligere § 5-7), [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
-### § 5-7. Andre inntekter og kostnader – Resultatpost 14
+### § 5-7. Inntekter og kostnader fra investeringer
 
-Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet slik det kreves eller tillates i IFRS, jf. IAS 1.7. Resultatpost 14.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IAS 1.82A litra a). Resultatpost 14.1.1 omfatter verdiendringer på egenkapitalinstrumenter som regnskapsføres etter IFRS 9.5.7.5. Resultatpost 14.1.2 omfatter estimatendringer på ytelsesbaserte pensjonsordninger som regnskapsføres etter IAS 19.120 litra c). Resultatpost 14.1.3 omfatter verdiendringer på finansielle forpliktelser som skyldes egen kredittrisiko, jf. IFRS 9.5.7.7.
+Under resultatpost 12 føres alle inntekter og kostnader som etter IFRS 18 skal klassifiseres i investeringskategorien.
 
-Resultatpost 14.2 omfatter andre inntekter og kostnader som etter IFRS kan bli omklassifisert til resultatet, jf. IAS 1.82A litra b). Resultatpost 14.2.1 omfatter verdiendringer på renteinstrumenter som regnskapsføres etter IFRS 9.4.1.2A. Resultatpost 14.2.2 omfatter gevinster og tap på sikringsinstrumenter i kontantstrømsikring som regnskapsføres etter IFRS 9.6.5.11 litra b).
+Resultatandeler fra investeringer i tilknyttede selskaper, felleskontrollerte virksomheter og datterselskaper som regnskapsføres etter egenkapitalmetoden, føres i post 12.1. For investeringer som regnskapsføres til kost eller virkelig verdi, føres inntekter og kostnader i post 5.2 og 5.3 dersom investeringene anses som en sentral virksomhetsaktivitet etter IFRS 18, og ellers i post 12.3.
 
-*Tilføyd ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Tilføyd ved forskrift [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
-### § 5-8. (Opphevet)
+### § 5-8. Netto kostnader fra finansiering
 
-*Endret ved [forskrift 28 mai 1999 nr. 657](https://lovdata.no/forskrift/1999-05-28-657) (i kraft 1 juli 1999), opphevet ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+Under resultatpost 13 føres alle inntekter og kostnader som etter IFRS 18 skal klassifiseres i finansieringskategorien.
+
+*Tilføyd ved forskrift [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
+
+### § 5-9. Andre inntekter og kostnader – Resultatpost 14
+
+Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet slik det kreves eller tillates i IFRS, jf. IFRS 18.86 litra b). Resultatpost 16.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IFRS 18.88 litra b). Resultatpost 16.1.1 omfatter verdiendringer på egenkapitalinstrumenter som regnskapsføres etter IFRS 9.5.7.5. Resultatpost 16.1.2 omfatter estimatendringer på ytelsesbaserte pensjonsordninger som regnskapsføres etter IAS 19.120 litra c). Resultatpost 16.1.3 omfatter verdiendringer på finansielle forpliktelser som skyldes egen kredittrisiko, jf. IFRS 9.5.7.7.
+
+Resultatpost 16.2 omfatter andre inntekter og kostnader som etter IFRS kan bli omklassifisert til resultatet, jf. IFRS 18.88 litra a). Resultatpost 16.2.1 omfatter verdiendringer på renteinstrumenter som regnskapsføres etter IFRS 9.4.1.2A. Resultatpost 16.2.2 omfatter gevinster og tap på sikringsinstrumenter i kontantstrømsikring som regnskapsføres etter IFRS 9.6.5.11 litra b).
+
+*Tilføyd ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), endret ved forskrift [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere, tidligere § 5-7).*
 
 ## Kapittel 6. Nærmere om poster i balansen
 
@@ -930,15 +986,27 @@ Plikten til å opplyse om vilkår for lån og sikkerhetsstillelse i [regnskapslo
 
 ### § 7-8. Sammenslåing av poster i oppstillingsplanen
 
-Poster i oppstillingsplanen som er slått sammen etter [§ 4-3](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md), skal spesifiseres. Det skal gis sammenligningsinformasjon i samsvar med kravene i IAS 1.
+Poster i oppstillingsplanen som er slått sammen etter [§ 4-3](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md), skal spesifiseres. Det skal gis sammenligningsinformasjon i samsvar med kravene i IFRS 18.
 
-*Tilføyd ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Tilføyd ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), endret ved forskrift [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ### § 7-9. Nøkkeltall
 
 Det skal opplyses om resultat før andre inntekter og kostnader som prosent av forvaltningskapitalen.
 
 *Tilføyd ved [forskrift 22 aug 2014 nr. 1098](https://lovdata.no/forskrift/2014-08-22-1098) (i kraft 30 sep 2014), endret ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere, tidligere § 8-30).*
+
+### § 7-10. Garanterte innskudd
+
+Det skal opplyses om totale garanterte innskudd og totale ikke-garanterte innskudd, jf. [finansforetaksloven § 19-4](../lover/lov-2015-04-10-17-finansforetaksloven.md).
+
+Det skal opplyses om totalbeløpet for de delene av kvalifiserte innskudd som overstiger garantibeløpet og derfor ikke er garantert i sin helhet etter loven.
+
+Det skal gis opplysninger om beløpene i første ledd og annet ledd fordelt på næringer samt opplysninger som viser fordelingen mellom innskudd fra bedrifter og privatpersoner. Ved fordeling på næringer brukes inndelingen i Næringsgruppering (SN) 2025 bokstav A–V så langt det passer.
+
+Det skal gis sammenligningstall for foregående årsregnskap.
+
+*Tilføyd ved forskrift [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*
 
 ## Kapittel 8. Delårsregnskap
 
@@ -978,12 +1046,6 @@ Finanstilsynet kan i det enkelte tilfelle dispensere fra bestemmelsene i denne f
 
 *Endret ved [forskrifter 18 des 2009 nr. 1726](https://lovdata.no/forskrift/2009-12-18-1726) (i kraft 21 des 2009), [20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere, tidligere § 10-1).*
 
-### § 9-2. Overgangsregler
+### § 9-2. (Opphevet)
 
-For regnskapsåret 2020 kan institusjoner som utarbeider konsernregnskap etter denne forskrift [§ 1-4](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) første ledd bokstav b unnlate å omarbeide sammenligningstall. Tilsvarende gjelder institusjoner som utarbeider selskapsregnskap etter denne forskrift [§ 1-4](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) annet ledd bokstav b.
-
-Institusjoner som utarbeider konsernregnskap etter denne forskrift [§ 1-4](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) første ledd bokstav b og/eller selskapsregnskap etter denne forskrift [§ 1-4](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) annet ledd bokstav b skal ved førstegangs anvendelse av krav i IFRS gi opplysninger som følger av overgangsreglene i den enkelte IFRS-standard. I tillegg skal det i noter forklares hvordan overgangen fra tidligere anvendte prinsipper har påvirket institusjonens rapporterte finansielle stilling. Det skal gis en avstemming av institusjonens egenkapital pr. 31. desember 2019 mot institusjonens egenkapital 1. januar 2020 som setter brukere i stand til å forstå de vesentligste justeringene i balanseoppstillingen.
-
-For regnskapsåret 2020 kan institusjoner som utarbeider konsernregnskap etter denne forskrift [§ 1-4](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) første ledd bokstav b og/eller selskapsregnskap etter denne forskrift [§ 1-4](for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md) annet ledd bokstav b, unnlate å anvende IFRS 16 Leieavtaler og i stedet anvende tidligere anvendte prinsipper.
-
-*Tilføyd ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere).*
+*Tilføyd ved [forskrift 20 des 2018 nr. 2206](https://lovdata.no/forskrift/2018-12-20-2206) (med virkning for regnskapsår påbegynt 1 jan 2020 eller senere), opphevet ved forskrift [15 des 2026 nr. 2857](https://lovdata.no/forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).*

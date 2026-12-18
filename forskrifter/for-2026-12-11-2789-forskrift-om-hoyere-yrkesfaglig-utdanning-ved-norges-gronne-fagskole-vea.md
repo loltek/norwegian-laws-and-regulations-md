@@ -81,7 +81,7 @@ Forskriften fastsetter studentenes og fagskolens rettigheter og plikter knyttet 
 
 (4) For utdanninger opp til 60 studiepoeng forlenges studieretten for aktive studenter med inntil ett år utover normert studietid.
 
-(5) Tidsbegrensningen jf. denne forskriftens [§ 1-4 tredje](https://lovdata.no/forskrift/2026-12-11-2789/§1-4/ledd/3) og [fjerde ledd](https://lovdata.no/forskrift/2026-12-11-2789/§1-4/ledd/4) gjelder ikke ved reservert studieplass, permisjon eller utestengning. Studieretten forlenges med tilsvarende periode.
+(5) Tidsbegrensningen jf. denne forskriftens [§ 1-4 tredje](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) og [fjerde ledd](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) gjelder ikke ved reservert studieplass, permisjon eller utestengning. Studieretten forlenges med tilsvarende periode.
 
 (6) Studieretten opphører:
 
@@ -89,8 +89,8 @@ a. ved skriftlig oppsigelse av studieplass.
 b. når utdanningen er fullført og vitnemål er utstedt.
 c. etter utløp av tilleggstid jf. tredje og fjerde ledd i denne paragrafen.
 d. når studenten ikke oppfyller sine betalingsforpliktelser innen fastsatt frist.
-e. når studenten ikke melder tilbake om gjenopptak av studiene etter permisjonstid innen fastsatt frist, jf. denne forskriftens [§ 3-3 sjette ledd](https://lovdata.no/forskrift/2026-12-11-2789/§3-3/ledd/6).
-f. dersom studenten ikke tilfredsstiller vilkårene for betinget opptak, jf. [§ 2-2](https://lovdata.no/forskrift/2026-12-11-2789/§2-2). i denne forskriften.
+e. når studenten ikke melder tilbake om gjenopptak av studiene etter permisjonstid innen fastsatt frist, jf. denne forskriftens [§ 3-3 sjette ledd](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md).
+f. dersom studenten ikke tilfredsstiller vilkårene for betinget opptak, jf. [§ 2-2](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md). i denne forskriften.
 
 ### § 1-5. Studentens plikter
 
@@ -120,7 +120,7 @@ f. dersom studenten ikke tilfredsstiller vilkårene for betinget opptak, jf. [§
 
 (1) Styret ved skolen har delegert til lokal klagenemnd å fatte enkeltvedtak i saker som angår politiattest og skikkethet.
 
-(2) Styret ved skolen har delegert til lokal klagenemnd å fatte vedtak i klagesaker på enkeltvedtak som ikke omfattes av behandling i Nasjonal klagenemnd. Se utfyllende informasjon om dette under [kapittel 5](https://lovdata.no/forskrift/2026-12-11-2789/kap5): klagebehandling.
+(2) Styret ved skolen har delegert til lokal klagenemnd å fatte vedtak i klagesaker på enkeltvedtak som ikke omfattes av behandling i Nasjonal klagenemnd. Se utfyllende informasjon om dette under [kapittel 5](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md): klagebehandling.
 
 ## Kapittel 2: Opptak
 
@@ -216,7 +216,7 @@ d. Realkompetansevurdering gjennomføres av fagskolen.
 
 ### § 2-6-2. Søkere med utenlandsk utdanning
 
-(1) Søkere med utdanning fra andre land enn Norge kan søke om realkompetansevurdering. Se [§ 2-6-1](https://lovdata.no/forskrift/2026-12-11-2789/§2-6-1) i dette dokumentet.
+(1) Søkere med utdanning fra andre land enn Norge kan søke om realkompetansevurdering. Se [§ 2-6-1](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) i dette dokumentet.
 
 (2) Utenlandske søkere fra Nordiske land som kan tas opp etter ordinært opptakskrav eller etter realkompetanse, kan tas opp uten tilleggskrav i norsk.
 
@@ -256,7 +256,7 @@ Hjemlet i [fagskoleloven § 27](../lover/lov-2018-06-08-28-fagskoleloven.md), me
 
 ### § 2-8. Avlysning av utdanninger
 
-(1) Ved for få kvalifiserte søkere til en utdanning forbeholder fagskolen seg retten til å avlyse utdanningen. Forutsetningen for at en slik avlysning kan skje, er at studentene blir varslet innen rimelig tid, jf. [§ 2-8](https://lovdata.no/forskrift/2026-12-11-2789/§2-8), tredje ledd i denne forskriften.
+(1) Ved for få kvalifiserte søkere til en utdanning forbeholder fagskolen seg retten til å avlyse utdanningen. Forutsetningen for at en slik avlysning kan skje, er at studentene blir varslet innen rimelig tid, jf. [§ 2-8](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md), tredje ledd i denne forskriften.
 
 (2) Dersom en utdanning må avlyses etter fristen for dette hos Samordna opptak, må et skriftlig vedtak signert av rektor sendes Samordna opptak. Fagskolen må informere alle berørte søkere som har takket ja til studieplass om at utdanningen er avlyst. Utdanningen blir registrert som trukket etter at Samordna opptak har mottatt en bekreftelse fra fagskolen om at slik informasjon er gitt.
 
@@ -320,7 +320,7 @@ b. Ved utestenging kortere enn fem (5) år kan lokal klagenemnd stille vilkår s
 
 (8) Vitnemål for fullført utdanning forutsetter at studenten er vurdert som skikket for yrket.
 
-(9) Vedtak om at en student ikke er skikket for utdanningen kan påklages til Nasjonal klagenemnd for fagskoleutdanning. Se for øvrig [kapittel 5](https://lovdata.no/forskrift/2026-12-11-2789/kap5) om klagebehandling.
+(9) Vedtak om at en student ikke er skikket for utdanningen kan påklages til Nasjonal klagenemnd for fagskoleutdanning. Se for øvrig [kapittel 5](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) om klagebehandling.
 
 ### § 3-3. Rett til permisjon
 
@@ -396,9 +396,9 @@ Hjemlet i [fagskoleloven §§ 21](../lover/lov-2018-06-08-28-fagskoleloven.md), 
 
 (3) Grunnlag og kriterier for vurderingen er beskrevet i den enkelte studieplan.
 
-(4) Ved klage på avsluttende karakter på skriftlig eksamen gjennomføres ny karakterfastsetting og det benyttes minst én (1) ny ekstern sensor. Se utfyllende informasjon om dette under [kapittel 5](https://lovdata.no/forskrift/2026-12-11-2789/kap5); klagebehandling.
+(4) Ved klage på avsluttende karakter på skriftlig eksamen gjennomføres ny karakterfastsetting og det benyttes minst én (1) ny ekstern sensor. Se utfyllende informasjon om dette under [kapittel 5](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md); klagebehandling.
 
-(5) Ved klage på formelle feil, kan det bli gjennomført ny karakterfastsetting om det er grunnlag for dette og det benyttes minst én (1) ny ekstern sensor. Se utfyllende informasjon om dette under [kapittel 5](https://lovdata.no/forskrift/2026-12-11-2789/kap5); klagebehandling.
+(5) Ved klage på formelle feil, kan det bli gjennomført ny karakterfastsetting om det er grunnlag for dette og det benyttes minst én (1) ny ekstern sensor. Se utfyllende informasjon om dette under [kapittel 5](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md); klagebehandling.
 
 ### § 4-2. Eksamen og vurderingsformer
 
@@ -427,17 +427,17 @@ Det benyttes følgende vurderingsuttrykk: Bestått/ikke bestått eller karakter 
 
 (4) Ved ikke bestått arbeidskrav etter to (2) forsøk, mister studenten eksamensretten i emnet.
 
-(5) Ved tap av eksamensrett på grunn av ikke bestått arbeidskrav etter to (2) forsøk, må studenten gjennomføre emnet og tilhørende arbeidskrav på nytt ved neste ordinære gjennomføring av emnet innenfor studierettsperioden, jf. [§ 1-4. tredje](https://lovdata.no/forskrift/2026-12-11-2789/§1-4/ledd/3) og fjerde ledd i denne forskriften. Dersom utdanningen gjennomgår en større revidering frem til oppstart av emnet som skal gjennomføres på nytt, må studenten søke utdanningen på nytt. Studenten kan søke godskriving for emner som er gjennomført.
+(5) Ved tap av eksamensrett på grunn av ikke bestått arbeidskrav etter to (2) forsøk, må studenten gjennomføre emnet og tilhørende arbeidskrav på nytt ved neste ordinære gjennomføring av emnet innenfor studierettsperioden, jf. [§ 1-4. tredje](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) og fjerde ledd i denne forskriften. Dersom utdanningen gjennomgår en større revidering frem til oppstart av emnet som skal gjennomføres på nytt, må studenten søke utdanningen på nytt. Studenten kan søke godskriving for emner som er gjennomført.
 
 (6) Dersom det foreligger fravær på grunn av vektig og dokumentert årsak ved ett eller flere forsøk på et arbeidskrav, og arbeidskravet som følge av dette ikke kan gjennomføres og bestås innen fristen for å kunne gå opp til eksamen, har studenten ikke rett til å avlegge ordinær eksamen i emnet. Studenten gis inntil to nye forsøk på å gjennomføre arbeidskravet. Etter at arbeidskravet er bestått, kan studenten melde seg opp til kontinuasjonseksamen påfølgende semester.
 
-(7) Den faglige vurderingen av arbeidskravet kan ikke påklages. Formelle feil kan påklages jf. [§ 5-3](https://lovdata.no/forskrift/2026-12-11-2789/§5-3). i denne forskriften.
+(7) Den faglige vurderingen av arbeidskravet kan ikke påklages. Formelle feil kan påklages jf. [§ 5-3](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md). i denne forskriften.
 
 ### § 4-5. Obligatorisk praksis
 
 (1) Den til enhver tid gjeldende studieplan gir føringer for praksis.
 
-(2) Dersom en student ikke får godkjent praksis eller avbryter praksisperioden ved vektig og dokumentert årsak eller annen gyldig grunn, har studenten rett til å gjennomføre utsatt praksis, jf. [§ 4-5 fjerde ledd](https://lovdata.no/forskrift/2026-12-11-2789/§4-5/ledd/4).
+(2) Dersom en student ikke får godkjent praksis eller avbryter praksisperioden ved vektig og dokumentert årsak eller annen gyldig grunn, har studenten rett til å gjennomføre utsatt praksis, jf. [§ 4-5 fjerde ledd](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md).
 
 (3) Dersom en student avbryter praksisperioden uten vektig og dokumentert årsak eller annen gyldig grunn, blir praksisperioden vurdert til ikke bestått og studenten mister eksamensretten i emnet.
 
@@ -447,11 +447,11 @@ Det benyttes følgende vurderingsuttrykk: Bestått/ikke bestått eller karakter 
 
 (6) Ved ikke bestått praksis etter to (2) forsøk, mister studenten eksamensretten i emnet.
 
-(7) Ved tap av eksamensrett på grunn av ikke bestått praksis etter to (2) forsøk må studenten gjennomføre emnet samt tilhørende praksisperiode på nytt ved neste ordinære gjennomføring innenfor studierettsperioden, jf. [§ 1-4](https://lovdata.no/forskrift/2026-12-11-2789/§1-4). tredje og fjerde ledd i denne forskriften. Dersom utdanningen gjennomgår en større revidering frem til oppstart av emnet som skal gjennomføres på nytt, må studenten søke utdanningen på nytt. Studenten kan søke godskriving for emner som er gjennomført.
+(7) Ved tap av eksamensrett på grunn av ikke bestått praksis etter to (2) forsøk må studenten gjennomføre emnet samt tilhørende praksisperiode på nytt ved neste ordinære gjennomføring innenfor studierettsperioden, jf. [§ 1-4](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md). tredje og fjerde ledd i denne forskriften. Dersom utdanningen gjennomgår en større revidering frem til oppstart av emnet som skal gjennomføres på nytt, må studenten søke utdanningen på nytt. Studenten kan søke godskriving for emner som er gjennomført.
 
 ### § 4-6. Vilkår for å gå opp til eksamen
 
-(1) For å ha rett til å gå opp til eksamen, må studenten ha studierett jf. [§ 1-4](https://lovdata.no/forskrift/2026-12-11-2789/§1-4) i denne forskriften. Studenter som er tatt opp til et studium blir automatisk oppmeldt til ordinær eksamen.
+(1) For å ha rett til å gå opp til eksamen, må studenten ha studierett jf. [§ 1-4](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) i denne forskriften. Studenter som er tatt opp til et studium blir automatisk oppmeldt til ordinær eksamen.
 
 (2) For å ha rett til å gå opptil eksamen i emner med obligatorisk arbeidskrav og obligatorisk praksis, må studenten ha fullført og bestått denne aktiviteten i emnet. For eksamen i form av kontinuasjon, må studenten ta kontakt med studieadministrasjonen for å melde seg opp. Studenten har selv ansvar for å orientere seg om frister for oppmelding til kontinuasjonseksamen i fagskolens kommunikasjonskanaler.
 
@@ -459,7 +459,7 @@ Det benyttes følgende vurderingsuttrykk: Bestått/ikke bestått eller karakter 
 
 (1) En student har rett til å fremstille seg tre (3) ganger til samme eksamen. Dersom en student unnlater å møte til eksamen uten vektig og dokumentert årsak, har studenten benyttet et eksamensforsøk.
 
-(2) De tre (3) eksamensforsøkene følger personen og må være gjennomført innen utgangen av studierettsperioden, jf. [§ 1-4](https://lovdata.no/forskrift/2026-12-11-2789/§1-4) i denne forskriften.
+(2) De tre (3) eksamensforsøkene følger personen og må være gjennomført innen utgangen av studierettsperioden, jf. [§ 1-4](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) i denne forskriften.
 
 ### § 4-8. Fravær ved eksamen
 
@@ -467,7 +467,7 @@ Det benyttes følgende vurderingsuttrykk: Bestått/ikke bestått eller karakter 
 
 (2) Studenter som ønsker å trekke seg fra en eksamen de er meldt opp til uten vektig og dokumentert årsak, må gjøre dette senest én (1) måned før eksamen starter for å ikke miste et eksamensforsøk. Ved vektig og dokumentert årsak må dokumentasjon leveres senest en uke etter at studenten har informert fagskolen om fraværet for å beholde eksamensforsøket. Ved langsgående eksamen, med varighet lenger enn to (2) måneder er fristen for å trekke seg én (1) måned innen innleveringsfristen.
 
-(3) Studenter som trekker seg fra eksamen etter fristen, jf. [§ 4-8 andre ledd](https://lovdata.no/forskrift/2026-12-11-2789/§4-8/ledd/2), eller som ikke møter uten vektig og dokumentert årsak, kan først melde seg opp til ny eksamen neste gang eksamen gjennomføres enten gjennom kontinuasjonseksamen eller ordinær eksamen.
+(3) Studenter som trekker seg fra eksamen etter fristen, jf. [§ 4-8 andre ledd](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md), eller som ikke møter uten vektig og dokumentert årsak, kan først melde seg opp til ny eksamen neste gang eksamen gjennomføres enten gjennom kontinuasjonseksamen eller ordinær eksamen.
 
 ### § 4-9. Utsatt eksamen, kontinuasjonseksamen og forbedringseksamen
 
@@ -501,7 +501,7 @@ Det benyttes følgende vurderingsuttrykk: Bestått/ikke bestått eller karakter 
 
 (8) Dersom en fastsatt eksamensdato faller på en religiøs helligdag for studentens trosretning, kan studenten søke om utsatt eksamen. Søknad om utsatt eksamen må være skriftlig og tilsendt Vea senest én måned før den aktuelle helligdagen. Ved avmelding innen fristen, vil eksamen registreres som gyldig fravær og ikke telle som et eksamensforsøk. Ved avmelding etter fristen, vil det dersom studenten ikke møter på eksamen regnes som et benyttet eksamensforsøk.
 
-(9) Fagskolen fatter vedtak om eksamen under særlige vilkår. Ved klage på vedtaket etterstrebes det at klagebehandling sluttføres før eksamen. Se ellers [kapittel 5](https://lovdata.no/forskrift/2026-12-11-2789/kap5); Klagebehandling.
+(9) Fagskolen fatter vedtak om eksamen under særlige vilkår. Ved klage på vedtaket etterstrebes det at klagebehandling sluttføres før eksamen. Se ellers [kapittel 5](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md); Klagebehandling.
 
 ### § 4-11. Karakterfastsetting
 
@@ -513,7 +513,7 @@ Det benyttes følgende vurderingsuttrykk: Bestått/ikke bestått eller karakter 
 
 (4) Der det er ekstern og intern sensor, fastsettes vurdering i fellesskap mellom ekstern og intern sensor. Dersom det ikke er enighet om en karakter, avgjør ekstern sensor.
 
-(5) Vedtak om karakterfastsetting på skriftlig eksamen kan påklages, og ny karakterfastsetting vil da iverksettes. En student kan ikke påklage karakterfastsetting etter ny karakterfastsetting, og ny karakterfastsetting kan være både til gunst og ugunst for klager. Det henvises ellers til [kapittel 5](https://lovdata.no/forskrift/2026-12-11-2789/kap5); Klagebehandling.
+(5) Vedtak om karakterfastsetting på skriftlig eksamen kan påklages, og ny karakterfastsetting vil da iverksettes. En student kan ikke påklage karakterfastsetting etter ny karakterfastsetting, og ny karakterfastsetting kan være både til gunst og ugunst for klager. Det henvises ellers til [kapittel 5](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md); Klagebehandling.
 
 ## Kapittel 5: Klagebehandling
 
@@ -523,7 +523,7 @@ Hjemlet i [fagskoleloven §§ 20](../lover/lov-2018-06-08-28-fagskoleloven.md)�
 
 (1) Klage må fremsettes skriftlig til den som har truffet vedtaket; førsteinstans, innen tre (3) uker etter at studenten er blitt-, eller burde være kjent med vedtaket.
 
-(2) Førsteinstansen kan oppheve eller endre vedtaket til gunst for klager. Dersom klagen ikke tas til følge, skal den automatisk sendes videre fra fagskolen til enten Nasjonal klagenemnd eller til lokal klagenemnd. Se føringer for dette i [§ 5-1 fjerde](https://lovdata.no/forskrift/2026-12-11-2789/§5-1/ledd/4) og [åttende ledd](https://lovdata.no/forskrift/2026-12-11-2789/§5-1/ledd/8). Dette gjelder ikke klage over karakterfastsetting etter [§ 5-2](https://lovdata.no/forskrift/2026-12-11-2789/§5-2), som behandles etter reglene om ny karakterfastsetting.
+(2) Førsteinstansen kan oppheve eller endre vedtaket til gunst for klager. Dersom klagen ikke tas til følge, skal den automatisk sendes videre fra fagskolen til enten Nasjonal klagenemnd eller til lokal klagenemnd. Se føringer for dette i [§ 5-1 fjerde](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md) og [åttende ledd](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md). Dette gjelder ikke klage over karakterfastsetting etter [§ 5-2](for-2026-12-11-2789-forskrift-om-hoyere-yrkesfaglig-utdanning-ved-norges-gronne-fagskole-vea.md), som behandles etter reglene om ny karakterfastsetting.
 
 (3) Vedtak fattet av klageinstansen er endelig. I en klagesak skal det alltid gis begrunnelse for vedtaket jf. [forvaltningsloven § 24](../lover/lov-1967-02-10-forvaltningsloven.md).
 

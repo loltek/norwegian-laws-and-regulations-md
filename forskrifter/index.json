@@ -1,5 +1,5 @@
 {
-  "count": 5202,
+  "count": 5237,
   "documents": [
     {
       "based_on": [
@@ -17802,11 +17802,12 @@
       "based_on": [
         "lov/1998-07-17-56/§1-5",
         "lov/1998-07-17-56/§8-1",
-        "lov/1998-07-17-56/§10-1"
+        "lov/1998-07-17-56/§10-1",
+        "forskrift/2022-03-29-484/§6"
       ],
       "category": "sf",
       "date_code": "FOR-1998-12-16-1240",
-      "last_updated": "2024-11-01",
+      "last_updated": "2026-12-15",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-1998-12-16-1240-forskrift-om-aarsregnskap-for-banker-mv.md",
@@ -20723,7 +20724,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2000-12-08-1281",
-      "last_updated": "2026-10-19",
+      "last_updated": "2026-12-04",
       "legal_area": "",
       "ministry": "Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2000-12-08-1281-forskrift-om-fag-underlagt-mesterbrevloven.md",
@@ -54596,11 +54597,12 @@
       "based_on": [
         "lov/1998-07-17-56/§1-5",
         "lov/1998-07-17-56/§8-1",
-        "lov/1998-07-17-56/§10-1"
+        "lov/1998-07-17-56/§10-1",
+        "forskrift/2022-03-29-484/§6"
       ],
       "category": "sf",
       "date_code": "FOR-2015-12-18-1775",
-      "last_updated": "2024-11-01",
+      "last_updated": "2026-12-15",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2015-12-18-1775-forskrift-om-aarsregnskap-for-skadeforsikringsforetak.md",
@@ -54613,11 +54615,12 @@
       "based_on": [
         "lov/1998-07-17-56/§1-5",
         "lov/1998-07-17-56/§8-1",
-        "lov/1998-07-17-56/§10-1"
+        "lov/1998-07-17-56/§10-1",
+        "forskrift/2022-03-29-484/§6"
       ],
       "category": "sf",
       "date_code": "FOR-2015-12-18-1824",
-      "last_updated": "2024-11-01",
+      "last_updated": "2026-12-15",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2015-12-18-1824-forskrift-om-aarsregnskap-for-livsforsikringsforetak.md",
@@ -65201,7 +65204,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2019-12-18-1900",
-      "last_updated": "2023-12-12",
+      "last_updated": "2026-12-15",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2019-12-18-1900-verdipapirsentralforskriften.md",
@@ -75908,7 +75911,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-10-27-1806",
-      "last_updated": "2025-12-15",
+      "last_updated": "2026-12-15",
       "legal_area": "",
       "ministry": "Energidepartementet",
       "path": "forskrifter/for-2022-10-27-1806-midlertidig-forskrift-om-bruk-av-flaskehalsinntekter.md",
@@ -85097,7 +85100,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2025-07-01-1396",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-15",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2025-07-01-1396-innkrevingsforskriften.md",
@@ -91786,6 +91789,21 @@
     },
     {
       "based_on": [
+        "lov/1936-07-10-6/§11"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-09-14-2907",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Landbruks- og matdepartementet",
+      "path": "forskrifter/for-2026-09-14-2907-forskrift-om-endring-i-forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder.md",
+      "slug": "for-2026-09-14-2907-forskrift-om-endring-i-forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder",
+      "source_url": "https://lovdata.no/forskrift/2026-09-14-2907",
+      "title": "Forskrift om endring i forskrift om prisnedskriving ved salg til spesialmarkeder",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/1965-06-18-4/§24",
         "lov/1965-06-18-4/§29",
         "forskrift/2003-09-29-1196",
@@ -92866,6 +92884,21 @@
     },
     {
       "based_on": [
+        "lov/1936-07-10-6/§11"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-11-09-2871",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Landbruks- og matdepartementet",
+      "path": "forskrifter/for-2026-11-09-2871-forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode.md",
+      "slug": "for-2026-11-09-2871-forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode",
+      "source_url": "https://lovdata.no/forskrift/2026-11-09-2871",
+      "title": "Forskrift om endring i forskrift om kompensasjon for frivillig redusert verpeperiode",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2024-03-08-9/§3-12",
         "lov/2024-03-08-9/§4-2",
         "lov/2024-03-08-9/§11-4",
@@ -93800,6 +93833,38 @@
     },
     {
       "based_on": [
+        "lov/1986-06-20-35/§6",
+        "forskrift/1986-12-12-2187/§1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-04-2872",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-04-2872-dokumentasjonsforskriften.md",
+      "slug": "for-2026-12-04-2872-dokumentasjonsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-04-2872",
+      "title": "Forskrift om dokumentasjon av opplæring eller utdanning i mesterfag (dokumentasjonsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1986-06-20-35/§6",
+        "forskrift/1986-12-12-2187/§1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-04-2873",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-04-2873-forskrift-om-endring-i-forskrift-om-tildeling-av-mesterbrev.md",
+      "slug": "for-2026-12-04-2873-forskrift-om-endring-i-forskrift-om-tildeling-av-mesterbrev",
+      "source_url": "https://lovdata.no/forskrift/2026-12-04-2873",
+      "title": "Forskrift om endring i forskrift om tildeling av mesterbrev",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2016-06-17-73/§16"
       ],
       "category": "sf",
@@ -94257,7 +94322,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2026-12-09-2755",
-      "last_updated": null,
+      "last_updated": "2026-12-16",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2026-12-09-2755-forskrift-om-takseringsregler-2026.md",
@@ -94685,6 +94750,53 @@
     },
     {
       "based_on": [
+        "lov/1976-06-11-79/§4",
+        "lov/1976-06-11-79/§8a",
+        "forskrift/1986-05-16-1094",
+        "forskrift/1977-08-05-2/§5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2855",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-14-2855-endr-i-produktforskriften.md",
+      "slug": "for-2026-12-14-2855-endr-i-produktforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2855",
+      "title": "Forskrift om endring i produktforskriften",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2856",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2856-endr-i-vekt-og-dimensjonsforskriften.md",
+      "slug": "for-2026-12-14-2856-endr-i-vekt-og-dimensjonsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2856",
+      "title": "Forskrift om endring i forskrift om vekter og dimensjoner ved kjøring på offentlig veg",
+      "type": "regulation"
+    },
+    {
+      "based_on": [],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2874",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Forsvarsdepartementet",
+      "path": "forskrifter/for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md",
+      "slug": "for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2874",
+      "title": "Forskrift om Forsvarsdepartementets tilskudd til økt produksjonskapasitet i forsvarsindustrien",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2022-03-11-9/§5-11",
         "forskrift/2022-10-19-1761"
       ],
@@ -94751,6 +94863,491 @@
       "slug": "for-2026-12-15-2813-endr-i-bilforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-12-15-2813",
       "title": "Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1990-06-29-50/§4-1",
+        "lov/1990-06-29-50/§10-6"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2858",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-15-2858-endr-i-forskrift-for-omsetningskonsesjonaerer.md",
+      "slug": "for-2026-12-15-2858-endr-i-forskrift-for-omsetningskonsesjonaerer",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2858",
+      "title": "Forskrift om endring i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer (forskrift for omsetningskonsesjonærer)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2009-06-19-58/§4-7",
+        "forskrift/2009-12-15-1523"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2860",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-15-2860-endr-i-merverdiavgiftsforskriften.md",
+      "slug": "for-2026-12-15-2860-endr-i-merverdiavgiftsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2860",
+      "title": "Forskrift om endring i merverdiavgiftsforskriften",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§52",
+        "lov/2008-06-06-37/§59",
+        "forskrift/1977-06-03-6/§3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2861",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-15-2861-forskrift-om-forbud-mot-aa-fiske-makrellstorje-i-2027.md",
+      "slug": "for-2026-12-15-2861-forskrift-om-forbud-mot-aa-fiske-makrellstorje-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2861",
+      "title": "Forskrift om forbud mot å fiske makrellstørje i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2025-06-20-44/§5",
+        "lov/2025-06-20-44/§27",
+        "lov/1995-05-12-23/§18"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2862",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet; Landbruks- og matdepartementet",
+      "path": "forskrifter/for-2026-12-15-2862-forskrift-om-endring-i-midlertidig-forskrift-om-stotte-som-folge-av-ekstraordinaere-utgifter-til-ele.md",
+      "slug": "for-2026-12-15-2862-forskrift-om-endring-i-midlertidig-forskrift-om-stotte-som-folge-av-ekstraordinaere-utgifter-til-ele",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2862",
+      "title": "Forskrift om endring i midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§12",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2863",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-15-2863-forskrift-om-regulering-av-fisket-etter-vassild-og-stromsild-i-2027.md",
+      "slug": "for-2026-12-15-2863-forskrift-om-regulering-av-fisket-etter-vassild-og-stromsild-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2863",
+      "title": "Forskrift om regulering av fisket etter vassild og strømsild i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§16",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2864",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-15-2864-forskrift-om-forbud-mot-fisket-etter-lodde-i-barentshavet-i-2027.md",
+      "slug": "for-2026-12-15-2864-forskrift-om-forbud-mot-fisket-etter-lodde-i-barentshavet-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2864",
+      "title": "Forskrift om forbud mot fisket etter lodde i Barentshavet i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2005-06-17-62/§1-4",
+        "lov/2005-06-17-62/§4-1",
+        "forskrift/2021-06-29-2280"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2865",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Arbeids- og inkluderingsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2865-forskrift-om-endring-i-forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil.md",
+      "slug": "for-2026-12-15-2865-forskrift-om-endring-i-forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2865",
+      "title": "Forskrift om endring i forskrift om HMS-kort i virksomheter som transporterer andres varer med bil",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1999-07-02-63/§2-6",
+        "lov/1999-07-02-61/§3-6",
+        "lov/1999-07-02-61/§5-5",
+        "lov/1997-02-28-19/§5-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2866",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2866-endr-i-pasientreiseforskriften.md",
+      "slug": "for-2026-12-15-2866-endr-i-pasientreiseforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2866",
+      "title": "Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§2-5",
+        "lov/2024-03-08-9/§8-1",
+        "lov/2024-03-08-9/§8-3",
+        "lov/2024-03-08-9/§10-6",
+        "lov/2024-03-08-9/§10-7",
+        "lov/2024-03-08-9/§11-1",
+        "lov/2024-03-08-9/§11-4",
+        "lov/2024-03-08-9/§11-6",
+        "lov/2024-03-08-9/§11-7",
+        "lov/2024-03-08-9/§13-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2867",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2867-forskrift-om-endring-i-forskrift-om-fulltidsstudiene-ved-norges-handelshoyskole-nhh.md",
+      "slug": "for-2026-12-15-2867-forskrift-om-endring-i-forskrift-om-fulltidsstudiene-ved-norges-handelshoyskole-nhh",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2867",
+      "title": "Forskrift om endring i forskrift om fulltidsstudiene ved Norges Handelshøyskole, NHH",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2025-06-20-44/§8",
+        "lov/2025-06-20-44/§27"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2868",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris.md",
+      "slug": "for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2868",
+      "title": "Forskrift om endring i forskrift om Norgespris",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2001-06-15-93/§43"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2875",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md",
+      "slug": "for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2875",
+      "title": "Forskrift om regnskapsføring av pensjonsforhold i helseforetak og regionale helseforetak",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1999-07-02-61/§2-1a",
+        "lov/1999-07-02-61/§4-1",
+        "lov/1999-07-02-61/§5-5",
+        "lov/1999-07-02-63/§5-1",
+        "lov/1994-08-05-55/§6-2",
+        "lov/2001-06-15-93/§53"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2876",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2876-endr-i-poliklinikkforskriften.md",
+      "slug": "for-2026-12-15-2876-endr-i-poliklinikkforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2876",
+      "title": "Forskrift om endring i forskrift om godtgjørelse for å yte poliklinisk helsehjelp i spesialisthelsetjenesten (poliklinikkforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1997-02-28-19/§5-5",
+        "lov/1997-02-28-19/§22-2",
+        "lov/1994-08-05-55/§6-2",
+        "lov/1999-07-02-61/§5-5",
+        "lov/1999-07-02-63/§5-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2877",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2877-forskrift-om-endring-i-forskrift-om-stonad-til-dekning-av-utgifter-til-undersokelse-og-behandling.md",
+      "slug": "for-2026-12-15-2877-forskrift-om-endring-i-forskrift-om-stonad-til-dekning-av-utgifter-til-undersokelse-og-behandling",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2877",
+      "title": "Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling i private medisinske laboratorie og røntgenvirksomheter",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2009-05-29-30/§1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2878",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kommunal- og distriktsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2878-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md",
+      "slug": "for-2026-12-15-2878-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2878",
+      "title": "Forskrift om endring i forskrift om lån fra Husbanken",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-27-71/§21-10",
+        "lov/2008-06-27-71/§23-8"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2879",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kommunal- og distriktsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2879-endr-i-byggesaksforskriften-sak-10.md",
+      "slug": "for-2026-12-15-2879-endr-i-byggesaksforskriften-sak-10",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2879",
+      "title": "Forskrift om endring i forskrift om byggesak (byggesaksforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-27-71/§21-10",
+        "lov/2008-06-27-71/§29-5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2880",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kommunal- og distriktsdepartementet",
+      "path": "forskrifter/for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17.md",
+      "slug": "for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2880",
+      "title": "Forskrift om endring i forskrift om tekniske krav til byggverk (Byggteknisk forskrift)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2025-06-20-44/§12",
+        "lov/2025-06-20-44/§13",
+        "lov/2025-06-20-44/§27"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2908",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md",
+      "slug": "for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2908",
+      "title": "Forskrift om endring i forskrift om Norgespris og strømstønad til husholdninger som bruker fjernvarme",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2025-06-20-44/§6"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-15-2909",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-15-2909-forskrift-om-endring-i-forskrift-om-stromstonad.md",
+      "slug": "for-2026-12-15-2909-forskrift-om-endring-i-forskrift-om-stromstonad",
+      "source_url": "https://lovdata.no/forskrift/2026-12-15-2909",
+      "title": "Forskrift om endring i forskrift om strømstønad",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2015-04-10-17/§1-7",
+        "forskrift/2022-03-29-484/§2"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2870",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-16-2870-endr-i-crr-crd-forskriften.md",
+      "slug": "for-2026-12-16-2870-endr-i-crr-crd-forskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2870",
+      "title": "Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2011-06-24-30/§11-2"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2882",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-16-2882-forskrift-om-endring-i-forskrift-om-egenandel-for-kommunale-helse-og-omsorgstjenester.md",
+      "slug": "for-2026-12-16-2882-forskrift-om-endring-i-forskrift-om-egenandel-for-kommunale-helse-og-omsorgstjenester",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2882",
+      "title": "Forskrift om endring i forskrift om egenandel for kommunale helse- og omsorgstjenester",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-05-15-35/§5",
+        "forskrift/2009-10-09-1260",
+        "forskrift/2009-12-18-1582"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2883",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-16-2883-endr-i-utlendingsforskriften.md",
+      "slug": "for-2026-12-16-2883-endr-i-utlendingsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2883",
+      "title": "Forskrift om endring i utlendingsforskriften (begrenset adgang til oppholdstillatelse for diplomater mv.)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "lov/1965-06-18-4/§14",
+        "lov/1965-06-18-4/§15",
+        "lov/1965-06-18-4/§16",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2884",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-2884-endr-i-bilforskriften.md",
+      "slug": "for-2026-12-16-2884-endr-i-bilforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2884",
+      "title": "Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2019-06-21-70/§35"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2910",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-16-2910-endr-i-forskrift-om-losavgifter.md",
+      "slug": "for-2026-12-16-2910-endr-i-forskrift-om-losavgifter",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2910",
+      "title": "Forskrift om endring i forskrift om losberedskapsavgift, losings- og farledsbevisavgift (losavgifter)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2911",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-16-2911-forskrift-om-regulering-av-fisket-etter-rodspette-i-nordsjoen-og-skagerrak-i-2027.md",
+      "slug": "for-2026-12-16-2911-forskrift-om-regulering-av-fisket-etter-rodspette-i-nordsjoen-og-skagerrak-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2911",
+      "title": "Forskrift om regulering av fisket etter rødspette i Nordsjøen og Skagerrak i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91/§4",
+        "forskrift/1977-05-13-2/§14",
+        "forskrift/2000-10-16-1670"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2912",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-16-2912-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-britisk-flagg-i-norges-okonomiske-sone-i-2027.md",
+      "slug": "for-2026-12-16-2912-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-britisk-flagg-i-norges-okonomiske-sone-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2912",
+      "title": "Forskrift om regulering av fisket med fartøy som fører britisk flagg i Norges økonomiske sone i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2026-06-19-52/§2",
+        "forskrift/2026-11-27-2528",
+        "forskrift/2026-12-04-2717"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2913",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-16-2913-endr-i-cbam-forskriften.md",
+      "slug": "for-2026-12-16-2913-endr-i-cbam-forskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2913",
+      "title": "Forskrift om endring i CBAM-forskriften",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1995-05-12-23/§18",
+        "forskrift/2008-12-19-1490/§8"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2914",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Landbruks- og matdepartementet",
+      "path": "forskrifter/for-2026-12-16-2914-forskrift-om-satser-for-frakttilskudd-til-transport-av-kraftfor.md",
+      "slug": "for-2026-12-16-2914-forskrift-om-satser-for-frakttilskudd-til-transport-av-kraftfor",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2914",
+      "title": "Forskrift om satser for frakttilskudd til transport av kraftfôr",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2005-06-03-37/§4"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-2915",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-16-2915-forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstotte-i-norge.md",
+      "slug": "for-2026-12-16-2915-forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstotte-i-norge",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-2915",
+      "title": "Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge",
       "type": "regulation"
     }
   ]

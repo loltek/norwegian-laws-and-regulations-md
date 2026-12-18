@@ -8,7 +8,7 @@
 - **Kunngjort:** 2025-12-16 14:25
 - **I kraft fra:** 2026-01-01
 - **Endrer:** forskrift 16.12.2024 nr. 3178
-- **Merknad:** Hjemmel: Fastsatt av Landbruksdirektoratet 12. desember 2025 med hjemmel i lov 12. mai 1995 nr. 23 om jord (jordlova) § 18, jf. forskrift 19. desember 2008 nr. 1490 om pristilskudd i landbrukssektoren § 8.
+- **Merknad:** Hjemmel: Fastsatt av Landbruksdirektoratet 12. desember 2025 med hjemmel i lov 12. mai 1995 nr. 23 om jord (jordlova) § 18, jf. forskrift 19. desember 2008 nr. 1490 om pristilskudd i landbrukssektoren § 8. Oppheves ved forskrift 16 des 2026 nr. 2914 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-12-12-2584>
 
 ## § 1. Satser for frakttilskudd til husdyrprodusent for transport av kraftfôr

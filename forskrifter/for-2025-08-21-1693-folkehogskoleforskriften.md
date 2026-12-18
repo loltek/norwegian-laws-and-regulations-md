@@ -166,7 +166,7 @@ Skolen skal føre avdelingsregnskap hvor det skilles mellom virksomhet etter [fo
 
 Årsregnskap, årsberetning og revisors beretning skal uten oppfordring sendes departementet innen 1. juni året etter regnskapsåret. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 16. Revisjon
 
@@ -176,7 +176,7 @@ Revisor skal i tillegg til regnskapsrevisjon bekrefte elevtallet på skolen, her
 
 Styret skal gjøre revisor kjent med [folkehøgskoleloven](../lover/lov-2025-06-20-99-folkehogskoleloven.md), forskrift til folkehøgskoleloven og andre relevante dokumenter.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 17. Folkehøgskolens kontroll
 

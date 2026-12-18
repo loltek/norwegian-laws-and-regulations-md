@@ -273,7 +273,7 @@ c. disponering av overskot. Utrekninga skal vise kor mykje skolen har disponert 
 d. handel med eigarane til skolen eller deira nærståande. Spesifiseringa skal vise kven skolen handlar med, kva slags vare eller teneste som er kjøpt og totalbeløpa for dei ulike varene og tenestene. Skolar som ikkje har hatt handel med eigarar eller nærståande, skal spesifisere dette.
 e. tilleggsverksemd. Driv skolen tilleggsverksemd etter [§ 2-2](for-2018-09-01-1295-okonomiforskrift-til-privatskolelova.md) og [§ 7-1](for-2018-09-01-1295-okonomiforskrift-til-privatskolelova.md), skal skolen vise korleis felleskostnadene er fordelte på avdelingane.
 
-***Vert endra** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+***Vert endra** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 #### § 8-3. Krav til revisor og revisjon
 
@@ -289,7 +289,7 @@ Dersom revisor seier frå seg revisjonsoppdraget for ein privatskole som følgje
 
 Utdanningsdirektoratet kan også krevje andre stadfestingar eller opplysningar frå revisor enn dei som er nemnde i denne paragrafen.
 
-*Endra ved forskrifter [11 des 2020 nr. 2746](https://lovdata.no/forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](https://lovdata.no/forskrift/2025-11-11-2261). **Vert endra** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+*Endra ved forskrifter [11 des 2020 nr. 2746](https://lovdata.no/forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](https://lovdata.no/forskrift/2025-11-11-2261). **Vert endra** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 #### § 8-5. Skolen si informasjonsplikt overfor revisor
 

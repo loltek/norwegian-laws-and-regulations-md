@@ -20,7 +20,7 @@ Det er forbudt å drive fiske og fangst med fartøy som fører flagg fra medlems
 
 ### § 2. Kvoter nord for 62° N
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-15-2812/§1) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
+Uten hinder av forbudet i [§ 1](for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio.md) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
 
 a. 9 235 tonn torsk
 b. 500 tonn hyse
@@ -31,7 +31,7 @@ f. 185 tonn andre arter som bifangst.
 
 ### § 3. Soneadgang ved fiske etter norsk vårgytende sild
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-15-2812/§1) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske 14 000 tonn av EUs kvote av norsk vårgytende sild i Norges økonomiske sone og i fiskerisonen ved Jan Mayen.
+Uten hinder av forbudet i [§ 1](for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio.md) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske 14 000 tonn av EUs kvote av norsk vårgytende sild i Norges økonomiske sone og i fiskerisonen ved Jan Mayen.
 
 ### § 4. Bifangst av uer
 
@@ -133,7 +133,7 @@ Det er ikke tillatt å benytte flytetrål med bunnkontakt under fiske utenfor om
 
 ### § 9. Kvoter og soneadganger sør for 62° N
 
-Uten hensyn til forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-15-2812/§1) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske følgende kvanta i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene, utenom Skagerrak:
+Uten hensyn til forbudet i [§ 1](for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio.md) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske følgende kvanta i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene, utenom Skagerrak:
 
 a. 1 945 tonn torsk
 b. 5 623 tonn hyse
@@ -155,10 +155,10 @@ Kvoten av sild nevnt i første ledd bokstav f kan fiskes i Skagerrak utenfor 12 
 
 ### § 10. Soneadganger i Skagerrak
 
-Uten hensyn til forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-15-2812/§1) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske følgende kvanta i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene i Skagerrak:
+Uten hensyn til forbudet i [§ 1](for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio.md) har fartøy som fører flagg fra medlemsstater i EU adgang til å fiske følgende kvanta i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene i Skagerrak:
 
 a. 1 042 tonn torsk
-b. 4 386 tonn hyse. I tillegg kan inntil 562 tonn av kvoten nevnt i [§ 8 første ledd bokstav b](https://lovdata.no/forskrift/2026-12-15-2812/§8/ledd/1/bokstav/b) fiskes i Skagerrak.
+b. 4 386 tonn hyse. I tillegg kan inntil 562 tonn av kvoten nevnt i [§ 8 første ledd bokstav b](for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio.md) fiskes i Skagerrak.
 c. 536 tonn hvitting
 d. 18 526 tonn rødspette
 e. 1 724 tonn reker

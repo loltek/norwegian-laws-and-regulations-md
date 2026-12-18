@@ -58,12 +58,12 @@ Forskriften gjelder graden doctor philosophiae (dr.philos.) ved Universitetet i 
 - Ett eksemplar av avhandlingen
 - Dokumentasjon på tidligere utdanning eller tilsvarende kvalifikasjoner
 - Oversikt over tidligere vitenskapelige arbeider (disse må kunne fremvises på forespørsel)
-- Medforfattererklæring, dersom dette er påkrevd i henhold til [§ 7 sjuende ledd](https://lovdata.no/forskrift/2026-11-18-2799/§7/ledd/7)
+- Medforfattererklæring, dersom dette er påkrevd i henhold til [§ 7 sjuende ledd](for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder.md)
 - Erklæring om hvorvidt avhandlingen er bedømt ved Universitetet i Agder tidligere
 - Erklæring om at avhandlingen ikke er eller har vært levert til bedømmelse ved en annen institusjon
 - En kortfattet oppsummering av avhandlingen på norsk og engelsk.
 
-(3) Søkere som ikke er statsborger i Norge eller et annet nordisk land må i tillegg sende inn dokumentasjon på oppholdstillatelse i Norge og/eller dokumentasjon på avhandlingens tilknytning til Norge, jf. [§ 4 andre ledd](https://lovdata.no/forskrift/2026-11-18-2799/§4/ledd/2).
+(3) Søkere som ikke er statsborger i Norge eller et annet nordisk land må i tillegg sende inn dokumentasjon på oppholdstillatelse i Norge og/eller dokumentasjon på avhandlingens tilknytning til Norge, jf. [§ 4 andre ledd](for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder.md).
 
 ### § 6. Fakultetets behandling av søknaden
 
@@ -89,11 +89,11 @@ Forskriften gjelder graden doctor philosophiae (dr.philos.) ved Universitetet i 
 
 (6) En avhandling kan innleveres til bedømmelse av flere i fellesskap dersom de individuelle bidragene kan identifiseres og omfanget av hvert av bidragene tilsvarer en avhandling.
 
-(7) Dersom et skriftlig arbeid er blitt til i samvirke med andre forfattere, skal søkeren følge normene for medforfatterskap som er allment aksepterte i fagmiljøet. I avhandlinger hvor det inngår arbeider med flere forfattere skal det følge en medforfattererklæring som beskriver søkerens og de andre forfatternes bidrag til hvert enkelt arbeid (jf. [§ 5 andre ledd](https://lovdata.no/forskrift/2026-11-18-2799/§5/ledd/2)).
+(7) Dersom et skriftlig arbeid er blitt til i samvirke med andre forfattere, skal søkeren følge normene for medforfatterskap som er allment aksepterte i fagmiljøet. I avhandlinger hvor det inngår arbeider med flere forfattere skal det følge en medforfattererklæring som beskriver søkerens og de andre forfatternes bidrag til hvert enkelt arbeid (jf. [§ 5 andre ledd](for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder.md)).
 
 (8) Avhandlingen skal være skrevet på norsk, engelsk, svensk eller dansk. Dersom søkeren ønsker å få bedømt en avhandling skrevet på et annet språk, må vedkommende be om særskilt tillatelse i søknaden. Fakultetet avgjør om slik tillatelse skal gis.
 
-(9) Avhandlingen skal være offentlig tilgjengelig, jf. [§ 16](https://lovdata.no/forskrift/2026-11-18-2799/§16).
+(9) Avhandlingen skal være offentlig tilgjengelig, jf. [§ 16](for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder.md).
 
 ### § 8. Arbeider som ikke godtas
 
@@ -111,7 +111,7 @@ Forskriften gjelder graden doctor philosophiae (dr.philos.) ved Universitetet i 
 
 (1) Når fakultetet har gitt søkeren adgang til å fremstille seg for dr.philos.-graden, skal kandidaten levere avhandlingen i godkjent format i det antallet eksemplarer som fakultetet bestemmer.
 
-(2) En innlevert avhandling kan ikke trekkes tilbake før det er endelig avgjort om den er verdig til å forsvares for graden dr.philos. Etter innlevering har kandidaten kun anledning til å rette formelle feil, jf. [§ 12](https://lovdata.no/forskrift/2026-11-18-2799/§12).
+(2) En innlevert avhandling kan ikke trekkes tilbake før det er endelig avgjort om den er verdig til å forsvares for graden dr.philos. Etter innlevering har kandidaten kun anledning til å rette formelle feil, jf. [§ 12](for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder.md).
 
 ### § 10. Oppnevning av bedømmelseskomité
 
@@ -176,7 +176,7 @@ Etter avhandlingen er levert kan kandidaten søke fakultetet om tillatelse til �
 
 (2) Kandidaten skal samtidig levere et kortfattet sammendrag på norsk og engelsk som kan tjene som pressemelding. Sammendraget sendes i godkjent format.
 
-(3) Avhandlingen skal være offentlig tilgjengelig senest to uker før datoen for disputas, og fakultetet har ansvaret for at dette skjer. Avhandlingen gjøres offentlig i den formen den ble innlevert til bedømmelse, med eventuelle rettinger av formelle feil jf. [§ 12](https://lovdata.no/forskrift/2026-11-18-2799/§12).
+(3) Avhandlingen skal være offentlig tilgjengelig senest to uker før datoen for disputas, og fakultetet har ansvaret for at dette skjer. Avhandlingen gjøres offentlig i den formen den ble innlevert til bedømmelse, med eventuelle rettinger av formelle feil jf. [§ 12](for-2026-11-18-2799-forskrift-om-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-agder.md).
 
 (4) Det kan ikke legges restriksjoner på offentliggjøring, herunder publisering, av en dr.philos.-avhandling.
 
@@ -248,4 +248,4 @@ Etter avhandlingen er levert kan kandidaten søke fakultetet om tillatelse til �
 
 (1) Forskriften trer i kraft fra 18. november 2026.
 
-(2) Fra samme tidspunkt oppheves [forskrift 15. september 2021 nr. 3067 om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder](for-2021-09-15-3067-forskrift-om-dr-philos-uia.md).
+(2) Fra samme tidspunkt oppheves [forskrift 15. september 2021 nr. 3067 om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder](https://lovdata.no/forskrift/2021-09-15-3067).

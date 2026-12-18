@@ -513,7 +513,7 @@ c. Annen type forhåndskontroll og registrering kombinert med etterfølgende ele
 
 Virksomhetene skal redegjøre for alderskontrollsystemet i meldingen til Direktoratet for strålevern og atomsikkerhet, jf. [§ 13](for-2016-12-16-1659-straalevernforskriften.md). Systemet skal ivareta brukernes personvern.
 
-*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](https://lovdata.no/forskrift/2026-12-14-2797) (i kraft 1 april 2027).*
+*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](for-2026-12-14-2797-endr-i-straalevernforskriften.md) (i kraft 1 april 2027).*
 
 ### § 38. Andre krav til virksomhet som tilbyr soling i solarier
 
@@ -531,7 +531,7 @@ e. å ha egnede beskyttelsesbriller tilgjengelig for kunden.
 
 Virksomhetene skal ikke ha andre oppslag som tar oppmerksomheten bort fra den obligatoriske advarselsteksten, jf. tredje ledd bokstav d.
 
-*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](https://lovdata.no/forskrift/2026-12-14-2797) (i kraft 1 april 2027).*
+*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](for-2026-12-14-2797-endr-i-straalevernforskriften.md) (i kraft 1 april 2027).*
 
 ## Kapittel VI. Bestemmelser om medisinsk strålebruk
 
@@ -745,7 +745,7 @@ Direktoratet for strålevern og atomsikkerhet skal gi virksomheten skriftlig rap
 
 Direktoratet for strålevern og atomsikkerhets tilsynsmyndighet for solarier, herunder myndighet til å treffe nødvendige enkeltvedtak, delegeres til kommunene, jf. [lov 12. mai 2000 nr. 36](../lover/lov-2000-05-12-36-straalevernloven.md) om strålevern [§ 18](../lover/lov-2000-05-12-36-straalevernloven.md).
 
-*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](https://lovdata.no/forskrift/2026-12-14-2797) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 15 sep 2017 nr. 1396](https://lovdata.no/forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](https://lovdata.no/forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](for-2026-12-14-2797-endr-i-straalevernforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 60a. Overtredelsesgebyr
 

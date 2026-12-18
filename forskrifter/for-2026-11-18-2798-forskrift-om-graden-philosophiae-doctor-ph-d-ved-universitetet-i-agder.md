@@ -19,7 +19,7 @@ Forskriften gjelder for doktorgradsutdanning som fører frem til graden philosop
 
 ### § 1-2. Omfang av ph.d.-utdanningen
 
-Ph.d.-utdanningen organiseres i programmer som er normert til 3 års fulltidsstudier. I programmene er det inkludert en opplæringsdel som normalt skal være på 30 studiepoengs omfang, jf. [§ 4-1](https://lovdata.no/forskrift/2026-11-18-2798/§4-1).
+Ph.d.-utdanningen organiseres i programmer som er normert til 3 års fulltidsstudier. I programmene er det inkludert en opplæringsdel som normalt skal være på 30 studiepoengs omfang, jf. [§ 4-1](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
 ### § 1-3. Målsetting for ph.d.-utdanningen
 
@@ -62,7 +62,7 @@ Kvalitetssystem for utdanning ved Universitetet i Agder omfatter også ph.d.-utd
 
 For opptak til ph.d.-utdanningen må søkeren normalt ha utdanning som tilsvarer femårig mastergrad i Norge, jf. beskrivelsene i kvalifikasjonsrammeverkets andre syklus. Fakultetet kan etter særskilt vurdering godkjenne annen likeverdig utdanning som grunnlag for opptak. Det kan i utfyllende regler stilles ytterligere krav for opptak. Søkere uten fullført mastergrad kan tas opp til integrerte doktorgradsprogram i henhold til egen forskrift fastsatt av styret selv.
 
-Det skal søkes om opptak til ph.d.-utdanningen senest innen tre måneder etter oppstart av det forskningsprosjektet som skal lede frem til ph.d.-graden. Dersom det gjenstår mindre enn ett års fulltidsarbeid med forskningsprosjektet ved søknadstidspunktet, skal søkeren avvises, jf. [§ 2-3](https://lovdata.no/forskrift/2026-11-18-2798/§2-3).
+Det skal søkes om opptak til ph.d.-utdanningen senest innen tre måneder etter oppstart av det forskningsprosjektet som skal lede frem til ph.d.-graden. Dersom det gjenstår mindre enn ett års fulltidsarbeid med forskningsprosjektet ved søknadstidspunktet, skal søkeren avvises, jf. [§ 2-3](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
 Søknaden bør inneholde:
 
@@ -103,7 +103,7 @@ Opptak kan nektes om:
 
 - avtaler med ekstern tredjepart er til hinder for offentliggjøring og offentlig forsvar av avhandlingen
 - de immaterialrettslige avtaler som er inngått er så urimelige at universitetet ikke bør medvirke i prosjektet
-- søkeren ikke vil kunne oppfylle kravet om at minimum ett år av prosjektet skal gjennomføres etter at vedkommende er tatt opp til ph.d.-utdanningen, jf. [§ 2-1](https://lovdata.no/forskrift/2026-11-18-2798/§2-1)
+- søkeren ikke vil kunne oppfylle kravet om at minimum ett år av prosjektet skal gjennomføres etter at vedkommende er tatt opp til ph.d.-utdanningen, jf. [§ 2-1](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md)
 - fakultetet ikke har veiledningskapasitet innenfor søkerens fagområde
 - søkeren ikke har en veldokumentert finansiering, dvs. normalt være fullfinansiert i samsvar med kostnadene spesifisert i budsjettdokumentet.
 
@@ -164,9 +164,9 @@ Både ph.d.-kandidat og veileder kan be fakultetet om å oppnevne ny veileder fo
 
 ### § 3-3. Veiledningens innhold
 
-Kandidat og veiledere skal ha jevnlig kontakt. Veileder har ansvar for å følge opp kandidatens faglige utvikling. Kontakthyppigheten skal fremgå av den årlige fremdriftsrapporteringen, jf. [§ 5-1](https://lovdata.no/forskrift/2026-11-18-2798/§5-1).
+Kandidat og veiledere skal ha jevnlig kontakt. Veileder har ansvar for å følge opp kandidatens faglige utvikling. Kontakthyppigheten skal fremgå av den årlige fremdriftsrapporteringen, jf. [§ 5-1](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
-Veilederne plikter å holde seg orientert om fremdriften i kandidatens arbeid og vurdere den i forhold til prosjektbeskrivelsens fremdriftsplan, jf. [§ 2-1](https://lovdata.no/forskrift/2026-11-18-2798/§2-1).
+Veilederne plikter å holde seg orientert om fremdriften i kandidatens arbeid og vurdere den i forhold til prosjektbeskrivelsens fremdriftsplan, jf. [§ 2-1](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
 Veilederne plikter å følge opp faglige forhold som kan medføre forsinket gjennomføring av forskerutdanningen, slik at denne kan fullføres innenfor normert tid.
 
@@ -198,7 +198,7 @@ Ph.d.-kandidater som har foreldrepermisjon fra ph.d.-utdanningen kan likevel fø
 
 Kvalitetssystem for utdanning ved Universitetet i Agder skal omfatte tiltak for å avdekke manglende progresjon i avhandlingsarbeidet og opplæringsdelen samt avdekke mangler ved veiledningen. Systemet skal normalt omfatte årlig og separat rapportering fra ph.d.-kandidat og veileder, og utformes slik at dobbeltrapportering unngås.
 
-Kandidat og veileder har et likeverdig ansvar for rapportering. Manglende eller mangelfull fremdriftsrapportering fra kandidaten kan medføre tvungen avslutning av ph.d.-utdanningen før avtaleperiodens utløp, jf. [§ 2-7](https://lovdata.no/forskrift/2026-11-18-2798/§2-7). Veiledere som unnlater å følge opp rapporteringsplikten kan bli fratatt veilederansvaret.
+Kandidat og veileder har et likeverdig ansvar for rapportering. Manglende eller mangelfull fremdriftsrapportering fra kandidaten kan medføre tvungen avslutning av ph.d.-utdanningen før avtaleperiodens utløp, jf. [§ 2-7](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md). Veiledere som unnlater å følge opp rapporteringsplikten kan bli fratatt veilederansvaret.
 
 Fakultetet kan ved behov kreve særskilt rapportering.
 
@@ -224,7 +224,7 @@ Arbeider, eller deler av et arbeid, som har vært godtatt som grunnlag for tidli
 
 Ved bruk av publiserte arbeider kan disse ikke godtas som del av avhandlingen hvis de ved opptakstidspunkt er eldre enn fem år fra publiseringsdato. Fakultetet selv kan dispensere fra dette kravet dersom helt ekstraordinære forhold tilsier det.
 
-Avhandlingen kan innleveres for bedømmelse ved kun ett lærested, jf. [§ 7-3](https://lovdata.no/forskrift/2026-11-18-2798/§7-3).
+Avhandlingen kan innleveres for bedømmelse ved kun ett lærested, jf. [§ 7-3](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
 ### § 6-3. Meldeplikt om arbeidsresultater som har potensial for næringsmessig utnyttelse
 
@@ -258,14 +258,14 @@ Søknad om å få avhandlingen bedømt kan først leveres når opplæringsdelen 
 Som vedlegg til søknaden skal følge:
 
 - Avhandlingen i godkjent format og i henhold til fakultetets bestemmelser i den form og det antall eksemplarer fakultetet har bestemt.
-- Dokumentasjon av nødvendige tillatelser, jf. [§ 2-1](https://lovdata.no/forskrift/2026-11-18-2798/§2-1).
-- Medforfattererklæringer hvor dette er påkrevd i henhold til [§ 6-1](https://lovdata.no/forskrift/2026-11-18-2798/§6-1).
+- Dokumentasjon av nødvendige tillatelser, jf. [§ 2-1](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
+- Medforfattererklæringer hvor dette er påkrevd i henhold til [§ 6-1](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 - Erklæring om doktorgradsarbeidet leveres inn til bedømmelse for første eller andre gang.
 - Erklæring om at doktorgradsarbeidet ikke er levert inn til bedømmelse ved annet lærested.
 
 ### § 7-4. Behandling av søknaden
 
-Fakultetet behandler søknad om å få avhandlingen bedømt. Søknad som ikke fyller kravene i [§ 7-3](https://lovdata.no/forskrift/2026-11-18-2798/§7-3) skal avvises.
+Fakultetet behandler søknad om å få avhandlingen bedømt. Søknad som ikke fyller kravene i [§ 7-3](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md) skal avvises.
 
 ### § 7-5. Oppnevning av bedømmelseskomité
 
@@ -296,7 +296,7 @@ Bedømmelseskomiteen kan be veileder om å gjøre rede for veiledningen og arbei
 
 ### § 7-7. Omarbeiding av innlevert avhandling
 
-Bedømmelseskomiteen kan på grunnlag av den innleverte avhandlingen og eventuelt tilleggsmateriale, jf. [§ 7-6](https://lovdata.no/forskrift/2026-11-18-2798/§7-6), anbefale at fakultetet gir tillatelse til mindre omarbeiding før endelig innstilling foreligger. Komiteen skal gi en konkret oversikt i skriftlig form over hva kandidaten må omarbeide. Fakultetet selv beslutter om kandidaten skal gis anledning til omarbeiding.
+Bedømmelseskomiteen kan på grunnlag av den innleverte avhandlingen og eventuelt tilleggsmateriale, jf. [§ 7-6](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md), anbefale at fakultetet gir tillatelse til mindre omarbeiding før endelig innstilling foreligger. Komiteen skal gi en konkret oversikt i skriftlig form over hva kandidaten må omarbeide. Fakultetet selv beslutter om kandidaten skal gis anledning til omarbeiding.
 
 Tillater fakultetet en mindre omarbeiding av avhandlingen, skal det gis en frist for slik omarbeiding som normalt ikke skal være lengre enn tre måneder. Det skal også fastsettes en ny frist for oversendelse av komiteens endelige innstilling. Fakultetets beslutning etter denne paragrafen kan ikke påklages av ph.d.-kandidaten.
 
@@ -314,7 +314,7 @@ Bedømmelseskomiteens innstilling skal foreligge senest innen tre måneder etter
 
 Bedømmelseskomiteens innstilling oversendes fakultetet, som forelegger denne for ph.d.-kandidaten. Kandidaten gis en frist på ti arbeidsdager til å fremme skriftlige merknader til innstillingen. Hvis kandidaten ikke ønsker å fremme merknader, skal fakultetet snarest underrettes skriftlig om dette.
 
-Ph.d.-kandidatens eventuelle merknader skal sendes fakultetet. Fakultetet selv fatter vedtak i saken i samsvar med [§ 7-10](https://lovdata.no/forskrift/2026-11-18-2798/§7-10).
+Ph.d.-kandidatens eventuelle merknader skal sendes fakultetet. Fakultetet selv fatter vedtak i saken i samsvar med [§ 7-10](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
 ### § 7-10. Fakultetets behandling av bedømmelseskomiteens innstilling
 
@@ -340,15 +340,15 @@ Ph.d.-kandidaten skal ved ny innlevering opplyse om at arbeidet tidligere har v�
 
 ### § 7-12. Krav til den trykte avhandlingen
 
-Når avhandlingen er funnet verdig til å forsvares, skal ph.d.-kandidaten levere avhandlingen til fakultetet i godkjent format og i henhold til universitetets bestemmelser, jf. [§ 7-3](https://lovdata.no/forskrift/2026-11-18-2798/§7-3).
+Når avhandlingen er funnet verdig til å forsvares, skal ph.d.-kandidaten levere avhandlingen til fakultetet i godkjent format og i henhold til universitetets bestemmelser, jf. [§ 7-3](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
 Ph.d.-kandidaten skal levere et kortfattet sammendrag av avhandlingen i tråd med UiAs språkpolitiske retningslinjer. Dersom avhandlingen er skrevet på norsk, skal sammendraget være på engelsk. Dersom avhandlingen er skrevet på et annet språk enn norsk, skal sammendraget være på norsk. Sammendraget skal, i likhet med selve avhandlingen, publiseres offentlig.
 
 ### § 7-13. Offentliggjøring av avhandlingen
 
-Avhandlingen og sammendraget skal være offentlig tilgjengelig senest to uker før dato for offentlig forsvar. Avhandlingen gjøres tilgjengelig i den form den ble innlevert til bedømmelse, eventuelt etter omarbeiding på grunnlag av komiteens foreløpige kommentarer, jf. [§ 7-7](https://lovdata.no/forskrift/2026-11-18-2798/§7-7).
+Avhandlingen og sammendraget skal være offentlig tilgjengelig senest to uker før dato for offentlig forsvar. Avhandlingen gjøres tilgjengelig i den form den ble innlevert til bedømmelse, eventuelt etter omarbeiding på grunnlag av komiteens foreløpige kommentarer, jf. [§ 7-7](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
-Det kan ikke legges restriksjoner på offentliggjøring av en doktorgradsavhandling, med unntak av en på forhånd avtalt utsettelse av datoen for offentliggjøring. Slik utsettelse kan finne sted for at fakultetet og eventuelt ekstern part som helt eller delvis har finansiert ph.d.-utdanningen skal kunne ta stilling til eventuell patentering. Ekstern part kan ikke stille krav om at hele eller deler av ph.d.-avhandlingen ikke skal kunne offentliggjøres, jf. [§ 2-3](https://lovdata.no/forskrift/2026-11-18-2798/§2-3).
+Det kan ikke legges restriksjoner på offentliggjøring av en doktorgradsavhandling, med unntak av en på forhånd avtalt utsettelse av datoen for offentliggjøring. Slik utsettelse kan finne sted for at fakultetet og eventuelt ekstern part som helt eller delvis har finansiert ph.d.-utdanningen skal kunne ta stilling til eventuell patentering. Ekstern part kan ikke stille krav om at hele eller deler av ph.d.-avhandlingen ikke skal kunne offentliggjøres, jf. [§ 2-3](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
 
 Ved publisering av ph.d.-avhandlingen skal ph.d.-kandidater ansatt ved Universitetet i Agder følge hovedregelen for adressering ved universitetet og oppgi Universitetet i Agder som adresse. Eksternt ansatte ph.d.-kandidater skal oppgi Universitetet i Agder samt hovedarbeidsgivers adresse på publikasjoner. Dette gjelder også arbeider som helt eller hovedsakelig er utført under ph.d.-utdanningen, men som publiseres senere.
 
@@ -358,7 +358,7 @@ Publiserte deler av artikkelbaserte avhandlinger skal være offentlig tilgjengel
 
 ### § 8-1. Prøveforelesning
 
-Etter at fakultetet har funnet avhandlingen verdig til å forsvares, jf. [§ 7-10](https://lovdata.no/forskrift/2026-11-18-2798/§7-10), skal ph.d.-kandidaten holde en prøveforelesning. Prøveforelesningen er en selvstendig del av doktorgradsprøven og skal være over oppgitt emne. Hensikten er å prøve kandidatens evne til å tilegne seg kunnskaper utover avhandlingens tema og evnen til å formidle disse i en forelesningssituasjon.
+Etter at fakultetet har funnet avhandlingen verdig til å forsvares, jf. [§ 7-10](for-2026-11-18-2798-forskrift-om-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md), skal ph.d.-kandidaten holde en prøveforelesning. Prøveforelesningen er en selvstendig del av doktorgradsprøven og skal være over oppgitt emne. Hensikten er å prøve kandidatens evne til å tilegne seg kunnskaper utover avhandlingens tema og evnen til å formidle disse i en forelesningssituasjon.
 
 Tittel for prøveforelesning fastsettes av bedømmelseskomiteen og kunngjøres for ph.d.-kandidaten ti arbeidsdager før prøveforelesningen. Emnet for forelesningen skal ikke stå i direkte forbindelse med temaet for avhandlingen.
 
@@ -444,8 +444,8 @@ Dersom fakultetet selv eller nemnda finner grunn til det, kan det oppnevnes enke
 
 ### § 11-1. Ikrafttredelse
 
-Forskriften trer i kraft fra 18. november 2026. Samtidig oppheves [forskrift 1. februar 2022 nr. 1149 for graden philosophiae doctor (ph.d.) ved Universitetet i Agder](for-2022-02-01-1149-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md).
+Forskriften trer i kraft fra 18. november 2026. Samtidig oppheves [forskrift 1. februar 2022 nr. 1149 for graden philosophiae doctor (ph.d.) ved Universitetet i Agder](https://lovdata.no/forskrift/2022-02-01-1149).
 
 ### § 11-2. Overgangsbestemmelser
 
-Den som når denne forskriften trer i kraft har opptak på ph.d.-program etter [forskrift 1. februar 2022 nr. 1149](for-2022-02-01-1149-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-agder.md) beholder de rettigheter som står i denne dersom dette er til gunst for vedkommende.
+Den som når denne forskriften trer i kraft har opptak på ph.d.-program etter [forskrift 1. februar 2022 nr. 1149](https://lovdata.no/forskrift/2022-02-01-1149) beholder de rettigheter som står i denne dersom dette er til gunst for vedkommende.

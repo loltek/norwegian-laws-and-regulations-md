@@ -13,7 +13,7 @@
 - **Sist endret ved:** forskrift 13.10.2020 nr. 3288
 - **Endrer:** forskrift 20.06.2003 nr. 1160
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Mesterbrevnemnda 9. april 2015 med hjemmel i lov 20. juni 1986 nr. 35 om mesterbrev i håndverk og annen næring § 6, jf. § 1, jf. forskrift 12. desember 1986 nr. 2187 til mesterbrevloven § 1. Endret ved forskrifter 1 sep 2020 nr. 1734, 13 okt 2020 nr. 2197, 13 okt 2020 nr. 3288.
+- **Merknad:** Hjemmel: Fastsatt av Mesterbrevnemnda 9. april 2015 med hjemmel i lov 20. juni 1986 nr. 35 om mesterbrev i håndverk og annen næring § 6, jf. § 1, jf. forskrift 12. desember 1986 nr. 2187 til mesterbrevloven § 1. Endret ved forskrifter 1 sep 2020 nr. 1734, 13 okt 2020 nr. 2197, 13 okt 2020 nr. 3288. Oppheves ved forskrift 4 des 2026 nr. 2872 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2015-04-09-418>
 
 ## I

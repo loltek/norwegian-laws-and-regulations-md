@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 17.03.2023 nr. 538
 - **Endrer:** forskrift 25.10.1994 nr. 995
 - **Gjelder for:** Norge
-- **Merknad:** Fastsatt av Mesterbrevnemnda 8. desember 2000 med hjemmel i lov av 20. juni 1986 nr. 35 om mesterbrev i håndverk og annen næring § 6 jf. forskrift av 12. desember 1986 nr. 2187 til mesterbrevloven § 1 første ledd. Endret ved forskrift 17 mars 2023 nr. 538.
+- **Merknad:** Fastsatt av Mesterbrevnemnda 8. desember 2000 med hjemmel i lov av 20. juni 1986 nr. 35 om mesterbrev i håndverk og annen næring § 6 jf. forskrift av 12. desember 1986 nr. 2187 til mesterbrevloven § 1 første ledd. Endret ved forskrift 17 mars 2023 nr. 538. Endres ved forskrift 4 des 2026 nr. 2873 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2000-12-08-1280>
 
 ## § 1.
@@ -29,6 +29,8 @@ c. har minst 6 års praksis i faget eller minst 2 års praksis i faget etter sve
 d. har avlagt eksamen i fagets mesterprøve fastsatt av Mesterbrevnemnda.
 
 Mesterbrevnemnda kan også godta annen utdanning og praksis, samt likeverdig utdanning fra utlandet.
+
+***Endres** ved forskrift [4 des 2026 nr. 2873](https://lovdata.no/forskrift/2026-12-04-2873) (i kraft 1 jan 2027).*
 
 ## § 3.
 

@@ -245,7 +245,7 @@ c. disponering av overskudd. Beregningen skal vise hvor mye skolen har disponert
 d. handel med eierne til skolen eller deres nærstående. Spesifiseringen skal vise hvem skolen handler med, hva slags vare eller tjeneste som er kjøpt og totalbeløpene for de ulike varene og tjenestene. Skoler som ikke har hatt handel med eiere eller nærstående, skal spesifisere dette.
 e. tilleggsvirksomhet. Driver skolen tilleggsvirksomhet etter [§ 2-4](for-2020-11-23-2476-forskrift-til-privatskolelova-kapittel-6a.md) og [§ 7-1](for-2020-11-23-2476-forskrift-til-privatskolelova-kapittel-6a.md), skal det i note til årsregnskapet gi særskilte opplysninger om avdelingsvis fordeling av felleskostnader.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 8-3. Krav til revisor og revisjon
 
@@ -261,7 +261,7 @@ Hvis revisor sier fra seg revisjonsoppdraget for en skole som en følge av at re
 
 Utdanningsdirektoratet kan også kreve andre bekreftelser eller opplysninger av revisor enn de som er nevnt i denne bestemmelsen.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](https://lovdata.no/forskrift/2026-12-14-2806) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 8-5. Skolen sin informasjonsplikt til revisor
 

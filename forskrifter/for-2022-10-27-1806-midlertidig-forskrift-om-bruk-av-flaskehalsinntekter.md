@@ -6,10 +6,10 @@
 - **Etat:** Energi- og vannressursavdelingen
 - **Hjemmel:** lov 29.06.1990 nr. 50/§4-1; lov 29.06.1990 nr. 50/§10-6
 - **Kunngjort:** 2022-10-28 15:25
-- **I kraft fra:** 2022-11-01 – 2027-06-01
-- **Siste endring i kraft:** 2025-12-15
-- **Sist endret ved:** forskrift 15.12.2025 nr. 2591
-- **Merknad:** Hjemmel: Fastsatt av Olje- og energidepartementet 27. oktober 2022 med hjemmel i lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) § 4-1 og § 10-6. Endret ved forskrifter 7 des 2023 nr. 1974, 11 des 2024 nr. 3053, 15 des 2025 nr. 2591.
+- **I kraft fra:** 2022-11-01 – 2028-06-01
+- **Siste endring i kraft:** 2026-12-15
+- **Sist endret ved:** forskrift 15.12.2026 nr. 2881
+- **Merknad:** Hjemmel: Fastsatt av Olje- og energidepartementet 27. oktober 2022 med hjemmel i lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) § 4-1 og § 10-6. Endret ved forskrifter 7 des 2023 nr. 1974, 11 des 2024 nr. 3053, 15 des 2025 nr. 2591, 15 des 2026 nr. 2881.
 - **Kilde:** <https://lovdata.no/forskrift/2022-10-27-1806>
 
 ## Kapittel 1. Generelle bestemmelser
@@ -28,9 +28,9 @@ c. *Flaskehalsinntekter:* Flaskehalsinntekter mellom budområder internt i Norge
 
 ### § 3. Virkeområde
 
-Forskriften gjelder flaskehalsinntekter mellom budområder internt i Norge og fra mellomlandsforbindelsen til Storbritannia som er opparbeidet fra 1. januar 2022 til 31. desember 2026.
+Forskriften gjelder flaskehalsinntekter mellom budområder internt i Norge og fra mellomlandsforbindelsen til Storbritannia som er opparbeidet fra 1. januar 2022 til 31. desember 2027.
 
-*Endret ved forskrifter [7 des 2023 nr. 1974](https://lovdata.no/forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](https://lovdata.no/forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](https://lovdata.no/forskrift/2025-12-15-2591).*
+*Endret ved forskrifter [7 des 2023 nr. 1974](https://lovdata.no/forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](https://lovdata.no/forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](https://lovdata.no/forskrift/2025-12-15-2591), [15 des 2026 nr. 2881](https://lovdata.no/forskrift/2026-12-15-2881).*
 
 ## Kapittel 2. Fastsettelse av beløp til utbetaling
 
@@ -38,11 +38,11 @@ Forskriften gjelder flaskehalsinntekter mellom budområder internt i Norge og fr
 
 Statnett SF skal så snart som mulig og senest innen 7 dager etter at forskriften trer i kraft, rapportere summen av flaskehalsinntekter tilgjengelig for utbetaling for de første tre kvartalene i 2022 og for siste kvartal 2022 til Reguleringsmyndigheten for energi.
 
-For 2023, 2024, 2025 og 2026 skal Statnett SF rapportere summen av flaskehalsinntekter tilgjengelig for utbetaling innen 14 dager før inngangen av hvert kvartal.
+For 2023, 2024, 2025, 2026 og 2027 skal Statnett SF rapportere summen av flaskehalsinntekter tilgjengelig for utbetaling innen 14 dager før inngangen av hvert kvartal.
 
 Rapporteringen av tilgjengelig beløp skal basere seg på en helhetlig vurdering av Statnett SFs inntekter og kostnader over tid, hvor målet er at flaskehalsinntekter som ikke er nødvendige for å dekke Statnett SFs kostnader, bør overføres til underliggende nett. Overførte flaskehalsinntekter skal ikke overstige Statnett SFs merinntekt.
 
-*Endret ved forskrifter [7 des 2023 nr. 1974](https://lovdata.no/forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](https://lovdata.no/forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](https://lovdata.no/forskrift/2025-12-15-2591).*
+*Endret ved forskrifter [7 des 2023 nr. 1974](https://lovdata.no/forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](https://lovdata.no/forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](https://lovdata.no/forskrift/2025-12-15-2591), [15 des 2026 nr. 2881](https://lovdata.no/forskrift/2026-12-15-2881).*
 
 ### § 5. Vedtak om utbetaling
 
@@ -78,6 +78,6 @@ Vedtak fattet av Reguleringsmyndigheten for energi kan påklages til Energiklage
 
 ### § 10. Varighet
 
-Forskriften trer i kraft 1. november 2022 og oppheves 1. juni 2027.
+Forskriften trer i kraft 1. november 2022 og oppheves 1. juni 2028.
 
-*Endret ved forskrifter [7 des 2023 nr. 1974](https://lovdata.no/forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](https://lovdata.no/forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](https://lovdata.no/forskrift/2025-12-15-2591).*
+*Endret ved forskrifter [7 des 2023 nr. 1974](https://lovdata.no/forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](https://lovdata.no/forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](https://lovdata.no/forskrift/2025-12-15-2591), [15 des 2026 nr. 2881](https://lovdata.no/forskrift/2026-12-15-2881).*

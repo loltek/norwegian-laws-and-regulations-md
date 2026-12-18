@@ -16,7 +16,7 @@ Det er forbudt for norske fartøy å fiske og lande blåkveite nord for 62° N i
 
 ## § 2. Totalkvote
 
-Uten hinder av forbudet i [§ 1 første ledd](https://lovdata.no/forskrift/2026-12-14-2805/§1/ledd/1) kan norske fartøy med adgang til å delta fiske og lande inntil 10 695 tonn blåkveite. Av dette kvantumet avsettes 100 tonn til forskningskvote og 200 tonn til dekning av bifangst for kystfartøy over 28 meter største lengde som ikke har adgang til å delta i det direkte fisket.
+Uten hinder av forbudet i [§ 1 første ledd](for-2026-12-14-2805-forskrift-om-regulering-av-fisket-etter-blaakveite-nord-for-62-n-i-2027.md) kan norske fartøy med adgang til å delta fiske og lande inntil 10 695 tonn blåkveite. Av dette kvantumet avsettes 100 tonn til forskningskvote og 200 tonn til dekning av bifangst for kystfartøy over 28 meter største lengde som ikke har adgang til å delta i det direkte fisket.
 
 ## § 3. Gruppekvote for havfiskefartøy
 
@@ -42,7 +42,7 @@ Fartøy under 28 meter største lengde med adgang til å delta i direkte fiske e
 
 ## § 7. Bifangst for konvensjonelle kystfartøy
 
-For fartøy som ikke har adgang til å delta i direkte fiske etter blåkveite, eller som har fisket kvoten tildelt i medhold av [§ 6](https://lovdata.no/forskrift/2026-12-14-2805/§6), eller når dette fisket ikke er tillatt, er det ved fiske etter andre fiskeslag tillatt å ha inntil 7 % bifangst av blåkveite. For fartøy som lander flere ganger per uke, regnes bifangsten basert på all fangst fisket i tidsrommet fra mandag klokken 00.00 til søndag klokken 24.00. For fartøy som ikke lander flere ganger per uke, regnes bifangsten i vekt i de enkelte fangster og ved landing.
+For fartøy som ikke har adgang til å delta i direkte fiske etter blåkveite, eller som har fisket kvoten tildelt i medhold av [§ 6](for-2026-12-14-2805-forskrift-om-regulering-av-fisket-etter-blaakveite-nord-for-62-n-i-2027.md), eller når dette fisket ikke er tillatt, er det ved fiske etter andre fiskeslag tillatt å ha inntil 7 % bifangst av blåkveite. For fartøy som lander flere ganger per uke, regnes bifangsten basert på all fangst fisket i tidsrommet fra mandag klokken 00.00 til søndag klokken 24.00. For fartøy som ikke lander flere ganger per uke, regnes bifangsten i vekt i de enkelte fangster og ved landing.
 
 Fartøy over 28 meter største lengde kan, uavhengig av første ledd, ikke ha mer enn 11,6 tonn blåkveite som bifangst.
 

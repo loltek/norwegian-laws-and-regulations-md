@@ -40,7 +40,7 @@
 
 (1) For forvaltningsselskap med tillatelse etter [verdipapirfondloven § 2-1](../lover/lov-2011-11-25-44-verdipapirfondloven.md) annet ledd og tredje ledd nr. 1, gjelder [verdipapirhandelloven § 9-16](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 9-18](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 9-19](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 9-21](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) første ledd, [§ 9-38](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) til [§ 9-43](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) og [§ 9-45](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) til [§ 9-49](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 10-3](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) tredje ledd, [§ 10-4](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 10-5](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 10-9](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) til [§ 10-17](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) og [§ 10-22](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) og forskrifter gitt i medhold av disse bestemmelsene så langt de passer.
 
-*Endret ved [forskrifter 16 nov 2018 nr. 1710](https://lovdata.no/forskrift/2018-11-16-1710) (i kraft 1 jan 2019), [6 april 2020 nr. 694](https://lovdata.no/forskrift/2020-04-06-694). **Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 16 nov 2018 nr. 1710](https://lovdata.no/forskrift/2018-11-16-1710) (i kraft 1 jan 2019), [6 april 2020 nr. 694](https://lovdata.no/forskrift/2020-04-06-694). **Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 2. Forvaltningsselskap
 
@@ -88,7 +88,7 @@
 
 (6) For foretak som ikke oppfyller kravet til ansvarlig kapital, kan Finanstilsynet i særlige tilfeller og for en begrenset tidsperiode samtykke i at et forvaltningsselskap kan ha lavere ansvarlig kapital for å rette opp forholdet eller avslutte virksomheten.
 
-*Endret ved [forskrift 19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ### II. Utkontraktering
 

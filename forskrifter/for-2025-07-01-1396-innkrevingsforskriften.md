@@ -8,9 +8,9 @@
 - **Hjemmel:** lov 25.04.2025 nr. 12/§2; lov 25.04.2025 nr. 12/§3; lov 25.04.2025 nr. 12/§11; lov 25.04.2025 nr. 12/§14; lov 25.04.2025 nr. 12/§15; lov 25.04.2025 nr. 12/§16; lov 25.04.2025 nr. 12/§21; lov 25.04.2025 nr. 12/§23; lov 25.04.2025 nr. 12/§25; lov 25.04.2025 nr. 12/§26; lov 25.04.2025 nr. 12/§27; lov 25.04.2025 nr. 12/§31; lov 25.04.2025 nr. 12/§34; lov 25.04.2025 nr. 12/§36; lov 25.04.2025 nr. 12/§40; forskrift 12.06.2025 nr. 1053
 - **Kunngjort:** 2025-07-02 14:25
 - **I kraft fra:** 2026-01-01, 2027-01-01
-- **Siste endring i kraft:** 2026-12-01
-- **Sist endret ved:** forskrift 02.12.2026 nr. 2620 fra 2026-12-01
-- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595, 2 des 2026 nr. 2620 (i kraft 1 des 2026). Endres ved forskrift 1 des 2026 nr. 2595 (i kraft 1 jan 2027).
+- **Siste endring i kraft:** 2026-12-15
+- **Sist endret ved:** forskrift 15.12.2026 nr. 2811
+- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595, 2 des 2026 nr. 2620 (i kraft 1 des 2026), 15 des 2026 nr. 2811. Endres ved forskrift 1 des 2026 nr. 2595 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-07-01-1396>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -115,6 +115,7 @@ e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i
 (2) Innkrevingsmyndigheten krever inn overtredelsesgebyr ilagt med hjemmel i
 
 - [advokatloven](../lover/lov-2022-05-12-28-advokatloven.md)
+- [alkoholloven](../lover/lov-1989-06-02-27-alkoholloven.md)
 - [angrerettloven](../lover/lov-2014-06-20-27-angrerettloven.md)
 - [anskaffelsesloven](../lover/lov-2016-06-17-73-anskaffelsesloven.md)
 - [a-opplysningsloven](../lover/lov-2012-06-22-43-a-opplysningsloven.md)
@@ -155,6 +156,7 @@ e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i
 - [pengespilloven](../lover/lov-2022-03-18-12-pengespilloven.md)
 - [personopplysningsloven](../lover/lov-2018-06-15-38-personopplysningsloven.md)
 - [plan- og bygningsloven](../lover/lov-2008-06-27-71-plan-og-bygningsloven.md)
+- [privatskolelova](https://lovdata.no/lov/2003-07-04-84)
 - [produktkontrolloven](../lover/lov-1976-06-11-79-produktkontrolloven.md)
 - [referanseverdiloven](../lover/lov-2015-12-04-95-referanseverdiloven.md)
 - [regnskapsførerloven](../lover/lov-2022-12-16-90-regnskapsforerloven.md)
@@ -173,7 +175,7 @@ e. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i
 - [yrkestransportlova § 40a](https://lovdata.no/lov/2002-06-21-45/§40a)
 - [åpenhetsloven](../lover/lov-2021-06-18-99-aapenhetsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md), [2 des 2026 nr. 2620](https://lovdata.no/forskrift/2026-12-02-2620) (i kraft 1 des 2026).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md), [2 des 2026 nr. 2620](https://lovdata.no/forskrift/2026-12-02-2620) (i kraft 1 des 2026), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811).*
 
 #### § 2-7. Gebyrer og avgifter mv.
 
@@ -192,7 +194,6 @@ Innkrevingsmyndigheten krever inn
 - gebyr med hjemmel i [lov 12. juni 1987 nr. 48 om norsk internasjonalt skipsregister](../lover/lov-1987-06-12-48-nis-loven.md)
 - inkassobevillingsgebyr med hjemmel i [inkassoloven](../lover/lov-1988-05-13-26-inkassoloven.md)
 - skjenkebevillingsgebyr og omsetningsgebyr med hjemmel i [alkoholloven](../lover/lov-1989-06-02-27-alkoholloven.md)
-- kringkastingsavgift og tilleggsavgift med hjemmel i [kringkastingsloven](../lover/lov-1992-12-04-127-kringkastingsloven.md)
 - gebyr med hjemmel i [sjøloven § 11](../lover/lov-1994-06-24-39-sjoloven.md) og [§ 198](../lover/lov-1994-06-24-39-sjoloven.md)
 - gebyr med hjemmel i [småbåtloven § 26a](../lover/lov-1998-06-26-47-smaabaatloven.md)
 - forsinkelsesgebyr med hjemmel i [regnskapsloven](../lover/lov-1998-07-17-56-regnskapsloven.md)
@@ -210,7 +211,7 @@ Innkrevingsmyndigheten krever inn
 - forsinkelsesgebyr ilagt med hjemmel i [aksjeloven av 1976](https://lovdata.no/lov/1976-06-04-59)
 - gebyr for etterkontroll av deaktiverte våpen og gebyr for våpentillatelser med hjemmel i [våpenlova § 37](https://lovdata.no/lov/2018-04-20-7/§37), jf. [våpenforskrifta § 12-2](for-2021-05-07-1452-vaapenforskrifta.md).
 
-*Endret ved forskrift [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 2-8. Øvrige krav
 
@@ -218,7 +219,7 @@ Innkrevingsmyndigheten krever inn
 
 - krav om refusjon ved fri rettshjelp og egenandel ved fri sakførsel og fritt rettsråd med hjemmel i [rettshjelploven](../lover/lov-1980-06-13-35-rettshjelpsloven.md)
 - refselsesbot med hjemmel i [disiplinærloven](https://lovdata.no/lov/1988-05-20-32)
-- miljøerstatning med hjemmel i [svalbardmiljøloven](../lover/lov-2001-06-15-79-svalbardmiljoloven.md)
+- krav om utgiftsdekning og miljøerstatning med hjemmel i [svalbardmiljøloven](../lover/lov-2001-06-15-79-svalbardmiljoloven.md)
 - refselsesbot med hjemmel i [sivilbeskyttelsesloven](../lover/lov-2010-06-25-45-sivilbeskyttelsesloven.md)
 - refusjonskrav med hjemmel i [personopplysningsloven](../lover/lov-2018-06-15-38-personopplysningsloven.md)
 - krav på tilskudd og regresskrav med hjemmel i [pasientskadeloven](../lover/lov-2001-06-15-53-pasientskadeloven.md)
@@ -242,6 +243,8 @@ Innkrevingsmyndigheten krever inn
 - feilaktig utbetalt kontantstøtte etter [kontantstøtteloven § 11](../lover/lov-1998-06-26-41-kontantstotteloven.md)
 - tilbakekreving etter feilaktig utbetaling etter [folketrygdloven § 22-15](../lover/lov-1997-02-28-19-folketrygdloven.md)
 - tilbakekreving av utbetalinger etter direkte oppgjørsordning etter [folketrygdloven § 22-15a](../lover/lov-1997-02-28-19-folketrygdloven.md)
+- tilbakekreving etter feilaktig utbetaling etter [arbeidsmarkedsloven § 22](../lover/lov-2004-12-10-76-arbeidsmarkedsloven.md)
+- tilbakekreving etter feilaktig utbetaling etter [AFP-tilskottsloven § 27](../lover/lov-2010-02-19-5-afp-tilskottsloven.md)
 - etteroppgjør uførepensjon etter [folketrygdloven § 12-14](../lover/lov-1997-02-28-19-folketrygdloven.md)
 - etteroppgjør omstillingsstønad etter [folketrygdloven § 17-9](../lover/lov-1997-02-28-19-folketrygdloven.md)
 - krav på tilbakebetaling av sykepenger fra arbeidsgiver etter [folketrygdloven § 8-22](../lover/lov-1997-02-28-19-folketrygdloven.md)
@@ -261,7 +264,7 @@ Innkrevingsmyndigheten krever inn
 - premie etter [lov 28. juni 1957 nr. 12 om pensjonstrygd for fiskere § 16](../lover/lov-1957-06-28-12-fiskerpensjonsloven.md)
 - krav om innbetaling ved tvangsdekning i enkle pengekrav etter [innkrevingsloven § 24 andre ledd](../lover/lov-2025-04-25-12-innkrevingsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811).*
 
 #### § 2-9. Utenlandske krav
 
@@ -420,6 +423,7 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](../lover/l
 - feilutbetalt bidrag etter [bidragsinnkrevingsloven § 26](../lover/lov-2005-04-29-20-bidragsinnkrevingsloven.md)
 - feilutbetalt bidragsforskudd etter [forskotteringsloven § 8](../lover/lov-1989-02-17-2-forskotteringsloven.md)
 - folketrygdens regresskrav (refusjonskrav) ved utbetaling av bidragsforskudd etter [forskotteringsloven § 10](../lover/lov-1989-02-17-2-forskotteringsloven.md)
+- tilbakekreving etter feilaktig utbetaling etter [folketrygdloven § 22-15](../lover/lov-1997-02-28-19-folketrygdloven.md) fastsatt av Helfo
 - forsinkelsesgebyr med hjemmel i [aksjeloven av 1976](https://lovdata.no/lov/1976-06-04-59)
 - forsinkelsesgebyr med hjemmel i [regnskapsloven](../lover/lov-1998-07-17-56-regnskapsloven.md)
 - inndragning ilagt i en offentlig straffesak
@@ -428,7 +432,6 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](../lover/l
 - overtredelsesgebyr med hjemmel i [folkeregisterloven](../lover/lov-2016-12-09-88-folkeregisterloven.md)
 - overtredelsesgebyr med hjemmel i [havne- og farvannsloven](../lover/lov-2019-06-21-70-havne-og-farvannsloven.md)
 - overtredelsesgebyr med hjemmel i [kassasystemlova](https://lovdata.no/lov/2015-06-19-58)
-- overtredelsesgebyr med hjemmel i [klimakvoteloven](../lover/lov-2004-12-17-99-klimakvoteloven.md)
 - overtredelsesgebyr med hjemmel i [skatteforvaltningsloven](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md)
 - overtredelsesgebyr med hjemmel i [vegtrafikkloven](../lover/lov-1965-06-18-4-vegtrafikkloven.md)
 - pålegg om å betale bidrag på nytt etter [bidragsinnkrevingsloven § 27](../lover/lov-2005-04-29-20-bidragsinnkrevingsloven.md)
@@ -441,14 +444,13 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](../lover/l
 - tvangsmulkt med hjemmel i [likestillings- og diskrimineringsloven](../lover/lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md)
 - tvangsmulkt med hjemmel i [lov om register over reelle rettighetshavere](../lover/lov-2019-03-01-2-lov-om-register-over-reelle-rettighetshavere.md)
 - tvangsmulkt med hjemmel i [plan- og bygningsloven](../lover/lov-2008-06-27-71-plan-og-bygningsloven.md)
-- tvangsmulkt med hjemmel i [sivilbeskyttelsesloven](../lover/lov-2010-06-25-45-sivilbeskyttelsesloven.md)
 - tvangsmulkt med hjemmel i [skatteforvaltningsloven](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md)
 - tvangsmulkt med hjemmel i [skipssikkerhetsloven](../lover/lov-2007-02-16-9-skipssikkerhetsloven.md)
 - tvangsmulkt med hjemmel i [svalbardmiljøloven](../lover/lov-2001-06-15-79-svalbardmiljoloven.md)
 - tvangsmulkt med hjemmel i [vegtrafikkloven](../lover/lov-1965-06-18-4-vegtrafikkloven.md)
 - underholdsbidrag som påhviler noen etter [barnelova](https://lovdata.no/lov/1981-04-08-7), [ekteskapsloven](../lover/lov-1991-07-04-47-ekteskapsloven.md) eller [barnevernsloven](../lover/lov-2021-06-18-97-barnevernsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 15-2. Gebyr ved mislighold av underholdsbidrag
 

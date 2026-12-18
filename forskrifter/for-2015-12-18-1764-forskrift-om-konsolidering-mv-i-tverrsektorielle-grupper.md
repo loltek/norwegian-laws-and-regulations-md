@@ -31,7 +31,7 @@ Forskriften gjelder ikke for foretak i tverrsektorielle finansielle grupper som 
 
 Konsolidering etter [finansforetaksloven § 18-2](../lover/lov-2015-04-10-17-finansforetaksloven.md), [verdipapirhandelloven § 9-21](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) og denne forskrift skal foretas når foretaket har deltakerinteresser i eller felles ledelse med et annet foretak slik at de sammen utgjør en tverrsektoriell finansiell gruppe. Plikten gjelder øverste norske foretak i gruppen.
 
-***Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## § 2. Definisjoner
 
@@ -50,7 +50,7 @@ Som risikokonsentrasjon regnes eksponeringer som kan true soliditeten eller den 
 
 Som konserninterne transaksjoner regnes transaksjoner og engasjementer mellom foretak i et finanskonsern, mellom finansforetak og tilknyttet foretak, og mellom finansforetak og deltakende foretak, samt transaksjoner gjennomført med en person som har nære forbindelser til gruppen.
 
-***Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## § 3. Oppfyllelse av soliditetskrav på konsolidert basis
 
@@ -63,7 +63,7 @@ b. kravet til kapital for verdipapirforetak, forvaltningsselskap for verdipapirf
 
 Som sektorkrav for forsikringsforetak regnes solvenskapitalkravet etter [finansforetaksloven § 14-10](../lover/lov-2015-04-10-17-finansforetaksloven.md) medregnet eventuelle kapitalkravstillegg etter [finansforetaksloven § 14-13](../lover/lov-2015-04-10-17-finansforetaksloven.md).
 
-***Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## § 4. Konsolideringsmetode
 
@@ -95,7 +95,7 @@ Finanstilsynet kan ved enkeltvedtak bestemme at også andre særskilte kapitalel
 
 Annen ansvarlig kapital enn den som er nevnt i annet til fjerde ledd og som ikke skal elimineres etter [§ 6](for-2015-12-18-1764-forskrift-om-konsolidering-mv-i-tverrsektorielle-grupper.md), medregnes fullt ut ved beregningen av dekningen av det konsoliderte kapitalkravet.
 
-***Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## § 6. Medregning av ansvarlig kapital fra datterforetak etter sektorregler
 

@@ -51,7 +51,7 @@ Universitetet fastsetter frister for studier og emner med lokalt opptak. I særl
 
 a. Minstekrav for opptak til masterprogram framgår av [forskrift til universitets og høyskoleloven § 2-6](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md).
 b. Krav til faglig innhold i opptaksgrunnlaget fastsettes i studieplan.
-c. Det kan i studieplan fastsettes faglige minstekrav (karakterkrav) for det enkelte masterprogram. For søkere med bokstavkarakterer er kravet da vektet gjennomsnittskarakter beregnet i henhold til [§ 15](https://lovdata.no/forskrift/2026-11-18-2851/§15) på minst C. Ved beregning av gjennomsnittskarakteren benyttes vanlige forhøyningsregler ved at karakteren avrundes til nærmeste hele tall.
+c. Det kan i studieplan fastsettes faglige minstekrav (karakterkrav) for det enkelte masterprogram. For søkere med bokstavkarakterer er kravet da vektet gjennomsnittskarakter beregnet i henhold til [§ 15](for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md) på minst C. Ved beregning av gjennomsnittskarakteren benyttes vanlige forhøyningsregler ved at karakteren avrundes til nærmeste hele tall.
 d. For opptak til masterprogram kan det i studieplan etter godkjenning av universitetsstyret, fastsettes krav om bestått opptaksprøve, godkjent faglig essay/motivasjonsbrev, deltakelse på intervju eller en kombinasjon av disse. Fakultetsstyret selv fastsetter innholdet i og kriterier for å bestå opptaksprøve og for å få godkjent faglig essay/motivasjonsbrev.
 e. For opptak til erfaringsbaserte masterprogram etter [forskrift til universitets og høyskoleloven § 2-7](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md), kreves i tillegg minst 2 år fulltid relevant yrkespraksis. Det kan fastsettes krav om mer enn 2 års yrkespraksis. Krav til innhold og omfang av relevant yrkespraksis fastsettes i studieplan. Yrkespraksis skal være avlagt etter fullført bachelorgrad. I særlige tilfelle kan praksis før fullført bachelorgrad godkjennes.
 
@@ -90,7 +90,7 @@ f. Annen godkjent dokumentasjon av engelskkunnskaper på tilsvarende nivå kan g
 
 (1) Tildelt studieplass kan reserveres inntil to år i forbindelse med militærtjeneste, fødsel, adopsjon eller dersom det foreligger andre tungtveiende grunner. Det tas forbehold om at studiet blir igangsatt. Ytterligere utsettelse innvilges normalt ikke.
 
-(2) Tildelt studieplass kan ikke reserveres ved opptak etter [§ 12](https://lovdata.no/forskrift/2026-11-18-2851/§12), [§ 13](https://lovdata.no/forskrift/2026-11-18-2851/§13) og [§ 14](https://lovdata.no/forskrift/2026-11-18-2851/§14) eller for søkere til enkeltemner, eksternt finansiert utdanning, studier med opptaksprøve, intervju eller faglig essay/motivasjonsbrev, samt søkere som ikke kan poengberegnes.
+(2) Tildelt studieplass kan ikke reserveres ved opptak etter [§ 12](for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md), [§ 13](for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md) og [§ 14](for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md) eller for søkere til enkeltemner, eksternt finansiert utdanning, studier med opptaksprøve, intervju eller faglig essay/motivasjonsbrev, samt søkere som ikke kan poengberegnes.
 
 ### § 10. Tidlig opptak
 
@@ -107,7 +107,7 @@ b. har et dokumentert behov for tidligere svar på søknaden om studieplass.
 
 (2) Ved beregning av vektet gjennomsnittskarakter for søkere som gis betinget tilbud, tas det ikke hensyn til ordinære eksamener i siste semester i opptaksgrunnlaget. Søkere som gis betinget tilbud vil ikke bli rangert på nytt.
 
-(3) Det gis ikke betinget tilbud til søkere som mangler språkkrav, jf. forskriften [§ 7](https://lovdata.no/forskrift/2026-11-18-2851/§7) eller søkere som har statsborgerskap fra land utenfor EU/EØS eller Sveits, jf. forskriften [§ 6](https://lovdata.no/forskrift/2026-11-18-2851/§6).
+(3) Det gis ikke betinget tilbud til søkere som mangler språkkrav, jf. forskriften [§ 7](for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md) eller søkere som har statsborgerskap fra land utenfor EU/EØS eller Sveits, jf. forskriften [§ 6](for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md).
 
 ### § 12. Betinget opptak til masterprogram og påbyggingsstudier på høyere grads nivå
 
@@ -150,7 +150,7 @@ Elever i videregående skole kan i særlige tilfelle tas opp til enkeltemner. Un
 
 (5) Dersom en søker har flere opptaksgrunnlag, velges det grunnlaget som gir gunstigst resultat for søkeren.
 
-(6) Rangeringsreglene i denne paragrafen kan fravikes i den grad det er nødvendig for å oppfylle eventuelle bestemmelser om kvoter, jf. [§ 3](https://lovdata.no/forskrift/2026-11-18-2851/§3).
+(6) Rangeringsreglene i denne paragrafen kan fravikes i den grad det er nødvendig for å oppfylle eventuelle bestemmelser om kvoter, jf. [§ 3](for-2026-11-18-2851-forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder.md).
 
 ### § 16. Rangering av søkere til studier med opptaksprøve eller intervju
 

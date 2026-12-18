@@ -403,7 +403,7 @@ b. nautikk.
 
 I en bachelorgrad skal det inngå enten fordypning i emne eller emnegruppe på minst 80 studiepoeng innenfor et fagområde, eller helhetlig yrkes- eller profesjonsrettet utdanning på minst 120 studiepoeng.
 
-*Tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](https://lovdata.no/forskrift/2026-12-13-2854) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](for-2026-12-13-2854-endr-i-universitets-og-hoyskoleforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 2-6. Mastergrad
 
@@ -1038,7 +1038,7 @@ Universiteter og høyskoler skal gjøre skikkethetsvurdering etter [universitets
 
 Institusjonene skal også gjøre skikkethetsvurderinger i master- og videreutdanninger som fører til en spesialisering, og som bygger på én eller flere av utdanningene som er nevnt i første ledd.
 
-*Endret ved forskrifter [12 des 2025 nr. 2609](https://lovdata.no/forskrift/2025-12-12-2609) (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), [19 juni 2026 nr. 1251](https://lovdata.no/forskrift/2026-06-19-1251) (i kraft 1 aug 2026). **Endres** ved forskrift [13 des 2026 nr. 2854](https://lovdata.no/forskrift/2026-12-13-2854) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [12 des 2025 nr. 2609](https://lovdata.no/forskrift/2025-12-12-2609) (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), [19 juni 2026 nr. 1251](https://lovdata.no/forskrift/2026-06-19-1251) (i kraft 1 aug 2026). **Endres** ved forskrift [13 des 2026 nr. 2854](for-2026-12-13-2854-endr-i-universitets-og-hoyskoleforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 7-2. Formålet med skikkethetsvurdering
 
@@ -1367,7 +1367,7 @@ Begrensningene i [§ 12-3](for-2024-06-28-1392-universitets-og-hoyskoleforskrift
 
 ## Vedlegg I. Institusjonenes rett til å gi grader og yrkesutdanninger med beskyttet tittel
 
-*Vedlegg I tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](https://lovdata.no/forskrift/2026-12-13-2854) (i kraft 1 jan 2027).*
+*Vedlegg I tilføyd ved forskrift [4 juli 2025 nr. 1452](https://lovdata.no/forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](for-2026-12-13-2854-endr-i-universitets-og-hoyskoleforskriften.md) (i kraft 1 jan 2027).*
 
 Universiteter og høyskoler har rett til å gi følgende grader og yrkesutdanninger med tilhørende beskyttet tittel, jf. § 2-13:
 

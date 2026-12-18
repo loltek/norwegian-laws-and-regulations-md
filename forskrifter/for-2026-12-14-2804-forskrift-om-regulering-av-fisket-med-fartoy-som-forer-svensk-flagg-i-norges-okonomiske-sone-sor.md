@@ -16,7 +16,7 @@ Det er forbudt å drive fiske og fangst med fartøy som fører svensk flagg i No
 
 ## § 2. Kvoter
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-14-2804/§1) har fartøy som fører svensk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene og vest for en rett linje gjennom Lindesnes fyr og Hanstholmen fyr:
+Uten hinder av forbudet i [§ 1](for-2026-12-14-2804-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-svensk-flagg-i-norges-okonomiske-sone-sor.md) har fartøy som fører svensk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene og vest for en rett linje gjennom Lindesnes fyr og Hanstholmen fyr:
 
 a. 260 tonn torsk
 b. 707 tonn hyse

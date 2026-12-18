@@ -8,7 +8,9 @@
 - **Hjemmel:** lov 27.05.2016 nr. 14/§9-8; forskrift 20.12.2023 nr. 2226
 - **Kunngjort:** 2026-12-11 15:00
 - **I kraft fra:** Inntektsåret 2026
-- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 9. desember 2026 med hjemmel i lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven) § 9-8, jf. delegeringsvedtak 20. desember 2023 nr. 2226.
+- **Siste endring i kraft:** 2026-12-16
+- **Sist endret ved:** forskrift 16.12.2026 nr. 2869
+- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 9. desember 2026 med hjemmel i lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven) § 9-8, jf. delegeringsvedtak 20. desember 2023 nr. 2226. Endret ved forskrift 16 des 2026 nr. 2869.
 - **Kilde:** <https://lovdata.no/forskrift/2026-12-09-2755>
 
 ## Kapittel 1. Generell del (fast eiendom, lønnstakere, private forhold, mv.)
@@ -870,7 +872,9 @@ Den årlige sluttbalansen (utgående balanse) blir uten endringer å regne som �
 
 ## Vedlegg
 
-### Pris- og kostnadssoner til bruk ved fastsetting av formuesverdier for skog per 1. januar 2025
+### Pris- og kostnadssoner til bruk ved fastsetting av formuesverdier for skog per 1. januar 2027
+
+*Endret ved forskrift [16 des 2026 nr. 2869](https://lovdata.no/forskrift/2026-12-16-2869).*
 
 *Pris- og kostnadssoner*
 

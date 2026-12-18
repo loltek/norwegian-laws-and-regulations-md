@@ -767,7 +767,7 @@ Konsesjon til lokalkringkasting kan ikke overføres uten godkjenning fra Medieti
 
 Analoge lokalradiokonsesjoner i konsesjonsområdene 02-03, 02-04, 02-05, 03-01, 03-02, 06-05, 11-03, 11-04, 12-05, 12-08 og 15-03 kan ikke overføres i forlengelsesperioden 1. januar 2022 til og med 31. desember 2026.
 
-*Endret ved forskrifter [20 nov 1998 nr. 1068](https://lovdata.no/forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](https://lovdata.no/forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](https://lovdata.no/forskrift/2005-02-18-150), [11 april 2008 nr. 354](https://lovdata.no/forskrift/2008-04-11-354) (i kraft 1 mai 2008), [26 nov 2021 nr. 3292](https://lovdata.no/forskrift/2021-11-26-3292) (i kraft 1 jan 2022). **Endres** ved forskrift [14 des 2026 nr. 2792](https://lovdata.no/forskrift/2026-12-14-2792) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 nov 1998 nr. 1068](https://lovdata.no/forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](https://lovdata.no/forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](https://lovdata.no/forskrift/2005-02-18-150), [11 april 2008 nr. 354](https://lovdata.no/forskrift/2008-04-11-354) (i kraft 1 mai 2008), [26 nov 2021 nr. 3292](https://lovdata.no/forskrift/2021-11-26-3292) (i kraft 1 jan 2022). **Endres** ved forskrift [14 des 2026 nr. 2792](for-2026-12-14-2792-endr-i-kringkastingsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 7-2. (Opphevet)
 
@@ -799,7 +799,7 @@ Det kan i særlige tilfeller gis korttidskonsesjoner for lokalradiosendinger til
 
 Medietilsynet gir forskrift om konsesjonsområder for lokalradio.
 
-*Endret ved forskrifter [20 nov 1998 nr. 1068](https://lovdata.no/forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](https://lovdata.no/forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](https://lovdata.no/forskrift/2005-02-18-150), [11 april 2008 nr. 354](https://lovdata.no/forskrift/2008-04-11-354) (i kraft 1 mai 2008), [28 okt 2016 nr. 1257](https://lovdata.no/forskrift/2016-10-28-1257) (i kraft 1 jan 2017), [26 nov 2021 nr. 3292](https://lovdata.no/forskrift/2021-11-26-3292) (i kraft 1 jan 2022). **Endres** ved forskrift [14 des 2026 nr. 2792](https://lovdata.no/forskrift/2026-12-14-2792) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 nov 1998 nr. 1068](https://lovdata.no/forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](https://lovdata.no/forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](https://lovdata.no/forskrift/2005-02-18-150), [11 april 2008 nr. 354](https://lovdata.no/forskrift/2008-04-11-354) (i kraft 1 mai 2008), [28 okt 2016 nr. 1257](https://lovdata.no/forskrift/2016-10-28-1257) (i kraft 1 jan 2017), [26 nov 2021 nr. 3292](https://lovdata.no/forskrift/2021-11-26-3292) (i kraft 1 jan 2022). **Endres** ved forskrift [14 des 2026 nr. 2792](for-2026-12-14-2792-endr-i-kringkastingsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 7-5. (Opphevet)
 

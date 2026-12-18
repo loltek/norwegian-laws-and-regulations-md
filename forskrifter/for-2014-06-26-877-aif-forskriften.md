@@ -38,7 +38,7 @@ Unntaket i [lov 20. juni 2014 nr. 28](../lover/lov-2014-06-20-28-aif-loven.md) o
 
 For forvaltere av alternative investeringsfond som har tillatelse til å yte tjenester etter [lov om forvaltning av alternative investeringsfond § 2-2](../lover/lov-2014-06-20-28-aif-loven.md) tredje ledd og fjerde ledd bokstav a og b, gjelder [verdipapirhandelloven § 9-16](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 9-18](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 9-19](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), [§ 9-38](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) til [§ 9-43](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) og [§ 9-46](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) til [§ 9-49](../lover/lov-2007-06-29-75-verdipapirhandelloven.md), og [§ 10-9](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) til [§ 10-17](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) og forskrifter gitt i medhold av disse bestemmelsene så langt de passer.
 
-*Endret ved [forskrift 16 nov 2018 nr. 1711](https://lovdata.no/forskrift/2018-11-16-1711) (i kraft 1 jan 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 16 nov 2018 nr. 1711](https://lovdata.no/forskrift/2018-11-16-1711) (i kraft 1 jan 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 2. Søknad om tillatelse, kapitalkrav mv.
 
@@ -72,7 +72,7 @@ Som startkapital regnes innbetalt aksjekapital, overkursfond og annen egenkapita
 
 (3) Finanstilsynet kan tilpasse kravet basert på faste kostnader dersom det skjer en vesentlig endring i forvalterens virksomhet i forhold til det foregående år. Hvis forvalteren har drevet virksomhet i mindre enn ett år, skal ansvarlig kapital tilsvare en fjerdedel av de faste kostnadene fastsatt i budsjettet for inneværende år.
 
-*Tilføyd ved [forskrift 19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](https://lovdata.no/forskrift/2026-12-10-2853) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](for-2026-12-10-2853-forskrift-om-endring-i-forskrifter-paa-finansmarkedsomraadet.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 3. Forvalterens virksomhet
 

@@ -69,7 +69,7 @@ Søknad om opptak skal inneholde prosjektbeskrivelse og fremdriftsplan. Fakultet
 
 Det skal normalt søkes om opptak til doktorgradsutdanningen senest innen tre (3) måneder etter oppstart av det doktorgradsarbeidet som skal lede frem til doktorgraden.
 
-Dersom det gjenstår mindre enn ett (1) års fulltidsarbeid med doktorgradsarbeidet ved søknadstidspunktet, skal søkeren avvises, jf. [§ 2-3](https://lovdata.no/forskrift/2026-11-18-2783/§2-3).
+Dersom det gjenstår mindre enn ett (1) års fulltidsarbeid med doktorgradsarbeidet ved søknadstidspunktet, skal søkeren avvises, jf. [§ 2-3](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 
 ### § 2-2. Infrastruktur
 
@@ -88,7 +88,7 @@ I vedtaket skal minst én veileder oppnevnes, ansvaret for håndtering av andre 
 Opptak kan nektes om:
 
 - Avtaler med ekstern tredjepart er til hinder for offentliggjøring og offentlig forsvar av doktorgradsarbeidet.
-- Søkeren ikke vil kunne oppfylle kravet om at minimum ett år av prosjektet skal gjennomføres etter at vedkommende er tatt opp til doktorgradsprogrammet, jf. [§ 2-1](https://lovdata.no/forskrift/2026-11-18-2783/§2-1).
+- Søkeren ikke vil kunne oppfylle kravet om at minimum ett år av prosjektet skal gjennomføres etter at vedkommende er tatt opp til doktorgradsprogrammet, jf. [§ 2-1](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 - Doktorgradsprogrammet ikke har veiledningskompetanse innenfor søkerens fagområde.
 - Søkeren ikke har en veldokumentert finansiering, dvs. normalt være fullfinansiert i samsvar med kostnadene spesifisert i budsjettdokumentet.
 
@@ -121,7 +121,7 @@ Ved frivillig avslutning som skyldes kandidatens ønske om å skifte doktorgrads
 Fakultetsstyret selv kan vedta tvungen avslutning ved vitenskapelig uredelighet eller når en kandidat i vesentlig grad ikke oppfyller sine forpliktelser etter doktorgradsavtalen, jf. [universitets- og høyskoleloven § 13-2 andre ledd](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md). Som vesentlig brudd på forpliktelser etter doktorgradsavtalen regnes blant annet:
 
 - Vesentlig forsinkelse i gjennomføringen av opplæringsdelen, grunnet forhold som kandidaten selv rår over.
-- Gjentatte eller vesentlige brudd fra kandidatens side på informasjons-, oppfølgings- eller rapporteringsplikt, herunder unnlatt innsendelse av fremdriftsrapport, jf. [§ 5-1](https://lovdata.no/forskrift/2026-11-18-2783/§5-1).
+- Gjentatte eller vesentlige brudd fra kandidatens side på informasjons-, oppfølgings- eller rapporteringsplikt, herunder unnlatt innsendelse av fremdriftsrapport, jf. [§ 5-1](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 - Brudd på de forskningsetiske retningslinjer som gjelder for fagområdet.
 - Opptreden fra en kandidat som bryter med den tillit som må foreligge mellom universitet og kandidat under gjennomføringen, herunder straffbare forhold knyttet til gjennomføringen av doktorgradsutdanningen.
 
@@ -145,9 +145,9 @@ Både doktorgradskandidat og veileder kan be fakultetet om å oppnevne ny veiled
 
 ### § 3-3. Veiledningens innhold
 
-Kandidat og veiledere skal ha jevnlig kontakt. Veileder har ansvar for å følge opp kandidatens faglige utvikling. Kontakthyppigheten skal fremgå av den årlige fremdriftsrapporteringen, jf. [§ 5-1](https://lovdata.no/forskrift/2026-11-18-2783/§5-1).
+Kandidat og veiledere skal ha jevnlig kontakt. Veileder har ansvar for å følge opp kandidatens faglige utvikling. Kontakthyppigheten skal fremgå av den årlige fremdriftsrapporteringen, jf. [§ 5-1](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 
-Veilederne plikter å holde seg orientert om fremdriften i kandidatens arbeid og vurdere den i forhold til prosjektbeskrivelsens fremdriftsplan, jf. [§ 2-1](https://lovdata.no/forskrift/2026-11-18-2783/§2-1).
+Veilederne plikter å holde seg orientert om fremdriften i kandidatens arbeid og vurdere den i forhold til prosjektbeskrivelsens fremdriftsplan, jf. [§ 2-1](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 
 Veilederne plikter å følge opp faglige forhold som kan medføre forsinket gjennomføring av doktorgradsutdanningen, slik at denne kan fullføres innenfor normert tid.
 
@@ -175,7 +175,7 @@ Doktorgradskandidater som har foreldrepermisjon fra doktorgradsutdanningen, kan 
 
 Universitetets system for kvalitetssikring av doktorgradsutdanningen skal omfatte tiltak for å avdekke manglende progresjon i doktorgradsarbeidet og opplæringsdelen og mangler ved veiledningen samt rutiner for å følge opp avdekkede mangler. Systemet skal normalt omfatte årlig og separat rapportering fra doktorgradskandidat og veileder, og utformes slik at dobbeltrapportering unngås.
 
-Kandidat og veileder har et likeverdig ansvar for rapportering. Manglende eller mangelfull fremdriftsrapportering fra kandidaten kan medføre tvungen avslutning av doktorgradsutdanningen før avtaleperiodens utløp, jf. [§ 2-7](https://lovdata.no/forskrift/2026-11-18-2783/§2-7). Veiledere som unnlater å følge opp rapporteringsplikten kan bli fratatt veilederansvaret.
+Kandidat og veileder har et likeverdig ansvar for rapportering. Manglende eller mangelfull fremdriftsrapportering fra kandidaten kan medføre tvungen avslutning av doktorgradsutdanningen før avtaleperiodens utløp, jf. [§ 2-7](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md). Veiledere som unnlater å følge opp rapporteringsplikten kan bli fratatt veilederansvaret.
 
 Fakultetet kan ved behov kreve særskilt rapportering.
 
@@ -229,7 +229,7 @@ Arbeider eller deler av et arbeid som har vært godtatt som grunnlag for tidlige
 
 Ved bruk av tidligere offentliggjorte arbeider kan disse ikke godtas som del av det kunstneriske resultatet hvis de ved opptakstidspunkt er eldre enn fem (5) år fra publiseringsdato. Fakultetet selv kan dispensere fra dette kravet dersom helt ekstraordinære forhold tilsier det.
 
-Det kunstneriske doktorgradsresultatet kan kun innleveres for bedømmelse ved ett lærested, jf. [§ 7-2](https://lovdata.no/forskrift/2026-11-18-2783/§7-2).
+Det kunstneriske doktorgradsresultatet kan kun innleveres for bedømmelse ved ett lærested, jf. [§ 7-2](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 
 ### § 6-4. Meldeplikt om arbeidsresultater som har potensial for næringsmessig utnyttelse
 
@@ -243,7 +243,7 @@ For doktorgradskandidater uten arbeidsgiver, skal tilsvarende meldeplikt nedfell
 
 ### § 7-1. Grunnlag for bedømmelse
 
-Kravene for tildeling av ph.d.-graden i kunstnerisk utviklingsarbeid fremgår av [§ 1-4](https://lovdata.no/forskrift/2026-11-18-2783/§1-4).
+Kravene for tildeling av ph.d.-graden i kunstnerisk utviklingsarbeid fremgår av [§ 1-4](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 
 ### § 7-2. Søknad om bedømmelse av det kunstneriske doktorgradsresultatet
 
@@ -269,7 +269,7 @@ Som vedlegg til søknaden skal følge:
 
 ### § 7-3. Behandling av søknaden
 
-Fakultetet behandler søknad om å få det kunstneriske doktorgradsresultatet bedømt. Søknad som ikke fyller kravene i [§ 7-2](https://lovdata.no/forskrift/2026-11-18-2783/§7-2) skal avvises.
+Fakultetet behandler søknad om å få det kunstneriske doktorgradsresultatet bedømt. Søknad som ikke fyller kravene i [§ 7-2](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md) skal avvises.
 
 ### § 7-4. Oppnevning av bedømmelseskomite
 
@@ -298,7 +298,7 @@ Bedømmelseskomiteen kan be veileder om å gjøre rede for veiledningen og arbei
 
 ### § 7-6. Bedømmelse av det kunstneriske doktorgradsresultatet
 
-Bedømmelseskomiteen skal få en redegjørelse for hva som skal danne grunnlaget for bedømmelsen, herunder plan for hvor, når og på hvilken måte det kunstneriske resultatet skal presenteres offentlig eller gjøres offentlig tilgjengelig og når og i hvilken form refleksjonsdelen skal leveres, jf. [§ 7-2](https://lovdata.no/forskrift/2026-11-18-2783/§7-2).
+Bedømmelseskomiteen skal få en redegjørelse for hva som skal danne grunnlaget for bedømmelsen, herunder plan for hvor, når og på hvilken måte det kunstneriske resultatet skal presenteres offentlig eller gjøres offentlig tilgjengelig og når og i hvilken form refleksjonsdelen skal leveres, jf. [§ 7-2](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
 
 Skjer den offentlige presentasjonen av det kunstneriske resultatet i form av konsert, utstilling, forestilling eller annen tids- og stedsbestemt visning, skal hele bedømmelseskomiteen normalt være til stede.
 
@@ -338,7 +338,7 @@ Kandidaten skal ved ny søknad om bedømmelse opplyse om at det kunstneriske dok
 
 Hvis et kunstnerisk doktorgradsresultat skal bedømmes i omarbeidet versjon, bør minst ett medlem fra den opprinnelige bedømmelseskomiteen delta i den nye komiteens arbeid.
 
-Fakultetet oppnevner bedømmelseskomité i henhold til [§ 7-4](https://lovdata.no/forskrift/2026-11-18-2783/§7-4). Den oppnevnte bedømmelseskomiteen skal gjøre sin bedømming på selvstendig grunnlag, men skal på forespørsel forelegges innstillingen fra den opprinnelige bedømmelseskomiteen.
+Fakultetet oppnevner bedømmelseskomité i henhold til [§ 7-4](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md). Den oppnevnte bedømmelseskomiteen skal gjøre sin bedømming på selvstendig grunnlag, men skal på forespørsel forelegges innstillingen fra den opprinnelige bedømmelseskomiteen.
 
 ### § 7-11. Offentliggjøring
 
@@ -360,7 +360,7 @@ Ved publisering eller offentliggjøring skal kandidaten følge gjeldende retning
 
 ### § 8-1. Prøveforelesning
 
-Etter at fakultetet har funnet doktorgradsresultatet verdig til å forsvares, jf. [§ 7-7](https://lovdata.no/forskrift/2026-11-18-2783/§7-7), og før disputas, skal doktorgradskandidaten holde en prøveforelesning. Prøveforelesningen er en selvstendig del av doktorgradsprøven og skal være over oppgitt emne. Hensikten er å prøve kandidatens evne til å tilegne seg kunnskaper utover temaet i det kunstneriske doktorgradsresultatet og evnen til å formidle disse i en forelesningssituasjon.
+Etter at fakultetet har funnet doktorgradsresultatet verdig til å forsvares, jf. [§ 7-7](for-2026-11-18-2783-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md), og før disputas, skal doktorgradskandidaten holde en prøveforelesning. Prøveforelesningen er en selvstendig del av doktorgradsprøven og skal være over oppgitt emne. Hensikten er å prøve kandidatens evne til å tilegne seg kunnskaper utover temaet i det kunstneriske doktorgradsresultatet og evnen til å formidle disse i en forelesningssituasjon.
 
 Tittel for prøveforelesning fastsettes av bedømmelseskomiteen og kunngjøres for doktorgradskandidaten ti (10) arbeidsdager før prøveforelesningen. Emnet for forelesningen skal ikke stå i direkte forbindelse med temaet for det kunstneriske doktorgradsarbeidet.
 
@@ -448,8 +448,8 @@ Dersom fakultetet selv eller nemnd for studentsaker finner grunn til det, kan de
 
 ### § 11-1. Ikrafttredelse
 
-Forskriften trer i kraft fra og med 18. november 2026. Samtidig oppheves [forskrift 15. september 2021 nr. 4051 for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder](for-2021-09-15-4051-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md).
+Forskriften trer i kraft fra og med 18. november 2026. Samtidig oppheves [forskrift 15. september 2021 nr. 4051 for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder](https://lovdata.no/forskrift/2021-09-15-4051).
 
 ### § 11-2. Overgangsbestemmelser
 
-Kandidater som når denne forskriften trer i kraft har opptak på ph.d.-program etter [forskrift 15. september 2021 nr. 4051](for-2021-09-15-4051-forskrift-for-graden-philosophiae-doctor-ph-d-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agd.md), beholder de rettigheter som står i denne dersom dette er til gunst for vedkommende.
+Kandidater som når denne forskriften trer i kraft har opptak på ph.d.-program etter [forskrift 15. september 2021 nr. 4051](https://lovdata.no/forskrift/2021-09-15-4051), beholder de rettigheter som står i denne dersom dette er til gunst for vedkommende.

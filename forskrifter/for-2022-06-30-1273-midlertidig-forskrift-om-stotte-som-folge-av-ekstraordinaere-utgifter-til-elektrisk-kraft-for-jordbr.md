@@ -9,7 +9,7 @@
 - **I kraft fra:** 2022-07-01 – 2029-12-31
 - **Siste endring i kraft:** 2026-01-01
 - **Sist endret ved:** forskrift 18.12.2025 nr. 2723 fra 2026-01-01
-- **Merknad:** Hjemmel: Fastsatt av Olje- og energidepartementet og Landbruks- og matdepartementet 30. juni 2022 med hjemmel i midlertidig lov 22. desember 2021 nr. 170 om stønad til husholdninger som følge av ekstraordinære strømutgifter (strømstønadsloven) § 4 og § 11 og lov 12. mai 1995 nr. 23 om jord (jordlova) § 18. Tilføyd hjemmel: Lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 5 andre ledd og § 27. Endret ved forskrifter 23 nov 2022 nr. 2004, 25 jan 2023 nr. 89, 21 aug 2023 nr. 1346, 14 des 2023 nr. 2035, 11 jan 2024 nr. 58, 18 des 2024 nr. 3312 (i kraft 1 jan 2025), 25 juni 2025 nr. 1313, 10 sep 2025 nr. 1811 (i kraft 15 sep 2025), 9 sep 2025 nr. 2042 (utgår), 15 okt 2025 nr. 2062, 18 des 2025 nr. 2723 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt av Olje- og energidepartementet og Landbruks- og matdepartementet 30. juni 2022 med hjemmel i midlertidig lov 22. desember 2021 nr. 170 om stønad til husholdninger som følge av ekstraordinære strømutgifter (strømstønadsloven) § 4 og § 11 og lov 12. mai 1995 nr. 23 om jord (jordlova) § 18. Tilføyd hjemmel: Lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 5 andre ledd og § 27. Endret ved forskrifter 23 nov 2022 nr. 2004, 25 jan 2023 nr. 89, 21 aug 2023 nr. 1346, 14 des 2023 nr. 2035, 11 jan 2024 nr. 58, 18 des 2024 nr. 3312 (i kraft 1 jan 2025), 25 juni 2025 nr. 1313, 10 sep 2025 nr. 1811 (i kraft 15 sep 2025), 9 sep 2025 nr. 2042 (utgår), 15 okt 2025 nr. 2062, 18 des 2025 nr. 2723 (i kraft 1 jan 2026). Endres ved forskrift 15 des 2026 nr. 2862 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2022-06-30-1273>
 
 ## § 1. Formål
@@ -75,7 +75,7 @@ Støtten kan gis for forbruk inntil 20 000 kWt per foretak per måned. Fra og me
 
 Som stønadsgrunnlag etter første ledd benyttes gjennomsnittlig månedlig elspotpris for hvert prisområde. Prisen skal beregnes som et aritmetisk gjennomsnitt av alle timepriser.
 
-*Endret ved forskrifter [23 nov 2022 nr. 2004](https://lovdata.no/forskrift/2022-11-23-2004), [25 jan 2023 nr. 89](https://lovdata.no/forskrift/2023-01-25-89), [21 aug 2023 nr. 1346](https://lovdata.no/forskrift/2023-08-21-1346), [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [23 nov 2022 nr. 2004](https://lovdata.no/forskrift/2022-11-23-2004), [25 jan 2023 nr. 89](https://lovdata.no/forskrift/2023-01-25-89), [21 aug 2023 nr. 1346](https://lovdata.no/forskrift/2023-08-21-1346), [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](https://lovdata.no/forskrift/2026-12-15-2862) (i kraft 1 jan 2027).*
 
 ## § 6. Utmåling av støtte til veksthusforetak
 
@@ -95,7 +95,7 @@ For forbruk fra og med januar 2026 beregnes støttebeløp etter følgende formel
 
 $$(\text{foretakets faktiske kostnader per kWt} - \text{77 øre per kWt eksklusive merverdiavgift}) \cdot 0{,}80 \cdot 1{,}25 \cdot \text{antall kWt forbruk}$$
 
-*Endret ved forskrifter [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](https://lovdata.no/forskrift/2026-12-15-2862) (i kraft 1 jan 2027).*
 
 ## § 7. Utmåling av støtte til vanningslag
 

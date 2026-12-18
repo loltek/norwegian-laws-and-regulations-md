@@ -117,7 +117,7 @@ Et produkt som er miljømerket i tråd med [lov 18. desember 1981 nr. 90](../lov
 
 Forordning [(EU) 2023/826](https://lovdata.no/eu/32023r0826) om krav til miljøvennlig utforming av elektriske og elektroniske husholdningsapparater og kontorutstyr med hensyn til effektforbruk i avslått tilstand, hviletilstand og nettverkstilkoblet hviletilstand (hviletilstandsforordningen) i henhold til direktiv [2009/125/EF](https://lovdata.no/eu/32009l0125), som inntatt i [EØS-avtalen vedlegg II kap. IV](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapIV) nr. 6za, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg II](https://lovdata.no/avtale/avt-1992-05-02-1-v2), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2023/1670](https://lovdata.no/eu/32023r1670).
 
-*Endret ved [forskrifter 18 des 2015 nr. 1781](https://lovdata.no/forskrift/2015-12-18-1781), [2 nov 2017 nr. 1710](https://lovdata.no/forskrift/2017-11-02-1710), [12 feb 2025 nr. 231](https://lovdata.no/forskrift/2025-02-12-231), [19 des 2025 nr. 2799](https://lovdata.no/forskrift/2025-12-19-2799) (i kraft 1 jan 2026). **Endres** ved forskrift [11 des 2026 nr. 2790](https://lovdata.no/forskrift/2026-12-11-2790) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 18 des 2015 nr. 1781](https://lovdata.no/forskrift/2015-12-18-1781), [2 nov 2017 nr. 1710](https://lovdata.no/forskrift/2017-11-02-1710), [12 feb 2025 nr. 231](https://lovdata.no/forskrift/2025-02-12-231), [19 des 2025 nr. 2799](https://lovdata.no/forskrift/2025-12-19-2799) (i kraft 1 jan 2026). **Endres** ved forskrift [11 des 2026 nr. 2790](for-2026-12-11-2790-endr-i-okodesignforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 11. (Opphevet)
 
@@ -141,7 +141,7 @@ Forordning [(EU) 2023/826](https://lovdata.no/eu/32023r0826) om krav til miljøv
 
 [EØS-avtalen vedlegg IV](https://lovdata.no/avtale/avt-1992-05-02-1-v4) nr. 26u (forordning [(EU) 2019/1782](https://lovdata.no/eu/32019r1782)) om fastsettelse av krav til miljøvennlig utforming av eksterne strømkilder i henhold til europaparlaments- og rådsdirektiv [2009/125/EF](https://lovdata.no/eu/32009l0125), og om oppheving av kommisjonsforordning [(EF) nr. 278/2009](https://lovdata.no/eu/32009r0278), gjelder som forskrift med de tilpasninger som følger av [vedlegg IV](https://lovdata.no/avtale/avt-1992-05-02-1-v4), protokoll 1 til avtalen og avtalen for øvrig.
 
-*Endret ved [forskrifter 5 sep 2013 nr. 1061](https://lovdata.no/forskrift/2013-09-05-1061) (tidligere § 14), [2 nov 2017 nr. 1710](https://lovdata.no/forskrift/2017-11-02-1710), [6 okt 2020 nr. 1977](https://lovdata.no/forskrift/2020-10-06-1977), [12 feb 2025 nr. 231](https://lovdata.no/forskrift/2025-02-12-231). **Endres** ved forskrift [11 des 2026 nr. 2790](https://lovdata.no/forskrift/2026-12-11-2790) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 5 sep 2013 nr. 1061](https://lovdata.no/forskrift/2013-09-05-1061) (tidligere § 14), [2 nov 2017 nr. 1710](https://lovdata.no/forskrift/2017-11-02-1710), [6 okt 2020 nr. 1977](https://lovdata.no/forskrift/2020-10-06-1977), [12 feb 2025 nr. 231](https://lovdata.no/forskrift/2025-02-12-231). **Endres** ved forskrift [11 des 2026 nr. 2790](for-2026-12-11-2790-endr-i-okodesignforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 16. Elektriske motorer og turtallsregulatorer
 
@@ -201,7 +201,7 @@ EØS-avtalen vedlegg IV nr. 26g (forordning [(EU) nr. 547/2012](https://lovdata.
 
 EØS-avtalen vedlegg IV nr. 26f (forordning [(EU) nr. 932/2012](https://lovdata.no/eu/32012r0932), som endret ved forordning [(EU) 2016/2282](https://lovdata.no/eu/32016r2282)) om gjennomføring av europaparlaments- og rådsdirektiv [2009/125/EF](https://lovdata.no/eu/32009l0125) når det gjelder krav til miljøvennlig utforming av tørketromler gjelder som forskrift med de tilpasninger som følger av vedlegg IV, protokoll 1 til avtalen og avtalen for øvrig.
 
-*Tilføyd ved [forskrift 31 mai 2013 nr. 557](https://lovdata.no/forskrift/2013-05-31-557) (i kraft 1 juli 2013), endret ved [forskrifter 5 sep 2013 nr. 1061](https://lovdata.no/forskrift/2013-09-05-1061) (tidligere § 24), [2 nov 2017 nr. 1710](https://lovdata.no/forskrift/2017-11-02-1710). **Endres** ved forskrift [11 des 2026 nr. 2790](https://lovdata.no/forskrift/2026-12-11-2790) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 31 mai 2013 nr. 557](https://lovdata.no/forskrift/2013-05-31-557) (i kraft 1 juli 2013), endret ved [forskrifter 5 sep 2013 nr. 1061](https://lovdata.no/forskrift/2013-09-05-1061) (tidligere § 24), [2 nov 2017 nr. 1710](https://lovdata.no/forskrift/2017-11-02-1710). **Endres** ved forskrift [11 des 2026 nr. 2790](for-2026-12-11-2790-endr-i-okodesignforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 26. Krafttransformatorer
 
@@ -482,4 +482,4 @@ For å lese forordning [(EU) 2024/1834](https://lovdata.no/eu/32024r1834) se her
 
 Uoffisiell norsk oversettelse.
 
-*Forordninger tilføyd uten kunngjøring 1 april 2013, 10 okt 2013, 1 sept 2015, 11 feb 2016, tilføyd eller erstattet 23 mars 2016, tilføyd 1 juli 2016, forklarende overskrifter til forordninger fjernet 1 okt 2016, oppdatert med to off. versjoner 25 aug 2017, forordninger tilføyd uten kunngjøring 8 mai 2018. Endret ved forskrifter [19 des 2025 nr. 2799](https://lovdata.no/forskrift/2025-12-19-2799) (i kraft 1 jan 2026), [5 mars 2026 nr. 354](https://lovdata.no/forskrift/2026-03-05-354) (i kraft 24 juli 2026). **Endres** ved forskrift [11 des 2026 nr. 2790](https://lovdata.no/forskrift/2026-12-11-2790) (i kraft 1 jan 2027).*
+*Forordninger tilføyd uten kunngjøring 1 april 2013, 10 okt 2013, 1 sept 2015, 11 feb 2016, tilføyd eller erstattet 23 mars 2016, tilføyd 1 juli 2016, forklarende overskrifter til forordninger fjernet 1 okt 2016, oppdatert med to off. versjoner 25 aug 2017, forordninger tilføyd uten kunngjøring 8 mai 2018. Endret ved forskrifter [19 des 2025 nr. 2799](https://lovdata.no/forskrift/2025-12-19-2799) (i kraft 1 jan 2026), [5 mars 2026 nr. 354](https://lovdata.no/forskrift/2026-03-05-354) (i kraft 24 juli 2026). **Endres** ved forskrift [11 des 2026 nr. 2790](for-2026-12-11-2790-endr-i-okodesignforskriften.md) (i kraft 1 jan 2027).*
