@@ -8,7 +8,7 @@
 - **Sist endret ved:** lov 20.12.2024 nr. 84 fra 2025-01-01
 - **Rettsområde:** Energirett > Petroleumsvirksomhet; Skatte- og avgiftsrett > Petroleumsskatt
 - **Siste rettelse:** 2021-08-24 (faglige fotnoter fjernet, UU-tilpasset)
-- **Merknad:** Jf. tidligere lov 11 juni 1965 nr. 3. Jf. også lov 22 des 1983 nr. 76. Lovens tittel endret ved lov 17 juni 2016 nr. 36.
+- **Merknad:** Jf. tidligere lov 11 juni 1965 nr. 3. Jf. også lov 22 des 1983 nr. 76. Lovens tittel endret ved lov 17 juni 2016 nr. 36. Oppheves ved lov 18 des 2026 nr. 87 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2984).
 - **Kilde:** <https://lovdata.no/lov/1975-06-13-35>
 
 ## § 1. Lovens virkeområde.

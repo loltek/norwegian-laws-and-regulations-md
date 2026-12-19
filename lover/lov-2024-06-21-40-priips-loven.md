@@ -25,6 +25,8 @@ Departementet kan i forskrift gi nærmere regler til utfylling av loven, herunde
 
 Departementet kan i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
+***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+
 ## § 3. Definisjoner
 
 I denne loven forstås med:
@@ -39,6 +41,8 @@ Nøkkelinformasjonsdokument som distribueres i Norge, skal være på norsk. Depa
 ## § 5. Tilsyn
 
 Finanstilsynet fører tilsyn med overholdelse av bestemmelsene gitt i eller i medhold av denne loven. [Finanstilsynsloven](lov-2024-06-21-41-finanstilsynsloven.md) kommer til anvendelse.
+
+***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 6. Administrative tiltak
 
@@ -57,6 +61,8 @@ Medvirkning til overtredelse av bestemmelsene som nevnt i første ledd kan sanks
 Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen er opphørt. Fristen avbrytes ved at Finanstilsynet gir forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
 
 Departementet fastsetter de øvre grensene for overtredelsesgebyr for fysiske og juridiske personer i forskrift. Departementet kan i forskrift gi utfyllende regler til bestemmelsene i denne paragrafen, herunder regler om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr, nærmere regler om foreldelse og regler om renter ved forsinket betaling av overtredelsesgebyr.
+
+***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 8. Straff
 

@@ -1,5 +1,5 @@
 {
-  "count": 657,
+  "count": 670,
   "documents": [
     {
       "date_code": "LOV-1687-04-15",
@@ -7226,6 +7226,149 @@
       "slug": "lov-2026-12-11-78-endringslov-til-tobakksskadeloven",
       "source_url": "https://lovdata.no/lov/2026-12-11-78",
       "title": "Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-79",
+      "last_updated": null,
+      "legal_area": "Bank, finans og regnskapsrett > Regnskap; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Revisjon; Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Likestilling og diskriminering; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester; Familie-, person- og barnerett > Personrett. Personvern; Menneskerettigheter; Samerett > Diskriminering; Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper; Selskaper, fond og foreninger > Fond; Skoler, universiteter og forskning > Skoler. Privatskoler; Skoler, universiteter og forskning > Universiteter og høyskoler; Sivil- og straffeprosess > Sivilprosess/tvisteloven",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md",
+      "slug": "lov-2026-12-18-79-endringslov-til-regnskapsloven-mv",
+      "source_url": "https://lovdata.no/lov/2026-12-18-79",
+      "title": "Lov om endringer i regnskapsloven mv. (forenkling)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-80",
+      "last_updated": null,
+      "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; Selskaper, fond og foreninger > Fond",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-80-endringslov-til-verdipapirfondloven.md",
+      "slug": "lov-2026-12-18-80-endringslov-til-verdipapirfondloven",
+      "source_url": "https://lovdata.no/lov/2026-12-18-80",
+      "title": "Lov om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-81",
+      "last_updated": null,
+      "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; EU/EØS-rett > Finansielle tjenester; Forvaltnings- og kommunalrett > Statistikk. Registrering; Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper; Selskaper, fond og foreninger > Fond; Selskaper, fond og foreninger > Foretak; Selskaper, fond og foreninger > Selskaper. Statsforetak",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-81-endringslov-til-verdipapirhandelloven-mv.md",
+      "slug": "lov-2026-12-18-81-endringslov-til-verdipapirhandelloven-mv",
+      "source_url": "https://lovdata.no/lov/2026-12-18-81",
+      "title": "Lov om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-82",
+      "last_updated": null,
+      "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; EU/EØS-rett > Finansielle tjenester; Selskaper, fond og foreninger > Fond",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-82-endringslov-til-verdipapirhandelloven.md",
+      "slug": "lov-2026-12-18-82-endringslov-til-verdipapirhandelloven",
+      "source_url": "https://lovdata.no/lov/2026-12-18-82",
+      "title": "Lov om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-83",
+      "last_updated": null,
+      "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Obligasjoner; Bank, finans og regnskapsrett > Regnskap; Bank, finans og regnskapsrett > Revisjon; Erstatnings- og forsikringsrett > Ansvarsforsikringer; Erstatnings- og forsikringsrett > Livsforsikring; Erstatnings- og forsikringsrett > Skadeforsikring; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester; EU/EØS-rett > Miljø og klima; Pensjons- og trygderett; Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper; Selskaper, fond og foreninger > Fond",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md",
+      "slug": "lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen",
+      "source_url": "https://lovdata.no/lov/2026-12-18-83",
+      "title": "Lov om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-84",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett > Skattebetaling",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md",
+      "slug": "lov-2026-12-18-84-endringslov-til-skattebetalingsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-18-84",
+      "title": "Lov om endringer i skattebetalingsloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-85",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett > Skatteforvaltning",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md",
+      "slug": "lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-18-85",
+      "title": "Lov om endringer i skatteforvaltningsloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-86",
+      "last_updated": null,
+      "legal_area": "Selskaper, fond og foreninger > Fond",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-86-endringslov-til-lov-om-statens-pensjonsfond.md",
+      "slug": "lov-2026-12-18-86-endringslov-til-lov-om-statens-pensjonsfond",
+      "source_url": "https://lovdata.no/lov/2026-12-18-86",
+      "title": "Lov om endringer i lov om Statens pensjonsfond",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-87",
+      "last_updated": null,
+      "legal_area": "Energirett > Petroleumsvirksomhet; Skatte- og avgiftsrett > Inntekts- og formueskatt; Skatte- og avgiftsrett > Petroleumsskatt",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-18-87-endringslov-til-skatteloven.md",
+      "slug": "lov-2026-12-18-87-endringslov-til-skatteloven",
+      "source_url": "https://lovdata.no/lov/2026-12-18-87",
+      "title": "Lov om endringer i skatteloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-88",
+      "last_updated": null,
+      "legal_area": "Utlendingsrett",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "lover/lov-2026-12-18-88-endringslov-til-utlendingsloven.md",
+      "slug": "lov-2026-12-18-88-endringslov-til-utlendingsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-18-88",
+      "title": "Lov om endringer i utlendingsloven (familiegjenforening med barn m.m.)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-89",
+      "last_updated": null,
+      "legal_area": "Sivil- og straffeprosess > Straffeprosess/straffeprosessloven; Strafferett",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "lover/lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md",
+      "slug": "lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv",
+      "source_url": "https://lovdata.no/lov/2026-12-18-89",
+      "title": "Lov om endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-90",
+      "last_updated": null,
+      "legal_area": "Utlendingsrett",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "lover/lov-2026-12-18-90-endringslov-til-utlendingsloven.md",
+      "slug": "lov-2026-12-18-90-endringslov-til-utlendingsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-18-90",
+      "title": "Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-18-91",
+      "last_updated": null,
+      "legal_area": "Sivil- og straffeprosess > Sivilprosess/tvisteloven; Immaterialrett > Opphavsrett; Immaterialrett > Mønster. Design; Immaterialrett > Varemerke. Firma; Immaterialrett > Patent; Familie-, person- og barnerett > Personrett. Personvern; IKT- og medierett > Personopplysninger; Kultur, idrett og underholdning > Idrett. Sport",
+      "ministry": "Kultur- og likestillingsdepartementet",
+      "path": "lover/lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md",
+      "slug": "lov-2026-12-18-91-endringslov-til-aandsverkloven-mv",
+      "source_url": "https://lovdata.no/lov/2026-12-18-91",
+      "title": "Lov om endringer i åndsverkloven mv. (gjennomføring av nett- og videresendingsdirektivet og digitalmarkedsdirektivet)",
       "type": "law"
     }
   ]

@@ -535,7 +535,7 @@ Regnskapene for private fagskoler skal revideres av statsautorisert eller regist
 
 Departementet kan gi forskrift om krav til regnskapet, dokumentasjon og revisjon.
 
-*Endret ved lover [21 juni 2019 nr. 61](https://lovdata.no/lov/2019-06-21-61) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 777](https://lovdata.no/forskrift/2019-06-21-777)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)).*
+*Endret ved lover [21 juni 2019 nr. 61](https://lovdata.no/lov/2019-06-21-61) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 777](https://lovdata.no/forskrift/2019-06-21-777)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 34. Pålegg om retting
 

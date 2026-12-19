@@ -842,11 +842,11 @@ c. lovbryteren sannsynliggjør at formuesgodene er ervervet på annen måte enn 
 
 Når to personer bor fast sammen under ekteskapsliknende forhold, likestilles det med ekteskap.
 
-*Endret ved lover [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)). **Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)). **Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](https://lovdata.no/forskrift/2026-12-18-2980)).*
 
 #### § 68 a. Selvstendig inndragning
 
-***Tilføyes** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](https://lovdata.no/forskrift/2026-12-18-2980)).*
 
 #### § 69. Inndragning av produktet av, gjenstanden for og redskapet til en straffbar handling
 
@@ -900,7 +900,7 @@ c. i kraft av sin stilling som leder har vesentlig innflytelse over det.
 
 Tilsvarende gjelder for rettighet som etter handlingstidspunktet er stiftet i tingen av noen som det kan foretas inndragning overfor når rettigheten ikke er stiftet ved utleggspant, arrest eller legalpant.
 
-*Endret ved lov [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)). **Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)). **Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](https://lovdata.no/forskrift/2026-12-18-2980)).*
 
 #### § 73. Forholdet til rettighetshavere
 
@@ -912,7 +912,7 @@ c. som da rettigheten ble rettsgyldig sikret på annen måte enn ved utleggspant
 
 [§ 67](lov-2005-05-20-28-straffeloven.md) første ledd tredje punktum gjelder tilsvarende.
 
-***Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](https://lovdata.no/forskrift/2026-12-18-2980)).*
 
 #### § 74. Fellesregler om inndragning av utbytte og ting som ikke tilhører lovbryteren
 
@@ -924,7 +924,7 @@ Har verken lovbryteren eller besitteren kjent oppholdssted i Norge, kan tingrett
 
 Disse regler gjelder tilsvarende ved inndragning av rettigheter etter [§ 72](lov-2005-05-20-28-straffeloven.md) femte ledd og [§ 73](lov-2005-05-20-28-straffeloven.md).
 
-*Endret ved lover [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)).*
+*Endret ved lover [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)). **Endres** ved lov [18 des 2026 nr. 89](https://lovdata.no/lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
 #### § 75. Hvem inndragning kan skje til fordel for
 
@@ -1128,7 +1128,7 @@ Har noen i samme handling begått flere lovbrudd hvorav ett ikke foreldes etter 
 
 For foreldelse av inndragningsansvar gjelder foreldelsesfristene i [§ 86](lov-2005-05-20-28-straffeloven.md), men fristen skal ikke være kortere enn 5 år. For inndragning etter [§§ 67](lov-2005-05-20-28-straffeloven.md) og [68](lov-2005-05-20-28-straffeloven.md) skal fristen ikke være kortere enn 10 år.
 
-***Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](https://lovdata.no/forskrift/2026-12-18-2980)).*
 
 #### § 93. Foreldelsesfristen for idømt frihetsstraff, samfunnsstraff og ungdomsstraff
 
@@ -1202,7 +1202,7 @@ Straffansvar faller bort ved den skyldiges død.
 
 Inndragningsansvar faller bort ved den ansvarliges død. Gjelder det inndragning av utbytte, herunder inndragning etter [§ 68](lov-2005-05-20-28-straffeloven.md) og [§ 72](lov-2005-05-20-28-straffeloven.md) annet ledd, kan sak likevel fremmes, og ilagt inndragning kan fullbyrdes dersom det blir besluttet ved kjennelse av den retten som har pådømt saken i første instans, eller av den tingrett som saken hører under etter [straffeprosessloven § 12](lov-1981-05-22-25-straffeprosessloven.md) når inndragningen er vedtatt ved forelegg. Retten kan beslutte inndragning av et beløp istedenfor en ting.
 
-***Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [12 juni 2026 nr. 28](lov-2026-06-12-28-endringslov-til-straffeloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](https://lovdata.no/forskrift/2026-12-18-2980)).*
 
 ## Annen del. De straffbare handlingene
 

@@ -1596,6 +1596,10 @@ Kredittforetaket kan inngå rente- og valutakontrakter for å oppfylle dette kra
 
 *Endret ved lov [23 mai 2022 nr. 31](https://lovdata.no/lov/2022-05-23-31) (i kraft 8 juli 2022 iflg. res. [23 mai 2022 nr. 893](https://lovdata.no/forskrift/2022-05-23-893)).*
 
+#### § 11-13 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+
 #### § 11-14. Overvåking av sikkerhetsmassen
 
 (1) Før et kredittforetak utsteder obligasjoner med fortrinnsrett skal foretaket oppnevne en overvåker av sikkerhetsmassen. Kredittforetaket skal gi melding til Finanstilsynet om hvem som er overvåker.
@@ -2250,6 +2254,10 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 *Tilføyd ved lov [6 des 2019 nr. 77](https://lovdata.no/lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](https://lovdata.no/forskrift/2023-08-11-1319)).*
 
+#### § 13-24. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+
 ## Kapittel 14. Kapital- og soliditetskrav
 
 ### I. Kapitalkrav for banker, kredittforetak og finansieringsforetak
@@ -2400,6 +2408,10 @@ Beste estimat skal beregnes brutto uten fradrag for de beløp som kan innkreves 
 (1) Et forsikringsforetak skal minst én gang i året offentliggjøre en rapport om sin solvens og finansielle stilling. Ved endringer som vesentlig påvirker informasjonen som er offentliggjort, skal foretaket offentliggjøre oppdatert informasjon.
 
 (2) Departementet kan gi forskrift om foretakets offentliggjøring av informasjon og krav til dokumentasjon, herunder bestemmelser som gjør unntak fra personopplysningsloven.
+
+#### § 14-12 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 14-13. Tilsynsmessig oppfølging, retting og pålegg
 
@@ -3263,6 +3275,10 @@ b. utenlandsk foretak eller finanskonsern driver virksomhet gjennom datterforeta
 
 *Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)), endret ved lov [3 mai 2019 nr. 14](https://lovdata.no/lov/2019-05-03-14) (ikr. 3 mai 2019 iflg. [res. 3 mai 2019 nr. 561](https://lovdata.no/forskrift/2019-05-03-561)).*
 
+#### § 20-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+
 ### II. Beredskap
 
 #### § 20-5. Gjenopprettingsplan
@@ -3375,7 +3391,7 @@ g. støtten vil ikke vanskeliggjøre en krisehåndtering av det støtteytende fo
 
 (8) Departementet kan i forskrift gi utfyllende regler om konsernintern finansiell støtte.
 
-*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)).*
+*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 20-9. Minstekrav til konvertibel gjeld
 
@@ -3468,7 +3484,7 @@ f. å engasjere uavhengige sakkyndige til å gjennomgå og vurdere foretakets si
 
 (5) Bestemmelsene i første til fjerde ledd gjelder også for morselskap i norsk finanskonsern og i tilfelle foretak som inngår i konsernet. Før det det treffes vedtak etter første til tredje ledd, skal Finanstilsynet underrette konsernets tilsynsutvalg eller kriseutvalg. Tilsvarende gjelder dersom pålegg skal gis til norsk foretak som inngår i konsern med morselskap i annen EØS-stat.
 
-*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)).*
+*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 20-13. Melding om kriserammet foretak
 
@@ -3566,7 +3582,7 @@ e. å beskytte klientmidler.
 
 (5) Finanstilsynet kan, istedenfor å oppnevne et administrasjonsstyre, oppnevne et nytt ordinært styre og ny ledelse i foretaket. Finanstilsynet kan helt eller delvis beholde hele eller deler av styret og ledelse dersom det er nødvendig for å oppnå formålene som nevnt i [§ 20-15](lov-2015-04-10-17-finansforetaksloven.md) tredje ledd.
 
-*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)).*
+*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 20-18. Virkninger av vedtak om krisehåndtering
 
@@ -3821,7 +3837,7 @@ b. erverve eierskap til foretaket eller dets virksomhet, og overføre eierskapet
 
 (4) [§§ 20-16](lov-2015-04-10-17-finansforetaksloven.md) og [20-17](lov-2015-04-10-17-finansforetaksloven.md) gjelder tilsvarende ved vedtak om avvikling under offentlig administrasjon.
 
-*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)).*
+*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 20-30. Virkninger av vedtak om avvikling under offentlig administrasjon
 
@@ -3927,7 +3943,7 @@ c. krav om å innskrenke kontraktsmessige rettigheter som tilkommer foretaket el
 
 (7) Departementet kan i forskrift gi nærmere regler om suspensjon av fordringer og sikkerhetsretter etter paragrafen her.
 
-*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](https://lovdata.no/lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](https://lovdata.no/forskrift/2022-05-06-807)).*
+*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](https://lovdata.no/lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](https://lovdata.no/forskrift/2022-05-06-807)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 20-36. Suspensjon av hevingsrett mv.
 
@@ -3949,7 +3965,7 @@ c. eiendeler og forpliktelser i foretaket under krisehåndtering er overdratt el
 
 (7) Departementet kan i forskrift gi nærmere regler om suspensjon av hevingsrett mv. etter paragrafen her.
 
-*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](https://lovdata.no/lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](https://lovdata.no/forskrift/2022-05-06-807)).*
+*Tilføyd ved lov [23 mars 2018 nr. 2](lov-2018-03-23-2-endringslov-til-finansforetaksloven-mv.md) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](https://lovdata.no/forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](https://lovdata.no/lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](https://lovdata.no/forskrift/2022-05-06-807)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 ### VIII. Vern for eiere, kreditorer og motparter
 

@@ -244,6 +244,8 @@ Den kollektive forvaltningsorganisasjonen som mottar rettighetsvederlag etter an
 
 Kollektive forvaltningsorganisasjoner og brukere skal forhandle om lisensiering av rettigheter i god tro, og de skal gi hverandre opplysninger som er nødvendige for forhandlingene.
 
+***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+
 ### § 27.[27] Tilbud om lisens
 
 Kollektive forvaltningsorganisasjoner skal uten ugrunnet opphold besvare forespørsler fra brukere, herunder gi informasjon om hvilke opplysninger som er nødvendige for at organisasjonen kan tilby lisens. Når nødvendige opplysninger er mottatt, skal organisasjonen uten ugrunnet opphold tilby brukeren en lisens eller begrunne hvorfor organisasjonen ikke vil tilby lisens.
@@ -264,6 +266,10 @@ En kollektiv forvaltningsorganisasjon skal gi brukerne anledning til å kommunis
 
 Når rettigheter er lisensiert fra en kollektiv forvaltningsorganisasjon, plikter brukeren innen avtalt tid og i avtalt format å gi organisasjonen slik relevant informasjon som brukeren har tilgjengelig om bruken av rettighetene. Rapporteringsplikten gjelder i den utstrekning det er nødvendig for at organisasjonen kan innkreve og fordele vederlag til rettighetshavere. Når rapporteringsformat skal avgjøres, skal partene i størst mulig grad ta hensyn til frivillige bransjestandarder.
 
+### § 31 a. Tvisteløsning ved brukerens rapporteringsplikt
+
+***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+
 ## Kapittel 8 Rapportering og innsyn
 
 ### § 32.[32] Opplysninger til rettighetshavere om forvaltning av deres rettigheter
@@ -279,6 +285,10 @@ f. fradrag som er gjort for andre formål enn administrasjonskostnader
 g. rettighetsvederlag som er tilordnet rettighetshaveren for en viss periode, men ikke utbetalt.
 
 Dersom en medlemsorganisasjon har ansvar for å fordele og utbetale rettighetsvederlag til rettighetshaverne, skal den kollektive forvaltningsorganisasjonen sørge for at medlemsorganisasjonen har de nødvendige opplysningene til å oppfylle plikten.
+
+### § 32 a. Opplysninger til rettighetshavere om bruk av avtalelisens
+
+***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 33.[33] Opplysninger til andre kollektive forvaltningsorganisasjoner
 

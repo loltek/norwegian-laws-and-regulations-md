@@ -1378,7 +1378,7 @@ Etter at valg av styremedlem eller tilsetting av daglig leder er registrert i Fo
 
 (4) Møtet skal gjennomføres som et fysisk eller elektronisk møte. Revisor deltar i møtet på samme måte som styremedlemmene. Dersom møtet avholdes som et fysisk møte, kan revisor delta elektronisk om dette godkjennes av styremedlemmene.
 
-*Tilføyd ved lov [20 nov 2020 nr. 128](lov-2020-11-20-128-revisorloven.md) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](https://lovdata.no/forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)).*
+*Tilføyd ved lov [20 nov 2020 nr. 128](lov-2020-11-20-128-revisorloven.md) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](https://lovdata.no/forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### II. Unntak fra revisjonsplikten
 

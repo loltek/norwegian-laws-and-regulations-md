@@ -28,6 +28,8 @@ Offentliggjøringsforordningen skal også gjelde for forsikringsformidlere og ve
 
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført etter første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
+***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+
 ## § 3. Taksonomiforordningen
 
 [EØS-avtalen vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9) forordning [(EU) 2020/852](https://lovdata.no/eu/32020r0852) som etablerer rammeverket for et klassifiseringssystem for ulike bærekraftige aktiviteter (taksonomiforordningen), gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
@@ -36,9 +38,13 @@ Når det i loven her vises til taksonomiforordningen, menes forordningen slik de
 
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført etter første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
+***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+
 ## § 4. Tilsyn
 
 Finanstilsynet fører tilsyn med overholdelse av bestemmelsene i denne loven og i forskrift gitt med hjemmel i denne loven etter reglene i [finanstilsynsloven](lov-2024-06-21-41-finanstilsynsloven.md).
+
+***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 5. Ikrafttredelse
 

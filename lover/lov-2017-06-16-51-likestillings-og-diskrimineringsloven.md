@@ -296,13 +296,13 @@ Virksomhetens ansatte og deres representanter, Diskrimineringsnemnda, Likestilli
 
 Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter [likestillings- og diskrimineringsloven § 26](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md).
 
-*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](https://lovdata.no/lov/2019-12-20-110)).*
+*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](https://lovdata.no/lov/2019-12-20-110)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 26 c. Forankring i selskapers styre
 
 Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med [likestillings- og diskrimineringsloven §§ 26](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md) og [26 a](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md) og [regnskapsloven § 3-3 c](lov-1998-07-17-56-regnskapsloven.md).[1]
 
-*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776)).*
+*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 27. Innhold i læremidler og undervisning
 

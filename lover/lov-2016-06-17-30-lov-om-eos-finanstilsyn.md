@@ -29,6 +29,10 @@
 
 *Endret ved lov [27 mai 2025 nr. 20](lov-2025-05-27-20-kryptoeiendelsloven.md) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 867](https://lovdata.no/forskrift/2025-05-27-867)).*
 
+## § 3 a. ESAP-forordningen
+
+***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+
 ## § 4. EØS-regler om Det europeiske råd for systemrisiko
 
 [EØS-avtalen vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9) nr. 31f (forordning [(EU) nr. 1092/2010](https://lovdata.no/eu/32010r1092)) om makrotilsyn med finanssystemet i Den europeiske union og om opprettelse av et europeisk råd for systemrisiko (Det europeiske råd for systemrisiko) gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.

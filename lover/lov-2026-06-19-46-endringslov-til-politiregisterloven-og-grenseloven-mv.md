@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-06-19-46
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2026-06-19 12:05
-- **I kraft fra:** 2026-07-01, Kongen bestemmer
+- **I kraft fra:** 2026-07-01, 2027-01-01
 - **Rettsområde:** Sivil- og straffeprosess > Straffeprosess/straffeprosessloven; Forvaltnings- og kommunalrett > Politi; Utlendingsrett; Familie-, person- og barnerett > Personrett. Personvern; Forvaltnings- og kommunalrett > Statistikk. Registrering; Stats-, statsforfatnings- og statsborgerrett > Grenser; Transport og kommunikasjoner > Havner
 - **Endrer:** lov 22.05.1981 nr. 25; lov 04.08.1995 nr. 53; lov 15.05.2008 nr. 35; lov 28.05.2010 nr. 16; lov 20.04.2018 nr. 8
 - **Merknad:** Prop. 36 L (2025–2026), Innst. 382 L (2025–2026), Lovvedtak 80 (2025–2026). Stortingets første og andre gangs behandling hhv. 9. og 15. juni 2026. Fremmet av Justis- og beredskapsdepartementet.
@@ -77,4 +77,5 @@ I [lov 20. april 2018 nr. 8 om grensetilsyn og grensekontroll av personer](lov-2
 
 ## Fotnoter
 
-**1.** Fra 1. juli 2026 for del II § 24b, del III, del IV § 18 og del V iflg. [res. 19 juni 2026 nr. 1283](https://lovdata.no/forskrift/2026-06-19-1283).
+**1.** Fra 1. juli 2026 for del II § 24b, del III, del IV § 18 og del V iflg. [res. 19 juni 2026 nr. 1283](https://lovdata.no/forskrift/2026-06-19-1283).  
+Fra 1. januar 2027 for del I, del II ([politiloven § 17 f](lov-1995-08-04-53-politiloven.md)) og del IV ([politiregisterloven §§ 3](lov-2010-05-28-16-politiregisterloven.md), [40](lov-2010-05-28-16-politiregisterloven.md), [65a](lov-2010-05-28-16-politiregisterloven.md) og [69](lov-2010-05-28-16-politiregisterloven.md)).

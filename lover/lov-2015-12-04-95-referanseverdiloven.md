@@ -23,7 +23,7 @@
 
 (4) Departementet kan i forskrift gi regler om referanseverdier, administratorer av referanseverdier, fastsettelse av referanseverdier, bidragsytere til referanseverdier og publisering av referanseverdier dersom dette er nødvendig av hensyn til finansiell stabilitet og sikre og velfungerende markeder.
 
-*Endret ved lover [6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913)), [27 mai 2025 nr. 18](lov-2025-05-27-18-dora-loven.md) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](https://lovdata.no/forskrift/2025-06-20-1084)).*
+*Endret ved lover [6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913)), [27 mai 2025 nr. 18](lov-2025-05-27-18-dora-loven.md) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](https://lovdata.no/forskrift/2025-06-20-1084)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 2. Tillatelse til eller godkjenning av administratorer
 
@@ -106,7 +106,7 @@ Ved pålegg etter [§§ 7](lov-2015-12-04-95-referanseverdiloven.md) og [8](lov-
 
 (2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-*Tilføyd ved [lov 6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved [lov 6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 81](https://lovdata.no/lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 11. Administrativ inndragning
 
@@ -150,7 +150,7 @@ Ved pålegg etter [§§ 7](lov-2015-12-04-95-referanseverdiloven.md) og [8](lov-
 
 (7) Departementet kan i forskrift gi nærmere bestemmelser om kvalifisert skyldkrav for å ilegge overtredelsesgebyr. Departementet kan i forskrift gi nærmere regler om renter ved forsinket betaling av overtredelsesgebyr.
 
-*Tilføyd ved [lov 6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved [lov 6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 13. Momenter ved ileggelse av overtredelsesgebyr
 
@@ -172,7 +172,7 @@ g. tidligere overtredelser
 
 (2) Departementet kan fastsette overgangsregler.
 
-*Endret ved [lov 6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913), tidligere § 7).*
+*Endret ved [lov 6 des 2019 nr. 76](https://lovdata.no/lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](https://lovdata.no/forskrift/2019-12-20-1913), tidligere § 7). **Endres** ved lov [18 des 2026 nr. 81](https://lovdata.no/lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).*
 
 ## Fotnoter
 

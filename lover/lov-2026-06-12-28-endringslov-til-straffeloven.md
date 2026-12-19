@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-06-12-28
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2026-06-12 11:55
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2027-01-01
 - **Rettsområde:** Strafferett
 - **Endrer:** lov 20.05.2005 nr. 28
 - **Merknad:** Prop. 27 L (2025–2026), Innst. 214 L (2025–2026), Lovvedtak 43 (2025–2026). Stortingets første og andre gangs behandling hhv. 26. mai og 2. juni 2026. Fremmet av Justis- og beredskapsdepartementet.
@@ -63,4 +63,8 @@ Ilagt inndragning av utbytte kan fullbyrdes etter den ansvarliges død, dersom d
 
 ## II
 
-Loven gjelder fra den tiden Kongen bestemmer. De ulike bestemmelsene kan settes i kraft til forskjellig tid.
+Loven gjelder fra den tiden[1] Kongen bestemmer. De ulike bestemmelsene kan settes i kraft til forskjellig tid.
+
+## Fotnoter
+
+**1.** Fra 1. januar 2027 iflg. [res. 18 des 2026 nr. 2980](https://lovdata.no/forskrift/2026-12-18-2980).
