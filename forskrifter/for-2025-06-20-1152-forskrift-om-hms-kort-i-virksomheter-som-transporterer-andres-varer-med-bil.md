@@ -147,16 +147,16 @@ b. makulere tapt HMS-kort som kommer til rette.
 
 ## Kapittel 3. Avsluttende bestemmelser
 
-***Endres** ved forskrift [15 des 2026 nr. 2865](https://lovdata.no/forskrift/2026-12-15-2865) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [15 des 2026 nr. 2865](for-2026-12-15-2865-forskrift-om-endring-i-forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil.md) (i kraft 1 jan 2027).*
 
 ### § 3-1. Straff
 
 Forsettlig eller uaktsom overtredelse av denne forskriften eller vedtak gitt i medhold av denne, eller medvirkning til dette, er straffbart i henhold til [arbeidsmiljøloven kapittel 19](../lover/lov-2005-06-17-62-arbeidsmiljoloven.md).
 
-***Endres** ved forskrift [15 des 2026 nr. 2865](https://lovdata.no/forskrift/2026-12-15-2865) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [15 des 2026 nr. 2865](for-2026-12-15-2865-forskrift-om-endring-i-forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil.md) (i kraft 1 jan 2027).*
 
 ### § 3-2. Ikrafttredelse
 
 Forskriften trer i kraft 1. januar 2026.
 
-***Endres** ved forskrift [15 des 2026 nr. 2865](https://lovdata.no/forskrift/2026-12-15-2865) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [15 des 2026 nr. 2865](for-2026-12-15-2865-forskrift-om-endring-i-forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil.md) (i kraft 1 jan 2027).*

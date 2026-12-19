@@ -356,7 +356,7 @@ f. dokumentasjon for oppfyllelse av kvalifikasjonskrav som følger av [kapittel 
 g. kopi av søknad med tiltakshavers signatur ved bruk av elektronisk søknad, jf. [§ 5-1](for-2010-03-26-488-byggesaksforskriften-sak-10.md) andre ledd
 h. avfallsplan, dokumentasjon på faktisk disponering av avfallet og rapport fra miljøkartlegging, jf. [byggteknisk forskrift § 9-6](for-2017-06-19-840-byggteknisk-forskrift-tek17.md), [§ 9-7](for-2017-06-19-840-byggteknisk-forskrift-tek17.md) og [§ 9-9](for-2017-06-19-840-byggteknisk-forskrift-tek17.md).
 
-*Endret ved [forskrifter 9 juni 2015 nr. 627](https://lovdata.no/forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](https://lovdata.no/forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](https://lovdata.no/forskrift/2026-12-15-2879) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 9 juni 2015 nr. 627](https://lovdata.no/forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](https://lovdata.no/forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](for-2026-12-15-2879-endr-i-byggesaksforskriften-sak-10.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 6. Kommunens saksbehandling
 
@@ -565,7 +565,7 @@ b. kun gjenstod forhold av mindre betydning etter gitt midlertidig brukstillatel
 
 Der det søkes om ferdigattest etter bokstav b, avgjør kommunen om gjenstående arbeider er av en slik art at bestemmelsen kan benyttes.
 
-*Endret ved forskrifter [8 mars 2015 nr. 206](https://lovdata.no/forskrift/2015-03-08-206) (i kraft 1 juli 2015), [1 okt 2018 nr. 1503](https://lovdata.no/forskrift/2018-10-01-1503), [29 mai 2022 nr. 946](https://lovdata.no/forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](https://lovdata.no/forskrift/2026-12-15-2879) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 mars 2015 nr. 206](https://lovdata.no/forskrift/2015-03-08-206) (i kraft 1 juli 2015), [1 okt 2018 nr. 1503](https://lovdata.no/forskrift/2018-10-01-1503), [29 mai 2022 nr. 946](https://lovdata.no/forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](for-2026-12-15-2879-endr-i-byggesaksforskriften-sak-10.md) (i kraft 1 jan 2027).*
 
 #### § 8-2. Overlevering av dokumentasjon for forvaltning, drift og vedlikehold
 
@@ -775,7 +775,7 @@ l. å legge til rette for kommunalt tilsyn
 m. å påse at dokumentasjon for forvaltning, drift og vedlikehold etter [§ 8-2](for-2010-03-26-488-byggesaksforskriften-sak-10.md) foreligger, og overlevere denne til eier mot kvittering.
 n. å påse at det blir utarbeidet klimagassregnskap over faktisk bruk av byggematerialer, jf. [byggteknisk forskrift § 17-1](for-2017-06-19-840-byggteknisk-forskrift-tek17.md).
 
-*Endret ved [forskrifter 9 juni 2015 nr. 627](https://lovdata.no/forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](https://lovdata.no/forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](https://lovdata.no/forskrift/2026-12-15-2879) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 9 juni 2015 nr. 627](https://lovdata.no/forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](https://lovdata.no/forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](for-2026-12-15-2879-endr-i-byggesaksforskriften-sak-10.md) (i kraft 1 jan 2027).*
 
 #### § 12-3. Ansvarlig prosjekterendes ansvar
 

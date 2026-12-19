@@ -57,7 +57,7 @@ Forskriften trer i kraft 1. desember 2026.
 
 ## Vedlegg 1. Varekoder
 
-***Endres** ved forskrift [16 des 2026 nr. 2913](https://lovdata.no/forskrift/2026-12-16-2913) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [16 des 2026 nr. 2913](for-2026-12-16-2913-endr-i-cbam-forskriften.md) (i kraft 1 jan 2027).*
 
 Sement
 

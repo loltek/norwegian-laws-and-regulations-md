@@ -32,15 +32,15 @@ Periodens netto pensjonskostnad skal ikke omfatte virkningen av endrede forutset
 
 ## § 2. Premieavvik, amortisering og balanseføring av netto pensjonsforpliktelse
 
-Årets premieavvik er differansen mellom årets samlede pensjonspremie inkludert arbeidsgiveravgift og årets beregnete netto pensjonskostnad inkludert arbeidsgiveravgift etter [§ 1](https://lovdata.no/forskrift/2026-12-15-2875/§1). Estimatavvik inngår ikke i beregningen av premieavvik. Årets samlede pensjonspremie defineres som betalte pensjonspremier etter bruk av premiefond.
+Årets premieavvik er differansen mellom årets samlede pensjonspremie inkludert arbeidsgiveravgift og årets beregnete netto pensjonskostnad inkludert arbeidsgiveravgift etter [§ 1](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md). Estimatavvik inngår ikke i beregningen av premieavvik. Årets samlede pensjonspremie defineres som betalte pensjonspremier etter bruk av premiefond.
 
 Positivt premieavvik skal balanseføres som eiendel (utsatt kostnad). Negativt premieavvik skal balanseføres som gjeld (fremtidig kostnadsreduksjon). Akkumulert premieavvik skal presenteres på en linje i balansen som netto langsiktig fordring eller gjeld.
 
 Hvert års premieavvik skal fra og med påfølgende regnskapsår resultatføres lineært over tre år.
 
-Netto pensjonskostnad etter [§ 1](https://lovdata.no/forskrift/2026-12-15-2875/§1) er pensjonskostnaden beregnet før det er justert for resultatføring av premieavvik (amortisering) etter denne paragrafen.
+Netto pensjonskostnad etter [§ 1](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md) er pensjonskostnaden beregnet før det er justert for resultatføring av premieavvik (amortisering) etter denne paragrafen.
 
-Netto pensjonsforpliktelse eller netto pensjonsmidler inkludert arbeidsgiveravgift balanseføres, målt ved utgangen av regnskapsåret etter [§ 1](https://lovdata.no/forskrift/2026-12-15-2875/§1). Pensjonsmidlene kan måles på grunnlag av beste estimat ved avleggelsen av årsregnskapet.
+Netto pensjonsforpliktelse eller netto pensjonsmidler inkludert arbeidsgiveravgift balanseføres, målt ved utgangen av regnskapsåret etter [§ 1](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md). Pensjonsmidlene kan måles på grunnlag av beste estimat ved avleggelsen av årsregnskapet.
 
 Motposten til balanseført netto pensjonsforpliktelse eller netto pensjonsmidler føres på en egen linje i egenkapitalen (pensjonsjustering). Pensjonsjusteringen tilsvarer til enhver tid balanseført netto pensjonsforpliktelse med motsatt fortegn. Endringer i netto pensjonsforpliktelse, herunder estimatavvik, føres mot pensjonsjusteringen og inngår ikke i årsresultatet.
 
@@ -52,9 +52,9 @@ Inngående balanse per 1. januar 2026 omarbeides for regnskapsåret 2026 etter b
 
 Pensjonsforpliktelser, pensjonsmidler og ikke resultatførte estimatavvik balanseført etter tidligere regler fraregnes per 1. januar 2026. Endringen føres direkte mot egenkapitalen.
 
-Netto pensjonsforpliktelse og pensjonsjustering etter [§ 2 femte](https://lovdata.no/forskrift/2026-12-15-2875/§2/ledd/5) og [sjette ledd](https://lovdata.no/forskrift/2026-12-15-2875/§2/ledd/6) etableres per 1. januar 2026.
+Netto pensjonsforpliktelse og pensjonsjustering etter [§ 2 femte](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md) og [sjette ledd](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md) etableres per 1. januar 2026.
 
-Historiske premieavvik fram til og med regnskapsåret 2025 skal ikke inngå i amortiseringskjeder etter [§ 2](https://lovdata.no/forskrift/2026-12-15-2875/§2).
+Historiske premieavvik fram til og med regnskapsåret 2025 skal ikke inngå i amortiseringskjeder etter [§ 2](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md).
 
 Sammenligningstall for 2025 skal ikke omarbeides. Det skal gis noteopplysninger som forklarer hvordan overgangen har påvirket regnskapet.
 
@@ -62,14 +62,14 @@ Sammenligningstall for 2025 skal ikke omarbeides. Det skal gis noteopplysninger 
 
 Følgende skal opplyses i noter til årsregnskapet:
 
-a. brutto pensjonsforpliktelser og pensjonsmidler og netto pensjonsforpliktelse, beregnet etter [§ 1](https://lovdata.no/forskrift/2026-12-15-2875/§1) og [§ 2 femte ledd](https://lovdata.no/forskrift/2026-12-15-2875/§2/ledd/5), med arbeidsgiveravgift spesifisert
+a. brutto pensjonsforpliktelser og pensjonsmidler og netto pensjonsforpliktelse, beregnet etter [§ 1](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md) og [§ 2 femte ledd](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md), med arbeidsgiveravgift spesifisert
 b. økonomiske forutsetninger og sensitiviteter
 c. endringer i forpliktelser og midler gjennom året (avstemming)
 d. premieavvik per årgang, restløpetid og amortiseringsbeløp
 e. inngående og utgående balanse for premiefond, samt tilførsel og bruk gjennom året, basert på kjente opplysninger ved avleggelsen av årsregnskapet
 f. avstemming av pensjonsjusteringen fra inngangen til utgangen av året, med årets estimatavvik spesifisert
-g. spesifikasjon av årets resultatførte pensjonskostnad, fordelt på netto pensjonskostnad etter [§ 1](https://lovdata.no/forskrift/2026-12-15-2875/§1) og resultatføring av premieavvik etter [§ 2](https://lovdata.no/forskrift/2026-12-15-2875/§2)
-h. overgangseffekter ved ikrafttredelse av forskriften, fordelt på virkningene etter [§ 3 andre](https://lovdata.no/forskrift/2026-12-15-2875/§3/ledd/2) og [tredje ledd](https://lovdata.no/forskrift/2026-12-15-2875/§3/ledd/3), med virkning på egenkapital før og etter pensjonsjustering.
+g. spesifikasjon av årets resultatførte pensjonskostnad, fordelt på netto pensjonskostnad etter [§ 1](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md) og resultatføring av premieavvik etter [§ 2](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md)
+h. overgangseffekter ved ikrafttredelse av forskriften, fordelt på virkningene etter [§ 3 andre](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md) og [tredje ledd](for-2026-12-15-2875-forskrift-om-regnskapsforing-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak.md), med virkning på egenkapital før og etter pensjonsjustering.
 
 ## § 5. Ikrafttredelse
 

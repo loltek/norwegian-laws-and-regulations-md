@@ -1,5 +1,5 @@
 {
-  "count": 5237,
+  "count": 5268,
   "documents": [
     {
       "based_on": [
@@ -57020,21 +57020,6 @@
     },
     {
       "based_on": [
-        "lov/1814-05-17/§75"
-      ],
-      "category": "stv",
-      "date_code": "FOR-2016-12-17-1666",
-      "last_updated": "2017-06-21",
-      "legal_area": "",
-      "ministry": "Finansdepartementet",
-      "path": "forskrifter/for-2016-12-17-1666-stortingets-skattevedtak-2017.md",
-      "slug": "for-2016-12-17-1666-stortingets-skattevedtak-2017",
-      "source_url": "https://lovdata.no/STV/forskrift/2016-12-17-1666",
-      "title": "Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2017 (Stortingets skattevedtak)",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/1814-05-17/§75",
         "lov/1997-02-28-19/§23-2a"
       ],
@@ -74980,7 +74965,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-06-28-1233",
-      "last_updated": "2026-10-05",
+      "last_updated": "2026-12-18",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2022-06-28-1233-bilforskriften.md",
@@ -94797,6 +94782,532 @@
     },
     {
       "based_on": [
+        "lov/1814-05-17/§75"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2922",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2922-stortingets-skattevedtak-2027.md",
+      "slug": "for-2026-12-14-2922-stortingets-skattevedtak-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2922",
+      "title": "Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2027 (Stortingets skattevedtak)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/1997-02-28-19"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2923",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2923-stortingsvedtak-om-fastsetting-av-avgifter-mv-til-folketrygden-for-2027.md",
+      "slug": "for-2026-12-14-2923-stortingsvedtak-om-fastsetting-av-avgifter-mv-til-folketrygden-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2923",
+      "title": "Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/1997-02-28-19/§23-2a"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2924",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2924-stortingsvedtak-om-fastsetting-av-finansskatt-paa-lonn-for-2027.md",
+      "slug": "for-2026-12-14-2924-stortingsvedtak-om-fastsetting-av-finansskatt-paa-lonn-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2924",
+      "title": "Stortingsvedtak om fastsetting av finansskatt på lønn for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/1997-02-28-19/§23-5"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2925",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2925-stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnaeringene-for-2027.md",
+      "slug": "for-2026-12-14-2925-stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnaeringene-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2925",
+      "title": "Stortingsvedtak om produktavgift til folketrygden for fiskeri-, hval- og selfangstnæringene for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2009-06-19-58"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2926",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2926-stortingsvedtak-om-merverdiavgift-for-2027.md",
+      "slug": "for-2026-12-14-2926-stortingsvedtak-om-merverdiavgift-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2926",
+      "title": "Stortingsvedtak om merverdiavgift for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2927",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2927-stortingsvedtak-om-avgift-paa-tobakk-mv-for-2027.md",
+      "slug": "for-2026-12-14-2927-stortingsvedtak-om-avgift-paa-tobakk-mv-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2927",
+      "title": "Stortingsvedtak om avgift på tobakk mv. for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2928",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2928-stortingsvedtak-om-avgift-paa-alkohol-for-2027.md",
+      "slug": "for-2026-12-14-2928-stortingsvedtak-om-avgift-paa-alkohol-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2928",
+      "title": "Stortingsvedtak om avgift på alkohol for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2929",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2929-stortingsvedtak-om-avgifter-paa-drikkevareemballasje-for-2027.md",
+      "slug": "for-2026-12-14-2929-stortingsvedtak-om-avgifter-paa-drikkevareemballasje-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2929",
+      "title": "Stortingsvedtak om avgifter på drikkevareemballasje for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2930",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2930-stortingsvedtak-om-avgift-paa-sukker-mv-for-2027.md",
+      "slug": "for-2026-12-14-2930-stortingsvedtak-om-avgift-paa-sukker-mv-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2930",
+      "title": "Stortingsvedtak om avgift på sukker mv. for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2931",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2931-stortingsvedtak-om-veibruksavgift-paa-drivstoff-for-2027.md",
+      "slug": "for-2026-12-14-2931-stortingsvedtak-om-veibruksavgift-paa-drivstoff-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2931",
+      "title": "Stortingsvedtak om veibruksavgift på drivstoff for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2932",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2932-stortingsvedtak-om-svovelavgift-for-2027.md",
+      "slug": "for-2026-12-14-2932-stortingsvedtak-om-svovelavgift-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2932",
+      "title": "Stortingsvedtak om svovelavgift for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2933",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2933-stortingsvedtak-om-avgift-paa-smoreolje-mv-for-2027.md",
+      "slug": "for-2026-12-14-2933-stortingsvedtak-om-avgift-paa-smoreolje-mv-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2933",
+      "title": "Stortingsvedtak om avgift på smøreolje mv. for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2934",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2934-stortingsvedtak-om-avgift-paa-hfk-og-pfk-for-2027.md",
+      "slug": "for-2026-12-14-2934-stortingsvedtak-om-avgift-paa-hfk-og-pfk-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2934",
+      "title": "Stortingsvedtak om avgift på HFK og PFK for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2935",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2935-stortingsvedtak-om-avgift-paa-sf-6-for-2027.md",
+      "slug": "for-2026-12-14-2935-stortingsvedtak-om-avgift-paa-sf-6-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2935",
+      "title": "Stortingsvedtak om avgift på SF 6 for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2936",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2936-stortingsvedtak-om-co-2-avgift-paa-mineralske-produkter-for-2027.md",
+      "slug": "for-2026-12-14-2936-stortingsvedtak-om-co-2-avgift-paa-mineralske-produkter-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2936",
+      "title": "Stortingsvedtak om CO 2 -avgift på mineralske produkter for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2937",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2937-stortingsvedtak-om-co-2-avgift-i-petroleumsvirksomheten-for-2027.md",
+      "slug": "for-2026-12-14-2937-stortingsvedtak-om-co-2-avgift-i-petroleumsvirksomheten-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2937",
+      "title": "Stortingsvedtak om CO 2 -avgift i petroleumsvirksomheten for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2938",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2938-stortingsvedtak-om-avgift-paa-avfallsforbrenning-for-2027.md",
+      "slug": "for-2026-12-14-2938-stortingsvedtak-om-avgift-paa-avfallsforbrenning-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2938",
+      "title": "Stortingsvedtak om avgift på avfallsforbrenning for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2939",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2939-stortingsvedtak-om-flypassasjeravgift-for-2027.md",
+      "slug": "for-2026-12-14-2939-stortingsvedtak-om-flypassasjeravgift-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2939",
+      "title": "Stortingsvedtak om flypassasjeravgift for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2940",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2940-stortingsvedtak-om-avgift-paa-no-x-for-2027.md",
+      "slug": "for-2026-12-14-2940-stortingsvedtak-om-avgift-paa-no-x-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2940",
+      "title": "Stortingsvedtak om avgift på NO x for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2941",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2941-stortingsvedtak-om-avgift-paa-elektrisk-kraft-for-2027.md",
+      "slug": "for-2026-12-14-2941-stortingsvedtak-om-avgift-paa-elektrisk-kraft-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2941",
+      "title": "Stortingsvedtak om avgift på elektrisk kraft for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2942",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2942-stortingsvedtak-om-avgift-paa-vindkraft-for-2027.md",
+      "slug": "for-2026-12-14-2942-stortingsvedtak-om-avgift-paa-vindkraft-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2942",
+      "title": "Stortingsvedtak om avgift på vindkraft for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2943",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2943-stortingsvedtak-om-avgift-paa-oppdrettsfisk-for-2027.md",
+      "slug": "for-2026-12-14-2943-stortingsvedtak-om-avgift-paa-oppdrettsfisk-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2943",
+      "title": "Stortingsvedtak om avgift på oppdrettsfisk for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2944",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2944-stortingsvedtak-om-avgift-paa-viltlevende-marine-ressurser-for-2027.md",
+      "slug": "for-2026-12-14-2944-stortingsvedtak-om-avgift-paa-viltlevende-marine-ressurser-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2944",
+      "title": "Stortingsvedtak om avgift på viltlevende marine ressurser for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2945",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2945-stortingsvedtak-om-dokumentavgift-for-2027.md",
+      "slug": "for-2026-12-14-2945-stortingsvedtak-om-dokumentavgift-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2945",
+      "title": "Stortingsvedtak om dokumentavgift for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2946",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2946-stortingsvedtak-om-engangsavgift-paa-motorvogner-mv-for-2027.md",
+      "slug": "for-2026-12-14-2946-stortingsvedtak-om-engangsavgift-paa-motorvogner-mv-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2946",
+      "title": "Stortingsvedtak om engangsavgift på motorvogner mv. for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2947",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2947-stortingsvedtak-om-omregistreringsavgift-for-2027.md",
+      "slug": "for-2026-12-14-2947-stortingsvedtak-om-omregistreringsavgift-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2947",
+      "title": "Stortingsvedtak om omregistreringsavgift for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2948",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2948-stortingsvedtak-om-avgift-paa-tunge-kjoretoy-for-2027.md",
+      "slug": "for-2026-12-14-2948-stortingsvedtak-om-avgift-paa-tunge-kjoretoy-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2948",
+      "title": "Stortingsvedtak om avgift på tunge kjøretøy for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2026-06-19-41"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2949",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2949-stortingsvedtak-om-avgift-paa-trafikkforsikringer-for-2027.md",
+      "slug": "for-2026-12-14-2949-stortingsvedtak-om-avgift-paa-trafikkforsikringer-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2949",
+      "title": "Stortingsvedtak om avgift på trafikkforsikringer for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2003-12-19-124/§21"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2950",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2950-stortingsvedtak-om-miljoavgift-paa-plantevernmidler-for-2027.md",
+      "slug": "for-2026-12-14-2950-stortingsvedtak-om-miljoavgift-paa-plantevernmidler-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2950",
+      "title": "Stortingsvedtak om miljøavgift på plantevernmidler for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2025-06-20-107/§10-2"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2951",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2951-stortingsvedtak-om-vederlag-knyttet-til-mineraler-for-2027.md",
+      "slug": "for-2026-12-14-2951-stortingsvedtak-om-vederlag-knyttet-til-mineraler-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2951",
+      "title": "Stortingsvedtak om vederlag knyttet til mineraler for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2952",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2952-stortingsvedtak-om-avgift-paa-undersjoisk-utnyttelse-mv-av-kalkstein-for-2027.md",
+      "slug": "for-2026-12-14-2952-stortingsvedtak-om-avgift-paa-undersjoisk-utnyttelse-mv-av-kalkstein-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2952",
+      "title": "Stortingsvedtak om avgift på undersjøisk utnyttelse mv. av kalkstein for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2024-12-13-76"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2953",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2953-stortingsvedtak-om-frekvens-og-nummeravgift-for-2027.md",
+      "slug": "for-2026-12-14-2953-stortingsvedtak-om-frekvens-og-nummeravgift-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2953",
+      "title": "Stortingsvedtak om frekvens- og nummeravgift for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1814-05-17/§75",
+        "lov/2022-03-11-8"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-14-2954",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-14-2954-stortingsvedtak-om-tollavgift-for-2027.md",
+      "slug": "for-2026-12-14-2954-stortingsvedtak-om-tollavgift-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-14-2954",
+      "title": "Stortingsvedtak om tollavgift for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2022-03-11-9/§5-11",
         "forskrift/2022-10-19-1761"
       ],
@@ -94844,25 +95355,6 @@
       "slug": "for-2026-12-15-2812-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-flagg-fra-medlemsstater-i-den-europeiske-unio",
       "source_url": "https://lovdata.no/forskrift/2026-12-15-2812",
       "title": "Forskrift om regulering av fisket med fartøy som fører flagg fra medlemsstater i Den europeiske union (EU) i Norges økonomiske sone og i fiskerisonen ved Jan Mayen i 2027",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
-        "lov/1965-06-18-4/§13",
-        "lov/1965-06-18-4/§14",
-        "lov/1965-06-18-4/§15",
-        "lov/1965-06-18-4/§16",
-        "forskrift/1980-11-24-1"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2026-12-15-2813",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Samferdselsdepartementet",
-      "path": "forskrifter/for-2026-12-15-2813-endr-i-bilforskriften.md",
-      "slug": "for-2026-12-15-2813-endr-i-bilforskriften",
-      "source_url": "https://lovdata.no/forskrift/2026-12-15-2813",
-      "title": "Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil",
       "type": "regulation"
     },
     {

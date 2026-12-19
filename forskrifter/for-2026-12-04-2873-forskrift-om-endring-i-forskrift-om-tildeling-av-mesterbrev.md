@@ -24,7 +24,7 @@ Vilkår for tildeling av Mesterbrev skal i alminnelighet være at søkeren
 a. er myndig og fast bosatt i riket. Vilkåret om å være fast bosatt i riket gjelder ikke for statsborgere i stater som er parter i [EØS-avtalen](../lover/lov-1992-11-27-109-eos-loven.md) når de er bosatt i en slik stat
 b. har avlagt svenneprøve/fagprøve i fag under mesterbrevordningen
 c. har minst 6 års praksis i faget eller minst 2 års praksis i faget etter svenneprøve/fagprøve, jf. [forskrift 13. mars 2002 nr. 407 om vurdering av den praksis som godkjennes ved søknad om mesterbrev](for-2002-03-13-407-forskrift-om-praksis-ved-soknad-om-mesterbrev.md)
-d. fremlegger godkjent dokumentasjon for fullført opplæring eller utdanning med eksamenskarakteren D eller bedre i alle relevante fag, jf. [forskrift 4. desember 2026 nr. 2872 om dokumentasjon av opplæring eller utdanning i mesterfag (dokumentasjonsforskriften) § 4-1](https://lovdata.no/forskrift/2026-12-04-2872/§4-1) eller [§ 4-2](https://lovdata.no/forskrift/2026-12-04-2872/§4-1). I fag der det bare gis standpunktkarakter kan den legges til grunn. I særskilte tilfeller kan nemnda dispensere fra kravet, også der andre vurderingsskalaer er brukt.
+d. fremlegger godkjent dokumentasjon for fullført opplæring eller utdanning med eksamenskarakteren D eller bedre i alle relevante fag, jf. [forskrift 4. desember 2026 nr. 2872 om dokumentasjon av opplæring eller utdanning i mesterfag (dokumentasjonsforskriften) § 4-1](for-2026-12-04-2872-dokumentasjonsforskriften.md) eller [§ 4-2](for-2026-12-04-2872-dokumentasjonsforskriften.md). I fag der det bare gis standpunktkarakter kan den legges til grunn. I særskilte tilfeller kan nemnda dispensere fra kravet, også der andre vurderingsskalaer er brukt.
 
 ## II
 

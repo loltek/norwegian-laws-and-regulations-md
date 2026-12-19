@@ -312,7 +312,7 @@ d. det ellers er helt klart at fordringen ikke kan bli oppfylt på grunn av skyl
 
 (2) Fordringen anses å gjelde nærstående i [merverdiavgiftsloven § 4-7 første ledd annet punktum](../lover/lov-2009-06-19-58-merverdiavgiftsloven.md) når kreditor på noe tidspunkt i fordringens levetid har eid 90 prosent eller mer av aksjene eller selskapsandelene i debitorselskapet, eller omvendt. Det samme gjelder ved indirekte eie der kravet til eierandel er oppfylt i hvert ledd i eierkjeden. Kreditor- og debitorselskap anses også som nærstående når selskapene sammen med ett eller flere andre nærstående selskap oppfyller kravet til eierandel i kreditor- eller debitorselskapet. Kreditor- og debitorselskap som begge eies av et selskap med eierandel som nevnt i første eller annet punktum, anses som nærstående.
 
-*Tilføyd ved forskrift [22 des 2025 nr. 2848](https://lovdata.no/forskrift/2025-12-22-2848) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2860](https://lovdata.no/forskrift/2026-12-15-2860) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 des 2025 nr. 2848](https://lovdata.no/forskrift/2025-12-22-2848) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2860](for-2026-12-15-2860-endr-i-merverdiavgiftsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 4-8. (Opphevet)
 

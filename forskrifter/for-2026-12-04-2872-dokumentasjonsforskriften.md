@@ -18,7 +18,7 @@
 
 (1) Forskriften skal fremme, utvikle og garantere kvalitet i opplærings- eller utdanningstilbud rettet til personer som vil søke om mesterbrev.
 
-(2) Forskriften skal sikre at opplærings- eller utdanningskravet for tildeling av mesterbrev, jf. [forskrift 8. desember 2000 nr. 1280 om tildeling av mesterbrev](for-2000-12-08-1280-forskrift-om-tildeling-av-mesterbrev.md) (tildelingsforskriften) [§ 2 d](for-2000-12-08-1280-forskrift-om-tildeling-av-mesterbrev.md), kan tilfredsstilles ved dokumentasjon av fullført opplæring eller utdanning gjennomført hos opplærings- eller utdanningstilbyder, og godkjent i henhold til [§ 4-1](https://lovdata.no/forskrift/2026-12-04-2872/§4-1) eller [§ 4-2](https://lovdata.no/forskrift/2026-12-04-2872/§4-2).
+(2) Forskriften skal sikre at opplærings- eller utdanningskravet for tildeling av mesterbrev, jf. [forskrift 8. desember 2000 nr. 1280 om tildeling av mesterbrev](for-2000-12-08-1280-forskrift-om-tildeling-av-mesterbrev.md) (tildelingsforskriften) [§ 2 d](for-2000-12-08-1280-forskrift-om-tildeling-av-mesterbrev.md), kan tilfredsstilles ved dokumentasjon av fullført opplæring eller utdanning gjennomført hos opplærings- eller utdanningstilbyder, og godkjent i henhold til [§ 4-1](for-2026-12-04-2872-dokumentasjonsforskriften.md) eller [§ 4-2](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
 ### § 1-2. Krav til studieplaner mv.
 
@@ -34,7 +34,7 @@ c. Faglig fordypning tilpasset det enkelte mesterfaget.
 
 ### § 1-3. Saksbehandlingsregler
 
-(1) Vedtak om generell godkjenning av opplærings- og utdanningstilbud, jf. [§ 4-2](https://lovdata.no/forskrift/2026-12-04-2872/§4-2), skal offentliggjøres på Mesterbrevnemndas nettsider.
+(1) Vedtak om generell godkjenning av opplærings- og utdanningstilbud, jf. [§ 4-2](for-2026-12-04-2872-dokumentasjonsforskriften.md), skal offentliggjøres på Mesterbrevnemndas nettsider.
 
 (2) Dokumentasjon på annet språk enn norsk skal foreligge i norsk oversettelse. Nemnda kan gjøre unntak. Nemnda kan kreve oversettelse av autorisert translatør for vitnemål og karakterutskrifter, eller når det er tvil om oversettelsens riktighet.
 
@@ -44,15 +44,15 @@ c. Faglig fordypning tilpasset det enkelte mesterfaget.
 
 ### § 2-1. Personlig søknad om individuell godkjenning av dokumentasjon
 
-(1) Enhver kan søke Mesterbrevnemnda om godkjenning av dokumentasjon for opplæring eller utdanning som tilfredsstiller kvalitetskravene i [§ 4-1](https://lovdata.no/forskrift/2026-12-04-2872/§4-1), gjennomført og fullført hos en eller flere opplærings- eller utdanningstilbydere.
+(1) Enhver kan søke Mesterbrevnemnda om godkjenning av dokumentasjon for opplæring eller utdanning som tilfredsstiller kvalitetskravene i [§ 4-1](for-2026-12-04-2872-dokumentasjonsforskriften.md), gjennomført og fullført hos en eller flere opplærings- eller utdanningstilbydere.
 
 (2) Vedtak om individuell godkjenning av dokumentasjon må foreligge før det kan fremmes søknad om mesterbrev i henhold til [forskrift 8. desember 2000 nr. 1280 om tildeling av mesterbrev](for-2000-12-08-1280-forskrift-om-tildeling-av-mesterbrev.md) (tildelingsforskriften).
 
-(3) Dersom vedtak om generell godkjenning av dokumentasjon for ett eller flere opplærings- eller utdanningstilbud foreligger, jf. [§ 4-2](https://lovdata.no/forskrift/2026-12-04-2872/§4-2), kan søknad om mesterbrev fremmes direkte, uten personlig søknad om individuell godkjenning etter første ledd.
+(3) Dersom vedtak om generell godkjenning av dokumentasjon for ett eller flere opplærings- eller utdanningstilbud foreligger, jf. [§ 4-2](for-2026-12-04-2872-dokumentasjonsforskriften.md), kan søknad om mesterbrev fremmes direkte, uten personlig søknad om individuell godkjenning etter første ledd.
 
 ### § 2-2. Dokumentasjonskravene
 
-(1) Dokumentasjon offentliggjort eller utstedt av opplærings- eller utdanningstilbyder, jf. [§ 3-1 første](https://lovdata.no/forskrift/2026-12-04-2872/§3-1/ledd/1) og [annet ledd](https://lovdata.no/forskrift/2026-12-04-2872/§3-1/ledd/2), skal vedlegges søknaden. Dokumentasjonen skal
+(1) Dokumentasjon offentliggjort eller utstedt av opplærings- eller utdanningstilbyder, jf. [§ 3-1 første](for-2026-12-04-2872-dokumentasjonsforskriften.md) og [annet ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md), skal vedlegges søknaden. Dokumentasjonen skal
 
 a. identifisere opplærings- eller utdanningstilbyder og
 b. minst angi tilbudets betegnelse og relevante studieplaner og læringsutbyttebeskrivelser utformet i samsvar med kravene i Nasjonalt Kvalifikasjonsrammeverk (NKR) eller tidligere standarder, samt
@@ -62,17 +62,17 @@ c. oppnådde resultater eller vitnemål og tidspunkter for gjennomføring.
 
 a. moduler innen fagområdet bedriftsledelse og
 b. fagområdene faglig ledelse og
-c. faglig fordypning, jf. [§ 1-2](https://lovdata.no/forskrift/2026-12-04-2872/§1-2).
+c. faglig fordypning, jf. [§ 1-2](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
 (3) Søknaden skal fremmes gjennom Mesterbrevnemndas søknadsportal. Gebyr for personlig søknad skal være betalt før den kan tas under behandling.
 
-(4) Mesterbrevnemnda skal innhente utfyllende informasjon som nevnt i [§ 3-1](https://lovdata.no/forskrift/2026-12-04-2872/§3-1) eller [§ 3-2](https://lovdata.no/forskrift/2026-12-04-2872/§3-2) om opplærings- eller utdanningstilbudene som grunnlag for vedtak etter [§ 4-1](https://lovdata.no/forskrift/2026-12-04-2872/§4-1). Kostnader til oversettelse kan kreves dekket.
+(4) Mesterbrevnemnda skal innhente utfyllende informasjon som nevnt i [§ 3-1](for-2026-12-04-2872-dokumentasjonsforskriften.md) eller [§ 3-2](for-2026-12-04-2872-dokumentasjonsforskriften.md) om opplærings- eller utdanningstilbudene som grunnlag for vedtak etter [§ 4-1](for-2026-12-04-2872-dokumentasjonsforskriften.md). Kostnader til oversettelse kan kreves dekket.
 
 ## Kapittel 3. Generell søknad
 
 ### § 3-1. Søknad om generell godkjenning av dokumentasjon
 
-(1) Opplærings- og utdanningstilbydere kan søke om generell godkjenning av dokumentasjon for opplærings- eller utdanningstilbud som tilfredsstiller [§ 4-2](https://lovdata.no/forskrift/2026-12-04-2872/§4-2). Adgangen omfatter tilbydere innenfor eller utenfor det offentlige utdanningssystemet, næringsdrivende og allmennyttige foretak eller institusjoner mv.
+(1) Opplærings- og utdanningstilbydere kan søke om generell godkjenning av dokumentasjon for opplærings- eller utdanningstilbud som tilfredsstiller [§ 4-2](for-2026-12-04-2872-dokumentasjonsforskriften.md). Adgangen omfatter tilbydere innenfor eller utenfor det offentlige utdanningssystemet, næringsdrivende og allmennyttige foretak eller institusjoner mv.
 
 (2) Søker skal være registrert i Enhetsregisteret eller i tilsvarende register i etableringsstaten, og ha til formål å tilby opplæring eller utdanning.
 
@@ -101,7 +101,7 @@ b. status for kvalitetssikringsarbeidet, herunder tiltak, resultater og planer.
 
 ### § 3-2. Søknad om generell godkjenning av dokumentasjon fra akkreditert utdanningstilbyder
 
-(1) Akkreditert utdanningstilbyder kan søke om generell godkjenning av dokumentasjon for utdanningstilbud som tilfredsstiller [§ 4-2](https://lovdata.no/forskrift/2026-12-04-2872/§4-2).
+(1) Akkreditert utdanningstilbyder kan søke om generell godkjenning av dokumentasjon for utdanningstilbud som tilfredsstiller [§ 4-2](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
 (2) Søker skal gi opplysninger om utdanningstilbudets innhold, omfang og nivå, herunder om
 
@@ -115,29 +115,29 @@ c. sensur og klageordninger er innrettet.
 
 ### § 4-1. Vilkår for godkjenning av dokumentasjon – personlig søknad
 
-(1) I vedtak om personlig søknad om godkjenning av dokumentasjon for opplæring eller utdanning skal nemnda bygge på dokumentasjon innsendt av søker, jf. [§ 2-2](https://lovdata.no/forskrift/2026-12-04-2872/§2-2), samt dokumentasjon innhentet av nemnda til oppfyllelse av kravene definert enten i [§ 3-1](https://lovdata.no/forskrift/2026-12-04-2872/§3-1) eller i [§ 3-2](https://lovdata.no/forskrift/2026-12-04-2872/§3-2).
+(1) I vedtak om personlig søknad om godkjenning av dokumentasjon for opplæring eller utdanning skal nemnda bygge på dokumentasjon innsendt av søker, jf. [§ 2-2](for-2026-12-04-2872-dokumentasjonsforskriften.md), samt dokumentasjon innhentet av nemnda til oppfyllelse av kravene definert enten i [§ 3-1](for-2026-12-04-2872-dokumentasjonsforskriften.md) eller i [§ 3-2](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
-(2) Nemnda skal foreta en samlet vurdering av dokumentasjonen, og ta stilling til om den sett i sammenheng med krav til fag- eller svennebrev og krav til praksis i faget er egnet til å garantere at person som søker om mesterbrev tilfredsstiller mesterkvalifikasjonen for faget, jf. [§ 1-2 første ledd](https://lovdata.no/forskrift/2026-12-04-2872/§1-2/ledd/1).
+(2) Nemnda skal foreta en samlet vurdering av dokumentasjonen, og ta stilling til om den sett i sammenheng med krav til fag- eller svennebrev og krav til praksis i faget er egnet til å garantere at person som søker om mesterbrev tilfredsstiller mesterkvalifikasjonen for faget, jf. [§ 1-2 første ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
 ### § 4-2. Vilkår for godkjenning av dokumentasjon – generell søknad
 
-(1) I vedtak om generell søknad om godkjenning av dokumentasjon for opplæring- eller utdanningstilbud skal nemnda bygge på dokumentasjon innsendt av søker til oppfyllelse av kravene definert enten i [§ 3-1](https://lovdata.no/forskrift/2026-12-04-2872/§3-1) eller i [§ 3-2](https://lovdata.no/forskrift/2026-12-04-2872/§3-2).
+(1) I vedtak om generell søknad om godkjenning av dokumentasjon for opplæring- eller utdanningstilbud skal nemnda bygge på dokumentasjon innsendt av søker til oppfyllelse av kravene definert enten i [§ 3-1](for-2026-12-04-2872-dokumentasjonsforskriften.md) eller i [§ 3-2](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
-(2) Nemnda skal foreta en samlet vurdering av dokumentasjonen, og ta stilling til om tilbud sett i sammenheng med krav til fag- eller svennebrev og krav til praksis i faget er egnet til å garantere at person som søker om mesterbrev tilfredsstiller mesterkvalifikasjonen for faget, jf. [§ 1-2 første ledd](https://lovdata.no/forskrift/2026-12-04-2872/§1-2/ledd/1).
+(2) Nemnda skal foreta en samlet vurdering av dokumentasjonen, og ta stilling til om tilbud sett i sammenheng med krav til fag- eller svennebrev og krav til praksis i faget er egnet til å garantere at person som søker om mesterbrev tilfredsstiller mesterkvalifikasjonen for faget, jf. [§ 1-2 første ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
 ### § 4-3. Informasjonsplikt
 
-(1) Tilbyder av generelt godkjent opplærings- eller utdanningstilbud skal informere Mesterbrevnemnda dersom minstekrav i [§ 3-1 fjerde ledd](https://lovdata.no/forskrift/2026-12-04-2872/§3-1/ledd/4) a og b og femte ledd b ikke lenger oppfylles.
+(1) Tilbyder av generelt godkjent opplærings- eller utdanningstilbud skal informere Mesterbrevnemnda dersom minstekrav i [§ 3-1 fjerde ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md) a og b og femte ledd b ikke lenger oppfylles.
 
-(2) Tilbyder skal informere nemnda dersom endringer i studieplaner mv. for et fag, jf. [§ 3-1 tredje ledd](https://lovdata.no/forskrift/2026-12-04-2872/§3-1/ledd/3) a eller [§ 3-2 annet ledd](https://lovdata.no/forskrift/2026-12-04-2872/§3-2/ledd/2) a, gir grunn til tvil om faget fortsatt bidrar til de kunnskaper, ferdigheter eller generelle kompetanse som forutsetningsvis kreves for å oppnå mesterkvalifikasjonen.
+(2) Tilbyder skal informere nemnda dersom endringer i studieplaner mv. for et fag, jf. [§ 3-1 tredje ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md) a eller [§ 3-2 annet ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md) a, gir grunn til tvil om faget fortsatt bidrar til de kunnskaper, ferdigheter eller generelle kompetanse som forutsetningsvis kreves for å oppnå mesterkvalifikasjonen.
 
-(3) Tilbyder skal gjøre informasjon om kvalitetssikringsarbeidet, jf. [§ 3-1 sjette ledd](https://lovdata.no/forskrift/2026-12-04-2872/§3-1/ledd/6), tilgjengelig for nemnda etter anmodning.
+(3) Tilbyder skal gjøre informasjon om kvalitetssikringsarbeidet, jf. [§ 3-1 sjette ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md), tilgjengelig for nemnda etter anmodning.
 
 ### § 4-4. Krav til Mesterbrevnemndas kvalitetssikring
 
-(1) Mesterbrevnemnda skal følge opp generelt godkjente opplærings- eller utdanningstilbud i henhold til et egnet kvalitetssikringssystem, herunder innhente dokumentasjon som nevnt i [§ 3-1](https://lovdata.no/forskrift/2026-12-04-2872/§3-1) og [§ 3-2](https://lovdata.no/forskrift/2026-12-04-2872/§3-2).
+(1) Mesterbrevnemnda skal følge opp generelt godkjente opplærings- eller utdanningstilbud i henhold til et egnet kvalitetssikringssystem, herunder innhente dokumentasjon som nevnt i [§ 3-1](for-2026-12-04-2872-dokumentasjonsforskriften.md) og [§ 3-2](for-2026-12-04-2872-dokumentasjonsforskriften.md).
 
-(2) Vedtak om generell godkjenning skal trekkes tilbake, dersom vilkårene i [§ 4-2 annet ledd](https://lovdata.no/forskrift/2026-12-04-2872/§4-2/ledd/2) ikke lenger er oppfylt. Tilbyder skal gis anledning til å redegjøre for når og hvordan forholdene kan bringes i orden igjen, og kan gis inntil to år for å oppfylle krav.
+(2) Vedtak om generell godkjenning skal trekkes tilbake, dersom vilkårene i [§ 4-2 annet ledd](for-2026-12-04-2872-dokumentasjonsforskriften.md) ikke lenger er oppfylt. Tilbyder skal gis anledning til å redegjøre for når og hvordan forholdene kan bringes i orden igjen, og kan gis inntil to år for å oppfylle krav.
 
 (3) Tilbyder skal straks informere opplærings- og utdanningssøkere om frist etter annet ledd og om tilbyders tiltak.
 

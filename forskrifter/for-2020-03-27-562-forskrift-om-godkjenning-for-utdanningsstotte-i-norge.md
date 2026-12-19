@@ -26,7 +26,7 @@ Det gjøres unntak fra kravet om varighet for grunnutdanning for yrkessjåfør o
 
 Hvis en utdanning ikke lenger oppfyller vilkårene for godkjenning, har søkeren rett til lån og stipend ut påbegynt semester. Et høstsemester varer normalt fra 16. august til 15. januar, og et vårsemester fra 16. januar til 15. juni.
 
-***Endres** ved forskrift [16 des 2026 nr. 2915](https://lovdata.no/forskrift/2026-12-16-2915) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [16 des 2026 nr. 2915](for-2026-12-16-2915-forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstotte-i-norge.md) (i kraft 1 jan 2027).*
 
 ## § 3. Krav om godkjenning etter en utdanningslov
 
@@ -40,7 +40,7 @@ Utdanning etter [universitets- og høyskoleloven](https://lovdata.no/lov/2005-04
 
 Utdanning som tilsvarer universitets- og høyskoleutdanning ved offentlige utdanningsinstitusjoner eller som følger læreplaner for videregående opplæring ved nettskoler eller studieforbund som er godkjent etter voksenopplæringsloven, godkjennes for utdanningsstøtte. Utdanningen skal føre frem til eksamen.
 
-*Endret ved forskrifter [24 mars 2021 nr. 1027](https://lovdata.no/forskrift/2021-03-24-1027), [4 mars 2024 nr. 377](https://lovdata.no/forskrift/2024-03-04-377) (i kraft 15 april 2024, med virkning fra 16 aug 2024). **Endres** ved forskrift [16 des 2026 nr. 2915](https://lovdata.no/forskrift/2026-12-16-2915) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [24 mars 2021 nr. 1027](https://lovdata.no/forskrift/2021-03-24-1027), [4 mars 2024 nr. 377](https://lovdata.no/forskrift/2024-03-04-377) (i kraft 15 april 2024, med virkning fra 16 aug 2024). **Endres** ved forskrift [16 des 2026 nr. 2915](for-2026-12-16-2915-forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstotte-i-norge.md) (i kraft 1 jan 2027).*
 
 ## § 4. Andre utdanninger som godkjennes
 

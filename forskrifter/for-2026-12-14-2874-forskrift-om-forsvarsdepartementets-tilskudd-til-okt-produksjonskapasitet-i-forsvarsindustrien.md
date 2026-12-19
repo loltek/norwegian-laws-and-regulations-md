@@ -40,7 +40,7 @@ d. utgjør en ubetydelig risiko for at nasjonale sikkerhetsinteresser blir truet
 
 Det kan gis tilskudd til prosjekter som
 
-a. ivaretar formålet i [§ 1](https://lovdata.no/forskrift/2026-12-14-2874/§1)
+a. ivaretar formålet i [§ 1](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md)
 b. bidrar til økt produksjonskapasitet ved å utløse prosjekter som ellers ikke ville blitt realisert med samme omfang, kvalitet og hurtighet
 c. bidrar til å utvikle eller øke produksjonskapasitet i Norge for forsvarsmateriell innenfor én eller flere av følgende kategorier i prioritert rekkefølge:
    i. luftvern
@@ -60,10 +60,10 @@ Tilskudd etter denne forskriften kan kombineres med støtte fra EU-midler, likev
 
 ### § 6. Hvordan søknaden blir vurdert
 
-Ved vurderingen av om det skal tildeles tilskudd skal det blant annet legges vekt på prosjektets evne til måloppnåelse etter [§ 1](https://lovdata.no/forskrift/2026-12-14-2874/§1), og om prosjektet
+Ved vurderingen av om det skal tildeles tilskudd skal det blant annet legges vekt på prosjektets evne til måloppnåelse etter [§ 1](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md), og om prosjektet
 
 a. har relevans og betydning for norsk og alliert forsvarsevne
-b. kvalifiserer til tilskudd gjennom europeiske tilskuddsordninger og fremmer samarbeid med industri i andre europeiske land innen prioriterte områder som oppført i [§ 5 første ledd bokstav c](https://lovdata.no/forskrift/2026-12-14-2874/§5/ledd/1/bokstav/c).
+b. kvalifiserer til tilskudd gjennom europeiske tilskuddsordninger og fremmer samarbeid med industri i andre europeiske land innen prioriterte områder som oppført i [§ 5 første ledd bokstav c](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md).
 c. bidrar til betydelig økning i produksjonskapasitet og realiserer denne innen kortest mulig tid
 d. styrker strategiske verdikjeder og samspill i industrien mellom små, mellomstore og store bedrifter i Norge, reduserer hindringer i innkjøp og produksjon, og bidrar til redusert sårbarhet og økt nasjonal robusthet
 e. har en realistisk og troverdig leveringsplan som gir tillit til prosjektets kvalitet, fremdriftsplan, evne til å håndtere risiko og kan gjennomføres innenfor angitte rammer
@@ -81,7 +81,7 @@ En søknad om tilskudd skal angi
 a. foretakets navn, organisasjonsnummer og kontonummer
 b. navn, telefonnummer og e-postadresse til foretakets kontaktperson for søknaden
 c. beløpet det søkes om
-d. hvilken kategori i [§ 5 første ledd bokstav c](https://lovdata.no/forskrift/2026-12-14-2874/§5/ledd/1/bokstav/c) prosjektet faller inn under.
+d. hvilken kategori i [§ 5 første ledd bokstav c](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md) prosjektet faller inn under.
 
 Følgende dokumentasjon skal legges ved søknaden
 
@@ -100,7 +100,7 @@ h. signert erklæring som bekrefter at søker har gjort seg kjent med, akseptere
 
 Søknad om tilskudd skal være sendt innen den fristen som fremgår av utlysningen.
 
-Statusrapport etter [§ 11 første ledd](https://lovdata.no/forskrift/2026-12-14-2874/§11/ledd/1) skal være sendt innen 1. juni året etter tildelingsåret eller innen den frist som er angitt i tilskuddsbrevet. Avsluttende rapport etter [§ 11 tredje ledd](https://lovdata.no/forskrift/2026-12-14-2874/§11/ledd/3) skal være sendt innen seks måneder etter at prosjektet er avsluttet.
+Statusrapport etter [§ 11 første ledd](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md) skal være sendt innen 1. juni året etter tildelingsåret eller innen den frist som er angitt i tilskuddsbrevet. Avsluttende rapport etter [§ 11 tredje ledd](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md) skal være sendt innen seks måneder etter at prosjektet er avsluttet.
 
 I tilfeller der søkeren forhindres fra å overholde fristene grunnet forhold utenfor søkerens kontroll og som søkeren ikke med rimelighet kunne ventes å ha overvunnet følgene av, kan Forsvarsmateriell behandle søknader som er sendt inn etter fristen.
 
@@ -132,7 +132,7 @@ Når prosjektet er avsluttet, skal tilskuddsmottaker sende Forsvarsmateriell en 
 
 ### § 12. Ubenyttede tilskuddsmidler
 
-Har tilskuddsmottaker ikke benyttet hele tilskuddet når prosjektet er avsluttet, skal mottakeren uten ugrunnet opphold og senest innen rapporteringsfristen etter [§ 8](https://lovdata.no/forskrift/2026-12-14-2874/§8) underrette Forsvarsmateriell om dette.
+Har tilskuddsmottaker ikke benyttet hele tilskuddet når prosjektet er avsluttet, skal mottakeren uten ugrunnet opphold og senest innen rapporteringsfristen etter [§ 8](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md) underrette Forsvarsmateriell om dette.
 
 Ubenyttede tilskuddsmidler skal etter prosjektets avslutning tilbakeføres til Forsvarsmateriell uten ugrunnet opphold og i samsvar med instruksene i tilskuddsbrevet.
 
@@ -161,10 +161,10 @@ Tilskuddsmottaker skal uten ugrunnet opphold samarbeide fullt ut med Forsvarsmat
 
 Forsvarsmateriell kan helt eller delvis stanse eller holde tilbake utbetaling av tilskudd, kreve helt eller delvis et utbetalt tilskudd tilbakebetalt, eller helt eller delvis avslå søknad om fremtidige tilskudd etter denne forskriften dersom
 
-a. tilskuddsmottaker har brutt opplysningsplikten i [§ 9](https://lovdata.no/forskrift/2026-12-14-2874/§9) eller [§ 13](https://lovdata.no/forskrift/2026-12-14-2874/§13)
+a. tilskuddsmottaker har brutt opplysningsplikten i [§ 9](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md) eller [§ 13](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md)
 b. tilskuddet ikke blir benyttet i samsvar med betingelsene og vilkårene for tilskuddet
-c. tilskuddsmottaker unnlater å sende inn eller sender inn mangelfull rapport etter [§ 11](https://lovdata.no/forskrift/2026-12-14-2874/§11)
-d. tilskuddsmottaker unnlater å medvirke eller legge til rette for tilsyn og kontroll etter [§ 13](https://lovdata.no/forskrift/2026-12-14-2874/§13).
+c. tilskuddsmottaker unnlater å sende inn eller sender inn mangelfull rapport etter [§ 11](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md)
+d. tilskuddsmottaker unnlater å medvirke eller legge til rette for tilsyn og kontroll etter [§ 13](for-2026-12-14-2874-forskrift-om-forsvarsdepartementets-tilskudd-til-okt-produksjonskapasitet-i-forsvarsindustrien.md).
 
 ## Kapittel 6. Ikrafttredelse
 

@@ -1726,11 +1726,11 @@ Tabell: Bygningsdeler
 | 25 | Dekker |
 | 26 | Yttertak |
 
-*Tilføyd ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2880](https://lovdata.no/forskrift/2026-12-15-2880) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2880](for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17.md) (i kraft 1 jan 2027).*
 
 ### § 17-2. Grenseverdier for klimagassutslipp fra materialer
 
-***Tilføyes** ved forskrift [15 des 2026 nr. 2880](https://lovdata.no/forskrift/2026-12-15-2880) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [15 des 2026 nr. 2880](for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 18. Ikrafttredelse og overgangsbestemmelser
 

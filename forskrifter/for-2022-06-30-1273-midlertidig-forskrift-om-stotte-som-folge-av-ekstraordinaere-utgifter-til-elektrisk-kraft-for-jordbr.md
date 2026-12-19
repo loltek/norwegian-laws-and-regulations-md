@@ -75,7 +75,7 @@ Støtten kan gis for forbruk inntil 20 000 kWt per foretak per måned. Fra og me
 
 Som stønadsgrunnlag etter første ledd benyttes gjennomsnittlig månedlig elspotpris for hvert prisområde. Prisen skal beregnes som et aritmetisk gjennomsnitt av alle timepriser.
 
-*Endret ved forskrifter [23 nov 2022 nr. 2004](https://lovdata.no/forskrift/2022-11-23-2004), [25 jan 2023 nr. 89](https://lovdata.no/forskrift/2023-01-25-89), [21 aug 2023 nr. 1346](https://lovdata.no/forskrift/2023-08-21-1346), [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](https://lovdata.no/forskrift/2026-12-15-2862) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [23 nov 2022 nr. 2004](https://lovdata.no/forskrift/2022-11-23-2004), [25 jan 2023 nr. 89](https://lovdata.no/forskrift/2023-01-25-89), [21 aug 2023 nr. 1346](https://lovdata.no/forskrift/2023-08-21-1346), [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](for-2026-12-15-2862-forskrift-om-endring-i-midlertidig-forskrift-om-stotte-som-folge-av-ekstraordinaere-utgifter-til-ele.md) (i kraft 1 jan 2027).*
 
 ## § 6. Utmåling av støtte til veksthusforetak
 
@@ -95,7 +95,7 @@ For forbruk fra og med januar 2026 beregnes støttebeløp etter følgende formel
 
 $$(\text{foretakets faktiske kostnader per kWt} - \text{77 øre per kWt eksklusive merverdiavgift}) \cdot 0{,}80 \cdot 1{,}25 \cdot \text{antall kWt forbruk}$$
 
-*Endret ved forskrifter [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](https://lovdata.no/forskrift/2026-12-15-2862) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [14 des 2023 nr. 2035](https://lovdata.no/forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](https://lovdata.no/forskrift/2024-01-11-58), [18 des 2024 nr. 3312](https://lovdata.no/forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](https://lovdata.no/forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](for-2026-12-15-2862-forskrift-om-endring-i-midlertidig-forskrift-om-stotte-som-folge-av-ekstraordinaere-utgifter-til-ele.md) (i kraft 1 jan 2027).*
 
 ## § 7. Utmåling av støtte til vanningslag
 

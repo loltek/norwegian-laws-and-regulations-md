@@ -71,7 +71,7 @@ Nettselskapet skal informere om hvordan nettkunden kan bestille ordning for sikr
 
 Nettselskapet kan åpne for bestilling av ordning for sikring av strømpris etter at referansepris er vedtatt og før referanseprisen trer i kraft.
 
-***Endres** ved forskrift [15 des 2026 nr. 2868](https://lovdata.no/forskrift/2026-12-15-2868) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [15 des 2026 nr. 2868](for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris.md) (i kraft 1 jan 2027).*
 
 ### § 6. Nærmere om bestillingsskjema
 
@@ -119,7 +119,7 @@ Ved bindingstidens utløp, er ikke lenger nettkundens målepunkt bundet til ordn
 
 Referansepris for perioden 1. oktober 2025 til 31. desember 2026 er 40 øre per kWh, eksklusiv merverdiavgift.
 
-***Endres** ved forskrift [15 des 2026 nr. 2868](https://lovdata.no/forskrift/2026-12-15-2868) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [15 des 2026 nr. 2868](for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris.md) (i kraft 1 jan 2027).*
 
 ### § 11. Beregning av prissikringsverdi og prissikringsbeløp
 

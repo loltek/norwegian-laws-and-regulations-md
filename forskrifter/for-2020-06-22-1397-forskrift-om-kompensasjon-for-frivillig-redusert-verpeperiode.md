@@ -41,7 +41,7 @@ Omsetningsrådet forhåndsfastsetter intervall for kompensasjonssatsen, og Nortu
 
 Deltakelse i tiltaket forutsetter at det i tillegg til ukene med opphold som legges til grunn ved beregning av kompensasjonsbeløpet, skal være minimum åtte ukers opphold frem til avløsende innsett vil nå 20 ukers alder.
 
-*Endret ved forskrifter [12 nov 2020 nr. 3310](https://lovdata.no/forskrift/2020-11-12-3310) (i kraft 1 jan 2021), [4 nov 2021 nr. 3423](https://lovdata.no/forskrift/2021-11-04-3423) (i kraft 1 jan 2022), [20 april 2023 nr. 622](https://lovdata.no/forskrift/2023-04-20-622), [20 april 2023 nr. 623](https://lovdata.no/forskrift/2023-04-20-623), [7 nov 2024 nr. 3065](https://lovdata.no/forskrift/2024-11-07-3065) (i kraft 1 jan 2025), [8 des 2025 nr. 2461](https://lovdata.no/forskrift/2025-12-08-2461) (i kraft 1 jan 2026). **Endres** ved forskrift [9 nov 2026 nr. 2871](https://lovdata.no/forskrift/2026-11-09-2871) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [12 nov 2020 nr. 3310](https://lovdata.no/forskrift/2020-11-12-3310) (i kraft 1 jan 2021), [4 nov 2021 nr. 3423](https://lovdata.no/forskrift/2021-11-04-3423) (i kraft 1 jan 2022), [20 april 2023 nr. 622](https://lovdata.no/forskrift/2023-04-20-622), [20 april 2023 nr. 623](https://lovdata.no/forskrift/2023-04-20-623), [7 nov 2024 nr. 3065](https://lovdata.no/forskrift/2024-11-07-3065) (i kraft 1 jan 2025), [8 des 2025 nr. 2461](https://lovdata.no/forskrift/2025-12-08-2461) (i kraft 1 jan 2026). **Endres** ved forskrift [9 nov 2026 nr. 2871](for-2026-11-09-2871-forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode.md) (i kraft 1 jan 2027).*
 
 ## § 5. Søknad, frister og dokumentasjon
 
@@ -61,7 +61,7 @@ Etter at redusert verpeperiode er utført skal eggpakkeriet også sende følgend
 - dokumentasjon på at leveransene er opphørt og
 - dokumentasjon på at hønene er avlivet skal inneholde faktura over kvantum levert til avliving.
 
-*Endret ved forskrift [20 april 2023 nr. 623](https://lovdata.no/forskrift/2023-04-20-623). **Endres** ved forskrift [9 nov 2026 nr. 2871](https://lovdata.no/forskrift/2026-11-09-2871) (i kraft 1 jan 2027).*
+*Endret ved forskrift [20 april 2023 nr. 623](https://lovdata.no/forskrift/2023-04-20-623). **Endres** ved forskrift [9 nov 2026 nr. 2871](for-2026-11-09-2871-forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode.md) (i kraft 1 jan 2027).*
 
 ## § 6. Administrasjon, dispensasjon og klage
 

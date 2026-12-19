@@ -20,14 +20,14 @@ Det er forbudt å drive fiske og fangst med fartøy som fører britisk flagg i N
 
 ### § 2. Kvoter nord for 62° N
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-16-2912/§1) har fartøy som fører britisk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
+Uten hinder av forbudet i [§ 1](for-2026-12-16-2912-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-britisk-flagg-i-norges-okonomiske-sone-i-2027.md) har fartøy som fører britisk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
 
 a. 1 100 tonn torsk
-b. 255 tonn andre arter som bifangst, herunder bifangst av uer og blåkveite jf. [§§ 4](https://lovdata.no/forskrift/2026-12-16-2912/§4) og [5](https://lovdata.no/forskrift/2026-12-16-2912/§5). Denne kvoten kan bare fiskes som bifangst i fisket etter torsk.
+b. 255 tonn andre arter som bifangst, herunder bifangst av uer og blåkveite jf. [§§ 4](for-2026-12-16-2912-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-britisk-flagg-i-norges-okonomiske-sone-i-2027.md) og [5](for-2026-12-16-2912-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-britisk-flagg-i-norges-okonomiske-sone-i-2027.md). Denne kvoten kan bare fiskes som bifangst i fisket etter torsk.
 
 ### § 3. Soneadgang ved fisket etter norsk vårgytende sild
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-16-2912/§1) har fartøy som fører britisk flagg adgang til å fiske 11 466 tonn av Storbritannias kvote av norsk vårgytende sild i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene.
+Uten hinder av forbudet i [§ 1](for-2026-12-16-2912-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-britisk-flagg-i-norges-okonomiske-sone-i-2027.md) har fartøy som fører britisk flagg adgang til å fiske 11 466 tonn av Storbritannias kvote av norsk vårgytende sild i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene.
 
 ### § 4. Bifangst av uer
 
@@ -41,7 +41,7 @@ Ved fiske etter andre fiskeslag er det tillatt å ha inntil 7 % bifangst av blå
 
 ### § 6. Soneadgang ved fiske etter bunnfisk
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-16-2912/§1) har fartøy som fører britisk flagg adgang til å fiske 20 000 tonn av Storbritannias bunnfiskkvoter i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene, utenom Skagerrak.
+Uten hinder av forbudet i [§ 1](for-2026-12-16-2912-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-britisk-flagg-i-norges-okonomiske-sone-i-2027.md) har fartøy som fører britisk flagg adgang til å fiske 20 000 tonn av Storbritannias bunnfiskkvoter i Norges økonomiske sone sør for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene, utenom Skagerrak.
 
 Adgangen nevnt i første ledd inkluderer uunngåelig bifangst av sjøkreps i et direktefiske etter bunnfisk med stormasket trål med en minste maskevidde på 120 mm.
 

@@ -97,7 +97,7 @@ Strømstønad til fjernvarmekunder skal beregnes etter [lov om Norgespris og str
 
 For forbruk fra og med 1. oktober 2025 til og med 31. desember 2025, er terskelverdien 75 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent. For forbruk fra og med 1. januar 2026 til og med 31. desember 2026, er terskelverdien 77 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent.
 
-*Endret ved forskrift [18 des 2025 nr. 2720](https://lovdata.no/forskrift/2025-12-18-2720) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2908](https://lovdata.no/forskrift/2026-12-15-2908) (i kraft 1 jan 2027).*
+*Endret ved forskrift [18 des 2025 nr. 2720](https://lovdata.no/forskrift/2025-12-18-2720) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
 
 ### § 10. Forbrukstak
 
@@ -156,7 +156,7 @@ Kunder som ikke har mulighet til å benytte elektronisk ID og bestille ordning f
 
 Spesifikasjoner for fjernvarmeselskapets bestillingsskjema kan fastsettes av Norges vassdrags- og energidirektorat.
 
-***Endres** ved forskrift [15 des 2026 nr. 2908](https://lovdata.no/forskrift/2026-12-15-2908) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
 
 ### § 16. Bekreftelse på bestilling av ordning for sikring av fjernvarmepris
 
@@ -192,7 +192,7 @@ Ved bindingstidens utløp, er ikke lenger kundens energimåler bundet til ordnin
 
 For perioden 1. oktober 2025 til 31. desember 2026, skal referanseprisen være 40 øre per kWh eksklusiv merverdiavgift.
 
-***Endres** ved forskrift [15 des 2026 nr. 2908](https://lovdata.no/forskrift/2026-12-15-2908) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
 
 ### § 20. Beregning av prissikringsverdi og prissikringsbeløp
 

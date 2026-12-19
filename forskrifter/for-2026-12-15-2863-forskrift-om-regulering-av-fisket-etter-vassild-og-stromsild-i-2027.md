@@ -16,7 +16,7 @@ Det er forbudt for norske fartøy å fiske og lande vassild og strømsild i 2027
 
 ## § 2. Totalkvote
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-15-2863/§1) kan norske fartøy med adgang til å delta, fiske og lande inntil 14 463 tonn vassild i Norges territorialfarvann og økonomiske sone nord for 62° N og sør for en linje trukket mellom Myken fyr og posisjon 67° 30 N og 9° 10 Ø. Av dette kvantum avsettes 20 tonn til forsknings- og undervisningskvote.
+Uten hinder av forbudet i [§ 1](for-2026-12-15-2863-forskrift-om-regulering-av-fisket-etter-vassild-og-stromsild-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande inntil 14 463 tonn vassild i Norges territorialfarvann og økonomiske sone nord for 62° N og sør for en linje trukket mellom Myken fyr og posisjon 67° 30 N og 9° 10 Ø. Av dette kvantum avsettes 20 tonn til forsknings- og undervisningskvote.
 
 ## § 3. Kvotefleksibilitet over årsskiftet på totalkvoten
 
@@ -24,7 +24,7 @@ Dersom totalkvoten overfiskes, kan Fiskeridirektoratet belaste totalkvoten det p
 
 Dersom totalkvoten ikke er oppfisket ved kvoteårets slutt, kan Fiskeridirektoratet godskrive inntil 10 % av denne totalkvoten til det påfølgende kvoteåret.
 
-Totalkvoten angitt i [§ 2](https://lovdata.no/forskrift/2026-12-15-2863/§2) er ikke justert for eventuelle overføringer av kvantum mellom kvoteår.
+Totalkvoten angitt i [§ 2](for-2026-12-15-2863-forskrift-om-regulering-av-fisket-etter-vassild-og-stromsild-i-2027.md) er ikke justert for eventuelle overføringer av kvantum mellom kvoteår.
 
 ## § 4. Åpningsdato
 

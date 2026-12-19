@@ -327,7 +327,7 @@ De ansvarlige etter første ledd skal gjennomføre drivstoffkontroll etter gjeld
 
 De ansvarlige etter første ledd skal innen 31. mars hvert år rapportere resultatene av forrige års drivstoffkontroll til Miljødirektoratet.
 
-*Endret ved [forskrifter 22 sep 2005 nr. 1073](https://lovdata.no/forskrift/2005-09-22-1073), [9 des 2007 nr. 1788](https://lovdata.no/forskrift/2007-12-09-1788) (i kraft 1 april 2008), [17 nov 2011 nr. 1113](https://lovdata.no/forskrift/2011-11-17-1113), [9 jan 2012 nr. 23](https://lovdata.no/forskrift/2012-01-09-23), [15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), [2 nov 2015 nr. 1261](https://lovdata.no/forskrift/2015-11-02-1261). **Endres** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 22 sep 2005 nr. 1073](https://lovdata.no/forskrift/2005-09-22-1073), [9 des 2007 nr. 1788](https://lovdata.no/forskrift/2007-12-09-1788) (i kraft 1 april 2008), [17 nov 2011 nr. 1113](https://lovdata.no/forskrift/2011-11-17-1113), [9 jan 2012 nr. 23](https://lovdata.no/forskrift/2012-01-09-23), [15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), [2 nov 2015 nr. 1261](https://lovdata.no/forskrift/2015-11-02-1261). **Endres** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 2-21. Krav til klimagassreduksjon fra drivstoff
 
@@ -1557,13 +1557,13 @@ For ileggelse av overtredelsesgebyr gjelder bestemmelsene i kapittel 6b.
 
 ## Kapittel 3. Omsetningskrav for biodrivstoff og bærekraftskriterier for biodrivstoff og flytende biobrensel
 
-*Kapitlet opphevet ved [forskrift 17 nov 2011 nr. 1113](https://lovdata.no/forskrift/2011-11-17-1113), tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrift [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). Kapittelet **oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Kapitlet opphevet ved [forskrift 17 nov 2011 nr. 1113](https://lovdata.no/forskrift/2011-11-17-1113), tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrift [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). Kapittelet **oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-1. Formål
 
 Formålet med kapittelet er å fremme omsetning av biodrivstoff og å fremme bærekraft for biodrivstoff og flytende biobrensler.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 30 april 2019 nr. 555](https://lovdata.no/forskrift/2019-04-30-555) (i kraft 1 jan 2020), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 30 april 2019 nr. 555](https://lovdata.no/forskrift/2019-04-30-555) (i kraft 1 jan 2020), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-2. Definisjoner
 
@@ -1590,7 +1590,7 @@ r. *spesialskip til oppdrag på kontinentalsokkelen:* som definert i [særavgift
 s. *offentlige fartøy som ikke er i næring:* fartøy som brukes i offentlig virksomhet, herunder militære fartøy.
 t. *videreforhandler:* den som videreselger drivstoff eller brensel fra omsetter og som håndterer drivstoffet eller brenselet fysisk.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-3. Krav til omsetning av biodrivstoff til veitrafikk
 
@@ -1608,13 +1608,13 @@ Fra og med 1. januar 2027 skal følgende volumprosenter gjelde:
 - Delkravet i andre ledd bokstav a er minst 14,5 volumprosent.
 - Delkravet i andre ledd bokstav b er minst 2 volumprosent.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 26 juni 2015 nr. 809](https://lovdata.no/forskrift/2015-06-26-809) (i kraft 1 okt 2015), [27 okt 2016 nr. 1255](https://lovdata.no/forskrift/2016-10-27-1255) (i kraft 1 jan 2017), [8 sep 2017 nr. 1372](https://lovdata.no/forskrift/2017-09-08-1372) (i kraft 1 okt 2017), [21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731) (se denne for overgangsbestemmelser), [17 juni 2020 nr. 1221](https://lovdata.no/forskrift/2020-06-17-1221) (i kraft 1 juli 2020), [24 sep 2020 nr. 1944](https://lovdata.no/forskrift/2020-09-24-1944), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [20 des 2023 nr. 2305](https://lovdata.no/forskrift/2023-12-20-2305) (i kraft 1 jan 2024), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 26 juni 2015 nr. 809](https://lovdata.no/forskrift/2015-06-26-809) (i kraft 1 okt 2015), [27 okt 2016 nr. 1255](https://lovdata.no/forskrift/2016-10-27-1255) (i kraft 1 jan 2017), [8 sep 2017 nr. 1372](https://lovdata.no/forskrift/2017-09-08-1372) (i kraft 1 okt 2017), [21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731) (se denne for overgangsbestemmelser), [17 juni 2020 nr. 1221](https://lovdata.no/forskrift/2020-06-17-1221) (i kraft 1 juli 2020), [24 sep 2020 nr. 1944](https://lovdata.no/forskrift/2020-09-24-1944), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [20 des 2023 nr. 2305](https://lovdata.no/forskrift/2023-12-20-2305) (i kraft 1 jan 2024), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-3a. Krav til omsetning av biodrivstoff til luftfart
 
 Omsetter av flytende drivstoff til luftfart skal sørge for at minst 2 volumprosent av totalt omsatt mengde flytende drivstoff per år består av avansert biodrivstoff eller biodrivstoff fremstilt av råstoff på listen i vedlegg V, del B. Drivstoff som omsettes til flygninger utført av militært luftfartøy omfattes ikke av kravet.
 
-*Tilføyd ved [forskrift 30 april 2019 nr. 555](https://lovdata.no/forskrift/2019-04-30-555) (i kraft 1 jan 2020), endret ved forskrifter [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023, tidligere § 3-4a), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 30 april 2019 nr. 555](https://lovdata.no/forskrift/2019-04-30-555) (i kraft 1 jan 2020), endret ved forskrifter [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023, tidligere § 3-4a), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-3b. Krav til omsetning av biodrivstoff og biobrensel til sjøfart
 
@@ -1629,7 +1629,7 @@ Fra og med 1. januar 2027 skal følgende volumprosenter gjelde:
 
 Kravene i første og andre ledd gjelder ikke flytende drivstoff og flytende brensler som går til fartøy i utenriks fart, som definert i [særavgiftsforskriften § 4-4-1 (3)](for-2001-12-11-1451-forskrift-om-saeravgifter.md).
 
-*Tilføyd ved forskrift [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), endret ved forskrifter [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), endret ved forskrifter [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-3c. Krav til omsetning av biodrivstoff og biobrensel til andre formål
 
@@ -1650,7 +1650,7 @@ a. Bensin
 b. Tungdestillat (gassolje med tåkepunkt over 5 °C)
 c. Tungolje (mineralolje som inneholder destillasjonsrest).
 
-*Tilføyd ved forskrift [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), endret ved forskrifter [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023, tidligere § 3-3b), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), endret ved forskrifter [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023, tidligere § 3-3b), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-3d. Krav til dokumentasjon på omsetning av flytende drivstoff og flytende brensler til sjøfart
 
@@ -1664,7 +1664,7 @@ Ved omsetning av flytende drivstoff eller flytende brensler til spesialskip til 
 
 Ved salg via videreforhandler gjelder [§ 3-3e](for-2004-06-01-922-produktforskriften.md). Omsettere og videreforhandlere som selger drivstoff eller brensel via én eller flere videreforhandlere skal, på forespørsel fra Miljødirektoratet, oppgi hvilke videreforhandlere de har solgt til det foregående året.
 
-*Tilføyd ved forskrift [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), endret ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), endret ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-3e. Krav til dokumentasjon på omsetning av flytende drivstoff og flytende brensler til sjøfart ved salg via videreforhandlere
 
@@ -1672,7 +1672,7 @@ Ved salg via én eller flere videreforhandlere, skal videreforhandleren som selg
 
 Videreforhandleren som selger til sluttbruk skal gi omsetter erklæring som nevnt i [§ 3-3d første ledd](for-2004-06-01-922-produktforskriften.md), enten direkte eller via øvrige videreforhandlere. Alle videreforhandlere er ansvarlige for å gi videre riktige og fullstendige opplysninger, og for å legge frem dokumentasjon for Miljødirektoratet på forespørsel.
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-4. Samlet oppfyllelse og fleksibilitet mellom omsetningskrav
 
@@ -1680,7 +1680,7 @@ Omsetningskravene i [§ 3-3](for-2004-06-01-922-produktforskriften.md), [§ 3-3a
 
 Ved omsetning av biodrivstoff utover omsetningskravet i [§ 3-3](for-2004-06-01-922-produktforskriften.md) kan overskytende volum avansert biodrivstoff og avansert flytende biobrensel og biodrivstoff og flytende biobrensel fremstilt av råstoff på listen i vedlegg V, del B, medregnes i oppfyllelsen av omsetningskravet i [§ 3-3c](for-2004-06-01-922-produktforskriften.md), og motsatt. Dette kan gjøres av den enkelte omsetter selv eller i samarbeid med andre omsettere.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 27 okt 2016 nr. 1255](https://lovdata.no/forskrift/2016-10-27-1255) (i kraft 1 jan 2017), [8 sep 2017 nr. 1372](https://lovdata.no/forskrift/2017-09-08-1372) (i kraft 1 okt 2017), [21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731) (se denne for overgangsbestemmelse), [17 juni 2020 nr. 1221](https://lovdata.no/forskrift/2020-06-17-1221) (i kraft 1 juli 2020), [24 sep 2020 nr. 1944](https://lovdata.no/forskrift/2020-09-24-1944), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 27 okt 2016 nr. 1255](https://lovdata.no/forskrift/2016-10-27-1255) (i kraft 1 jan 2017), [8 sep 2017 nr. 1372](https://lovdata.no/forskrift/2017-09-08-1372) (i kraft 1 okt 2017), [21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731) (se denne for overgangsbestemmelse), [17 juni 2020 nr. 1221](https://lovdata.no/forskrift/2020-06-17-1221) (i kraft 1 juli 2020), [24 sep 2020 nr. 1944](https://lovdata.no/forskrift/2020-09-24-1944), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [25 sep 2023 nr. 1516](https://lovdata.no/forskrift/2023-09-25-1516) (i kraft 1 okt 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-5. Krav til oppfyllelse av bærekraftskriterier
 
@@ -1691,13 +1691,13 @@ b. er omfattet av økonomiske støtteordninger skal, uavhengig av råstoffets op
 
 Biodrivstoff og flytende biobrensel produsert av avfall og rester, med unntak av rester fra jordbruk, akvakultur, fiskeri og skogbruk, skal bare oppfylle kravet til reduksjon av klimagassutslipp i [§ 3-6](for-2004-06-01-922-produktforskriften.md).
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrifter [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrifter [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-6. Krav til reduksjon av klimagassutslipp
 
 Bruk av biodrivstoff og flytende biobrensel som er omfattet av [§ 3-5](for-2004-06-01-922-produktforskriften.md) skal medføre en reduksjon i utslipp av klimagasser på minst 35 % i forhold til standardverdier for fossilt drivstoff og brensel, jf. vedlegg II, del C, punkt 19. Fra 1. januar 2018 skal utslippsreduksjonen være minst 50 %. Biodrivstoff og flytende biobrensel som er omfattet av [§ 3-5](for-2004-06-01-922-produktforskriften.md) og som er produsert på anlegg med produksjonsoppstart 5. oktober 2015 eller senere skal ha en klimagassreduksjon på minst 60 % fra 1. januar 2017. Reduksjon i klimagasser skal beregnes etter metode som beskrevet i vedlegg I, II og IV.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 27 okt 2016 nr. 1255](https://lovdata.no/forskrift/2016-10-27-1255) (i kraft 1 jan 2017), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 27 okt 2016 nr. 1255](https://lovdata.no/forskrift/2016-10-27-1255) (i kraft 1 jan 2017), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-7. Arealkriterier for biodiversitet
 
@@ -1713,7 +1713,7 @@ c. gressmark med stort biologisk mangfold som er
 
 Ved anvendelsen av første ledd bokstav c skal [EØS-avtalens vedlegg II kapittel XVII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXVII) nr. 6d (forordning [(EU) nr. 1307/2014](https://lovdata.no/eu/32014r1307)) gjelde som forskrift med de tilpasninger som følger av [vedlegg II kapittel XVII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXVII), protokoll 1 til avtalen og avtalen for øvrig. Forordningens artikkel 2 skal ikke gjelde for gressmark som ligger innenfor EFTA-statenes territorium.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 7 nov 2017 nr. 1734](https://lovdata.no/forskrift/2017-11-07-1734), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 7 nov 2017 nr. 1734](https://lovdata.no/forskrift/2017-11-07-1734), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-8. Arealkriterier for arealer med høyt karbonlager
 
@@ -1725,13 +1725,13 @@ c. arealer som omfatter mer enn én hektar med trær som er mer enn fem meter h�
 
 Bestemmelsene i denne paragrafen gjelder likevel ikke dersom arealet, på det tidspunktet råstoffet ble hentet ut, hadde samme status som i januar 2008.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrift [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrift [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-9. Arealkriterier for torvmark
 
 Biodrivstoff og flytende biobrensel som er omfattet av [§ 3-5](for-2004-06-01-922-produktforskriften.md) skal ikke fremstilles av råstoff fra arealer som var torvmark i januar 2008, med mindre det kan dokumenteres at dyrking og innhøsting av råstoffet ikke innebærer drenering av tidligere udrenert jord.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 2 nov 2015 nr. 1261](https://lovdata.no/forskrift/2015-11-02-1261), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 2 nov 2015 nr. 1261](https://lovdata.no/forskrift/2015-11-02-1261), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-10. Rapporteringsplikt på omsetningskrav og bærekraftskriterier
 
@@ -1755,7 +1755,7 @@ Ved samlet oppfyllelse av omsetningskrav i henhold til [§ 3-4](for-2004-06-01-9
 
 Rapporteringsskjema utarbeidet av Miljødirektoratet skal benyttes ved rapporteringen.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrifter 21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731), [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-10a. Krav om bruk av et massebalansesystem for rapportering på oppfyllelse av omsetningskrav og bærekraftskriterier
 
@@ -1769,7 +1769,7 @@ Massebalansen skal gjøres opp minst hver tredje måned, på hver lokalitet. Ved
 
 Omsetter kan ikke bruke opplysninger om bærekraftsegenskaper til rapporteringen på et omsetningskrav når det har gått mer enn to år fra det aktuelle partiet biodrivstoff eller biobrensel ble tatt inn på lokaliteten til partiet ble omsatt.
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-11. Verifikasjon av rapporteringen på omsetningskrav og bærekraftskriterier
 
@@ -1788,13 +1788,13 @@ Revisjonen skal verifisere at systemene som brukes er nøyaktige, pålitelige og
 
 Dokumentasjon på gjennomført revisjon og at revisor oppfyller kravet i tredje ledd fremlegges Miljødirektoratet sammen med rapportering etter [§ 3-10](for-2004-06-01-922-produktforskriften.md).
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrifter [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved forskrifter [20 des 2022 nr. 2356](https://lovdata.no/forskrift/2022-12-20-2356) (i kraft 1 jan 2023), [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025), [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-12. Oppgjør av underoppfyllelse
 
 Dersom omsetter av flytende drivstoff eller flytende brensel ikke oppfyller krav etter [§§ 3-3](for-2004-06-01-922-produktforskriften.md), [3-3a](for-2004-06-01-922-produktforskriften.md), [3-3b](for-2004-06-01-922-produktforskriften.md) og [3-3c](for-2004-06-01-922-produktforskriften.md), kan Miljødirektoratet vedta at omsetter skal omsette volum biodrivstoff eller brensel tilsvarende underskuddet det påfølgende året. [§§ 3-10](for-2004-06-01-922-produktforskriften.md) og [3-10a](for-2004-06-01-922-produktforskriften.md) gjelder også ved omsetning som følger av slike vedtak.
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-13. Gebyr for kontrolltiltak ved rapportering
 
@@ -1808,7 +1808,7 @@ Omsetter skal betale et gebyr til statskassen for Miljødirektoratets arbeid med
 
 Gebyret forfaller til betaling 30 dager etter at virksomheten har mottatt faktura fra Miljødirektoratet.
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-14. Gebyr for saksbehandling av unntakssøknader
 
@@ -1826,19 +1826,19 @@ Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfel
 
 Gebyret forfaller til betaling 30 dager etter at virksomheten har mottatt faktura fra Miljødirektoratet.
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-15. Unntak
 
 Når særlige grunner foreligger kan Miljødirektoratet redusere eller frafalle gebyr etter [§§ 3-13](for-2004-06-01-922-produktforskriften.md) og [3-14](for-2004-06-01-922-produktforskriften.md).
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-16. Endring av gebyrsatsene
 
 Miljødirektoratet kan endre gebyrsatsene i [§§ 3-13](for-2004-06-01-922-produktforskriften.md) og [3-14](for-2004-06-01-922-produktforskriften.md) i samsvar med endring i konsumprisindeksen i perioden 1. oktober til 30. september. Den endrede satsen skal avrundes til nærmeste 100 kr. Endringen trer i kraft den påfølgende 1. januar.
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 3-17. Overtredelsesgebyr
 
@@ -1851,11 +1851,11 @@ d. [§ 3-3c](for-2004-06-01-922-produktforskriften.md). Krav til omsetning av av
 
 For ileggelse av overtredelsesgebyr gjelder bestemmelsene i [kapittel 6b](for-2004-06-01-922-produktforskriften.md).
 
-*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2024 nr. 3392](https://lovdata.no/forskrift/2024-12-16-3392) (i kraft 1 jan 2025). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ### Vedlegg til kapittel 3
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrift 7 nov 2017 nr. 1734](https://lovdata.no/forskrift/2017-11-07-1734). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014), endret ved [forskrift 7 nov 2017 nr. 1734](https://lovdata.no/forskrift/2017-11-07-1734). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 #### Vedlegg I. Beregning av livssyklus klimagassutslipp fra biodrivstoff og flytende biobrensel
 
@@ -1869,7 +1869,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 
 #### Vedlegg II. Regler for beregning av virkningen på klimagassene av biodrivstoff, flytende biobrensel og tilsvarende fossilt brensel som de sammenlignes med
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### A. Standardverdier for biodrivstoff som produseres uten netto karbonutslipp som følge av arealbruksendring
 
@@ -1900,7 +1900,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Biogass fra bløtgjødsel som komprimert naturgass | 81 % |
 | Biogass fra fast gjødsel som komprimert naturgass | 82 % |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### B. Beregnede standardverdier for framtidig biodrivstoff som i januar 2008 ikke var tilgjengelig på markedet, eller som fantes på markedet bare i ubetydelige mengder, og som produseres uten netto karbonutslipp som følge av arealbruksendring
 
@@ -2000,11 +2000,11 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 
     Med hensyn til beregningen nevnt i nr. 4, når det gjelder flytende biobrensel som brukes til kraftvarme, skal sammenligningsverdien for det fossile brenselet, EF, være 85 g CO2eq/MJ.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### D. Disaggregerte standardverdier for biodrivstoff og flytende biobrensel
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ###### Disaggregerte standardverdier for dyrking, eec, som definert i del C i dette vedlegget
 
@@ -2029,7 +2029,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Biogass fra bløtgjødsel som komprimert naturgass | 0 |
 | Biogass fra fast gjødsel som komprimert naturgass | 0 |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ###### Disaggregerte standardverdier for foredling (herunder overskuddselektrisitet); ep – eee som definert i del C i dette vedlegget
 
@@ -2085,7 +2085,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Biogass fra bløtgjødsel som komprimert naturgass | 5 |
 | Biogass fra fast gjødsel som komprimert naturgass | 4 |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ###### I alt for dyrking, foredling, transport og distribusjon
 
@@ -2116,11 +2116,11 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Biogass fra bløtgjødsel som komprimert naturgass | 16 |
 | Biogass fra fast gjødsel som komprimert naturgass | 15 |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### E. Beregnede disaggregerte standardverdier for framtidig biodrivstoff og flytende biobrensel som i januar 2008 ikke var tilgjengelig på markedet, eller som fantes på markedet bare i ubetydelige mengder
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ###### Disaggregerte standardverdier for dyrking, eec, som definert i del C i dette vedlegg
 
@@ -2137,7 +2137,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Metanol fra dyrket skog | 5 |
 | Andelen fra fornybare kilder i metyltertbutyleter (MTBE) | Lik den produksjonsprosessen for metanol som er brukt |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ###### Disaggregerte standardverdier for foredling (herunder overskuddselektrisitet), ep – eee, som definert i del C i dette vedlegg
 
@@ -2150,7 +2150,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Metanol fra skog | 0 |
 | Andelen fra fornybare kilder av metyltertbutyleter (MTBE) | Lik den produksjonsprosessen for metanol som er brukt |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ###### Disaggregerte standardverdier for transport og distribusjon, etd, som definert i del C i dette vedlegg
 
@@ -2167,7 +2167,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Metanol fra dyrket skog | 2 |
 | Andelen fra fornybare kilder av metyltertbutyleter (MTBE) | Lik den produksjonsprosessen for metanol som er brukt |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ###### I alt for dyrking, foredling, transport og distribusjon
 
@@ -2184,7 +2184,7 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
 | Metanol fra dyrket skog | 7 |
 | Andelen fra fornybare kilder av metyltertbutyleter (MTBE) | Lik den produksjonsprosessen for metanolen som er brukt |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 #### Vedlegg III. Forhold som kan omfattes av frivillige tiltak
 
@@ -2205,11 +2205,11 @@ C. ved å bruke en verdi beregnet som summen av faktorene i formelen i punkt 1 i
   - [Cartagena-protokollen](https://lovdata.no/traktat/2000-01-29-1) om biosikkerhet,
   - Konvensjonen om internasjonal handel med ville dyre- og plantearter som er truet av utryddelse ([CITES).](https://lovdata.no/traktat/1973-03-03-1)
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 #### Vedlegg IV. Retningslinjer for beregning av karbonlagre i jorden i henhold til vedlegg V til direktiv 2009/28/EF
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### 1. Innledning
 
@@ -2269,7 +2269,7 @@ Ved beregning av *CSR*og *CSA* brukes følgende formel:
 >
 > A = faktor for skalering til aktuelt areal (målt som hektar per arealenhet).
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### 4. Lager av organisk karbon i jord
 
@@ -2300,7 +2300,7 @@ Ved bestemmelse av SOC skal det brukes egnede metoder. Slike metoder skal ta hen
 
 Når det gjelder karbonlagre som påvirkes av jorddrenering, skal det tas hensyn til karbontap etter drenering med egnede metoder. Slike metoder kan være basert på årlige karbontap etter drenering.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### 5. Karbonlager i vegetasjon over og under jord
 
@@ -2400,7 +2400,7 @@ CFLI = karbonandelen av tørrstoffet i strø (målt som masse karbon per masse t
 
 For *CFLI* kan verdien 0,4 brukes.
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### 6. Standardverdi for karbonlager i mineraljord
 
@@ -2441,7 +2441,7 @@ Jordtypen skal bestemmes i samsvar med figur 3. De datalagene om jordtype som er
 
 ![](https://lovdata.no/static/SF/sf-20040601-0922-k3-03-01.png)
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### 7. Faktorer som gjenspeiler forskjellen mellom organisk karbon i jord og standardverdien for organisk karbon i jord
 
@@ -2674,7 +2674,7 @@ Tabell 8 inneholder retningslinjer for valg av egnede verdier fra tabell 7.
 | Full brakkleggingstid | Representerer situasjoner hvor skogvegetasjonen innhenter seg fullstendig eller nesten fullstendig før den ryddes på nytt for å brukes som dyrket mark. |
 | Kort brakkleggingstid | Representerer situasjoner hvor skogvegetasjonen ikke innhenter seg innen den ryddes på nytt. |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ##### 8. Verdier for karbonlager i vegetasjon over og under jord
 
@@ -2979,11 +2979,11 @@ For *CVEG* eller *R* kan de egnede verdiene i dette nummer brukes.
 |  |  | Asia, Europa ≤ 20 år | 1 | 0,24 |
 |  |  | Nord-Amerika | 7 | 0,24 |
 
-*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 11 sep 2013 nr. 1122](https://lovdata.no/forskrift/2013-09-11-1122) (i kraft 1 jan 2014). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 #### Vedlegg V. Råstoff som gir grunnlag for medregning i delkrav og dobbeltelling av biodrivstoff
 
-*Overskriften endret ved forskrift [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Overskriften endret ved forskrift [11 des 2025 nr. 2608](https://lovdata.no/forskrift/2025-12-11-2608) (i kraft 1 jan 2026). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 A. Råstoff fra vedlegg IX del A til direktiv [2009/28/EF](https://lovdata.no/eu/32009l0028):
 
@@ -3034,7 +3034,7 @@ Biodrivstoff og flytende biobrensler produsert av følgende råstoffkategorier a
 1. Råstoff som ikke er oppført i del A i dette vedlegg.
 2. Råstoff hvis produksjon har ført til direkte arealbruksendringer, dvs. en endring fra en av følgende IPCC-kategorier for arealdekke: skogsareal, gressmark, våtmarksområder, bebygde områder eller andre arealer til dyrket mark eller dyrket mark med flerårige vekster. Dersom dette er tilfellet, skal en verdi for utslipp som følge av direkte arealbruksendringer (el) ha vært beregnet i samsvar med del C nr. 7 i vedlegg II. Flerårige vekster defineres som vekster med en stamme som vanligvis ikke høstes hvert år, som småskog med kort omdriftstid og oljepalmer.
 
-*Tilføyd ved [forskrift 21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 21 nov 2018 nr. 1731](https://lovdata.no/forskrift/2018-11-21-1731). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 #### Forordninger
 
@@ -3044,7 +3044,7 @@ Forordning [(EU) nr. 1307/2014](https://lovdata.no/eu/32014r1307) [(pdf)](https:
 
 Oversettelsen er uoffisiell.
 
-*Tilføyd ved [forskrift 7 nov 2017 nr. 1734](https://lovdata.no/forskrift/2017-11-07-1734). **Oppheves** ved forskrift [14 des 2026 nr. 2855](https://lovdata.no/forskrift/2026-12-14-2855) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 7 nov 2017 nr. 1734](https://lovdata.no/forskrift/2017-11-07-1734). **Oppheves** ved forskrift [14 des 2026 nr. 2855](for-2026-12-14-2855-endr-i-produktforskriften.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 4. Persistente organiske miljøgifter (POPs)
 

@@ -19,7 +19,7 @@ b. I Skagerrak, det vil si avgrenset mot vest av en rett linje gjennom Hanstholm
 
 ## § 2. Totalkvoter
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-16-2911/§1) kan norske fartøy fiske og lande inntil:
+Uten hinder av forbudet i [§ 1](for-2026-12-16-2911-forskrift-om-regulering-av-fisket-etter-rodspette-i-nordsjoen-og-skagerrak-i-2027.md) kan norske fartøy fiske og lande inntil:
 
 a. 9 891 tonn rødspette i Nordsjøen. Av totalkvoten kan inntil 100 tonn fiskes i britisk sone. Av totalkvoten kan inntil 8 231 tonn fiskes i EU-sonen.
 b. 378 tonn rødspette i Skagerrak.
@@ -28,7 +28,7 @@ Alle kvanta i forskriften angis i rund vekt.
 
 ## § 3. Fiske i Nordsjøen
 
-Fartøy som fisker med konvensjonelle redskaper, fartøy med nordsjøtråltillatelse og fartøy med avgrenset nordsjøtillatelse kan fiske innenfor totalkvoten angitt i [§ 2 første ledd bokstav a](https://lovdata.no/forskrift/2026-12-16-2911/§2/ledd/1/bokstav/a).
+Fartøy som fisker med konvensjonelle redskaper, fartøy med nordsjøtråltillatelse og fartøy med avgrenset nordsjøtillatelse kan fiske innenfor totalkvoten angitt i [§ 2 første ledd bokstav a](for-2026-12-16-2911-forskrift-om-regulering-av-fisket-etter-rodspette-i-nordsjoen-og-skagerrak-i-2027.md).
 
 ## § 4. Gruppekvote for fartøy som fisker med konvensjonelle redskaper i Skagerrak
 

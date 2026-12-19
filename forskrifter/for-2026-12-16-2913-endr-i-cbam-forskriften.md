@@ -16,7 +16,7 @@
 
 I [forskrift 27. november 2026 nr. 2556 om justering av karbonpris ved import av varer til EØS (CBAM-forskriften)](for-2026-11-27-2556-cbam-forskriften.md) endres vedlegg 1:
 
-For å lese [vedlegg 1](for-2026-11-27-2556-cbam-forskriften.md) se her: [pdf-fil](https://lovdata.no/static/SF/sf-20261216-2913-01-01.pdf).
+For å lese [vedlegg 1](for-2026-11-27-2556-cbam-forskriften.md) se her: [pdf-fil](https://lovdata.no/static/SF/sf-20261127-2556-01-01.pdf).
 
 ## II
 

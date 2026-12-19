@@ -30,7 +30,7 @@ d. har avlagt eksamen i fagets mesterprøve fastsatt av Mesterbrevnemnda.
 
 Mesterbrevnemnda kan også godta annen utdanning og praksis, samt likeverdig utdanning fra utlandet.
 
-***Endres** ved forskrift [4 des 2026 nr. 2873](https://lovdata.no/forskrift/2026-12-04-2873) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [4 des 2026 nr. 2873](for-2026-12-04-2873-forskrift-om-endring-i-forskrift-om-tildeling-av-mesterbrev.md) (i kraft 1 jan 2027).*
 
 ## § 3.
 

@@ -535,7 +535,7 @@ I transmisjons- og regionalnett skal energileddet avspeile marginale tapskostnad
 
 I transmisjons- og regionalnett skal effektbaserte tariffledd fastsettes med utgangspunkt i kundens effektbelastning i definerte referansetimer. Referansetimene skal så langt som mulig ikke kunne forutsies av nettbrukerne. Det kan legges flere målinger til grunn. Det kan fastsettes et minimum effektgrunnlag.
 
-*Endret ved [forskrifter 15 des 1999 nr. 1286](https://lovdata.no/forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-1), [13 des 2000 nr. 1255](https://lovdata.no/forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-1), [17 des 2001 nr. 1486](https://lovdata.no/forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](https://lovdata.no/forskrift/2018-06-27-1092) (i kraft 1 jan 2019), [18 des 2018 nr. 2091](https://lovdata.no/forskrift/2018-12-18-2091) (i kraft 1 jan 2019). **Endres** ved forskrift [15 des 2026 nr. 2858](https://lovdata.no/forskrift/2026-12-15-2858) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 15 des 1999 nr. 1286](https://lovdata.no/forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-1), [13 des 2000 nr. 1255](https://lovdata.no/forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-1), [17 des 2001 nr. 1486](https://lovdata.no/forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](https://lovdata.no/forskrift/2018-06-27-1092) (i kraft 1 jan 2019), [18 des 2018 nr. 2091](https://lovdata.no/forskrift/2018-12-18-2091) (i kraft 1 jan 2019). **Endres** ved forskrift [15 des 2026 nr. 2858](for-2026-12-15-2858-endr-i-forskrift-for-omsetningskonsesjonaerer.md) (i kraft 1 jan 2027).*
 
 #### § 14-2. Utforming av tariffer for ordinære uttak i distribusjonsnettet
 
@@ -549,7 +549,7 @@ Energileddet skal dekke marginale tapskostnader. Energileddet kan i tillegg dekk
 
 Effektleddet skal baseres på kundens effektuttak i definerte perioder. En periode kan maksimalt gjelde én måned. Effektleddet skal tidsdifferensieres.
 
-*Endret ved [forskrifter 15 des 1999 nr. 1286](https://lovdata.no/forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-2), [13 des 2000 nr. 1255](https://lovdata.no/forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-2), [17 des 2001 nr. 1486](https://lovdata.no/forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [10 juni 2021 nr. 1904](https://lovdata.no/forskrift/2021-06-10-1904) (i kraft 1 juli 2022, endringen endret ved forskrifter [21 des 2021 nr. 3750](https://lovdata.no/forskrift/2021-12-21-3750) og [10 mai 2022 nr. 825](https://lovdata.no/forskrift/2022-05-10-825)), [2 mai 2024 nr. 716](https://lovdata.no/forskrift/2024-05-02-716), [15 juni 2026 nr. 1094](https://lovdata.no/forskrift/2026-06-15-1094). **Endres** ved forskrift [15 des 2026 nr. 2858](https://lovdata.no/forskrift/2026-12-15-2858) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 15 des 1999 nr. 1286](https://lovdata.no/forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-2), [13 des 2000 nr. 1255](https://lovdata.no/forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-2), [17 des 2001 nr. 1486](https://lovdata.no/forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [10 juni 2021 nr. 1904](https://lovdata.no/forskrift/2021-06-10-1904) (i kraft 1 juli 2022, endringen endret ved forskrifter [21 des 2021 nr. 3750](https://lovdata.no/forskrift/2021-12-21-3750) og [10 mai 2022 nr. 825](https://lovdata.no/forskrift/2022-05-10-825)), [2 mai 2024 nr. 716](https://lovdata.no/forskrift/2024-05-02-716), [15 juni 2026 nr. 1094](https://lovdata.no/forskrift/2026-06-15-1094). **Endres** ved forskrift [15 des 2026 nr. 2858](for-2026-12-15-2858-endr-i-forskrift-for-omsetningskonsesjonaerer.md) (i kraft 1 jan 2027).*
 
 #### § 14-3. Fellesmåling av sluttkunder
 
@@ -567,7 +567,7 @@ Energileddet for innmating for produsenter med installert effekt større eller l
 
 For kraftverk med installert effekt mindre enn 1 MW skal energileddet avspeile marginale tapskostnader i eget og overliggende nett.
 
-*Endret ved [forskrifter 15 des 1999 nr. 1286](https://lovdata.no/forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 14-1), [13 des 2000 nr. 1255](https://lovdata.no/forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 15-1), [17 des 2001 nr. 1486](https://lovdata.no/forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](https://lovdata.no/forskrift/2018-06-27-1092) (i kraft 1 jan 2019, tidligere § 16-1). **Endres** ved forskrift [15 des 2026 nr. 2858](https://lovdata.no/forskrift/2026-12-15-2858) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 15 des 1999 nr. 1286](https://lovdata.no/forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 14-1), [13 des 2000 nr. 1255](https://lovdata.no/forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 15-1), [17 des 2001 nr. 1486](https://lovdata.no/forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](https://lovdata.no/forskrift/2018-06-27-1092) (i kraft 1 jan 2019, tidligere § 16-1). **Endres** ved forskrift [15 des 2026 nr. 2858](for-2026-12-15-2858-endr-i-forskrift-for-omsetningskonsesjonaerer.md) (i kraft 1 jan 2027).*
 
 #### § 15-2. Fastledd for innmating
 
