@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-06-19-35
 - **Departement:** Barne- og familiedepartementet
 - **Kunngjort:** 2026-06-19 12:05
-- **I kraft fra:** 2026-06-19, Kongen bestemmer
+- **I kraft fra:** 2026-06-19, 2027-01-01
 - **Rettsområde:** Familie-, person- og barnerett > Barnevern
 - **Endrer:** lov 18.06.2021 nr. 97
 - **Merknad:** Prop. 86 L (2025–2026), Innst. 362 L (2025–2026), Lovvedtak 86 (2025–2026). Stortingets første og andre gangs behandling hhv. 11. og 15. juni 2026. Fremmet av Barne- og familiedepartementet.
@@ -123,7 +123,11 @@ Vedtak i saken skal treffes innen tre uker etter at nemnda mottok saken dersom s
 
 ## II
 
-1. Loven gjelder fra den tiden Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.
+1. Loven gjelder fra den tiden[1] Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.
 2. Endringene i [barnevernsloven § 1-2](lov-2021-06-18-97-barnevernsloven.md), [§ 5-1 første ledd bokstav e](lov-2021-06-18-97-barnevernsloven.md), [§ 12-3](lov-2021-06-18-97-barnevernsloven.md), [§ 13-4](lov-2021-06-18-97-barnevernsloven.md), [§ 14-16](lov-2021-06-18-97-barnevernsloven.md) og [§ 14-23](lov-2021-06-18-97-barnevernsloven.md) trer i kraft straks.
 3. Departementet kan gi overgangsbestemmelser.
 4. Ny [§ 14-26](lov-2021-06-18-97-barnevernsloven.md) gjelder kontroll av vedtak som treffes etter ikrafttredelsestidspunktet.
+
+## Fotnoter
+
+**1.** Fra 1. januar 2027 for del I (resterende endringer), iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079).

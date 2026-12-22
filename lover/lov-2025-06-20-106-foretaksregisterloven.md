@@ -197,7 +197,7 @@ d. om styret og daglig leder som eventuelt er valgt eller ansatt særskilt for v
 
 (2) Første ledd gjelder tilsvarende for egenkapitalbevis.
 
-***Oppheves** ved lov [18 des 2026 nr. 81](https://lovdata.no/lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).*
+***Oppheves** ved lov [18 des 2026 nr. 81](lov-2026-12-18-81-endringslov-til-verdipapirhandelloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 4. Meldinger til Foretaksregisteret
 
@@ -325,7 +325,7 @@ i. at lovbestemte krav til kjønnssammensetning i styret er oppfylt.
 
 (5) Når grunnlaget for det som innkommer til registrering, er tegning av aksje eller egenkapitalbevis, skal registerføreren kontrollere at det er gitt opplysninger om at prospekt ikke er nødvendig, eller at nasjonalt prospekt eller erklæringen om godkjenning av EØS-prospekt er sendt til Foretaksregisteret, jf. [§ 3-9](lov-2025-06-20-106-foretaksregisterloven.md).
 
-***Endres** ved lov [18 des 2026 nr. 81](https://lovdata.no/lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 81](lov-2026-12-18-81-endringslov-til-verdipapirhandelloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 5-2. Registrering av opplysninger i Foretaksregisteret
 

@@ -1,5 +1,5 @@
 {
-  "count": 670,
+  "count": 685,
   "documents": [
     {
       "date_code": "LOV-1687-04-15",
@@ -2500,7 +2500,7 @@
     },
     {
       "date_code": "LOV-1997-02-28-19",
-      "last_updated": "2026-10-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Pensjons- og trygderett",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "lover/lov-1997-02-28-19-folketrygdloven.md",
@@ -2687,7 +2687,7 @@
     },
     {
       "date_code": "LOV-1999-03-26-14",
-      "last_updated": "2026-07-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Skatte- og avgiftsrett > Inntekts- og formueskatt",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-1999-03-26-14-skatteloven.md",
@@ -3578,7 +3578,7 @@
     },
     {
       "date_code": "LOV-2005-06-17-64",
-      "last_updated": "2026-08-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Familie-, person- og barnerett > Barn og foreldre; Skoler, universiteter og forskning > Barnehager",
       "ministry": "Kunnskapsdepartementet",
       "path": "lover/lov-2005-06-17-64-barnehageloven.md",
@@ -3589,7 +3589,7 @@
     },
     {
       "date_code": "LOV-2005-06-17-67",
-      "last_updated": "2026-07-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Skatte- og avgiftsrett > Skattebetaling",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2005-06-17-67-skattebetalingsloven.md",
@@ -4040,7 +4040,7 @@
     },
     {
       "date_code": "LOV-2010-02-12-4",
-      "last_updated": "2025-12-22",
+      "last_updated": "2026-12-21",
       "legal_area": "Pensjons- og trygderett",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "lover/lov-2010-02-12-4-lov-om-pensjon-for-oppdragstaker-i-barnevernet.md",
@@ -4095,7 +4095,7 @@
     },
     {
       "date_code": "LOV-2010-06-25-28",
-      "last_updated": "2026-01-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Pensjons- og trygderett",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "lover/lov-2010-06-25-28-lov-om-afp-for-medlemmer-av-statens-pensjonskasse.md",
@@ -4733,7 +4733,7 @@
     },
     {
       "date_code": "LOV-2016-05-27-14",
-      "last_updated": "2026-01-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Skatte- og avgiftsrett > Skatteforvaltning",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2016-05-27-14-skatteforvaltningsloven.md",
@@ -4810,7 +4810,7 @@
     },
     {
       "date_code": "LOV-2016-06-17-73",
-      "last_updated": "2026-07-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Anskaffelser, avtaler, bygg og entrepriser > Anskaffelser; Forvaltnings- og kommunalrett > Offentlig forvaltning",
       "ministry": "Nærings- og fiskeridepartementet",
       "path": "lover/lov-2016-06-17-73-anskaffelsesloven.md",
@@ -6262,7 +6262,7 @@
     },
     {
       "date_code": "LOV-2024-01-12-1",
-      "last_updated": "2025-12-22",
+      "last_updated": "2026-12-21",
       "legal_area": "Skatte- og avgiftsrett",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2024-01-12-1-suppleringsskatteloven.md",
@@ -6482,7 +6482,7 @@
     },
     {
       "date_code": "LOV-2025-04-25-12",
-      "last_updated": "2026-07-01",
+      "last_updated": "2026-12-21",
       "legal_area": "Konkurs, gjeld og pant > Inkasso; Skatte- og avgiftsrett > Skattebetaling; Tvangsfullbyrdelse",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2025-04-25-12-innkrevingsloven.md",
@@ -7369,6 +7369,171 @@
       "slug": "lov-2026-12-18-91-endringslov-til-aandsverkloven-mv",
       "source_url": "https://lovdata.no/lov/2026-12-18-91",
       "title": "Lov om endringer i åndsverkloven mv. (gjennomføring av nett- og videresendingsdirektivet og digitalmarkedsdirektivet)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-100",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett > Skatteforvaltning",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-100-endringslov-til-skatteforvaltningsloven.md",
+      "slug": "lov-2026-12-21-100-endringslov-til-skatteforvaltningsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-100",
+      "title": "Lov om endringer i skatteforvaltningsloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-101",
+      "last_updated": null,
+      "legal_area": "Energirett > Petroleumsvirksomhet; Forurensninger, klima og utslipp > Klimakvoter; Skatte- og avgiftsrett > Petroleumsskatt",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-101-endringslov-til-lov-om-oppheving-av-lov-om-avgift-paa-utslipp-av-co-2.md",
+      "slug": "lov-2026-12-21-101-endringslov-til-lov-om-oppheving-av-lov-om-avgift-paa-utslipp-av-co-2",
+      "source_url": "https://lovdata.no/lov/2026-12-21-101",
+      "title": "Lov om endringer i lov om oppheving av lov om avgift på utslipp av CO 2 i petroleumsvirksomhet på kontinentalsokkelen",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-102",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-102-endringslov-til-suppleringsskatteloven.md",
+      "slug": "lov-2026-12-21-102-endringslov-til-suppleringsskatteloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-102",
+      "title": "Lov om endringer i suppleringsskatteloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-104",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett > Særavgifter",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md",
+      "slug": "lov-2026-12-21-104-endringslov-til-saeravgiftsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-104",
+      "title": "Lov om endringer i særavgiftsloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-105",
+      "last_updated": null,
+      "legal_area": "EU/EØS-rett; Stats-, statsforfatnings- og statsborgerrett > Forsvaret",
+      "ministry": "Forsvarsdepartementet",
+      "path": "lover/lov-2026-12-21-105-forsvarsforsyningsloven.md",
+      "slug": "lov-2026-12-21-105-forsvarsforsyningsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-105",
+      "title": "Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-106",
+      "last_updated": null,
+      "legal_area": "EU/EØS-rett > Helse; Helse- og omsorgsrett; Næringsrett > Handel og tjenester",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "lover/lov-2026-12-21-106-endringslov-til-lov-om-medisinsk-utstyr.md",
+      "slug": "lov-2026-12-21-106-endringslov-til-lov-om-medisinsk-utstyr",
+      "source_url": "https://lovdata.no/lov/2026-12-21-106",
+      "title": "Lov om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-107",
+      "last_updated": null,
+      "legal_area": "Sivil- og straffeprosess > Sivilprosess/tvisteloven > Rettsgebyrloven",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "lover/lov-2026-12-21-107-endringslov-til-rettsgebyrloven.md",
+      "slug": "lov-2026-12-21-107-endringslov-til-rettsgebyrloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-107",
+      "title": "Lov om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-108",
+      "last_updated": null,
+      "legal_area": "Anskaffelser, avtaler, bygg og entrepriser > Anskaffelser; Forvaltnings- og kommunalrett > Offentlig forvaltning; Anskaffelser, avtaler, bygg og entrepriser > Avtaler",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "lover/lov-2026-12-21-108-endringslov-til-lov-om-god-handelsskikk-i-dagligvarekjeden-mv.md",
+      "slug": "lov-2026-12-21-108-endringslov-til-lov-om-god-handelsskikk-i-dagligvarekjeden-mv",
+      "source_url": "https://lovdata.no/lov/2026-12-21-108",
+      "title": "Lov om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-92",
+      "last_updated": null,
+      "legal_area": "Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Arbeidstvister; Arbeidsrett > Tariffavtaler",
+      "ministry": "Arbeids- og inkluderingsdepartementet",
+      "path": "lover/lov-2026-12-21-92-lov-om-lonnsnemndbehandling-fagforbundet-lo-og-nho-geneo-nho.md",
+      "slug": "lov-2026-12-21-92-lov-om-lonnsnemndbehandling-fagforbundet-lo-og-nho-geneo-nho",
+      "source_url": "https://lovdata.no/lov/2026-12-21-92",
+      "title": "Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo / NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-93",
+      "last_updated": null,
+      "legal_area": "Pensjons- og trygderett",
+      "ministry": "Arbeids- og inkluderingsdepartementet",
+      "path": "lover/lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md",
+      "slug": "lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover",
+      "source_url": "https://lovdata.no/lov/2026-12-21-93",
+      "title": "Lov om endringar i folketrygdloven og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-94",
+      "last_updated": null,
+      "legal_area": "Familie-, person- og barnerett > Ekteskap og samboerskap (husstandsfellesskap); Familie-, person- og barnerett > Trossamfunn. Kirken; Kultur, idrett og underholdning > Arkiv; Sivil- og straffeprosess > Sivilprosess/tvisteloven; Sivil- og straffeprosess > Straffeprosess/straffeprosessloven; Strafferett",
+      "ministry": "Barne- og familiedepartementet",
+      "path": "lover/lov-2026-12-21-94-endringslov-til-trossamfunnsloven-mv.md",
+      "slug": "lov-2026-12-21-94-endringslov-til-trossamfunnsloven-mv",
+      "source_url": "https://lovdata.no/lov/2026-12-21-94",
+      "title": "Lov om endringer i trossamfunnsloven mv. (taushetsplikt)",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-95",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett > Inntekts- og formueskatt",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-95-endringslov-til-skatteloven.md",
+      "slug": "lov-2026-12-21-95-endringslov-til-skatteloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-95",
+      "title": "Lov om endringer i skatteloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-96",
+      "last_updated": null,
+      "legal_area": "Forvaltnings- og kommunalrett > Kommuner og fylkeskommuner; Skatte- og avgiftsrett > Merverdiavgift",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md",
+      "slug": "lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-96",
+      "title": "Lov om endringer i merverdiavgiftskompensasjonsloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-98",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett > Skattebetaling",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-98-endringslov-til-skattebetalingsloven.md",
+      "slug": "lov-2026-12-21-98-endringslov-til-skattebetalingsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-98",
+      "title": "Lov om endringer i skattebetalingsloven",
+      "type": "law"
+    },
+    {
+      "date_code": "LOV-2026-12-21-99",
+      "last_updated": null,
+      "legal_area": "Skatte- og avgiftsrett > Merverdiavgift",
+      "ministry": "Finansdepartementet",
+      "path": "lover/lov-2026-12-21-99-endringslov-til-merverdiavgiftsloven.md",
+      "slug": "lov-2026-12-21-99-endringslov-til-merverdiavgiftsloven",
+      "source_url": "https://lovdata.no/lov/2026-12-21-99",
+      "title": "Lov om endringer i merverdiavgiftsloven",
       "type": "law"
     }
   ]

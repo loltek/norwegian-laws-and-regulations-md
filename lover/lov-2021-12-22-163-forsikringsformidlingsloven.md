@@ -489,15 +489,15 @@ Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen 
 
 ### § 10-6. Forbud mot å ha ledelsesfunksjon
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 10-7. Overtredelsesgebyr
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 10-8. Momenter ved ileggelse og utmåling av overtredelsesgebyr
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ## Kapittel 11. Ikrafttredelsesregler og overgangsregler. Endringer i andre lover
 

@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2025-04-25 11:55
 - **I kraft fra:** 2026-01-01, 2027-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 45 fra 2026-07-01
+- **Siste endring i kraft:** 2026-12-21
+- **Sist endret ved:** lov 21.12.2026 nr. 103
 - **Rettsområde:** Konkurs, gjeld og pant > Inkasso; Skatte- og avgiftsrett > Skattebetaling; Tvangsfullbyrdelse
 - **Endrer:** lov 17.06.2005 nr. 89; lov 11.01.2013 nr. 3
 - **Siste rettelse:** 2026-09-18 (noter til §§ 40 og 41)
@@ -229,13 +229,13 @@ Departementet kan i forskrift bestemme hvilken dekningsrekkefølge som skal gjel
 
 (2) Beslutning om utlegg kan gå ut på at det etableres utleggspant, at krav skal dekkes ved utleggstrekk, eller at innkrevingsforsøket avsluttes med en beslutning om intet til utlegg. En beslutning om at et krav skal dekkes ved utleggstrekk, skjer ved at det etableres utleggstrekk for kravet, eller, dersom det allerede foreligger utleggstrekk mot skyldneren, ved at kravet meldes inn i trekket, jf. [dekningsloven § 2-8](lov-1984-06-08-59-dekningsloven.md).
 
-(3) [Tvangsfullbyrdelsesloven §§ 1-5](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) til [1-10](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [kapittel 4](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-9](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-10](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-15](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-9](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) fjerde til sjette ledd, [§§ 7-11](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) til [7-19](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-23](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-25](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-26 første ledd](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-27](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) og [§ 7-28](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) gjelder ved Innkrevingsmyndighetens behandling av saker om utlegg. Ved klage gjelder også [tvangsfullbyrdelsesloven § 2-7](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-16](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) og [§ 7-24](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md). Klagen kan settes frem fra varsel er gitt etter [§ 25](lov-2025-04-25-12-innkrevingsloven.md).
+(3) [Tvangsfullbyrdelsesloven §§ 1-5](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) til [1-10](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [kapittel 4](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-9](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-10](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-15](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-9 fjerde](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) til [sjette ledd](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§§ 7-11](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) til [7-19](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-23](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-25](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-26 første](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) og [andre ledd](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 7-27 første punktum](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) og [§ 7-28](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) gjelder ved Innkrevingsmyndighetens behandling av saker om utlegg. Ved klage gjelder også [tvangsfullbyrdelsesloven § 2-7](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [§ 5-16](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) og [§ 7-24](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md). Klagen kan settes frem fra varsel er gitt etter [§ 25](lov-2025-04-25-12-innkrevingsloven.md).
 
 (4) [Forvaltningsloven § 17 andre](lov-1967-02-10-forvaltningsloven.md) og [tredje ledd](lov-1967-02-10-forvaltningsloven.md) gjelder ikke ved behandling av saker om utlegg.
 
 (5) Departementet kan i forskrift fastsette gebyr som Innkrevingsmyndigheten kan kreve av skyldneren når den sender varsel om utlegg eller treffer beslutning om utlegg. Gebyret er tvangsgrunnlag for utlegg og legges til kravet ved innkrevingen. Avgjørelse om gebyr har tvangskraft. Skyldnerens plikt til å betale gebyret bortfaller dersom utlegget kjennes ugyldig eller tvangsgrunnlaget oppheves.
 
-*Endret ved lover [22 des 2025 nr. 124](https://lovdata.no/lov/2025-12-22-124), [23 juni 2026 nr. 68](https://lovdata.no/lov/2026-06-23-68).*
+*Endret ved lover [22 des 2025 nr. 124](https://lovdata.no/lov/2025-12-22-124), [23 juni 2026 nr. 68](https://lovdata.no/lov/2026-06-23-68), [21 des 2026 nr. 103](https://lovdata.no/lov/2026-12-21-103).*
 
 ### § 24. Tvangsdekning i enkle pengekrav
 

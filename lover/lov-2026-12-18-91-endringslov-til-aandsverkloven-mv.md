@@ -539,4 +539,4 @@ Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrim
 
 ## Fotnoter
 
-**1.** Fra 1. januar 2027 for [del II](https://lovdata.no/lov/2026-12-18-91/kapII) og [del IV](https://lovdata.no/lov/2026-12-18-91/kapIV) iflg. res. [18 des 2026 nr. 2989](https://lovdata.no/forskrift/2026-12-18-2989).
+**1.** Fra 1. januar 2027 for [del II](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) og [del IV](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) iflg. res. [18 des 2026 nr. 2989](https://lovdata.no/forskrift/2026-12-18-2989).

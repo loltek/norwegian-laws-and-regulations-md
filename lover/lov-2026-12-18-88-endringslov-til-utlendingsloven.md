@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-12-18-88
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2026-12-18 13:00
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2027-02-01
 - **Rettsområde:** Utlendingsrett
 - **Endrer:** lov 15.05.2008 nr. 35
 - **Merknad:** Prop. 108 L (2025–2026), Innst. 64 L (2026–2027), Lovvedtak 3 (2026–2027). Stortingets første og andre gangs behandling hhv. 3. og 8. desember 2026. Fremmet av Justis- og beredskapsdepartementet.
@@ -55,4 +55,8 @@ c. bortfall av permanent oppholdstillatelse.
 
 ## II
 
-Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
+Loven gjelder fra den tid[1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
+
+## Fotnoter
+
+**1.** Fra 1. februar 2027 iflg. [res. 18 des 2026 nr. 3009](https://lovdata.no/forskrift/2026-12-18-3009).

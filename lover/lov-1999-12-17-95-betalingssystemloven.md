@@ -320,4 +320,4 @@ Fra den tid loven trer i kraft gjøres følgende endringer i andre lover: – �
 
 **3.** Finansdepartementet iflg. [res. 17 des 1999 nr. 1344](https://lovdata.no/forskrift/1999-12-17-1344), som ved [forskr. 13 apr 2000 nr. 324](https://lovdata.no/forskrift/2000-04-13-324) satte loven ikr. fra 14 apr 2000.
 
-**4.** Inkurie: Ved [endringslov 4 juni 2010 nr. 20](https://lovdata.no/lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. res. 4 juni 2010 nr. 771) endret kapittel 6 kapittelnummer til 7, og § 6-1 endret paragrafnummer til § 7-1. § 6-2 ble ikke nevnt.
+**4.** Inkurie: Ved [endringslov 4 juni 2010 nr. 20](https://lovdata.no/lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](https://lovdata.no/forskrift/2010-06-04-771)) endret kapittel 6 kapittelnummer til 7, og § 6-1 endret paragrafnummer til § 7-1. § 6-2 ble ikke nevnt.

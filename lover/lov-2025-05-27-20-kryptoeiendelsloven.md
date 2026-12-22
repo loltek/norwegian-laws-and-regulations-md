@@ -21,13 +21,13 @@
 
 (4) Departementet kan i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
-***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 2. Tilsynsmyndigheten
 
 Finanstilsynet fører tilsyn med foretak som har tillatelse til å drive virksomhet i kryptoeiendelsmarkedet etter kryptoeiendelsforordningen del III, IV og V, samt med overholdelsen av reglene som er gitt i eller i medhold av loven her.
 
-***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 3. Kontrollvirksomhet og opplysningsplikt
 
@@ -99,7 +99,7 @@ c. domeneregistre eller domeneregisterførere å slette et fullt kvalifisert dom
 
 (2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ## § 11. Administrativ inndragning
 
@@ -167,7 +167,7 @@ e. 180 millioner kroner eller 15 prosent av den samlede årsomsetningen etter si
 
 (10) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-***Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 18. Straff
 

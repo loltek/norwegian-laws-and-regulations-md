@@ -179,7 +179,7 @@ Med gjenstand menes også elektrisk energi eller annen energi.
 
 #### § 14. Krav om lovhjemmel
 
-Strafferettslige reaksjoner, jf. §§ 29 og 30, kan bare ilegges med hjemmel i lov.
+Strafferettslige reaksjoner, jf. [§§ 29](lov-2005-05-20-28-straffeloven.md) og [30](lov-2005-05-20-28-straffeloven.md), kan bare ilegges med hjemmel i lov.
 
 #### § 15. Medvirkning
 
@@ -924,7 +924,7 @@ Har verken lovbryteren eller besitteren kjent oppholdssted i Norge, kan tingrett
 
 Disse regler gjelder tilsvarende ved inndragning av rettigheter etter [§ 72](lov-2005-05-20-28-straffeloven.md) femte ledd og [§ 73](lov-2005-05-20-28-straffeloven.md).
 
-*Endret ved lover [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)). **Endres** ved lov [18 des 2026 nr. 89](https://lovdata.no/lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+*Endret ved lover [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), [8 april 2022 nr. 22](https://lovdata.no/lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](https://lovdata.no/forskrift/2022-04-08-547)). **Endres** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
 #### § 75. Hvem inndragning kan skje til fordel for
 
@@ -2348,7 +2348,7 @@ Ved avgjørelsen av om taushetsbruddet er grovt skal det særlig legges vekt på
 
 Med bot eller fengsel inntil 1 år straffes prester i Den norske kirke, prester eller forstandere i registrerte trossamfunn, forsvarere i straffesaker, meklingsmenn i ekteskapssaker, og disses hjelpere, som uberettiget røper eller unnlater å hindre at andre får adgang eller kjennskap til hemmeligheter som er betrodd dem eller deres foresatte i anledning av stillingen eller oppdraget.
 
-*Tilføyd ved lov [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), endret ved lover [15 juni 2018 nr. 37](https://lovdata.no/lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](https://lovdata.no/forskrift/2018-06-15-887)), [19 juni 2020 nr. 81](https://lovdata.no/lov/2020-06-19-81) (ikr. 1 juli 2020 iflg. [res. 19 juni 2020 nr. 1252](https://lovdata.no/forskrift/2020-06-19-1252)), [12 mai 2022 nr. 28](lov-2022-05-12-28-advokatloven.md) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](https://lovdata.no/forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](https://lovdata.no/lov/2024-06-21-46)).*
+*Tilføyd ved lov [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), endret ved lover [15 juni 2018 nr. 37](https://lovdata.no/lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](https://lovdata.no/forskrift/2018-06-15-887)), [19 juni 2020 nr. 81](https://lovdata.no/lov/2020-06-19-81) (ikr. 1 juli 2020 iflg. [res. 19 juni 2020 nr. 1252](https://lovdata.no/forskrift/2020-06-19-1252)), [12 mai 2022 nr. 28](lov-2022-05-12-28-advokatloven.md) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](https://lovdata.no/forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](https://lovdata.no/lov/2024-06-21-46)). **Endres** ved lov [21 des 2026 nr. 94](https://lovdata.no/lov/2026-12-21-94) (i kraft 1 jan 2028 iflg. [res. 21 des 2026 nr. 3019](https://lovdata.no/forskrift/2026-12-21-3019), se endringsloven [del V](https://lovdata.no/lov/2026-12-21-94/kapV) for overgangsregel).*
 
 ### Kapittel 22. Uriktig forklaring og anklage
 
@@ -2773,7 +2773,7 @@ d. er begått av flere i fellesskap,
 e. er motivert av fornærmedes hudfarge, nasjonale eller etniske opprinnelse, religion, livssyn, seksuelle orientering, kjønnsidentitet eller kjønnsuttrykk eller nedsatte funksjonsevne, eller
 f. er forøvd ved bruk av kniv eller annet særlig farlig redskap.
 
-§ 271 annet ledd gjelder på tilsvarende måte.
+[§ 271](lov-2005-05-20-28-straffeloven.md) annet ledd gjelder på tilsvarende måte.
 
 *Tilføyd ved lov [19 juni 2009 nr. 74](https://lovdata.no/lov/2009-06-19-74), endret ved lover [25 juni 2010 nr. 46](https://lovdata.no/lov/2010-06-25-46), [4 des 2020 nr. 135](https://lovdata.no/lov/2020-12-04-135) (ikr. 1 jan 2021 iflg. res. [4 des 2020 nr. 2592](https://lovdata.no/forskrift/2020-12-04-2592)).*
 

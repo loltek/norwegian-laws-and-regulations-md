@@ -4,7 +4,7 @@
 - **DokumentID:** NL/lov/2026-06-19-63
 - **Departement:** Samferdselsdepartementet
 - **Kunngjort:** 2026-06-19 12:05
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2027-01-01
 - **Rettsområde:** EU/EØS-rett > Transport; Transport og kommunikasjoner
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg XIII nr. 5a (forordning (EU) 2023/1804)
 - **Endrer:** lov 19.06.2020 nr. 95
@@ -53,4 +53,8 @@ Departementet kan gi forskrift om fastsettelse og beregning av overtredelsesgeby
 
 ## § 7. Ikrafttredelse
 
-Loven gjelder fra den tid Kongen bestemmer. Fra samme tid oppheves [lov 19. juni 2020 nr. 95 om infrastruktur for alternativt drivstoff](lov-2020-06-19-95-lov-om-infrastruktur-for-alternativt-drivstoff.md).
+Loven gjelder fra den tid[1] Kongen bestemmer. Fra samme tid oppheves [lov 19. juni 2020 nr. 95 om infrastruktur for alternativt drivstoff](lov-2020-06-19-95-lov-om-infrastruktur-for-alternativt-drivstoff.md).
+
+## Fotnoter
+
+**1.** Fra 1. januar 2027 iflg. [res. 18 des 2026 nr. 3073](https://lovdata.no/forskrift/2026-12-18-3073).

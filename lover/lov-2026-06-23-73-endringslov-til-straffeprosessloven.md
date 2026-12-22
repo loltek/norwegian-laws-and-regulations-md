@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-06-23-73
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2026-06-23 11:55
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2027-01-01
 - **Rettsområde:** Sivil- og straffeprosess > Straffeprosess/straffeprosessloven
 - **Endrer:** lov 22.05.1981 nr. 25
 - **Merknad:** Prop. 72 L (2025–2026), Innst. 342 L (2025–2026), Lovvedtak 84 (2025–2026), Lovanmerkning 3 (2025–2026). Stortingets første, andre og tredje gangs behandling hhv. 9., 15. og 18. juni 2026. Fremmet av Justis- og beredskapsdepartementet.
@@ -25,4 +25,8 @@ Et krav om erstatning eller oppreisning etter straffeforfølgning skal settes fr
 
 ## II
 
-Loven gjelder fra det tidspunktet Kongen bestemmer. Kongen kan gi nærmere overgangsregler.
+Loven gjelder fra det tidspunktet[1] Kongen bestemmer. Kongen kan gi nærmere overgangsregler.
+
+## Fotnoter
+
+**1.** Fra 1. januar 2027 iflg. [res. 18 des 2026 nr. 3077](https://lovdata.no/forskrift/2026-12-18-3077).

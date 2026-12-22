@@ -244,7 +244,7 @@ Den kollektive forvaltningsorganisasjonen som mottar rettighetsvederlag etter an
 
 Kollektive forvaltningsorganisasjoner og brukere skal forhandle om lisensiering av rettigheter i god tro, og de skal gi hverandre opplysninger som er nødvendige for forhandlingene.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 27.[27] Tilbud om lisens
 
@@ -268,7 +268,7 @@ Når rettigheter er lisensiert fra en kollektiv forvaltningsorganisasjon, plikte
 
 ### § 31 a. Tvisteløsning ved brukerens rapporteringsplikt
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 8 Rapportering og innsyn
 
@@ -288,7 +288,7 @@ Dersom en medlemsorganisasjon har ansvar for å fordele og utbetale rettighetsve
 
 ### § 32 a. Opplysninger til rettighetshavere om bruk av avtalelisens
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 33.[33] Opplysninger til andre kollektive forvaltningsorganisasjoner
 

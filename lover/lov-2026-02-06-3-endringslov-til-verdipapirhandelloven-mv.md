@@ -356,7 +356,7 @@ a. verdipapirforetak etablert i en EØS-stat, med tillatelse til å yte tilknytt
 
 ## III
 
-*Endringene i del III **oppheves** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+*Endringene i del III **oppheves** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 I [lov 10. april 2015 nr. 17 om finansforetak og finanskonsern](lov-2015-04-10-17-finansforetaksloven.md) gjøres følgende endringer:
 

@@ -231,7 +231,7 @@ Utlendinger som skifter bopel mens behandlingen av sak om oppholdstillatelse på
 
 Kongen kan i forskrift gi regler om at en utlending som ikke trenger oppholdstillatelse eller som har permanent oppholdstillatelse, skal gi melding til politiet om sin bopel i riket og melding til vedkommende myndighet om sitt arbeid eller erverv.
 
-***Endres** ved lov [18 des 2026 nr. 88](https://lovdata.no/lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 88](lov-2026-12-18-88-endringslov-til-utlendingsloven.md) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](https://lovdata.no/forskrift/2026-12-18-3009)).*
 
 ### § 20. Plikt i andre tilfeller til å gi melding til myndighetene
 
@@ -650,7 +650,7 @@ Første ledd første og annet punktum gjelder tilsvarende for søsken under 18 �
 
 Dersom oppholdstillatelse vil føre til en situasjon der flere enn to personer lever i et samliv som gifte, samboere eller en kombinasjon av dette, kan oppholdstillatelse til en søker som gjenforenes med en annen ektefelle, nektes. Oppholdstillatelse kan også nektes dersom tillatelsen vil lede til at søkeren blir gjenforent med en tidligere ektefelle, og det er sannsynlig at søkeren har til hensikt å gjenoppta samlivet med denne.
 
-*Endret ved lov [20 juni 2025 nr. 84](lov-2025-06-20-84-endringslov-til-utlendingsloven-mv.md) (i kraft 1 aug 2025 iflg. [res. 20 juni 2025 nr. 1125](https://lovdata.no/forskrift/2025-06-20-1125)). **Endres** ved lov [18 des 2026 nr. 88](https://lovdata.no/lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [20 juni 2025 nr. 84](lov-2025-06-20-84-endringslov-til-utlendingsloven-mv.md) (i kraft 1 aug 2025 iflg. [res. 20 juni 2025 nr. 1125](https://lovdata.no/forskrift/2025-06-20-1125)). **Endres** ved lov [18 des 2026 nr. 88](lov-2026-12-18-88-endringslov-til-utlendingsloven.md) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](https://lovdata.no/forskrift/2026-12-18-3009)).*
 
 ### § 44. Familiegjenforening mellom norsk barn og barnets mor eller far
 
@@ -732,7 +732,7 @@ c. kollektiv beskyttelse i en massefluktsituasjon, jf. [§ 34](lov-2008-05-15-35
 
 Kongen kan fastsette nærmere regler i forskrift, herunder unntak fra tredje ledd.
 
-*Endret ved lov [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 juli 2017 iflg. [res. 2 juni 2017 nr. 680](https://lovdata.no/forskrift/2017-06-02-680)). **Endres** ved lov [18 des 2026 nr. 88](https://lovdata.no/lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 juli 2017 iflg. [res. 2 juni 2017 nr. 680](https://lovdata.no/forskrift/2017-06-02-680)). **Endres** ved lov [18 des 2026 nr. 88](lov-2026-12-18-88-endringslov-til-utlendingsloven.md) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](https://lovdata.no/forskrift/2026-12-18-3009)).*
 
 ### § 52. Fortsatt oppholdstillatelse på grunnlag av samværsordning med barn
 
@@ -894,7 +894,7 @@ a. at permanent oppholdstillatelse kan gis i andre tilfeller enn nevnt i første
 b. innholdet i vilkårene etter første ledd bokstav d, e og f og fjerde ledd og unntak fra disse vilkårene
 c. bortfall av permanent oppholdstillatelse og hvor langvarig et mellomliggende opphold i Norge skal være for at et opphold i utlandet ikke regnes som sammenhengende etter åttende ledd.
 
-*Endret ved lover [19 juni 2009 nr. 41](https://lovdata.no/lov/2009-06-19-41) (ikr. 1 jan 2010 iflg. [res. 30 okt 2009 nr. 1324](https://lovdata.no/forskrift/2009-10-30-1324)), [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 okt 2016 iflg. [res. 30 sep 2016 nr. 1136](https://lovdata.no/forskrift/2016-09-30-1136) for endr i annet til syvende ledd), [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1588](https://lovdata.no/forskrift/2016-12-16-1588) for endr i første ledd bokstav d og e og gjelder for søknader som fremmes 17 des 2016 eller senere), [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 835](https://lovdata.no/forskrift/2017-06-21-835) for endr i første ledd bokstav f og gjelder bare for søknader som fremmes 1 sep 2017 eller senere), [15 des 2017 nr. 108](https://lovdata.no/lov/2017-12-15-108) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2045](https://lovdata.no/forskrift/2017-12-15-2045)), [18 des 2020 nr. 150](https://lovdata.no/lov/2020-12-18-150) (ikr. 18 des 2020 iflg. [res. 18 des 2020 nr. 2834](https://lovdata.no/forskrift/2020-12-18-2834), endringen gjelder fra 1 des 2020, se loven del III nr. 2), [7 mai 2021 nr. 32](https://lovdata.no/lov/2021-05-07-32) (ikr. 10 sep 2021 iflg. [res. 3 sep 2021 nr. 2659](https://lovdata.no/forskrift/2021-09-03-2659)), [25 mars 2022 nr. 16](https://lovdata.no/lov/2022-03-25-16) (i kraft 1 mai 2022 iflg. [res. 8 april 2022 nr. 549](https://lovdata.no/forskrift/2022-04-08-549)), [20 juni 2025 nr. 84](lov-2025-06-20-84-endringslov-til-utlendingsloven-mv.md) (i kraft 1 sep 2025 iflg. [res. 20 juni 2025 nr. 1125](https://lovdata.no/forskrift/2025-06-20-1125), se endringsloven del III nr. 3 for overgangsregel). **Endres** ved lov [18 des 2026 nr. 88](https://lovdata.no/lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [19 juni 2009 nr. 41](https://lovdata.no/lov/2009-06-19-41) (ikr. 1 jan 2010 iflg. [res. 30 okt 2009 nr. 1324](https://lovdata.no/forskrift/2009-10-30-1324)), [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 okt 2016 iflg. [res. 30 sep 2016 nr. 1136](https://lovdata.no/forskrift/2016-09-30-1136) for endr i annet til syvende ledd), [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1588](https://lovdata.no/forskrift/2016-12-16-1588) for endr i første ledd bokstav d og e og gjelder for søknader som fremmes 17 des 2016 eller senere), [17 juni 2016 nr. 58](https://lovdata.no/lov/2016-06-17-58) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 835](https://lovdata.no/forskrift/2017-06-21-835) for endr i første ledd bokstav f og gjelder bare for søknader som fremmes 1 sep 2017 eller senere), [15 des 2017 nr. 108](https://lovdata.no/lov/2017-12-15-108) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2045](https://lovdata.no/forskrift/2017-12-15-2045)), [18 des 2020 nr. 150](https://lovdata.no/lov/2020-12-18-150) (ikr. 18 des 2020 iflg. [res. 18 des 2020 nr. 2834](https://lovdata.no/forskrift/2020-12-18-2834), endringen gjelder fra 1 des 2020, se loven del III nr. 2), [7 mai 2021 nr. 32](https://lovdata.no/lov/2021-05-07-32) (ikr. 10 sep 2021 iflg. [res. 3 sep 2021 nr. 2659](https://lovdata.no/forskrift/2021-09-03-2659)), [25 mars 2022 nr. 16](https://lovdata.no/lov/2022-03-25-16) (i kraft 1 mai 2022 iflg. [res. 8 april 2022 nr. 549](https://lovdata.no/forskrift/2022-04-08-549)), [20 juni 2025 nr. 84](lov-2025-06-20-84-endringslov-til-utlendingsloven-mv.md) (i kraft 1 sep 2025 iflg. [res. 20 juni 2025 nr. 1125](https://lovdata.no/forskrift/2025-06-20-1125), se endringsloven del III nr. 3 for overgangsregel). **Endres** ved lov [18 des 2026 nr. 88](lov-2026-12-18-88-endringslov-til-utlendingsloven.md) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](https://lovdata.no/forskrift/2026-12-18-3009)).*
 
 ### § 63. Tilbakekall av oppholdstillatelse
 
@@ -1234,7 +1234,7 @@ Bestemmelsene i tredje til femte ledd gjelder tilsvarende for mindreårige som o
 
 #### § 82. Veiledningsplikt
 
-I saker om bortvisning, utvisning, tilbakekall av gitt tillatelse eller tilbakekall av oppholdsdokumenter, jf. [§ 120](lov-2008-05-15-35-utlendingsloven.md), og når en utlending påberoper seg å være flyktning, skal politiet gi veiledning om at utlendingen har rett til fullmektig, jf. [forvaltningsloven § 12](lov-1967-02-10-forvaltningsloven.md), og rettshjelp, jf. § 92, samt rett til å sette seg i kontakt med sitt lands representasjon, en representant for FNs høykommissær for flyktninger og en norsk flyktningorganisasjon.
+I saker om bortvisning, utvisning, tilbakekall av gitt tillatelse eller tilbakekall av oppholdsdokumenter, jf. [§ 120](lov-2008-05-15-35-utlendingsloven.md), og når en utlending påberoper seg å være flyktning, skal politiet gi veiledning om at utlendingen har rett til fullmektig, jf. [forvaltningsloven § 12](lov-1967-02-10-forvaltningsloven.md), og rettshjelp, jf. [§ 92](lov-2008-05-15-35-utlendingsloven.md), samt rett til å sette seg i kontakt med sitt lands representasjon, en representant for FNs høykommissær for flyktninger og en norsk flyktningorganisasjon.
 
 *Endret ved lov [18 des 2009 nr. 132](https://lovdata.no/lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](https://lovdata.no/forskrift/2010-01-08-3)).*
 
@@ -1274,7 +1274,7 @@ k. Direktoratet for høyere utdanning og kompetanse
 
 Kongen skal i forskrift gi nærmere regler om hvilke organer som kan be om opplysninger etter første ledd, i hvilke sakstyper det kan innhentes opplysninger, hvem det kan innhentes opplysninger om og hvilke opplysninger som kan innhentes.
 
-*Endret ved lover [18 des 2009 nr. 132](https://lovdata.no/lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](https://lovdata.no/forskrift/2010-01-08-3)), [24 juni 2011 nr. 30](lov-2011-06-24-30-helse-og-omsorgstjenesteloven.md) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](https://lovdata.no/forskrift/2011-12-16-1252)), [22 juni 2012 nr. 51](https://lovdata.no/lov/2012-06-22-51) (ikr. 23 juni 2012 iflg. [res. 22 juni 2012 nr. 577](https://lovdata.no/forskrift/2012-06-22-577)), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [9 des 2016 nr. 88](lov-2016-12-09-88-folkeregisterloven.md) (ikr. 1 okt 2017 iflg. [res. 9 juni 2017 nr. 718](https://lovdata.no/forskrift/2017-06-09-718)), [20 des 2018 nr. 117](https://lovdata.no/lov/2018-12-20-117) (ikr. 1 jan 2019 iflg. [res. 20 des 2018 nr. 2065](https://lovdata.no/forskrift/2018-12-20-2065)), [25 mars 2022 nr. 16](https://lovdata.no/lov/2022-03-25-16) (i kraft 1 juni 2022 iflg. [res. 20 mai 2022 nr. 886](https://lovdata.no/forskrift/2022-05-20-886)). **Endres** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+*Endret ved lover [18 des 2009 nr. 132](https://lovdata.no/lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](https://lovdata.no/forskrift/2010-01-08-3)), [24 juni 2011 nr. 30](lov-2011-06-24-30-helse-og-omsorgstjenesteloven.md) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](https://lovdata.no/forskrift/2011-12-16-1252)), [22 juni 2012 nr. 51](https://lovdata.no/lov/2012-06-22-51) (ikr. 23 juni 2012 iflg. [res. 22 juni 2012 nr. 577](https://lovdata.no/forskrift/2012-06-22-577)), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [9 des 2016 nr. 88](lov-2016-12-09-88-folkeregisterloven.md) (ikr. 1 okt 2017 iflg. [res. 9 juni 2017 nr. 718](https://lovdata.no/forskrift/2017-06-09-718)), [20 des 2018 nr. 117](https://lovdata.no/lov/2018-12-20-117) (ikr. 1 jan 2019 iflg. [res. 20 des 2018 nr. 2065](https://lovdata.no/forskrift/2018-12-20-2065)), [25 mars 2022 nr. 16](https://lovdata.no/lov/2022-03-25-16) (i kraft 1 juni 2022 iflg. [res. 20 mai 2022 nr. 886](https://lovdata.no/forskrift/2022-05-20-886)). **Endres** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 #### § 84 a. Utlevering av opplysninger til politiet
 
@@ -1323,7 +1323,7 @@ Kongen kan gi forskrift om hvilke opplysninger som skal gis etter første ledd, 
 
 #### § 84 c. Opplysningsplikt og unntak fra taushetsplikt for opplysninger om utlendinger i utlendingsinternat
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 #### § 85. Vandelsopplysninger i sak om familieinnvandring, jf. [§ 40](lov-2008-05-15-35-utlendingsloven.md) femte og sjette ledd og [§ 48](lov-2008-05-15-35-utlendingsloven.md)
 
@@ -1469,7 +1469,7 @@ Kongen kan gi forskrift om uttransportering av utlendinger som er pålagt en utr
 
 #### § 90 f. Registrering i SIS
 
-Melding om retur, jf. returforordningen artikkel 3, skal registreres i SIS etter reglene i returforordningen, jf. [SIS-loven § 1 nr. 3](lov-1999-07-16-66-sis-loven.md), dersom det treffes et vedtak som pålegger en utreiseplikt fra Schengen- og EU-området, jf. § 90.
+Melding om retur, jf. returforordningen artikkel 3, skal registreres i SIS etter reglene i returforordningen, jf. [SIS-loven § 1 nr. 3](lov-1999-07-16-66-sis-loven.md), dersom det treffes et vedtak som pålegger en utreiseplikt fra Schengen- og EU-området, jf. [§ 90](lov-2008-05-15-35-utlendingsloven.md).
 
 Melding om nektet innreise og opphold, jf. grensekontrollforordningen artikkel 24, skal registreres i SIS etter reglene i grensekontrollforordningen, jf. [SIS-loven § 1 nr. 2](lov-1999-07-16-66-sis-loven.md), dersom
 
@@ -2090,7 +2090,7 @@ For å sikre formålet med oppholdet i internatet og utlendingenes rettigheter k
 
 Kongen kan gi utfyllende bestemmelser i forskrift.
 
-*Endret ved lover [20 nov 2015 nr. 94](https://lovdata.no/lov/2015-11-20-94), [20 nov 2015 nr. 94](https://lovdata.no/lov/2015-11-20-94) (endring endret ved lov [15 des 2017 nr. 108](https://lovdata.no/lov/2017-12-15-108)), [20 apr 2018 nr. 9](https://lovdata.no/lov/2018-04-20-9) (ikr. 15 mai 2018 iflg. [res. 20 apr 2018 nr. 590](https://lovdata.no/forskrift/2018-04-20-590)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](https://lovdata.no/forskrift/2022-12-16-2254)), [4 april 2025 nr. 7](https://lovdata.no/lov/2025-04-04-7) (i kraft 2 juni 2025 iflg. [res. 4 april 2025 nr. 602](https://lovdata.no/forskrift/2025-04-04-602)). **Endres** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+*Endret ved lover [20 nov 2015 nr. 94](https://lovdata.no/lov/2015-11-20-94), [20 nov 2015 nr. 94](https://lovdata.no/lov/2015-11-20-94) (endring endret ved lov [15 des 2017 nr. 108](https://lovdata.no/lov/2017-12-15-108)), [20 apr 2018 nr. 9](https://lovdata.no/lov/2018-04-20-9) (ikr. 15 mai 2018 iflg. [res. 20 apr 2018 nr. 590](https://lovdata.no/forskrift/2018-04-20-590)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](https://lovdata.no/forskrift/2022-12-16-2254)), [4 april 2025 nr. 7](https://lovdata.no/lov/2025-04-04-7) (i kraft 2 juni 2025 iflg. [res. 4 april 2025 nr. 602](https://lovdata.no/forskrift/2025-04-04-602)). **Endres** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 a. Tilsynsrådet for tvangsreturer og utlendingsinternatet
 
@@ -2100,39 +2100,39 @@ Enhver som utfører tjeneste eller arbeid for tilsynsrådet, har taushetsplikt e
 
 Kongen kan gi utfyllende bestemmelser i forskrift.
 
-*Tilføyd ved lov [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](https://lovdata.no/forskrift/2022-12-16-2254)), endret ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1283](https://lovdata.no/forskrift/2026-06-19-1283)). **Endres** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft fra den tid Kongen bestemmer, blir § 107 j).*
+*Tilføyd ved lov [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](https://lovdata.no/forskrift/2022-12-16-2254)), endret ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1283](https://lovdata.no/forskrift/2026-06-19-1283)). **Endres** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft fra den tid Kongen bestemmer, blir § 107 j).*
 
 ### § 107 b. Midlertidig fratakelse av gjenstander
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 c. Andre kontrolltiltak fra kriminalomsorgen
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 d. Fellesskap og utelukkelse fra fellesskap
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 e. Generelle vilkår for kriminalomsorgens bruk av makt og maktmidler
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 f. Kriminalomsorgens adgang til å bruke maktmidler
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 g. Overføring til sikkerhetscelle
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 h. Saksbehandlingsregler for kriminalomsorgen. Taushetsplikt
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 107 i. Kontrolltiltak fra politiet
 
-***Tilføyes** ved lov [18 des 2026 nr. 90](https://lovdata.no/lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
+***Tilføyes** ved lov [18 des 2026 nr. 90](lov-2026-12-18-90-endringslov-til-utlendingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](https://lovdata.no/forskrift/2026-12-18-2991)).*
 
 ### § 108. Straff
 

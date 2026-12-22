@@ -18,3 +18,5 @@
 ## II
 
 Loven trer i kraft fra den tid Kongen bestemmer.
+
+***Endres** ved lov [21 des 2026 nr. 101](https://lovdata.no/lov/2026-12-21-101) (i kraft 1 jan 2027).*

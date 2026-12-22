@@ -552,7 +552,7 @@ Meldingen skal dateres og signeres av samtlige styremedlemmer i morselskapet, me
 
 #### § 3-20. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
 
-***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 4. Aksjeeierne, overgang av aksjer mv
 
@@ -1364,7 +1364,7 @@ Godtgjørelse til styremedlemmer, varamedlemmer og observatører fastsettes av g
 
 (7) Departementet kan i forskrift gi nærmere regler om innholdet i retningslinjene.
 
-*Tilføyd ved lov [15 des 2006 nr. 88](https://lovdata.no/lov/2006-12-15-88) (ikr. 1 jan 2007 iflg. [res. 15 des 2006 nr. 1432](https://lovdata.no/forskrift/2006-12-15-1432)), endret ved lover [6 des 2019 nr. 77](https://lovdata.no/lov/2019-12-06-77) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2712](https://lovdata.no/forskrift/2020-12-11-2712)), [12 april 2024 nr. 17](https://lovdata.no/lov/2024-04-12-17) (i kraft 1 juli 2024 iflg. [res. 12 april 2024 nr. 602](https://lovdata.no/forskrift/2024-04-12-602)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [15 des 2006 nr. 88](https://lovdata.no/lov/2006-12-15-88) (ikr. 1 jan 2007 iflg. [res. 15 des 2006 nr. 1432](https://lovdata.no/forskrift/2006-12-15-1432)), endret ved lover [6 des 2019 nr. 77](https://lovdata.no/lov/2019-12-06-77) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2712](https://lovdata.no/forskrift/2020-12-11-2712)), [12 april 2024 nr. 17](https://lovdata.no/lov/2024-04-12-17) (i kraft 1 juli 2024 iflg. [res. 12 april 2024 nr. 602](https://lovdata.no/forskrift/2024-04-12-602)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 6-16 b. Rapport om lønn og annen godtgjørelse til ledende personer i noterte selskaper
 
@@ -1704,7 +1704,7 @@ b. 24 år på de vilkår om valg av flere revisorer som er angitt i revisjonsfor
 
 (4) Møtet skal gjennomføres som et fysisk eller elektronisk møte. Revisor deltar i møtet på samme måte som styremedlemmene. Dersom møtet avholdes som et fysisk møte, kan revisor delta elektronisk om dette godkjennes av styremedlemmene.
 
-*Tilføyd ved lov [20 nov 2020 nr. 128](lov-2020-11-20-128-revisorloven.md) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](https://lovdata.no/forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [20 nov 2020 nr. 128](lov-2020-11-20-128-revisorloven.md) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](https://lovdata.no/forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### II. Bærekraftsrapportering
 

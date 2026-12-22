@@ -28,7 +28,7 @@ Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrim
 
 Med vold mv. menes handlinger som omfattes av [straffeloven §§ 251](lov-2005-05-20-28-straffeloven.md), [252](lov-2005-05-20-28-straffeloven.md), [263](lov-2005-05-20-28-straffeloven.md), [264](lov-2005-05-20-28-straffeloven.md), [266](lov-2005-05-20-28-straffeloven.md), [266 a](lov-2005-05-20-28-straffeloven.md), [271](lov-2005-05-20-28-straffeloven.md), [272](lov-2005-05-20-28-straffeloven.md), [273](lov-2005-05-20-28-straffeloven.md), [274](lov-2005-05-20-28-straffeloven.md), [275](lov-2005-05-20-28-straffeloven.md), [280](lov-2005-05-20-28-straffeloven.md), [281](lov-2005-05-20-28-straffeloven.md), [282](lov-2005-05-20-28-straffeloven.md) og [283](lov-2005-05-20-28-straffeloven.md), og som bryter reglene for godkjente handlinger i en idrett.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](https://lovdata.no/forskrift/2026-12-18-2989)).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](https://lovdata.no/forskrift/2026-12-18-2989)).*
 
 ## § 4. Behandling av særlige kategorier av personopplysninger
 

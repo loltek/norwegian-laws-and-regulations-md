@@ -113,7 +113,7 @@ Dersom det er rimelig grunn til å anta at bestemmelser gitt i eller i medhold a
 
 (2) Departementet kan i forskrift gi nærmere regler om forbud mot å ha ledelsesfunksjon.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 2-9. Tvangsmulkt
 
@@ -153,7 +153,7 @@ Dersom det er rimelig grunn til å anta at bestemmelser gitt i eller i medhold a
 
 (3) Departementet kan i forskrift gi regler om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 3-3. Foreldelse mv.
 

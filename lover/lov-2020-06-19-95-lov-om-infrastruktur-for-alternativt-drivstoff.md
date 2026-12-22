@@ -9,7 +9,7 @@
 - **Sist endret ved:** lov 16.06.2023 nr. 74 fra 2023-07-01
 - **Rettsområde:** EU/EØS-rett > Transport; Transport og kommunikasjoner
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg XIII nr. 5a (direktiv 2014/94/EU).
-- **Merknad:** Loven oppheves ved lov 19 juni 2026 nr. 63 (i kraft fra den tid Kongen bestemmer).
+- **Merknad:** Loven oppheves ved lov 19 juni 2026 nr. 63 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 3073).
 - **Kilde:** <https://lovdata.no/lov/2020-06-19-95>
 
 ## § 1. Virkeområde

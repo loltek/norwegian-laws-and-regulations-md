@@ -132,7 +132,7 @@ c. gjennomsnittlig antall ansatte i regnskapsåret: 250 årsverk
 
 (13) Departementet kan i forskrift gi regler om beregningen av balansesum og salgsinntekter for enkelte regnskapspliktige og om regnskapsføringen ved overgang fra en foretakskategori til en annen.
 
-*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 10 des 2004 med virkning for regnskapsår påbegynt 1 jan 2004 eller senere iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610)), [10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 10 des 2004 med virkning for regnskapsår påbegynt 1 jan 2004 eller senere iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610)), [10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 1-6. Foretak av allmenn interesse og noterte foretak
 
@@ -149,7 +149,7 @@ d. forsikringsforetak.
 
 (4) Noterte foretak som er små eller mellomstore foretak, kan følge reglene for små og mellomstore foretak i [§§ 2-3](lov-1998-07-17-56-regnskapsloven.md) til [2-8](lov-1998-07-17-56-regnskapsloven.md). Reglene i [§§ 2-3](lov-1998-07-17-56-regnskapsloven.md) til [2-8](lov-1998-07-17-56-regnskapsloven.md) gjelder ikke banker, kredittforetak og forsikringsforetak som er små eller mellomstore foretak og som ikke er noterte foretak.
 
-*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 10 des 2004 med virkning for regnskapsår påbegynt 1 jan 2004 eller senere iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610)), [10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [25 juni 2010 nr. 33](https://lovdata.no/lov/2010-06-25-33) (ikr. 1 juli 2010 iflg. [res. 25 juni 2010 nr. 980](https://lovdata.no/forskrift/2010-06-25-980)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 10 des 2004 med virkning for regnskapsår påbegynt 1 jan 2004 eller senere iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610)), [10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [25 juni 2010 nr. 33](https://lovdata.no/lov/2010-06-25-33) (ikr. 1 juli 2010 iflg. [res. 25 juni 2010 nr. 980](https://lovdata.no/forskrift/2010-06-25-980)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 1-7. Regnskapsåret
 
@@ -185,7 +185,7 @@ Med bærekraftsforhold menes miljømessige, sosiale og styringsmessige forhold, 
 
 ### § 1-12. Finansielle holdingselskaper
 
-***Tilføyes** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+***Tilføyes** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ## Kapittel 2 Årsberetning og bærekraftsrapportering
 
@@ -199,7 +199,7 @@ Med bærekraftsforhold menes miljømessige, sosiale og styringsmessige forhold, 
 
 (3) Årsberetningen skal fastsettes samtidig med årsregnskapet, jf. [§ 3-1](lov-1998-07-17-56-regnskapsloven.md) annet ledd.
 
-*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-2. Årsberetningens innhold
 
@@ -239,7 +239,7 @@ Med bærekraftsforhold menes miljømessige, sosiale og styringsmessige forhold, 
 3. avtaler mellom aksjeeiere selskapet er kjent med som begrenser mulighetene til å omsette eller utøve stemmerett for aksjer,
 4. vesentlige avtaler selskapet er part i hvis vilkår trer i kraft, endres eller opphører som følge av et overtakelsestilbud, samt en redegjørelse for vilkårene. I den grad det vil medføre urimelig forretningsmessig ulempe at en avtale blir kjent, kan foretaket la være å opplyse om avtalen. Dette gjelder likevel ikke dersom selskapet er forpliktet til å offentliggjøre opplysninger om avtalen i henhold til annen lovgivning.
 
-*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-3. Plikt til å utarbeide bærekraftsrapportering
 
@@ -265,7 +265,7 @@ Med bærekraftsforhold menes miljømessige, sosiale og styringsmessige forhold, 
 
 (9) Der forordning [(EU) nr. 575/2013](https://lovdata.no/eu/32013r0575) (kapitalkravsforordningen) artikkel 10 gjelder, skal en bank eller et kredittforetak som er knyttet til og overvåket av et sentralt organ som angitt i forordningen artikkel 10, behandles som et datterselskap av dette sentrale organet ved anvendelsen av fjerde og femte ledd. Et forsikringsforetak som er del av et konsern på grunnlag av finansielle forbindelser som angitt i direktiv [2009/138/EF](https://lovdata.no/eu/32009l0138) (Solvens II-direktivet) artikkel 212 nr. 1 bokstav c punkt ii, og som er underlagt konsernovervåking i samsvar med direktivet artikkel 213 nr. 2 bokstav a til c, skal behandles som et datterselskap av morselskapet i dette konsernet ved anvendelsen av fjerde og femte ledd.
 
-*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-4. Bærekraftsrapportering
 
@@ -325,11 +325,11 @@ Den regnskapspliktige skal beskrive prosessen som er utført for å identifisere
 
 (12) Departementet kan fastsette forskrift om oppbevaring av dokumentasjon som underbygger bærekraftsrapporteringen og behandling av særlige kategorier personopplysninger i forbindelse med utarbeidelse av bærekraftsrapportering.
 
-*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-4 a. Verdikjedeinformasjon
 
-***Tilføyes** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+***Tilføyes** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-5. Konsolidert bærekraftsrapportering
 
@@ -345,7 +345,7 @@ Den regnskapspliktige skal beskrive prosessen som er utført for å identifisere
 
 (6) Den konsoliderte bærekraftsrapporteringen skal inneholde informasjon som beskrevet i artikkel 8 i taksonomiforordningen, jf. [lov om offentliggjøring av bærekraftsinformasjon i finanssektoren og et rammeverk for bærekraftige investeringer § 3](lov-2021-12-22-161-lov-om-offentliggjoring-av-baerekraftsinformasjon-i-finanssektoren-mv.md).
 
-*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), endret ved lov [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), endret ved lov [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-6. Standarder for bærekraftsrapportering
 
@@ -355,7 +355,7 @@ Departementet kan fastsette forskrifter som svarer til kommisjonsforordninger fa
 2. artikkel 29c om standarder for bærekraftsrapportering for små og mellomstore foretak,
 3. artikkel 40b om standarder for bærekraftsrapportering for tredjelandsforetak.
 
-*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-7. Elektronisk rapporteringsformat
 
@@ -391,7 +391,7 @@ Rapporteringsplikten gjelder ikke hvis foretaket som filialen er en del av har e
 
 (9) Departementet kan i forskrift fastsette nærmere regler om at datterselskaper og filialer som nevnt i første og annet ledd skal sende inn opplysninger om de samlede salgsinntektene i filialen og i EØS.
 
-*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 2-9. Redegjørelse om foretaksstyring
 
@@ -455,7 +455,7 @@ Rapporteringsplikten gjelder ikke hvis foretaket som filialen er en del av har e
 
 (3) For konsernregnskap eller selskapsregnskap utarbeidet i samsvar med [§ 3-9](lov-1998-07-17-56-regnskapsloven.md), gjelder ikke bestemmelsene i denne lov [§ 1-4](lov-1998-07-17-56-regnskapsloven.md), [§ 1-9](lov-1998-07-17-56-regnskapsloven.md), [§ 3-2](lov-1998-07-17-56-regnskapsloven.md) første og tredje ledd samt annet ledd annet og tredje punktum, [§ 3-2a](lov-1998-07-17-56-regnskapsloven.md), [§ 3-4 første](lov-1998-07-17-56-regnskapsloven.md) og [annet ledd](lov-1998-07-17-56-regnskapsloven.md), [§ 3-6](lov-1998-07-17-56-regnskapsloven.md), [§ 3-8](lov-1998-07-17-56-regnskapsloven.md), [kapittel 4](lov-1998-07-17-56-regnskapsloven.md), [kapittel 5](lov-1998-07-17-56-regnskapsloven.md), [kapittel 6](lov-1998-07-17-56-regnskapsloven.md), [§§ 7-1](lov-1998-07-17-56-regnskapsloven.md) til [7-14](lov-1998-07-17-56-regnskapsloven.md), [§ 7-15 fjerde](lov-1998-07-17-56-regnskapsloven.md) og [femte ledd](lov-1998-07-17-56-regnskapsloven.md), [§ 7-16](lov-1998-07-17-56-regnskapsloven.md), [§ 7-17](lov-1998-07-17-56-regnskapsloven.md), [§§ 7-19](lov-1998-07-17-56-regnskapsloven.md) til [7-25](lov-1998-07-17-56-regnskapsloven.md), [§ 7-28](lov-1998-07-17-56-regnskapsloven.md), [§ 7-29](lov-1998-07-17-56-regnskapsloven.md), [§ 7-30b](lov-1998-07-17-56-regnskapsloven.md), [§ 7-33](lov-1998-07-17-56-regnskapsloven.md), [§ 7-34](lov-1998-07-17-56-regnskapsloven.md), [§ 7-35](lov-1998-07-17-56-regnskapsloven.md), [§ 7-36](lov-1998-07-17-56-regnskapsloven.md) fjerde til niende ledd og [§§ 7-37](lov-1998-07-17-56-regnskapsloven.md) til [7-41](lov-1998-07-17-56-regnskapsloven.md).
 
-*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 1 jan 2005 iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610), med virkning for regnskapsår påbegynt 1 jan 2005 eller senere), [30 juni 2006 nr. 38](https://lovdata.no/lov/2006-06-30-38) (ikr. 1 juli 2006 iflg. [res. 30 juni 2006 nr. 773](https://lovdata.no/forskrift/2006-06-30-773)), [25 juni 2010 nr. 33](https://lovdata.no/lov/2010-06-25-33) (ikr. 1 juli 2010 iflg. [res. 25 juni 2010 nr. 980](https://lovdata.no/forskrift/2010-06-25-980)), [15 des 2017 nr. 105](https://lovdata.no/lov/2017-12-15-105) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2041](https://lovdata.no/forskrift/2017-12-15-2041), med virkning for regnskapsår avsluttet 31 des 2017 eller senere), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 1 jan 2005 iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610), med virkning for regnskapsår påbegynt 1 jan 2005 eller senere), [30 juni 2006 nr. 38](https://lovdata.no/lov/2006-06-30-38) (ikr. 1 juli 2006 iflg. [res. 30 juni 2006 nr. 773](https://lovdata.no/forskrift/2006-06-30-773)), [25 juni 2010 nr. 33](https://lovdata.no/lov/2010-06-25-33) (ikr. 1 juli 2010 iflg. [res. 25 juni 2010 nr. 980](https://lovdata.no/forskrift/2010-06-25-980)), [15 des 2017 nr. 105](https://lovdata.no/lov/2017-12-15-105) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2041](https://lovdata.no/forskrift/2017-12-15-2041), med virkning for regnskapsår avsluttet 31 des 2017 eller senere), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 3-2. Årsregnskapets innhold
 
@@ -467,7 +467,7 @@ Rapporteringsplikten gjelder ikke hvis foretaket som filialen er en del av har e
 
 (4) Et morselskap kan unnlate å utarbeide konsernregnskap hvis samtlige av selskapets datterselskaper både hver for seg og samlet er av uvesentlig betydning, eller samtlige av foretakets datterforetak kan utelates fra konsolidering etter [§ 3-8](lov-1998-07-17-56-regnskapsloven.md).
 
-*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 1 jan 2005 iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610), med virkning for regnskapsår påbegynt 1 jan 2005 eller senere), [10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [19 apr 2013 nr. 15](https://lovdata.no/lov/2013-04-19-15) (ikr. 1 juni 2013 iflg. [res. 19 apr 2013 nr. 395](https://lovdata.no/forskrift/2013-04-19-395)), [30 april 2021 nr. 26](https://lovdata.no/lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](https://lovdata.no/forskrift/2021-04-30-1316)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 1 jan 2005 iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610), med virkning for regnskapsår påbegynt 1 jan 2005 eller senere), [10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [19 apr 2013 nr. 15](https://lovdata.no/lov/2013-04-19-15) (ikr. 1 juni 2013 iflg. [res. 19 apr 2013 nr. 395](https://lovdata.no/forskrift/2013-04-19-395)), [30 april 2021 nr. 26](https://lovdata.no/lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](https://lovdata.no/forskrift/2021-04-30-1316)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 3-2a. Rettvisende bilde
 
@@ -515,7 +515,7 @@ Rapporteringsplikten gjelder ikke hvis foretaket som filialen er en del av har e
 
 (3) Årsregnskapet og årsberetningen skal være på norsk. Departementet kan ved forskrift eller enkeltvedtak bestemme at årsregnskapet og/eller årsberetningen kan være på et annet språk.
 
-*Endret ved [lover 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 jan 2006 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved [lover 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 jan 2006 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 3-5. Signering av årsregnskapet
 
@@ -569,7 +569,7 @@ Rapporteringsplikten gjelder ikke hvis foretaket som filialen er en del av har e
 
 (5) Departementet kan gi forskrift om forenklet anvendelse av internasjonale regnskapsstandarder etter forskrifter fastsatt i medhold av annet ledd. I forskriften kan det gjøres unntak fra opplysningskrav i de internasjonale regnskapsstandardene. Forskriften kan i særlige tilfeller tillate avvik fra bestemmelser i de internasjonale regnskapsstandardene om innregning og måling, og om nødvendig fastsette alternativ regnskapsføring. Unntaket i [§ 3-1](lov-1998-07-17-56-regnskapsloven.md) tredje ledd fra [kapittel 6](lov-1998-07-17-56-regnskapsloven.md) gjelder ikke. Forskriften kan fastsette at også andre unntak etter [§ 3-1](lov-1998-07-17-56-regnskapsloven.md) tredje ledd ikke skal gjelde.
 
-*Tilføyd ved [lov 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 10 des 2004, for første og annet ledd, ikr. 1 jan 2005 for fjerde ledd første punktum med virkning for regnskapsår påbegynt 1 jan 2005 eller senere, ikr. 1 jan 2006 for tredje ledd og fjerde ledd annet punktum med virkning for regnskapsår påbegynt 1 jan 2005 eller senere, iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610)), endret ved [lover 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [30 juni 2006 nr. 38](https://lovdata.no/lov/2006-06-30-38) (ikr. 1 juli 2006 iflg. [res. 30 juni 2006 nr. 773](https://lovdata.no/forskrift/2006-06-30-773)), [19 juni 2009 nr. 48](https://lovdata.no/lov/2009-06-19-48) (ikr. 1 jan 2011 for regnskapsår som begynner 1 jan 2011 eller senere, iflg. [res. 19 juni 2009 nr. 693](https://lovdata.no/forskrift/2009-06-19-693)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved [lov 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 10 des 2004, for første og annet ledd, ikr. 1 jan 2005 for fjerde ledd første punktum med virkning for regnskapsår påbegynt 1 jan 2005 eller senere, ikr. 1 jan 2006 for tredje ledd og fjerde ledd annet punktum med virkning for regnskapsår påbegynt 1 jan 2005 eller senere, iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610)), endret ved [lover 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [30 juni 2006 nr. 38](https://lovdata.no/lov/2006-06-30-38) (ikr. 1 juli 2006 iflg. [res. 30 juni 2006 nr. 773](https://lovdata.no/forskrift/2006-06-30-773)), [19 juni 2009 nr. 48](https://lovdata.no/lov/2009-06-19-48) (ikr. 1 jan 2011 for regnskapsår som begynner 1 jan 2011 eller senere, iflg. [res. 19 juni 2009 nr. 693](https://lovdata.no/forskrift/2009-06-19-693)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ## Kapittel 4. Grunnleggende regnskapsprinsipper og god regnskapsskikk
 
@@ -959,7 +959,7 @@ Dersom aksjer eller andeler i et datterselskap eies av andre enn de konsoliderte
 
 (6) Ethvert fravik som nevnt i [§ 3-2 a](lov-1998-07-17-56-regnskapsloven.md) annet ledd skal angis. Fraviket skal begrunnes konkret og fullstendig med opplysning om betydningen fraviket har for den regnskapspliktiges og konsernets eiendeler og gjeld, finansielle stilling og resultat.
 
-*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 1 jan 2005 iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610), med virkning for regnskapsår påbegynt 1 jan 2005 eller senere), [25 juni 2010 nr. 33](https://lovdata.no/lov/2010-06-25-33) (ikr. 1 juli 2010 iflg. [res. 25 juni 2010 nr. 980](https://lovdata.no/forskrift/2010-06-25-980)), [15 des 2017 nr. 105](https://lovdata.no/lov/2017-12-15-105) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2041](https://lovdata.no/forskrift/2017-12-15-2041), med virkning for regnskapsår avsluttet 31 des 2017 eller senere), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved [lover 10 des 2004 nr. 81](https://lovdata.no/lov/2004-12-10-81) (ikr. 1 jan 2005 iflg. [res. 10 des 2004 nr. 1610](https://lovdata.no/forskrift/2004-12-10-1610), med virkning for regnskapsår påbegynt 1 jan 2005 eller senere), [25 juni 2010 nr. 33](https://lovdata.no/lov/2010-06-25-33) (ikr. 1 juli 2010 iflg. [res. 25 juni 2010 nr. 980](https://lovdata.no/forskrift/2010-06-25-980)), [15 des 2017 nr. 105](https://lovdata.no/lov/2017-12-15-105) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2041](https://lovdata.no/forskrift/2017-12-15-2041), med virkning for regnskapsår avsluttet 31 des 2017 eller senere), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 7-1 a. Rekkefølge
 
@@ -969,7 +969,7 @@ Noteopplysninger for poster i balanse og resultatregnskap skal ha samme rekkefø
 
 ### § 7-1 b. Bruttopresentasjon
 
-***Tilføyes** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+***Tilføyes** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### I. Noteopplysninger som ikke er obligatoriske for små foretak
 
@@ -1017,7 +1017,7 @@ Det skal gis opplysninger om store enkelttransaksjoner.
 
 Det skal opplyses om bruttobeløp for eiendeler og forpliktelser, samt inntekter og kostnader som presenteres netto i resultat- eller balanseoppstilling.
 
-*Tilføyd ved [lov 30 april 2021 nr. 26](https://lovdata.no/lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](https://lovdata.no/forskrift/2021-04-30-1316)). **Oppheves** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved [lov 30 april 2021 nr. 26](https://lovdata.no/lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](https://lovdata.no/forskrift/2021-04-30-1316)). **Oppheves** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 #### § 7-7 b. Hendelser etter balansedagen
 
@@ -1379,7 +1379,7 @@ Det skal gis opplysninger om egenskaper ved og omfang av finansielle derivater s
 
 (2) [§ 6-6](lov-1998-07-17-56-regnskapsloven.md) om sammenligningstall gjelder tilsvarende.
 
-*Endret ved [lover 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 jan 2006 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [30 april 2021 nr. 26](https://lovdata.no/lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](https://lovdata.no/forskrift/2021-04-30-1316)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved [lover 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 jan 2006 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), [30 april 2021 nr. 26](https://lovdata.no/lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](https://lovdata.no/forskrift/2021-04-30-1316)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 #### § 7-39. Anleggsmidler
 
@@ -1482,7 +1482,7 @@ Dersom det er usikkerhet om fortsatt drift, skal det opplyses om usikkerheten.
 
 ### § 8-2 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
 
-***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 8-3. Forsinkelsesgebyr
 
@@ -1528,7 +1528,7 @@ Den som overtrer bestemmelser om bokføring eller regnskap, straffes etter [stra
 
 (3) Bestemmelsene i [§ 8-2](lov-1998-07-17-56-regnskapsloven.md) første ledd, [§ 8-3](lov-1998-07-17-56-regnskapsloven.md) og [§ 8-4](lov-1998-07-17-56-regnskapsloven.md) gjelder tilsvarende for resultat- og balanseoppstilling som skal utarbeides etter denne paragraf. Regnskapsregisteret kan ikke gjøre innholdet kjent for andre enn kontrollmyndigheter og myndigheter som utarbeider offisiell statistikk.
 
-*Tilføyd ved [lov 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), endret ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](https://lovdata.no/lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved [lov 10 juni 2005 nr. 46](https://lovdata.no/lov/2005-06-10-46) (ikr. 1 juli 2005 iflg. [res. 10 juni 2005 nr. 531](https://lovdata.no/forskrift/2005-06-10-531)), endret ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 9-3. Offentlig organs opplysningsplikt til Regnskapsregisteret
 

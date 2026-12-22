@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2005-06-17
 - **I kraft fra:** 2009-01-01, 2008-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 45 fra 2026-07-01
+- **Siste endring i kraft:** 2026-12-21
+- **Sist endret ved:** lov 21.12.2026 nr. 98
 - **Rettsområde:** Skatte- og avgiftsrett > Skattebetaling
 - **Endrer:** lov 21.11.1952 nr. 2
 - **Siste rettelse:** 2021-07-01 (faglige fotnoter fjernet)
@@ -46,7 +46,7 @@ a. renter etter [kapittel 11](lov-2005-06-17-67-skattebetalingsloven.md), omkost
 b. tilleggsskatt fastsatt i medhold av [skatteforvaltningsloven](lov-2016-05-27-14-skatteforvaltningsloven.md), tilleggsavgift fastsatt i medhold av [lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver](https://lovdata.no/lov/1964-06-19-14) og tilleggsavgift fastsatt i medhold av [tollavgiftsloven](lov-2022-03-11-8-tollavgiftsloven.md),
 c. tvangsmulkt etter § 5-16, [lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 43](https://lovdata.no/lov/1964-06-19-14/§43), [tollavgiftsloven § 12-1](lov-2022-03-11-8-tollavgiftsloven.md), [vareførselsloven § 12-1](lov-2022-03-11-9-vareforselsloven.md), [skatteforvaltningsloven § 14-1](lov-2016-05-27-14-skatteforvaltningsloven.md) og [kassasystemlova § 7](https://lovdata.no/lov/2015-06-19-58/§7).
 
-*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [12 des 2008 nr. 100](https://lovdata.no/lov/2008-12-12-100), [19 juni 2009 nr. 55](https://lovdata.no/lov/2009-06-19-55), [19 juni 2009 nr. 58](lov-2009-06-19-58-merverdiavgiftsloven.md) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](https://lovdata.no/forskrift/2009-11-06-1347)), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [13 des 2013 nr. 122](https://lovdata.no/lov/2013-12-13-122), [18 des 2015 nr. 116](https://lovdata.no/lov/2015-12-18-116) (ikr. 1 jan 2016), [19 juni 2015 nr. 54](https://lovdata.no/lov/2015-06-19-54) (ikr. 1 jan 2017), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120)), [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [23 juni 2020 nr. 105](https://lovdata.no/lov/2020-06-23-105), [21 des 2020 nr. 166](https://lovdata.no/lov/2020-12-21-166) (ikr. 1 juli 2021), [20 des 2022 nr. 107](https://lovdata.no/lov/2022-12-20-107), [11 mars 2022 nr. 8](lov-2022-03-11-8-tollavgiftsloven.md) (i kraft 1 jan 2023 iflg. [res. 16 sep 2022 nr. 1575](https://lovdata.no/forskrift/2022-09-16-1575)), [12 jan 2024 nr. 5](https://lovdata.no/lov/2024-01-12-5) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [12 des 2008 nr. 100](https://lovdata.no/lov/2008-12-12-100), [19 juni 2009 nr. 55](https://lovdata.no/lov/2009-06-19-55), [19 juni 2009 nr. 58](lov-2009-06-19-58-merverdiavgiftsloven.md) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](https://lovdata.no/forskrift/2009-11-06-1347)), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [13 des 2013 nr. 122](https://lovdata.no/lov/2013-12-13-122), [18 des 2015 nr. 116](https://lovdata.no/lov/2015-12-18-116) (ikr. 1 jan 2016), [19 juni 2015 nr. 54](https://lovdata.no/lov/2015-06-19-54) (ikr. 1 jan 2017), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120)), [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [23 juni 2020 nr. 105](https://lovdata.no/lov/2020-06-23-105), [21 des 2020 nr. 166](https://lovdata.no/lov/2020-12-21-166) (ikr. 1 juli 2021), [20 des 2022 nr. 107](https://lovdata.no/lov/2022-12-20-107), [11 mars 2022 nr. 8](lov-2022-03-11-8-tollavgiftsloven.md) (i kraft 1 jan 2023 iflg. [res. 16 sep 2022 nr. 1575](https://lovdata.no/forskrift/2022-09-16-1575)), [12 jan 2024 nr. 5](https://lovdata.no/lov/2024-01-12-5) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 1-2. Andre offentlige krav
 
@@ -163,13 +163,13 @@ b. forskuddsskatt etter bestemmelsene i [kapittel 6](lov-2005-06-17-67-skattebet
 
 (4) Naturressursskatt etter [skatteloven kapittel 18](lov-1999-03-26-14-skatteloven.md) skal for personlige skattytere utskrives etter de regler som gjelder for utskriving av forskuddsskatt for upersonlige skattytere.
 
-*Endret ved [lov 27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lov 27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 4-3. Særlige saksbehandlingsregler for forskuddsutskrivingen
 
 [Forvaltningslovens](lov-1967-02-10-forvaltningsloven.md) regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter [kapitlene 4](lov-2005-06-17-67-skattebetalingsloven.md) til [6](lov-2005-06-17-67-skattebetalingsloven.md). [Skatteforvaltningslovens](lov-2016-05-27-14-skatteforvaltningsloven.md) saksbehandlingsregler gjelder tilsvarende så langt de passer.
 
-*Endret ved [lov 27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lov 27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 4-4. Opplysningsplikt
 
@@ -179,7 +179,7 @@ b. forskuddsskatt etter bestemmelsene i [kapittel 6](lov-2005-06-17-67-skattebet
 
 (3) Skattyter som ikke etterkommer plikten til å sende melding eller pålegg om å gi opplysninger, eller som gir uriktige eller ufullstendige opplysninger, har ikke krav på å få endret skattekontorets avgjørelse vedrørende forskuddstrekk eller forskuddsskatt.
 
-*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1371](https://lovdata.no/forskrift/2007-12-07-1371)), [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1371](https://lovdata.no/forskrift/2007-12-07-1371)), [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 4-5. Stedet for forskuddsutskriving
 
@@ -187,7 +187,7 @@ b. forskuddsskatt etter bestemmelsene i [kapittel 6](lov-2005-06-17-67-skattebet
 
 (2) Skattedirektoratet kan uttøve de funksjoner som tilligger skattekontorene.
 
-*Endret ved [lov 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1371](https://lovdata.no/forskrift/2007-12-07-1371)). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lov 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1371](https://lovdata.no/forskrift/2007-12-07-1371)). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 4-6. Særregler for forskuddstrekk og forskuddsskatt
 
@@ -267,7 +267,7 @@ Forskudd på skatt kan innbetales med høyere beløp enn det som er utskrevet n�
 
 (3) Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen.
 
-*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [12 des 2008 nr. 100](https://lovdata.no/lov/2008-12-12-100), [22 juni 2012 nr. 41](https://lovdata.no/lov/2012-06-22-41) (f o m inntektsåret 2014), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 des 2023 nr. 99](https://lovdata.no/lov/2023-12-20-99). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [12 des 2008 nr. 100](https://lovdata.no/lov/2008-12-12-100), [22 juni 2012 nr. 41](https://lovdata.no/lov/2012-06-22-41) (f o m inntektsåret 2014), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 des 2023 nr. 99](https://lovdata.no/lov/2023-12-20-99). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 5-4a. Plikt til å foreta skattetrekk i aksjeutbytte til utenlandsk aksjonær og i utbyttekompensasjon
 
@@ -413,10 +413,10 @@ Skattekontoret kan pålegge arbeidsgivere og andre som etter loven har plikt til
 
 #### § 5-13b. Pålegg om revisjon
 
-(1) Når årsregnskapet til en arbeidsgiver som har plikt til å foreta forskuddstrekk, skattetrekk etter [§ 5-4 første ledd](lov-2005-06-17-67-skattebetalingsloven.md) (kildeskatteordning) eller utleggstrekk etter [innkrevingsloven](lov-2025-04-25-12-innkrevingsloven.md) eller [tvangsfullbyrdelsesloven](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), er fastsatt i strid med bestemmelser i eller i medhold av [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md) eller [bokføringsloven](lov-2004-11-19-73-bokforingsloven.md) eller god regnskapsskikk eller bokføringsskikk, kan skattekontoret pålegge at ett eller flere årsregnskap revideres av en registrert eller statsautorisert revisor i samsvar med [revisorloven § 2-2](lov-2020-11-20-128-revisorloven.md) for følgende selskap:
+(1) Når årsregnskapet til en arbeidsgiver som har plikt til å foreta forskuddstrekk, skattetrekk etter [§ 5-4 første ledd](lov-2005-06-17-67-skattebetalingsloven.md) (kildeskatteordning) eller utleggstrekk etter [innkrevingsloven](lov-2025-04-25-12-innkrevingsloven.md) eller [tvangsfullbyrdelsesloven](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), er fastsatt i strid med bestemmelser i eller i medhold av [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md) eller [bokføringsloven](lov-2004-11-19-73-bokforingsloven.md) eller god regnskapsskikk eller bokføringsskikk, kan skattekontoret pålegge at ett eller flere årsregnskap revideres av en statsautorisert revisor i samsvar med bestemmelsene i [revisorloven](lov-2020-11-20-128-revisorloven.md) for følgende selskap:
 
 a. aksjeselskap der det er truffet beslutning i medhold av fullmakt etter [aksjeloven § 7-6](lov-1997-06-13-44-aksjeloven.md),
-b. selskap som nevnt i [regnskapsloven § 1-2 første ledd nr. 13](lov-1998-07-17-56-regnskapsloven.md) som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i [aksjeloven § 1-1 annet ledd](lov-1997-06-13-44-aksjeloven.md), og som ikke har revisjonsplikt etter [revisorloven § 2-1](lov-2020-11-20-128-revisorloven.md).
+b. selskap som nevnt i [regnskapsloven § 1-2 første ledd](lov-1998-07-17-56-regnskapsloven.md) nr. 13 som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i [aksjeloven § 1-1 annet ledd](lov-1997-06-13-44-aksjeloven.md), og som ikke har revisjonsplikt etter [revisorloven § 2-1](lov-2020-11-20-128-revisorloven.md).
 
 (2) Pålegg om revisjon kan gis på grunnlag av forhold som nevnt i første ledd knyttet til årsregnskapet for siste regnskapsår samt de tre foregående årene.
 
@@ -428,7 +428,7 @@ b. selskap som nevnt i [regnskapsloven § 1-2 første ledd nr. 13](lov-1998-07-1
 
 (6) Departementet kan i forskrift fastsette nærmere regler om pålegg om revisjon.
 
-*Tilføyd ved [lov 15 apr 2011 nr. 10](https://lovdata.no/lov/2011-04-15-10) (ikr. 1 mai 2011 iflg. [res. 15 apr 2011 nr. 400](https://lovdata.no/forskrift/2011-04-15-400)), endret ved lover [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 juni 2025 nr. 63](https://lovdata.no/lov/2025-06-20-63), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967)).*
+*Tilføyd ved [lov 15 apr 2011 nr. 10](https://lovdata.no/lov/2011-04-15-10) (ikr. 1 mai 2011 iflg. [res. 15 apr 2011 nr. 400](https://lovdata.no/forskrift/2011-04-15-400)), endret ved lover [22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 juni 2025 nr. 63](https://lovdata.no/lov/2025-06-20-63), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967)), [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98).*
 
 #### § 5-13c. Pålegg om oppbevaring av regnskapsmateriale
 
@@ -484,7 +484,7 @@ etter krav fra skattekontoret å gi opplysninger om innskudds- og gjeldskonti so
 
 Trukket skatt etter [§ 5-4 første ledd](lov-2005-06-17-67-skattebetalingsloven.md) og betalt skatt, jf. [§ 10-10 første ledd](lov-2005-06-17-67-skattebetalingsloven.md), omgjøres til forskudd på skatt når skattyter trer ut av kildeskatteordningen innenfor et inntektsår, jf. reglene i [skatteloven kapittel 20](lov-1999-03-26-14-skatteloven.md).
 
-*Tilføyd ved [lov 22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [20 des 2023 nr. 99](https://lovdata.no/lov/2023-12-20-99). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Tilføyd ved [lov 22 juni 2018 nr. 65](https://lovdata.no/lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [20 des 2023 nr. 99](https://lovdata.no/lov/2023-12-20-99). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 ### Kapittel 6. Forskuddsskatt – personlige og upersonlige skattytere
 
@@ -567,11 +567,11 @@ c. når det av andre særlige grunner må antas at forskuddsskatt utstedt etter 
 
 ### Kapittel 6a. Terminskatt
 
-***Tilføyes** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+***Tilføyes** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 6a-1. Terminskatt
 
-***Tilføyes** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+***Tilføyes** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 ### Kapittel 7. Avregning
 
@@ -588,7 +588,7 @@ c. når det av andre særlige grunner må antas at forskuddsskatt utstedt etter 
 a. også andre forskuddsbeløp skal inngå i avregningen, og om godskriving av forskuddstrekk som ikke er innbetalt av arbeidsgiver.
 b. tilskudd fra Enova til energieffektiviseringstiltak på egen bolig skal inngå i avregningen.
 
-*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1371](https://lovdata.no/forskrift/2007-12-07-1371)), [9 mai 2008 nr. 26](https://lovdata.no/lov/2008-05-09-26), [12 des 2008 nr. 100](https://lovdata.no/lov/2008-12-12-100), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [18 des 2015 nr. 116](https://lovdata.no/lov/2015-12-18-116) (ikr. 1 jan 2016), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [20 des 2019 nr. 97](https://lovdata.no/lov/2019-12-20-97) (ikr. 1 nov 2020 iflg. [res. 16 okt 2020 nr. 2060](https://lovdata.no/forskrift/2020-10-16-2060)). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1371](https://lovdata.no/forskrift/2007-12-07-1371)), [9 mai 2008 nr. 26](https://lovdata.no/lov/2008-05-09-26), [12 des 2008 nr. 100](https://lovdata.no/lov/2008-12-12-100), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [18 des 2015 nr. 116](https://lovdata.no/lov/2015-12-18-116) (ikr. 1 jan 2016), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [20 des 2019 nr. 97](https://lovdata.no/lov/2019-12-20-97) (ikr. 1 nov 2020 iflg. [res. 16 okt 2020 nr. 2060](https://lovdata.no/forskrift/2020-10-16-2060)). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 7-2. Ny avregning
 
@@ -696,7 +696,7 @@ c. når petroleumsskatt er godskrevet skattekontorets konto.
 
 (3) [Finansavtaleloven § 2-2](lov-2020-12-18-146-finansavtaleloven.md) tredje og fjerde ledd gjelder tilsvarende for avbrudd av betalingsfrist etter annet ledd bokstav a og b.
 
-*Endret ved lover [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [18 des 2020 nr. 146](lov-2020-12-18-146-finansavtaleloven.md) (i kraft 1 jan 2023 iflg. [res. 2 sep 2022 nr. 1528](https://lovdata.no/forskrift/2022-09-02-1528)), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967)). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved lover [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [18 des 2020 nr. 146](lov-2020-12-18-146-finansavtaleloven.md) (i kraft 1 jan 2023 iflg. [res. 2 sep 2022 nr. 1528](https://lovdata.no/forskrift/2022-09-02-1528)), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967)). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 #### § 9-3. Betalingsutsettelse for formuesskatt
 
@@ -726,7 +726,7 @@ c. når petroleumsskatt er godskrevet skattekontorets konto.
 
 (3) Annet ledd gjelder ikke utbetalinger etter [petroleumsskatteloven § 5](lov-1975-06-13-35-petroleumsskatteloven.md) sjette ledd. Retten til motregning går likevel foran rettigheter stiftet ved pantsettelse eller overdragelse.
 
-*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120)), [17 juni 2022 nr. 48](https://lovdata.no/lov/2022-06-17-48) (med virkning fra inntektsåret 2022), [11 mars 2022 nr. 8](lov-2022-03-11-8-tollavgiftsloven.md) (i kraft 1 jan 2023 iflg. [res. 16 sep 2022 nr. 1575](https://lovdata.no/forskrift/2022-09-16-1575)), [16 juni 2023 nr. 48](https://lovdata.no/lov/2023-06-16-48). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120)), [17 juni 2022 nr. 48](https://lovdata.no/lov/2022-06-17-48) (med virkning fra inntektsåret 2022), [11 mars 2022 nr. 8](lov-2022-03-11-8-tollavgiftsloven.md) (i kraft 1 jan 2023 iflg. [res. 16 sep 2022 nr. 1575](https://lovdata.no/forskrift/2022-09-16-1575)), [16 juni 2023 nr. 48](https://lovdata.no/lov/2023-06-16-48). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 ##### § 10-2. Utsatt forfall
 
@@ -758,9 +758,9 @@ Departementet kan i forskrift gi regler til utfylling og gjennomføring av beste
 
 ##### § 10-11. Lønnstrekk til Svalbard
 
-For betaling av lønnstrekk av inntekt på Svalbard gjelder [§ 10-10](lov-2005-06-17-67-skattebetalingsloven.md) tilsvarende.
+For betaling av lønnstrekk av inntekt på Svalbard gjelder [§ 10-10 første](lov-2005-06-17-67-skattebetalingsloven.md) og [tredje ledd](lov-2005-06-17-67-skattebetalingsloven.md) tilsvarende.
 
-*Endret ved [lover 19 des 2014 nr. 82](https://lovdata.no/lov/2014-12-19-82) (ikr. 1 jan 2015), [17 juni 2016 nr. 42](https://lovdata.no/lov/2016-06-17-42) (ikr. 1 jan 2017 med virkning for terminer som starter denne dagen og senere), [21 juni 2017 nr. 81](https://lovdata.no/lov/2017-06-21-81).*
+*Endret ved lover [19 des 2014 nr. 82](https://lovdata.no/lov/2014-12-19-82) (ikr. 1 jan 2015), [17 juni 2016 nr. 42](https://lovdata.no/lov/2016-06-17-42) (ikr. 1 jan 2017 med virkning for terminer som starter denne dagen og senere), [21 juni 2017 nr. 81](https://lovdata.no/lov/2017-06-21-81), [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98).*
 
 ##### § 10-12. Artistskatt
 
@@ -942,9 +942,9 @@ Ansvarskrav etter [kapittel 16](lov-2005-06-17-67-skattebetalingsloven.md), ansv
 
 (3) Treffes det vedtak som innebærer tilbakebetaling av kompensasjon for merverdiavgift, skal beløpet betales tilbake senest tre uker etter at melding om vedtaket er sendt.
 
-(4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av [suppleringsskatteloven § 5-7](lov-2024-01-12-1-suppleringsskatteloven.md), skal suppleringsskatt og renter etter [§ 11-2](lov-2005-06-17-67-skattebetalingsloven.md) betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
+(4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8, skal suppleringsskatt og renter etter [§ 11-2](lov-2005-06-17-67-skattebetalingsloven.md) betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
 
-*Endret ved [lover 22 juni 2012 nr. 43](lov-2012-06-22-43-a-opplysningsloven.md) (ikr. 1 jan 2015 iflg. [res. 26 sep 2014 nr. 1220](https://lovdata.no/forskrift/2014-09-26-1220)), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120)), [12 jan 2024 nr. 5](https://lovdata.no/lov/2024-01-12-5) (i kraft 1 jan 2024).*
+*Endret ved [lover 22 juni 2012 nr. 43](lov-2012-06-22-43-a-opplysningsloven.md) (ikr. 1 jan 2015 iflg. [res. 26 sep 2014 nr. 1220](https://lovdata.no/forskrift/2014-09-26-1220)), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120)), [12 jan 2024 nr. 5](https://lovdata.no/lov/2024-01-12-5) (i kraft 1 jan 2024), [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98). **Endres** ved lov [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 
 #### Tilgodebeløp
 
@@ -960,7 +960,7 @@ Ansvarskrav etter [kapittel 16](lov-2005-06-17-67-skattebetalingsloven.md), ansv
 
 (5) For krav på utbetaling av kompensasjon for merverdiavgift skal fristen regnes fra utløpet av fristen for å sende inn skattemelding etter bestemmelser gitt i medhold av [skatteforvaltningsloven § 8-16](lov-2016-05-27-14-skatteforvaltningsloven.md), jf. [§ 8-7](lov-2016-05-27-14-skatteforvaltningsloven.md).
 
-*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [14 des 2007 nr. 110](https://lovdata.no/lov/2007-12-14-110), [19 juni 2009 nr. 58](lov-2009-06-19-58-merverdiavgiftsloven.md) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](https://lovdata.no/forskrift/2009-11-06-1347)), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [10 des 2010 nr. 69](https://lovdata.no/lov/2010-12-10-69) (ikr. 1 jan 2011), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [12 jan 2024 nr. 5](https://lovdata.no/lov/2024-01-12-5) (i kraft 1 jan 2024).*
+*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [14 des 2007 nr. 110](https://lovdata.no/lov/2007-12-14-110), [19 juni 2009 nr. 58](lov-2009-06-19-58-merverdiavgiftsloven.md) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](https://lovdata.no/forskrift/2009-11-06-1347)), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [10 des 2010 nr. 69](https://lovdata.no/lov/2010-12-10-69) (ikr. 1 jan 2011), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [12 jan 2024 nr. 5](https://lovdata.no/lov/2024-01-12-5) (i kraft 1 jan 2024). **Endres** ved lov [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 
 ### Kapittel 11. Renter
 
@@ -992,7 +992,7 @@ Ansvarskrav etter [kapittel 16](lov-2005-06-17-67-skattebetalingsloven.md), ansv
 
 (8) Er det foretatt innbetalinger til dekning av skatte- og avgiftskravet før det er truffet vedtak om endring mv. eller før melding om egenretting av tidligere levert melding er kommet fram til skatte- og avgiftsmyndighetene, beregnes renten fram til betalingstidspunktet.
 
-*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [14 des 2007 nr. 110](https://lovdata.no/lov/2007-12-14-110), [19 juni 2009 nr. 58](lov-2009-06-19-58-merverdiavgiftsloven.md) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](https://lovdata.no/forskrift/2009-11-06-1347)), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](https://lovdata.no/lov/2017-06-21-81). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lover 15 des 2006 nr. 85](https://lovdata.no/lov/2006-12-15-85), [14 des 2007 nr. 110](https://lovdata.no/lov/2007-12-14-110), [19 juni 2009 nr. 58](lov-2009-06-19-58-merverdiavgiftsloven.md) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](https://lovdata.no/forskrift/2009-11-06-1347)), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](https://lovdata.no/lov/2017-06-21-81). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)). **Endres** ved lov [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 
 #### § 11-3. Rentegodtgjørelse ved forsinket utbetaling
 
@@ -1016,7 +1016,7 @@ Ansvarskrav etter [kapittel 16](lov-2005-06-17-67-skattebetalingsloven.md), ansv
 
 (6) Ved refusjon av for mye betalt kildeskatt på utbytte til utenlandsk aksjonær, jf. [skatteforvaltningsloven § 9-6](lov-2016-05-27-14-skatteforvaltningsloven.md), skal det beregnes renter fra 1. juli i inntektsåret og frem til forfallstidspunktet i [§ 10-60](lov-2005-06-17-67-skattebetalingsloven.md).
 
-*Endret ved [lover 14 des 2007 nr. 110](https://lovdata.no/lov/2007-12-14-110), [19 juni 2009 nr. 55](https://lovdata.no/lov/2009-06-19-55), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [10 des 2010 nr. 69](https://lovdata.no/lov/2010-12-10-69) (ikr. 1 jan 2011), [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](https://lovdata.no/lov/2017-06-21-81), [21 juni 2019 nr. 36](https://lovdata.no/lov/2019-06-21-36) (ikr. 1 juli 2019 med virkning for vedtak om refusjon som blir fattet fra og med denne dato). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved [lover 14 des 2007 nr. 110](https://lovdata.no/lov/2007-12-14-110), [19 juni 2009 nr. 55](https://lovdata.no/lov/2009-06-19-55), [25 juni 2010 nr. 40](https://lovdata.no/lov/2010-06-25-40), [10 des 2010 nr. 69](https://lovdata.no/lov/2010-12-10-69) (ikr. 1 jan 2011), [20 des 2016 nr. 114](https://lovdata.no/lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](https://lovdata.no/lov/2017-06-21-81), [21 juni 2019 nr. 36](https://lovdata.no/lov/2019-06-21-36) (ikr. 1 juli 2019 med virkning for vedtak om refusjon som blir fattet fra og med denne dato). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)). **Endres** ved lov [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 
 #### § 11-5. Rentetillegg og rentegodtgjørelse ved skatteavregningen
 
@@ -1052,13 +1052,13 @@ b. Ved avregning etter tidlig fastsetting, gis rentegodtgjørelse etter tredje l
 
 (3) Departementet kan i forskrift fastsette regler om renter når det på grunn av endringer i utskrevet terminskatt eller innbetalinger etter [lov 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 7 nr. 4](lov-1975-06-13-35-petroleumsskatteloven.md), er forskjell på innbetalingene av de fem første og de fem siste terminene.
 
-*Endret ved lover [19 juni 2009 nr. 55](https://lovdata.no/lov/2009-06-19-55), [22 des 2025 nr. 120](https://lovdata.no/lov/2025-12-22-120) (med virkning for terminskatt for inntektsåret 2025 og senere inntektsår). **Endres** ved lov [18 des 2026 nr. 84](https://lovdata.no/lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
+*Endret ved lover [19 juni 2009 nr. 55](https://lovdata.no/lov/2009-06-19-55), [22 des 2025 nr. 120](https://lovdata.no/lov/2025-12-22-120) (med virkning for terminskatt for inntektsåret 2025 og senere inntektsår). **Endres** ved lov [18 des 2026 nr. 84](lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](https://lovdata.no/forskrift/2026-12-18-2985)).*
 
 ### Kapittel 12. Foreldelse
 
 #### § 12-1. Foreldelse
 
-(1) [Foreldelsesloven](lov-1979-05-18-18-foreldelsesloven.md) gjelder med de unntak som følger av annet til femte ledd.
+(1) [Foreldelsesloven](lov-1979-05-18-18-foreldelsesloven.md) gjelder med de unntak som følger av annet til fjerde ledd.
 
 (2) For skatte- og avgiftskrav løper foreldelsesfristen fra utgangen av det kalenderåret da kravene, eller i tilfelle siste termin av kravene, forfaller til betaling.
 
@@ -1066,7 +1066,7 @@ b. Ved avregning etter tidlig fastsetting, gis rentegodtgjørelse etter tredje l
 
 (4) For arveavgift er foreldelsesfristens lengde ti år.
 
-*Endret ved [lover 9 des 2005 nr. 115](https://lovdata.no/lov/2005-12-09-115), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967)).*
+*Endret ved lover [9 des 2005 nr. 115](https://lovdata.no/lov/2005-12-09-115), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967)), [21 des 2026 nr. 98](https://lovdata.no/lov/2026-12-21-98).*
 
 ## Del IV. Særlige oppgjørsbestemmelser
 

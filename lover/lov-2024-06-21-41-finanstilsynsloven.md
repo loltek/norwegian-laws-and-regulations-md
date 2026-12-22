@@ -313,7 +313,7 @@ Departementet kan i forskrift gi regler om Finanstilsynets behandling av saker s
 
 ### § 6-5. Offentliggjøring av vedtak om administrative sanksjoner mv.
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 7 Ikrafttreden og overgangsbestemmelser. Endringer i andre lover
 

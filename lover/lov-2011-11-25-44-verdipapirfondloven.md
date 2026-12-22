@@ -85,7 +85,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
-*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 1-8. Forordning om grensekryssende distribusjon av fond
 
@@ -380,7 +380,7 @@ Forordning [(EU) 2019/1156](https://lovdata.no/eu/32019r1156) om grensekryssende
 
 (4) Dersom et verdipapirfond har andelsklasser, skal andelseiere i samme andelsklasse likebehandles. Andeler i samme andelsklasse gir lik rett i fondet
 
-***Endres** ved lov [18 des 2026 nr. 80](https://lovdata.no/lov/2026-12-18-80) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2977](https://lovdata.no/forskrift/2026-12-18-2977)).*
+***Endres** ved lov [18 des 2026 nr. 80](lov-2026-12-18-80-endringslov-til-verdipapirfondloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2977](https://lovdata.no/forskrift/2026-12-18-2977)).*
 
 ### § 4-6. Kostnader
 
@@ -1044,7 +1044,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 ### § 8-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
 
-***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 8-5. Språk
 
@@ -1068,7 +1068,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 (4) Departementet kan gi forskrift om retningslinjene for aktivt eierskap.
 
-*Tilføyd ved lov [6 des 2019 nr. 77](https://lovdata.no/lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](https://lovdata.no/forskrift/2023-08-11-1319)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [6 des 2019 nr. 77](https://lovdata.no/lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](https://lovdata.no/forskrift/2023-08-11-1319)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 9. Salg og markedsføring av verdipapirfond
 
@@ -1336,7 +1336,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 (10) Departementet kan fastsette forskrift om renter ved forsinket betaling av overtredelsesgebyr.
 
-*Tilføyd ved lov [16 des 2016 nr. 90](https://lovdata.no/lov/2016-12-16-90) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2043](https://lovdata.no/forskrift/2017-12-15-2043)), endret ved lover [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), unntatt første ledd nr. 2), [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), gjelder første ledd nr. 2), [25 juni 2024 nr. 60](lov-2024-06-25-60-endringslov-til-finansmarkedslovgivningen.md) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](https://lovdata.no/forskrift/2024-06-25-1214)), [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](https://lovdata.no/forskrift/2024-08-09-1913), gjelder første ledd nr. 3). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [16 des 2016 nr. 90](https://lovdata.no/lov/2016-12-16-90) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2043](https://lovdata.no/forskrift/2017-12-15-2043)), endret ved lover [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), unntatt første ledd nr. 2), [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), gjelder første ledd nr. 2), [25 juni 2024 nr. 60](lov-2024-06-25-60-endringslov-til-finansmarkedslovgivningen.md) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](https://lovdata.no/forskrift/2024-06-25-1214)), [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](https://lovdata.no/forskrift/2024-08-09-1913), gjelder første ledd nr. 3). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 11-6 a. Momenter ved ileggelse av overtredelsesgebyr
 

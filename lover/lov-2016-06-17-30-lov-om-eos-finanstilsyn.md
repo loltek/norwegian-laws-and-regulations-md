@@ -31,7 +31,7 @@
 
 ## § 3 a. ESAP-forordningen
 
-***Tilføyes** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## § 4. EØS-regler om Det europeiske råd for systemrisiko
 

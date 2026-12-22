@@ -200,6 +200,10 @@ Kongen kan gi forskrifter om registerføring og plikt til å overføre og avleve
 
 Tros- og livssynssamfunn kan kreve at personer som med eller uten lønn skal tilsettes, utføre oppgaver eller inneha tillitsverv der de vil ha omsorg for eller oppgaver knyttet til mindreårige eller personer med utviklingshemming, skal legge fram politiattest som nevnt i [politiregisterloven § 39](lov-2010-05-28-16-politiregisterloven.md) første ledd.
 
+### § 20 a. Taushetsplikt
+
+***Tilføyes** ved lov [21 des 2026 nr. 94](https://lovdata.no/lov/2026-12-21-94) (i kraft 1 jan 2028 iflg. [res. 21 des 2026 nr. 3019](https://lovdata.no/forskrift/2026-12-21-3019), se endringsloven [del V](https://lovdata.no/lov/2026-12-21-94/kapV) for overgangsregel).*
+
 ### § 21. Egen gravplass for tros- eller livssynssamfunn
 
 Kongen kan gi et tros- eller livssynssamfunn tillatelse til å ha egen gravplass, og kan sette vilkår for tillatelsen. Gravplassloven gjelder i slike tilfeller så langt den passer.

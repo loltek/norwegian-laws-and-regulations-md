@@ -155,7 +155,7 @@ Departementet kan i forskrift fastsette hvilke krav til kvalitet som skal stille
 
 Barnevernstjenesten kan tilby fosterhjem eller institusjon som hjelpetiltak når vilkårene i [§ 3-1](lov-2021-06-18-97-barnevernsloven.md) første ledd er til stede og barnets behov ikke kan ivaretas på annen måte. Barnevernstjenesten kan også tilby opphold i omsorgssenter, jf. [kapittel 11](lov-2021-06-18-97-barnevernsloven.md). Dersom det må antas at foreldrene i lengre tid ikke vil kunne gi barnet forsvarlig omsorg, må barnevernstjenesten vurdere om det med én gang skal reises sak om omsorgsovertakelse, jf. [§ 5-1](lov-2021-06-18-97-barnevernsloven.md). Bestemmelsen i [§ 5-3](lov-2021-06-18-97-barnevernsloven.md) tredje ledd gjelder så langt den passer.
 
-***Endres** ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 3-3. Frivillig opphold i fosterhjem eller barnevernsinstitusjon i en annen stat enn der barnet har sitt vanlige bosted
 
@@ -264,7 +264,7 @@ Dersom det er behov for videre tiltak, skal barnevernstjenesten snarest følge o
 
 Bestemmelsen i [§ 4-2](lov-2021-06-18-97-barnevernsloven.md) fjerde ledd gjelder tilsvarende.
 
-*Endret ved lover [17 juni 2022 nr. 45](https://lovdata.no/lov/2022-06-17-45), [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [17 juni 2022 nr. 45](https://lovdata.no/lov/2022-06-17-45), [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 4-5. Akuttvedtak om opphold i institusjon når det er fare for menneskehandel
 
@@ -300,7 +300,7 @@ e. det er overveiende sannsynlig at et barn som var omfattet av et akuttvedtak e
 f. det er overveiende sannsynlig at flytting av et barn som med foreldrenes samtykke bor utenfor hjemmet, vil føre til en situasjon som nevnt i bokstav a, b, c, eller d
 g. barnet har bodd utenfor hjemmet i mer enn to år med foreldrenes samtykke, og barnet er blitt så knyttet til mennesker og miljøet der det er, at flytting kan føre til alvorlige problemer for barnet.
 
-*Endret ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 5-2. Iverksetting av vedtak om omsorgsovertakelse
 
@@ -445,7 +445,7 @@ Dersom det er nødvendig ut fra formålet med oppholdet, kan nemnda treffe vedta
 
 Barnevernstjenesten kan la være å sette vedtaket i verk dersom forholdene tilsier det. Barnevernstjenesten skal i så fall varsle nemnda. Vedtaket faller bort dersom det ikke er satt i verk innen seks uker.
 
-*Endret ved lover [17 juni 2022 nr. 45](https://lovdata.no/lov/2022-06-17-45), [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [17 juni 2022 nr. 45](https://lovdata.no/lov/2022-06-17-45), [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 6-3. Opphold i fosterhjem med særlige forutsetninger eller i institusjoner med hjem
 
@@ -569,7 +569,7 @@ Etter at et vedtak om hjelpetiltak er iverksatt, skal barnevernstjenesten følge
 
 Når barnevernstjenesten treffer vedtak om hjelpetiltak, skal den utarbeide en plan for tiltakene og for oppfølgingen av barn og foreldre. Planen skal beskrive hva som er målet med hjelpetiltakene, hva de skal inneholde, og hvor lenge de er ment å vare. Planen skal endres dersom barnets behov tilsier det.
 
-***Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 8-2. Oppfølging av barn og foreldre etter akuttvedtak
 
@@ -589,7 +589,7 @@ Dersom hensynet til barnet ikke taler mot det, skal barnevernstjenesten legge ti
 
 Så snart som mulig etter at barneverns- og helsenemnda har truffet vedtak om omsorgsovertakelse, skal barnevernstjenesten utarbeide en plan for barnets omsorgssituasjon og oppfølgingen av barnet og foreldrene. Planen skal blant annet beskrive barnets behov og eventuell oppfølging som kan bidra til at foreldrene kan få tilbake omsorgen for barnet. Planen skal endres dersom barnets behov tilsier det.
 
-*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 8-4. Oppfølging av barn og foreldre etter vedtak etter §§ 6-1 og 6-2 om opphold i barnevernsinstitusjon
 
@@ -757,7 +757,7 @@ Tiltak som ikke kan gjennomføres i medhold av omsorgsansvaret, krever hjemmel i
 
 Departementet kan gi forskrift om det nærmere innholdet i omsorgsansvaret og gjennomføring av grensesetting etter denne bestemmelsen.
 
-*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 10-4. Trygghet og trivsel på barnevernsinstitusjonen
 
@@ -841,7 +841,7 @@ Dersom det er strengt nødvendig å isolere barnet etter første ledd, skal mins
 
 Departementet kan gi forskrift om gjennomføring av bruk av fysisk makt etter denne bestemmelsen.
 
-*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-7). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-7). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 10-12. Utvidet adgang til inngrep i barnets rettigheter
 
@@ -857,7 +857,7 @@ Vedtak om inngrep i barnets bevegelsesfrihet og besøk etter første ledd kan tr
 
 Departementet kan gi forskrift om gjennomføring av vedtak etter bestemmelsen.
 
-*Endret ved lover [17 juni 2022 nr. 45](https://lovdata.no/lov/2022-06-17-45), [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-9). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [17 juni 2022 nr. 45](https://lovdata.no/lov/2022-06-17-45), [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-9). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 10-13. Rusmiddeltesting av barn i barnevernsinstitusjon etter § 6-2
 
@@ -905,7 +905,7 @@ Institusjonen skal ha en skriftlig plan for sin virksomhet. Institusjonen skal f
 
 Departementet kan gi forskrift om internkontroll og nærmere krav til kvalitet, bemanning og kompetanse i institusjonene.
 
-*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-15). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-15). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 10-18. Krav til bemanning og kompetanse i barnevernsinstitusjon
 
@@ -937,7 +937,7 @@ Avgjørelser om godkjenning kan påklages til sentralt nivå i barne-, ungdoms- 
 
 Departementet kan gi forskrift om godkjenningsordningen, om regnskapsføring og om offentlige myndigheters innsyn i regnskapene.
 
-*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-17). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711), tidligere § 10-17). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 10-20. Kartlegging under opphold på barnevernsinstitusjon
 
@@ -1029,7 +1029,7 @@ Omsorgssenteret skal kartlegge barnets situasjon og behov. Kartleggingen skal da
 
 Loven [§§ 10-1](lov-2021-06-18-97-barnevernsloven.md) til [10-11](lov-2021-06-18-97-barnevernsloven.md), [§ 10-14](lov-2021-06-18-97-barnevernsloven.md) og [§ 10-16](lov-2021-06-18-97-barnevernsloven.md) gjelder tilsvarende for omsorgssentre. Det samme gjelder [§§ 10-17](lov-2021-06-18-97-barnevernsloven.md) til [10-19](lov-2021-06-18-97-barnevernsloven.md).
 
-*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [20 juni 2025 nr. 39](lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 19 des 2025 nr. 2711](https://lovdata.no/forskrift/2025-12-19-2711)). **Endres** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ### § 11-6. Ansvar for etablering, drift og oppholdsutgifter
 
@@ -1533,7 +1533,7 @@ Retten kan legge sakkyndigbevis til grunn bare dersom de har vært vurdert av ba
 
 ### § 14-26. Periodisk kontroll av vedtak etter § 6-2 tredje ledd
 
-***Tilføyes** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [19 juni 2026 nr. 35](lov-2026-06-19-35-endringslov-til-barnevernsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3079](https://lovdata.no/forskrift/2026-12-21-3079)).*
 
 ## Kapittel 15. Kommunens og barnevernstjenestens ansvar og oppgaver
 

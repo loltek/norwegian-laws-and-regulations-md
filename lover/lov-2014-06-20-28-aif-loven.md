@@ -91,7 +91,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 ## Kapittel 1a. Gjennomføring av internasjonale forpliktelser
 
-*Kapitlet tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Kapitlet tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 1a-1. Gjennomføring av EuVECA-forordningen
 
@@ -101,7 +101,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
-*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 1a-2. Gjennomføring av EuSEF-forordningen
 
@@ -111,7 +111,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
-*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 1a-3. Gjennomføring av ELTIF-forordningen
 
@@ -123,13 +123,13 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (4) Departementet kan i forskrift gi nærmere regler om ikke-samarbeidsvillige jurisdiksjoner for skattemessige formål som nevnt i forordning [(EU) 2015/760](https://lovdata.no/eu/32015r0760) artikkel 11.
 
-*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265)), endret ved lov [6 feb 2026 nr. 4](https://lovdata.no/lov/2026-02-06-4) (i kraft 1 april 2026 iflg. [res. 6 feb 2026 nr. 148](https://lovdata.no/forskrift/2026-02-06-148)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265)), endret ved lov [6 feb 2026 nr. 4](https://lovdata.no/lov/2026-02-06-4) (i kraft 1 april 2026 iflg. [res. 6 feb 2026 nr. 148](https://lovdata.no/forskrift/2026-02-06-148)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 1a-4. Pengemarkedsfondsforordningen
 
 [Pengemarkedsfondsforordningen](https://lovdata.no/eu/32017r1131) gjelder på tilsvarende måte for fond som faller inn under pengemarkedsfondsforordningens anvendelsesområde og denne lovens anvendelsesområde, jf. [verdipapirfondloven § 1-7](lov-2011-11-25-44-verdipapirfondloven.md).
 
-*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 1a-5. Gjennomføring av forordning om grensekryssende distribusjon av fond
 
@@ -139,7 +139,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
-*Tilføyd ved lov [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](https://lovdata.no/forskrift/2024-08-09-1913)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](https://lovdata.no/forskrift/2024-08-09-1913)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 2. Forvaltere
 
@@ -468,7 +468,7 @@ c. resultatet av stresstester som er utført etter [§ 3-7](lov-2014-06-20-28-ai
 
 (4) Departementet kan gi forskrift om retningslinjer for aktivt eierskap.
 
-*Tilføyd ved [lov 6 des 2019 nr. 77](https://lovdata.no/lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](https://lovdata.no/forskrift/2023-08-11-1319)). **Endres** ved lov [18 des 2026 nr. 83](https://lovdata.no/lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved [lov 6 des 2019 nr. 77](https://lovdata.no/lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](https://lovdata.no/forskrift/2023-08-11-1319)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 5. Depotmottaker
 
@@ -865,7 +865,7 @@ g. [SFTR](https://lovdata.no/eu/32015r2365), jf. [verdipapirhandelloven § 17A-1
 
 (10) Departementet kan fastsette forskrift om renter ved forsinket betaling av overtredelsesgebyr.
 
-*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)), endret ved lover [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), gjelder første ledd bokstav d), [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), gjelder første ledd bokstav e), [25 juni 2024 nr. 60](lov-2024-06-25-60-endringslov-til-finansmarkedslovgivningen.md) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](https://lovdata.no/forskrift/2024-06-25-1214), gjelder første ledd ny bokstav g), [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](https://lovdata.no/forskrift/2024-08-09-1913)), [25 juni 2024 nr. 60](lov-2024-06-25-60-endringslov-til-finansmarkedslovgivningen.md) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 481](https://lovdata.no/forskrift/2025-03-21-481), gjelder første ledd bokstav f). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](https://lovdata.no/forskrift/2021-06-18-1985)), endret ved lover [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), gjelder første ledd bokstav d), [18 juni 2021 nr. 101](https://lovdata.no/lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](https://lovdata.no/forskrift/2022-12-16-2265), gjelder første ledd bokstav e), [25 juni 2024 nr. 60](lov-2024-06-25-60-endringslov-til-finansmarkedslovgivningen.md) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](https://lovdata.no/forskrift/2024-06-25-1214), gjelder første ledd ny bokstav g), [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](https://lovdata.no/forskrift/2024-08-09-1913)), [25 juni 2024 nr. 60](lov-2024-06-25-60-endringslov-til-finansmarkedslovgivningen.md) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 481](https://lovdata.no/forskrift/2025-03-21-481), gjelder første ledd bokstav f). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 9-7. Momenter ved ileggelse av overtredelsesgebyr
 

@@ -6,8 +6,8 @@
 - **Departement:** Arbeids- og inkluderingsdepartementet
 - **Kunngjort:** 2010-02-12 14:00
 - **I kraft fra:** 2010-02-12
-- **Siste endring i kraft:** 2025-12-22
-- **Sist endret ved:** lov 22.12.2025 nr. 117
+- **Siste endring i kraft:** 2026-12-21
+- **Sist endret ved:** lov 21.12.2026 nr. 93
 - **Rettsområde:** Pensjons- og trygderett
 - **Siste rettelse:** 2021-09-27 (faglige fotnoter fjernet)
 - **Merknad:** Lovens tittel endret ved lover 25 mars 2022 nr. 13 (i kraft 1 juni 2022 iflg. res. 25 mars 2022 nr. 465), 20 des 2024 nr. 81 (i kraft 1 juli 2025).
@@ -47,13 +47,13 @@ Departementet kan i forskrift fastsette hvilke andre tillegg som skal inngå i p
 
 Aldersgrensen for oppdragstakere etter loven her er lik den alminnelige aldersgrensen som til enhver tid følger av [lov av 21. desember 1956 nr. 1](lov-1956-12-21-1-lov-om-aldersgrenser-for-statsansatte-m-fl.md) om aldersgrenser for offentlige tjenestemenn m.fl. Denne loven gjelder så langt den passer.
 
-## § 6. Tidligpensjon
+## § 6. Avtalefestet pensjon
 
 Med mindre annet er bestemt med hjemmel i loven her, har oppdragstaker rett til avtalefestet pensjon som i det statlige tariffområdet.
 
-Departementet kan i forskrift fastsette egne vilkår om tidligpensjon for oppdragstakere etter loven her.
+Departementet kan i forskrift fastsette egne vilkår om avtalefestet pensjon for oppdragstakere etter loven her.
 
-*Endret ved lov [22 des 2025 nr. 117](https://lovdata.no/lov/2025-12-22-117).*
+*Endret ved lover [22 des 2025 nr. 117](https://lovdata.no/lov/2025-12-22-117), [21 des 2026 nr. 93](https://lovdata.no/lov/2026-12-21-93).*
 
 ## § 7. Administrasjon
 

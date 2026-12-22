@@ -6,8 +6,8 @@
 - **Departement:** Kunnskapsdepartementet
 - **Kunngjort:** 2005-06-17
 - **I kraft fra:** 2006-01-01
-- **Siste endring i kraft:** 2026-08-01
-- **Sist endret ved:** lov 19.06.2026 nr. 59 fra 2026-08-01
+- **Siste endring i kraft:** 2026-12-21
+- **Sist endret ved:** lov 21.12.2026 nr. 97
 - **Rettsområde:** Familie-, person- og barnerett > Barn og foreldre; Skoler, universiteter og forskning > Barnehager
 - **Endrer:** lov 05.05.1995 nr. 19
 - **Siste rettelse:** 2022-03-28 (tegnsetting i lister tilpasset universell utforming)
@@ -139,11 +139,11 @@ Kommunale og private barnehager skal være registrert med eget organisasjonsnumm
 Første ledd gjelder ikke for åpne barnehager og ikke for eiere som alene, sammen med nærstående eller selskap i samme konsern eier
 
 a. ordinære barnehager med til sammen færre enn tretti barn, eller
-b. familiebarnehager med til sammen færre enn ti barn.[1]
+b. familiebarnehager med til sammen inntil ti barn
 
 Departementet kan gi forskrift om unntak fra kravet i første ledd i særlige tilfeller.
 
-*Tilføyd ved lov [10 juni 2022 nr. 40](https://lovdata.no/lov/2022-06-10-40) (i kraft 1 jan 2023 iflg. [res. 10 juni 2022 nr. 998](https://lovdata.no/forskrift/2022-06-10-998)), endret ved lover [14 juni 2024 nr. 35](https://lovdata.no/lov/2024-06-14-35) (i kraft 14 juni 2024 iflg. [res. 14 juni 2024 nr. 958](https://lovdata.no/forskrift/2024-06-14-958)), [19 juni 2026 nr. 59](https://lovdata.no/lov/2026-06-19-59) (i kraft 19 juni 2026 iflg. [res. 19 juni 2026 nr. 1137](https://lovdata.no/forskrift/2026-06-19-1137)), [20 juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](https://lovdata.no/forskrift/2025-06-20-1100)).*
+*Tilføyd ved lov [10 juni 2022 nr. 40](https://lovdata.no/lov/2022-06-10-40) (i kraft 1 jan 2023 iflg. [res. 10 juni 2022 nr. 998](https://lovdata.no/forskrift/2022-06-10-998)), endret ved lover [14 juni 2024 nr. 35](https://lovdata.no/lov/2024-06-14-35) (i kraft 14 juni 2024 iflg. [res. 14 juni 2024 nr. 958](https://lovdata.no/forskrift/2024-06-14-958)), [19 juni 2026 nr. 59](https://lovdata.no/lov/2026-06-19-59) (i kraft 19 juni 2026 iflg. [res. 19 juni 2026 nr. 1137](https://lovdata.no/forskrift/2026-06-19-1137)), [20 juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](https://lovdata.no/forskrift/2025-06-20-1100)), [21 des 2026 nr. 97](https://lovdata.no/lov/2026-12-21-97).*
 
 ### § 7 b. Krav til samlet barnehageanlegg
 
@@ -309,7 +309,7 @@ Kommunen skal gi tilskudd til private barnehager som hadde rett til tilskudd da 
 
 Regler om tilskudd til private barnehager skal særlig legge til rette for likebehandling av private og kommunale barnehagetilbud, forutsigbarhet for private barnehager, en mangfoldig barnehagestruktur og effektiv ressursbruk.
 
-Departementet kan gi forskrift om midlertidig tilskudd til drift av barnehager og barnehageplasser som er godkjent med hjemmel i forskrift etter [§ 14 b](lov-2005-06-17-64-barnehageloven.md).[2]
+Departementet kan gi forskrift om midlertidig tilskudd til drift av barnehager og barnehageplasser som er godkjent med hjemmel i forskrift etter [§ 14 b](lov-2005-06-17-64-barnehageloven.md).[1]
 
 *Tilføyd ved lov [19 juni 2020 nr. 91](https://lovdata.no/lov/2020-06-19-91) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2710](https://lovdata.no/forskrift/2020-12-11-2710)), endret ved lover [10 juni 2022 nr. 35](https://lovdata.no/lov/2022-06-10-35) (i kraft 15 juni 2022 iflg. [res. 10 juni 2022 nr. 994](https://lovdata.no/forskrift/2022-06-10-994)), [10 juni 2022 nr. 35](https://lovdata.no/lov/2022-06-10-35) (i kraft 1 juli 2024, endring endret ved lov [2 juni 2023 nr. 17](https://lovdata.no/lov/2023-06-02-17)), [25 juni 2024 nr. 53](https://lovdata.no/lov/2024-06-25-53) (i kraft 1 juli 2024 iflg. [res. 25 juni 2024 nr. 1212](https://lovdata.no/forskrift/2024-06-25-1212)), [25 juni 2024 nr. 53](https://lovdata.no/lov/2024-06-25-53) (i kraft 1 juli 2026), [12 juni 2026 nr. 22](lov-2026-06-12-22-midlertidig-endringslov-ankomst-av-fordrevne-fra-ukraina.md) (i kraft 1 juli 2026 iflg. [res. 12 juni 2026 nr. 1076](https://lovdata.no/forskrift/2026-06-12-1076)), [20 juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](https://lovdata.no/forskrift/2025-06-20-1100)). **Endres** ved lov [12 juni 2026 nr. 22](lov-2026-06-12-22-midlertidig-endringslov-ankomst-av-fordrevne-fra-ukraina.md) (i kraft 1 juli 2028).*
 
@@ -454,9 +454,11 @@ Pedagogiske ledere må ha utdanning som barnehagelærer. Likeverdig med barnehag
 
 Departementet kan gi forskrift om pedagogisk bemanning og dispensasjon, forskrift om godkjenning av yrkeskvalifikasjoner fra utlandet og forskrift om unntak fra utdanningskravet for personale som arbeider i barnehagen på nattid.
 
-Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd etter reglene i [§ 24 fjerde ledd](lov-2005-06-17-64-barnehageloven.md).[3]
+Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt i forskrift etter andre ledd.
 
-*Tilføyd ved lov [8 juni 2018 nr. 29](https://lovdata.no/lov/2018-06-08-29) (ikr. 1 aug 2018 iflg. [res. 8 juni 2018 nr. 827](https://lovdata.no/forskrift/2018-06-08-827)), endret ved lover [19 juni 2020 nr. 91](https://lovdata.no/lov/2020-06-19-91) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2710](https://lovdata.no/forskrift/2020-12-11-2710), tidligere § 17a), [20 juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](https://lovdata.no/forskrift/2025-06-20-1100)), [19 juni 2026 nr. 59](https://lovdata.no/lov/2026-06-19-59) (i kraft 1 aug 2026 iflg. [res. 19 juni 2026 nr. 1137](https://lovdata.no/forskrift/2026-06-19-1137)).*
+Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd etter reglene i [§ 24 fjerde ledd](lov-2005-06-17-64-barnehageloven.md).
+
+*Tilføyd ved lov [8 juni 2018 nr. 29](https://lovdata.no/lov/2018-06-08-29) (ikr. 1 aug 2018 iflg. [res. 8 juni 2018 nr. 827](https://lovdata.no/forskrift/2018-06-08-827)), endret ved lover [19 juni 2020 nr. 91](https://lovdata.no/lov/2020-06-19-91) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2710](https://lovdata.no/forskrift/2020-12-11-2710), tidligere § 17a), [20 juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](https://lovdata.no/forskrift/2025-06-20-1100)), [19 juni 2026 nr. 59](https://lovdata.no/lov/2026-06-19-59) (i kraft 1 aug 2026 iflg. [res. 19 juni 2026 nr. 1137](https://lovdata.no/forskrift/2026-06-19-1137)), [21 des 2026 nr. 97](https://lovdata.no/lov/2026-12-21-97).*
 
 ### § 26. Grunnbemanning
 
@@ -848,7 +850,7 @@ Dersom Utdanningsdirektoratet i forbindelse med gjennomføring av tilsyn har beh
 
 ### § 57. Ikrafttredelse. Endringer i andre lover
 
-Loven trer i kraft fra den dag Kongen bestemmer.[4]
+Loven trer i kraft fra den dag Kongen bestemmer.[2]
 
 Når loven trer i kraft, oppheves [lov 5. mai 1995 nr. 19 om barnehager](https://lovdata.no/lov/1995-05-05-19). Vedtak som er truffet etter denne loven, gjelder inntil de faller bort eller blir endret etter loven her.
 
@@ -860,10 +862,6 @@ Departementet kan gi forskrift med nærmere overgangsregler, som bestemmelser om
 
 ## Fotnoter
 
-**1.** Inkurie: Endring i tredje ledd bokstav b ved [lov 19. juni 2026 nr. 59](https://lovdata.no/lov/2026-06-19-59) ble ved en inkurie overskrevet av [lov 20. juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) fra 1. august 2026. Bokstav b hadde følgende ordlyd: "familiebarnehager med til sammen inntil ti barn".
+**1.** Inkurie: Endring ved [lov 20. juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) fra 1. august 2026 manglet nytt fjerde ledd som var tilføyd ved [lov 12. juni 2026 nr. 22](lov-2026-06-12-22-midlertidig-endringslov-ankomst-av-fordrevne-fra-ukraina.md) fra 1. juli 2026. Leddet er beholdt i samråd med departementet.
 
-**2.** Inkurie: Endring ved [lov 20. juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) fra 1. august 2026 manglet nytt fjerde ledd som var tilføyd ved [lov 12. juni 2026 nr. 22](lov-2026-06-12-22-midlertidig-endringslov-ankomst-av-fordrevne-fra-ukraina.md) fra 1. juli 2026. Leddet er beholdt i samråd med departementet.
-
-**3.** Inkurie: Tredje ledd tilføyd ved [lov 20. juni 2025 nr. 100](https://lovdata.no/lov/2025-06-20-100) ble ved en inkurie overskrevet av nytt tredje ledd ved [lov 19. juni 2026 nr. 59](https://lovdata.no/lov/2026-06-19-59), begge i kraft 1. august 2026. Det overskrevne tredje ledd hadde følgende ordlyd: "Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt i forskrift etter andre ledd".
-
-**4.** Fra 1 jan 2006 iflg. [res. 17 juni 2005 nr. 613](https://lovdata.no/forskrift/2005-06-17-613).
+**2.** Fra 1 jan 2006 iflg. [res. 17 juni 2005 nr. 613](https://lovdata.no/forskrift/2005-06-17-613).

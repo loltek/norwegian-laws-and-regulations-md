@@ -165,7 +165,7 @@ Når ikke annet er avtalt, omfatter en avtale om innspilling på film av en utø
 
 Bestemmelsene i [§ 3](lov-2018-06-15-40-aandsverkloven.md) første til tredje ledd, [§§ 4](lov-2018-06-15-40-aandsverkloven.md), [5](lov-2018-06-15-40-aandsverkloven.md), [8](lov-2018-06-15-40-aandsverkloven.md) til [10](lov-2018-06-15-40-aandsverkloven.md), [25](lov-2018-06-15-40-aandsverkloven.md), [26](lov-2018-06-15-40-aandsverkloven.md), [29](lov-2018-06-15-40-aandsverkloven.md), [30](lov-2018-06-15-40-aandsverkloven.md), [33](lov-2018-06-15-40-aandsverkloven.md) til [36](lov-2018-06-15-40-aandsverkloven.md), [40](lov-2018-06-15-40-aandsverkloven.md), [43](lov-2018-06-15-40-aandsverkloven.md) til [55](lov-2018-06-15-40-aandsverkloven.md), [56 a](lov-2018-06-15-40-aandsverkloven.md), [57](lov-2018-06-15-40-aandsverkloven.md), [58](lov-2018-06-15-40-aandsverkloven.md), [62](lov-2018-06-15-40-aandsverkloven.md) til [70](lov-2018-06-15-40-aandsverkloven.md) og [75](lov-2018-06-15-40-aandsverkloven.md) til [77](lov-2018-06-15-40-aandsverkloven.md) gjelder tilsvarende.
 
-*Endret ved lover [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 17. Heving av avtale om rettigheter til lydopptak[11]
 
@@ -208,7 +208,7 @@ Når eksemplar av et lydopptak eller en film med produsentens samtykke er solgt 
 
 Bestemmelsene i [§ 3](lov-2018-06-15-40-aandsverkloven.md) første til tredje ledd, [§§ 4](lov-2018-06-15-40-aandsverkloven.md), [9](lov-2018-06-15-40-aandsverkloven.md), [10](lov-2018-06-15-40-aandsverkloven.md), [26](lov-2018-06-15-40-aandsverkloven.md), [29](lov-2018-06-15-40-aandsverkloven.md), [30](lov-2018-06-15-40-aandsverkloven.md), [33](lov-2018-06-15-40-aandsverkloven.md) til [36](lov-2018-06-15-40-aandsverkloven.md), [40](lov-2018-06-15-40-aandsverkloven.md), [43](lov-2018-06-15-40-aandsverkloven.md) til [55](lov-2018-06-15-40-aandsverkloven.md), [56 a](lov-2018-06-15-40-aandsverkloven.md), [57](lov-2018-06-15-40-aandsverkloven.md), [58](lov-2018-06-15-40-aandsverkloven.md) og [62](lov-2018-06-15-40-aandsverkloven.md) til [66](lov-2018-06-15-40-aandsverkloven.md) gjelder tilsvarende.
 
-*Endret ved lover [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 21. Vederlag for offentlig fremføring og overføring til allmennheten av lydopptak[15]
 
@@ -224,7 +224,7 @@ Det som er bestemt i denne paragrafen gjelder ikke for lydopptak som inngår i f
 
 Vederlagsplikt etter denne paragrafen gjelder i 70 år etter utløpet av det året opptaket første gang ble utgitt eller offentliggjort.
 
-*Endret ved lov [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 22. Kringkastingsforetaks rettigheter[16]
 
@@ -242,7 +242,7 @@ Uten hinder av denne bestemmelsen kan et fjernsynsselskap som er etablert innenf
 
 Bestemmelsene i [§§ 4](lov-2018-06-15-40-aandsverkloven.md), [9](lov-2018-06-15-40-aandsverkloven.md), [10](lov-2018-06-15-40-aandsverkloven.md), [26](lov-2018-06-15-40-aandsverkloven.md), [29](lov-2018-06-15-40-aandsverkloven.md), [30](lov-2018-06-15-40-aandsverkloven.md), [33](lov-2018-06-15-40-aandsverkloven.md) til [36](lov-2018-06-15-40-aandsverkloven.md), [§ 40](lov-2018-06-15-40-aandsverkloven.md) første ledd bokstav a, [§§ 43](lov-2018-06-15-40-aandsverkloven.md) til [45](lov-2018-06-15-40-aandsverkloven.md), [48](lov-2018-06-15-40-aandsverkloven.md), [49](lov-2018-06-15-40-aandsverkloven.md), [54](lov-2018-06-15-40-aandsverkloven.md), [55](lov-2018-06-15-40-aandsverkloven.md), [56 a](lov-2018-06-15-40-aandsverkloven.md), [58](lov-2018-06-15-40-aandsverkloven.md), [62](lov-2018-06-15-40-aandsverkloven.md) og [§ 65](lov-2018-06-15-40-aandsverkloven.md) første til tredje ledd gjelder tilsvarende.
 
-*Endret ved lov [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 23. Eneretten til fotografiske bilder
 
@@ -256,7 +256,7 @@ Bestemmelsene i [§§ 3](lov-2018-06-15-40-aandsverkloven.md) første og andre l
 
 Er et fotografi gjenstand for opphavsrett, kan også denne gjøres gjeldende.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 24. Eneretten til databaser[19]
 
@@ -274,7 +274,7 @@ Avtale som utvider fremstillerens rett etter første ledd til en offentliggjort 
 
 ### § 24 a. Eneretten til pressepublikasjoner
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](https://lovdata.no/lov/2026-12-18-91/kapV) for overgangsregler).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) for overgangsregler).*
 
 ## Kapittel 3 Avgrensning av opphavsretten og forvaltning av rettigheter ved avtalelisens mv.
 
@@ -316,7 +316,7 @@ Er et eksemplar av et verk solgt eller på annen måte overdratt med opphaverens
 
 Bestemmelsen i første ledd gir, med unntak for byggverk og bruksgjenstander, ikke adgang til utleie.[25] Bestemmelsen gir heller ikke adgang til utlån av maskinlesbart eksemplar av datamaskinprogram.[26] Likestilt med leie er bytte som drives som organisert virksomhet.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 28. Visning av eksemplar (konsumpsjon)
 
@@ -447,7 +447,7 @@ For bruk i egen undervisning kan lærere og elever gjøre opptak av sin egen fre
 
 Departementet kan i forskrift bestemme at skoler og andre undervisningsinstitusjoner vederlagsfritt kan gjøre opptak av kringkastingssending for tidsforskutt bruk.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 44. Tvangslisens for samleverk til bruk i undervisning mv.[48]
 
@@ -469,7 +469,7 @@ Eksemplar fremstilt med hjemmel i første og andre ledd kan bare benyttes innenf
 
 Departementet kan gi forskrifter om oppbevaring og bruk av opptak etter første og andre ledd.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### IV Bruk av verk i virksomheter, arkiv, bibliotek, museer mv.
 
@@ -479,7 +479,7 @@ Offentlige og private institusjoner, organisasjoner og ervervsvirksomheter kan t
 
 Eksemplar fremstilt med hjemmel i første ledd kan bare brukes innenfor den virksomhet som omfattes av avtalen etter [§ 63](lov-2018-06-15-40-aandsverkloven.md).
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 48. Opptak for bruk i visse døgninstitusjoner[50]
 
@@ -493,37 +493,37 @@ Departementet kan gi regler om at arkiv, bibliotek, museer og undervisningsinsti
 
 #### § 49 a. Bruk av verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 50. Avtalelisens for bruk av verk i arkiv, bibliotek og museer
 
 Arkiv, bibliotek og museer kan fremstille eksemplar av utgitte verk i samlingene og gjøre slike verk tilgjengelig for allmennheten når betingelsene for avtalelisens etter [§ 63](lov-2018-06-15-40-aandsverkloven.md) første ledd er oppfylt. Tilsvarende gjelder for offentliggjort kunstverk og offentliggjort fotografisk verk.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 50 a. Avtalelisens for bruk av verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 50 b. Unntak fra avtalelisens for bruk av sett med verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 50 c. Registrering av opplysninger om bruk av verk som ikke lenger er i handelen mv.
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 50 d. Definisjon av tekst- og datautvinning
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 50 e. Eksemplarfremstilling til tekst- og datautvinningsformål
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 50 f. Tekst- og datautvinning til forskningsformål
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### V Bruk av hitteverk i kulturarvinstitusjoner mv.
 
@@ -613,7 +613,7 @@ Ved satellittkringkasting får bestemmelsen ikke anvendelse med mindre sendingen
 
 Bestemmelsen gjelder tilsvarende for radioproduksjoner.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](https://lovdata.no/lov/2026-12-18-91/kapV) for overgangsregler).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) for overgangsregler).*
 
 #### § 58. Midlertidige (efemære) opptak[64]
 
@@ -653,7 +653,7 @@ Selger, kjøper og formidler som nevnt i [§ 59](lov-2018-06-15-40-aandsverklove
 
 ### IX Felles bestemmelser om tvangslisens, avtalelisens, nemnd mv.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 62. Tvisteløsning for bruk av verk ved tvangslisens
 
@@ -661,7 +661,7 @@ Tvist om vederlag etter [§§ 21](lov-2018-06-15-40-aandsverkloven.md), [36](lov
 
 Vederlagsnemnda oppnevnes av sorenskriveren i Oslo tingrett. Departementet kan i forskrift gi nærmere regler om nemndas virksomhet, herunder om sammensetning, saksbehandling og domstolsprøving. Departementet kan i forskrift også gi regler om at vederlagspliktige som unnlater å betale vederlag, etter begjæring fra den berettigede part, med bindende virkning kan forbys fortsatt bruk.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 63. Vilkår for bruk av verk ved avtalelisens
 
@@ -675,7 +675,7 @@ Klagenemnda for mediesaker (Medieklagenemnda) er klageinstans for enkeltvedtak f
 
 Departementet kan i forskrift gi nærmere bestemmelser om kontroll med organisasjoner og fond som mottar vederlag til videre fordeling.
 
-*Endret ved lov [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 64. Vederlag for bruk av verk ved avtalelisens
 
@@ -683,7 +683,7 @@ Ved bruk av verk etter [§ 63](lov-2018-06-15-40-aandsverkloven.md) er det som a
 
 Uansett bestemmelsen i første ledd kan en utenforstående opphaver som sannsynliggjør at eget verk er brukt etter [§ 63](lov-2018-06-15-40-aandsverkloven.md), kreve at vederlag for dette skal utbetales til seg. Kravet må fremsettes innen tre år etter utløpet av det året bruken fant sted, og kan bare rettes mot den organisasjonen som i medhold av [§ 63](lov-2018-06-15-40-aandsverkloven.md) har innkrevd vederlag. Vederlagets størrelse kan hver av partene kreve fastsatt etter regler som departementet gir i forskrift.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 65. Tvisteløsning ved avtalelisens
 
@@ -695,7 +695,7 @@ Kommer avtale med kringkastingsforetak om adgang til å gjøre opptak av foretak
 
 Kommer avtale etter [§ 46](lov-2018-06-15-40-aandsverkloven.md) ikke i stand etter at megling etter første ledd er gjennomført, kan hver av partene kreve at tillatelse til og vilkår for eksemplarfremstilling etter [§ 46](lov-2018-06-15-40-aandsverkloven.md) på bindende måte avgjøres av Vederlagsnemnda etter reglene som er gitt i medhold av [§ 62](lov-2018-06-15-40-aandsverkloven.md). Nemndsavgjørelsen får samme virkning som avtale etter [§ 63](lov-2018-06-15-40-aandsverkloven.md) første ledd. Departementet kan i forskrift gi nærmere regler om nemndas virksomhet, herunder om saksbehandling og domstolsprøving.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 66. Organisasjoners søksmålsrett
 
@@ -705,7 +705,7 @@ Organisasjon som kan inngå avtale etter [§ 63](lov-2018-06-15-40-aandsverklove
 
 Organisasjon som kan inngå avtale etter [§ 63](lov-2018-06-15-40-aandsverkloven.md) første ledd kan, så lenge opphaveren ikke har motsatt seg det, anvende bestemmelsene i [kapittel 6](lov-2018-06-15-40-aandsverkloven.md) om særskilte tiltak ved inngrep i opphavsrett m.m. på Internett, ved ulovlig bruk av verk som nevnt i første ledd første punktum i paragrafen her.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 4 Opphavsrettens overgang mv.
 
@@ -733,11 +733,11 @@ Om overdragelsen gjelder rett til å gjøre et verk tilgjengelig for allmennhete
 
 Bestemmelsene i denne paragrafen kan ikke fravikes til skade for opphaveren.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](https://lovdata.no/lov/2026-12-18-91/kapV) for overgangsregler).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) for overgangsregler).*
 
 ### § 69 a. Opplysningsplikt om bruk av rettigheter
 
-***Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](https://lovdata.no/lov/2026-12-18-91/kapV) for overgangsregler).*
+***Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) for overgangsregler).*
 
 ### § 70. Avregning og kontroll
 
@@ -749,7 +749,7 @@ Bestemmelsene i denne paragrafen kan ikke fravikes til skade for opphaveren.
 
 Dersom rettighetene er lisensiert fra en kollektiv forvaltningsorganisasjon, gjelder også rapporteringsplikten etter [lov om kollektiv forvaltning av opphavsrett mv. § 31](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md).[69]
 
-*Endret ved lov [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 71. Datamaskinprogram skapt i arbeidsforhold[70]
 
@@ -775,13 +775,13 @@ Selv om eneretten er overdratt, kan opphaveren, om ikke annet er avtalt, selv fr
 
 Bestemmelsene i denne paragrafen gjelder ikke for filmverk.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 74. Forlagsavtaler
 
 Departementet kan i forskrift gi bestemmelser om forlagsavtaler, herunder bestemmelser om ufravikelige vilkår i slike avtaler.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 75. Arv
 
@@ -819,7 +819,7 @@ Den som begår inngrep i en annens rett eller på annen måte overtrer [§§ 3](
 
 Den som unnlater å oppgi opplysninger som nevnt i [§ 61](lov-2018-06-15-40-aandsverkloven.md) andre ledd eller unnlater å påføre opplysninger som nevnt i [§ 112](lov-2018-06-15-40-aandsverkloven.md) på et verk vedkommende forestår trykkingen av, straffes med bøter.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 80. Straff for grovt inngrep
 
@@ -827,7 +827,7 @@ Den som begår grovt inngrep i en annens rett etter [§§ 3](lov-2018-06-15-40-a
 
 Ved vurderingen av om grovt inngrep foreligger, skal det særlig legges vekt på den skade som er påført rettighetshaveren og andre, herunder skade på rettighetshaverens anseelse og kommersielle omdømme, den vinning som inngriperen har oppnådd, og omfanget av inngrepet for øvrig.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 81. Vederlag og erstatning
 
@@ -884,7 +884,7 @@ Sivilt søksmål om inngrep i en annens rett eller andre overtredelser av denne 
 
 #### § 86. (Opphevet)
 
-*Opphevet ved lov [20 des 2018 nr. 120](https://lovdata.no/lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](https://lovdata.no/forskrift/2019-06-21-807)). **Tilføyes** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Opphevet ved lov [20 des 2018 nr. 120](https://lovdata.no/lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](https://lovdata.no/forskrift/2019-06-21-807)). **Tilføyes** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 87. Tilgang til opplysninger som identifiserer innehaver av abonnement brukt ved opphavsrettsinngrep m.m.
 
@@ -904,7 +904,7 @@ For behandling av personopplysninger som mottas i medhold av denne bestemmelsen,
 
 ### II Tiltak rettet mot nettsted[71]
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 #### § 88. Pålegg om å hindre eller vanskeliggjøre tilgang til nettsted der det gjøres tilgjengelig materiale som gjør inngrep i opphavsrett m.m.
 
@@ -990,7 +990,7 @@ Krav om erstatning etter denne paragrafen kan gjøres gjeldende for Oslo tingret
 
 [Tvisteloven kapittel 1](lov-2005-06-17-90-tvisteloven.md) til 3, [§§ 4-1](lov-2005-06-17-90-tvisteloven.md) og [4-7](lov-2005-06-17-90-tvisteloven.md), [§ 9-6](lov-2005-06-17-90-tvisteloven.md), kapittel [11](lov-2005-06-17-90-tvisteloven.md) til [15](lov-2005-06-17-90-tvisteloven.md), kapittel [16](lov-2005-06-17-90-tvisteloven.md) unntatt [§§ 16-1](lov-2005-06-17-90-tvisteloven.md), [16-2](lov-2005-06-17-90-tvisteloven.md), [16-8](lov-2005-06-17-90-tvisteloven.md), [16-10](lov-2005-06-17-90-tvisteloven.md) og [§§ 16-15](lov-2005-06-17-90-tvisteloven.md) til 16–19, [kapittel 18](lov-2005-06-17-90-tvisteloven.md), [kapittel 19](lov-2005-06-17-90-tvisteloven.md) unntatt [§§ 19-11](lov-2005-06-17-90-tvisteloven.md), [19-12](lov-2005-06-17-90-tvisteloven.md) og [§ 19-13](lov-2005-06-17-90-tvisteloven.md) første og andre ledd og [kapittel 20](lov-2005-06-17-90-tvisteloven.md) til 31 gjelder tilsvarende i saker om pålegg så langt de passer og ikke annet følger av [§§ 86](lov-2018-06-15-40-aandsverkloven.md) til [98](lov-2018-06-15-40-aandsverkloven.md) i denne loven.
 
-***Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 7 Bestemmelser til vern for tekniske beskyttelsessystemer og elektronisk rettighetsinformasjon
 
@@ -1026,7 +1026,7 @@ Bestemmelsene i denne paragrafen gjelder ikke der vernet verk på avtalte vilkå
 
 Bestemmelsene i denne paragrafen gjelder ikke for datamaskinprogram. Departementet kan ved enkeltvedtak eller i forskrift fastsette at enkelte arkiv, bibliotek og museer automatisk får avlevert nødvendig informasjon til at omgåelse av tekniske beskyttelsessystemer for lovlig eksemplarfremstilling, skal være mulig.
 
-*Endret ved lov [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lov [4 juni 2021 nr. 58](https://lovdata.no/lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](https://lovdata.no/forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 101. Tekniske innretninger til beskyttelse av et datamaskinprogram[74]
 
@@ -1140,7 +1140,7 @@ Bestemmelsene i [§§ 16](lov-2018-06-15-40-aandsverkloven.md) og [22](lov-2018-
 
 Bestemmelsene i [§ 104](lov-2018-06-15-40-aandsverkloven.md) gjelder avbildninger av person som er eller har vært bosatt her i riket.
 
-*Endret ved lover [20 des 2018 nr. 120](https://lovdata.no/lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](https://lovdata.no/forskrift/2019-06-21-807)), [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+*Endret ved lover [20 des 2018 nr. 120](https://lovdata.no/lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](https://lovdata.no/forskrift/2019-06-21-807)), [28 mai 2021 nr. 49](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](https://lovdata.no/forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 115. Lovens anvendelse for satellittkringkasting[78]
 
@@ -1148,15 +1148,15 @@ Når verk eller prestasjoner kringkastes over satellitt fra et land utenfor EØS
 
 ### § 115 a. Anvendelse av opprinnelseslandsprinsippet på tilknyttede nettbaserte tjenester
 
-***Tilføyes** lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](https://lovdata.no/lov/2026-12-18-91/kapV) for overgangsregler).*
+***Tilføyes** lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) for overgangsregler).*
 
 ### § 115 b. Grensekryssende bruk av verk i undervisning
 
-***Tilføyes** lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 115 c. Grensekryssende bruk av verk som ikke lenger er i handelen
 
-***Tilføyes** lov [18 des 2026 nr. 91](https://lovdata.no/lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).*
+***Tilføyes** lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft fra den tid Kongen bestemmer).*
 
 ### § 116. Forskriftshjemmel for å kunne gi loven anvendelse for andre åndsverk[79]
 

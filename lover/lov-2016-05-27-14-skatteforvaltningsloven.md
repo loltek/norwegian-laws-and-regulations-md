@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2016-05-27 14:00
 - **I kraft fra:** 2017-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 22.12.2025 nr. 117 fra 2026-01-01
+- **Siste endring i kraft:** 2026-12-21
+- **Sist endret ved:** lov 21.12.2026 nr. 100
 - **Rettsområde:** Skatte- og avgiftsrett > Skatteforvaltning
 - **Endrer:** lov 13.06.1980 nr. 24
 - **Siste rettelse:** 2022-03-23 (tegnsetting i lister tilpasset universell utforming)
@@ -33,7 +33,7 @@ j. kompensasjon av merverdiavgift for kommuner, fylkeskommuner mv. etter merverd
 k. finansskatt på lønn etter [folketrygdloven kapittel 23](lov-1997-02-28-19-folketrygdloven.md) (finansskatt på lønn)
 l. suppleringsskatt etter [suppleringsskatteloven](lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 1-2. Definisjoner
 
@@ -63,7 +63,7 @@ Skattekontoret, Skattedirektoratet, Skatteklagenemnda og sekretariatet for Skatt
 
 Oljeskattekontoret og Klagenemnda for petroleumsskatt er myndigheter for skatt på formue i og inntekt av virksomhet etter [petroleumsskatteloven § 5](lov-1975-06-13-35-petroleumsskatteloven.md). Skattemyndighetene som nevnt i [§ 2-1](lov-2016-05-27-14-skatteforvaltningsloven.md) er myndighet for skatt på annen formue og inntekt etter petroleumsskatteloven.
 
-*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 2-3. Svalbardskatt
 
@@ -168,7 +168,7 @@ Taushetsplikten etter [§ 3-1](lov-2016-05-27-14-skatteforvaltningsloven.md) er 
 
 (2) Opplysninger som skattemyndighetene får i henhold til [§ 8-10](lov-2016-05-27-14-skatteforvaltningsloven.md), kan gis til Energidepartementet uten hinder av taushetsplikten.
 
-*Endret ved lov [22 mars 2024 nr. 11](https://lovdata.no/lov/2024-03-22-11) (i kraft 1 april 2024 iflg. [res. 22 mars 2024 nr. 516](https://lovdata.no/forskrift/2024-03-22-516)). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved lov [22 mars 2024 nr. 11](https://lovdata.no/lov/2024-03-22-11) (i kraft 1 april 2024 iflg. [res. 22 mars 2024 nr. 516](https://lovdata.no/forskrift/2024-03-22-516)). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 3-6. Utlevering av opplysninger til bruk i arbeid med pensjon
 
@@ -307,7 +307,7 @@ b. når hensynet til skattemyndighetenes kontrollarbeid tilsier det.
 
 ### § 5-6. Forhåndsvarsling
 
-(1) Før enkeltvedtak treffes, skal den vedtaket retter seg mot varsles med en passende frist for å uttale seg om saken. Den som har klagerett etter [§ 13-2](lov-2016-05-27-14-skatteforvaltningsloven.md), skal varsles om vedtak som nevnt i denne bestemmelsen. Fristen for å uttale seg er seks måneder i saker om Safe Harbour-regler gitt i medhold av [suppleringsskatteloven § 5-7](lov-2024-01-12-1-suppleringsskatteloven.md).
+(1) Før enkeltvedtak treffes, skal den vedtaket retter seg mot varsles med en passende frist for å uttale seg om saken. Den som har klagerett etter [§ 13-2](lov-2016-05-27-14-skatteforvaltningsloven.md), skal varsles om vedtak som nevnt i denne bestemmelsen. Fristen for å uttale seg er seks måneder i saker om Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8.
 
 (2) Forhåndsvarselet skal gjøre rede for hva saken gjelder og ellers inneholde det som anses påkrevd for at den vedtaket retter seg mot, på forsvarlig måte kan ivareta sine interesser.
 
@@ -323,7 +323,7 @@ c. den vedtaket retter seg mot, allerede ved søknad, klage eller på annen måt
 
 (6) Er forhåndsvarsel sendt og det er klart at vedtak likevel ikke vil bli truffet, skal den som har mottatt varsel informeres om sakens utfall.
 
-*Endret ved lov [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024).*
+*Endret ved lover [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024), [21 des 2026 nr. 100](https://lovdata.no/lov/2026-12-21-100).*
 
 ### § 5-7. Begrunnelse
 
@@ -386,7 +386,7 @@ Er reglene om behandlingsmåten i denne loven ikke overholdt ved behandlingen av
 
 (3) Forhåndsuttalelse gitt etter første ledd, skal legges til grunn som bindende ved fastsettingen dersom den uttalelsen gjelder krever det, og den faktiske disposisjonen er gjennomført i samsvar med forutsetningene for uttalelsen. Forhåndsuttalelse gitt etter annet ledd, skal legges til grunn som bindende ved fastsettingen hvis den skattepliktige har gitt riktige og fullstendige opplysninger, og den faktiske gjennomføringen er i samsvar med forutsetningene for uttalelsen. Fastsetting avgjort med bindende virkning i forhåndsuttalelse gitt etter annet ledd, kan ikke påklages.
 
-*Endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 6-2. Klage og domstolsprøving
 
@@ -635,7 +635,7 @@ c. har hatt formue eller inntekt som er skattepliktig etter petroleumsskattelove
 
 (5) Skattepliktig som bare har inntekt som skattlegges etter [kapittel 20 i skatteloven](lov-1999-03-26-14-skatteloven.md) (kildeskatteordning), er fritatt fra å levere skattemelding.
 
-*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [20 des 2018 nr. 110](https://lovdata.no/lov/2018-12-20-110) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [20 des 2018 nr. 110](https://lovdata.no/lov/2018-12-20-110) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 8-3. Skattemelding for merverdiavgift
 
@@ -693,7 +693,7 @@ Den som er skattepliktig etter motorkjøretøy- og båtavgiftsloven, skal levere
 
 Den som krever å få kompensert merverdiavgift etter merverdiavgiftskompensasjonsloven, skal levere skattemelding med opplysninger som har betydning for fastsetting av merverdiavgiftskompensasjon. Grunnlaget for kompensasjonskravet skal kontrolleres og attesteres av statsautorisert revisor eller kommunerevisor.
 
-*Endret ved lov [20 juni 2025 nr. 64](https://lovdata.no/lov/2025-06-20-64).*
+*Endret ved lov [20 juni 2025 nr. 64](https://lovdata.no/lov/2025-06-20-64). **Endres** ved lov [21 des 2026 nr. 100](https://lovdata.no/lov/2026-12-21-100) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 
 ### § 8-8. Melding om trekk mv.
 
@@ -727,7 +727,7 @@ Den som krever å få kompensert merverdiavgift etter merverdiavgiftskompensasjo
 
 (4) Departementet kan bestemme at første ledd ikke skal gjelde for enkelte typer naturgass.
 
-***Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+***Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 8-11. Melding og annen dokumentasjon for kontrollerte transaksjoner mv.
 
@@ -756,7 +756,7 @@ b. selskap eller innretning som er hjemmehørende i utlandet, og dets faste drif
 
 (6) Stat, fylkeskommune og kommune regnes ikke som innretning etter denne paragrafen. Selskaper og innretninger har likevel opplysnings- og dokumentasjonsplikt etter første til fjerde ledd for transaksjoner og mellomværender med en fylkeskommune eller kommune som, direkte eller indirekte, eier eller kontrollerer selskapet eller innretningen med minst 50 prosent.
 
-*Endret ved [lov 21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lov 21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 8-12. Melding om flernasjonale konserns fordeling av inntekt, skatt mv.
 
@@ -832,7 +832,7 @@ c. skattemyndighetene har varslet foretaket i Norge om at landet der morselskape
 
 (3) Trekkpliktige fastsetter grunnlaget for skatt av inntekt etter [skatteloven kapittel 20](lov-1999-03-26-14-skatteloven.md) (kildeskatteordning), artistskatt, skatt av renter og vederlag for bruk av eller retten til å bruke immaterielle rettigheter og skip, fartøy, rigger mv., fly og helikopter etter [skatteloven §§ 10-80](lov-1999-03-26-14-skatteloven.md) og [10-81](lov-1999-03-26-14-skatteloven.md), skatt av utbytte og uttak fra aksjesparekonto som er skattepliktig etter [skatteloven § 10-13](lov-1999-03-26-14-skatteloven.md), og skatt som skal beregnes etter [Svalbardskatteloven § 3-1](lov-1996-11-29-68-svalbardskatteloven.md), ved levering av melding om trekk som nevnt i [§ 8-8](lov-2016-05-27-14-skatteforvaltningsloven.md).
 
-*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [20 des 2019 nr. 101](https://lovdata.no/lov/2019-12-20-101) (med virkning fra 1 jan 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [20 des 2019 nr. 101](https://lovdata.no/lov/2019-12-20-101) (med virkning fra 1 jan 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 9-2. Beregning av skatt
 
@@ -842,7 +842,7 @@ c. skattemyndighetene har varslet foretaket i Norge om at landet der morselskape
 
 (3) Skattemyndighetene beregner øvrig skatt.
 
-*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 9-3. Melding om skatteoppgjør mv.
 
@@ -852,7 +852,7 @@ c. skattemyndighetene har varslet foretaket i Norge om at landet der morselskape
 
 (3) Melding om skatteoppgjør kan ikke sendes senere enn 1. desember i fastsettingsåret.
 
-***Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+***Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 9-4. Skatte- og trekkpliktiges endring av fastsetting mv.
 
@@ -862,7 +862,7 @@ c. skattemyndighetene har varslet foretaket i Norge om at landet der morselskape
 
 (3) Departementet kan gi forskrift om hvordan opplysninger skal gis og leveringssted for endringsmelding og kan utforme endringsmeldinger. Departementet kan gi forskrift om vilkår for endring av beregningsgrunnlaget for utgående merverdiavgift ved for mye angitt merverdiavgift i salgsdokumentasjon.
 
-*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [23 juni 2020 nr. 108](https://lovdata.no/lov/2020-06-23-108), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [22 des 2025 nr. 122](https://lovdata.no/lov/2025-12-22-122). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 jan 2019 med virkning for inntektsåret 2019), [23 juni 2020 nr. 108](https://lovdata.no/lov/2020-06-23-108), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [22 des 2025 nr. 122](https://lovdata.no/lov/2025-12-22-122). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)). **Endres** ved lov [21 des 2026 nr. 100](https://lovdata.no/lov/2026-12-21-100) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 
 ### § 9-5. Trekkpliktiges adgang til å endre fastsatt skatt på utbytte til utenlandske aksjonærer
 
@@ -880,7 +880,7 @@ c. skattemyndighetene har varslet foretaket i Norge om at landet der morselskape
 
 (3) Departementet kan gi forskrift om innholdet i søknaden om refusjon, herunder krav til dokumentasjon.
 
-*Endret ved [lover 20 des 2018 nr. 110](https://lovdata.no/lov/2018-12-20-110) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2018 nr. 110](https://lovdata.no/lov/2018-12-20-110) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [21 des 2020 nr. 171](https://lovdata.no/lov/2020-12-21-171) (ikr. 1 juli 2021), [20 des 2023 nr. 101](https://lovdata.no/lov/2023-12-20-101). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 9-7. Skatteliste
 
@@ -898,7 +898,7 @@ c. skattemyndighetene har varslet foretaket i Norge om at landet der morselskape
 
 (7) Fullstendige skattelister kan utleveres i elektronisk form til pressen. Listen over personlige skattepliktige kan likevel bare utleveres dersom det inngås avtale mellom den enkelte redaksjon og Skattedirektoratet om at hele eller deler av den mottatte skattelisten ikke kan legges ut på Internett eller gis videre til andre. Det kan kreves betaling ved utlevering av skattelister.
 
-*Endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 9-8. Takseringsregler mv.
 
@@ -1133,7 +1133,7 @@ For skattepliktig som har skattleggingsperiode på seks måneder eller kortere, 
 
 ### § 12-6. Frister for endring av skattefastsetting mv.
 
-(1) Fristen for å ta opp saker til endring etter [§§ 12-1](lov-2016-05-27-14-skatteforvaltningsloven.md), [12-3](lov-2016-05-27-14-skatteforvaltningsloven.md) og [12-4](lov-2016-05-27-14-skatteforvaltningsloven.md) er fem år etter utgangen av skattleggingsperioden. For skatter som ikke fastsettes for en bestemt tidsperiode, gjelder fristen fra utgangen av det kalenderåret da den ordinære fristen for å gjennomføre fastsetting etter [kapittel 9](lov-2016-05-27-14-skatteforvaltningsloven.md), løp ut. Fastsetting av merverdiavgiftskompensasjon kan ikke tas opp til endring til gunst for den skattepliktige etter utløpet av fristene som nevnt i [merverdiavgiftskompensasjonsloven § 10](lov-2003-12-12-108-merverdiavgiftskompensasjonsloven.md). For endring av fastsetting av suppleringsskatt er fristen fem år etter levering av skattemeldingen. Fristen for å bestride bruk av Safe Harbour-regler gitt i medhold av [suppleringsskatteloven § 5-7](lov-2024-01-12-1-suppleringsskatteloven.md) er likevel tre år etter at melding for suppleringsskatt er mottatt. Når det ikke er fastsatt skatt etter [skatteloven § 10-70 første ledd](lov-1999-03-26-14-skatteloven.md), er fristen for å ta opp saken til endring 15 år etter utgangen av skattleggingsperioden.
+(1) Fristen for å ta opp saker til endring etter [§§ 12-1](lov-2016-05-27-14-skatteforvaltningsloven.md), [12-3](lov-2016-05-27-14-skatteforvaltningsloven.md) og [12-4](lov-2016-05-27-14-skatteforvaltningsloven.md) er fem år etter utgangen av skattleggingsperioden. For skatter som ikke fastsettes for en bestemt tidsperiode, gjelder fristen fra utgangen av det kalenderåret da den ordinære fristen for å gjennomføre fastsetting etter [kapittel 9](lov-2016-05-27-14-skatteforvaltningsloven.md), løp ut. Fastsetting av merverdiavgiftskompensasjon kan ikke tas opp til endring til gunst for den skattepliktige etter utløpet av fristene som nevnt i [merverdiavgiftskompensasjonsloven § 10](lov-2003-12-12-108-merverdiavgiftskompensasjonsloven.md). For endring av fastsetting av suppleringsskatt er fristen fem år etter levering av skattemeldingen. Fristen for å bestride bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8 er likevel tre år etter at melding for suppleringsskatt er mottatt. Når det ikke er fastsatt skatt etter [skatteloven § 10-70 første ledd](lov-1999-03-26-14-skatteloven.md), er fristen for å ta opp saken til endring 15 år etter utgangen av skattleggingsperioden.
 
 (2) Fristen er ti år dersom den skattepliktige ilegges skjerpet tilleggsskatt eller anmeldes for brudd på straffebestemmelsene i [straffeloven §§ 378](lov-2005-05-20-28-straffeloven.md) til [380](lov-2005-05-20-28-straffeloven.md). Vedtak om endring som er truffet i medhold av tiårsfristen, bortfaller dersom vedtaket om skjerpet tilleggsskatt oppheves eller anmeldelsen ikke leder til straffereaksjon for brudd på de nevnte bestemmelsene. Fristen er ti år også i saker hvor det ikke ilegges tilleggsskatt fordi vilkårene i [§ 14-4](lov-2016-05-27-14-skatteforvaltningsloven.md) bokstav d er oppfylt.
 
@@ -1141,7 +1141,7 @@ For skattepliktig som har skattleggingsperiode på seks måneder eller kortere, 
 
 (4) Med mindre det foreligger nye opplysninger i saken, må sak om endring av skattegrunnlaget i vedtak etter [§§ 12-1](lov-2016-05-27-14-skatteforvaltningsloven.md), [12-3](lov-2016-05-27-14-skatteforvaltningsloven.md) og [12-4](lov-2016-05-27-14-skatteforvaltningsloven.md) tas opp senest fire måneder etter vedtakstidspunktet dersom endringen er til ugunst for den skattepliktige. Saken må uansett tas opp innenfor fristene i første til tredje ledd.
 
-*Endret ved lover [20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024), [20 des 2024 nr. 89](https://lovdata.no/lov/2024-12-20-89).*
+*Endret ved lover [20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024), [20 des 2024 nr. 89](https://lovdata.no/lov/2024-12-20-89), [21 des 2026 nr. 100](https://lovdata.no/lov/2026-12-21-100). **Endres** ved lov [21 des 2026 nr. 100](https://lovdata.no/lov/2026-12-21-100) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 
 ### § 12-7. Utsatt friststart
 
@@ -1159,9 +1159,9 @@ c. når det er klart at vanskelige livsforhold hos den skattepliktige har ført 
 
 ### § 12-9. Fordeling av kompetanse mellom Oljeskattekontoret og andre skattemyndigheter
 
-Oljeskattekontoret avgjør med bindende virkning for andre skattemyndigheter enn Klagenemnda for petroleumsskatt hvilke inntekts- og formuesposter som omfattes av [petroleumsskatteloven § 5](lov-1975-06-13-35-petroleumsskatteloven.md) første ledd, og hva som skal anses som skattepliktig inntekt og fradragsberettiget kostnad for finansielle poster som nevnt i petroleumsskatteloven § 3 d annet til syvende ledd.
+Oljeskattekontoret avgjør med bindende virkning for andre skattemyndigheter enn Klagenemnda for petroleumsskatt hvilke inntekts- og formuesposter som omfattes av [petroleumsskatteloven § 5](lov-1975-06-13-35-petroleumsskatteloven.md) første ledd, og hva som skal anses som skattepliktig inntekt og fradragsberettiget kostnad for finansielle poster som nevnt i [petroleumsskatteloven § 3](lov-1975-06-13-35-petroleumsskatteloven.md) d annet til syvende ledd.
 
-***Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+***Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 12-10. Endring av skattefastsetting overfor trekkpliktige
 
@@ -1216,7 +1216,7 @@ d. når klagen er avvist av en klagenemnd.
 
 (4) Klagenemnda for petroleumsskatt er klageinstans ved klage over vedtak om fastsetting av skatt på formue i og inntekt av virksomhet etter [petroleumsskatteloven § 5](lov-1975-06-13-35-petroleumsskatteloven.md) første ledd. Saker som skal avgjøres av Klagenemnda for petroleumsskatt, fremmes for nemnda av Oljeskattekontoret.
 
-*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 aug 2018), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+*Endret ved [lover 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120), [21 juni 2017 nr. 86](https://lovdata.no/lov/2017-06-21-86), [22 juni 2018 nr. 71](https://lovdata.no/lov/2018-06-22-71) (ikr. 1 aug 2018), [12 jan 2024 nr. 7](https://lovdata.no/lov/2024-01-12-7) (i kraft 1 jan 2024). **Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 13-4. Klagefrist. Oppreisning for oversittelse av klagefristen.
 
@@ -1258,9 +1258,9 @@ d. når klagen er avvist av en klagenemnd.
 
 ### § 13-8. Fordeling av kompetanse mellom Klagenemnda for petroleumsskatt og andre skattemyndigheter
 
-Klagenemnda for petroleumsskatt avgjør med bindende virkning for andre skattemyndigheter hvilke inntekts- og formuesposter som omfattes av [petroleumsskatteloven § 5](lov-1975-06-13-35-petroleumsskatteloven.md) første ledd, og hva som skal anses som skattepliktig inntekt og fradragsberettiget kostnad for finansielle poster som nevnt i petroleumsskatteloven § 3 d annet til syvende ledd.
+Klagenemnda for petroleumsskatt avgjør med bindende virkning for andre skattemyndigheter hvilke inntekts- og formuesposter som omfattes av [petroleumsskatteloven § 5](lov-1975-06-13-35-petroleumsskatteloven.md) første ledd, og hva som skal anses som skattepliktig inntekt og fradragsberettiget kostnad for finansielle poster som nevnt i [petroleumsskatteloven § 3](lov-1975-06-13-35-petroleumsskatteloven.md) d annet til syvende ledd.
 
-***Endres** ved lov [18 des 2026 nr. 85](https://lovdata.no/lov/2026-12-18-85) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
+***Endres** ved lov [18 des 2026 nr. 85](lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2987](https://lovdata.no/forskrift/2026-12-18-2987)).*
 
 ### § 13-9. Endring av klagenemndenes avgjørelser
 
