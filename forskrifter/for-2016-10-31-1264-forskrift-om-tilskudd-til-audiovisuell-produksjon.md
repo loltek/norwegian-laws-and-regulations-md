@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 24.09.2026 nr. 1948 fra 2026-10-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-01-14 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Norsk filminstitutt 31. oktober 2016 med hjemmel i forskrift 7. oktober 2016 nr. 1196 om tilskudd til produksjon og formidling av audiovisuelle verk § 6, § 10. Endret ved forskrifter 2 april 2020 nr. 567, 3 juli 2020 nr. 1516, 13 jan 2021 nr. 76, 19 feb 2021 nr. 509, 21 juni 2021 nr. 2083, 28 juni 2021 nr. 2259, 9 mai 2022 nr. 817, 3 aug 2022 nr. 1402, 20 juni 2024 nr. 2023, 20 des 2024 nr. 3411 (i kraft 1 jan 2025), 20 jan 2025 nr. 48, 17 des 2025 nr. 2641 (i kraft 1 jan 2026), 19 des 2025 nr. 2827 (i kraft 1 jan 2026), 26 jan 2026 nr. 86 (i kraft 1 feb 2026), 30 mars 2026 nr. 527 (i kraft 1 april 2026), 24 sep 2026 nr. 1948 (i kraft 1 okt 2026). Rettet 14.01.2021 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Norsk filminstitutt 31. oktober 2016 med hjemmel i forskrift 7. oktober 2016 nr. 1196 om tilskudd til produksjon og formidling av audiovisuelle verk § 6, § 10. Endret ved forskrifter 2 april 2020 nr. 567, 3 juli 2020 nr. 1516, 13 jan 2021 nr. 76, 19 feb 2021 nr. 509, 21 juni 2021 nr. 2083, 28 juni 2021 nr. 2259, 9 mai 2022 nr. 817, 3 aug 2022 nr. 1402, 20 juni 2024 nr. 2023, 20 des 2024 nr. 3411 (i kraft 1 jan 2025), 20 jan 2025 nr. 48, 17 des 2025 nr. 2641 (i kraft 1 jan 2026), 19 des 2025 nr. 2827 (i kraft 1 jan 2026), 26 jan 2026 nr. 86 (i kraft 1 feb 2026), 30 mars 2026 nr. 527 (i kraft 1 april 2026), 24 sep 2026 nr. 1948 (i kraft 1 okt 2026). Endres ved forskrift 17 des 2026 nr. 2974 (i kraft 1 jan 2027). Rettet 14.01.2021 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2016-10-31-1264>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -56,7 +56,7 @@ j. *serie:* drama- og dokumentarserie som definert i denne bestemmelsen bokstav 
 k. *dramaserie:* En fiksjonsbasert fremstilling i flere deler med klar innbyrdes tematisk eller motivmessig sammenheng.
 l. *dokumentarserie:* En dokumentarisk fremstilling i flere deler med klar innbyrdes tematisk eller motivmessig sammenheng.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 1-4. Kulturtesten
 
@@ -73,7 +73,7 @@ Søknad skal være på norsk og sendes på elektronisk søknadsskjema der det fi
 
 Søker må levere fullstendig søknad før prosjektet eller den aktuelle prosjektfasen iverksettes.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 1-6. Opplysningsplikt
 
@@ -91,13 +91,15 @@ Ved anmodning om utbetaling av tilskudd har tilskuddsmottaker akseptert de forut
 
 ## Kapittel 2. Tilskudd til enkeltpersoner
 
+***Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
+
 ### § 2-1. Virkeområde
 
 Dette kapittelet gjelder tilskudd til fagarbeidere i den norske audiovisuelle bransjen.
 
 Det kan gis tilskudd til utvikling av ideer og manuskripter, til faglig utvikling, deltakelse på bransjearrangement og arbeidsstipend.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 2-2. Krav til søker
 
@@ -117,11 +119,13 @@ For å kunne motta tilskudd etter [§§ 2-5](for-2016-10-31-1264-forskrift-om-ti
 
 Regionale filmsentre- og fond kan gjøre unntak fra kompetansekravet i denne bestemmelsen for tilskudd etter dette kapittelet.
 
-*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [26 jan 2026 nr. 86](https://lovdata.no/forskrift/2026-01-26-86) (i kraft 1 feb 2026).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [26 jan 2026 nr. 86](https://lovdata.no/forskrift/2026-01-26-86) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 2-3. Prioritering
 
 Ved vurdering av og prioritering mellom søknader og utmåling av tilskudd skal det legges vekt på ordningens formål og den faglige begrunnelsen for søknaden. Tilskuddsforvalter kan prioritere søknader ut fra målet om likestilling i filmbransjen.
+
+***Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 2-4. Tilskudd til utvikling av ideer og manuskripter
 
@@ -131,6 +135,8 @@ Søknaden må gjelde et kulturprodukt.
 
 Søker skal kunne dokumentere prosjektets opphavsrettslige historikk. Dersom søker har inngått opsjonsavtale eller solgt filmretten må det fremlegges en bekreftelse fra den som forvalter rettighetene om at søker har rett til å utvikle prosjektet.
 
+***Oppheves** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
+
 ### § 2-5. Tilskudd til faglig utvikling og deltakelse på bransjearrangement
 
 Tilskudd skal bidra til kompetanseutvikling av fagarbeidere i den norske audiovisuelle bransjen. Det kan gis tilskudd til deltakelse på kurs, seminarer og finansieringsfora, samt representasjon av audiovisuelle verk på prioriterte festivaler eller prisutdelinger.
@@ -139,15 +145,19 @@ Tilskudd kan gis til deltakeravgift, reiser og opphold.
 
 Der Norsk filminstitutt er tilskuddsforvalter, kan tilskudd etter denne bestemmelsen kun brukes til internasjonale arrangementer.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 2-6. Arbeidsstipend
 
 Stipend skal bidra til talent- og kompetanseutvikling av fagarbeidere i den norske audiovisuelle bransjen. Stipend kan blant annet gis til hospitering innenfor relevante fagområder og deltagelse i talentprogram.
 
+***Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
+
 ### § 2-7. Rapportering om bruken av tilskudd
 
 Tilskuddsforvalter skal sørge for nødvendig kontroll med bruken av tilskuddsmidlene. Tilskuddsmottaker skal innen en frist fastsatt av tilskuddsforvalter avgi rapport om bruken av tilskuddet og eventuelt levere produktet som er beskrevet i vedtaket om tilskudd.
+
+***Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ## Kapittel 3. Tilskudd til utvikling, produksjon og lansering av audiovisuelle verk
 
@@ -173,7 +183,7 @@ Tilskuddsforvalter kan godta at søker har annen organisasjonsform eller ikke ha
 
 For tilskudd til lansering etter [§ 3-11](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) kan det i særlige tilfeller gjøres unntak fra kravet om at foretaket ikke har det offentlige som hovedeier.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 3-3. Vilkår
 
@@ -192,7 +202,11 @@ b. Søker skal dokumentere tilfredsstillende økonomisk, faglig og praktisk evne
 c. Søknaden må gjelde et kulturprodukt. For samproduksjoner med norske minoritetsprodusenter er det tilstrekkelig at prosjektet er definert som kulturprodukt i opphavslandet. For søkere med hovedprodusent fra land uten kompetent myndighet til slik godkjenning, vil tilskuddsforvalter gjøre en vurdering av hvorvidt prosjektet er et kulturprodukt
 d. For søknader som gjelder produksjonstilskudd skal prosjektet etterleve nordisk standard for bærekraft (NES). Kravet gjelder ikke dersom prosjektets produksjonsbudsjett er lavere enn 1 million kroner på søknadstidspunktet.
 
-*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [21 juni 2021 nr. 2083](https://lovdata.no/forskrift/2021-06-21-2083), [17 des 2025 nr. 2641](https://lovdata.no/forskrift/2025-12-17-2641) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [21 juni 2021 nr. 2083](https://lovdata.no/forskrift/2021-06-21-2083), [17 des 2025 nr. 2641](https://lovdata.no/forskrift/2025-12-17-2641) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
+
+### § 3-3a. Rettigheter til verket
+
+***Tilføyes** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 3-4. Teksting og synstolking
 
@@ -214,7 +228,7 @@ e. mangfold i skaper-, innholds- og brukerleddet, og kjønnsbalanse.
 
 Tillskuddsforvalter kan vektlegge prosjektets regionale tilknytning i sin prioritering.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 3-6. Tilskudd etter kunstnerisk vurdering
 
@@ -222,7 +236,7 @@ Tilskudd etter denne bestemmelsen skal stimulere til utvikling og produksjon av 
 
 Tilskudd etter denne bestemmelsen kan gis til audiovisuelle verk i alle formater.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 3-7. Tilskudd etter markedsvurdering
 
@@ -232,7 +246,7 @@ For tilskudd til utvikling av dramaserier skal bidrag fra primær distribusjonsp
 
 I vurderingen av og prioriteringen mellom søknader om produksjonstilskudd til spillefilmer skal det særlig legges vekt på verkets forventede publikums- og inntektspotensial på dokumenterbare plattformer i Norge, søkers markeds- og distribusjonsstrategi og tidligere kommersielle resultater hos søker og nøkkelpersoner i prosjektet. Forhåndstilskudd etter denne bestemmelsen skal ikke overstige 50 prosent av filmens godkjente budsjett.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 3-8. Samproduksjon med utenlandsk hovedprodusent
 
@@ -380,7 +394,7 @@ Tilskuddsforvalter kan føre kontroll med at tilskuddet brukes etter forutsetnin
 
 Tilskudd etter dette kapittelet er tilskudd mot avregning. Tilskuddets størrelse fastsettes som del av et budsjett eller faktisk godkjent regnskap. Dersom de faktiske godkjente utgiftene er lavere enn budsjettert, vil det kreves tilbakebetaling slik at tilskuddsprosenten opprettholdes. Dersom samlet offentlig tilskudd er høyere enn det som følger av [§ 3-13](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) eller [§ 3-14](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md), skal tilskuddsforvalter kreve tilskudd tilbakebetalt slik at maksimalt tilskuddstak ikke overskrides.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509) (tidligere § 3-18).*
+*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509) (tidligere § 3-18). **Endres** ved forskrift [17 des 2026 nr. 2974](https://lovdata.no/forskrift/2026-12-17-2974) (i kraft 1 jan 2027).*
 
 ### § 3-18. Ikke-kommersielle rettigheter
 

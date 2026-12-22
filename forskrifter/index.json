@@ -1,5 +1,5 @@
 {
-  "count": 5268,
+  "count": 5284,
   "documents": [
     {
       "based_on": [
@@ -29467,7 +29467,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2004-12-23-1851",
-      "last_updated": "2026-11-05",
+      "last_updated": "2026-12-17",
       "legal_area": "",
       "ministry": "Klima- og miljødepartementet",
       "path": "forskrifter/for-2004-12-23-1851-klimakvoteforskriften.md",
@@ -62152,11 +62152,13 @@
         "lov/2005-04-01-15/§3-7",
         "forskrift/2005-12-01-1392/§2",
         "forskrift/2017-01-06-13/§1-1",
+        "forskrift/2017-01-06-13/§2-2",
+        "lov/2024-03-08-9/§8-5",
         "lov/2024-03-08-9/§17-3"
       ],
       "category": "sf",
       "date_code": "FOR-2018-11-27-1907",
-      "last_updated": "2024-05-02",
+      "last_updated": "2026-12-18",
       "legal_area": "",
       "ministry": "Kunnskapsdepartementet",
       "path": "forskrifter/for-2018-11-27-1907-forskrift-om-opptak-til-universitetet-i-bergen.md",
@@ -74965,7 +74967,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-06-28-1233",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-21",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2022-06-28-1233-bilforskriften.md",
@@ -91124,7 +91126,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2026-06-25-1341",
-      "last_updated": null,
+      "last_updated": "2026-12-18",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2026-06-25-1341-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensj.md",
@@ -92760,7 +92762,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2026-11-02-2222",
-      "last_updated": null,
+      "last_updated": "2026-12-15",
       "legal_area": "",
       "ministry": "Klima- og miljødepartementet",
       "path": "forskrifter/for-2026-11-02-2222-forskrift-om-minimumskrav-til-nullutslippslosninger-biogass-og-biodrivstoff-ved-offentlige-anskaffel.md",
@@ -93596,7 +93598,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2026-12-01-2595",
-      "last_updated": null,
+      "last_updated": "2026-12-17",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2026-12-01-2595-endr-i-innkrevingsforskriften.md",
@@ -95308,6 +95310,44 @@
     },
     {
       "based_on": [
+        "lov/2024-06-25-69/§4a",
+        "lov/2024-06-25-69/§10"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2965",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md",
+      "slug": "for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2965",
+      "title": "Forskrift om bærekrafts- og utslippsreduksjonskriterier for fornybare brensler (forskrift om bærekrafts- og utslippsreduksjonskriterier)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-06-25-69/§4a",
+        "lov/2024-06-25-69/§5",
+        "lov/2024-06-25-69/§6",
+        "lov/2024-06-25-69/§11",
+        "lov/2024-06-25-69/§12",
+        "lov/2024-06-25-69/§14",
+        "lov/2024-06-25-69/§15",
+        "forskrift/2024-12-20-3500"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-2966",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-14-2966-forskrift-om-omsetnings-og-baerekraftskrav.md",
+      "slug": "for-2026-12-14-2966-forskrift-om-omsetnings-og-baerekraftskrav",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-2966",
+      "title": "Forskrift om omsetningskrav for biobrensler og andre krav om oppfyllelse av bærekrafts- og utslippsreduksjonskriteriene (forskrift om omsetnings- og bærekraftskrav)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2022-03-11-9/§5-11",
         "forskrift/2022-10-19-1761"
       ],
@@ -95724,25 +95764,6 @@
     },
     {
       "based_on": [
-        "lov/1965-06-18-4/§13",
-        "lov/1965-06-18-4/§14",
-        "lov/1965-06-18-4/§15",
-        "lov/1965-06-18-4/§16",
-        "forskrift/1980-11-24-1"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2026-12-16-2884",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Samferdselsdepartementet",
-      "path": "forskrifter/for-2026-12-16-2884-endr-i-bilforskriften.md",
-      "slug": "for-2026-12-16-2884-endr-i-bilforskriften",
-      "source_url": "https://lovdata.no/forskrift/2026-12-16-2884",
-      "title": "Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/2019-06-21-70/§35"
       ],
       "category": "sf",
@@ -95840,6 +95861,292 @@
       "slug": "for-2026-12-16-2915-forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstotte-i-norge",
       "source_url": "https://lovdata.no/forskrift/2026-12-16-2915",
       "title": "Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2026-06-19-52/§2",
+        "forskrift/2026-11-27-2528"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2969",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-17-2969-endr-i-cbam-forskriften.md",
+      "slug": "for-2026-12-17-2969-endr-i-cbam-forskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2969",
+      "title": "Forskrift om endring i CBAM-forskriften (tollbehandling, beregning av CBAM-forpliktelsen og verifikasjon mv.)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1997-02-28-19/§4-12",
+        "lov/1997-02-28-19/§11-9",
+        "lov/1997-02-28-19/§11-20",
+        "lov/1997-02-28-19/§11a-4",
+        "lov/1997-02-28-19/§15-11",
+        "lov/2004-12-10-76/§13"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2970",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Arbeids- og inkluderingsdepartementet",
+      "path": "forskrifter/for-2026-12-17-2970-forskrift-om-endring-av-satser.md",
+      "slug": "for-2026-12-17-2970-forskrift-om-endring-av-satser",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2970",
+      "title": "Forskrift om endring av satser",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91/§4",
+        "forskrift/1977-05-13-2/§14",
+        "forskrift/1980-05-23-4",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2971",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-17-2971-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-russisk-flagg-i-norges-okonomiske-sone-og-fis.md",
+      "slug": "for-2026-12-17-2971-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-russisk-flagg-i-norges-okonomiske-sone-og-fis",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2971",
+      "title": "Forskrift om regulering av fisket med fartøy som fører russisk flagg i Norges økonomiske sone og fiskerisonen ved Jan Mayen i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2014-06-20-42/§7",
+        "lov/2014-06-20-42/§8",
+        "lov/2014-06-20-42/§12",
+        "lov/2014-06-20-42/§13"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2972",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger.md",
+      "slug": "for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2972",
+      "title": "Forskrift om endring i forskrift om standarder og nasjonale e-helseløsninger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "forskrift/2016-10-07-1196/§6"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2974",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kultur- og likestillingsdepartementet",
+      "path": "forskrifter/for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md",
+      "slug": "for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2974",
+      "title": "Forskrift om endring i forskrift om tilskudd til audiovisuell produksjon",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-100/§3",
+        "lov/1976-12-17-100/§3a",
+        "forskrift/2003-12-12-1509",
+        "forskrift/2013-02-15-174",
+        "forskrift/2025-06-18-1069"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2976",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-17-2976-forskrift-om-forsinkelsesrente-og-kompensasjon-for-inndrivelseskostnader.md",
+      "slug": "for-2026-12-17-2976-forskrift-om-forsinkelsesrente-og-kompensasjon-for-inndrivelseskostnader",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2976",
+      "title": "Forskrift om forsinkelsesrente og kompensasjon for inndrivelseskostnader",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§7b",
+        "lov/1965-06-18-4/§8",
+        "lov/1965-06-18-4/§13",
+        "lov/1965-06-18-4/§14",
+        "lov/1965-06-18-4/§15",
+        "lov/1965-06-18-4/§16",
+        "lov/1965-06-18-4/§18",
+        "lov/1965-06-18-4/§19a",
+        "lov/1965-06-18-4/§19b",
+        "lov/1965-06-18-4/§20",
+        "lov/1965-06-18-4/§21",
+        "lov/1965-06-18-4/§24",
+        "lov/1965-06-18-4/§27",
+        "lov/1965-06-18-4/§29a",
+        "lov/1965-06-18-4/§32",
+        "lov/1965-06-18-4/§36",
+        "lov/1965-06-18-4/§43a",
+        "forskrift/2021-11-02-3122",
+        "forskrift/2018-05-04-704",
+        "forskrift/1967-03-17-3462",
+        "forskrift/2016-06-10-612",
+        "forskrift/2003-09-29-1196",
+        "forskrift/2022-11-14-1973",
+        "forskrift/2016-03-18-260/§9",
+        "forskrift/2016-03-18-260/§17",
+        "forskrift/2016-03-18-260/§21",
+        "lov/1976-06-11-79",
+        "forskrift/2016-06-17-700"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2994",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-17-2994-forskrift-om-endring-i-forskrift-om-gebyr-paa-tjenester-utfort-paa-statens-vegvesen-paa-trafikant.md",
+      "slug": "for-2026-12-17-2994-forskrift-om-endring-i-forskrift-om-gebyr-paa-tjenester-utfort-paa-statens-vegvesen-paa-trafikant",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2994",
+      "title": "Forskrift om endring i forskrift om gebyr på tjenester utført på Statens vegvesen på trafikant- og kjøretøyområdet",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2018-06-08-28/§8",
+        "lov/2018-06-08-28/§15",
+        "lov/2018-06-08-28/§16",
+        "lov/2018-06-08-28/§20",
+        "lov/2018-06-08-28/§21",
+        "lov/2018-06-08-28/§22",
+        "lov/2018-06-08-28/§23",
+        "lov/2018-06-08-28/§24",
+        "lov/2018-06-08-28/§25",
+        "forskrift/2019-07-11-1005",
+        "forskrift/2026-10-26-2162"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2995",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md",
+      "slug": "for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2995",
+      "title": "Forskrift om opptak, studier, vurdering og eksamen ved Goxtad Akademiet AS",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-2996",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-17-2996-forskrift-om-regulering-av-fisket-etter-snabeluer-s-mentella-nord-for-62-n-i-2027.md",
+      "slug": "for-2026-12-17-2996-forskrift-om-regulering-av-fisket-etter-snabeluer-s-mentella-nord-for-62-n-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-2996",
+      "title": "Forskrift om regulering av fisket etter snabeluer (S. mentella) nord for 62° N i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2010-05-28-16/§14"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-2978",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-2978-endr-i-politiregisterforskriften.md",
+      "slug": "for-2026-12-18-2978-endr-i-politiregisterforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-2978",
+      "title": "Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1967-02-10/§13g"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-2981",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-2981-o-kriminformasjonsforskriften.md",
+      "slug": "for-2026-12-18-2981-o-kriminformasjonsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-2981",
+      "title": "Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger i arbeidet mot økonomisk kriminalitet (ø-kriminformasjonsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2025-06-20-104/§4-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-2982",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md",
+      "slug": "for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-2982",
+      "title": "Forskrift om besøksbidrag for Longyearbyen",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1931-06-19-18/§5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-2992",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-18-2992-forskrift-om-endring-i-forskrift-1-mars-2002-nr-213-om-ansattes-rett-til-representasjon-i-as-vinmono.md",
+      "slug": "for-2026-12-18-2992-forskrift-om-endring-i-forskrift-1-mars-2002-nr-213-om-ansattes-rett-til-representasjon-i-as-vinmono",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-2992",
+      "title": "Forskrift om endring i forskrift 1. mars 2002 nr. 213 om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2020-03-27-14/§4",
+        "lov/2020-03-27-14/§10"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-2997",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-18-2997-forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore.md",
+      "slug": "for-2026-12-18-2997-forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-2997",
+      "title": "Forskrift om endring i forskrift til lov om statlig garantiordning for lån til små og mellomstore bedrifter",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2010-05-28-16/§69"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-2999",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-2999-endr-i-politiregisterforskriften.md",
+      "slug": "for-2026-12-18-2999-endr-i-politiregisterforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-2999",
+      "title": "Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten",
       "type": "regulation"
     }
   ]

@@ -10,7 +10,7 @@
 - **I kraft fra:** 2026-01-01, 2027-01-01
 - **Siste endring i kraft:** 2026-12-15
 - **Sist endret ved:** forskrift 15.12.2026 nr. 2811
-- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595, 2 des 2026 nr. 2620 (i kraft 1 des 2026), 15 des 2026 nr. 2811. Endres ved forskrift 1 des 2026 nr. 2595 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595, 2 des 2026 nr. 2620 (i kraft 1 des 2026), 15 des 2026 nr. 2811. Endres ved forskrift 1 des 2026 nr. 2595 (i kraft 1 jan 2027, endringen endret ved forskrift 17 des 2026 nr. 2993.).
 - **Kilde:** <https://lovdata.no/forskrift/2025-07-01-1396>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -211,7 +211,7 @@ Innkrevingsmyndigheten krever inn
 - forsinkelsesgebyr ilagt med hjemmel i [aksjeloven av 1976](https://lovdata.no/lov/1976-06-04-59)
 - gebyr for etterkontroll av deaktiverte våpen og gebyr for våpentillatelser med hjemmel i [våpenlova § 37](https://lovdata.no/lov/2018-04-20-7/§37), jf. [våpenforskrifta § 12-2](for-2021-05-07-1452-vaapenforskrifta.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027, endring endret ved forskrift [17 des 2026 nr. 2993](https://lovdata.no/forskrift/2026-12-17-2993)).*
 
 #### § 2-8. Øvrige krav
 
@@ -450,7 +450,7 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](../lover/l
 - tvangsmulkt med hjemmel i [vegtrafikkloven](../lover/lov-1965-06-18-4-vegtrafikkloven.md)
 - underholdsbidrag som påhviler noen etter [barnelova](https://lovdata.no/lov/1981-04-08-7), [ekteskapsloven](../lover/lov-1991-07-04-47-ekteskapsloven.md) eller [barnevernsloven](../lover/lov-2021-06-18-97-barnevernsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027, endring endret ved forskrift [17 des 2026 nr. 2993](https://lovdata.no/forskrift/2026-12-17-2993)).*
 
 #### § 15-2. Gebyr ved mislighold av underholdsbidrag
 

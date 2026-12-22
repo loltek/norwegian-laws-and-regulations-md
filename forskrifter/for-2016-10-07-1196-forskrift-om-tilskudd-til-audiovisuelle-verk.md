@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 18.12.2020 nr. 3029 fra 2021-01-01
 - **Endrer:** forskrift 23.05.2008 nr. 485; forskrift 07.09.2009 nr. 1168; forskrift 03.11.2009 nr. 1334
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Kulturdepartementet 7. oktober 2016 med hjemme i Stortingets årlige budsjettvedtak. Endret ved forskrifter 20 des 2016 nr. 1763, 18 des 2020 nr. 3029 (i kraft 1 jan 2021).
+- **Merknad:** Hjemmel: Fastsatt av Kulturdepartementet 7. oktober 2016 med hjemmel i Stortingets årlige budsjettvedtak. Endret ved forskrifter 20 des 2016 nr. 1763, 18 des 2020 nr. 3029 (i kraft 1 jan 2021).
 - **Kilde:** <https://lovdata.no/forskrift/2016-10-07-1196>
 
 ## § 1. Formål

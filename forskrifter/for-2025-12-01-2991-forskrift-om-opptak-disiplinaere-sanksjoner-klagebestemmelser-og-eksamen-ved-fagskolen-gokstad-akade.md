@@ -8,7 +8,7 @@
 - **Kunngjort:** 2026-01-22 15:00
 - **I kraft fra:** 2025-12-01
 - **Endrer:** forskrift 27.08.2025 nr. 1717
-- **Merknad:** Hjemmel: Hjemmel: Fastsatt av styret ved Gokstad Akademiet AS 1. desember 2025 med hjemmel i lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning (fagskoleloven) § 9, § 14, § 15, § 16, § 16a, § 17, § 20, § 21, § 23, § 24, § 25, § 28 og § 39 og forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) § 1, § 7, § 9, § 10, § 11, § 37, § 38, § 39, § 40, § 43, § 44 og § 45.
+- **Merknad:** Hjemmel: Hjemmel: Fastsatt av styret ved Gokstad Akademiet AS 1. desember 2025 med hjemmel i lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning (fagskoleloven) § 9, § 14, § 15, § 16, § 16a, § 17, § 20, § 21, § 23, § 24, § 25, § 28 og § 39 og forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) § 1, § 7, § 9, § 10, § 11, § 37, § 38, § 39, § 40, § 43, § 44 og § 45. Oppheves ved forskrift 17 des 2026 nr. 2995 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-12-01-2991>
 
 ## Kapittel 1. Generelle bestemmelser

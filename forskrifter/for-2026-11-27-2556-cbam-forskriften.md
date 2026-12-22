@@ -8,7 +8,7 @@
 - **Hjemmel:** lov 19.06.2026 nr. 52/§2; lov 19.06.2026 nr. 52/§3; lov 19.06.2026 nr. 52/§5; forskrift 27.11.2026 nr. 2528; forskrift 27.11.2026 nr. 2527
 - **Kunngjort:** 2026-11-30 15:30
 - **I kraft fra:** 2026-12-01
-- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet og Finansdepartementet 27. november 2026 med hjemmel i lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2, 3 og 5, jf. delegeringsvedtak 27. november 2026 nr. 2528 og delegeringsvedtak 27. november 2026 nr. 2527. EØS-henvisninger: EØS-avtalen vedlegg XX kap. III nr. 21azua (forordning (EU) 2024/3210 som endret ved forordning (EU) 2025/2550) og nr. 21azub (forordning (EU) 2025/486 som endret ved forordning (EU) 2025/2549). Endres ved forskrift 16 des 2026 nr. 2913 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet og Finansdepartementet 27. november 2026 med hjemmel i lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2, 3 og 5, jf. delegeringsvedtak 27. november 2026 nr. 2528 og delegeringsvedtak 27. november 2026 nr. 2527. EØS-henvisninger: EØS-avtalen vedlegg XX kap. III nr. 21azua (forordning (EU) 2024/3210 som endret ved forordning (EU) 2025/2550) og nr. 21azub (forordning (EU) 2025/486 som endret ved forordning (EU) 2025/2549). Endres ved forskrifter 16 des 2026 nr. 2913 (i kraft 1 jan 2027), 17 des 2026 nr. 2969 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2026-11-27-2556>
 
 ## § 1. Klassifisering av varer og fastsettelse av opprinnelsesland
@@ -16,6 +16,8 @@
 Norske varekoder som skal tilsvare varekodene i vedlegg I i CBAM-forordningen er angitt i vedlegg 1 i denne forskriften og skal benyttes ved klassifisering av varer, jf. CBAM-forordningen artikkel 2 nr. 13 femte avsnitt og vedlegg I nr. 1, jf. [CBAM-loven § 2](../lover/lov-2026-06-19-52-cbam-loven.md).
 
 For å fastsette hvor en vare har opprinnelse, jf. CBAM-forordningen artikkel 2 nr. 5, gjelder reglene i vedlegg 2.
+
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
 
 ## § 2. CBAM-varer
 
@@ -27,6 +29,8 @@ Importør av CBAM-varer kan benytte en tollrepresentant etter [vareførselsloven
 
 Tollrepresentanten handler i eget navn som CBAM-deklarant og har dermed ansvar som CBAM-deklarant etter CBAM-forordningen og underliggende rettsakter som er gjennomført med hjemmel i [CBAM-loven § 2 (2)](../lover/lov-2026-06-19-52-cbam-loven.md).
 
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
+
 ## § 4. Krav om identifikasjonsnummer etter vareførselsloven
 
 Den som skal importere CBAM-varer, og den som skal være CBAM-deklarant etter § 3, må registrere seg hos tollmyndighetene for å få et identifikasjonsnummer etter [vareførselsloven § 7-22](../lover/lov-2022-03-11-9-vareforselsloven.md).
@@ -35,11 +39,15 @@ Den som skal importere CBAM-varer, og den som skal være CBAM-deklarant etter §
 
 Forordning [(EU) 2024/3210](https://lovdata.no/eu/32024r3210) om CBAM-registeret (CBAM-registerforordningen), som inntatt i [EØS-avtalen vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20) nr. 21azua, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20), [protokoll 1](https://lovdata.no/avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2025/2550](https://lovdata.no/eu/32025r2550).
 
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
+
 ## § 6. Autorisering av CBAM-deklaranter
 
 Forordning [(EU) 2025/486](https://lovdata.no/eu/32025r0486) om regler og prosedyrer for å gi status som autorisert CBAM-deklarant (autorisasjonsforordningen), som inntatt i [EØS-avtalen vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20) nr. 21azub, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg XX](https://lovdata.no/avtale/avt-1992-05-02-1-v20), [protokoll 1](https://lovdata.no/avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2025/2549](https://lovdata.no/eu/32025r2549).
 
 Politiattest som kreves fremlagt i forbindelse med autorisering av en CBAM-deklarant med hjemmel i [CBAM-loven § 5 første ledd](../lover/lov-2026-06-19-52-cbam-loven.md) skal vise merknader om strafferettslige reaksjoner etter [straffeloven §§ 169](../lover/lov-2005-05-20-28-straffeloven.md), [202](../lover/lov-2005-05-20-28-straffeloven.md), [324](../lover/lov-2005-05-20-28-straffeloven.md)–[325](../lover/lov-2005-05-20-28-straffeloven.md), [337](../lover/lov-2005-05-20-28-straffeloven.md)–[338](../lover/lov-2005-05-20-28-straffeloven.md), [340](../lover/lov-2005-05-20-28-straffeloven.md)–[341](../lover/lov-2005-05-20-28-straffeloven.md), [361](../lover/lov-2005-05-20-28-straffeloven.md), [365](../lover/lov-2005-05-20-28-straffeloven.md), [367](../lover/lov-2005-05-20-28-straffeloven.md)–[376](../lover/lov-2005-05-20-28-straffeloven.md), [378](../lover/lov-2005-05-20-28-straffeloven.md)–[380](../lover/lov-2005-05-20-28-straffeloven.md), [382](../lover/lov-2005-05-20-28-straffeloven.md)–[384](../lover/lov-2005-05-20-28-straffeloven.md), [387](../lover/lov-2005-05-20-28-straffeloven.md)–[394](../lover/lov-2005-05-20-28-straffeloven.md), [396](../lover/lov-2005-05-20-28-straffeloven.md) og [kapittel 31](../lover/lov-2005-05-20-28-straffeloven.md), [skatteforvaltningsloven §§ 14-13](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md) og [14-14](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md), [skattebetalingsloven §§ 18-1](../lover/lov-2005-06-17-67-skattebetalingsloven.md) og [18-2](../lover/lov-2005-06-17-67-skattebetalingsloven.md), [innkrevingsloven § 39](../lover/lov-2025-04-25-12-innkrevingsloven.md), [vareførselsloven §§ 12-5](../lover/lov-2022-03-11-9-vareforselsloven.md) til [12-10](../lover/lov-2022-03-11-9-vareforselsloven.md), [tollavgiftsloven § 12-6](../lover/lov-2022-03-11-8-tollavgiftsloven.md), [verdipapirhandelloven § 21-15](../lover/lov-2007-06-29-75-verdipapirhandelloven.md) og [konkurranseloven § 32](../lover/lov-2004-03-05-12-konkurranseloven.md).
+
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
 
 ## § 7. Ansvarlig myndighet
 
@@ -47,13 +55,19 @@ Skatteetaten er ansvarlig myndighet for [CBAM-loven](../lover/lov-2026-06-19-52-
 
 Miljødirektoratet er ansvarlig myndighet for øvrige deler av [CBAM-loven](../lover/lov-2026-06-19-52-cbam-loven.md) og denne forskriften.
 
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
+
 ## § 8. Klage
 
 Vedtak truffet av Miljødirektoratet, kan påklages til Klima- og miljødepartementet. Vedtak truffet av skattekontoret, kan påklages til Skattedirektoratet.
 
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
+
 ## § 9. Ikrafttredelse
 
 Forskriften trer i kraft 1. desember 2026.
+
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
 
 ## Vedlegg 1. Varekoder
 
@@ -1011,6 +1025,8 @@ Kjemikalier
 | 28041000 | - Hydrogen | Karbondioksid |
 
 ## Vedlegg 2. Opprinnelsesregler
+
+***Endres** ved forskrift [17 des 2026 nr. 2969](https://lovdata.no/forskrift/2026-12-17-2969) (i kraft 1 jan 2027).*
 
 ### Artikkel 1. Definisjoner
 

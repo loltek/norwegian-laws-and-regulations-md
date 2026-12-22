@@ -12,7 +12,7 @@
 - **Siste endring i kraft:** 2006-01-10
 - **Sist endret ved:** forskrift 10.01.2006 nr. 62
 - **Gjelder for:** Norge
-- **Merknad:** Fastsatt ved kgl.res. 1. mars 2002 med hjemmel i lov av 19. juni 1931 nr. 18 om Aktieselskapet Vinmonopolet § 5 siste ledd og § 9 siste ledd. Jf. EØS-avtalen vedlegg XVIII pkt. 31 (direktiv 97/81/EF). Fremmet av Sosialdepartementet. Endret ved forskrifter 8 okt 2004 nr. 1395, 10 jan 2006 nr. 62 (bl.a. ansv. dep.).
+- **Merknad:** Fastsatt ved kgl.res. 1. mars 2002 med hjemmel i lov av 19. juni 1931 nr. 18 om Aktieselskapet Vinmonopolet § 5 siste ledd og § 9 siste ledd. Jf. EØS-avtalen vedlegg XVIII pkt. 31 (direktiv 97/81/EF). Fremmet av Sosialdepartementet. Endret ved forskrifter 8 okt 2004 nr. 1395, 10 jan 2006 nr. 62 (bl.a. ansv. dep.). Endres ved forskrift 18 des 2026 nr. 2992 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2002-03-01-213>
 
 ## Kapittel I. Definisjoner
@@ -48,7 +48,9 @@ Alle som på valgdagen har vært ansatt i selskapet sammenhengende i minst 3 må
 
 Medlem av bedriftsforsamlingen og administrerende direktør kan ikke være medlem av styret.
 
-For å kunne velges til medlem av selskapets styre, må vedkommende være myndig og ikke i konkurskarantene etter lov om gjeldsforhandling og konkurs § 142 og § 143. Den som velges må ha vært ansatt i selskapet sammenhengende i minst ett år før valgdagen.
+For å kunne velges til medlem av selskapets styre, må vedkommende være myndig og ikke i konkurskarantene etter [lov om gjeldsforhandling og konkurs § 142](../lover/lov-1984-06-08-58-konkursloven.md) og [§ 143](../lover/lov-1984-06-08-58-konkursloven.md). Den som velges må ha vært ansatt i selskapet sammenhengende i minst ett år før valgdagen.
+
+***Endres** ved forskrift [18 des 2026 nr. 2992](https://lovdata.no/forskrift/2026-12-18-2992) (i kraft 1 jan 2027).*
 
 ### § 5. Valgstyre
 

@@ -10,7 +10,7 @@
 - **I kraft fra:** 2022-06-20
 - **Endrer:** forskrift 23.11.2016 nr. 1360
 - **Siste rettelse:** 2025-01-17 (§ 3 leddinndelingen)
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 17. juni 2022 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 13 g. Fremmet av Justis- og beredskapsdepartementet. Rettet 17.01.2025 (§ 3 leddinndelingen).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 17. juni 2022 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 13 g. Fremmet av Justis- og beredskapsdepartementet. Endres ved forskrift 18 des 2026 nr. 2981 (kraft 1 jan 2027). Rettet 17.01.2025 (§ 3 leddinndelingen).
 - **Kilde:** <https://lovdata.no/forskrift/2022-06-17-1045>
 
 ## § 1. Formål
@@ -46,6 +46,8 @@ Ved vurderingen av hva som er nødvendig etter første ledd, skal det foretas en
 
 Opplysningene skal deles skriftlig eller gjennom registrering i det felles IKT-systemet, med mindre tidsmessige eller praktiske grunner gjør det nødvendig å dele muntlig. Dersom opplysningene deles utenfor det felles IKT-systemet, skal det nedtegnes hvilke opplysninger som deles, og hvem som mottar opplysningene. Deles opplysninger som ikke er verifiserte, skal dette opplyses til mottakeren og nedtegnes.
 
+***Endres** ved forskrift [18 des 2026 nr. 2981](https://lovdata.no/forskrift/2026-12-18-2981) ( kraft 1 jan 2027).*
+
 ## § 4. Bruk og tilgang til et felles IKT-system
 
 Organene nevnt i [§ 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) første ledd kan behandle personopplysninger og opplysninger som omfattes av [forvaltningsloven § 13](../lover/lov-1967-02-10-forvaltningsloven.md) første ledd nr. 2, i et felles IKT-system når det er nødvendig for å løse oppgaver som nevnt i [§ 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) første ledd.
@@ -61,6 +63,8 @@ b. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og akt
 c. utarbeide evalueringer og beslutningsgrunnlag for styring, prioriteringer, valg av kontrollobjekter og bruk av virkemidler.
 
 Sammenstillingen kan skje gjennom bruk av et felles IKT-system og ved bruk av helautomatiserte analyseverktøy.
+
+***Endres** ved forskrift [18 des 2026 nr. 2981](https://lovdata.no/forskrift/2026-12-18-2981) ( kraft 1 jan 2027).*
 
 ## § 6. Opplysninger som kan behandles
 
@@ -89,6 +93,8 @@ t. budsjett- og regnskap, inntekt og formue, skattefastsetting og -beregning, ra
 u. stønader, ytelser, trygder, pensjon, arbeidsmarkedstiltak, ytelser etter [forsikringsavtaleloven](../lover/lov-1989-06-16-69-forsikringsavtaleloven.md) og andre subsidie- tilskudds- og støtteordninger, lønns- og trekkoppgaver, refusjoner, og opplysninger om forhold som ligger til grunn for disse
 v. konkurs- og bobehandling
 w. tidligere kontroller og ilagte administrative sanksjoner.
+
+***Endres** ved forskrift [18 des 2026 nr. 2981](https://lovdata.no/forskrift/2026-12-18-2981) ( kraft 1 jan 2027).*
 
 ## § 7. Behandling av særlige kategorier av personopplysninger og opplysninger om straffedommer og lovovertredelser
 

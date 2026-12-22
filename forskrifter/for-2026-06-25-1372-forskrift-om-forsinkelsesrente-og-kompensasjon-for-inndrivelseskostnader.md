@@ -8,7 +8,7 @@
 - **Kunngjort:** 2026-06-26 15:30
 - **I kraft fra:** 2026-07-01
 - **Endrer:** forskrift 18.12.2025 nr. 2658
-- **Merknad:** Hjemmel: Fastsatt av Finanstilsynet 25. juni 2026 med hjemmel i lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m. (forsinkelsesrenteloven) § 3 første ledd, jf. delegeringsvedtak 12. desember 2003 nr. 1509, og § 3a andre ledd, jf. delegeringsvedtak 15. februar 2013 nr. 174, jf. delegeringsvedtak 18. juni 2025 nr. 1069.
+- **Merknad:** Hjemmel: Fastsatt av Finanstilsynet 25. juni 2026 med hjemmel i lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m. (forsinkelsesrenteloven) § 3 første ledd, jf. delegeringsvedtak 12. desember 2003 nr. 1509, og § 3a andre ledd, jf. delegeringsvedtak 15. februar 2013 nr. 174, jf. delegeringsvedtak 18. juni 2025 nr. 1069. Oppheves ved forskrift 17 des 2026 nr. 2976 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2026-06-25-1372>
 
 ## § 1. Forsinkelsesrenten
