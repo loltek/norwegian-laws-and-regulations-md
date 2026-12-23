@@ -46,7 +46,7 @@ Ved vurderingen av hva som er nødvendig etter første ledd, skal det foretas en
 
 Opplysningene skal deles skriftlig eller gjennom registrering i det felles IKT-systemet, med mindre tidsmessige eller praktiske grunner gjør det nødvendig å dele muntlig. Dersom opplysningene deles utenfor det felles IKT-systemet, skal det nedtegnes hvilke opplysninger som deles, og hvem som mottar opplysningene. Deles opplysninger som ikke er verifiserte, skal dette opplyses til mottakeren og nedtegnes.
 
-***Endres** ved forskrift [18 des 2026 nr. 2981](https://lovdata.no/forskrift/2026-12-18-2981) ( kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
 
 ## § 4. Bruk og tilgang til et felles IKT-system
 
@@ -64,7 +64,7 @@ c. utarbeide evalueringer og beslutningsgrunnlag for styring, prioriteringer, va
 
 Sammenstillingen kan skje gjennom bruk av et felles IKT-system og ved bruk av helautomatiserte analyseverktøy.
 
-***Endres** ved forskrift [18 des 2026 nr. 2981](https://lovdata.no/forskrift/2026-12-18-2981) ( kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
 
 ## § 6. Opplysninger som kan behandles
 
@@ -94,7 +94,7 @@ u. stønader, ytelser, trygder, pensjon, arbeidsmarkedstiltak, ytelser etter [fo
 v. konkurs- og bobehandling
 w. tidligere kontroller og ilagte administrative sanksjoner.
 
-***Endres** ved forskrift [18 des 2026 nr. 2981](https://lovdata.no/forskrift/2026-12-18-2981) ( kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
 
 ## § 7. Behandling av særlige kategorier av personopplysninger og opplysninger om straffedommer og lovovertredelser
 

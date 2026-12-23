@@ -1,5 +1,5 @@
 {
-  "count": 5284,
+  "count": 5304,
   "documents": [
     {
       "based_on": [
@@ -57066,21 +57066,6 @@
     },
     {
       "based_on": [
-        "lov/1814-05-17/§75"
-      ],
-      "category": "stv",
-      "date_code": "FOR-2016-12-19-1741",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "forskrifter/for-2016-12-19-1741-vedtak-om-formues-og-inntektsskatt-til-svalbard-2017.md",
-      "slug": "for-2016-12-19-1741-vedtak-om-formues-og-inntektsskatt-til-svalbard-2017",
-      "source_url": "https://lovdata.no/STV/forskrift/2016-12-19-1741",
-      "title": "Vedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2017",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
         "lov/1965-06-18-4/§13",
         "lov/1965-06-18-4/§31",
         "lov/1965-06-18-4/§31a",
@@ -73982,7 +73967,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-633",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-21",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-633-dyreimportforskriften.md",
@@ -81749,21 +81734,6 @@
         "lov/1993-06-04-58/§5"
       ],
       "category": "sf",
-      "date_code": "FOR-2024-10-21-2533",
-      "last_updated": "2025-06-15",
-      "legal_area": "",
-      "ministry": "Arbeids- og inkluderingsdepartementet",
-      "path": "forskrifter/for-2024-10-21-2533-forskrift-om-allmenngjoring-av-tariffavtale-for-jordbruks-og-gartnerinaeringene.md",
-      "slug": "for-2024-10-21-2533-forskrift-om-allmenngjoring-av-tariffavtale-for-jordbruks-og-gartnerinaeringene",
-      "source_url": "https://lovdata.no/forskrift/2024-10-21-2533",
-      "title": "Forskrift om allmenngjøring av tariffavtale for jordbruks- og gartnerinæringene",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
-        "lov/1993-06-04-58/§5"
-      ],
-      "category": "sf",
       "date_code": "FOR-2024-10-21-2545",
       "last_updated": "2026-11-06",
       "legal_area": "",
@@ -83204,7 +83174,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2025-01-29-115",
-      "last_updated": "2026-10-06",
+      "last_updated": "2026-12-17",
       "legal_area": "",
       "ministry": "Helse- og omsorgsdepartementet; Klima- og miljødepartementet; Landbruks- og matdepartementet",
       "path": "forskrifter/for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md",
@@ -95865,6 +95835,119 @@
     },
     {
       "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-3001",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-3001-endr-i-veglister-normaltransport.md",
+      "slug": "for-2026-12-16-3001-endr-i-veglister-normaltransport",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-3001",
+      "title": "Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-3002",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-3002-endr-i-veglister-tommertransport.md",
+      "slug": "for-2026-12-16-3002-endr-i-veglister-tommertransport",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-3002",
+      "title": "Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-3003",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-3003-endr-i-veglister-modulvogntog.md",
+      "slug": "for-2026-12-16-3003-endr-i-veglister-modulvogntog",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-3003",
+      "title": "Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-3004",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-3004-endr-i-veglister-spesialtransport.md",
+      "slug": "for-2026-12-16-3004-endr-i-veglister-spesialtransport",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-3004",
+      "title": "Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-3005",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-3005-endr-i-veglister-12-100-spesialtransport.md",
+      "slug": "for-2026-12-16-3005-endr-i-veglister-12-100-spesialtransport",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-3005",
+      "title": "Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§13",
+        "forskrift/1980-11-24-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-3006",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-3006-endr-i-veglister-12-65-mobilkran-m-m.md",
+      "slug": "for-2026-12-16-3006-endr-i-veglister-12-65-mobilkran-m-m",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-3006",
+      "title": "Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§8",
+        "forskrift/2016-03-18-260/§66",
+        "forskrift/2016-06-10-612"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-16-3064",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-16-3064-endr-i-parkeringsforskriften.md",
+      "slug": "for-2026-12-16-3064-endr-i-parkeringsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-16-3064",
+      "title": "Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2026-06-19-52/§2",
         "forskrift/2026-11-27-2528"
       ],
@@ -96060,6 +96143,147 @@
     },
     {
       "based_on": [
+        "lov/1992-12-04-132/§14"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3010",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-17-3010-forskrift-om-endring-i-forskrift-om-grossistvirksomhet-med-legemidler-grossistforskriften.md",
+      "slug": "for-2026-12-17-3010-forskrift-om-endring-i-forskrift-om-grossistvirksomhet-med-legemidler-grossistforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3010",
+      "title": "Forskrift om endring i forskrift om grossistvirksomhet med legemidler (grossistforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1997-02-28-19/§5-4",
+        "lov/1997-02-28-19/§5-25",
+        "lov/1997-02-28-19/§22-2",
+        "lov/1997-02-28-19/§25-16",
+        "lov/1999-07-02-63/§5-1",
+        "lov/1999-07-02-61/§5-5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3011",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Helse- og omsorgsdepartementet",
+      "path": "forskrifter/for-2026-12-17-3011-forskrift-om-endring-i-forskrift-om-stonad-til-dekning-av-utgifter-til-undersokelse-og-behandling-ho.md",
+      "slug": "for-2026-12-17-3011-forskrift-om-endring-i-forskrift-om-stonad-til-dekning-av-utgifter-til-undersokelse-og-behandling-ho",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3011",
+      "title": "Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling hos lege",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1965-06-18-4/§24",
+        "forskrift/2003-09-29-1196"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3012",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Samferdselsdepartementet",
+      "path": "forskrifter/for-2026-12-17-3012-endr-i-forerkortforskriften.md",
+      "slug": "for-2026-12-17-3012-endr-i-forerkortforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3012",
+      "title": "Forskrift om endring i forskrift om førerkort (førerkortforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "forskrift/2026-12-14-2923/§9",
+        "lov/1997-02-28-19/§23-4"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3014",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Arbeids- og inkluderingsdepartementet",
+      "path": "forskrifter/for-2026-12-17-3014-forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medle.md",
+      "slug": "for-2026-12-17-3014-forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medle",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3014",
+      "title": "Forskrift om fastsettelse av avgiftsgrunnlag og avgiftssatser i folketrygden for visse grupper medlemmer for året 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1981-03-13-6/§9",
+        "lov/1996-11-29-72/§10-18",
+        "lov/2005-06-17-62/§1-3",
+        "forskrift/2010-02-12-158/§68"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3015",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet; Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-17-3015-endr-i-styringsforskriften.md",
+      "slug": "for-2026-12-17-3015-endr-i-styringsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3015",
+      "title": "Forskrift om endring i forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1996-11-29-72/§10-18",
+        "forskrift/2010-02-12-158/§68"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3065",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-17-3065-endr-i-innretningsforskriften.md",
+      "slug": "for-2026-12-17-3065-endr-i-innretningsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3065",
+      "title": "Forskrift om endring i forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1996-11-29-72/§10-18",
+        "lov/2002-06-14-20/§43",
+        "lov/2005-06-17-62/§1-4",
+        "lov/2005-06-17-62/§2-2",
+        "lov/2005-06-17-62/§3-1",
+        "lov/2005-06-17-62/§3-2",
+        "lov/2005-06-17-62/§3-3",
+        "lov/2005-06-17-62/§3-5",
+        "lov/2005-06-17-62/§4-1",
+        "lov/2005-06-17-62/§4-2",
+        "lov/2005-06-17-62/§4-3",
+        "lov/2005-06-17-62/§4-4",
+        "lov/2005-06-17-62/§4-5",
+        "lov/2005-06-17-62/§4-6",
+        "lov/2005-06-17-62/§5-2",
+        "lov/2005-06-17-62/§5-4",
+        "lov/2005-06-17-62/§5-5",
+        "lov/2005-06-17-62/§6-1",
+        "lov/2005-06-17-62/§6-2",
+        "lov/2005-06-17-62/§6-4",
+        "lov/2005-06-17-62/§7-1",
+        "lov/2005-06-17-62/§7-2",
+        "lov/2005-06-17-62/§7-3",
+        "lov/2005-06-17-62/§18-1",
+        "lov/2005-06-17-62/§18-5",
+        "forskrift/2010-02-12-158/§68"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3066",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-17-3066-endr-i-teknisk-og-operasjonell-forskrift.md",
+      "slug": "for-2026-12-17-3066-endr-i-teknisk-og-operasjonell-forskrift",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3066",
+      "title": "Forskrift om endring i forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2010-05-28-16/§14"
       ],
       "category": "sf",
@@ -96147,6 +96371,133 @@
       "slug": "for-2026-12-18-2999-endr-i-politiregisterforskriften",
       "source_url": "https://lovdata.no/forskrift/2026-12-18-2999",
       "title": "Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2009-05-29-30/§1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3016",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kommunal- og distriktsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md",
+      "slug": "for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3016",
+      "title": "Forskrift om endring i forskrift om lån fra Husbanken",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1981-03-13-6/§81"
+      ],
+      "category": "del",
+      "date_code": "FOR-2026-12-18-3017",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Statsministerens kontor",
+      "path": "forskrifter/for-2026-12-18-3017-overforing-av-myndighet-etter-forurensningsloven-begrenset-til-gjennomforing-og-haandheving-av-forsk.md",
+      "slug": "for-2026-12-18-3017-overforing-av-myndighet-etter-forurensningsloven-begrenset-til-gjennomforing-og-haandheving-av-forsk",
+      "source_url": "https://lovdata.no/DEL/forskrift/2026-12-18-3017",
+      "title": "Overføring av myndighet etter forurensningsloven begrenset til gjennomføring og håndheving av forskrift om fjerning av vrak etter reglene i Nairobi-konvensjonen fra Klima- og miljødepartementet til Nærings- og fiskeridepartementet",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-05-15-35/§107j",
+        "forskrift/2009-10-09-1260",
+        "forskrift/2009-12-18-1582"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3068",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3068-forskrift-om-endring-i-forskrift-om-tilsynsraadet-for-tvangsreturer-og-utlendingsinternatet.md",
+      "slug": "for-2026-12-18-3068-forskrift-om-endring-i-forskrift-om-tilsynsraadet-for-tvangsreturer-og-utlendingsinternatet",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3068",
+      "title": "Forskrift om endring i forskrift om tilsynsrådet for tvangsreturer og utlendingsinternatet",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-05-15-35/§107",
+        "forskrift/2009-10-09-1260"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3069",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3069-forskrift-om-statens-utlendingsinternat.md",
+      "slug": "for-2026-12-18-3069-forskrift-om-statens-utlendingsinternat",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3069",
+      "title": "Forskrift om statens utlendingsinternat",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2026-12-18-79"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3070",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-18-3070-forskrift-om-overgangsregler-til-lov-18-desember-2026-nr-79-om-endringer-i-regnskapsloven-mv-forenkl.md",
+      "slug": "for-2026-12-18-3070-forskrift-om-overgangsregler-til-lov-18-desember-2026-nr-79-om-endringer-i-regnskapsloven-mv-forenkl",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3070",
+      "title": "Forskrift om overgangsregler til lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2004-11-19-73/§16",
+        "forskrift/2024-04-05-570"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3074",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven.md",
+      "slug": "for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3074",
+      "title": "Forskrift om endring i forskrift til bokføringsloven",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1998-07-17-56/§10-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3075",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-18-3075-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-regnskapsloven-av-17-juli-1998.md",
+      "slug": "for-2026-12-18-3075-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-regnskapsloven-av-17-juli-1998",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3075",
+      "title": "Forskrift om endring i forskrift til utfylling og gjennomføring mv. av regnskapsloven av 17. juli 1998 nr. 56",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2016-05-27-14/§6-4",
+        "lov/2016-05-27-14/§7-15",
+        "lov/2016-05-27-14/§8-16",
+        "forskrift/2023-12-20-2226"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3076",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-18-3076-forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven.md",
+      "slug": "for-2026-12-18-3076-forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3076",
+      "title": "Forskrift om endring i forskrift til skatteforvaltningsloven",
       "type": "regulation"
     }
   ]

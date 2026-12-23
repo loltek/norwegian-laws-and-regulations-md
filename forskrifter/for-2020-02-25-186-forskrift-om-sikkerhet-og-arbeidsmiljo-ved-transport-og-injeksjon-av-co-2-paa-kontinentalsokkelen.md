@@ -10,7 +10,7 @@
 - **Siste endring i kraft:** 2025-01-01
 - **Sist endret ved:** forskrift 18.12.2024 nr. 3264 fra 2025-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Petroleumstilsynet 25. februar 2020 med hjemmel i lov 21. juni 1963 nr. 12 om vitenskapelig utforskning og undersøkelse etter og utnyttelse av andre undersjøiske naturforekomster enn petroleumsforekomster og mineralforekomster § 1, lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-3, § 1-4, § 2-2, § 3-1, § 3-2, § 3-3, § 3-5, § 4-1, § 4-2, § 4-3, § 4-4, § 4-5, § 4-6, § 5-2, § 5-4, § 5-5, § 6-1, § 6-2, § 6-4, § 7-1, § 7-2, § 7-3, § 18-1 og § 18-5, forskrift 5. desember 2014 nr. 1517 om utnyttelse av undersjøiske reservoarer på kontinentalsokkelen til lagring av CO 2 og om transport av CO 2 på kontinentalsokkelen § 11-23 første ledd, delegeringsvedtak 13. mars 2009 nr. 321 og delegeringsvedtak 19. april 2018 nr. 588. Endret ved forskrifter 19 des 2022 nr. 2440 (i kraft 1 jan 2023), 20 juni 2023 nr. 996 (i kraft 1 juli 2023, endret departementstilhørighet), 18 des 2023 nr. 2157 (i kraft 1 jan 2024), 18 des 2024 nr. 3264 (i kraft 1 jan 2025).
+- **Merknad:** Hjemmel: Fastsatt av Petroleumstilsynet 25. februar 2020 med hjemmel i lov 21. juni 1963 nr. 12 om vitenskapelig utforskning og undersøkelse etter og utnyttelse av andre undersjøiske naturforekomster enn petroleumsforekomster og mineralforekomster § 1, lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-3, § 1-4, § 2-2, § 3-1, § 3-2, § 3-3, § 3-5, § 4-1, § 4-2, § 4-3, § 4-4, § 4-5, § 4-6, § 5-2, § 5-4, § 5-5, § 6-1, § 6-2, § 6-4, § 7-1, § 7-2, § 7-3, § 18-1 og § 18-5, forskrift 5. desember 2014 nr. 1517 om utnyttelse av undersjøiske reservoarer på kontinentalsokkelen til lagring av CO 2 og om transport av CO 2 på kontinentalsokkelen § 11-23 første ledd, delegeringsvedtak 13. mars 2009 nr. 321 og delegeringsvedtak 19. april 2018 nr. 588. Endret ved forskrifter 19 des 2022 nr. 2440 (i kraft 1 jan 2023), 20 juni 2023 nr. 996 (i kraft 1 juli 2023, endret departementstilhørighet), 18 des 2023 nr. 2157 (i kraft 1 jan 2024), 18 des 2024 nr. 3264 (i kraft 1 jan 2025). Endres ved forskrift 17 des 2026 nr. 3067 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2020-02-25-186>
 
 ## Kapittel I. Innledende bestemmelser
@@ -110,6 +110,8 @@ Bestemmelsene som gjelder sikkerhet og arbeidsmiljø i [rammeforskriften kapitte
 ### § 9. Varsling og melding
 
 Krav til varsling og melding som gjelder sikkerhet og arbeidsmiljø i [styringsforskriften kapittel VIII](for-2010-04-29-611-styringsforskriften.md), gjelder tilsvarende på denne forskriftens virkeområde.
+
+***Endres** ved forskrift [17 des 2026 nr. 3067](https://lovdata.no/forskrift/2026-12-17-3067) (i kraft 1 jan 2027).*
 
 ### § 10. Rapportering og informasjon
 

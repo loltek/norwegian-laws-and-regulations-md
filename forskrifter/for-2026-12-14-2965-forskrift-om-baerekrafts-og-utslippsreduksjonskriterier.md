@@ -27,8 +27,8 @@ a. *fornybare brensler:* biobrensler og fornybare brensler av ikke-biologisk opp
 b. *biobrensler:* faste, gassformige og flytende brensler fremstilt av biomasse
 c. *fornybare brensler av ikke-biologisk opprinnelse:* flytende og gassformige brensler, der energiinnholdet kommer fra andre fornybare energikilder enn biomasse
 d. *biomasse:* den biologisk nedbrytbare delen av produkter, avfall og rester av biologisk opprinnelse fra jordbruk, skogbruk, fiske, akvakultur og tilhørende næringer, samt den biologisk nedbrytbare delen av industriavfall og kommunalt avfall
-e. *avanserte biobrensler:* biobrensler fremstilt av råstoff på listen i [vedlegg V](https://lovdata.no/forskrift/2026-12-14-2965/vedleggV), del A
-f. *biobrensler fremstilt av B-råstoff:* biobrensler fremstilt av råstoff på listen i [vedlegg V](https://lovdata.no/forskrift/2026-12-14-2965/vedleggV), del B
+e. *avanserte biobrensler:* biobrensler fremstilt av råstoff på listen i [vedlegg V](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), del A
+f. *biobrensler fremstilt av B-råstoff:* biobrensler fremstilt av råstoff på listen i [vedlegg V](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), del B
 g. *avfall:* som definert i [forurensningsloven § 27](../lover/lov-1981-03-13-6-forurensningsloven.md). Råvarer som bevisst har blitt endret for å regnes som avfall, skal ikke anses som avfall
 h. *kommunalt* avfall: husholdningsavfall, jf. [forurensningsloven § 27a første ledd](../lover/lov-1981-03-13-6-forurensningsloven.md) og næringsavfall, jf. [forurensningsloven § 27a andre ledd](../lover/lov-1981-03-13-6-forurensningsloven.md), som i art og sammensetning ligner på husholdningsavfall
 i. *rester:* stoffer som er fremstilt i en produksjonsprosess som primært tar sikte på å fremstille noe annet. Produksjon av rester skal ikke være et direkte mål med produksjonsprosessen og prosessen skal ikke ha vært endret bevisst for å produsere rester
@@ -45,11 +45,11 @@ o. *revisor:* godkjent revisjonsforetak som utfører attestasjon av dokumentasjo
 
 #### § 2-1. Biobrensler produsert av avfall og rester
 
-Biobrensler produsert av avfall og rester, inkludert avfall og rester som først bearbeides til produkt før det videreforedles til biobrensler, skal kun oppfylle utslippsreduksjonskriteriene i [kapittel 5](https://lovdata.no/forskrift/2026-12-14-2965/kap5).
+Biobrensler produsert av avfall og rester, inkludert avfall og rester som først bearbeides til produkt før det videreforedles til biobrensler, skal kun oppfylle utslippsreduksjonskriteriene i [kapittel 5](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
-Biobrensler produsert av rester som stammer direkte fra jordbruk, akvakultur, fiskeri og skogbruk, men ikke fra tilknyttet industri eller tilknyttede produksjonsprosesser, skal oppfylle bærekrafts- og utslippsreduksjonskriteriene i [kapittel 3](https://lovdata.no/forskrift/2026-12-14-2965/kap3) til [7](https://lovdata.no/forskrift/2026-12-14-2965/kap7).
+Biobrensler produsert av rester som stammer direkte fra jordbruk, akvakultur, fiskeri og skogbruk, men ikke fra tilknyttet industri eller tilknyttede produksjonsprosesser, skal oppfylle bærekrafts- og utslippsreduksjonskriteriene i [kapittel 3](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) til [7](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
-Biobrensler produsert av avfall fra jordbruk skal også oppfylle [§ 3-4](https://lovdata.no/forskrift/2026-12-14-2965/§3-4).
+Biobrensler produsert av avfall fra jordbruk skal også oppfylle [§ 3-4](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
 Bærekrafts- og utslippsreduksjonskriteriene gjelder ikke fast kommunalt avfall brukt til å produsere elektrisitet, varme og kjøling.
 
@@ -77,7 +77,7 @@ Biobrensler produsert av biomasse fra jordbruk skal ikke være fremstilt av rås
 
 a. våtmarksområder, det vil si arealer som er dekket eller mettet av vann i hele eller en stor del av året.
 b. sammenhengende skogkledde områder, det vil si arealer som omfatter mer enn én hektar med trær som er mer enn fem meter høye og har en trekronedekning på mer enn 30 prosent, eller trær som kan nå disse verdiene på stedet.
-c. arealer som omfatter mer enn én hektar med trær som er mer enn fem meter høye og har en trekronedekning på mellom 10 og 30 prosent, eller trær som kan nå disse verdiene på stedet, med mindre det kan dokumenteres at karbonlagrene i arealet før og etter omleggingen er slik at vilkårene i [§ 5-1](https://lovdata.no/forskrift/2026-12-14-2965/§5-1) fortsatt vil bli oppfylt når metoden i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII) del C blir anvendt.
+c. arealer som omfatter mer enn én hektar med trær som er mer enn fem meter høye og har en trekronedekning på mellom 10 og 30 prosent, eller trær som kan nå disse verdiene på stedet, med mindre det kan dokumenteres at karbonlagrene i arealet før og etter omleggingen er slik at vilkårene i [§ 5-1](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) fortsatt vil bli oppfylt når metoden i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) del C blir anvendt.
 
 Biobrensler produsert av biomasse fra jordbruk kan være fremstilt av råstoff fra arealer som nevnt i første ledd dersom arealet, på det tidspunktet råstoffet ble hentet ut, hadde samme status som i januar 2008.
 
@@ -119,7 +119,7 @@ b. hvis kriteriene som omtalt i bokstav a ikke er oppfylt, skal aktørene i fors
 
 #### § 5-1. Utslippsreduksjonskriterier for biobrensler
 
-Bruk av flytende, faste og gassformige biobrensler skal medføre en reduksjon i utslipp av klimagasser i forhold til standardverdier for fossile brensler inntatt i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII) del C punkt 19 og [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII) del B punkt 19.
+Bruk av flytende, faste og gassformige biobrensler skal medføre en reduksjon i utslipp av klimagasser i forhold til standardverdier for fossile brensler inntatt i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) del C punkt 19 og [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) del B punkt 19.
 
 Gassformige biobrensler benyttet i transportsektoren og flytende biobrensler skal oppfylle følgende krav til reduksjon av klimagassutslipp:
 
@@ -168,7 +168,7 @@ Ved anlegg som omfattes av bokstav a, c og d, og som kun produserer elektrisitet
 
 #### § 8-1. Bruk av et massebalansesystem
 
-Den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippreduksjonskriteriene i [kapittel 2](https://lovdata.no/forskrift/2026-12-14-2965/kap2) til [6](https://lovdata.no/forskrift/2026-12-14-2965/kap6) skal sørge for at det gjennom hele forsyningskjeden brukes et massebalansesystem som:
+Den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippreduksjonskriteriene i [kapittel 2](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) til [6](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) skal sørge for at det gjennom hele forsyningskjeden brukes et massebalansesystem som:
 
 a. tillater at partier med råstoff eller brensler med ulike bærekrafts- og utslippsreduksjonsegenskaper blandes, innenfor en fysisk avgrenset lokalitet, for eksempel i en konteiner, prosesserings- eller lager/logistikkanlegg, eller infrastruktur eller anlegg/sted for overføring og distribusjon
 b. tillater at partier med råstoff med ulikt energiinnhold blandes med formål om videre prosessering, gitt at størrelsen på partiene justeres i tråd med energiinnholdet,
@@ -181,7 +181,7 @@ I tillegg til opplysninger om bærekrafts- og utslippsreduksjonsegenskaper skal 
 
 #### § 8-2. Særlige regler ved prosessering av råstoff til produksjon av fornybare brensler
 
-Ved prosessering av råstoff til produksjon av fornybare brensler, skal opplysninger om partiets bærekrafts- og utslippsreduksjonsegenskaper håndteres i tråd med [§ 8-1](https://lovdata.no/forskrift/2026-12-14-2965/§8-1) og justeres i samsvar med følgende regler:
+Ved prosessering av råstoff til produksjon av fornybare brensler, skal opplysninger om partiets bærekrafts- og utslippsreduksjonsegenskaper håndteres i tråd med [§ 8-1](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) og justeres i samsvar med følgende regler:
 
 a. Dersom prosesseringen av et parti med råstoff kun gir ett produkt som skal brukes til produksjon av fornybart brensel, skal partiets størrelse og de tilknyttede bærekrafts- og utslippsreduksjonsegenskapene, justeres med en konverteringsfaktor som tilsvarer forholdet mellom massen av produktet som skal gå til fornybart brensel, og massen av råstoffet som ble tatt inn i prosessen.
 b. Dersom prosesseringen av et parti med råstoff gir mer enn ett produkt som skal brukes til produksjon av fornybart brensel, skal en egen konverteringsfaktor og en egen massebalanse benyttes for hvert enkelt av de ulike produktene som skal gå til fornybart brensel.
@@ -190,7 +190,7 @@ b. Dersom prosesseringen av et parti med råstoff gir mer enn ett produkt som sk
 
 #### § 9-1. Dokumentasjonsmetoder
 
-Oppfyllelse av bærekrafts- og utslippsreduksjonskriterier, bruk av massebalansesystem og råstoffklassifisering skal dokumenteres i henhold til [§ 9-2](https://lovdata.no/forskrift/2026-12-14-2965/§9-2) eller [§§ 9-3](https://lovdata.no/forskrift/2026-12-14-2965/§9-3) til [9-6](https://lovdata.no/forskrift/2026-12-14-2965/§9-6).
+Oppfyllelse av bærekrafts- og utslippsreduksjonskriterier, bruk av massebalansesystem og råstoffklassifisering skal dokumenteres i henhold til [§ 9-2](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) eller [§§ 9-3](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) til [9-6](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
 Dokumentasjonen skal dekke alle ledd i brenselets forsyningskjede, uavhengig av råstoffets eller brenselets opprinnelsesland.
 
@@ -198,11 +198,11 @@ Dokumentasjonen skal dekke alle ledd i brenselets forsyningskjede, uavhengig av 
 
 Den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippsreduksjonskriterier kan bruke dokumentasjon utstedt under frivillige nasjonale eller internasjonale ordninger godkjent av EU-kommisjonen til å dokumentere oppfyllelse av kriteriene, bruk av massebalansesystem og riktig råstoffklassifisering.
 
-Eventuelle krav og kriterier som ikke er dekket av en godkjent ordning skal dokumenteres i henhold til [§§ 9-3](https://lovdata.no/forskrift/2026-12-14-2965/§9-3) til [9-6](https://lovdata.no/forskrift/2026-12-14-2965/§9-6).
+Eventuelle krav og kriterier som ikke er dekket av en godkjent ordning skal dokumenteres i henhold til [§§ 9-3](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) til [9-6](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
 #### § 9-3. Annen dokumentasjon
 
-Den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippsreduksjonskriterier kan bruke annen dokumentasjon enn dokumentasjon etter [§ 9-2](https://lovdata.no/forskrift/2026-12-14-2965/§9-2) til å dokumentere oppfyllelse av kriteriene, bruk av massebalansesystem og riktig råstoffklassifisering.
+Den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippsreduksjonskriterier kan bruke annen dokumentasjon enn dokumentasjon etter [§ 9-2](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) til å dokumentere oppfyllelse av kriteriene, bruk av massebalansesystem og riktig råstoffklassifisering.
 
 Ved bruk av dokumentasjonsmetode som nevnt i første ledd, skal det som minimum kunne legges frem underliggende dokumentasjon på:
 
@@ -210,9 +210,9 @@ a. Oppfyllelse av de aktuelle bærekrafts og- utslippsreduksjonskriteriene.
 b. Oppfyllelse av kravene til massebalansesystem gjennom hele forsyningskjeden.
 c. Hvilken metode for fastsettelse av klimagassutslipp og eventuelle standardverdier og faktorer som er brukt.
 d. Dersom det er relevant, dokumentasjon på at råstoffet som brenselet er fremstilt av er korrekt klassifisert som avfall eller rester.
-e. Dersom det er relevant, dokumentasjon på at råstoffet som brenselet er fremstilt av er korrekt klassifisert i henhold til [vedlegg V](https://lovdata.no/forskrift/2026-12-14-2965/vedleggV).
+e. Dersom det er relevant, dokumentasjon på at råstoffet som brenselet er fremstilt av er korrekt klassifisert i henhold til [vedlegg V](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
-Dokumentasjon på klassifisering av råstoff skal inneholde informasjon om råstoffets opprinnelsessted og vise at råstoffklassifiseringen er foretatt ved opprinnelsesstedet. Dokumentasjonen skal vise at råstoff ikke er blitt bevisst endret for at råstoff skal kunne klassifiseres som avfall eller rester eller for å kunne omfattes av listen i [vedlegg V](https://lovdata.no/forskrift/2026-12-14-2965/vedleggV). Videre skal følgende kunne legges frem:
+Dokumentasjon på klassifisering av råstoff skal inneholde informasjon om råstoffets opprinnelsessted og vise at råstoffklassifiseringen er foretatt ved opprinnelsesstedet. Dokumentasjonen skal vise at råstoff ikke er blitt bevisst endret for at råstoff skal kunne klassifiseres som avfall eller rester eller for å kunne omfattes av listen i [vedlegg V](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md). Videre skal følgende kunne legges frem:
 
 a. En erklæring fra hvert opprinnelsessted om at råstoff er avfall eller rester, inkludert en oversikt over mengde avfall eller rester som generes ved opprinnelsesstedet månedlig eller årlig.
 b. Ved innsamlingssteder for avfall og rester skal det foreligge dokumentasjon på alle relevante leveranser av råstoff til innsamlingsstedet, inkludert leveringsseddel og egenerklæring som nevnt i bokstav a.
@@ -221,9 +221,9 @@ Den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippsreduksjons
 
 #### § 9-4. Uavhengig attestasjon ved bruk av dokumentasjon i henhold til § 9-3
 
-Ved bruk av dokumentasjon i henhold til [§ 9-3](https://lovdata.no/forskrift/2026-12-14-2965/§9-3), skal den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippsreduksjonskriterier sørge for at dokumentasjonen er gjenstand for en uavhengig attestasjon. Attestasjonen skal gjennomføres av et revisjonsforetak jf. [revisorloven § 1-2](../lover/lov-2020-11-20-128-revisorloven.md).
+Ved bruk av dokumentasjon i henhold til [§ 9-3](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), skal den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippsreduksjonskriterier sørge for at dokumentasjonen er gjenstand for en uavhengig attestasjon. Attestasjonen skal gjennomføres av et revisjonsforetak jf. [revisorloven § 1-2](../lover/lov-2020-11-20-128-revisorloven.md).
 
-For biomasse fra skog som oppfyller kriteriene i [§§ 4-1 andre ledd bokstav a](https://lovdata.no/forskrift/2026-12-14-2965/§4-1/ledd/2/bokstav/a) og [4-2 bokstav a](https://lovdata.no/forskrift/2026-12-14-2965/§4-2/bokstav/a), kan det frem til første innsamlingssted brukes første- eller annenpartsverifikasjon i stedet for uavhengig attestasjon etter første ledd.
+For biomasse fra skog som oppfyller kriteriene i [§§ 4-1 andre ledd bokstav a](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) og [4-2 bokstav a](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), kan det frem til første innsamlingssted brukes første- eller annenpartsverifikasjon i stedet for uavhengig attestasjon etter første ledd.
 
 #### § 9-5. Gjennomføring av attestasjonen
 
@@ -235,7 +235,7 @@ Den som er omfattet av krav om oppfyllelse av bærekrafts- og utslippsreduksjons
 
 #### § 9-6. Revisorbekreftelse
 
-Attestasjonen etter [§ 9-4](https://lovdata.no/forskrift/2026-12-14-2965/§9-4) skal avgis som en revisorbekreftelse etter [revisorloven § 9-10](../lover/lov-2020-11-20-128-revisorloven.md). Revisorbekreftelsen skal være skriftlig, datert, signert av oppdragsansvarlig revisor og angi revisors kontaktinformasjon.
+Attestasjonen etter [§ 9-4](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) skal avgis som en revisorbekreftelse etter [revisorloven § 9-10](../lover/lov-2020-11-20-128-revisorloven.md). Revisorbekreftelsen skal være skriftlig, datert, signert av oppdragsansvarlig revisor og angi revisors kontaktinformasjon.
 
 I revisorbekreftelsen skal revisor
 
@@ -265,17 +265,17 @@ Forskriften gjelder fra den tid Klima- og miljødepartementet bestemmer.
 
 ## Vedlegg I. Metoder for beregning av livssyklus klimagassutslipp fra biobrensel
 
-For oppfyllelse av kravet til klimagassreduksjon i [§ 5-1](https://lovdata.no/forskrift/2026-12-14-2965/§5-1) skal klimagassutslipp fra flytende biobrensler beregnes på følgende måte:
+For oppfyllelse av kravet til klimagassreduksjon i [§ 5-1](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) skal klimagassutslipp fra flytende biobrensler beregnes på følgende måte:
 
-A. Ved å bruke en standardverdi for hele produksjonsprosessen dersom en slik verdi er fastsatt i del A eller B i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII). Standardverdi for hele produksjonsprosessen kan bare benyttes dersom netto karbonutslipp som følge av arealbruksendring (verdien el) er lik eller mindre enn null som beregnet etter punkt 7 i del C av [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII).
-B. Ved å bruke en faktisk verdi beregnet i samsvar med metoden fastsatt i del C i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII).
-C. Ved å bruke en verdi som er beregnet som summen av faktorene av formlene nevnt i nr. 1 i del C i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII), der de disaggregerte standardverdiene i del D eller E i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII) kan brukes til enkelte faktorer, og faktiske verdier, beregnet i samsvar med metoden fastsatt i del C i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII), brukes til alle andre faktorer.
+A. Ved å bruke en standardverdi for hele produksjonsprosessen dersom en slik verdi er fastsatt i del A eller B i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md). Standardverdi for hele produksjonsprosessen kan bare benyttes dersom netto karbonutslipp som følge av arealbruksendring (verdien el) er lik eller mindre enn null som beregnet etter punkt 7 i del C av [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
+B. Ved å bruke en faktisk verdi beregnet i samsvar med metoden fastsatt i del C i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
+C. Ved å bruke en verdi som er beregnet som summen av faktorene av formlene nevnt i nr. 1 i del C i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), der de disaggregerte standardverdiene i del D eller E i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) kan brukes til enkelte faktorer, og faktiske verdier, beregnet i samsvar med metoden fastsatt i del C i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), brukes til alle andre faktorer.
 
-For oppfyllelse av kravet til klimagassreduksjon i [§ 5-1](https://lovdata.no/forskrift/2026-12-14-2965/§5-1) skal klimagassutslipp fra faste og gassformige biobrensler beregnes på følgende måte:
+For oppfyllelse av kravet til klimagassreduksjon i [§ 5-1](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) skal klimagassutslipp fra faste og gassformige biobrensler beregnes på følgende måte:
 
-A. Ved å bruke en standardverdi for hele produksjonsprosessen dersom en slik verdi er fastsatt i del A i [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII). Standardverdi for hele produksjonsprosessen kan bare benyttes dersom netto karbonutslipp som følge av arealbruksendring (verdien el) er lik eller mindre enn null som beregnet etter punkt 7 i del B av [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII).
-B. Ved å bruke en faktisk verdi beregnet i samsvar med metoden fastsatt i del B i [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII).
-C. Ved å bruke en verdi som er beregnet som summen av faktorene i formlene nevnt i nr. 1 i del B i [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII), der de disaggregerte standardverdiene i del C i [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII) kan brukes til enkelte faktorer, og faktiske verdier, beregnet i samsvar med metoden fastsatt i del B i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII), brukes til alle andre faktorer.
+A. Ved å bruke en standardverdi for hele produksjonsprosessen dersom en slik verdi er fastsatt i del A i [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md). Standardverdi for hele produksjonsprosessen kan bare benyttes dersom netto karbonutslipp som følge av arealbruksendring (verdien el) er lik eller mindre enn null som beregnet etter punkt 7 i del B av [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
+B. Ved å bruke en faktisk verdi beregnet i samsvar med metoden fastsatt i del B i [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
+C. Ved å bruke en verdi som er beregnet som summen av faktorene i formlene nevnt i nr. 1 i del B i [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), der de disaggregerte standardverdiene i del C i [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) kan brukes til enkelte faktorer, og faktiske verdier, beregnet i samsvar med metoden fastsatt i del B i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), brukes til alle andre faktorer.
 
 ## Vedlegg II. Regler og standardverdier for beregning av livssyklus klimagassutslipp fra flytende biobrensel og tilsvarende fossilt brensel som de sammenlignes med
 
@@ -474,7 +474,7 @@ Bonusen på 29 g CO2eq/MJ skal gjelde for et tidsrom på inntil 20 år fra den d
 
 9. Med «Kraftig forringet mark» menes mark som i et betydelig tidsrom enten har hatt en betydelig saltopphopning eller har hatt et særlig lavt innhold av organisk materiale og har vært sterkt erodert.
 
-10. Som grunnlag for beregning av karbonlagre i jorden gjelder beregningsmetode i [vedlegg IV](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIV).
+10. Som grunnlag for beregning av karbonlagre i jorden gjelder beregningsmetode i [vedlegg IV](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
 11. Utslipp fra foredling, ep, skal omfatte utslipp fra selve foredlingen, fra svinn og lekkasjer, og fra produksjonen av kjemikalier eller produkter brukt ved foredling, herunder CO2-utslipp tilsvarende karboninnholdet i fossile tilførsler, uavhengig av om de faktisk forbrennes i prosessen.
 
@@ -1266,7 +1266,7 @@ Bonusen på 29 g CO2eq/MJ skal gjelde for et tidsrom på inntil 20 år fra den d
 
 9. Med «kraftig forringet mark» menes mark som i et betydelig tidsrom enten har hatt en betydelig saltopphopning eller har hatt et særlig lavt innhold av organisk materiale og har vært sterkt erodert.
 
-10. Som grunnlag for beregning av karbonlagre i jorden gjelder beregningsmetode i [vedlegg IV](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIV).
+10. Som grunnlag for beregning av karbonlagre i jorden gjelder beregningsmetode i [vedlegg IV](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md).
 
 11. Utslipp fra foredling, ep, skal omfatte utslipp fra selve foredlingen, fra svinn og lekkasjer og fra produksjonen av kjemikalier eller produkter som brukes ved foredling, herunder CO2-utslipp tilsvarende karboninnholdet i fossile tilførsler, uavhengig av om de faktisk forbrennes i prosessen.
 
@@ -1308,7 +1308,7 @@ Dersom overskuddsvarmen eksporteres til oppvarming av bygninger, kan Ch ved en t
 
 Når det gjelder biogass og biometan, skal alle biprodukter medregnes ved beregningen. Ingen utslipp skal fordeles på avfall og rester. Biprodukter som har et negativt energiinnhold, skal anses å ha et energiinnhold på null når det gjelder beregningen.
 
-Som en generell regel, skal avfall og rester, inkludert avfall og rester i [vedlegg V](https://lovdata.no/forskrift/2026-12-14-2965/vedleggV), anses å ha null klimagassutslipp i livssyklusen fram til prosessen der disse materialene samles inn, uavhengig av om de foredles til mellomprodukter før de foredles til sluttproduktet.
+Som en generell regel, skal avfall og rester, inkludert avfall og rester i [vedlegg V](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md), anses å ha null klimagassutslipp i livssyklusen fram til prosessen der disse materialene samles inn, uavhengig av om de foredles til mellomprodukter før de foredles til sluttproduktet.
 
 Dersom det dreier seg om biomassebrensler produsert i raffinerier, med unntak av kombinasjonen av prosessanlegg med kjeler eller kogenereringsanlegg som leverer varme og/eller elektrisitet til prosessanlegget, skal raffineriet være enheten som legges til grunn for beregningen nevnt i nr. 17.
 
@@ -1676,7 +1676,7 @@ Dersom biometan brukes som drivstoff i form av komprimert biometan, må en verdi
 
 ### 1. Innledning
 
-I disse retningslinjene fastsettes reglene for beregning av karbonlagre i jorden, både for referansearealbruken (*CSR*, som definert i nr. 7 i del C i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII) og nr. 7 i del B i [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII)) og den faktiske arealbruken (*CSA*, som definert i nr. 7 i del C i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII) og nr. 7 i del B i [vedlegg III](https://lovdata.no/forskrift/2026-12-14-2965/vedleggIII)).
+I disse retningslinjene fastsettes reglene for beregning av karbonlagre i jorden, både for referansearealbruken (*CSR*, som definert i nr. 7 i del C i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) og nr. 7 i del B i [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md)) og den faktiske arealbruken (*CSA*, som definert i nr. 7 i del C i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md) og nr. 7 i del B i [vedlegg III](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md)).
 
 I nr. 2 angis regler som skal sikre ensartet bestemmelse av karbonlagre i jord. I nr. 3 angis den generelle regelen for beregning av karbonlagre, som omfatter to deler: organisk karbon i jorden og karbonlageret i vegetasjonen over og under jorden.
 
@@ -2452,7 +2452,7 @@ Interprosentilområdet angitt over gjenspeiler 90 % av resultatene ved bruk av 5
 Biodrivstoff og flytende biobrensler produsert av følgende råstoffkategorier anses for å ha beregnede utslipp som følge av indirekte arealbruksendringer på null:
 
 1. Råstoff som ikke er oppført i del A i dette vedlegg.
-2. Råstoff hvis produksjon har ført til direkte arealbruksendringer, dvs. en endring fra en av følgende IPCC-kategorier for arealdekke: skogsareal, gressmark, våtmarksområder, bebygde områder eller andre arealer til dyrket mark eller dyrket mark med flerårige vekster. Dersom dette er tilfellet, skal en verdi for utslipp som følge av direkte arealbruksendringer (el) ha vært beregnet i samsvar med del C nr. 7 i [vedlegg II](https://lovdata.no/forskrift/2026-12-14-2965/vedleggII). Flerårige vekster defineres som vekster med en stamme som vanligvis ikke høstes hvert år, som småskog med kort omdriftstid og oljepalmer.
+2. Råstoff hvis produksjon har ført til direkte arealbruksendringer, dvs. en endring fra en av følgende IPCC-kategorier for arealdekke: skogsareal, gressmark, våtmarksområder, bebygde områder eller andre arealer til dyrket mark eller dyrket mark med flerårige vekster. Dersom dette er tilfellet, skal en verdi for utslipp som følge av direkte arealbruksendringer (el) ha vært beregnet i samsvar med del C nr. 7 i [vedlegg II](for-2026-12-14-2965-forskrift-om-baerekrafts-og-utslippsreduksjonskriterier.md). Flerårige vekster defineres som vekster med en stamme som vanligvis ikke høstes hvert år, som småskog med kort omdriftstid og oljepalmer.
 
 ## Fotnoter
 

@@ -7,10 +7,10 @@
 - **Hjemmel:** lov 13.03.1981 nr. 6/§9; lov 13.03.1981 nr. 6/§81; lov 13.03.1981 nr. 6/§82; lov 12.05.1995 nr. 23/§3; lov 12.05.1995 nr. 23/§11; lov 19.12.2003 nr. 124/§5; lov 19.12.2003 nr. 124/§6; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§9; lov 19.12.2003 nr. 124/§11; lov 19.12.2003 nr. 124/§12; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§17; lov 19.12.2003 nr. 124/§18; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§33; forskrift 19.12.2003 nr. 1790; lov 24.06.2011 nr. 29/§8
 - **Kunngjort:** 2025-02-04 14:35
 - **I kraft fra:** 2025-02-01, 2026-01-01, 2028-01-01, 2030-01-01, 2033-01-01
-- **Siste endring i kraft:** 2026-10-06
-- **Sist endret ved:** forskrift 06.10.2026 nr. 2005
+- **Siste endring i kraft:** 2026-12-17
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3013
 - **Endrer:** forskrift 04.07.2003 nr. 951
-- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet, Landbruks- og matdepartementet og Helse- og omsorgsdepartementet 29. januar 2025 med hjemmel i lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (forurensningsloven) § 9, § 81 og § 82, lov 12. mai 1995 nr. 23 om jord (jordlova) § 3 og § 11 første ledd, lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv (matloven) § 5, § 6, § 7, § 9, § 11, § 12, § 14, § 15, § 17, § 18, § 23 og § 33, forskrift 19. desember 2003 nr. 1790 om myndighetsfordeling etter lov om matproduksjon og mattrygghet mv. og lov 24. juni 2011 nr. 29 om folkehelsearbeid (folkehelseloven) § 8 andre ledd. EØS-henvisninger: EØS-avtalen vedlegg XX kap. II nr. 13b (direktiv 91/676/EØF) og kap. V nr. 32 (direktiv 86/278/EØF som endret ved forordning (EU) 2019/1010). Endret ved forskrifter 15 mai 2026 nr. 836, 6 okt 2026 nr. 2005.
+- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet, Landbruks- og matdepartementet og Helse- og omsorgsdepartementet 29. januar 2025 med hjemmel i lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (forurensningsloven) § 9, § 81 og § 82, lov 12. mai 1995 nr. 23 om jord (jordlova) § 3 og § 11 første ledd, lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv (matloven) § 5, § 6, § 7, § 9, § 11, § 12, § 14, § 15, § 17, § 18, § 23 og § 33, forskrift 19. desember 2003 nr. 1790 om myndighetsfordeling etter lov om matproduksjon og mattrygghet mv. og lov 24. juni 2011 nr. 29 om folkehelsearbeid (folkehelseloven) § 8 andre ledd. EØS-henvisninger: EØS-avtalen vedlegg XX kap. II nr. 13b (direktiv 91/676/EØF) og kap. V nr. 32 (direktiv 86/278/EØF som endret ved forordning (EU) 2019/1010). Endret ved forskrifter 15 mai 2026 nr. 836, 6 okt 2026 nr. 2005, 17 des 2026 nr. 3013.
 - **Kilde:** <https://lovdata.no/forskrift/2025-01-29-115>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -79,7 +79,9 @@ Lager for urin og biorest med mindre enn 25 prosent tørrstoff skal ha tak eller
 
 Lager for faste organiske gjødselvarer med mindre enn 25 prosent tørrstoff skal ha tett bunnplate og skjermes med tette kanter. Bunnplaten skal ha fall til sluk og tett oppsamlingskum for sig fra gjødselen.
 
-Ved oppføring, utvidelse eller utbedring av gjødsellager som er søknadspliktig etter [plan- og bygningsloven](../lover/lov-2008-06-27-71-plan-og-bygningsloven.md), skal det foreligge samsvarserklæring om oppfyllelse av krav etter denne forskriften og etter [byggteknisk forskrift](for-2017-06-19-840-byggteknisk-forskrift-tek17.md) gitt i medhold av [plan- og bygningsloven](../lover/lov-2008-06-27-71-plan-og-bygningsloven.md).
+Før igangsetting av oppføring, utbedring og utvidelse av gjødsellager skal foretaket sende melding til kommunen om tiltaket, der det bekreftes at tiltaket vil bli utført i samsvar med kravene til utforming i [§ 7](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md). Meldingen skal skrives på særskilt skjema fastsatt av Landbruksdirektoratet. Foretaket skal jevnlig kontrollere at lageret fungerer som forutsatt og er tett mot lekkasje. Bestemmelsene i denne paragrafen gjelder tilsvarende for siloanlegg for gras og surfôr etter [§ 9](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md).
+
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013).*
 
 ### § 8. Lagring og plassering av tørre organiske gjødselvarer direkte på bakken
 
@@ -188,7 +190,7 @@ For gjødsling etter første ledd bokstav b, skal tilført fosfor per dekar ikke
 
 Statsforvalteren kan etter søknad gi tillatelse til tilførsel av mer enn grensene etter andre og tredje ledd dersom foretaket dokumenterer et reelt behov, gitt avlingens fosforopptak og fosfornivåer i jord målt gjennom jordprøver.
 
-Foretak uten husdyr, eller som har husdyrhold med mindre årsproduksjon av husdyrgjødsel enn 75 kg P, og som tar imot organisk gjødselvare fra andre, kan beregne grensene etter tredje ledd som et snitt over en treårsperiode. For øvrige foretak beregnes grensene som et årlig snitt for foretakets samlede areal. Grensene kan likevel ikke overstiges med mer enn 10 pst. per dekar med mindre annet kan begrunnes gjennom gjødslingsplanen, jf. [§ 26](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md).
+Foretak uten husdyr, eller som har husdyrhold med mindre årsproduksjon av husdyrgjødsel enn 75 kg P, og som tar imot organisk gjødselvare fra andre, kan beregne grensene etter tredje ledd som et snitt over en treårsperiode. For øvrige foretak beregnes grensene som et årlig snitt for foretakets samlede areal. Grensene kan likevel ikke overstiges med mer enn 10 pst per dekar med mindre annet kan begrunnes gjennom gjødslingsplanen, jf. [§ 26](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md). Hos foretak som dyrker høstsådde korn- og oljevekster kan likevel fosfortilførsel i forbindelse med etablering av disse vekstene regnes som tilført i innhøstingsåret påfølgende år. I slike tilfeller skal det fremgå av gjødseljournalen hvilken gjødsling som gjelder neste års avling, jf. [§ 27](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md).
 
 På innmarksbeiter godkjent for spredning kan det tilføres 2 kg P/daa/år.
 
@@ -227,18 +229,25 @@ Gjødselvarer med avløpsslam skal nedmoldes senest 18 timer etter spredning. Kr
 
 Den som skal bruke gjødselvarer med avløpsslam på jordbruksareal skal melde fra til kommunen minst to uker før første levering. Meldeplikten gjelder likevel ikke ved bruk av avløpsslambasert gjødsel med særskilte bruksvilkår.
 
-Melding om bruk av gjødselvarer med avløpsslam skal gis på den måten Mattilsynet bestemmer, og skal minst inneholde opplysninger om:
+Melding om bruk av gjødselvarer med avløpsslam skal gis på den måten Mattilsynet bestemmer, og skal som et minimum inneholde opplysninger om:
 
 a. mottakerens navn og adresse,
-b. gårds- og bruksnummer på eiendommen der produkter med avløpsslam skal brukes,
-c. produktets sammensetning og behandlingsmåte,
-d. mengden som skal brukes,
-e. bruksstedet angitt på kart,
-f. typen areal produktet skal spres på og størrelsen på arealet,
-g. kartfestede jordanalyser, og
-h. vurdering av forhold som kan ha innvirkning på helsemessige og hygieniske forhold ved bruken.
+b. gårds- og bruksnummer på eiendommen der produkter med avløpsslam skal lagres og brukes,
+c. navn på produsent av gjødselvaren med avløpsslam som skal benyttes,
+d. gjødselvarens sammensetning og behandlingsmåte,
+e. varedeklarasjon,
+f. planlagt lagringssted for avløpsslam angitt på kart,
+g. areal for planlagt spredning av avløpsslam angitt på kart,
+h. spredemengde,
+i. koordinatfestede jordprøver,
+j. nærliggende drikkevannskilder angitt på kart,
+k. hvordan luktulemper vil begrenses,
+l. hvordan forurensing av vann vil forebygges, og
+m. vurdering av andre forhold som kan ha innvirkning på helsemessige og hygieniske forhold ved bruken.
 
-Kommunen skal forelegge meldingen til uttalelse for myndighet for miljørettet helsevern i kommunen etter [folkehelseloven § 9](../lover/lov-2011-06-24-29-folkehelseloven.md). Avdekker meldingen forhold som gjør at forskriftens krav ikke etterleves, kan kommunen kreve forholdet rettet etter [folkehelseloven § 14](../lover/lov-2011-06-24-29-folkehelseloven.md).
+Kommunen skal vurdere meldingen i henhold til relevant regelverk. Avdekker meldingen forhold som gjør at relevant regelverk ikke etterleves, kan kommunen følge opp forholdet etter [§ 30](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md).
+
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013).*
 
 ## Kapittel 5. Særlige bestemmelser om bruk av gjødselvarer der bruken reguleres ut fra gjødselvarens tungmetallinnhold
 
@@ -324,24 +333,27 @@ Opplysninger etter andre ledd skal innrapporteres digitalt til offentlig registe
 
 ### § 28. Særlige krav til journal ved bruk av visse gjødselvarer på jordbruksarealer
 
-Den som bruker gjødselvarer der bruken begrenses ut fra gjødselvarens tungmetallinnhold jf. [§ 25](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og [forskrift 29. januar 2025 nr. 116 om gjødselvarer § 18](for-2025-01-29-116-gjodselvareforskriften.md) og [§ 19](for-2025-01-29-116-gjodselvareforskriften.md) på jordbruksarealer skal føre journal hvor følgende opplysninger skal inngå:
+Den som bruker gjødselvarer der bruken begrenses ut fra gjødselvarens tungmetallinnhold jf. [§ 24](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og [forskrift 29. januar 2025 nr. 116](for-2025-01-29-116-gjodselvareforskriften.md) om gjødselvarer [§§ 21](for-2025-01-29-116-gjodselvareforskriften.md), [22](for-2025-01-29-116-gjodselvareforskriften.md) og [23](for-2025-01-29-116-gjodselvareforskriften.md) på jordbruksarealer skal føre journal hvor følgende opplysninger skal inngå:
 
 a. gårds- og bruksnummer på eiendommen der produktet er brukt,
 b. bruksstedet,
-c. produktkategorien,
-d. gjødselvarens tungmetallbegrensning,
-e. mengden brukt per dekar, og
-f. spredetidspunktet.
+c. gjødselvarekategori,
+d. tungmetallklasse,
+e. produktets handelsnavn,
+f. produsent,
+g. mengden brukt per dekar, og
+h. spredetidspunktet.
 
 Ved bruk av avløpsslambasert gjødsel med særskilte bruksvilkår skal journalen i tillegg til det som følger av første ledd inneholde opplysninger om:
 
 a. hvilken virksomhet produktet er mottatt fra,
-b. produktets handelsnavn,
-c. mengden som er mottatt,
-d. mottaksdatoen, og
-e. kartskisse som angir de arealene hvor produktet er brukt.
+b. mengden som er mottatt,
+c. mottaksdatoen, og
+d. kart som viser de arealene hvor produktet er brukt.
 
 Opplysninger som kreves etter paragrafen her skal oppbevares og kunne legges frem for kontroll i minst ti år etter utløpet av det kalenderåret journalen gjelder for.
+
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013).*
 
 ### § 29. Uttak og analyse av jordprøver
 
@@ -361,9 +373,17 @@ Resultater fra jordprøvene med tilhørende koordinater skal innrapporteres digi
 
 Kommunen fører tilsyn og kan fatte nødvendige enkeltvedtak for å oppnå etterlevelse av bestemmelser gitt i eller i medhold av denne forskriften. I tillegg kan Mattilsynet føre tilsyn og fatte nødvendige enkeltvedtak etter [§ 22 første ledd](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og [andre ledd bokstav a)](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) til [d)](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md), [§ 24](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og [§ 25](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md).
 
-Kommunen kan utøve myndighet etter [forurensingsloven](../lover/lov-1981-03-13-6-forurensningsloven.md) i henhold til [forskrift 20. desember 2024 nr. 3400 om kommunens myndighet etter forurensningsloven](for-2024-12-20-3400-forskrift-om-kommunens-myndighet-etter-forurensningsloven.md), etter [jordlova](https://lovdata.no/lov/1995-05-12-23) i henhold til [forskrift 8. desember 2003 nr. 1479](https://lovdata.no/forskrift/2003-12-08-1479) og etter bestemmelsene i [folkehelseloven kap. 3](../lover/lov-2011-06-24-29-folkehelseloven.md).
+Kommunen kan utøve myndighet etter [forurensingsloven](../lover/lov-1981-03-13-6-forurensningsloven.md) i henhold til [forskrift 20. desember 2024 nr. 3400 om kommunens myndighet etter forurensningsloven](for-2024-12-20-3400-forskrift-om-kommunens-myndighet-etter-forurensningsloven.md), etter [jordlova](https://lovdata.no/lov/1995-05-12-23) i henhold til [forskrift 8. desember 2003 nr. 1479](https://lovdata.no/forskrift/2003-12-08-1479), etter bestemmelsene i [folkehelseloven kap. 3](../lover/lov-2011-06-24-29-folkehelseloven.md) og etter [matloven § 23](../lover/lov-2003-12-19-124-matloven.md) til [§ 26](../lover/lov-2003-12-19-124-matloven.md).
 
-### § 31. Myndighet til å gi forskrift og fatte enkeltvedtak
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013).*
+
+### § 31. Opplysningsplikt
+
+Foretak som omfattes av denne forskrift plikter å legge fram de opplysninger som er nødvendige for at tilsynsmyndigheten skal kunne gjennomføre sine oppgaver.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013).*
+
+### § 32. Myndighet til å gi forskrift og fatte enkeltvedtak
 
 Statsforvalteren kan gi forskrift eller fatte enkeltvedtak om:
 
@@ -377,7 +397,9 @@ g. Strengere krav til lagring og bruk av gjødselvarer enn det som følger av de
 
 Enkeltvedtak etter denne bestemmelsen skal innrapporteres av statsforvalteren til offentlig register.
 
-### § 32. Dispensasjon
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013) (tidligere § 31).*
+
+### § 33. Dispensasjon
 
 Kommunen kan etter søknad gi en tidsavgrenset dispensasjon til å spre gjødselvare på annet areal enn godkjent spredeareal jf. [§ 17 første ledd](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md), som ledd i etablering av innmarksbeite. Ved vurderingen skal det legges særlig vekt på hvilke virkninger gjødsling kan få for natur- og kulturlandskapsverdier, og om gjødslingen kan skje på en forsvarlig måte.
 
@@ -389,21 +411,29 @@ Ved vurderingen av om dispensasjon skal gis og eventuelt på hvilke vilkår, ska
 
 Dispensasjoner etter denne bestemmelsen skal innrapporteres til offentlig register.
 
-### § 33. Straff
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013) (tidligere § 32).*
+
+### § 34. Straff
 
 Den som forsettlig eller uaktsomt overtrer denne forskriften, eller vedtak truffet i medhold av denne forskriften, straffes etter [forurensningsloven kapittel 10](../lover/lov-1981-03-13-6-forurensningsloven.md), [matloven § 28](../lover/lov-2003-12-19-124-matloven.md) eller [folkehelseloven § 18](../lover/lov-2011-06-24-29-folkehelseloven.md) hvis ikke strengere straffebestemmelser kommer til anvendelse.
 
-### § 34. Klage
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013) (tidligere § 33).*
+
+### § 35. Klage
 
 Vedtak truffet av kommunen i medhold av denne forskriften kan påklages til statsforvalteren. Vedtak truffet av Mattilsynet i medhold av denne forskriften kan påklages til Mattilsynet ved hovedkontoret. Vedtak truffet av statsforvalteren i medhold av denne forskriften kan påklages til Landbruksdirektoratet. Landbruksdirektoratets vedtak skal fattes i samråd med Miljødirektoratet.
 
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013) (tidligere § 34).*
+
 ## Kapittel 8. Ikrafttredelse, overgangsregler og endring av forskriften
 
-### § 35. Ikrafttredelse
+### § 36. Ikrafttredelse
 
 Forskriften trer i kraft 1. februar 2025. Fra samme tidspunkt oppheves [forskrift 4. juli 2003 nr. 951 om gjødselvarer mv. av organisk opphav](https://lovdata.no/forskrift/2003-07-04-951).
 
-### § 36. Overgangsregler
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013) (tidligere § 35).*
+
+### § 37. Overgangsregler
 
 1. ***Spredetidspunkt***
 
@@ -412,7 +442,7 @@ Forskriften trer i kraft 1. februar 2025. Fra samme tidspunkt oppheves [forskrif
    b. I kommunene Stavanger, Sola, Randaberg, Sandnes, Gjesdal, Klepp, Time og Hå i Rogaland fylke i perioden 15. februar til og med 1. september.
    c. I resten av landet, i perioden 15. februar til og med 1. november. Spredning uten nedmolding på eng og annen grøde skal gjøres senest 15. september.
 
-   Frem til utgangen av 2028 kan likevel virksomheter som ved forskriftens ikrafttredelse ikke hadde tilstrekkelig lagerkapasitet til å overholde krav til spredetidspunkt i [§ 15](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md), spre gjødselvarer uten nedmolding på eng frem til og med 15. september, og med nedmolding frem til og med 1. november. Dette gjelder likevel ikke dersom det gjøres vesentlige endringer i driften som øker gjødselmengden og behovet for lagerkapasitet, herunder omlegging fra båsfjøs til løsdrift eller installasjon av melkerobot eller melkestall.
+   Frem til utgangen av 2028 kan likevel foretak som ved forskriftens ikrafttredelse ikke hadde tilstrekkelig lagerkapasitet til å overholde krav til spredetidspunkt i [§ 15](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md), spre gjødselvarer i periodene angitt i nummer 1 bokstav a., b. og c. Dette gjelder likevel ikke dersom det gjøres vesentlige endringer i driften som øker gjødselmengden og behovet for lagerkapasitet, herunder omlegging fra båsfjøs til løsdrift eller installasjon av melkerobot eller melkestall.
 2. ***Beite godkjent som spredeareal***
 
    Innmarksbeiter godkjent som spredeareal i medhold av [forskrift 4. juli 2003 nr. 951 om gjødselvarer mv. av organisk opphav § 24 nr. 1 andre ledd](https://lovdata.no/forskrift/2003-07-04-951/§24/nummer/1/ledd/2), skal anses godkjent som spredeareal etter denne forskrift såfremt arealet oppfyller definisjonen av innmarksbeite i [§ 3 bokstav h](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md). Statsforvalteren kan ved enkeltvedtak likevel oppheve tidligere godkjenninger av innmarksbeiter som spredeareal dersom:
@@ -434,17 +464,19 @@ Forskriften trer i kraft 1. februar 2025. Fra samme tidspunkt oppheves [forskrif
 6. ***Jordprøver***
 
    Jordprøver tatt før forskriftens ikrafttredelse skal anses som godkjent etter denne forskrift såfremt prøvestedene er kartfestet og det foreligger analyseresultat som slår fast jordart, pH, fosforinnhold målt som P-AL-verdi, og jordas innhold av organisk materiale (moldinnhold). Fra 1. januar 2030 skal det likevel foreligge jordprøver som oppfyller kravene i [§ 29](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md).
-7. ***Bruk av produkter med avløpsslam***
+7. Bruk av produkter med avløpsslam.
 
-   Bestemmelser om bruk av produkter med avløpsslam i [§ 22 andre ledd bokstav e)](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og [f)](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) trer i kraft 1. januar 2030.
+   Bestemmelser om bruk av produkter med avløpsslam i [§ 20 åttende ledd andre punktum](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og i [§ 22 andre ledd bokstav e](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og [f](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) trer i kraft 1. januar 2030.
 
-*Endret ved forskrifter [15 mai 2026 nr. 836](https://lovdata.no/forskrift/2026-05-15-836), [6 okt 2026 nr. 2005](https://lovdata.no/forskrift/2026-10-06-2005).*
+*Endret ved forskrifter [15 mai 2026 nr. 836](https://lovdata.no/forskrift/2026-05-15-836), [6 okt 2026 nr. 2005](https://lovdata.no/forskrift/2026-10-06-2005), [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013) (tidligere § 36).*
 
-### § 37. Endring av forskriften
+### § 38. Endring av forskriften
 
 Forskriften kan endres av Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet i fellesskap.
 
 [Vedlegg 1](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) og [vedlegg 2](for-2025-01-29-115-forskrift-om-lagring-og-bruk-av-gjodsel-mv.md) kan endres av Landbruksdirektoratet.
+
+*Endret ved forskrift [17 des 2026 nr. 3013](https://lovdata.no/forskrift/2026-12-17-3013) (tidligere § 37).*
 
 ## Vedlegg 1: Normtall for forventet mengde fosfor (P) per individ av ulike dyreslag[1]
 

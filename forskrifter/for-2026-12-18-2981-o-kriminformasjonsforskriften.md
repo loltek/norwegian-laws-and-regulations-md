@@ -84,17 +84,17 @@ b. skattemyndighetene
 c. innkrevingsmyndigheten
 d. Arbeidstilsynet
 
-[§ 2 tredje](https://lovdata.no/forskrift/2026-12-18-2981/§2/ledd/3), [fjerde](https://lovdata.no/forskrift/2026-12-18-2981/§2/ledd/4) og [femte ledd](https://lovdata.no/forskrift/2026-12-18-2981/§2/ledd/5) gjelder tilsvarende.
+[§ 2 tredje](for-2026-12-18-2981-o-kriminformasjonsforskriften.md), [fjerde](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) og [femte ledd](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) gjelder tilsvarende.
 
 ## § 4. Sammenstilling
 
-Organene etter [§ 2 første](https://lovdata.no/forskrift/2026-12-18-2981/§2/ledd/1) og [andre ledd](https://lovdata.no/forskrift/2026-12-18-2981/§2/ledd/2) kan sammenstille personopplysninger, også personopplysninger som er omfattet av [personvernforordningen artikkel 9](../lover/lov-2018-06-15-38-personopplysningsloven.md) og [10](../lover/lov-2018-06-15-38-personopplysningsloven.md), som er delt for å utføre mottaker- eller avgiverorganets oppgaver i arbeidet mot økonomisk kriminalitet, for å
+Organene etter [§ 2 første](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) og [andre ledd](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) kan sammenstille personopplysninger, også personopplysninger som er omfattet av [personvernforordningen artikkel 9](../lover/lov-2018-06-15-38-personopplysningsloven.md) og [10](../lover/lov-2018-06-15-38-personopplysningsloven.md), som er delt for å utføre mottaker- eller avgiverorganets oppgaver i arbeidet mot økonomisk kriminalitet, for å
 
-a. avdekke relevant informasjon om lovbrudd etter [§ 1](https://lovdata.no/forskrift/2026-12-18-2981/§1)
-b. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og aktiviteter knyttet til lovbrudd etter [§ 1](https://lovdata.no/forskrift/2026-12-18-2981/§1), eller
+a. avdekke relevant informasjon om lovbrudd etter [§ 1](for-2026-12-18-2981-o-kriminformasjonsforskriften.md)
+b. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og aktiviteter knyttet til lovbrudd etter [§ 1](for-2026-12-18-2981-o-kriminformasjonsforskriften.md), eller
 c. utarbeide evalueringer og beslutningsgrunnlag for styring, prioriteringer, valg av kontrollobjekter og bruk av virkemidler.
 
-Organene etter [§ 2 første](https://lovdata.no/forskrift/2026-12-18-2981/§2/ledd/1) og [andre ledd](https://lovdata.no/forskrift/2026-12-18-2981/§2/ledd/2) kan også sammenstille slike opplysninger for å vurdere om vilkårene for deling etter forskriften er oppfylt, og om opplysningene er korrekte.
+Organene etter [§ 2 første](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) og [andre ledd](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) kan også sammenstille slike opplysninger for å vurdere om vilkårene for deling etter forskriften er oppfylt, og om opplysningene er korrekte.
 
 Opplysninger kan likevel ikke sammenstilles etter første eller andre ledd dersom sammenstillingen vil utgjøre et uforholdsmessig inngrep overfor den opplysningene gjelder.
 

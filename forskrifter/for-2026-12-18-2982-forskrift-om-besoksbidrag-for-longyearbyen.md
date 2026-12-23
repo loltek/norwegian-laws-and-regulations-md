@@ -32,25 +32,25 @@ Departementet kan endre beløpets størrelse i samsvar med utviklingen i konsump
 
 ## § 5. Unntak fra plikten til å betale besøksbidrag
 
-Plikten til å betale besøksbidrag etter [§ 3](https://lovdata.no/forskrift/2026-12-18-2982/§3) gjelder ikke innkvarterte arbeidere på brakkehotell, fastboende i Longyearbyen, gjester ved overnattingstilbud drevet av utdannings- og forskningsinstitusjoner eller studentsamskipnader eller ansatte i reiselivsnæringen i Longyearbyen som må bo på overnattingsvirksomhet som angitt i [§ 3](https://lovdata.no/forskrift/2026-12-18-2982/§3).
+Plikten til å betale besøksbidrag etter [§ 3](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md) gjelder ikke innkvarterte arbeidere på brakkehotell, fastboende i Longyearbyen, gjester ved overnattingstilbud drevet av utdannings- og forskningsinstitusjoner eller studentsamskipnader eller ansatte i reiselivsnæringen i Longyearbyen som må bo på overnattingsvirksomhet som angitt i [§ 3](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md).
 
-Plikten til å betale besøksbidrag etter [§ 4](https://lovdata.no/forskrift/2026-12-18-2982/§4) gjelder ikke for besetning og ansatte på konvensjonelle cruiseskip eller ekspedisjonscruiseskip, eller for besetning, ansatte og passasjerer på dagsturbåter. Den gjelder heller ikke for besetning, ansatte og passasjerer om bord på passasjerskip som må anløpe havn på grunn av force majeure, havsnød eller for å yte assistanse til personer eller fartøy som er i fare.
+Plikten til å betale besøksbidrag etter [§ 4](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md) gjelder ikke for besetning og ansatte på konvensjonelle cruiseskip eller ekspedisjonscruiseskip, eller for besetning, ansatte og passasjerer på dagsturbåter. Den gjelder heller ikke for besetning, ansatte og passasjerer om bord på passasjerskip som må anløpe havn på grunn av force majeure, havsnød eller for å yte assistanse til personer eller fartøy som er i fare.
 
 ## § 6. Innbetaling av besøksbidrag til Longyearbyen lokalstyre
 
-Den som mot betaling tilbyr overnattingstjenester som fastsatt i [§ 3](https://lovdata.no/forskrift/2026-12-18-2982/§3), eller omsetter cruisetjenester etter [§ 4](https://lovdata.no/forskrift/2026-12-18-2982/§4), skal kreve inn besøksbidraget. Besøksbidragene skal betales inn til Longyearbyen lokalstyre hvert kvartal.
+Den som mot betaling tilbyr overnattingstjenester som fastsatt i [§ 3](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md), eller omsetter cruisetjenester etter [§ 4](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md), skal kreve inn besøksbidraget. Besøksbidragene skal betales inn til Longyearbyen lokalstyre hvert kvartal.
 
 ## § 7. Opplysningsplikt
 
-Overnattingsvirksomheter i Longyearbyen og de som omsetter cruisetjenester skal hvert kvartal gi Longyearbyen lokalstyre, eller den Longyearbyen lokalstyre bestemmer, de opplysninger som er nødvendige for å kontrollere grunnlaget for fastsetting, beregning og betaling av besøksbidrag etter [§§ 3](https://lovdata.no/forskrift/2026-12-18-2982/§3) og [4](https://lovdata.no/forskrift/2026-12-18-2982/§4).
+Overnattingsvirksomheter i Longyearbyen og de som omsetter cruisetjenester skal hvert kvartal gi Longyearbyen lokalstyre, eller den Longyearbyen lokalstyre bestemmer, de opplysninger som er nødvendige for å kontrollere grunnlaget for fastsetting, beregning og betaling av besøksbidrag etter [§§ 3](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md) og [4](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md).
 
-Private utleiere av rom, leiligheter, hytter eller hus etter [§ 3](https://lovdata.no/forskrift/2026-12-18-2982/§3) skal hvert kvartal gi Svalbard skattekontor opplysninger om inntektene fra utleien, antallet utleiedøgn og antallet gjester. Opplysningene skal angi gjestenes bostedsland slik at inntekter, antall utleiedøgn og antall gjester kan fordeles på nasjonalitet. Opplysningene skal utveksles med Longyearbyen lokalstyre.
+Private utleiere av rom, leiligheter, hytter eller hus etter [§ 3](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md) skal hvert kvartal gi Svalbard skattekontor opplysninger om inntektene fra utleien, antallet utleiedøgn og antallet gjester. Opplysningene skal angi gjestenes bostedsland slik at inntekter, antall utleiedøgn og antall gjester kan fordeles på nasjonalitet. Opplysningene skal utveksles med Longyearbyen lokalstyre.
 
 Longyearbyen lokalstyre og Svalbard skattekontor kan ved behov kreve ytterligere opplysninger om utleievirksomhetene og cruisetjenestene.
 
 ## § 8. Tvangsmulkt
 
-Brytes opplysningsplikten etter [§ 7](https://lovdata.no/forskrift/2026-12-18-2982/§7) kan Longyearbyen lokalstyre ilegge den ansvarlige en daglig, løpende tvangsmulkt frem til plikten oppfylles.
+Brytes opplysningsplikten etter [§ 7](for-2026-12-18-2982-forskrift-om-besoksbidrag-for-longyearbyen.md) kan Longyearbyen lokalstyre ilegge den ansvarlige en daglig, løpende tvangsmulkt frem til plikten oppfylles.
 
 Tvangsmulkten kan ikke settes høyere enn fem ganger rettsgebyret per dag. Tvangsmulkten fastsettes på grunnlag av subjektets omsetning.
 

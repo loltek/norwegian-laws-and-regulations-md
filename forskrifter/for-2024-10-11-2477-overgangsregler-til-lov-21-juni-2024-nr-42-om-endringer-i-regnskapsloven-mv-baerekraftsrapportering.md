@@ -9,7 +9,7 @@
 - **I kraft fra:** 2024-11-01
 - **Siste endring i kraft:** 2025-11-13
 - **Sist endret ved:** forskrift 13.11.2025 nr. 2371
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 11. oktober 2024 med hjemmel i lov 21. juni 2024 nr. 42 om endringer i regnskapsloven mv. (bærekraftsrapportering) del XIII nr. 2. Endret ved forskrifter 3 juli 2025 nr. 1420, 13 nov 2025 nr. 2371.
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 11. oktober 2024 med hjemmel i lov 21. juni 2024 nr. 42 om endringer i regnskapsloven mv. (bærekraftsrapportering) del XIII nr. 2. Endret ved forskrifter 3 juli 2025 nr. 1420, 13 nov 2025 nr. 2371. Endres ved forskrift 18 des 2026 nr. 3071 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2024-10-11-2477>
 
 1. Endringene i [regnskapsloven](../lover/lov-1998-07-17-56-regnskapsloven.md), jf. loven del I, skal anvendes fra regnskapsår som starter 1. januar 2024 eller senere, med de unntak som følger av nr. 2 til 7.
@@ -45,4 +45,4 @@
       ii. store foretak som er mindre og ikke-komplekse finansforetak (jf. [finansforetaksloven § 1-5 ellevte ledd](../lover/lov-2015-04-10-17-finansforetaksloven.md)), egenforsikringsforetak eller egenforsikringsforetak for gjenforsikring.
 9. Overgangsreglene trer i kraft 1. november 2024.
 
-*Endret ved forskrifter [3 juli 2025 nr. 1420](https://lovdata.no/forskrift/2025-07-03-1420), [13 nov 2025 nr. 2371](https://lovdata.no/forskrift/2025-11-13-2371).*
+*Endret ved forskrifter [3 juli 2025 nr. 1420](https://lovdata.no/forskrift/2025-07-03-1420), [13 nov 2025 nr. 2371](https://lovdata.no/forskrift/2025-11-13-2371). **Endres** ved forskrift [18 des 2026 nr. 3071](https://lovdata.no/forskrift/2026-12-18-3071) (i kraft 1 jan 2027).*

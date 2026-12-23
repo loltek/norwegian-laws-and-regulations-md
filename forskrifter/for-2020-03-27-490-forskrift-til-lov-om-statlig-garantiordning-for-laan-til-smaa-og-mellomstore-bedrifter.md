@@ -112,7 +112,7 @@ Dekningen av 90 prosent av finansforetakets tap pro rata på hvert lån som nevn
 
 Garantien dekker ikke forfalte, ikke betalte renter utover 90 dager eller renter som påløper etter at det er åpnet gjeldsforhandlinger, rekonstruksjon eller konkurs hos låntaker.
 
-*Endret ved [forskrift 27 okt 2020 nr. 2143](https://lovdata.no/forskrift/2020-10-27-2143). **Endres** ved forskrift [18 des 2026 nr. 2997](https://lovdata.no/forskrift/2026-12-18-2997) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 27 okt 2020 nr. 2143](https://lovdata.no/forskrift/2020-10-27-2143). **Endres** ved forskrift [18 des 2026 nr. 2997](for-2026-12-18-2997-forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore.md) (i kraft 1 jan 2027).*
 
 ### § 9. Forholdet til andre støtteordninger. Kumulering av støtte
 

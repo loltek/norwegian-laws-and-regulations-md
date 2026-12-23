@@ -16,7 +16,7 @@ Det er forbudt å drive fiske og fangst for fartøy som fører russisk flagg i N
 
 ## § 2. Kvoter og soneadganger i Norges økonomiske sone nord for 62° N
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-17-2971/§1) har fartøy som fører russisk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
+Uten hinder av forbudet i [§ 1](for-2026-12-17-2971-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-russisk-flagg-i-norges-okonomiske-sone-og-fis.md) har fartøy som fører russisk flagg adgang til å fiske følgende kvanta i Norges økonomiske sone nord for 62° N mellom 12 og 200 nautiske mil fra grunnlinjene:
 
 a. 137 997 tonn torsk
 b. 47 000 tonn hyse
@@ -27,11 +27,11 @@ f. 12 100 tonn sei, hvorav inntil 5 100 tonn kan fiskes i et direktefiske
 g. 5 000 tonn steinbit (direkte fiske og/eller bifangst)
 h. 2 500 tonn andre arter som bifangst. Kvoten gjelder bare arter som ikke er kvoteregulert og kan bare fiskes som bifangst ved fiske etter kvoteregulerte arter.
 
-Fiskeridirektoratet kan stoppe fisket når kvantaene som er angitt i første ledd bokstavene a til h og [§ 3](https://lovdata.no/forskrift/2026-12-17-2971/§3) er beregnet oppfisket.
+Fiskeridirektoratet kan stoppe fisket når kvantaene som er angitt i første ledd bokstavene a til h og [§ 3](for-2026-12-17-2971-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-russisk-flagg-i-norges-okonomiske-sone-og-fis.md) er beregnet oppfisket.
 
 ## § 3. Fiske etter kolmule i Norges økonomiske sone nord for 62° N og i fiskerisonen ved Jan Mayen
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-17-2971/§1) har fartøy som fører russisk flagg adgang til å fiske 18 524 tonn kolmule i et område i Norges økonomiske sone og i fiskerisonen ved Jan Mayen mellom 12 og 200 nautiske mil fra grunnlinjene vest av rette linjer trukket gjennom følgende posisjoner:
+Uten hinder av forbudet i [§ 1](for-2026-12-17-2971-forskrift-om-regulering-av-fisket-med-fartoy-som-forer-russisk-flagg-i-norges-okonomiske-sone-og-fis.md) har fartøy som fører russisk flagg adgang til å fiske 18 524 tonn kolmule i et område i Norges økonomiske sone og i fiskerisonen ved Jan Mayen mellom 12 og 200 nautiske mil fra grunnlinjene vest av rette linjer trukket gjennom følgende posisjoner:
 
 1. N 73° 30′ Ø 15° 00′
 2. N 73° 00′ Ø 14° 40′

@@ -23,17 +23,17 @@ Forskriften gir utfyllende bestemmelser til [lov 8. juni 2018 nr. 28 om høyere 
 
 ### § 2-1. Opptaksgrunnlag
 
-Opptak skjer etter [fagskoleloven § 16](../lover/lov-2018-06-08-28-fagskoleloven.md) og [fagskoleforskriften § 2-3](for-2026-10-26-2162-fagskoleforskriften.md), jf. overgangsbestemmelsene i [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2).
+Opptak skjer etter [fagskoleloven § 16](../lover/lov-2018-06-08-28-fagskoleloven.md) og [fagskoleforskriften § 2-3](for-2026-10-26-2162-fagskoleforskriften.md), jf. overgangsbestemmelsene i [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md).
 
 Det formelle opptaksgrunnlaget er fullført og bestått videregående opplæring med generell studiekompetanse eller relevant yrkeskompetanse. Det formelle opptakskravet for den enkelte fagskoleutdanningen fremgår av studieplanen.
 
-Krav til dokumentasjon av norskkunnskaper for søkere med utenlandsk utdanning følger av [fagskoleforskriften § 2-6](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2). For alle utdanninger gjelder det nasjonale kravet om minimum nivå B2 for norsk. For enkelte utdanninger stiller Goxtad Akademiet særskilte krav til engelskkunnskaper. Kravene fremgår av studieplanen for den enkelte utdanningen.
+Krav til dokumentasjon av norskkunnskaper for søkere med utenlandsk utdanning følger av [fagskoleforskriften § 2-6](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md). For alle utdanninger gjelder det nasjonale kravet om minimum nivå B2 for norsk. For enkelte utdanninger stiller Goxtad Akademiet særskilte krav til engelskkunnskaper. Kravene fremgår av studieplanen for den enkelte utdanningen.
 
 Rektor fatter enkeltvedtak om opptak i saker som behandles ved fagskolen.
 
 ### § 2-2. Opptak på grunnlag av realkompetanse
 
-Søkere som fyller 23 år eller mer i opptaksåret, kan tas opp på grunnlag av tilsvarende realkompetanse, jf. [fagskoleloven § 16](../lover/lov-2018-06-08-28-fagskoleloven.md) og [fagskoleforskriften §§ 2-3](for-2026-10-26-2162-fagskoleforskriften.md) og [2-5](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2). Ved Goxtad Akademiet AS vurderes søkerens dokumenterte realkompetanse opp mot det formelle opptakskravet til den aktuelle fagskoleutdanningen.
+Søkere som fyller 23 år eller mer i opptaksåret, kan tas opp på grunnlag av tilsvarende realkompetanse, jf. [fagskoleloven § 16](../lover/lov-2018-06-08-28-fagskoleloven.md) og [fagskoleforskriften §§ 2-3](for-2026-10-26-2162-fagskoleforskriften.md) og [2-5](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md). Ved Goxtad Akademiet AS vurderes søkerens dokumenterte realkompetanse opp mot det formelle opptakskravet til den aktuelle fagskoleutdanningen.
 
 Vurderingen skal bygge på dokumentert kompetanse fra utdanning, arbeid, kurs, frivillig arbeid, praksis eller andre relevante læringsarenaer. Det foretas en individuell vurdering av om søkerens samlede kompetanse tilsvarer det formelle opptakskravet.
 
@@ -41,15 +41,15 @@ Rektor fatter enkeltvedtak om opptak på grunnlag av realkompetanse.
 
 ### § 2-3. Betinget opptak
 
-Betinget opptak kan gis etter [fagskoleforskriften §§ 2-9](for-2026-10-26-2162-fagskoleforskriften.md) og [2-10](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2). Vedtaket skal angi hvilken dokumentasjon som mangler og fristen som følger av gjeldende regelverk.
+Betinget opptak kan gis etter [fagskoleforskriften §§ 2-9](for-2026-10-26-2162-fagskoleforskriften.md) og [2-10](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md). Vedtaket skal angi hvilken dokumentasjon som mangler og fristen som følger av gjeldende regelverk.
 
 Rektor fatter enkeltvedtak om betinget opptak.
 
 ### § 2-4. Rangering av søkere
 
-Dersom det er flere kvalifiserte søkere enn tilgjengelige studieplasser, rangeres søkerne etter [fagskoleforskriften §§ 2-12](for-2026-10-26-2162-fagskoleforskriften.md) til [2-16](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2).
+Dersom det er flere kvalifiserte søkere enn tilgjengelige studieplasser, rangeres søkerne etter [fagskoleforskriften §§ 2-12](for-2026-10-26-2162-fagskoleforskriften.md) til [2-16](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md).
 
-Kvalifiserte søkere som ikke får tilbud om studieplass, settes på venteliste i samsvar med rangeringen. Ledige studieplasser tilbys etter [fagskoleforskriften § 2-17](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2).
+Kvalifiserte søkere som ikke får tilbud om studieplass, settes på venteliste i samsvar med rangeringen. Ledige studieplasser tilbys etter [fagskoleforskriften § 2-17](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md).
 
 ## Kapittel 3. Vurdering og eksamen
 
@@ -85,7 +85,7 @@ Eksamensmappen og eventuelle obligatoriske supplerende vurderingselementer utgj�
 
 Dokumentert gyldig fravær fra eksamen regnes ikke som et eksamensforsøk. Studenten har i slike tilfeller rett til utsatt eksamen.
 
-Et eksamensforsøk regnes som brukt ved gjennomført eksamen, manglende levering eller uteblivelse uten gyldig fravær, eller avmelding etter fristen i [§ 3-3](https://lovdata.no/forskrift/2026-12-17-2995/§3-3). Rettidig avmelding og manglende godkjenning av arbeidskrav regnes ikke som eksamensforsøk.
+Et eksamensforsøk regnes som brukt ved gjennomført eksamen, manglende levering eller uteblivelse uten gyldig fravær, eller avmelding etter fristen i [§ 3-3](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md). Rettidig avmelding og manglende godkjenning av arbeidskrav regnes ikke som eksamensforsøk.
 
 Studenten kan benytte gjenværende eksamensforsøk i inntil to år etter utdanningens normerte sluttdato. Fristen gir ikke rett til flere eksamensforsøk enn det som følger av første ledd.
 
@@ -95,7 +95,7 @@ Etter utløpet av toårsfristen må studenten søke nytt opptak for å fullføre
 
 ### § 3-5. Ny og utsatt eksamen
 
-Student som har fått ikke bestått eller karakteren F ved ordinær eksamen, har rett til ny eksamen innenfor antall eksamensforsøk fastsatt i [§ 3-4](https://lovdata.no/forskrift/2026-12-17-2995/§3-4).
+Student som har fått ikke bestått eller karakteren F ved ordinær eksamen, har rett til ny eksamen innenfor antall eksamensforsøk fastsatt i [§ 3-4](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md).
 
 Student som har dokumentert gyldig fravær ved ordinær eksamen, har rett til utsatt eksamen. Dokumentert gyldig fravær ved ordinær eksamen regnes ikke som et eksamensforsøk.
 
@@ -111,11 +111,11 @@ Som nærmeste familie regnes egne barn, ektefelle, samboer og foreldre.
 
 Fraværet skal dokumenteres. Gyldig dokumentasjon ved sykdom er bekreftelse eller sykemelding fra lege. Dokumentasjonen skal være Goxtad Akademiet AS i hende senest tre dager etter eksamensdagen eller utløpet av eksamensperioden.
 
-Ved dokumentert gyldig fravær har studenten rett til utsatt eksamen etter [§ 3-5](https://lovdata.no/forskrift/2026-12-17-2995/§3-5). Rektor fatter enkeltvedtak om gyldig fravær.
+Ved dokumentert gyldig fravær har studenten rett til utsatt eksamen etter [§ 3-5](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md). Rektor fatter enkeltvedtak om gyldig fravær.
 
 ### § 3-7. Forbedring av karakter
 
-Student som har bestått eksamen, kan fremstille seg på nytt for å forbedre karakteren innenfor antall eksamensforsøk fastsatt i [§ 3-4](https://lovdata.no/forskrift/2026-12-17-2995/§3-4).
+Student som har bestått eksamen, kan fremstille seg på nytt for å forbedre karakteren innenfor antall eksamensforsøk fastsatt i [§ 3-4](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md).
 
 Studenten må melde seg opp til forbedring av karakter innen ti uker etter at karakteren er gjort kjent. Forbedring av karakter gjennomføres ved neste ordinære eksamen.
 
@@ -135,7 +135,7 @@ Rektor fatter enkeltvedtak.
 
 ### § 3-9. Vurderingsuttrykk
 
-Ved Goxtad Akademiet AS benyttes vurderingsuttrykkene bestått/ikke bestått eller bokstavkarakterene A–F, der A–E er bestått og F er ikke bestått, jf. [fagskoleforskriften § 5-2](for-2026-10-26-2162-fagskoleforskriften.md) og overgangsbestemmelsene i [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2).
+Ved Goxtad Akademiet AS benyttes vurderingsuttrykkene bestått/ikke bestått eller bokstavkarakterene A–F, der A–E er bestått og F er ikke bestått, jf. [fagskoleforskriften § 5-2](for-2026-10-26-2162-fagskoleforskriften.md) og overgangsbestemmelsene i [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md).
 
 Vurderingsuttrykket for det enkelte emnet skal fremgå av emneplanen.
 
@@ -161,13 +161,13 @@ Annullering ved fusk eller forsøk på fusk og eventuell utestenging behandles e
 
 ### § 4-1. Godskriving
 
-Godskriving behandles etter [fagskoleloven § 8](../lover/lov-2018-06-08-28-fagskoleloven.md), jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2). Studenten må være tatt opp til en utdanning ved Goxtad Akademiet AS før det kan søkes om godskriving.
+Godskriving behandles etter [fagskoleloven § 8](../lover/lov-2018-06-08-28-fagskoleloven.md), jf. [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md). Studenten må være tatt opp til en utdanning ved Goxtad Akademiet AS før det kan søkes om godskriving.
 
 Søknaden skal inneholde dokumentasjon på utdanningen og emnene det søkes godskriving for. Dokumentasjonen vurderes opp mot læringsutbytte, nivå og omfang for den aktuelle utdanningen eller emnet. Rektor fatter enkeltvedtak.
 
 ### § 4-2. Fritak
 
-Fritak behandles etter [fagskoleloven § 8](../lover/lov-2018-06-08-28-fagskoleloven.md) og, for faglig godkjenning av realkompetanse, [fagskoleforskriften § 5-1](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2). Studenten må være tatt opp til en utdanning ved Goxtad Akademiet AS før det kan søkes om fritak.
+Fritak behandles etter [fagskoleloven § 8](../lover/lov-2018-06-08-28-fagskoleloven.md) og, for faglig godkjenning av realkompetanse, [fagskoleforskriften § 5-1](for-2026-10-26-2162-fagskoleforskriften.md), jf. [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md). Studenten må være tatt opp til en utdanning ved Goxtad Akademiet AS før det kan søkes om fritak.
 
 Søknaden skal inneholde dokumentasjon på utdanningen eller kompetansen det søkes fritak på grunnlag av. Dokumentasjonen vurderes faglig opp mot læringsutbytte, nivå og omfang for den aktuelle utdanningen eller emnet. Rektor fatter enkeltvedtak.
 
@@ -175,7 +175,7 @@ Søknaden skal inneholde dokumentasjon på utdanningen eller kompetansen det sø
 
 ### § 5-1. Bortvisning og utestenging
 
-Bortvisning og utestenging behandles etter [fagskoleloven § 25](../lover/lov-2018-06-08-28-fagskoleloven.md). Styret treffer vedtak i første instans, med mindre styret har lagt myndigheten til den lokale klagenemnda etter [fagskoleloven § 20](../lover/lov-2018-06-08-28-fagskoleloven.md). Rektors myndighet til midlertidig bortvisning følger av [fagskoleloven § 25](../lover/lov-2018-06-08-28-fagskoleloven.md). Klage behandles av Nasjonal klagenemnd for høyere yrkesfaglig utdanning, jf. [fagskoleforskriften § 7-1](for-2026-10-26-2162-fagskoleforskriften.md) og overgangsbestemmelsene i [§ 7-2](https://lovdata.no/forskrift/2026-12-17-2995/§7-2).
+Bortvisning og utestenging behandles etter [fagskoleloven § 25](../lover/lov-2018-06-08-28-fagskoleloven.md). Styret treffer vedtak i første instans, med mindre styret har lagt myndigheten til den lokale klagenemnda etter [fagskoleloven § 20](../lover/lov-2018-06-08-28-fagskoleloven.md). Rektors myndighet til midlertidig bortvisning følger av [fagskoleloven § 25](../lover/lov-2018-06-08-28-fagskoleloven.md). Klage behandles av Nasjonal klagenemnd for høyere yrkesfaglig utdanning, jf. [fagskoleforskriften § 7-1](for-2026-10-26-2162-fagskoleforskriften.md) og overgangsbestemmelsene i [§ 7-2](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md).
 
 ## Kapittel 6. Klagerett og lokal klagenemnd
 
@@ -213,4 +213,4 @@ Ved opptak til utdanninger med studiestart før 1. august 2027 utenfor det samor
 
 Frem til 1. august 2027 gjelder [forskrift 11. juli 2019 nr. 1005 § 37](for-2019-07-11-1005-fagskoleforskriften.md) om godskriving og fritak, [§ 40](for-2019-07-11-1005-fagskoleforskriften.md) om vurderingsuttrykk og [§ 43](for-2019-07-11-1005-fagskoleforskriften.md) om den nasjonale klagenemndas virkeområde. Fra 1. august 2027 gjelder [forskrift 26. oktober 2026 nr. 2162 §§ 5-1](for-2026-10-26-2162-fagskoleforskriften.md), [5-2](for-2026-10-26-2162-fagskoleforskriften.md) og [7-1](for-2026-10-26-2162-fagskoleforskriften.md) på de respektive områdene, i tillegg til [fagskoleloven](../lover/lov-2018-06-08-28-fagskoleloven.md).
 
-Tidligere beståtte emner og gyldig godkjente arbeidskrav beholdes. Studenter som er tatt opp før ikrafttredelsen, beholder tidligere fastsatte lengre fullføringsfrister og gjenværende eksamensforsøk. Fristen etter [§ 3-4](https://lovdata.no/forskrift/2026-12-17-2995/§3-4) utløper for disse studentene tidligst to år etter ikrafttredelsen.
+Tidligere beståtte emner og gyldig godkjente arbeidskrav beholdes. Studenter som er tatt opp før ikrafttredelsen, beholder tidligere fastsatte lengre fullføringsfrister og gjenværende eksamensforsøk. Fristen etter [§ 3-4](for-2026-12-17-2995-forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as.md) utløper for disse studentene tidligst to år etter ikrafttredelsen.

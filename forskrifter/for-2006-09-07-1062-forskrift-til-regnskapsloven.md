@@ -13,7 +13,7 @@
 - **Sist endret ved:** forskrift 13.06.2025 nr. 1003 fra 2026-01-01
 - **Endrer:** forskrift 16.12.1998 nr. 1234; forskrift 16.12.1998 nr. 1236; forskrift 16.12.1998 nr. 1237; forskrift 16.12.1998 nr. 1238; forskrift 06.05.1999 nr. 544; forskrift 19.07.1999 nr. 816; forskrift 24.09.1999 nr. 1066; forskrift 03.11.1999 nr. 1140; forskrift 10.03.2000 nr. 218; forskrift 02.10.2001 nr. 1132; forskrift 19.12.2003 nr. 1642; forskrift 04.07.2003 nr. 897
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 7. september 2006 med hjemmel i lov 17. juli 1998 nr. 56 om årsregnskap m.v (regnskapsloven) § 1-2, § 1-6, § 3-7, § 5-8, § 7-30b, § 8-1, § 8-2, § 8-3, § 9-1, § 9-3, § 10-1 og § 10-3. EØS-henvisninger: EØS-avtalen vedlegg XXII nr. 1 (direktiv (EU) 2017/1132 endret ved direktiv (EU) 2019/1151). Endret ved forskrifter 15 nov 2006 nr. 1258, 30 mars 2007 nr. 369, 4 des 2007 nr. 1355, 21 des 2007 nr. 1768, 15 mai 2009 nr. 520, 3 des 2009 nr. 1440, 16 des 2009 nr. 1555, 1 juli 2010 nr. 1057, 15 april 2011 nr. 403, 16 mai 2012 nr. 441, 29 jan 2014 nr. 74, 21 okt 2014 nr. 1316, 3 juli 2014 nr. 937, 28 des 2023 nr. 2338 (i kraft 1 jan 2024), 1 nov 2024 nr. 2615, 13 juni 2025 nr. 1003 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 7. september 2006 med hjemmel i lov 17. juli 1998 nr. 56 om årsregnskap m.v (regnskapsloven) § 1-2, § 1-6, § 3-7, § 5-8, § 7-30b, § 8-1, § 8-2, § 8-3, § 9-1, § 9-3, § 10-1 og § 10-3. EØS-henvisninger: EØS-avtalen vedlegg XXII nr. 1 (direktiv (EU) 2017/1132 endret ved direktiv (EU) 2019/1151). Endret ved forskrifter 15 nov 2006 nr. 1258, 30 mars 2007 nr. 369, 4 des 2007 nr. 1355, 21 des 2007 nr. 1768, 15 mai 2009 nr. 520, 3 des 2009 nr. 1440, 16 des 2009 nr. 1555, 1 juli 2010 nr. 1057, 15 april 2011 nr. 403, 16 mai 2012 nr. 441, 29 jan 2014 nr. 74, 21 okt 2014 nr. 1316, 3 juli 2014 nr. 937, 28 des 2023 nr. 2338 (i kraft 1 jan 2024), 1 nov 2024 nr. 2615, 13 juni 2025 nr. 1003 (i kraft 1 jan 2026). Endres ved forskrift 18 des 2026 nr. 3075 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2006-09-07-1062>
 
 ## Utfyllende bestemmelser til regnskapsloven § 1-2. Regnskapspliktige
@@ -265,7 +265,7 @@ Bestemmelsene i [§ 10-1-2](for-2006-09-07-1062-forskrift-til-regnskapsloven.md)
 
 Bestemmelsene i [§ 10-1-2](for-2006-09-07-1062-forskrift-til-regnskapsloven.md) og [§ 10-1-3](for-2006-09-07-1062-forskrift-til-regnskapsloven.md) gjelder uavhengig av om virksomhet som nevnt i første ledd er unntatt fra skatteplikt til Norge i henhold til skatteavtale med annen stat.
 
-*Endret ved [forskrift 21 des 2007 nr. 1768](https://lovdata.no/forskrift/2007-12-21-1768) (i kraft 1 jan 2008).*
+*Endret ved [forskrift 21 des 2007 nr. 1768](https://lovdata.no/forskrift/2007-12-21-1768) (i kraft 1 jan 2008). **Endres** ved forskrift [18 des 2026 nr. 3075](https://lovdata.no/forskrift/2026-12-18-3075) (i kraft 1 jan 2027).*
 
 ### § 10-1-2. Regnskapsplikt mv. for regnskapspliktige nevnt i [§ 10-1-1](for-2006-09-07-1062-forskrift-til-regnskapsloven.md)
 

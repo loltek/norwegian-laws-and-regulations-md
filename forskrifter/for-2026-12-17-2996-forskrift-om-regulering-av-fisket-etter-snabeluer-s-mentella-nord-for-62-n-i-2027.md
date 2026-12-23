@@ -16,7 +16,7 @@ Det er forbudt for norske fartøy å fiske og lande snabeluer nord for N 62° i 
 
 ## § 2. Totalkvote
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-17-2996/§1) kan norske fartøy med adgang til å delta, fiske og lande inntil 44 205 tonn snabeluer i Norges økonomiske sone nord for N 65° 20′, i fiskerisonen ved Jan Mayen og i internasjonalt farvann. Av dette kvantumet avsettes 100 tonn til dekning av bifangst og 46 tonn til forsknings- og undervisningskvote.
+Uten hinder av forbudet i [§ 1](for-2026-12-17-2996-forskrift-om-regulering-av-fisket-etter-snabeluer-s-mentella-nord-for-62-n-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande inntil 44 205 tonn snabeluer i Norges økonomiske sone nord for N 65° 20′, i fiskerisonen ved Jan Mayen og i internasjonalt farvann. Av dette kvantumet avsettes 100 tonn til dekning av bifangst og 46 tonn til forsknings- og undervisningskvote.
 
 Dersom totalkvoten overfiskes, eller det gjenstår kvantum, kan Fiskeridirektoratet belaste eller godskrive inntil 10 % av denne totalkvoten til det påfølgende kvoteåret.
 

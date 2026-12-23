@@ -8,7 +8,7 @@
 - **Kunngjort:** 2025-12-22 14:10
 - **I kraft fra:** 2025-12-19, med virkning fra 1. januar 2026
 - **Endrer:** forskrift 20.12.2024 nr. 3471
-- **Merknad:** Hjemmel: Fastsatt av Arbeids- og inkluderingsdepartementet 19. desember 2025 med hjemmel i stortingsvedtak 18. desember 2025 nr. 2748 om fastsetting av avgifter mv. til folketrygden for 2026 § 9, jf. lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 23-4.
+- **Merknad:** Hjemmel: Fastsatt av Arbeids- og inkluderingsdepartementet 19. desember 2025 med hjemmel i stortingsvedtak 18. desember 2025 nr. 2748 om fastsetting av avgifter mv. til folketrygden for 2026 § 9, jf. lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 23-4. Oppheves ved forskrift 17 des 2026 nr. 3014 (i kraft straks og gis virkning fra 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-12-19-2786>
 
 ## § 1. Personkrets

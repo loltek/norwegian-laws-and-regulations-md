@@ -50,7 +50,7 @@ Medlem av bedriftsforsamlingen og administrerende direktør kan ikke være medle
 
 For å kunne velges til medlem av selskapets styre, må vedkommende være myndig og ikke i konkurskarantene etter [lov om gjeldsforhandling og konkurs § 142](../lover/lov-1984-06-08-58-konkursloven.md) og [§ 143](../lover/lov-1984-06-08-58-konkursloven.md). Den som velges må ha vært ansatt i selskapet sammenhengende i minst ett år før valgdagen.
 
-***Endres** ved forskrift [18 des 2026 nr. 2992](https://lovdata.no/forskrift/2026-12-18-2992) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 2992](for-2026-12-18-2992-forskrift-om-endring-i-forskrift-1-mars-2002-nr-213-om-ansattes-rett-til-representasjon-i-as-vinmono.md) (i kraft 1 jan 2027).*
 
 ### § 5. Valgstyre
 

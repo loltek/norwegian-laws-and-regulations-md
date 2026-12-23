@@ -85,7 +85,7 @@ Ved sending og mottak av meldinger som denne bestemmelsen omfatter, skal virksom
 
 Er det i enkelttilfeller ikke mulig å sende melding som angitt i første ledd, skal opplysningene sendes på annen forsvarlig måte.
 
-*Endret ved [forskrifter 4 sep 2017 nr. 1345](https://lovdata.no/forskrift/2017-09-04-1345) (i kraft 1 okt 2017), [18 juni 2021 nr. 2023](https://lovdata.no/forskrift/2021-06-18-2023) (i kraft 1 juli 2021), [18 juni 2021 nr. 2023](https://lovdata.no/forskrift/2021-06-18-2023) (i kraft 1 juli 2022), [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2024), [21 des 2023 nr. 2281](https://lovdata.no/forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [15 juni 2026 nr. 1084](https://lovdata.no/forskrift/2026-06-15-1084) (i kraft 1 juli 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](https://lovdata.no/forskrift/2026-12-17-2972) (i kraft 1 juli 2027).*
+*Endret ved [forskrifter 4 sep 2017 nr. 1345](https://lovdata.no/forskrift/2017-09-04-1345) (i kraft 1 okt 2017), [18 juni 2021 nr. 2023](https://lovdata.no/forskrift/2021-06-18-2023) (i kraft 1 juli 2021), [18 juni 2021 nr. 2023](https://lovdata.no/forskrift/2021-06-18-2023) (i kraft 1 juli 2022), [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2024), [21 des 2023 nr. 2281](https://lovdata.no/forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [15 juni 2026 nr. 1084](https://lovdata.no/forskrift/2026-06-15-1084) (i kraft 1 juli 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger.md) (i kraft 1 juli 2027).*
 
 ### § 7. Katalog over standarder
 
@@ -159,7 +159,7 @@ a. timebestilling fra 1. januar 2026.
 b. e-kontakt fra 1. juli 2026.
 c. reseptfornyelse fra 1. juli 2026.
 
-*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrift [2 des 2025 nr. 2405](for-2025-12-02-2405-fastlegeforskriften.md) (i kraft 1 jan 2026, endring endret ved forskrift [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858)). **Endres** ved forskrift [17 des 2026 nr. 2972](https://lovdata.no/forskrift/2026-12-17-2972) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrift [2 des 2025 nr. 2405](for-2025-12-02-2405-fastlegeforskriften.md) (i kraft 1 jan 2026, endring endret ved forskrift [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858)). **Endres** ved forskrift [17 des 2026 nr. 2972](for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger.md) (i kraft 1 jan 2027).*
 
 ### § 13. Betaling for forvaltning og drift av helsenettet
 
@@ -183,7 +183,7 @@ Nye medlemmer i helsenettet faktureres fra og med måneden etter at de har signe
 
 Beløpene som nevnt i andre til fjerde ledd er uten merverdiavgift.
 
-*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023, endringen endret ved forskrift [22 des 2022 nr. 2496](https://lovdata.no/forskrift/2022-12-22-2496)), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](https://lovdata.no/forskrift/2026-12-17-2972) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023, endringen endret ved forskrift [22 des 2022 nr. 2496](https://lovdata.no/forskrift/2022-12-22-2496)), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger.md) (i kraft 1 jan 2027).*
 
 ### § 14. Betaling for forvaltning og drift av Nasjonal kjernejournal
 
@@ -193,7 +193,7 @@ Kommunene skal samlet betale Norsk helsenett SF 56,4 mill. kroner årlig til for
 
 Beløpene som nevnt i første og andre ledd er uten merverdiavgift.
 
-*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](https://lovdata.no/forskrift/2026-12-17-2972) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger.md) (i kraft 1 jan 2027).*
 
 ### § 15. Betaling for forvaltning og drift av e-resept
 
@@ -205,7 +205,7 @@ Apotek og bandasjister skal samlet betale Norsk helsenett SF 11,8 mill. kroner �
 
 Beløpene som nevnt i første til tredje ledd er uten merverdiavgift.
 
-*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](https://lovdata.no/forskrift/2026-12-17-2972) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger.md) (i kraft 1 jan 2027).*
 
 ### § 16. Betaling for forvaltning og drift av nasjonal innbyggerportal (helsenorge.no)
 
@@ -215,7 +215,7 @@ Kommunene skal samlet betale Norsk helsenett SF 202,1 mill. kroner årlig til fo
 
 Beløpene som nevnt i første og andre ledd er uten merverdiavgift.
 
-*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](https://lovdata.no/forskrift/2026-12-17-2972) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 des 2021 nr. 3883](https://lovdata.no/forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](https://lovdata.no/forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](https://lovdata.no/forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](https://lovdata.no/forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](https://lovdata.no/forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](for-2026-12-17-2972-forskrift-om-endring-i-forskrift-om-standarder-og-nasjonale-e-helselosninger.md) (i kraft 1 jan 2027).*
 
 ### § 17. Konsumprisindeks og fakturering
 

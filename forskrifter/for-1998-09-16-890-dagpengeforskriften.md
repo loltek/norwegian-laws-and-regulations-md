@@ -342,7 +342,7 @@ For medlemmer som deltar i arbeidsmarkedstiltaket varig lønnstilskudd etter for
 
 Barnetillegg ytes med 38 kroner per dag for hvert barn, for fem dager i uka.
 
-*Endret ved forskrifter [21 des 2022 nr. 2446](https://lovdata.no/forskrift/2022-12-21-2446) (i kraft 1 feb 2023), [21 des 2023 nr. 2261](https://lovdata.no/forskrift/2023-12-21-2261) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](https://lovdata.no/forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](https://lovdata.no/forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](https://lovdata.no/forskrift/2026-12-17-2970) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [21 des 2022 nr. 2446](https://lovdata.no/forskrift/2022-12-21-2446) (i kraft 1 feb 2023), [21 des 2023 nr. 2261](https://lovdata.no/forskrift/2023-12-21-2261) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](https://lovdata.no/forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](https://lovdata.no/forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](for-2026-12-17-2970-forskrift-om-endring-av-satser.md) (i kraft 1 jan 2027).*
 
 ### § 7-2. (unntak fra bostedskravet)
 

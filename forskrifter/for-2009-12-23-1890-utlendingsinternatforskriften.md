@@ -13,7 +13,7 @@
 - **Sist endret ved:** forskrift 06.12.2024 nr. 3028 fra 2025-01-01
 - **Endrer:** forskrift 11.04.2008 nr. 355
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Justis- og politidepartementet 23. desember 2009 med hjemmel i lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 107 siste ledd og delegeringsvedtak 9. oktober 2009 nr. 1260. Endret ved forskrifter 20 des 2010 nr. 1719, 4 juni 2013 nr. 580, 21 mars 2014 nr. 553, 9 mai 2018 nr. 705, 13 juni 2022 nr. 1005 (i kraft 1 jan 2023), 6 des 2024 nr. 3028 (i kraft 1 jan 2025).
+- **Merknad:** Hjemmel: Fastsatt av Justis- og politidepartementet 23. desember 2009 med hjemmel i lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 107 siste ledd og delegeringsvedtak 9. oktober 2009 nr. 1260. Endret ved forskrifter 20 des 2010 nr. 1719, 4 juni 2013 nr. 580, 21 mars 2014 nr. 553, 9 mai 2018 nr. 705, 13 juni 2022 nr. 1005 (i kraft 1 jan 2023), 6 des 2024 nr. 3028 (i kraft 1 jan 2025). Oppheves ved forskrift 18 des 2026 nr. 3069 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2009-12-23-1890>
 
 ## Kapittel 1. Anvendelsesområde og definisjoner
