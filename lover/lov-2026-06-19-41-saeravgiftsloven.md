@@ -401,21 +401,21 @@ Naturgass og LPG som er avgiftspliktig etter § 13-1, er fritatt for avgift.
 
 ### § 12-10. Avgiftsfritak for fiske og fangst
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](https://lovdata.no/lov/2026-12-21-104) (i kraft 1 jan 2027).*
+***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 13 CO2-avgift i petroleumsvirksomheten
 
 ### § 13-1. Avgiftsplikt
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](https://lovdata.no/lov/2026-12-21-104) (i kraft 1 jan 2027).*
+***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ### § 13-2. Registrering i Særavgiftsregisteret
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](https://lovdata.no/lov/2026-12-21-104) (i kraft 1 jan 2027).*
+***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ### § 13-3. Avgiftspliktig
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](https://lovdata.no/lov/2026-12-21-104) (i kraft 1 jan 2027).*
+***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 14 Avgift på avfallsforbrenning
 

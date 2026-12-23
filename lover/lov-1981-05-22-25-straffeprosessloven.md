@@ -1503,7 +1503,7 @@ Forbudet faller bort når forklaringen trengs for å forebygge at noen uskyldig 
 
 Dersom ikke den som har krav på hemmelighold samtykker i at avhøringen foregår offentlig, skal forklaringen bare meddeles retten og partene i møte for stengte dører og under pålegg om taushetsplikt.
 
-*Endret ved lover [14 juni 1985 nr. 71](https://lovdata.no/lov/1985-06-14-71), [15 juni 2018 nr. 37](https://lovdata.no/lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](https://lovdata.no/forskrift/2018-06-15-887)), [18 juni 2021 nr. 126](https://lovdata.no/lov/2021-06-18-126) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2027](https://lovdata.no/forskrift/2021-06-18-2027)). **Endres** ved lov [21 des 2026 nr. 94](https://lovdata.no/lov/2026-12-21-94) (i kraft 1 jan 2028 iflg. [res. 21 des 2026 nr. 3019](https://lovdata.no/forskrift/2026-12-21-3019)).*
+*Endret ved lover [14 juni 1985 nr. 71](https://lovdata.no/lov/1985-06-14-71), [15 juni 2018 nr. 37](https://lovdata.no/lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](https://lovdata.no/forskrift/2018-06-15-887)), [18 juni 2021 nr. 126](https://lovdata.no/lov/2021-06-18-126) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2027](https://lovdata.no/forskrift/2021-06-18-2027)). **Endres** ved lov [21 des 2026 nr. 94](lov-2026-12-21-94-endringslov-til-trossamfunnsloven-mv.md) (i kraft 1 jan 2028 iflg. [res. 21 des 2026 nr. 3019](https://lovdata.no/forskrift/2026-12-21-3019)).*
 
 #### § 120.
 

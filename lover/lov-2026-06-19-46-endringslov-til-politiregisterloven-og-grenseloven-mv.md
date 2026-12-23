@@ -78,4 +78,4 @@ I [lov 20. april 2018 nr. 8 om grensetilsyn og grensekontroll av personer](lov-2
 ## Fotnoter
 
 **1.** Fra 1. juli 2026 for del II § 24b, del III, del IV § 18 og del V iflg. [res. 19 juni 2026 nr. 1283](https://lovdata.no/forskrift/2026-06-19-1283).  
-Fra 1. januar 2027 for del I, del II ([politiloven § 17 f](lov-1995-08-04-53-politiloven.md)) og del IV ([politiregisterloven §§ 3](lov-2010-05-28-16-politiregisterloven.md), [40](lov-2010-05-28-16-politiregisterloven.md), [65a](lov-2010-05-28-16-politiregisterloven.md) og [69](lov-2010-05-28-16-politiregisterloven.md)).
+Fra 1. januar 2027 for del I, del II ([politiloven § 17 f](lov-1995-08-04-53-politiloven.md)) og del IV ([politiregisterloven §§ 3](lov-2010-05-28-16-politiregisterloven.md), [40](lov-2010-05-28-16-politiregisterloven.md), [65a](lov-2010-05-28-16-politiregisterloven.md) og [69](lov-2010-05-28-16-politiregisterloven.md)) iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000).

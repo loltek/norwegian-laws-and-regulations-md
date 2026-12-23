@@ -53,7 +53,7 @@ Med mindre annet er bestemt med hjemmel i loven her, har oppdragstaker rett til 
 
 Departementet kan i forskrift fastsette egne vilkår om avtalefestet pensjon for oppdragstakere etter loven her.
 
-*Endret ved lover [22 des 2025 nr. 117](https://lovdata.no/lov/2025-12-22-117), [21 des 2026 nr. 93](https://lovdata.no/lov/2026-12-21-93).*
+*Endret ved lover [22 des 2025 nr. 117](https://lovdata.no/lov/2025-12-22-117), [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md).*
 
 ## § 7. Administrasjon
 

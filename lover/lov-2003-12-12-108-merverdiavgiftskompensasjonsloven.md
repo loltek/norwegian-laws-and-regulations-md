@@ -83,7 +83,7 @@ Krav om kompensasjon medtas i oppgaven for den periode beløpet er registrert i 
 
 Dersom skattemeldingen mottas etter utløpet av leveringsfristen skal kravet avvises. Med de begrensninger som følger av [§ 10](lov-2003-12-12-108-merverdiavgiftskompensasjonsloven.md) kan kravet tas med i skattemeldingen for en senere periode.
 
-*Endret ved [lover 10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)). **Oppheves** ved lov [21 des 2026 nr. 96](https://lovdata.no/lov/2026-12-21-96) (i kraft 1 jan 2027).*
+*Endret ved [lover 10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)). **Oppheves** ved lov [21 des 2026 nr. 96](lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md) (i kraft 1 jan 2027).*
 
 ## § 10. Foreldelse
 
@@ -97,7 +97,7 @@ Foreldelse avbrytes kun ved innsendelse av skattemelding for merverdiavgiftskomp
 
 Departementet kan i forskrift gi regler om avvikende foreldelsesfrist for enkelte situasjoner.
 
-*Endret ved [lover 25 juni 2004 nr. 42](https://lovdata.no/lov/2004-06-25-42), [10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [14 des 2007 nr. 108](https://lovdata.no/lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](https://lovdata.no/lov/2020-06-23-104). **Oppheves** ved lov [21 des 2026 nr. 96](https://lovdata.no/lov/2026-12-21-96) (i kraft 1 jan 2027).*
+*Endret ved [lover 25 juni 2004 nr. 42](https://lovdata.no/lov/2004-06-25-42), [10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [14 des 2007 nr. 108](https://lovdata.no/lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](https://lovdata.no/lov/2020-06-23-104). **Oppheves** ved lov [21 des 2026 nr. 96](lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md) (i kraft 1 jan 2027).*
 
 ## § 11. (Opphevet)
 

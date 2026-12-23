@@ -10,9 +10,9 @@
     "sms"
   ],
   "format_version": 1,
-  "generated_at": "2026-12-22T10:21:55Z",
+  "generated_at": "2026-12-23T10:13:26Z",
   "law_count": 685,
-  "source_b3sum": "ea139ae688a79fb67b3b3c4bd1c145c5eb7922650549481cd65e056a4dd7ef52",
+  "source_b3sum": "4fcb93bb4e0c83ca27c3b4be664ca4dfc609d71bacc76acd72c62e952d30c283",
   "source_file_count": 782,
   "source_url": "https://api.lovdata.no/v1/publicData/get/gjeldende-lover.tar.bz2"
 }

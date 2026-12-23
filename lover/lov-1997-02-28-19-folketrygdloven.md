@@ -1455,7 +1455,7 @@ Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 10
 
 Departementet gir forskrifter om stønad etter denne paragrafen.
 
-*Endret ved lov [20 des 2002 nr. 111](https://lovdata.no/lov/2002-12-20-111) (ikr. 1 jan 2003). **Endres** ved lov [21 des 2026 nr. 93](https://lovdata.no/lov/2026-12-21-93) (i kraft 1 jan 2027).*
+*Endret ved lov [20 des 2002 nr. 111](https://lovdata.no/lov/2002-12-20-111) (ikr. 1 jan 2003). **Endres** ved lov [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) (i kraft 1 jan 2027).*
 
 #### § 7-4. Stønad ved dødsfall utenfor Norge
 
@@ -1810,7 +1810,7 @@ Dersom rapporteringen til a-ordningen er mangelfull eller uriktig, fastsettes sy
 
 For timelønnede arbeidstakere med skiftende arbeidsperioder omgjøres den aktuelle månedsinntekten til et sykepengegrunnlag per dag i arbeidsgiverperioden ved at inntekten fordeles på antall faktiske arbeidsdager i beregningsperioden.
 
-*Endret ved lover [18 des 1998 nr. 86](https://lovdata.no/lov/1998-12-18-86), [10 des 1999 nr. 84](https://lovdata.no/lov/1999-12-10-84), [5 apr 2017 nr. 15](https://lovdata.no/lov/2017-04-05-15) (ikr. 1 jan 2019 iflg. [res. 20 apr 2018 nr. 591](https://lovdata.no/forskrift/2018-04-20-591), se del II), [21 des 2026 nr. 93](https://lovdata.no/lov/2026-12-21-93).*
+*Endret ved lover [18 des 1998 nr. 86](https://lovdata.no/lov/1998-12-18-86), [10 des 1999 nr. 84](https://lovdata.no/lov/1999-12-10-84), [5 apr 2017 nr. 15](https://lovdata.no/lov/2017-04-05-15) (ikr. 1 jan 2019 iflg. [res. 20 apr 2018 nr. 591](https://lovdata.no/forskrift/2018-04-20-591), se del II), [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md).*
 
 ##### § 8-29. Inntekter som inngår i beregning av den aktuelle månedsinntekten
 
@@ -2074,7 +2074,7 @@ Et medlem som er arbeidsløs, blir regnet som arbeidsufør tidligst fra det tids
 
 Til et medlem som mottar uføretrygd, ytes det sykepenger etter bestemmelsene i kapitlet her ut fra den arbeidsinntekt som medlemmet har i tillegg til uføretrygden.
 
-*Endret ved lover [23 juni 2000 nr. 55](https://lovdata.no/lov/2000-06-23-55) (ikr. 1 juli 2000), [20 juni 2003 nr. 55](https://lovdata.no/lov/2003-06-20-55) (ikr. 1 jan 2004), [17 des 2004 nr. 85](https://lovdata.no/lov/2004-12-17-85) (ikr. 1 jan 2005), [19 des 2008 nr. 106](https://lovdata.no/lov/2008-12-19-106) (ikr. 1 mars 2010 iflg. [res. 19 feb 2010 nr. 189](https://lovdata.no/forskrift/2010-02-19-189)), [16 des 2011 nr. 58](https://lovdata.no/lov/2011-12-16-58) (ikr. 1 jan 2012), [20 juni 2014 nr. 24](https://lovdata.no/lov/2014-06-20-24) (ikr. 1 jan 2015 iflg. [res. 20 juni 2014 nr. 799](https://lovdata.no/forskrift/2014-06-20-799)). **Endres** ved lov [21 des 2026 nr. 93](https://lovdata.no/lov/2026-12-21-93) (i kraft 1 april 2027, se endringsloven [del IV](https://lovdata.no/lov/2026-12-21-93/kapIV) for overgangsregel).*
+*Endret ved lover [23 juni 2000 nr. 55](https://lovdata.no/lov/2000-06-23-55) (ikr. 1 juli 2000), [20 juni 2003 nr. 55](https://lovdata.no/lov/2003-06-20-55) (ikr. 1 jan 2004), [17 des 2004 nr. 85](https://lovdata.no/lov/2004-12-17-85) (ikr. 1 jan 2005), [19 des 2008 nr. 106](https://lovdata.no/lov/2008-12-19-106) (ikr. 1 mars 2010 iflg. [res. 19 feb 2010 nr. 189](https://lovdata.no/forskrift/2010-02-19-189)), [16 des 2011 nr. 58](https://lovdata.no/lov/2011-12-16-58) (ikr. 1 jan 2012), [20 juni 2014 nr. 24](https://lovdata.no/lov/2014-06-20-24) (ikr. 1 jan 2015 iflg. [res. 20 juni 2014 nr. 799](https://lovdata.no/forskrift/2014-06-20-799)). **Endres** ved lov [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) (i kraft 1 april 2027, se endringsloven [del IV](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) for overgangsregel).*
 
 ##### § 8-51. Medlem mellom 62 og 70 år
 
@@ -2194,7 +2194,7 @@ Retten til omsorgspenger etter første ledd gjelder også fosterforeldre.
 
 Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter [§ 9-6](lov-1997-02-28-19-folketrygdloven.md) andre ledd er oppfylt, gjelder retten til og med det året barnet fyller 18 år.
 
-*Endret ved lover [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99) (ikr. 1 jan 1998), [18 des 1998 nr. 86](https://lovdata.no/lov/1998-12-18-86) (ikr. 1 mars 1999), [21 des 2000 nr. 125](https://lovdata.no/lov/2000-12-21-125) (ikr. 1 jan 2001), [20 juni 2003 nr. 53](https://lovdata.no/lov/2003-06-20-53) (ikr. 1 juli 2003), [19 des 2014 nr. 79](https://lovdata.no/lov/2014-12-19-79) (ikr. 1 juli 2015), [20 des 2022 nr. 98](https://lovdata.no/lov/2022-12-20-98) (i kraft 1 jan 2023 iflg. [res. 20 des 2022 nr. 2309](https://lovdata.no/forskrift/2022-12-20-2309)). **Endres** ved lov [21 des 2026 nr. 93](https://lovdata.no/lov/2026-12-21-93) (i kraft 1 jan 2027).*
+*Endret ved lover [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99) (ikr. 1 jan 1998), [18 des 1998 nr. 86](https://lovdata.no/lov/1998-12-18-86) (ikr. 1 mars 1999), [21 des 2000 nr. 125](https://lovdata.no/lov/2000-12-21-125) (ikr. 1 jan 2001), [20 juni 2003 nr. 53](https://lovdata.no/lov/2003-06-20-53) (ikr. 1 juli 2003), [19 des 2014 nr. 79](https://lovdata.no/lov/2014-12-19-79) (ikr. 1 juli 2015), [20 des 2022 nr. 98](https://lovdata.no/lov/2022-12-20-98) (i kraft 1 jan 2023 iflg. [res. 20 des 2022 nr. 2309](https://lovdata.no/forskrift/2022-12-20-2309)). **Endres** ved lov [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) (i kraft 1 jan 2027).*
 
 ##### § 9-6. Antall dager med omsorgspenger
 
@@ -2302,7 +2302,7 @@ Til et medlem som har omsorg for et barn med en funksjonshemming eller en langva
 
 Stønaden kan gis selv om barnet har fylt 18 år.
 
-*Endret ved lover [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99) (ikr. 1 jan 1998), [11 mai 2017 nr. 25](https://lovdata.no/lov/2017-05-11-25) (ikr. 1 okt 2017, tidligere § 9-13), [20 des 2022 nr. 98](https://lovdata.no/lov/2022-12-20-98) (i kraft 1 jan 2023 iflg. [res. 20 des 2022 nr. 2309](https://lovdata.no/forskrift/2022-12-20-2309)), [21 des 2026 nr. 93](https://lovdata.no/lov/2026-12-21-93).*
+*Endret ved lover [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99) (ikr. 1 jan 1998), [11 mai 2017 nr. 25](https://lovdata.no/lov/2017-05-11-25) (ikr. 1 okt 2017, tidligere § 9-13), [20 des 2022 nr. 98](https://lovdata.no/lov/2022-12-20-98) (i kraft 1 jan 2023 iflg. [res. 20 des 2022 nr. 2309](https://lovdata.no/forskrift/2022-12-20-2309)), [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md).*
 
 ##### § 9-15. Utbetaling av pleiepenger og opplæringspenger
 

@@ -11,7 +11,7 @@
 - **Siste rettelse:** 2021-07-07 (faglige fotnoter fjernet, struktur, UU-tilpasset)
 - **Kilde:** <https://lovdata.no/lov/1990-12-21-72>
 
-**Oppheves** ved lov [20 des 2023 nr. 96](lov-2023-12-20-96-endringslov-til-lov-om-avgift-paa-utslipp-av-co-2.md) (i kraft fra den tid Kongen bestemmer).
+**Oppheves** ved lov [20 des 2023 nr. 96](lov-2023-12-20-96-endringslov-til-lov-om-avgift-paa-utslipp-av-co-2.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3083](https://lovdata.no/forskrift/2026-12-21-3083)).
 
 ## § 1.
 

@@ -176,7 +176,7 @@ Arbeidstilsynet fører innenfor sitt myndighetsområde tilsyn med at pliktene et
 
 Havindustritilsynet har innenfor sitt myndighetsområde tilsvarende tilsynsansvar og myndighet.
 
-*Tilføyd ved lov [6 mars 2026 nr. 8](lov-2026-03-06-8-endringslov-til-anskaffelsesloven.md) (i kraft 1 juli 2026 iflg. [res. 6 mars 2026 nr. 358](https://lovdata.no/forskrift/2026-03-06-358)), endret ved lov [21 des 2026 nr. 108](https://lovdata.no/lov/2026-12-21-108).*
+*Tilføyd ved lov [6 mars 2026 nr. 8](lov-2026-03-06-8-endringslov-til-anskaffelsesloven.md) (i kraft 1 juli 2026 iflg. [res. 6 mars 2026 nr. 358](https://lovdata.no/forskrift/2026-03-06-358)), endret ved lov [21 des 2026 nr. 108](lov-2026-12-21-108-endringslov-til-lov-om-god-handelsskikk-i-dagligvarekjeden-mv.md).*
 
 ## § 5k. Kontraktsvilkår om begrensning i antall ledd i leverandørkjeden
 

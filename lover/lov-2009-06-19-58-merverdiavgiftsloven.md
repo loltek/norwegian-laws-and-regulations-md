@@ -702,7 +702,7 @@ Det skal beregnes merverdiavgift med redusert sats ved omsetning, uttak og formi
 
 (3) Departementet kan gi forskrift om hvilke kjøretøy som omfattes av første og andre ledd.
 
-*Opphevet ved [lov 7 des 2012 nr. 78](https://lovdata.no/lov/2012-12-07-78) (ikr. 1 jan 2013), tilføyd ved lov [20 des 2022 nr. 108](https://lovdata.no/lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](https://lovdata.no/lov/2022-12-20-108/kapII) for overgangsregler), endret ved lover [20 des 2023 nr. 100](https://lovdata.no/lov/2023-12-20-100) (i kraft 1 jan 2024, se endringsloven for overgangsregel), [22 des 2025 nr. 121](https://lovdata.no/lov/2025-12-22-121) (i kraft 1 jan 2026, se endringsloven [del III](https://lovdata.no/lov/2025-12-22-121/kapiii) for overgangsregel). **Endres** ved lov [21 des 2026 nr. 99](https://lovdata.no/lov/2026-12-21-99) (i kraft 1 jan 2027, se [endringslovens del II](https://lovdata.no/lov/2026-12-21-99/k2) for overgangsregel).*
+*Opphevet ved [lov 7 des 2012 nr. 78](https://lovdata.no/lov/2012-12-07-78) (ikr. 1 jan 2013), tilføyd ved lov [20 des 2022 nr. 108](https://lovdata.no/lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](https://lovdata.no/lov/2022-12-20-108/kapII) for overgangsregler), endret ved lover [20 des 2023 nr. 100](https://lovdata.no/lov/2023-12-20-100) (i kraft 1 jan 2024, se endringsloven for overgangsregel), [22 des 2025 nr. 121](https://lovdata.no/lov/2025-12-22-121) (i kraft 1 jan 2026, se endringsloven [del III](https://lovdata.no/lov/2025-12-22-121/kapiii) for overgangsregel). **Endres** ved lov [21 des 2026 nr. 99](lov-2026-12-21-99-endringslov-til-merverdiavgiftsloven.md) (i kraft 1 jan 2027, se [endringslovens del II](lov-2026-12-21-99-endringslov-til-merverdiavgiftsloven.md) for overgangsregel).*
 
 #### § 6-9. Fartøy mv.
 
@@ -869,7 +869,7 @@ Omsetning av varer til et registrert avgiftssubjekt, er fritatt for merverdiavgi
 
 (7) Departementet kan gi forskrift om vilkår for fritak.
 
-***Endres** ved lov [21 des 2026 nr. 99](https://lovdata.no/lov/2026-12-21-99) (i kraft 1 jan 2027).*
+***Endres** ved lov [21 des 2026 nr. 99](lov-2026-12-21-99-endringslov-til-merverdiavgiftsloven.md) (i kraft 1 jan 2027).*
 
 #### § 6-29. Formidlingstjenester
 

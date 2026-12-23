@@ -32,7 +32,7 @@ Forordning [(EU) 2017/746](https://lovdata.no/eu/32017r0746) om in vitro-diagnos
 
 Departementet kan gi forskrift om gjennomføring og utfylling av forordningene gjennomført i første og andre ledd. Departementet kan også gi forskrift om endringer av forordningene i samsvar med rettsakter som vedtas av EU-kommisjonen og innlemmes i [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
-*Endret ved lover [20 des 2024 nr. 97](https://lovdata.no/lov/2024-12-20-97), [20 juni 2025 nr. 76](https://lovdata.no/lov/2025-06-20-76) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1121](https://lovdata.no/forskrift/2025-06-20-1121)), [19 juni 2026 nr. 44](https://lovdata.no/lov/2026-06-19-44) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1235](https://lovdata.no/forskrift/2026-06-19-1235)). **Endres** ved lov [21 des 2026 nr. 106](https://lovdata.no/lov/2026-12-21-106) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3078](https://lovdata.no/forskrift/2026-12-21-3078)).*
+*Endret ved lover [20 des 2024 nr. 97](https://lovdata.no/lov/2024-12-20-97), [20 juni 2025 nr. 76](https://lovdata.no/lov/2025-06-20-76) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1121](https://lovdata.no/forskrift/2025-06-20-1121)), [19 juni 2026 nr. 44](https://lovdata.no/lov/2026-06-19-44) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1235](https://lovdata.no/forskrift/2026-06-19-1235)). **Endres** ved lov [21 des 2026 nr. 106](lov-2026-12-21-106-endringslov-til-lov-om-medisinsk-utstyr.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3078](https://lovdata.no/forskrift/2026-12-21-3078)).*
 
 ## § 2. Saklig virkeområde
 
