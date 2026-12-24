@@ -13,7 +13,7 @@
 - **Endrer:** forskrift 18.06.2001 nr. 749
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2023-01-03 (hjemmel og plassering av § 24)
-- **Merknad:** Hjemmel: Fastsatt av Oljedirektoratet 13. desember 2017 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 10-18, jf. forskrift 27. juni 1997 nr. 653 til lov om petroleumsvirksomhet § 6 niende ledd, § 46, § 47, § 48, § 53, § 79 og § 86, jf. delegeringsvedtak 15. mai 2009 nr. 512. Tilføyd hjemmel: Delegeringsvedtak 4. oktober 1991 nr. 1016. Endret ved forskrifter 19 des 2017 nr. 2244 (i kraft 1 jan 2018), 16 des 2020 nr. 2948 (i kraft 1 jan 2021), 23 des 2022 nr. 2504 (i kraft 1 jan 2023), 19 des 2023 nr. 2181 (i kraft 1 jan 2024). Rettet 01.01.2021 (Merknader opphevet), 14.04.2021 (plassering av § 37), 03.01.2023 (hjemmel og plassering av § 24).
+- **Merknad:** Hjemmel: Fastsatt av Oljedirektoratet 13. desember 2017 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 10-18, jf. forskrift 27. juni 1997 nr. 653 til lov om petroleumsvirksomhet § 6 niende ledd, § 46, § 47, § 48, § 53, § 79 og § 86, jf. delegeringsvedtak 15. mai 2009 nr. 512. Tilføyd hjemmel: Delegeringsvedtak 4. oktober 1991 nr. 1016. Endret ved forskrifter 19 des 2017 nr. 2244 (i kraft 1 jan 2018), 16 des 2020 nr. 2948 (i kraft 1 jan 2021), 23 des 2022 nr. 2504 (i kraft 1 jan 2023), 19 des 2023 nr. 2181 (i kraft 1 jan 2024). Endres ved forskrift 18 des 2026 nr. 3139 (i kraft 1 jan 2027). Rettet 01.01.2021 (merknader opphevet), 14.04.2021 (plassering av § 37), 03.01.2023 (hjemmel og plassering av § 24).
 - **Kilde:** <https://lovdata.no/forskrift/2017-12-13-2004>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -60,7 +60,7 @@ w. *Utvinningsbrønn med letemål:* utvinningsbrønn som har et letemål som def
 
 Definisjoner i [petroleumsloven](../lover/lov-1996-11-29-72-petroleumsloven.md) og [petroleumsforskriften](for-1997-06-27-653-forskrift-til-petroleumsloven.md) gjelder for denne forskrift.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 4. Format og måleenheter
 
@@ -132,13 +132,13 @@ Rettighetshaver skal sende sluttmelding så snart undersøkelsen er avsluttet.
 
 Sokkeldirektoratet kan gjøre unntak fra fristene angitt ovenfor.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 7. Betegnelse på og klassifisering av undersøkelser
 
 Sokkeldirektoratet fastsetter betegnelse på og klassifisering av undersøkelser, herunder trasé- og andre grunnundersøkelser.
 
-*Endret ved forskrift [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved forskrift [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 8. Krav ved gjennomføring av seismisk undersøkelse
 
@@ -146,7 +146,7 @@ Ved oppstart av seismisk undersøkelse skal det gjøres en gradvis oppstart av l
 
 Fartøy som foretar seismisk undersøkelse, skal holde forsvarlig avstand til fartøy som driver fiske og til faststående og flytende fiskeredskap. Særlig aktsomhet skal utvises når større ansamlinger av fiskefartøy observeres.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 8a. Følgefartøy ved geofysiske undersøkelser
 
@@ -164,7 +164,7 @@ Den fiskerikyndige skal ha en rådgivende funksjon for undersøkelsen innenfor s
 
 Rettighetshaver og den som står for driften av fartøyet skal gjøre relevant regelverk, dokumenter og data tilgjengelig for den fiskerikyndige. Regelverk og dokumenter skal foreligge på både norsk og engelsk. Det skal også legges til rette for at den fiskerikyndige har tilgang til internett og andre nødvendige hjelpemidler.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 10. Posisjonsrapportering i forbindelse med geofysisk undersøkelse
 
@@ -196,7 +196,7 @@ Den fiskerikyndige skal føre separat logg etter fastsatt mal for hver undersøk
 
 Den fiskerikyndige har plikt til å gjøre seg kjent med innholdet i undersøkelses- eller utvinningstillatelsen og melding om undersøkelsen etter [§ 6](for-2017-12-13-2004-ressursforskriften.md) i denne forskrift. Manual med informasjon for den fiskerikyndige fastsettes av Sokkeldirektoratet og skal medbringes under hvert oppdrag.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 12. Traséundersøkelser og andre grunnundersøkelser
 
@@ -222,7 +222,7 @@ Leteboring krever tillatelse fra Sokkeldirektoratet. For letebrønner og utvinni
 
 For utvinningsbrønner og andre brønner skal boreprogram sendes Sokkeldirektoratet senest to virkedager før planlagt borestart.
 
-*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 14. (Opphevet)
 
@@ -249,7 +249,7 @@ h. I forbindelse med formasjonstesting og formasjonstestlogging skal det tas væ
 i. I alle brønner/brønnbaner skal det tas nødvendige brønnlogger.
 j. I letebrønner bør det tas formasjonstestlogger som fastslår trykkgradient og type væsker i en formasjon samt formasjonens evne til å produsere.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 17. Informasjon om formasjonstest
 
@@ -267,7 +267,7 @@ Rettighetshaver skal daglig rapportere bore- og brønnaktiviteter til Sokkeldire
 
 Petroleumsressursene skal klassifiseres i henhold til Sokkeldirektoratets ressursklassifikasjonssystem.
 
-*Endre ved forskrift [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endre ved forskrift [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Oppheves** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 20. Betegnelse på funn
 
@@ -384,7 +384,7 @@ c. Væskeprøver leveres i 0,6–0,7 liter aluminiumsflasker med skrukork og pak
 d. Borekaksprøver pakkes i tette poser av god kvalitet, eller i høytetthets polyetylen-beholdere (HDPE-beholdere). Hver enkelt prøve skal merkes godt. HDPE-beholdere skal benyttes til uvaskede prøver fra intervaller med oljebasert borevæske. De pakkede prøvene leveres i kasser med følgende utvendige mål: høyde 14 cm, bredde 27 cm, lengde 90–110 cm.
 e. Konvensjonelle kjerner leveres i solide, formstabile kasser, med følgende utvendige mål: høyde 10 cm, bredde 40 cm, lengde 90–110 cm.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 30. Brønndata
 
@@ -432,7 +432,7 @@ Rettighetshaver skal sende Sokkeldirektoratet opplysninger om produksjon per kal
 
 Ved varsling og rapportering til Sokkeldirektoratet i henhold til [petroleumsforskriften § 79a](for-1997-06-27-653-forskrift-til-petroleumsloven.md) kan Sokkeldirektoratet kreve ytterligere opplysninger når dette anses nødvendig.
 
-*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 37. Uttak fra Sokkeldirektoratets geologiske prøvemateriale
 
@@ -440,7 +440,7 @@ Sokkeldirektoratet kan, etter søknad, gi rett til uttak av geologisk prøvemate
 
 Den som får utlevert geologisk prøvemateriale skal, innen seks måneder etter uttak, sende Sokkeldirektoratet fullstendig sluttrapport og analyseresultater fra alle studier, samt ett sett produserte tynnslip, mikropaleontologiske og palynologiske preparater.
 
-*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved forskrifter [16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](https://lovdata.no/forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ## Kapittel 5. Alminnelige bestemmelser
 
@@ -450,16 +450,16 @@ Sokkeldirektoratet fører tilsyn med at bestemmelsene som er gitt i denne forskr
 
 Sokkeldirektoratet kan fatte nødvendige enkeltvedtak for å gjennomføre bestemmelsene i denne forskriften.
 
-*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 37), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 37), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 39. Dispensasjon
 
 Sokkeldirektoratet kan i særlige tilfeller dispensere fra bestemmelsene i denne forskriften.
 
-*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 38), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024).*
+*Endret ved [forskrifter 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 38), [19 des 2023 nr. 2181](https://lovdata.no/forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*
 
 ### § 40. Ikrafttredelse mv.
 
 Denne forskrift trer i kraft 1. januar 2018. Fra samme tid oppheves [forskrift 18. juni 2001 nr. 749 for ressursforvaltning i petroleumsvirksomheten](https://lovdata.no/forskrift/2001-06-18-749).
 
-*Endret ved [forskrift 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 39).*
+*Endret ved [forskrift 16 des 2020 nr. 2948](https://lovdata.no/forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 39). **Endres** ved forskrift [18 des 2026 nr. 3139](https://lovdata.no/forskrift/2026-12-18-3139) (i kraft 1 jan 2027).*

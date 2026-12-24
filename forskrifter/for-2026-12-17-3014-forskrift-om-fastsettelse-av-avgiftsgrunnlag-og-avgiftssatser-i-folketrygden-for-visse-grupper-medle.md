@@ -62,7 +62,7 @@ Kapitlet gjelder uten hensyn til om vedkommende er skattepliktig til Norge og ut
 
 ### § 3-2. Avgiftssatser
 
-For medlem i trygden som nevnt i [§ 3-1](https://lovdata.no/forskrift/2026-12-17-3014/§3-1) fastsettes følgende avgifter til folketrygden for 2027:
+For medlem i trygden som nevnt i [§ 3-1](for-2026-12-17-3014-forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medle.md) fastsettes følgende avgifter til folketrygden for 2027:
 
 a. 5,1 prosent av pensjonsgivende inntekt for den som er medlem i trygden med rett til ytelser etter lovens [kapittel 5](../lover/lov-1997-02-28-19-folketrygdloven.md) og [7](../lover/lov-1997-02-28-19-folketrygdloven.md) og [§ 14-17](../lover/lov-1997-02-28-19-folketrygdloven.md) (engangsstønad ved fødsel og adopsjon).
 b. 4,2 prosent av pensjonsgivende inntekt for den som er medlem i trygden med rett til ytelser etter lovens [kapittel 4](../lover/lov-1997-02-28-19-folketrygdloven.md), [6](../lover/lov-1997-02-28-19-folketrygdloven.md), [10](../lover/lov-1997-02-28-19-folketrygdloven.md) til [12](../lover/lov-1997-02-28-19-folketrygdloven.md), [15](../lover/lov-1997-02-28-19-folketrygdloven.md), [17](../lover/lov-1997-02-28-19-folketrygdloven.md) til [20](../lover/lov-1997-02-28-19-folketrygdloven.md).
@@ -75,11 +75,11 @@ Dersom Arbeids- og velferdsdirektoratet i medhold av [folketrygdloven § 2-9 ann
 a. 1,2 prosent av pensjonsgivende inntekt for sykepenger og foreldre- og svangerskapspenger etter [lovens kapittel 8](../lover/lov-1997-02-28-19-folketrygdloven.md) og [14](../lover/lov-1997-02-28-19-folketrygdloven.md).
 b. 0,2 prosent av pensjonsgivende inntekt for ytelser ved yrkesskade etter [lovens kapittel 13](../lover/lov-1997-02-28-19-folketrygdloven.md).
 
-Avgiftssatsene i denne paragrafen får ikke anvendelse for pensjonsgivende inntekt som medlemmet har av annet lønnet arbeid eller selvstendig virksomhet enn nevnt i [§ 3-1](https://lovdata.no/forskrift/2026-12-17-3014/§3-1).
+Avgiftssatsene i denne paragrafen får ikke anvendelse for pensjonsgivende inntekt som medlemmet har av annet lønnet arbeid eller selvstendig virksomhet enn nevnt i [§ 3-1](for-2026-12-17-3014-forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medle.md).
 
 ### § 3-3. Unntak
 
-Dersom medlemmet vil kunne få en lavere avgift i medhold av [kapittel 2](https://lovdata.no/forskrift/2026-12-17-3014/kap2), skal den laveste avgiften legges til grunn.
+Dersom medlemmet vil kunne få en lavere avgift i medhold av [kapittel 2](for-2026-12-17-3014-forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medle.md), skal den laveste avgiften legges til grunn.
 
 ## Kapittel 4. Avgifter for arbeidstakere utsendt til Norge fra Amerikas forente stater, Canada og Sør-Korea
 
@@ -99,7 +99,7 @@ Trygdeavgiften fastsettes til lav sats (5,1 prosent) av personinntekt som nevnt 
 
 ### § 4-3. Arbeidsgiveravgift
 
-Dersom det for arbeidstakere nevnt i [§ 4-1](https://lovdata.no/forskrift/2026-12-17-3014/§4-1) foreligger plikt til å betale arbeidsgiveravgift etter [folketrygdloven § 23-2](../lover/lov-1997-02-28-19-folketrygdloven.md), fastsettes denne avgiften til 7,0 prosent. Arbeidsgiveravgiften innkreves av skattemyndighetene.
+Dersom det for arbeidstakere nevnt i [§ 4-1](for-2026-12-17-3014-forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medle.md) foreligger plikt til å betale arbeidsgiveravgift etter [folketrygdloven § 23-2](../lover/lov-1997-02-28-19-folketrygdloven.md), fastsettes denne avgiften til 7,0 prosent. Arbeidsgiveravgiften innkreves av skattemyndighetene.
 
 ## Kapittel 5. Ikrafttredelse
 

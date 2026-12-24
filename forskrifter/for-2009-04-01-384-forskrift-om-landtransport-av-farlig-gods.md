@@ -13,7 +13,7 @@
 - **Endrer:** forskrift 01.12.2006 nr. 1331
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-02-01 (EØS-henvisningsfeltet)
-- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 1. april 2009 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 5 femte ledd, § 6 fjerde ledd, § 11 tredje ledd, § 22 tredje ledd og § 43 bokstav d, jf. delegeringsvedtak 1. september 2003 nr. 1161. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 17d (direktiv (EU) 2022/1999) og nr. 13c (direktiv 2008/68/EF endret ved direktiv 2010/61/EU, direktiv 2012/45/EU, direktiv 2014/103/EU, direktiv (EU) 2016/2309, direktiv (EU) 2018/217, direktiv (EU) 2018/1846, direktiv (EU) 2020/1833, direktiv (EU) 2022/2407 og direktiv (EU) 2025/149). Endret ved forskrifter 16 mars 2010 nr. 394, 13 jan 2014 nr. 26, 27 april 2016 nr. 433, 14 nov 2016 nr. 1311, 17 okt 2017 nr. 1625, 22 nov 2018 nr. 1733, 16 jan 2019 nr. 21, 16 mai 2022 nr. 859 (i kraft 1 juli 2022), 1 sep 2022 nr. 1531, 18 okt 2023 nr. 1647 (EØS-henvisningsfeltet), 26 sep 2024 nr. 2299 (EØS-henvisningsfeltet), 26 sep 2024 nr. 2300, 27 juni 2025 nr. 1356 (EØS-henvisningsfeltet). Rettelser: 17.04.2015 (EØS-henvisningsfeltet), 04.11.2018 (EØS-henvisningsfeltet), 04.09.2019 (EØS-henvisningsfeltet), 01.02.2021 (EØS-henvisningsfeltet).
+- **Merknad:** Hjemmel: Fastsatt av Direktoratet for samfunnssikkerhet og beredskap 1. april 2009 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 5 femte ledd, § 6 fjerde ledd, § 11 tredje ledd, § 22 tredje ledd og § 43 bokstav d, jf. delegeringsvedtak 1. september 2003 nr. 1161. EØS-henvisninger: EØS-avtalen vedlegg XIII nr. 17d (direktiv (EU) 2022/1999) og nr. 13c (direktiv 2008/68/EF endret ved direktiv 2010/61/EU, direktiv 2012/45/EU, direktiv 2014/103/EU, direktiv (EU) 2016/2309, direktiv (EU) 2018/217, direktiv (EU) 2018/1846, direktiv (EU) 2020/1833, direktiv (EU) 2022/2407 og direktiv (EU) 2025/149). Endret ved forskrifter 16 mars 2010 nr. 394, 13 jan 2014 nr. 26, 27 april 2016 nr. 433, 14 nov 2016 nr. 1311, 17 okt 2017 nr. 1625, 22 nov 2018 nr. 1733, 16 jan 2019 nr. 21, 16 mai 2022 nr. 859 (i kraft 1 juli 2022), 1 sep 2022 nr. 1531, 18 okt 2023 nr. 1647 (EØS-henvisningsfeltet), 26 sep 2024 nr. 2299 (EØS-henvisningsfeltet), 26 sep 2024 nr. 2300, 27 juni 2025 nr. 1356 (EØS-henvisningsfeltet). Endres ved forskrift 21 des 2026 nr. 3147 (i kraft 1 jan 2027). Rettelser: 17.04.2015 (EØS-henvisningsfeltet), 04.11.2018 (EØS-henvisningsfeltet), 04.09.2019 (EØS-henvisningsfeltet), 01.02.2021 (EØS-henvisningsfeltet).
 - **Kilde:** <https://lovdata.no/forskrift/2009-04-01-384>
 
 ## Kapittel 1 – Innledende bestemmelser
@@ -36,7 +36,7 @@ c. militær transport av eksplosive stoffer og gjenstander i klasse 1, samt tran
 d. politiets transport av farlig gods ved kontroll og annen myndighetsutøvelse
 e. tollvesenets transport av farlig gods ved kontroll og annen myndighetsutøvelse.
 
-*Endret ved [forskrifter 14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019).*
+*Endret ved [forskrifter 14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](https://lovdata.no/forskrift/2026-12-21-3147) (i kraft 1 jan 2027).*
 
 ### § 3. Definisjoner
 
@@ -69,7 +69,7 @@ klasser:
 
 *Tom, ikke rengjort tank* – tank, inklusiv stasjonær tank, som inneholder mindre væske eller gass i væskefase enn 15 prosent av tankens volum, og maksimalt 1500 kg.
 
-*Endret ved [forskrifter 13 jan 2014 nr. 26](https://lovdata.no/forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019).*
+*Endret ved [forskrifter 13 jan 2014 nr. 26](https://lovdata.no/forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](https://lovdata.no/forskrift/2026-12-21-3147) (i kraft 1 jan 2027).*
 
 ## Kapittel 2 – Alminnelige bestemmelser
 

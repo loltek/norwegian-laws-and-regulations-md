@@ -26,7 +26,7 @@ Hovedområder skal avskilles med brann- og eksplosjonsskiller for å forhindre e
 
 Fjerde ledd nåværende tredje punktum slettes. Fjerde ledd nåværende fjerde punktum blir tredje punktum.
 
-Ny § 10b skal lyde:
+Ny [§ 10b](for-2010-04-29-634-innretningsforskriften.md) skal lyde:
 
 **§ 10b. Industrielle IKT-systemer**
 

@@ -18,7 +18,7 @@ I [forskrift 13. juni 2022 nr. 1005 om tilsynsrådet for tvangsreturer og utlend
 [§ 1 første ledd bokstav a](for-2022-06-13-1005-forskrift-om-tilsynsraadet-for-tvangsreturer-og-utlendingsinternatet.md) og [b](for-2022-06-13-1005-forskrift-om-tilsynsraadet-for-tvangsreturer-og-utlendingsinternatet.md) skal lyde:
 
 a. driften av statens utlendingsinternat og særskilt tilrettelagte innkvarteringssteder
-b. at behandlingen av utlendinger som oppholder seg på steder som nevnt i bokstav a er i samsvar med [utlendingsloven §§ 107](../lover/lov-2008-05-15-35-utlendingsloven.md) til [107i](../lover/lov-2008-05-15-35-utlendingsloven.md) og [forskrift om statens utlendingsinternat](https://lovdata.no/forskrift/2026-12-18-3069)
+b. at behandlingen av utlendinger som oppholder seg på steder som nevnt i bokstav a er i samsvar med [utlendingsloven §§ 107](../lover/lov-2008-05-15-35-utlendingsloven.md) til [107i](../lover/lov-2008-05-15-35-utlendingsloven.md) og [forskrift om statens utlendingsinternat](for-2026-12-18-3069-forskrift-om-statens-utlendingsinternat.md)
 
 [§ 9 første ledd](for-2022-06-13-1005-forskrift-om-tilsynsraadet-for-tvangsreturer-og-utlendingsinternatet.md) skal lyde:
 

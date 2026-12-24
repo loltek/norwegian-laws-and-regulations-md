@@ -265,7 +265,7 @@ Bestemmelsene i [§ 10-1-2](for-2006-09-07-1062-forskrift-til-regnskapsloven.md)
 
 Bestemmelsene i [§ 10-1-2](for-2006-09-07-1062-forskrift-til-regnskapsloven.md) og [§ 10-1-3](for-2006-09-07-1062-forskrift-til-regnskapsloven.md) gjelder uavhengig av om virksomhet som nevnt i første ledd er unntatt fra skatteplikt til Norge i henhold til skatteavtale med annen stat.
 
-*Endret ved [forskrift 21 des 2007 nr. 1768](https://lovdata.no/forskrift/2007-12-21-1768) (i kraft 1 jan 2008). **Endres** ved forskrift [18 des 2026 nr. 3075](https://lovdata.no/forskrift/2026-12-18-3075) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 21 des 2007 nr. 1768](https://lovdata.no/forskrift/2007-12-21-1768) (i kraft 1 jan 2008). **Endres** ved forskrift [18 des 2026 nr. 3075](for-2026-12-18-3075-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-regnskapsloven-av-17-juli-1998.md) (i kraft 1 jan 2027).*
 
 ### § 10-1-2. Regnskapsplikt mv. for regnskapspliktige nevnt i [§ 10-1-1](for-2006-09-07-1062-forskrift-til-regnskapsloven.md)
 

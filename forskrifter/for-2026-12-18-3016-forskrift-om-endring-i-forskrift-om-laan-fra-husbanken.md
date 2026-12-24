@@ -65,7 +65,7 @@ Boligen skal være egnet for husstanden, nøktern og rimelig sammenliknet med pr
 
 Departementet kan gi ytterligere føringer for tildeling av startlånet.
 
-Ny § 5-5 skal lyde:
+Ny [§ 5-5](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-5. Nedbetalingsvilkår**
 
@@ -90,7 +90,7 @@ Vilkåret i bokstav a kan fravikes dersom husstanden har barn eller står i fare
 
 For startlån står kommunen fritt til å tilby gunstigere nedbetalingsvilkår i sine videreutlån enn lånevilkårene kommunen har for sine innlån fra Husbanken, så lenge kommunens nedbetalingsvilkår er i tråd med forskriften. Slike avtaler endrer ikke lånevilkårene som gjelder mellom kommunen og Husbanken.
 
-Ny § 5-6 skal lyde:
+Ny [§ 5-6](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-6. Virkemidler ved betalingsproblemer**
 
@@ -98,7 +98,7 @@ Kommunen kan fravike rente- og avdragsvilkårene på utbetalte lån i individuel
 
 For lånekunder med midlertidige betalingsvansker, kan kommuner gjøre om renter for inntil 2,5 år til tilleggslån. Rente- og avdragsvilkårene for tilleggslånet er de samme som for hovedlånet. Ved utsettelse av rente- og avdragsinnbetalinger skal lånet inklusive eventuelle tilleggslån være tilstrekkelig sikret. I særlige tilfeller kan kravet om tilstrekkelig pantesikkerhet fravikes.
 
-Ny § 5-7 skal lyde:
+Ny [§ 5-7](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-7. Sikkerhet for lånet og dekning av tap**
 
@@ -108,7 +108,7 @@ Ved startlån til oppføring av en bolig i et område av landet der private kred
 
 Kommunene har tapsrisikoen for de første 25 prosent av gjenstående hovedstol samt forfalte renter og omkostninger før realisering av pant. Staten har tapsrisikoen for et eventuelt restbeløp etter realisering av pantet.
 
-Ny § 5-8 skal lyde:
+Ny [§ 5-8](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-8. Beregning av renter og gebyrer**
 
@@ -118,7 +118,7 @@ Kommunen kan sette begrensninger på hvor ofte og hvor mange ganger en kunde kan
 
 Ved betalingsmislighold gjelder [lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m](../lover/lov-1976-12-17-100-forsinkelsesrenteloven.md). Kommunen kan begrense krav om forsinkelsesrenter på løpende og oppsagte lån.
 
-Ny § 5-9 skal lyde:
+Ny [§ 5-9](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-9. Over- og underkurs**
 
@@ -132,7 +132,7 @@ Ved førtidig tilbakebetaling av et lån skal det tas utgangspunkt i de tilbud f
 
 Ved overgang fra fast til flytende rente på et lån skal det tas utgangspunkt i de tilbud for årlige effektive renter for flytende og fast rente før gebyr, som på avtaletidspunktet vil være gjeldende renter fra første dag i neste måned.
 
-Ny § 5-10 skal lyde:
+Ny [§ 5-10](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-10. Søknadsløsning og dokumentasjon**
 
@@ -140,13 +140,13 @@ Ved søknad om startlån skal Husbankens søknadsløsning benyttes. Søkere som 
 
 Lånsøker dokumenterer at vilkårene for tildeling av startlån er oppfylt ved å vedlegge den dokumentasjonen som følger av søknadsløsningen.
 
-Ny § 5-11 skal lyde:
+Ny [§ 5-11](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-11. Forsøk**
 
 Husbanken og kommunen kan i forsøk godkjent etter [§ 1-3](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) gjøre avvik fra bestemmelser i denne forskriften. For aktuelle forsøkskommuner skal Husbanken spesifisere hvilke avvik som kan gjøres i hvert enkelt forsøk.
 
-Ny § 5-12 skal lyde:
+Ny [§ 5-12](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-12. Klageadgang**
 
@@ -154,7 +154,7 @@ Det er klageadgang etter [forvaltningslovens](../lover/lov-1967-02-10-forvaltnin
 
 Det er ikke klageadgang på Husbankens avgjørelse om startlån til kommuner.
 
-Ny § 5-13 skal lyde:
+Ny [§ 5-13](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-13. Oppfølging, kontroll og rapportering**
 
@@ -164,7 +164,7 @@ Kommunen kan be om ytterligere opplysninger som er nødvendig for å behandle s�
 
 Kommunene skal rapportere til Husbanken om bruken av midlene til startlån, i samsvar med bestemmelser fastsatt av Husbanken.
 
-Ny § 5-14 skal lyde:
+Ny [§ 5-14](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 5-14. Veileder**
 

@@ -61,4 +61,4 @@ Forskriften gjelder ikke dersom arbeidstaker samlet sett er omfattet av gunstige
 
 Forskriften trer i kraft 22. desember 2026.
 
-[Forskrift 21. oktober 2024 nr. 2533 om allmenngjøring av tariffavtale for jordbruks- og gartnerinæringene](for-2024-10-21-2533-forskrift-om-allmenngjoring-av-tariffavtale-for-jordbruks-og-gartnerinaeringene.md) oppheves samtidig med ikrafttredelse av denne forskrift.
+[Forskrift 21. oktober 2024 nr. 2533 om allmenngjøring av tariffavtale for jordbruks- og gartnerinæringene](https://lovdata.no/forskrift/2024-10-21-2533) oppheves samtidig med ikrafttredelse av denne forskrift.

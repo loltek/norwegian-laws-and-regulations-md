@@ -91,7 +91,7 @@ d. For søknader som gjelder utviklingstilskudd skal arbeid og avlevering knytte
 e. For søknader som gjelder utviklingstilskudd til dokumentarserier etter [§ 3-6](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) skal søker ha en intensjonsavtale (LOI) fra tv-kanal/nett-tv.
 f. For søknader som gjelder produksjonstilskudd skal prosjektet etterleve nordisk standard for bærekraft (NES). Kravet gjelder ikke dersom prosjektets produksjonsbudsjett er lavere enn 1 million kroner på søknadstidspunktet.
 
-Ny § 3-3a skal lyde:
+Ny [§ 3-3a](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) skal lyde:
 
 **§ 3-3a. Rettigheter til verket**
 

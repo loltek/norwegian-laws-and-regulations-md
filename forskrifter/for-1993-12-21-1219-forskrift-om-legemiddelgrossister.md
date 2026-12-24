@@ -117,7 +117,7 @@ Direktoratet for medisinske produkter kan gi dispensasjon fra krav som følger a
 
 Direktoratet for medisinske produkter fører tilsyn med legemiddelgrossisters oppfyllelse av bestemmelsen.
 
-*Endret ved [forskrifter 27 des 2000 nr. 1578](https://lovdata.no/forskrift/2000-12-27-1578) (i kraft 1 jan 2001), [23 sep 2015 nr. 1096](https://lovdata.no/forskrift/2015-09-23-1096) (i kraft 1 jan 2016), [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 15 des 2023, se forskriften del III tredje ledd for overgangsregel), [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 1 jan 2024, se forskriftens del III annet ledd). **Endres** ved forskrifter [17 des 2026 nr. 3010](https://lovdata.no/forskrift/2026-12-17-3010) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 27 des 2000 nr. 1578](https://lovdata.no/forskrift/2000-12-27-1578) (i kraft 1 jan 2001), [23 sep 2015 nr. 1096](https://lovdata.no/forskrift/2015-09-23-1096) (i kraft 1 jan 2016), [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 15 des 2023, se forskriften del III tredje ledd for overgangsregel), [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 1 jan 2024, se forskriftens del III annet ledd). **Endres** ved forskrifter [17 des 2026 nr. 3010](for-2026-12-17-3010-forskrift-om-endring-i-forskrift-om-grossistvirksomhet-med-legemidler-grossistforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 5a.
 
@@ -139,7 +139,7 @@ Kompensasjon utbetales månedlig basert på rapportert lagerbeholdning fra legem
 
 Direktoratet for medisinske produkter forvalter kompensasjonsordningen.
 
-*Tilføyd ved forskrift [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 15 aug 2024), endret ved forskrift [30 aug 2024 nr. 2075](https://lovdata.no/forskrift/2024-08-30-2075) (i kraft 1 sep 2024). **Endres** ved forskrifter [17 des 2026 nr. 3010](https://lovdata.no/forskrift/2026-12-17-3010) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 15 aug 2024), endret ved forskrift [30 aug 2024 nr. 2075](https://lovdata.no/forskrift/2024-08-30-2075) (i kraft 1 sep 2024). **Endres** ved forskrifter [17 des 2026 nr. 3010](for-2026-12-17-3010-forskrift-om-endring-i-forskrift-om-grossistvirksomhet-med-legemidler-grossistforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 6.
 
@@ -583,4 +583,4 @@ Denne forskrift, unntatt [§ 3](for-1993-12-21-1219-forskrift-om-legemiddelgross
 | R03BB01 | Ipratropiumbromid | Inhalasjon | 3 |
 | S01 | Glaukommidler | Øyedråper | 3 |
 
-*Tilføyd ved [forskrift 23 sep 2015 nr. 1096](https://lovdata.no/forskrift/2015-09-23-1096) (i kraft 1 jan 2016), endret ved [forskrifter 3 mars 2020 nr. 226](https://lovdata.no/forskrift/2020-03-03-226), [27 april 2020 nr. 891](https://lovdata.no/forskrift/2020-04-27-891) (i kraft 1 mai 2020), [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 15 des 2023), [18 sep 2026 nr. 1835](https://lovdata.no/forskrift/2026-09-18-1835). **Endres** ved forskrifter [17 des 2026 nr. 3010](https://lovdata.no/forskrift/2026-12-17-3010) (i kraft 1 jan 2027). **Endres** ved forskrift [18 sep 2026 nr. 1835](https://lovdata.no/forskrift/2026-09-18-1835) (i kraft 16 jan 2027).*
+*Tilføyd ved [forskrift 23 sep 2015 nr. 1096](https://lovdata.no/forskrift/2015-09-23-1096) (i kraft 1 jan 2016), endret ved [forskrifter 3 mars 2020 nr. 226](https://lovdata.no/forskrift/2020-03-03-226), [27 april 2020 nr. 891](https://lovdata.no/forskrift/2020-04-27-891) (i kraft 1 mai 2020), [14 des 2023 nr. 2059](https://lovdata.no/forskrift/2023-12-14-2059) (i kraft 15 des 2023), [18 sep 2026 nr. 1835](https://lovdata.no/forskrift/2026-09-18-1835). **Endres** ved forskrifter [17 des 2026 nr. 3010](for-2026-12-17-3010-forskrift-om-endring-i-forskrift-om-grossistvirksomhet-med-legemidler-grossistforskriften.md) (i kraft 1 jan 2027). **Endres** ved forskrift [18 sep 2026 nr. 1835](https://lovdata.no/forskrift/2026-09-18-1835) (i kraft 16 jan 2027).*

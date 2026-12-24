@@ -5,8 +5,10 @@
 - **Departement:** Digitaliserings- og forvaltningsdepartementet
 - **Etat:** Avdeling for digitaliseringspolitikk
 - **Kunngjort:** 2025-10-08 14:30
-- **I kraft fra:** Departementet bestemmer
-- **Merknad:** Hjemmel: Fastsatt av Digitaliserings- og forvaltningsdepartementet 25. september 2025 til gjennomføring av Stortingets budsjettvedtak.
+- **I kraft fra:** 2026-12-16
+- **Siste endring i kraft:** 2026-12-16
+- **Sist endret ved:** forskrift 16.12.2026 nr. 3082
+- **Merknad:** Hjemmel: Fastsatt av Digitaliserings- og forvaltningsdepartementet 25. september 2025 til gjennomføring av Stortingets budsjettvedtak. Endret ved forskrift 16 des 2026 nr. 3082 (ikrafttredelse).
 - **Kilde:** <https://lovdata.no/forskrift/2025-09-25-1997>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -158,4 +160,8 @@ Nasjonal kommunikasjonsmyndighet skal rapportere årlig til Digitaliserings- og 
 
 ### § 19. Ikrafttredelse
 
-Forskriften gjelder fra den tid departementet bestemmer.
+Forskriften gjelder fra den tid departementet bestemmer.[1]
+
+## Fotnoter
+
+**1.** Fra 16. desember 2026 jf. vedtak [16 des 2026 nr. 3082](https://lovdata.no/forskrift/2026-12-16-3082).

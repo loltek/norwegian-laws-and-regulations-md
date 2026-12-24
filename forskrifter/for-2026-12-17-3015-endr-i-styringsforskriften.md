@@ -28,7 +28,7 @@ Tredje ledd ny bokstav e skal lyde:
 
 a. før gjennomføring av metningsdykkeoperasjoner på landanlegg.
 
-Ny § 29a skal lyde:
+Ny [§ 29a](for-2010-04-29-611-styringsforskriften.md) skal lyde:
 
 **§ 29a. Varsling til sektorvist responsmiljø for digitale angrep og cyberhendelser**
 

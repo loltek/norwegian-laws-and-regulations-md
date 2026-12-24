@@ -155,7 +155,7 @@ Utstyr og sikkerhetssystemer som skal være i drift under unormale situasjoner, 
 
 ### § 10b. Industrielle IKT-systemer
 
-***Tilføyes** ved forskrift [17 des 2026 nr. 3066](https://lovdata.no/forskrift/2026-12-17-3066) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [17 des 2026 nr. 3066](for-2026-12-17-3066-endr-i-teknisk-og-operasjonell-forskrift.md) (i kraft 1 jan 2027).*
 
 ## Kapittel III. Utforming av områder, anlegg, systemer og utstyr
 
@@ -348,7 +348,7 @@ Nødavstengningssystemet skal utformes slik at det går til eller forblir i en s
 
 Det skal installeres nødavstengningsventiler som kan stanse hydrokarbon- og kjemikaliestrømmer til og fra landanlegget, og som isolerer brannområdene på landanlegget.
 
-***Endres** ved forskrift [17 des 2026 nr. 3066](https://lovdata.no/forskrift/2026-12-17-3066) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [17 des 2026 nr. 3066](for-2026-12-17-3066-endr-i-teknisk-og-operasjonell-forskrift.md) (i kraft 1 jan 2027).*
 
 ### § 33a. Kontroll- og overvåkingssystem
 
@@ -581,7 +581,7 @@ Det skal utarbeides en samlet plan for utføring av vedlikeholdsprogram og korri
 
 Det skal foreligge kriterier for setting av prioritet med tilhørende tidsfrister for utføring av de enkelte vedlikeholdsaktivitetene. Kriteriene skal ta hensyn til klassifiseringen som nevnt i [§ 59](for-2010-04-29-612-teknisk-og-operasjonell-forskrift.md).
 
-*Tilføyd ved forskrift [16 des 2020 nr. 2946](https://lovdata.no/forskrift/2020-12-16-2946) (i kraft 1 jan 2021). **Endres** ved forskrift [17 des 2026 nr. 3066](https://lovdata.no/forskrift/2026-12-17-3066) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2020 nr. 2946](https://lovdata.no/forskrift/2020-12-16-2946) (i kraft 1 jan 2021). **Endres** ved forskrift [17 des 2026 nr. 3066](for-2026-12-17-3066-endr-i-teknisk-og-operasjonell-forskrift.md) (i kraft 1 jan 2027).*
 
 ### § 59c. Vedlikeholdseffektivitet
 

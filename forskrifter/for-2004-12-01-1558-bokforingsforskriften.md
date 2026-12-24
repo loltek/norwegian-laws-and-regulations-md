@@ -992,7 +992,7 @@ Av dokumentasjonen skal det fremgå hvilke kvanta som er levert. Videre skal fre
 
 Dette delkapittelet gjelder for bokføringspliktige som nevnt i [bokføringsloven § 2](../lover/lov-2004-11-19-73-bokforingsloven.md), jf. [regnskapsloven § 1-2](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd nr. 13, som utøver eller deltar i virksomhet som er skattepliktig etter petroleumsskatteloven, med unntak av skattepliktige etter [petroleumsskatteloven § 3](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) og [§ 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md). Videre gjelder den bokføringspliktige som nevnt i [bokføringsloven § 2](../lover/lov-2004-11-19-73-bokforingsloven.md), jf. [regnskapsloven § 1-2](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd nr. 13, som ikke har varig tilknytning til riket.
 
-*Endret ved [forskrifter 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), [22 des 2014 nr. 1865](https://lovdata.no/forskrift/2014-12-22-1865) (i kraft 1 jan 2015). **Endres** ved forskrift [18 des 2026 nr. 3074](https://lovdata.no/forskrift/2026-12-18-3074) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), [22 des 2014 nr. 1865](https://lovdata.no/forskrift/2014-12-22-1865) (i kraft 1 jan 2015). **Endres** ved forskrift [18 des 2026 nr. 3074](for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven.md) (i kraft 1 jan 2027).*
 
 #### § 8-8-2. Bokføring
 
@@ -1022,7 +1022,7 @@ Dokumentasjon som nevnt i [§ 8-8-4](for-2004-12-01-1558-bokforingsforskriften.m
 
 Dette delkapittelet gjelder for bokføringspliktige som driver utvinning av undersjøiske petroleumsforekomster eller rørledningstransport i de områder som er nevnt i [petroleumsskatteloven § 1](../lover/lov-1975-06-13-35-petroleumsskatteloven.md).
 
-*Endret ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014). **Endres** ved forskrift [18 des 2026 nr. 3074](https://lovdata.no/forskrift/2026-12-18-3074) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014). **Endres** ved forskrift [18 des 2026 nr. 3074](for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven.md) (i kraft 1 jan 2027).*
 
 #### § 8-9-2. Bokføring
 

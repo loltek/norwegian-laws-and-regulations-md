@@ -200,7 +200,7 @@ c. oppgradering av eksisterende studentboliger.
 
 Startlån skal bidra til at personer med langvarige boligfinansieringsproblemer kan skaffe seg en egnet bolig og beholde den.
 
-***Endres** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-2. Hvem kan få startlån
 
@@ -210,7 +210,7 @@ Kommunen kan gi startlån til personer som ikke får lån eller tilstrekkelig l�
 
 Søkeren må ha evne til å betjene lånet over tid og fortsatt ha nødvendige midler igjen til livsopphold.
 
-***Endres** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-3. Hva det kan gis lån til
 
@@ -225,7 +225,7 @@ Boligen skal være egnet for husstanden, nøktern og rimelig sammenliknet med pr
 
 Kommunen kan bruke startlånet til å fullfinansiere boligen eller som topplån der private eller Husbanken gir grunnfinansiering. Kommunen skal vurdere om samfinansiering kan oppnås.
 
-***Endres** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-4. Tildeling av startlån
 
@@ -243,47 +243,47 @@ d. lånet bidrar til bedre utnyttelse av kommunalt disponerte boliger.
 
 Departementet kan gi ytterligere føringer for tildeling av startlånet.
 
-***Endres** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-5. Nedbetalingsvilkår
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-6. Virkemidler ved betalingsproblemer
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-7. Sikkerhet for lånet og dekning av tap
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-8. Beregning av renter og gebyrer
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-9. Over- og underkurs
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-10. Søknadsløsning og dokumentasjon
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-11. Forsøk
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-12. Klageadgang
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-13. Oppfølging, kontroll og rapportering
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ### § 5-14. Veileder
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3016](https://lovdata.no/forskrift/2026-12-18-3016) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3016](for-2026-12-18-3016-forskrift-om-endring-i-forskrift-om-laan-fra-husbanken.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 6. Lån til barnehager
 

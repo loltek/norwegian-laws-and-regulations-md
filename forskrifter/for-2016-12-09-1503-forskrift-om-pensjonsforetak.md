@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 20.12.2023 nr. 2228 fra 2024-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-01-01 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 9. desember 2016 med hjemmel i lov 10. juni 2005 nr. 44 om forsikringsvirksomhet (forsikringsvirksomhetsloven) § 2-5, § 2-6 og § 3-9, jf. delegeringsvedtak 13. november 2015 nr. 1309 og lov 10. april 2015 nr. 17 om finansforetak og finanskonsern (finansforetaksloven) § 8-16, § 13-5 annet ledd, § 13-6 fjerde og syvende ledd, § 13-10 og § 14-16 første og tredje ledd. EØS-henvisninger: EØS-avtalen vedlegg IX (direktiv (EU) 2016/2341). Endret ved forskrifter 8 juni 2018 nr. 838, 22 des 2021 nr. 3894 (i kraft 1 jan 2022), 22 juni 2022 nr. 1139 (i kraft 1 jan 2023), 20 des 2023 nr. 2228 (i kraft 1 jan 2024). Rettet 01.01.2022 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 9. desember 2016 med hjemmel i lov 10. juni 2005 nr. 44 om forsikringsvirksomhet (forsikringsvirksomhetsloven) § 2-5, § 2-6 og § 3-9, jf. delegeringsvedtak 13. november 2015 nr. 1309 og lov 10. april 2015 nr. 17 om finansforetak og finanskonsern (finansforetaksloven) § 8-16, § 13-5 annet ledd, § 13-6 fjerde og syvende ledd, § 13-10 og § 14-16 første og tredje ledd. EØS-henvisninger: EØS-avtalen vedlegg IX (direktiv (EU) 2016/2341). Endret ved forskrifter 8 juni 2018 nr. 838, 22 des 2021 nr. 3894 (i kraft 1 jan 2022), 22 juni 2022 nr. 1139 (i kraft 1 jan 2023), 20 des 2023 nr. 2228 (i kraft 1 jan 2024). Endres ved forskrift 18 des 2026 nr. 3087 (i kraft 1 jan 2027). Rettet 01.01.2022 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2016-12-09-1503>
 
 ## Kapittel 1. Alminnelige bestemmelser
@@ -373,7 +373,7 @@ Aktuarfunksjonen skal også påse at tilordning av avkastning og overskudd ved f
 
 Finanstilsynet kan ved enkeltvedtak unnta pensjonsforetak som forvalter pensjonsordninger med færre enn 100 medlemmer fra kravet om uavhengig kontrollfunksjon for internrevisjon i [finansforetaksloven § 8-16](../lover/lov-2015-04-10-17-finansforetaksloven.md) og [§ 13-5](../lover/lov-2015-04-10-17-finansforetaksloven.md) annet ledd og forskrifter om internrevisjonsfunksjon gitt i medhold av bestemmelsene.
 
-*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023).*
+*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
 
 ### § 28. Egenvurdering av risiko
 

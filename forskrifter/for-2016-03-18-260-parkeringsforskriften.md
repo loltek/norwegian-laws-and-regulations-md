@@ -394,7 +394,7 @@ Satsene reguleres hvert femte år i takt med endringer i konsumprisindeksen.
 
 Ved overtredelse av vilkårene for avgiftsparkering i over tre døgn skal kontrollsanksjonen settes til prisen for den parkeringstid som er benyttet i tillegg til det beløp som fremkommer i første til tredje ledd.
 
-*Endret ved forskrifter [8 des 2021 nr. 3424](https://lovdata.no/forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](https://lovdata.no/forskrift/2023-11-24-1950) (i kraft 4 des 2023). **Endres** ved forskrift [16 des 2026 nr. 3064](https://lovdata.no/forskrift/2026-12-16-3064) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 des 2021 nr. 3424](https://lovdata.no/forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](https://lovdata.no/forskrift/2023-11-24-1950) (i kraft 4 des 2023). **Endres** ved forskrift [16 des 2026 nr. 3064](for-2026-12-16-3064-endr-i-parkeringsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 37. Betalingsansvar og kontrollsanksjonens lovlighet
 

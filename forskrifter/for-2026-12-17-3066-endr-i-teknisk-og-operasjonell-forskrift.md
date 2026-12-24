@@ -16,7 +16,7 @@
 
 I [forskrift 29. april 2010 nr. 612 om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (teknisk og operasjonell forskrift)](for-2010-04-29-612-teknisk-og-operasjonell-forskrift.md) gjøres følgende endringer:
 
-Ny § 10b skal lyde:
+Ny [§ 10b](for-2010-04-29-612-teknisk-og-operasjonell-forskrift.md) skal lyde:
 
 **§ 10b. Industrielle IKT-systemer**
 

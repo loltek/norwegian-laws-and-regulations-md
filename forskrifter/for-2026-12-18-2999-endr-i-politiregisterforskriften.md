@@ -16,7 +16,7 @@
 
 I [forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten](for-2013-09-20-1097-politiregisterforskriften.md) gjøres følgende endringer:
 
-Ny § 1-5 skal lyde:
+Ny [§ 1-5](for-2013-09-20-1097-politiregisterforskriften.md) skal lyde:
 
 **§ 1-5. Testing og utvikling av informasjonssystemer**
 

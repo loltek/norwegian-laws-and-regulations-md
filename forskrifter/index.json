@@ -1,5 +1,5 @@
 {
-  "count": 5304,
+  "count": 5324,
   "documents": [
     {
       "based_on": [
@@ -15648,7 +15648,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-1997-03-11-220",
-      "last_updated": "2020-04-07",
+      "last_updated": "2026-12-21",
       "legal_area": "",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "forskrifter/for-1997-03-11-220-yrkessykdomsforskriften.md",
@@ -35367,7 +35367,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2007-12-04-1353",
-      "last_updated": "2026-07-16",
+      "last_updated": "2026-12-18",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2007-12-04-1353-forskrift-om-flyselskaper-med-driftsforbud.md",
@@ -39466,7 +39466,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2009-10-15-1286",
-      "last_updated": "2026-11-16",
+      "last_updated": "2026-12-18",
       "legal_area": "",
       "ministry": "Arbeids- og inkluderingsdepartementet; Justis- og beredskapsdepartementet",
       "path": "forskrifter/for-2009-10-15-1286-utlendingsforskriften.md",
@@ -49358,32 +49358,6 @@
       "slug": "for-2014-02-05-107-partilovforskriften",
       "source_url": "https://lovdata.no/forskrift/2014-02-05-107",
       "title": "Forskrift om visse forhold vedrørende de politiske partiene (partilovforskriften)",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
-        "lov/2024-03-08-9/§2-6",
-        "lov/2024-03-08-9/§3-8",
-        "lov/2024-03-08-9/§8-1",
-        "lov/2024-03-08-9/§8-2",
-        "lov/2024-03-08-9/§8-3",
-        "lov/2024-03-08-9/§8-4",
-        "lov/2024-03-08-9/§8-5",
-        "lov/2024-03-08-9/§9-1",
-        "lov/2024-03-08-9/§9-2",
-        "lov/2024-03-08-9/§9-3",
-        "forskrift/2005-12-01-1392",
-        "forskrift/2017-01-06-13"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2014-02-12-130",
-      "last_updated": "2025-07-07",
-      "legal_area": "",
-      "ministry": "Kunnskapsdepartementet",
-      "path": "forskrifter/for-2014-02-12-130-forskrift-om-lokale-opptak-til-uio.md",
-      "slug": "for-2014-02-12-130-forskrift-om-lokale-opptak-til-uio",
-      "source_url": "https://lovdata.no/forskrift/2014-02-12-130",
-      "title": "Forskrift om lokale opptak til Universitetet i Oslo",
       "type": "regulation"
     },
     {
@@ -73967,7 +73941,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-633",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-633-dyreimportforskriften.md",
@@ -86476,7 +86450,7 @@
       "based_on": [],
       "category": "sf",
       "date_code": "FOR-2025-09-25-1997",
-      "last_updated": null,
+      "last_updated": "2026-12-16",
       "legal_area": "",
       "ministry": "Digitaliserings- og forvaltningsdepartementet",
       "path": "forskrifter/for-2025-09-25-1997-forskrift-om-innkjopsordning-for-funksjonell-internettilgang.md",
@@ -92539,7 +92513,7 @@
       ],
       "category": "del",
       "date_code": "FOR-2026-10-23-2117",
-      "last_updated": null,
+      "last_updated": "2026-12-21",
       "legal_area": "",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "forskrifter/for-2026-10-23-2117-delegering-av-kongens-myndighet-etter-grunnloven-21-for-saa-vidt-gjelder-konstitusjon-av-enkelte-emb.md",
@@ -94190,6 +94164,23 @@
     },
     {
       "based_on": [
+        "forskrift/1986-05-16-1094",
+        "forskrift/2015-05-19-541/§11",
+        "lov/1976-06-11-79/§8a"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-08-3138",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Klima- og miljødepartementet",
+      "path": "forskrifter/for-2026-12-08-3138-endr-i-deklareringsforskriften.md",
+      "slug": "for-2026-12-08-3138-endr-i-deklareringsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-08-3138",
+      "title": "Forskrift om endring i deklareringsforskriften (indeksregulering av gebyrsatser)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2008-06-06-37/§12",
         "lov/2008-06-06-37/§16",
         "lov/2008-06-06-37/§42",
@@ -95318,6 +95309,21 @@
     },
     {
       "based_on": [
+        "lov/2005-06-17-79/§26"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-14-3085",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-14-3085-forskrift-om-endring-i-forskrift-om-gebyr-og-avgift-i-forbindelse-med-akvakulturvirksomhet.md",
+      "slug": "for-2026-12-14-3085-forskrift-om-endring-i-forskrift-om-gebyr-og-avgift-i-forbindelse-med-akvakulturvirksomhet",
+      "source_url": "https://lovdata.no/forskrift/2026-12-14-3085",
+      "title": "Forskrift om endring i forskrift om gebyr og avgift i forbindelse med akvakulturvirksomhet",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2022-03-11-9/§5-11",
         "forskrift/2022-10-19-1761"
       ],
@@ -96284,6 +96290,27 @@
     },
     {
       "based_on": [
+        "lov/2024-03-08-9/§8-1",
+        "lov/2024-03-08-9/§8-2",
+        "lov/2024-03-08-9/§8-3",
+        "lov/2024-03-08-9/§8-4",
+        "lov/2024-03-08-9/§8-5",
+        "forskrift/2024-06-28-1392",
+        "forskrift/2017-01-06-13"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3106",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Landbruks- og matdepartementet",
+      "path": "forskrifter/for-2026-12-17-3106-forskrift-om-opptak-ved-universitetet-i-sorost-norge.md",
+      "slug": "for-2026-12-17-3106-forskrift-om-opptak-ved-universitetet-i-sorost-norge",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3106",
+      "title": "Forskrift om opptak ved Universitetet i Sørøst-Norge",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2010-05-28-16/§14"
       ],
       "category": "sf",
@@ -96498,6 +96525,373 @@
       "slug": "for-2026-12-18-3076-forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven",
       "source_url": "https://lovdata.no/forskrift/2026-12-18-3076",
       "title": "Forskrift om endring i forskrift til skatteforvaltningsloven",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2015-04-10-17/§1-7",
+        "lov/2015-04-10-17/§2-8a",
+        "lov/2015-04-10-17/§3-1",
+        "lov/2015-04-10-17/§5-2",
+        "lov/2015-04-10-17/§5-6",
+        "lov/2015-04-10-17/§6-2",
+        "lov/2015-04-10-17/§8-4",
+        "lov/2015-04-10-17/§8-9",
+        "lov/2015-04-10-17/§8-10",
+        "lov/2015-04-10-17/§8-14",
+        "lov/2015-04-10-17/§8-14a",
+        "lov/2015-04-10-17/§8-16",
+        "lov/2015-04-10-17/§12-1",
+        "lov/2015-04-10-17/§12-29",
+        "lov/2015-04-10-17/§13-6",
+        "lov/2015-04-10-17/§13-11b",
+        "lov/2015-04-10-17/§14-1",
+        "lov/2015-04-10-17/§14-3",
+        "lov/2015-04-10-17/§14-6",
+        "lov/2015-04-10-17/§14-18",
+        "lov/2015-04-10-17/§15-1",
+        "lov/2015-04-10-17/§22-2",
+        "lov/2015-04-10-17/§22-5",
+        "lov/2024-06-21-41/§1-3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3087",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md",
+      "slug": "for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3087",
+      "title": "Forskrift om endring i forskrift om finansforetak og finanskonsern og forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket mv.",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§3-4",
+        "lov/2024-03-08-9/§4-2",
+        "lov/2024-03-08-9/§10-6",
+        "lov/2024-03-08-9/§10-7",
+        "lov/2024-03-08-9/§11-1",
+        "lov/2024-03-08-9/§11-4",
+        "lov/2024-03-08-9/§11-6",
+        "lov/2024-03-08-9/§11-7"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3088",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md",
+      "slug": "for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3088",
+      "title": "Forskrift om studier og eksamener ved Universitetet i Oslo",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§3-4",
+        "lov/2024-03-08-9/§4-2",
+        "lov/2024-03-08-9/§13-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3090",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3090-forskrift-for-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-oslo.md",
+      "slug": "for-2026-12-18-3090-forskrift-for-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-oslo",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3090",
+      "title": "Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Oslo",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1999-03-26-14/§20-10"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3091",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-18-3091-forskrift-om-fastsetting-av-normpriser.md",
+      "slug": "for-2026-12-18-3091-forskrift-om-fastsetting-av-normpriser",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3091",
+      "title": "Forskrift om fastsetting av normpriser",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2007-01-26-4/§7",
+        "lov/2007-01-26-4/§10",
+        "lov/2007-01-26-4/§17"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3092",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md",
+      "slug": "for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3092",
+      "title": "Forskrift om endring i forskrift om krav til elektrisitetsmålere",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§8-1",
+        "lov/2024-03-08-9/§8-2",
+        "lov/2024-03-08-9/§8-3",
+        "forskrift/2017-01-06-13/§4-8",
+        "forskrift/2024-06-28-1392/§2-6",
+        "forskrift/2024-06-28-1392/§2-7",
+        "forskrift/2024-06-28-1392/§2-10"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3093",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3093-forskrift-om-lokale-opptak-til-universitetet-i-oslo.md",
+      "slug": "for-2026-12-18-3093-forskrift-om-lokale-opptak-til-universitetet-i-oslo",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3093",
+      "title": "Forskrift om lokale opptak til Universitetet i Oslo",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§13",
+        "lov/2008-06-06-37/§14",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3099",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-18-3099-forskrift-om-regulering-av-fisket-etter-sei-i-nordsjoen-og-skagerrak-i-2027.md",
+      "slug": "for-2026-12-18-3099-forskrift-om-regulering-av-fisket-etter-sei-i-nordsjoen-og-skagerrak-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3099",
+      "title": "Forskrift om regulering av fisket etter sei i Nordsjøen og Skagerrak i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-03-08-9/§3-4",
+        "lov/2024-03-08-9/§4-2",
+        "lov/2024-03-08-9/§13-1"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3107",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Kunnskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md",
+      "slug": "for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3107",
+      "title": "Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Oslo",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1997-06-19-82/§12",
+        "lov/2015-06-05-39/§14",
+        "forskrift/2020-10-09-2009"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3109",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-18-3109-endr-i-pass-og-id-kortforskriften.md",
+      "slug": "for-2026-12-18-3109-endr-i-pass-og-id-kortforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3109",
+      "title": "Forskrift om endring i forskrift om pass og nasjonalt ID-kort (pass- og ID-kortforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-10-16-1670"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3110",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-18-3110-forskrift-om-regulering-av-norske-fartoys-fiske-i-britisk-sone-i-2027.md",
+      "slug": "for-2026-12-18-3110-forskrift-om-regulering-av-norske-fartoys-fiske-i-britisk-sone-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3110",
+      "title": "Forskrift om regulering av norske fartøys fiske i britisk sone i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1996-11-29-72/§10-18",
+        "forskrift/1997-06-27-653/§6",
+        "forskrift/1997-06-27-653/§46",
+        "forskrift/1997-06-27-653/§47",
+        "forskrift/1997-06-27-653/§48",
+        "forskrift/1997-06-27-653/§53",
+        "forskrift/1997-06-27-653/§79",
+        "forskrift/1997-06-27-653/§86",
+        "forskrift/1991-10-04-1016"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3139",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Energidepartementet",
+      "path": "forskrifter/for-2026-12-18-3139-forskrift-om-endring-i-forskrift-om-ressursforvaltning-i-petroleumsvirksomheten.md",
+      "slug": "for-2026-12-18-3139-forskrift-om-endring-i-forskrift-om-ressursforvaltning-i-petroleumsvirksomheten",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3139",
+      "title": "Forskrift om endring i forskrift om ressursforvaltning i petroleumsvirksomheten",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2022-03-11-9/§6-1",
+        "forskrift/2022-10-19-1761"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3111",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-21-3111-tolltariffen-2027.md",
+      "slug": "for-2026-12-21-3111-tolltariffen-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3111",
+      "title": "Forskrift om klassifisering av varer (tolltariffen)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§8a",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§18",
+        "lov/2008-06-06-37/§22",
+        "lov/2008-06-06-37/§36",
+        "forskrift/2009-12-22-1745/§5",
+        "forskrift/2000-11-01-1701"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3121",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3121-forskrift-om-kvoter-i-jakt-paa-kystsel-i-2027.md",
+      "slug": "for-2026-12-21-3121-forskrift-om-kvoter-i-jakt-paa-kystsel-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3121",
+      "title": "Forskrift om kvoter i jakt på kystsel i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "forskrift/2026-11-12-2337",
+        "lov/2026-06-19-41/§1-6"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3140",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-21-3140-endr-i-midlertidigforskriften.md",
+      "slug": "for-2026-12-21-3140-endr-i-midlertidigforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3140",
+      "title": "Forskrift om endring i forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§16",
+        "forskrift/2021-12-23-3910/§74"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3142",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3142-endr-i-hostingsforskriften.md",
+      "slug": "for-2026-12-21-3142-endr-i-hostingsforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3142",
+      "title": "Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2002-06-14-20/§5",
+        "lov/2002-06-14-20/§6",
+        "lov/2002-06-14-20/§11",
+        "lov/2002-06-14-20/§22",
+        "lov/2002-06-14-20/§43",
+        "forskrift/2003-09-01-1161"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3147",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Justis- og beredskapsdepartementet",
+      "path": "forskrifter/for-2026-12-21-3147-forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods.md",
+      "slug": "for-2026-12-21-3147-forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3147",
+      "title": "Forskrift om endring i forskrift om landtransport av farlig gods",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1999-03-26-15/§21",
+        "lov/1999-03-26-15/§28",
+        "lov/1999-03-26-15/§29",
+        "forskrift/2000-02-11-99"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3148",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3148-deltakerforskriften-2027.md",
+      "slug": "for-2026-12-21-3148-deltakerforskriften-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3148",
+      "title": "Forskrift om adgang til å delta i kystfartøygruppens fiske og enkelte andre fiskerier i 2027 (deltakerforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§13",
+        "lov/2008-06-06-37/§14",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§27",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3149",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md",
+      "slug": "for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3149",
+      "title": "Forskrift om regulering av fisket etter makrell i 2027",
       "type": "regulation"
     }
   ]

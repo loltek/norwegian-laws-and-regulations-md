@@ -56,7 +56,7 @@ Ved lån til energieffektivisering må søker oppfylle kravene i enten punkt a e
 a. forbedring av energikarakter: Boliger med energimerke C, D og E må oppnå minimum én karakter forbedring. Boliger med energikarakterene F og G må oppnå minimum to karakterer forbedring. Det gis bare lån til oppgradering av boliger som før oppgradering har energikarakter C eller dårligere.
 b. prosentvis energieffektivisering: Energieffektiviteten i boligene må forbedres med minimum 30 prosent. Beregningen skal baseres på levert energi grensesnitt etter NS 3031:2025 (kWh/m2/oppvarmet BRA per år).
 
-Ny § 2-6 skal lyde:
+Ny [§ 2-6](for-2019-11-18-1546-forskrift-om-laan-fra-husbanken.md) skal lyde:
 
 **§ 2-6. Lån til transformasjon av bygg til boliger**
 

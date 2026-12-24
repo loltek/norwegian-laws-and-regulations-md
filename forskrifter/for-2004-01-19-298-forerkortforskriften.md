@@ -1290,7 +1290,7 @@ Dersom optisk korreksjon (ved bruk av briller, kontaktlinser e.l.) er nødvendig
 
 I helt spesielle tilfeller, og etter uttalelse fra øyelege, kan det gis førerett i førerkortgruppe 1 selv om kravene til synsstyrke eller synsfelt ikke er oppfylt. Synsfunksjonen må ikke være ytterligere svekket på grunn av andre forhold. Kjørevurdering må være gjennomført etter anmodning fra statsforvalteren, og førerett må være anbefalt av Statens vegvesen.
 
-*Tilføyd ved [forskrift 13 juni 2016 nr. 655](https://lovdata.no/forskrift/2016-06-13-655) (i kraft 1 okt 2016), endret ved [forskrifter 19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [4 juni 2021 nr. 1777](https://lovdata.no/forskrift/2021-06-04-1777). **Endres** ved forskrift [17 des 2026 nr. 3012](https://lovdata.no/forskrift/2026-12-17-3012) (i kraft 15 jan 2027).*
+*Tilføyd ved [forskrift 13 juni 2016 nr. 655](https://lovdata.no/forskrift/2016-06-13-655) (i kraft 1 okt 2016), endret ved [forskrifter 19 des 2019 nr. 2054](https://lovdata.no/forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [4 juni 2021 nr. 1777](https://lovdata.no/forskrift/2021-06-04-1777). **Endres** ved forskrift [17 des 2026 nr. 3012](for-2026-12-17-3012-endr-i-forerkortforskriften.md) (i kraft 15 jan 2027).*
 
 #### § 12. Vurdering ved progressiv øyesykdom
 

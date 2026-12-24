@@ -101,7 +101,7 @@ v. designulykkeslast, ulykkeslast som legges til grunn for design,
 w. funksjonslaster, laster som har sin årsak i fysisk eksistens, bruk og behandling av innretningen,
 x. naturlaster, laster som forårsakes av naturforhold.
 
-*Endret ved [forskrifter 16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](https://lovdata.no/forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](https://lovdata.no/forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](https://lovdata.no/forskrift/2025-12-17-2643) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 3065](https://lovdata.no/forskrift/2026-12-17-3065) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](https://lovdata.no/forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](https://lovdata.no/forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](https://lovdata.no/forskrift/2025-12-17-2643) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
 
 ## Kap. II. Generelle bestemmelser
 
@@ -150,7 +150,7 @@ Området for oppbevaring av brannfarlig og eksplosiv vare skal utformes slik at 
 
 Innretninger med overflatekompletterte brønner uten borevæskeanlegg skal ha installert eller lagt til rette for pumpe- og væskekapasitet, som skal kunne kontrollere brønntrykket.
 
-*Endret ved [forskrifter 23 des 2013 nr. 1694](https://lovdata.no/forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015). **Endres** ved forskrift [17 des 2026 nr. 3065](https://lovdata.no/forskrift/2026-12-17-3065) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 23 des 2013 nr. 1694](https://lovdata.no/forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015). **Endres** ved forskrift [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 6. Utforming av enklere innretninger
 
@@ -226,7 +226,7 @@ Utstyr og sikkerhetssystemer som skal være i drift under unormale situasjoner d
 
 ### § 10b. Industrielle IKT-systemer
 
-***Tilføyes** ved forskrift [17 des 2026 nr. 3065](https://lovdata.no/forskrift/2026-12-17-3065) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 11. Laster, lastvirkninger og motstand
 

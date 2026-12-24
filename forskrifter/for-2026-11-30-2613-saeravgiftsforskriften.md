@@ -1231,9 +1231,9 @@ b. fiske og fangst både innenfor og utenfor 250 nautiske mil fra grunnlinjen.
 
 ### § 12-9-1. Avgiftsfritak for gass som omfattes av CO2-avgiften i petroleumsvirksomheten
 
-(1) Den som er registrert kan levere naturgass og LPG uten avgift. Det er et vilkår at bruker har gitt erklæring om at gassen er avgiftspliktig etter særavgiftsloven § 13-1. Erklæringen må inneholde opplysninger om hvilket anlegg gassen er levert til, samt mengde. Erklæringen kan gjelde i inntil ett år. Den som gir erklæringen, er ansvarlig for at opplysningene er riktige og fullstendige.
+(1) Den som er registrert kan levere naturgass og LPG uten avgift. Det er et vilkår at bruker har gitt erklæring om at gassen er avgiftspliktig etter [særavgiftsloven § 13-1](../lover/lov-2026-06-19-41-saeravgiftsloven.md). Erklæringen må inneholde opplysninger om hvilket anlegg gassen er levert til, samt mengde. Erklæringen kan gjelde i inntil ett år. Den som gir erklæringen, er ansvarlig for at opplysningene er riktige og fullstendige.
 
-(2) For gass levert fra ikke-registrerte kan bruker søke skattemyndighetene om refusjon av avgift. Det er et vilkår for refusjon at gassen er avgiftspliktig etter særavgiftsloven § 13-1.
+(2) For gass levert fra ikke-registrerte kan bruker søke skattemyndighetene om refusjon av avgift. Det er et vilkår for refusjon at gassen er avgiftspliktig etter [særavgiftsloven § 13-1](../lover/lov-2026-06-19-41-saeravgiftsloven.md).
 
 ### § 12-10-1. Avgiftsfritak ved folkerettslig avtale – diplomater mv.
 

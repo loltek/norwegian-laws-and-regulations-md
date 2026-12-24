@@ -14,7 +14,7 @@
 - **Endrer:** forskrift 21.06.2007 nr. 873
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2016-02-23 (vedtaksår endret fra 2011 til 2010, nummer endret fra 844 til 4998)
-- **Merknad:** Hjemmel: Fastsatt av styret ved Universitetet i Oslo 22. juni 2010 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 3-4, § 11-1, § 11-6, § 11-7, § 13-1 og § 13-2. Endret ved forskrifter 9 feb 2016 nr. 147, 29 juni 2018 nr. 1103, 31 okt 2018 nr. 1650, 4 nov 2019 nr. 1626 (i kraft 1 jan 2020), 24 juni 2022 nr. 1199, 18 juni 2024 nr. 1518 (i kraft 1 aug 2024, bl.a hjemmel), 6 aug 2024 nr. 1970 (i kraft 1 aug 2024). Rettelser: 23.02.2016 (vedtaksår endret fra 2011 til 2010, nummer endret fra 844 til 4998).
+- **Merknad:** Hjemmel: Fastsatt av styret ved Universitetet i Oslo 22. juni 2010 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 3-4, § 11-1, § 11-6, § 11-7, § 13-1 og § 13-2. Endret ved forskrifter 9 feb 2016 nr. 147, 29 juni 2018 nr. 1103, 31 okt 2018 nr. 1650, 4 nov 2019 nr. 1626 (i kraft 1 jan 2020), 24 juni 2022 nr. 1199, 18 juni 2024 nr. 1518 (i kraft 1 aug 2024, bl.a hjemmel), 6 aug 2024 nr. 1970 (i kraft 1 aug 2024). Rettelser: 23.02.2016 (vedtaksår endret fra 2011 til 2010, nummer endret fra 844 til 4998). Oppheves ved forskrift 18 des 2026 nr. 3107 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2010-06-22-4998>
 
 ## Del I. Innledende bestemmelser
