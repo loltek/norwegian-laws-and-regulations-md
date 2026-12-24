@@ -22,7 +22,7 @@ Endringer i følgende lover:
 
 I [lov 24. april 2020 nr. 31 om tros- og livssynssamfunn](lov-2020-04-24-31-trossamfunnsloven.md) gjøres følgende endringer:
 
-Ny § 20 a skal lyde:
+Ny [§ 20 a](lov-2020-04-24-31-trossamfunnsloven.md) skal lyde:
 
 **§ 20 a. Taushetsplikt**
 
@@ -48,13 +48,13 @@ Med bot eller fengsel inntil 1 år straffes forsvarere i straffesaker, meklingsm
 
 I [lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker](lov-1981-05-22-25-straffeprosessloven.md) skal [§ 119 første ledd](lov-1981-05-22-25-straffeprosessloven.md) lyde:
 
-Uten samtykke av den som har krav på hemmelighold, må retten ikke ta imot forklaring av prester og andre med taushetsplikt etter trossamfunnsloven § 20 a første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
+Uten samtykke av den som har krav på hemmelighold, må retten ikke ta imot forklaring av prester og andre med taushetsplikt etter [trossamfunnsloven § 20 a](lov-2020-04-24-31-trossamfunnsloven.md) første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
 
 ## IV
 
 I [lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister](lov-2005-06-17-90-tvisteloven.md) skal [§ 22-5 første ledd første punktum](lov-2005-06-17-90-tvisteloven.md) lyde:
 
-Retten kan ikke ta imot bevis fra prester og andre med taushetsplikt etter trossamfunnsloven § 20 a første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
+Retten kan ikke ta imot bevis fra prester og andre med taushetsplikt etter [trossamfunnsloven § 20 a](lov-2020-04-24-31-trossamfunnsloven.md) første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
 
 ## V
 

@@ -149,7 +149,7 @@ Tilsvarende gjelder for person som har begrenset skatteplikt for arbeid utført 
 a. inntekt med kilde i fremmed stat, eller
 b. formue i fremmed stat,
 
-kan kreve fradrag i norsk skatt for endelig fastsatt inntektsskatt eller formuesskatt eller tilsvarende skatt som godtgjøres å være ilagt skattyteren og betalt i vedkommende fremmede stat hvor inntekten har kilde eller formuen er. I norsk skatt ilagt virksomhet som er skattepliktig etter § 20-3, kan det bare kreves fradrag for skatt ilagt og betalt i fremmed stat av inntekt som er skattepliktig i Norge etter den nevnte bestemmelsen. Det gis ikke fradrag for skatt betalt i fremmed stat av inntekt som er skattepliktig etter [§ 2-38 sjette ledd](lov-1999-03-26-14-skatteloven.md). Skattyter som etter skatteavtale skal anses som skattemessig bosatt eller hjemmehørende i fremmed stat, kan ikke kreve fradrag i norsk skatt etter bestemmelsene i denne paragraf.
+kan kreve fradrag i norsk skatt for endelig fastsatt inntektsskatt eller formuesskatt eller tilsvarende skatt som godtgjøres å være ilagt skattyteren og betalt i vedkommende fremmede stat hvor inntekten har kilde eller formuen er. I norsk skatt ilagt virksomhet som er skattepliktig etter [§ 20-3](lov-1999-03-26-14-skatteloven.md), kan det bare kreves fradrag for skatt ilagt og betalt i fremmed stat av inntekt som er skattepliktig i Norge etter den nevnte bestemmelsen. Det gis ikke fradrag for skatt betalt i fremmed stat av inntekt som er skattepliktig etter [§ 2-38 sjette ledd](lov-1999-03-26-14-skatteloven.md). Skattyter som etter skatteavtale skal anses som skattemessig bosatt eller hjemmehørende i fremmed stat, kan ikke kreve fradrag i norsk skatt etter bestemmelsene i denne paragraf.
 
 [§ 16-23 annet ledd](lov-1999-03-26-14-skatteloven.md) skal lyde:
 
@@ -258,7 +258,7 @@ Det gis ikke fradrag for kostnader til å dekke et økonomisk ansvar etter [petr
 
 (1) Gevinst og tap ved realisasjon av driftsmiddel som er anskaffet til bruk i petroleumsvirksomhet, regnes som inntekt av slik virksomhet.
 
-(2) Gevinst ved realisasjon av driftsmiddel som nevnt i § 20-12 første ledd, inntektsføres med minst 16 2/3 prosent per år. Tilsvarende tap er fradragsberettiget med inntil 16 2/3 prosent per år. Ved realisasjon av driftsmiddel som nevnt i § 20-12 annet ledd, skal gevinst inntektsføres med minst 33 1/3 prosent per år og tap være tilsvarende fradragsberettiget. Bestemmelsen i § 14-70 gjelder tilsvarende.
+(2) Gevinst ved realisasjon av driftsmiddel som nevnt i § 20-12 første ledd, inntektsføres med minst 16 2/3 prosent per år. Tilsvarende tap er fradragsberettiget med inntil 16 2/3 prosent per år. Ved realisasjon av driftsmiddel som nevnt i § 20-12 annet ledd, skal gevinst inntektsføres med minst 33 1/3 prosent per år og tap være tilsvarende fradragsberettiget. Bestemmelsen i [§ 14-70](lov-1999-03-26-14-skatteloven.md) gjelder tilsvarende.
 
 (3) Bestemmelsen i annet ledd gjelder tilsvarende for andel i tillatelse til leting etter eller utvinning av petroleum i område som angitt i [§ 20-1 første ledd](lov-1999-03-26-14-skatteloven.md) a.
 
@@ -422,7 +422,7 @@ Har skattyter andre skattepliktige inntekter enn nevnt i [§ 21-1](lov-1999-03-2
 
 **§ 21-7. Forskrift**
 
-Departementet kan gi forskrift om skattesubjektene i ordningen, jf. § 21-1, inntektstak for arbeidsinntekt, jf. § 21-3, inntektstak for kapitalinntekt, jf. § 21-5 annet punktum og vilkår for valgadgang, jf. § 21-6.
+Departementet kan gi forskrift om skattesubjektene i ordningen, jf. [§ 21-1](lov-1999-03-26-14-skatteloven.md), inntektstak for arbeidsinntekt, jf. [§ 21-3](lov-1999-03-26-14-skatteloven.md), inntektstak for kapitalinntekt, jf. § 21-5 annet punktum og vilkår for valgadgang, jf. § 21-6.
 
 § 22-2 sjette ledd skal lyde:
 

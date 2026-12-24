@@ -19,13 +19,13 @@ Endringer i følgende lov:
 
 I [lov 19. juni 2026 nr. 41 om særavgifter](lov-2026-06-19-41-saeravgiftsloven.md) gjøres følgende endringer:
 
-Ny § 12-10 skal lyde:
+Ny [§ 12-10](lov-2026-06-19-41-saeravgiftsloven.md) skal lyde:
 
 **§ 12-10. Avgiftsfritak for fiske og fangst**
 
 Mineralske produkter til fiske og fangst er fritatt for avgift.
 
-Nye §§ 13-1 til 13-3 skal lyde:
+Nye [§§ 13-1](lov-2026-06-19-41-saeravgiftsloven.md) til [13-3](lov-2026-06-19-41-saeravgiftsloven.md) skal lyde:
 
 **§ 13-1. Avgiftsplikt**
 

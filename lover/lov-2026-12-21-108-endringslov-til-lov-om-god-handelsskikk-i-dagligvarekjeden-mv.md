@@ -28,13 +28,13 @@ Lovens tittel skal lyde:
 
 a. for salg til storhusholdning, kiosk, bensinstasjoner og servicehandel.
 
-Ny § 6 a skal lyde:
+Ny [§ 6 a](lov-2020-04-17-29-lov-om-god-handelsskikk-i-dagligvarekjeden.md) skal lyde:
 
 **§ 6 a. Rimelig forhold mellom betalinger og tjenesteleveranser**
 
 Betalinger og rabatter for tjenesteleveranser skal stå i et rimelig forhold til verdien av leveransen og i størst mulig grad følge varen og komme forbrukerne til gode. Med tjenesteleveranser menes distribusjon, felles markedsføring, hylleplass og andre lignende ytelser. Verdien skal fastsettes basert på rimelige og objektive kriterier.
 
-Ny § 6 b skal lyde:
+Ny [§ 6 b](lov-2020-04-17-29-lov-om-god-handelsskikk-i-dagligvarekjeden.md) skal lyde:
 
 **§ 6 b. Vilkår for å gjennomføre visse betalinger**
 

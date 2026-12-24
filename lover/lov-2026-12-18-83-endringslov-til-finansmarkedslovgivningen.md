@@ -34,7 +34,7 @@ Endringer i følgende lover:
 
 I [lov 13. juni 1997 nr. 45 om allmennaksjeselskaper](lov-1997-06-13-45-allmennaksjeloven.md) gjøres følgende endringer:
 
-Ny § 3-20 skal lyde:
+Ny [§ 3-20](lov-1997-06-13-45-allmennaksjeloven.md) skal lyde:
 
 **§ 3-20. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -54,11 +54,11 @@ Ny § 3-20 skal lyde:
 
 [§ 6-16 a sjette ledd første punktum](lov-1997-06-13-45-allmennaksjeloven.md) skal lyde:
 
-Retningslinjer som er godkjent av generalforsamlingen og resultatet av avstemningen samt dato, skal uten opphold tilgjengeliggjøres på selskapets nettside og sendes inn og tilgjengeliggjøres som angitt i § 3-20.
+Retningslinjer som er godkjent av generalforsamlingen og resultatet av avstemningen samt dato, skal uten opphold tilgjengeliggjøres på selskapets nettside og sendes inn og tilgjengeliggjøres som angitt i [§ 3-20](lov-1997-06-13-45-allmennaksjeloven.md).
 
 ## II
 
-I [lov 17. juli 1998 nr. 56 om årsregnskap m.v.](lov-1998-07-17-56-regnskapsloven.md) skal ny § 8-2 a lyde:
+I [lov 17. juli 1998 nr. 56 om årsregnskap m.v.](lov-1998-07-17-56-regnskapsloven.md) skal ny [§ 8-2 a](lov-1998-07-17-56-regnskapsloven.md) lyde:
 
 **§ 8-2 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -116,7 +116,7 @@ Innsamlingsorgan for opplysninger etter markedsmisbruksforordningen artikkel 17 
 
 (2) Finanstilsynet eller den Finanstilsynet utpeker, skal offentliggjøre og tilgjengeliggjøre gjennom European Single Access Point (ESAP) meldinger etter [§§ 4-2](lov-2007-06-29-75-verdipapirhandelloven.md) til [4-7](lov-2007-06-29-75-verdipapirhandelloven.md) etter reglene i [§ 5-12](lov-2007-06-29-75-verdipapirhandelloven.md) og utfyllende forskrifter.
 
-Ny § 6-24 skal lyde:
+Ny [§ 6-24](lov-2007-06-29-75-verdipapirhandelloven.md) skal lyde:
 
 **§ 6-24. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -222,7 +222,7 @@ I [lov 25. november 2011 nr. 44 om verdipapirfond](lov-2011-11-25-44-verdipapirf
 
 (1) Forordning [(EU) 2017/1131](https://lovdata.no/eu/32017r1131) om pengemarkedsfond (pengemarkedsfondsforordningen), som inntatt i [EØS-avtalen vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9) nr. 31m, gjelder som lov. Forordningen gjelder med tilpasningene som følger av [vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9), [protokoll 1](https://lovdata.no/avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2023/2869](https://lovdata.no/eu/32023r2869).
 
-Ny § 8-4 a skal lyde:
+Ny [§ 8-4 a](lov-2011-11-25-44-verdipapirfondloven.md) skal lyde:
 
 **§ 8-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -316,7 +316,7 @@ Forordning [(EF) nr. 1060/2009](https://lovdata.no/eu/32009r1060) om kredittvurd
 
 I [lov 10. april 2015 nr. 17 om lov om finansforetak og finanskonsern](lov-2015-04-10-17-finansforetaksloven.md) gjøres følgende endringer:
 
-Ny § 11-13 a skal lyde:
+Ny [§ 11-13 a](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
 **§ 11-13 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -333,7 +333,7 @@ d. en indikasjon på om informasjonen inneholder personopplysninger.
 
 (4) Det regulerte markedet kan kreve gebyr av kredittforetaket for å gjøre informasjon nevnt i [§ 11-13 annet ledd](lov-2015-04-10-17-finansforetaksloven.md) tilgjengelig gjennom ESAP.
 
-Ny § 13-24 skal lyde:
+Ny [§ 13-24](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
 **§ 13-24. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -348,7 +348,7 @@ d. en indikasjon på om informasjonen inneholder personopplysninger.
 
 (3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
 
-Ny § 14-12 a skal lyde:
+Ny [§ 14-12 a](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
 **§ 14-12 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -363,7 +363,7 @@ d. en indikasjon på om informasjonen inneholder personopplysninger.
 
 (3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
 
-Ny § 20-4 a skal lyde:
+Ny [§ 20-4 a](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
 **§ 20-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -380,27 +380,27 @@ d. en indikasjon på om informasjonen inneholder personopplysninger.
 
 [§ 20-8 syvende ledd](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
-(7) Et konsernforetak skal offentliggjøre opplysninger om det er eller ikke er part i avtale om konsernintern finansiell støtte, etter regler fastsatt i eller i medhold av [§ 14-5](lov-2015-04-10-17-finansforetaksloven.md). Opplysningene skal sendes Finanstilsynet i samsvar med § 20-4 a for tilgjengeliggjøring gjennom ESAP.
+(7) Et konsernforetak skal offentliggjøre opplysninger om det er eller ikke er part i avtale om konsernintern finansiell støtte, etter regler fastsatt i eller i medhold av [§ 14-5](lov-2015-04-10-17-finansforetaksloven.md). Opplysningene skal sendes Finanstilsynet i samsvar med [§ 20-4 a](lov-2015-04-10-17-finansforetaksloven.md) for tilgjengeliggjøring gjennom ESAP.
 
 [§ 20-12 tredje ledd](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
-(3) Administratorens oppgaver og myndighet, herunder myndighet som ellers tilligger styret, fastsettes av Finanstilsynet i det enkelte tilfellet. Det kan fastsettes at vedtak i bestemte saker ikke kan treffes uten samtykke fra administratoren eller godkjennelse fra Finanstilsynet, herunder i saker som gjelder utbetaling av midler eller overtakelse av nye engasjementer. Hvis administrator skal overta styrets oppgaver og myndighet, skal dette meldes til og kunngjøres av Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a.
+(3) Administratorens oppgaver og myndighet, herunder myndighet som ellers tilligger styret, fastsettes av Finanstilsynet i det enkelte tilfellet. Det kan fastsettes at vedtak i bestemte saker ikke kan treffes uten samtykke fra administratoren eller godkjennelse fra Finanstilsynet, herunder i saker som gjelder utbetaling av midler eller overtakelse av nye engasjementer. Hvis administrator skal overta styrets oppgaver og myndighet, skal dette meldes til og kunngjøres av Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov-2015-04-10-17-finansforetaksloven.md).
 
 [§ 20-17 første ledd](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
-(1) Etter at departementet har truffet vedtak etter [§ 20-15](lov-2015-04-10-17-finansforetaksloven.md) om å krisehåndtere foretaket eller vedtak etter [§ 20-29](lov-2015-04-10-17-finansforetaksloven.md) om å avvikle foretaket, skal Finanstilsynet oppnevne et administrasjonsstyre. Administrasjonsstyret skal ha minst tre medlemmer med personlige varamedlemmer, og skal fungere som styre for foretaket i en periode på inntil ett år. Revisor oppnevnes av Finanstilsynet. Vedtaket skal meldes til Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a. Bestemmelsene i [§ 20-29 annet ledd](lov-2015-04-10-17-finansforetaksloven.md) gjelder tilsvarende.
+(1) Etter at departementet har truffet vedtak etter [§ 20-15](lov-2015-04-10-17-finansforetaksloven.md) om å krisehåndtere foretaket eller vedtak etter [§ 20-29](lov-2015-04-10-17-finansforetaksloven.md) om å avvikle foretaket, skal Finanstilsynet oppnevne et administrasjonsstyre. Administrasjonsstyret skal ha minst tre medlemmer med personlige varamedlemmer, og skal fungere som styre for foretaket i en periode på inntil ett år. Revisor oppnevnes av Finanstilsynet. Vedtaket skal meldes til Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov-2015-04-10-17-finansforetaksloven.md). Bestemmelsene i [§ 20-29 annet ledd](lov-2015-04-10-17-finansforetaksloven.md) gjelder tilsvarende.
 
 [§ 20-29 annet ledd](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
-(2) Vedtak om avvikling under offentlig administrasjon skal meddeles Finanstilsynet, Norges Bank og Bankenes sikringsfond. Vedtaket skal meldes til Foretaksregisteret og snarest mulig kunngjøres i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. Vedtaket skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a. Vedtaket skal også registreres i et verdipapirregister og tinglyses hos registerføreren for tinglysning i fast eiendom.
+(2) Vedtak om avvikling under offentlig administrasjon skal meddeles Finanstilsynet, Norges Bank og Bankenes sikringsfond. Vedtaket skal meldes til Foretaksregisteret og snarest mulig kunngjøres i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. Vedtaket skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov-2015-04-10-17-finansforetaksloven.md). Vedtaket skal også registreres i et verdipapirregister og tinglyses hos registerføreren for tinglysning i fast eiendom.
 
 [§ 20-35 annet ledd](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
-(2) Finanstilsynet kan gi foretak under krisehåndtering pålegg om ikke å foreta betaling eller levering i henhold til foretakets kontrakter i tidsrommet fra offentliggjøring av pålegget til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a. Dersom pålegget omfatter kvalifiserte innskudd, kan Finanstilsynet beslutte at innskyterne skal få et passende daglig beløp.
+(2) Finanstilsynet kan gi foretak under krisehåndtering pålegg om ikke å foreta betaling eller levering i henhold til foretakets kontrakter i tidsrommet fra offentliggjøring av pålegget til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov-2015-04-10-17-finansforetaksloven.md). Dersom pålegget omfatter kvalifiserte innskudd, kan Finanstilsynet beslutte at innskyterne skal få et passende daglig beløp.
 
 [§ 20-36 første ledd](lov-2015-04-10-17-finansforetaksloven.md) skal lyde:
 
-(1) Finanstilsynet kan, når det det gis pålegg om suspensjon etter [§ 20-35 første ledd](lov-2015-04-10-17-finansforetaksloven.md), også gi pålegg til parter i kontrakter med foretaket om ikke å heve eller avslutte kontrakten i tilfeller der det vurderes krisehåndtering av foretaket. Pålegget gjelder fra offentliggjøring av pålegget, og kan ikke gjelde lenger enn til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a.
+(1) Finanstilsynet kan, når det det gis pålegg om suspensjon etter [§ 20-35 første ledd](lov-2015-04-10-17-finansforetaksloven.md), også gi pålegg til parter i kontrakter med foretaket om ikke å heve eller avslutte kontrakten i tilfeller der det vurderes krisehåndtering av foretaket. Pålegget gjelder fra offentliggjøring av pålegget, og kan ikke gjelde lenger enn til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov-2015-04-10-17-finansforetaksloven.md).
 
 ## VIII
 
@@ -420,7 +420,7 @@ Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av bestemmelser so
 
 ## IX
 
-I [lov 17. juni 2016 nr. 30 om EØS-finanstilsyn](lov-2016-06-17-30-lov-om-eos-finanstilsyn.md) skal ny § 3 a lyde:
+I [lov 17. juni 2016 nr. 30 om EØS-finanstilsyn](lov-2016-06-17-30-lov-om-eos-finanstilsyn.md) skal ny [§ 3 a](lov-2016-06-17-30-lov-om-eos-finanstilsyn.md) lyde:
 
 **§ 3 a. ESAP-forordningen**
 
@@ -432,7 +432,7 @@ I [lov 17. juni 2016 nr. 30 om EØS-finanstilsyn](lov-2016-06-17-30-lov-om-eos-f
 
 I [lov 20. november 2020 nr. 128 om revisjon og revisorer](lov-2020-11-20-128-revisorloven.md) gjøres følgende endringer:
 
-Ny § 6-5 skal lyde:
+Ny [§ 6-5](lov-2020-11-20-128-revisorloven.md) skal lyde:
 
 **§ 6-5. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)**
 
@@ -458,13 +458,13 @@ Nåværende tredje ledd blir nytt fjerde ledd
 
 ## XI
 
-I [lov 18. juni 2021 nr. 136 om røystingsrådgjevarar](https://lovdata.no/lov/2021-06-18-136) skal ny § 4 a lyde:
+I [lov 18. juni 2021 nr. 136 om røystingsrådgjevarar](https://lovdata.no/lov/2021-06-18-136) skal ny [§ 4 a](https://lovdata.no/lov/2021-06-18-136/§4a) lyde:
 
 **§ 4 a. Tilgjengeleggjering gjennom European Single Access Point (ESAP)**
 
-(1) Informasjon som vert gjeven offentleg i samsvar med [§ 3](https://lovdata.no/lov/2021-06-18-136/§3) og [§ 4](https://lovdata.no/lov/2021-06-18-136/§4), skal sendast Finanstilsynet i eit datauttrekkbart eller maskinleseleg format. Finanstilsynet skal sørgje for å gjere informasjonen tilgjengeleg gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordninga som innteken i lov om EØS-finanstilsyn § 3 a første leddet.
+(1) Informasjon som vert gjeven offentleg i samsvar med [§ 3](https://lovdata.no/lov/2021-06-18-136/§3) og [§ 4](https://lovdata.no/lov/2021-06-18-136/§4), skal sendast Finanstilsynet i eit datauttrekkbart eller maskinleseleg format. Finanstilsynet skal sørgje for å gjere informasjonen tilgjengeleg gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordninga som innteken i [lov om EØS-finanstilsyn § 3 a](lov-2016-06-17-30-lov-om-eos-finanstilsyn.md) første leddet.
 
-(2) Informasjonen som vert send etter første leddet første punktumet, skal innehalde desse metadataa i samsvar med forskrift gjeven etter lov om EØS-finanstilsyn § 3 a andre leddet:
+(2) Informasjonen som vert send etter første leddet første punktumet, skal innehalde desse metadataa i samsvar med forskrift gjeven etter [lov om EØS-finanstilsyn § 3 a](lov-2016-06-17-30-lov-om-eos-finanstilsyn.md) andre leddet:
 
 a. namnet på røystingsrådgjevaren og LEI (Legal Entity Identifier)
 b. storleikskategorien til røystingsrådgjevaren

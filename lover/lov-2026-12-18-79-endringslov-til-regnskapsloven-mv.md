@@ -72,7 +72,7 @@ I [lov 17. juli 1998 nr. 56 om årsregnskap m.v.](lov-1998-07-17-56-regnskapslov
 
 Fjerde ledd oppheves.
 
-Ny § 1-12 skal lyde:
+Ny [§ 1-12](lov-1998-07-17-56-regnskapsloven.md) skal lyde:
 
 **§ 1-12. Finansielle holdingselskaper**
 
@@ -92,13 +92,13 @@ Som finansielt holdingselskap regnes foretak som har som eneste formål å erver
 
 [§ 2-3](lov-1998-07-17-56-regnskapsloven.md) første til fjerde ledd skal lyde:
 
-(1) Foretak som oppfyller vilkårene i [§ 1-5 tredje ledd](lov-1998-07-17-56-regnskapsloven.md), skal innta bærekraftsrapportering for foretaket i årsberetningen i samsvar med [§§ 2-4](lov-1998-07-17-56-regnskapsloven.md) og 2-4 a.
+(1) Foretak som oppfyller vilkårene i [§ 1-5 tredje ledd](lov-1998-07-17-56-regnskapsloven.md), skal innta bærekraftsrapportering for foretaket i årsberetningen i samsvar med [§§ 2-4](lov-1998-07-17-56-regnskapsloven.md) og [2-4 a](lov-1998-07-17-56-regnskapsloven.md).
 
-(2) Morselskap som oppfyller vilkårene i [§ 1-5 fjerde ledd](lov-1998-07-17-56-regnskapsloven.md), skal innta konsolidert bærekraftsrapportering for konsernet i årsberetningen i samsvar med §§ 2-4 a og [2-5](lov-1998-07-17-56-regnskapsloven.md). Dette gjelder likevel ikke for morselskap i konsern som er et finansielt holdingselskap etter § 1-12 der selskapets datterselskaper har forretningsmodeller og virksomhet som er uavhengige av hverandre. Departementet kan i forskrift gi utfyllende bestemmelser om rekkevidden av unntaket i bestemmelsen her.
+(2) Morselskap som oppfyller vilkårene i [§ 1-5 fjerde ledd](lov-1998-07-17-56-regnskapsloven.md), skal innta konsolidert bærekraftsrapportering for konsernet i årsberetningen i samsvar med [§§ 2-4 a](lov-1998-07-17-56-regnskapsloven.md) og [2-5](lov-1998-07-17-56-regnskapsloven.md). Dette gjelder likevel ikke for morselskap i konsern som er et finansielt holdingselskap etter [§ 1-12](lov-1998-07-17-56-regnskapsloven.md) der selskapets datterselskaper har forretningsmodeller og virksomhet som er uavhengige av hverandre. Departementet kan i forskrift gi utfyllende bestemmelser om rekkevidden av unntaket i bestemmelsen her.
 
-(3) Et morselskap som utarbeider konsolidert bærekraftsrapportering for konsernet i samsvar med §§ 2-4 a og [2-5](lov-1998-07-17-56-regnskapsloven.md), skal anses å ha oppfylt plikten etter første ledd.
+(3) Et morselskap som utarbeider konsolidert bærekraftsrapportering for konsernet i samsvar med [§§ 2-4 a](lov-1998-07-17-56-regnskapsloven.md) og [2-5](lov-1998-07-17-56-regnskapsloven.md), skal anses å ha oppfylt plikten etter første ledd.
 
-(4) Et datterselskap er unntatt fra plikt til å utarbeide bærekraftsrapportering etter første ledd hvis datterselskapet med sine datterselskaper er inkludert i årsberetningen til et morselskap, og morselskapets årsberetning er utarbeidet i samsvar med [§ 2-1 annet ledd](lov-1998-07-17-56-regnskapsloven.md), [§ 2-2](lov-1998-07-17-56-regnskapsloven.md), § 2-4 a og [§ 2-5](lov-1998-07-17-56-regnskapsloven.md), og det avgis en attestasjonsuttalelse i samsvar med [revisorloven § 9-7 a](lov-2020-11-20-128-revisorloven.md). Et morselskap som selv er datterselskap, er på samme vilkår unntatt fra plikt til å utarbeide konsolidert bærekraftsrapportering for konsernet etter annet ledd.
+(4) Et datterselskap er unntatt fra plikt til å utarbeide bærekraftsrapportering etter første ledd hvis datterselskapet med sine datterselskaper er inkludert i årsberetningen til et morselskap, og morselskapets årsberetning er utarbeidet i samsvar med [§ 2-1 annet ledd](lov-1998-07-17-56-regnskapsloven.md), [§ 2-2](lov-1998-07-17-56-regnskapsloven.md), [§ 2-4 a](lov-1998-07-17-56-regnskapsloven.md) og [§ 2-5](lov-1998-07-17-56-regnskapsloven.md), og det avgis en attestasjonsuttalelse i samsvar med [revisorloven § 9-7 a](lov-2020-11-20-128-revisorloven.md). Et morselskap som selv er datterselskap, er på samme vilkår unntatt fra plikt til å utarbeide konsolidert bærekraftsrapportering for konsernet etter annet ledd.
 
 [§ 2-3 åttende ledd](lov-1998-07-17-56-regnskapsloven.md) oppheves. Nåværende niende ledd blir åttende ledd.
 
@@ -129,9 +129,9 @@ Nåværende sjette til åttende ledd oppheves.
 
 Nåværende niende til tolvte ledd blir sjette til niende ledd, og syvende ledd skal lyde:
 
-(7) Regnskapspliktige som utarbeider bærekraftsrapportering i samsvar med første til sjette ledd og § 2-4 a, skal anses å ha oppfylt opplysningskravene i [§ 2-2 tredje ledd](lov-1998-07-17-56-regnskapsloven.md) om å innta finansielle og ikke-finansielle sentrale resultatindikatorer i årsberetningen, [§ 2-2](lov-1998-07-17-56-regnskapsloven.md) [tiende ledd](lov-1998-07-17-56-regnskapsloven.md) om arbeidsmiljøet og [§ 2-2](lov-1998-07-17-56-regnskapsloven.md) [ellevte ledd](lov-1998-07-17-56-regnskapsloven.md) om påvirkning på miljøforhold.
+(7) Regnskapspliktige som utarbeider bærekraftsrapportering i samsvar med første til sjette ledd og [§ 2-4 a](lov-1998-07-17-56-regnskapsloven.md), skal anses å ha oppfylt opplysningskravene i [§ 2-2 tredje ledd](lov-1998-07-17-56-regnskapsloven.md) om å innta finansielle og ikke-finansielle sentrale resultatindikatorer i årsberetningen, [§ 2-2](lov-1998-07-17-56-regnskapsloven.md) [tiende ledd](lov-1998-07-17-56-regnskapsloven.md) om arbeidsmiljøet og [§ 2-2](lov-1998-07-17-56-regnskapsloven.md) [ellevte ledd](lov-1998-07-17-56-regnskapsloven.md) om påvirkning på miljøforhold.
 
-Ny § 2-4 a skal lyde:
+Ny [§ 2-4 a](lov-1998-07-17-56-regnskapsloven.md) skal lyde:
 
 **§ 2-4 a. Verdikjedeinformasjon**
 
@@ -159,7 +159,7 @@ Ny § 2-4 a skal lyde:
 
 [§ 2-5 første ledd første punktum](lov-1998-07-17-56-regnskapsloven.md) skal lyde:
 
-Den konsoliderte bærekraftsrapporteringen i årsberetningen, jf. [§ 2-3 annet ledd](lov-1998-07-17-56-regnskapsloven.md), skal utarbeides i samsvar med bestemmelsene i [§ 2-4](lov-1998-07-17-56-regnskapsloven.md) første til femte ledd og § 2-4 a.
+Den konsoliderte bærekraftsrapporteringen i årsberetningen, jf. [§ 2-3 annet ledd](lov-1998-07-17-56-regnskapsloven.md), skal utarbeides i samsvar med bestemmelsene i [§ 2-4](lov-1998-07-17-56-regnskapsloven.md) første til femte ledd og [§ 2-4 a](lov-1998-07-17-56-regnskapsloven.md).
 
 [§ 2-5 fjerde ledd](lov-1998-07-17-56-regnskapsloven.md) skal lyde:
 
@@ -214,9 +214,9 @@ Plikten gjelder likevel ikke hvis foretaket som filialen er en del av har et dat
 
 [§ 7-1 første ledd](lov-1998-07-17-56-regnskapsloven.md) skal lyde:
 
-(1) I noter til årsregnskapet skal det gis opplysninger som nevnt i § 7-1 b og i [§§ 7-2](lov-1998-07-17-56-regnskapsloven.md) til [7-34](lov-1998-07-17-56-regnskapsloven.md). Små foretak kan i stedet gi opplysninger som nevnt i [§§ 7-35](lov-1998-07-17-56-regnskapsloven.md) til [7-46](lov-1998-07-17-56-regnskapsloven.md), men må likevel gi opplysninger som nevnt i § 7-1 b.
+(1) I noter til årsregnskapet skal det gis opplysninger som nevnt i [§ 7-1 b](lov-1998-07-17-56-regnskapsloven.md) og i [§§ 7-2](lov-1998-07-17-56-regnskapsloven.md) til [7-34](lov-1998-07-17-56-regnskapsloven.md). Små foretak kan i stedet gi opplysninger som nevnt i [§§ 7-35](lov-1998-07-17-56-regnskapsloven.md) til [7-46](lov-1998-07-17-56-regnskapsloven.md), men må likevel gi opplysninger som nevnt i [§ 7-1 b](lov-1998-07-17-56-regnskapsloven.md).
 
-Ny § 7-1 b skal lyde:
+Ny [§ 7-1 b](lov-1998-07-17-56-regnskapsloven.md) skal lyde:
 
 **§ 7-1 b. Bruttopresentasjon**
 

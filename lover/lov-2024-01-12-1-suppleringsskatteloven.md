@@ -37,7 +37,7 @@ b. samlet overskudd for konsernenhetene i jurisdiksjonen, beregnet etter [kapitt
 
 (7) Særregler om beregning av suppleringsskatt for enheter med deltakerfastsetting, enheter med overskuddsbeskatning ved utdeling og investeringsenheter mv. er gitt i [kapittel 7](lov-2024-01-12-1-suppleringsskatteloven.md).
 
-(8) Safe Harbour-regler er gitt i kapittel 8.
+(8) Safe Harbour-regler er gitt i [kapittel 8](lov-2024-01-12-1-suppleringsskatteloven.md).
 
 (9) Enheter som er unntatte enheter etter [§ 1-3](lov-2024-01-12-1-suppleringsskatteloven.md), er ikke omfattet av reglene om suppleringsskatt.
 
@@ -516,9 +516,9 @@ b. gjennomsnittlig samlet resultat i jurisdiksjonen er mindre enn 1 million euro
 
 #### § 5-6. Minoritetseide konsernenheter
 
-(1) For konsernenheter som er del av et minoritetseid underkonsern, skal den effektive skattesatsen og suppleringsskatten for en jurisdiksjon beregnes som om underkonsernet var et eget konsern i samsvar med reglene i [kapittel 3](lov-2024-01-12-1-suppleringsskatteloven.md) til 8. Slike konsernenheters justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter [§ 5-2](lov-2024-01-12-1-suppleringsskatteloven.md) første og andre ledd.
+(1) For konsernenheter som er del av et minoritetseid underkonsern, skal den effektive skattesatsen og suppleringsskatten for en jurisdiksjon beregnes som om underkonsernet var et eget konsern i samsvar med reglene i [kapittel 3](lov-2024-01-12-1-suppleringsskatteloven.md) til [8](lov-2024-01-12-1-suppleringsskatteloven.md). Slike konsernenheters justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter [§ 5-2](lov-2024-01-12-1-suppleringsskatteloven.md) første og andre ledd.
 
-(2) For en minoritetseid konsernenhet som ikke er del av et minoritetseid underkonsern og ikke er en investeringsenhet, skal den effektive skattesatsen og suppleringsskatten beregnes isolert for konsernenheten i samsvar med reglene i [kapittel 3](lov-2024-01-12-1-suppleringsskatteloven.md) til 8. Konsernenhetens justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter [§ 5-2](lov-2024-01-12-1-suppleringsskatteloven.md) første og andre ledd.
+(2) For en minoritetseid konsernenhet som ikke er del av et minoritetseid underkonsern og ikke er en investeringsenhet, skal den effektive skattesatsen og suppleringsskatten beregnes isolert for konsernenheten i samsvar med reglene i [kapittel 3](lov-2024-01-12-1-suppleringsskatteloven.md) til [8](lov-2024-01-12-1-suppleringsskatteloven.md). Konsernenhetens justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter [§ 5-2](lov-2024-01-12-1-suppleringsskatteloven.md) første og andre ledd.
 
 *Endret ved lov [21 des 2026 nr. 102](lov-2026-12-21-102-endringslov-til-suppleringsskatteloven.md) (med virkning fra inntektsåret 2026).*
 
@@ -574,7 +574,7 @@ b. legge til grunn den regnskapsførte virkelige verdien av eiendelen eller gjel
 
 #### § 6-3. Felleskontrollert virksomhet (joint ventures)
 
-(1) Reglene i [kapittel 3](lov-2024-01-12-1-suppleringsskatteloven.md) til 8 gjelder for felleskontrollert virksomhet og dens underenheter. Det skal beregnes suppleringsskatt for slike som om de var konsernenheter i et eget, separat konsern hvor den felleskontrollerte virksomheten er konsernets øverste morselskap. Ved beregningen av suppleringsskatt for det felleskontrollerte konsernet skal regnskapsspråket som benyttes ved utarbeidelse av den felleskontrollerte virksomhetens konsernregnskap, legges til grunn.
+(1) Reglene i [kapittel 3](lov-2024-01-12-1-suppleringsskatteloven.md) til [8](lov-2024-01-12-1-suppleringsskatteloven.md) gjelder for felleskontrollert virksomhet og dens underenheter. Det skal beregnes suppleringsskatt for slike som om de var konsernenheter i et eget, separat konsern hvor den felleskontrollerte virksomheten er konsernets øverste morselskap. Ved beregningen av suppleringsskatt for det felleskontrollerte konsernet skal regnskapsspråket som benyttes ved utarbeidelse av den felleskontrollerte virksomhetens konsernregnskap, legges til grunn.
 
 (2) Et morselskap som direkte eller indirekte har eierinteresser i den felleskontrollerte virksomheten eller dens underenheter, skal anvende skatteinkluderingsregelen på sin andel av suppleringsskatten for medlemmer av det felleskontrollerte konsernet i samsvar med [§§ 2-1](lov-2024-01-12-1-suppleringsskatteloven.md) til [2-5](lov-2024-01-12-1-suppleringsskatteloven.md).
 
@@ -735,7 +735,7 @@ d. gjenstående justert underskudd som ikke allerede har redusert investeringsen
 
 ##### § 8-1. Safe Harbour-regler
 
-Dette kapittelet gjelder Safe Harbour-regler. Safe Harbour-regler uten tidsbegrensning er fastsatt i §§ 8-10 til 8-15. En tidsbegrenset Safe Harbour-regel er fastsatt i § 8-20. Med Safe Harbour-regler menes regler som gir rapporterende konsernenhet en valgadgang til å sette suppleringsskatt til null dersom vilkårene for å bruke den aktuelle Safe Harbour-regelen er oppfylt. For § 8-14 settes suppleringsskatten til null så langt suppleringsskatten skyldes kvalifiserte skatteinsentiver for regnskapsåret.
+Dette kapittelet gjelder Safe Harbour-regler. Safe Harbour-regler uten tidsbegrensning er fastsatt i [§§ 8-10](lov-2024-01-12-1-suppleringsskatteloven.md) til [8-15](lov-2024-01-12-1-suppleringsskatteloven.md). En tidsbegrenset Safe Harbour-regel er fastsatt i [§ 8-20](lov-2024-01-12-1-suppleringsskatteloven.md). Med Safe Harbour-regler menes regler som gir rapporterende konsernenhet en valgadgang til å sette suppleringsskatt til null dersom vilkårene for å bruke den aktuelle Safe Harbour-regelen er oppfylt. For [§ 8-14](lov-2024-01-12-1-suppleringsskatteloven.md) settes suppleringsskatten til null så langt suppleringsskatten skyldes kvalifiserte skatteinsentiver for regnskapsåret.
 
 *Tilføyd ved lov [21 des 2026 nr. 102](lov-2026-12-21-102-endringslov-til-suppleringsskatteloven.md) (med virkning fra inntektsåret 2026).*
 

@@ -67,7 +67,7 @@ Nåværende avsnitt III blir nytt avsnitt IV.
 
 (1) For å søke etter bevis kan Finanstilsynet, når det er rimelig grunn til å anta at bestemmelsene i [kapittel 3](lov-2007-06-29-75-verdipapirhandelloven.md), [kapittel 7](lov-2007-06-29-75-verdipapirhandelloven.md) avsnitt I, II og III, [§ 9-23](lov-2007-06-29-75-verdipapirhandelloven.md), [kapittel 15](lov-2007-06-29-75-verdipapirhandelloven.md) eller forskrifter gitt til utfylling av disse bestemmelsene er overtrådt, eller det er nødvendig for å oppfylle Norges avtaleforpliktelser overfor annen stat, kreve:
 
-Ny § 21-4 a skal lyde:
+Ny [§ 21-4 a](lov-2007-06-29-75-verdipapirhandelloven.md) skal lyde:
 
 **§ 21-4 a. Overtredelse av regler om europeiske grønne obligasjoner**
 

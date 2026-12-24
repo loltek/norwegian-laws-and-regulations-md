@@ -5,7 +5,7 @@
 - **DokumentID:** NL/lov/2026-12-18-91
 - **Departement:** Kultur- og likestillingsdepartementet
 - **Kunngjort:** 2026-12-18 13:00
-- **I kraft fra:** Kongen bestemmer
+- **I kraft fra:** 2027-01-01, Kongen bestemmer
 - **Rettsområde:** Sivil- og straffeprosess > Sivilprosess/tvisteloven; Immaterialrett > Opphavsrett; Immaterialrett > Mønster. Design; Immaterialrett > Varemerke. Firma; Immaterialrett > Patent; Familie-, person- og barnerett > Personrett. Personvern; IKT- og medierett > Personopplysninger; Kultur, idrett og underholdning > Idrett. Sport
 - **EU/EØS-henvisning:** EØS-avtalens vedlegg XVII nr. 16 (direktiv (EU) 2019/789), nr. 9i (direktiv (EU) 2019/790).
 - **Endrer:** lov 17.06.2005 nr. 90; lov 15.06.2018 nr. 40; lov 28.05.2021 nr. 49; lov 20.06.2025 nr. 95
@@ -45,7 +45,7 @@ c. på annen måte i ervervsøyemed gjøres tilgjengelig for allmennheten.
 
 [§ 22 femte ledd](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
-Bestemmelsene i [§§ 4](lov-2018-06-15-40-aandsverkloven.md), [9](lov-2018-06-15-40-aandsverkloven.md), [10](lov-2018-06-15-40-aandsverkloven.md), [26](lov-2018-06-15-40-aandsverkloven.md), [29](lov-2018-06-15-40-aandsverkloven.md), [30](lov-2018-06-15-40-aandsverkloven.md), [33](lov-2018-06-15-40-aandsverkloven.md) til [36](lov-2018-06-15-40-aandsverkloven.md), [§ 40 første ledd bokstav a](lov-2018-06-15-40-aandsverkloven.md), [§§ 43](lov-2018-06-15-40-aandsverkloven.md) til [45](lov-2018-06-15-40-aandsverkloven.md), 48 til 49 a, 50 d til 50 f, [54](lov-2018-06-15-40-aandsverkloven.md), [55](lov-2018-06-15-40-aandsverkloven.md), [56 a](lov-2018-06-15-40-aandsverkloven.md), [58](lov-2018-06-15-40-aandsverkloven.md), [62](lov-2018-06-15-40-aandsverkloven.md) til 65 a, § 65 b første til tredje ledd og [§§ 86](lov-2018-06-15-40-aandsverkloven.md) til 86 d gjelder tilsvarende.
+Bestemmelsene i [§§ 4](lov-2018-06-15-40-aandsverkloven.md), [9](lov-2018-06-15-40-aandsverkloven.md), [10](lov-2018-06-15-40-aandsverkloven.md), [26](lov-2018-06-15-40-aandsverkloven.md), [29](lov-2018-06-15-40-aandsverkloven.md), [30](lov-2018-06-15-40-aandsverkloven.md), [33](lov-2018-06-15-40-aandsverkloven.md) til [36](lov-2018-06-15-40-aandsverkloven.md), [§ 40 første ledd bokstav a](lov-2018-06-15-40-aandsverkloven.md), [§§ 43](lov-2018-06-15-40-aandsverkloven.md) til [45](lov-2018-06-15-40-aandsverkloven.md), 48 til [49 a](lov-2018-06-15-40-aandsverkloven.md), [50 d](lov-2018-06-15-40-aandsverkloven.md) til [50 f](lov-2018-06-15-40-aandsverkloven.md), [54](lov-2018-06-15-40-aandsverkloven.md), [55](lov-2018-06-15-40-aandsverkloven.md), [56 a](lov-2018-06-15-40-aandsverkloven.md), [58](lov-2018-06-15-40-aandsverkloven.md), [62](lov-2018-06-15-40-aandsverkloven.md) til 65 a, § 65 b første til tredje ledd og [§§ 86](lov-2018-06-15-40-aandsverkloven.md) til 86 d gjelder tilsvarende.
 
 [§ 23 fjerde](lov-2018-06-15-40-aandsverkloven.md) og [femte ledd](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
@@ -55,7 +55,7 @@ Bestemmelsen i første ledd gjelder ikke for ren avbildning av billedkunstverk m
 
 Nåværende femte ledd blir nytt sjette ledd.
 
-I [kapittel 2](lov-2018-06-15-40-aandsverkloven.md) skal ny § 24 a lyde:
+I [kapittel 2](lov-2018-06-15-40-aandsverkloven.md) skal ny [§ 24 a](lov-2018-06-15-40-aandsverkloven.md) lyde:
 
 **§ 24 a. Eneretten til pressepublikasjoner**
 
@@ -129,7 +129,7 @@ Avtalelisensen gjelder ikke dersom opphaveren overfor den kollektive forvaltning
 
 Nåværende andre ledd blir nytt tredje ledd.
 
-Ny § 49 a skal lyde:
+Ny [§ 49 a](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
 **§ 49 a. Bruk av verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen**
 
@@ -137,7 +137,7 @@ Offentlig tilgjengelige bibliotek og museer, arkivinstitusjoner og bevaringsinst
 
 Bruk av verk etter første ledd kan skje når følgende vilkår er oppfylt:
 
-a. det ikke finnes en organisasjon som kan inngå avtale om bruk etter § 50 a,
+a. det ikke finnes en organisasjon som kan inngå avtale om bruk etter [§ 50 a](lov-2018-06-15-40-aandsverkloven.md),
 b. tilgjengeliggjøringen skjer via nettsteder som drives med et ikke-ervervsmessig formål,
 c. bruken har et ikke-ervervsmessig formål og
 d. kjente rettighetshavere navngis.
@@ -148,7 +148,7 @@ Første ledd gjelder ikke dersom opphaveren overfor kulturarvinstitusjonen har n
 
 Avtalelisensen gjelder ikke dersom opphaveren overfor den kollektive forvaltningsorganisasjonen har nedlagt forbud mot slik bruk av verket eller det ellers er særlig grunn til å anta at opphaveren motsetter seg slik bruk.
 
-I [kapittel 3](lov-2018-06-15-40-aandsverkloven.md) avsnitt IV skal nye §§ 50 a til 50 f lyde:
+I [kapittel 3](lov-2018-06-15-40-aandsverkloven.md) avsnitt IV skal nye [§§ 50 a](lov-2018-06-15-40-aandsverkloven.md) til [50 f](lov-2018-06-15-40-aandsverkloven.md) lyde:
 
 **§ 50 a. Avtalelisens for bruk av verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen**
 
@@ -158,7 +158,7 @@ Avtalelisensen gjelder ikke dersom opphaveren overfor den kollektive forvaltning
 
 **§ 50 b. Unntak fra avtalelisens for bruk av sett med verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen**
 
-Bestemmelsene i § 50 a gjelder ikke sett med verk som hovedsakelig består av verk med tilknytning til en stat utenfor EØS-området (tredjeland).
+Bestemmelsene i [§ 50 a](lov-2018-06-15-40-aandsverkloven.md) gjelder ikke sett med verk som hovedsakelig består av verk med tilknytning til en stat utenfor EØS-området (tredjeland).
 
 Et verk har tilknytning til en stat utenfor EØS-området når
 
@@ -167,19 +167,19 @@ b. det er kringkastet og den første sendingen har funnet sted i et tredjeland
 c. det er et filmverk, og produsenten har sitt hovedsete eller er bosatt i et tredjeland, eller
 d. opphaveren er statsborger i et tredjeland og det ikke kan fastslås at verket har en tilknytning som nevnt i bokstav a til c.
 
-Første ledd gjelder likevel ikke hvis avtale etter § 50 a inngås med en kollektiv forvaltningsorganisasjon som på området representerer et betydelig antall opphavere i det berørte tredjelandet.
+Første ledd gjelder likevel ikke hvis avtale etter [§ 50 a](lov-2018-06-15-40-aandsverkloven.md) inngås med en kollektiv forvaltningsorganisasjon som på området representerer et betydelig antall opphavere i det berørte tredjelandet.
 
 **§ 50 c. Registrering av opplysninger om bruk av verk som ikke lenger er i handelen mv.**
 
 Før et verk kan antas ikke lenger å være i handelen, må det i god tro gjøres en rimelig innsats for å undersøke om verket er tilgjengelig for allmennheten gjennom vanlige handelskanaler. Undersøkelsene foretas i de kilder som er relevante for den aktuelle verkstypen.
 
-Opplysninger om bruk etter § 49 a eller inngåtte avtaler etter § 50 a og opphaverens adgang til å nedlegge forbud mot bruken skal formidles til Nasjonalbiblioteket minst seks måneder før bruken kan finne sted.
+Opplysninger om bruk etter [§ 49 a](lov-2018-06-15-40-aandsverkloven.md) eller inngåtte avtaler etter [§ 50 a](lov-2018-06-15-40-aandsverkloven.md) og opphaverens adgang til å nedlegge forbud mot bruken skal formidles til Nasjonalbiblioteket minst seks måneder før bruken kan finne sted.
 
 Departementet kan i forskrift gi nærmere regler om gjennomføring og dokumentasjon av den rimelige innsatsen og bruk av verk som ikke lenger er i handelen, herunder om søkekilder, opplysningstiltak og dokumentasjon til Nasjonalbiblioteket.
 
 **§ 50 d. Definisjon av tekst- og datautvinning**
 
-Med tekst- og datautvinning menes i §§ 50 e og 50 f enhver automatisert analytisk metode som brukes for å analysere tekst og data i digital form for å fremskaffe informasjon.
+Med tekst- og datautvinning menes i [§§ 50 e](lov-2018-06-15-40-aandsverkloven.md) og [50 f](lov-2018-06-15-40-aandsverkloven.md) enhver automatisert analytisk metode som brukes for å analysere tekst og data i digital form for å fremskaffe informasjon.
 
 **§ 50 e. Eksemplarfremstilling til tekst- og datautvinningsformål**
 
@@ -215,7 +215,7 @@ Nåværende fjerde og femte ledd blir femte og nytt sjette ledd.
 
 **§ 62. Avtalelisens for nettbasert bruk av pressepublikasjoner**
 
-For nettbasert bruk kan en tilbyder av en informasjonssamfunnstjeneste gjøre en pressepublikasjon med verk som inngår i denne, tilgjengelig for allmennheten som nevnt i [§ 3 andre ledd bokstav d](lov-2018-06-15-40-aandsverkloven.md) når betingelsene for avtalelisens etter § 63 første ledd er oppfylt. Det kan også fremstilles eksemplar som er nødvendig for slik tilgjengeliggjøring.
+For nettbasert bruk kan en tilbyder av en informasjonssamfunnstjeneste gjøre en pressepublikasjon med verk som inngår i denne, tilgjengelig for allmennheten som nevnt i [§ 3 andre ledd bokstav d](lov-2018-06-15-40-aandsverkloven.md) når betingelsene for avtalelisens etter [§ 63](lov-2018-06-15-40-aandsverkloven.md) første ledd er oppfylt. Det kan også fremstilles eksemplar som er nødvendig for slik tilgjengeliggjøring.
 
 Avtalelisensen gjelder ikke dersom utgiveren eller en opphaver til et verk som inngår i pressepublikasjonen, overfor den kollektive forvaltningsorganisasjonen har nedlagt forbud mot slik bruk eller det ellers er særlig grunn til å anta at utgiveren eller opphaveren motsetter seg slik bruk.
 
@@ -225,7 +225,7 @@ Avtalelisensen gjelder ikke dersom utgiveren eller en opphaver til et verk som i
 
 **§ 63. Vilkår for bruk av verk ved avtalelisens**
 
-Når det foreligger avtale om bruk av verk som nevnt i [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), 50 a, [57](lov-2018-06-15-40-aandsverkloven.md) eller [62](lov-2018-06-15-40-aandsverkloven.md), som er inngått av organisasjon som oppfyller kravene i tredje ledd, og dersom kravene i fjerde ledd også er oppfylt, har bruker som omfattes av avtalen rett til å bruke verk av opphavere som ikke representeres av organisasjonen (avtalelisens). Dette gjelder bare bruk på samme område, på samme måte og for verk av samme art som avtalen omfatter, og bare for bruk som skjer i samsvar med det avtalen fastsetter. Bestemmelsen gjelder ikke for kringkastingsforetaks rettigheter i sine sendinger.
+Når det foreligger avtale om bruk av verk som nevnt i [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), [50 a](lov-2018-06-15-40-aandsverkloven.md), [57](lov-2018-06-15-40-aandsverkloven.md) eller [62](lov-2018-06-15-40-aandsverkloven.md), som er inngått av organisasjon som oppfyller kravene i tredje ledd, og dersom kravene i fjerde ledd også er oppfylt, har bruker som omfattes av avtalen rett til å bruke verk av opphavere som ikke representeres av organisasjonen (avtalelisens). Dette gjelder bare bruk på samme område, på samme måte og for verk av samme art som avtalen omfatter, og bare for bruk som skjer i samsvar med det avtalen fastsetter. Bestemmelsen gjelder ikke for kringkastingsforetaks rettigheter i sine sendinger.
 
 Avtalelisens kan også anvendes i tilfeller som ikke omfattes av paragrafene som er nevnt i første ledd, når en bruker på et nærmere avgrenset område har inngått avtale med en kollektiv forvaltningsorganisasjon som nevnt i tredje ledd om bruk av offentliggjorte verk (generell avtalelisens). Dette gjelder likevel ikke for verk der opphaveren overfor den kollektive forvaltningsorganisasjonen har nedlagt forbud mot bruk av verket, eller det ellers er særlig grunn til å anta at opphaveren motsetter seg bruk av verket.
 
@@ -267,9 +267,9 @@ Departementet kan i forskrift gi regler om at vederlagspliktige som unnlater å 
 
 **§ 65 b. Tvisteløsning ved avtalelisens**
 
-Kommer avtale etter [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), 50 a, [57](lov-2018-06-15-40-aandsverkloven.md) og [62](lov-2018-06-15-40-aandsverkloven.md) ikke i stand, kan hver av partene kreve mekling etter regler som departementet gir i forskrift. Er partene enige om det, kan tillatelse til og vilkår for bruken fastsettes av Opphavsrettsnemnda. Fastsettelsen får samme virkning som avtale etter [§ 63 første ledd](lov-2018-06-15-40-aandsverkloven.md).
+Kommer avtale etter [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), [50 a](lov-2018-06-15-40-aandsverkloven.md), [57](lov-2018-06-15-40-aandsverkloven.md) og [62](lov-2018-06-15-40-aandsverkloven.md) ikke i stand, kan hver av partene kreve mekling etter regler som departementet gir i forskrift. Er partene enige om det, kan tillatelse til og vilkår for bruken fastsettes av Opphavsrettsnemnda. Fastsettelsen får samme virkning som avtale etter [§ 63 første ledd](lov-2018-06-15-40-aandsverkloven.md).
 
-Er partene i avtaler etter [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), 50 a, [57](lov-2018-06-15-40-aandsverkloven.md) og [62](lov-2018-06-15-40-aandsverkloven.md) enige om det, kan tvist om tolkningen av avtalen på bindende måte avgjøres av Opphavsrettsnemnda.
+Er partene i avtaler etter [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), [50 a](lov-2018-06-15-40-aandsverkloven.md), [57](lov-2018-06-15-40-aandsverkloven.md) og [62](lov-2018-06-15-40-aandsverkloven.md) enige om det, kan tvist om tolkningen av avtalen på bindende måte avgjøres av Opphavsrettsnemnda.
 
 Kommer avtale med kringkastingsforetak om adgang til å gjøre opptak av foretakets sendinger for slik bruk som omfattes av [§§ 46](lov-2018-06-15-40-aandsverkloven.md) eller [47](lov-2018-06-15-40-aandsverkloven.md) ikke i stand, gjelder bestemmelsen i første ledd første og andre punktum tilsvarende. Ved tvist om tolkning av slik avtale får bestemmelsen i andre ledd tilsvarende anvendelse.
 
@@ -285,7 +285,7 @@ Adgangen etter første ledd til å velge om tvist om vederlagsjustering skal bri
 
 **§ 65 d. Tvisteløsning ved opplysningsplikt om bruk av rettigheter**
 
-Tvist om opplysningsplikt etter § 69 a kan dersom partene er enige om det, bringes inn for Opphavsrettsnemnda, som på bindende måte kan fastsette omfanget av plikten og pålegge utlevering av informasjon (informasjonspålegg).
+Tvist om opplysningsplikt etter [§ 69 a](lov-2018-06-15-40-aandsverkloven.md) kan dersom partene er enige om det, bringes inn for Opphavsrettsnemnda, som på bindende måte kan fastsette omfanget av plikten og pålegge utlevering av informasjon (informasjonspålegg).
 
 Adgangen etter første ledd til å velge om tvist skal bringes inn for nemnda, kan ikke på forhånd fravikes til skade for opphaveren.
 
@@ -299,7 +299,7 @@ Tvist om hindring av tilgang til innhold etter §§ 86 a og 86 b kan av brukeren
 
 **§ 66. Organisasjoners søksmålsrett**
 
-Organisasjon som kan inngå avtale etter [§ 63 første ledd](lov-2018-06-15-40-aandsverkloven.md) kan, så lenge opphaveren ikke har motsatt seg det, kreve at det overfor bruker som ikke har inngått avtale som nevnt, ved dom nedlegges forbud etter [§ 78](lov-2018-06-15-40-aandsverkloven.md) mot ulovlig bruk av verk på en måte som omfattes av bestemmelsene i [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), 50 a, [57](lov-2018-06-15-40-aandsverkloven.md) eller [62](lov-2018-06-15-40-aandsverkloven.md). Det samme gjelder overfor bruker som er part i en avtale som nevnt og som unnlater å betale det avtalte vederlag.
+Organisasjon som kan inngå avtale etter [§ 63 første ledd](lov-2018-06-15-40-aandsverkloven.md) kan, så lenge opphaveren ikke har motsatt seg det, kreve at det overfor bruker som ikke har inngått avtale som nevnt, ved dom nedlegges forbud etter [§ 78](lov-2018-06-15-40-aandsverkloven.md) mot ulovlig bruk av verk på en måte som omfattes av bestemmelsene i [§§ 46](lov-2018-06-15-40-aandsverkloven.md), [47](lov-2018-06-15-40-aandsverkloven.md), [50](lov-2018-06-15-40-aandsverkloven.md), [50 a](lov-2018-06-15-40-aandsverkloven.md), [57](lov-2018-06-15-40-aandsverkloven.md) eller [62](lov-2018-06-15-40-aandsverkloven.md). Det samme gjelder overfor bruker som er part i en avtale som nevnt og som unnlater å betale det avtalte vederlag.
 
 Organisasjon som kan inngå avtale etter [§ 63 første ledd](lov-2018-06-15-40-aandsverkloven.md) kan, så lenge opphaveren ikke har motsatt seg det, også reise krav etter bestemmelsene i [§§ 81](lov-2018-06-15-40-aandsverkloven.md) og [82](lov-2018-06-15-40-aandsverkloven.md) overfor den som har foretatt ulovlig bruk som nevnt i første ledd. Har den som ulovlig har brukt et verk innfridd organisasjonens krav, kan opphaverens krav i anledning samme bruk bare rettes mot organisasjonen, som da plikter å betale hva opphaveren har krav på.
 
@@ -321,7 +321,7 @@ Bestemmelsene i denne paragrafen gjelder ikke for datamaskinprogrammer.
 
 Bestemmelsene i denne paragrafen kan ikke fravikes til skade for opphaveren.
 
-Ny § 69 a skal lyde:
+Ny [§ 69 a](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
 **§ 69 a. Opplysningsplikt om bruk av rettigheter**
 
@@ -372,11 +372,11 @@ Med unntak av retten til å beholde mottatt vederlag kan bestemmelsene i denne p
 
 [§ 79 første ledd](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
-Den som begår inngrep i en annens rett eller på annen måte overtrer [§§ 3](lov-2018-06-15-40-aandsverkloven.md), [5](lov-2018-06-15-40-aandsverkloven.md), [13](lov-2018-06-15-40-aandsverkloven.md), [16](lov-2018-06-15-40-aandsverkloven.md), [20](lov-2018-06-15-40-aandsverkloven.md) til 24 a, [59](lov-2018-06-15-40-aandsverkloven.md), [60](lov-2018-06-15-40-aandsverkloven.md), [99](lov-2018-06-15-40-aandsverkloven.md) til [107](lov-2018-06-15-40-aandsverkloven.md) og [§ 108 tredje ledd](lov-2018-06-15-40-aandsverkloven.md), straffes med bøter eller fengsel inntil ett år. Det samme gjelder den som overtrer forbud nedlagt etter § 65 a eller [§ 108](lov-2018-06-15-40-aandsverkloven.md), eller bestemmelser gitt av opphaver etter [§ 75 andre ledd](lov-2018-06-15-40-aandsverkloven.md). Det samme gjelder også den som innfører eksemplar av åndsverk eller av arbeider og opptak som nevnt i [§§ 16](lov-2018-06-15-40-aandsverkloven.md), [20](lov-2018-06-15-40-aandsverkloven.md), [22](lov-2018-06-15-40-aandsverkloven.md), [23](lov-2018-06-15-40-aandsverkloven.md) og [24](lov-2018-06-15-40-aandsverkloven.md) i den hensikt å gjøre dem tilgjengelige for allmennheten, når eksemplarene er fremstilt utenfor landet under slike forhold at en tilsvarende fremstilling her i landet ville vært i strid med denne loven.
+Den som begår inngrep i en annens rett eller på annen måte overtrer [§§ 3](lov-2018-06-15-40-aandsverkloven.md), [5](lov-2018-06-15-40-aandsverkloven.md), [13](lov-2018-06-15-40-aandsverkloven.md), [16](lov-2018-06-15-40-aandsverkloven.md), [20](lov-2018-06-15-40-aandsverkloven.md) til [24 a](lov-2018-06-15-40-aandsverkloven.md), [59](lov-2018-06-15-40-aandsverkloven.md), [60](lov-2018-06-15-40-aandsverkloven.md), [99](lov-2018-06-15-40-aandsverkloven.md) til [107](lov-2018-06-15-40-aandsverkloven.md) og [§ 108 tredje ledd](lov-2018-06-15-40-aandsverkloven.md), straffes med bøter eller fengsel inntil ett år. Det samme gjelder den som overtrer forbud nedlagt etter § 65 a eller [§ 108](lov-2018-06-15-40-aandsverkloven.md), eller bestemmelser gitt av opphaver etter [§ 75 andre ledd](lov-2018-06-15-40-aandsverkloven.md). Det samme gjelder også den som innfører eksemplar av åndsverk eller av arbeider og opptak som nevnt i [§§ 16](lov-2018-06-15-40-aandsverkloven.md), [20](lov-2018-06-15-40-aandsverkloven.md), [22](lov-2018-06-15-40-aandsverkloven.md), [23](lov-2018-06-15-40-aandsverkloven.md) og [24](lov-2018-06-15-40-aandsverkloven.md) i den hensikt å gjøre dem tilgjengelige for allmennheten, når eksemplarene er fremstilt utenfor landet under slike forhold at en tilsvarende fremstilling her i landet ville vært i strid med denne loven.
 
 [§ 80 første ledd](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
-Den som begår grovt inngrep i en annens rett etter § 3 første og andre ledd, [§§ 5](lov-2018-06-15-40-aandsverkloven.md), [16](lov-2018-06-15-40-aandsverkloven.md), [20](lov-2018-06-15-40-aandsverkloven.md), [22](lov-2018-06-15-40-aandsverkloven.md) til 24 a, straffes med bøter eller fengsel inntil tre år.
+Den som begår grovt inngrep i en annens rett etter [§ 3](lov-2018-06-15-40-aandsverkloven.md) første og andre ledd, [§§ 5](lov-2018-06-15-40-aandsverkloven.md), [16](lov-2018-06-15-40-aandsverkloven.md), [20](lov-2018-06-15-40-aandsverkloven.md), [22](lov-2018-06-15-40-aandsverkloven.md) til [24 a](lov-2018-06-15-40-aandsverkloven.md), straffes med bøter eller fengsel inntil tre år.
 
 [Kapittel 6](lov-2018-06-15-40-aandsverkloven.md) avsnitt I skal lyde:
 
@@ -445,22 +445,22 @@ Klager skal avgjøres uten ugrunnet opphold. Tilgangen skal gjenopprettes dersom
 
 [§ 100 første ledd](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
-Rettighetshavere skal påse at den som har lovlig tilgang til et vernet verk, uten hinder av effektive tekniske beskyttelsessystemer kan gjøre bruk av verket, herunder fremstille nye eksemplar, i henhold til [§§ 32](lov-2018-06-15-40-aandsverkloven.md) til [34](lov-2018-06-15-40-aandsverkloven.md), [40](lov-2018-06-15-40-aandsverkloven.md), [43](lov-2018-06-15-40-aandsverkloven.md), [45](lov-2018-06-15-40-aandsverkloven.md), [48](lov-2018-06-15-40-aandsverkloven.md), [49](lov-2018-06-15-40-aandsverkloven.md), 50 f, [55](lov-2018-06-15-40-aandsverkloven.md), [56](lov-2018-06-15-40-aandsverkloven.md), [56 a](lov-2018-06-15-40-aandsverkloven.md) og [58](lov-2018-06-15-40-aandsverkloven.md).
+Rettighetshavere skal påse at den som har lovlig tilgang til et vernet verk, uten hinder av effektive tekniske beskyttelsessystemer kan gjøre bruk av verket, herunder fremstille nye eksemplar, i henhold til [§§ 32](lov-2018-06-15-40-aandsverkloven.md) til [34](lov-2018-06-15-40-aandsverkloven.md), [40](lov-2018-06-15-40-aandsverkloven.md), [43](lov-2018-06-15-40-aandsverkloven.md), [45](lov-2018-06-15-40-aandsverkloven.md), [48](lov-2018-06-15-40-aandsverkloven.md), [49](lov-2018-06-15-40-aandsverkloven.md), [50 f](lov-2018-06-15-40-aandsverkloven.md), [55](lov-2018-06-15-40-aandsverkloven.md), [56](lov-2018-06-15-40-aandsverkloven.md), [56 a](lov-2018-06-15-40-aandsverkloven.md) og [58](lov-2018-06-15-40-aandsverkloven.md).
 
 [§ 100 fjerde ledd](lov-2018-06-15-40-aandsverkloven.md) nytt andre punktum skal lyde:
 
-Bestemmelsen i første punktum gjelder ikke for bruk etter [§ 43 andre ledd](lov-2018-06-15-40-aandsverkloven.md), [§ 49](lov-2018-06-15-40-aandsverkloven.md) og § 50 f.
+Bestemmelsen i første punktum gjelder ikke for bruk etter [§ 43 andre ledd](lov-2018-06-15-40-aandsverkloven.md), [§ 49](lov-2018-06-15-40-aandsverkloven.md) og [§ 50 f](lov-2018-06-15-40-aandsverkloven.md).
 
 [§ 114 første](lov-2018-06-15-40-aandsverkloven.md) og [andre ledd](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
-[Kapittel 2](lov-2018-06-15-40-aandsverkloven.md) gjelder, med unntak av §§ [21](lov-2018-06-15-40-aandsverkloven.md) og [23](lov-2018-06-15-40-aandsverkloven.md) til 24 a, til fordel for arbeid som er frembrakt av
+[Kapittel 2](lov-2018-06-15-40-aandsverkloven.md) gjelder, med unntak av §§ [21](lov-2018-06-15-40-aandsverkloven.md) og [23](lov-2018-06-15-40-aandsverkloven.md) til [24 a](lov-2018-06-15-40-aandsverkloven.md), til fordel for arbeid som er frembrakt av
 
 a. norsk statsborger eller person som er bosatt her i riket
 b. selskap som har norsk styre og sete her i riket.
 
 Bestemmelsene i [§§ 16](lov-2018-06-15-40-aandsverkloven.md) og [22](lov-2018-06-15-40-aandsverkloven.md) gjelder også for fremføringer og kringkastingssendinger som finner sted i Norge. Bestemmelsen om enerett til tilgjengeliggjøring for allmennheten i [§§ 16](lov-2018-06-15-40-aandsverkloven.md) og [20](lov-2018-06-15-40-aandsverkloven.md) gjelder også for lyd- og filmopptak som er tilvirket i Norge. Bestemmelsen i [§ 20](lov-2018-06-15-40-aandsverkloven.md) om rett til eksemplarfremstilling gjelder til fordel for ethvert lyd- og filmopptak. Bestemmelsen i [§ 21](lov-2018-06-15-40-aandsverkloven.md) gjelder for lydopptak der produsenten er person eller selskap som nevnt i første ledd, og for lydopptak som er tilvirket i Norge. Bestemmelsen i [§ 23](lov-2018-06-15-40-aandsverkloven.md) gjelder for fotografiske bilder som første gang er utgitt her i riket eller som er laget av noen som er statsborger i eller bosatt i eller har sete i et land innenfor EØS-området. Det samme gjelder for fotografier innføyd i bygninger eller faste anlegg i et land innenfor nevnte område. Bestemmelsen i [§ 24](lov-2018-06-15-40-aandsverkloven.md) gjelder for arbeid frembrakt av noen som er statsborger i eller bosatt i eller har sete i et land innenfor EØS-området. Bestemmelsen i § 24 a gjelder for utgivere av pressepublikasjoner som er etablert i og har sitt forretningskontor, sin hovedadministrasjon eller sitt hovedforetak i et land innenfor EØS-området.
 
-Nye §§ 115 a til 115 c skal lyde:
+Nye [§§ 115 a](lov-2018-06-15-40-aandsverkloven.md) til [115 c](lov-2018-06-15-40-aandsverkloven.md) skal lyde:
 
 **§ 115 a. Anvendelse av opprinnelseslandsprinsippet på tilknyttede nettbaserte tjenester**
 
@@ -480,7 +480,7 @@ Når lærere og elever ved en utdanningsinstitusjon etablert i Norge bruker verk
 
 **§ 115 c. Grensekryssende bruk av verk som ikke lenger er i handelen**
 
-Når et offentlig tilgjengelig bibliotek eller museum, en arkivinstitusjon eller en bevaringsinstitusjon med film- eller lydarkiv etablert i Norge bruker verk eller arbeider etter §§ 49 a og 50 a, anses bruken å finne sted i Norge.
+Når et offentlig tilgjengelig bibliotek eller museum, en arkivinstitusjon eller en bevaringsinstitusjon med film- eller lydarkiv etablert i Norge bruker verk eller arbeider etter [§§ 49 a](lov-2018-06-15-40-aandsverkloven.md) og [50 a](lov-2018-06-15-40-aandsverkloven.md), anses bruken å finne sted i Norge.
 
 ## II
 
@@ -496,13 +496,13 @@ I [lov 28. mai 2021 nr. 49 om kollektiv forvaltning av opphavsrett mv.](lov-2021
 
 Dersom partene er enige om det, kan Opphavsrettsnemnda, jf. [åndsverkloven § 65](lov-2018-06-15-40-aandsverkloven.md), mekle i avtaleforhandlinger om lisensvilkår etter [§ 28](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md). Dette gjelder likevel ikke ved forhandlinger om avtaler som nevnt i [åndsverkloven § 65 b første ledd](lov-2018-06-15-40-aandsverkloven.md).
 
-I [kapittel 7](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) skal ny § 31 a lyde:
+I [kapittel 7](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) skal ny [§ 31 a](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) lyde:
 
 **§ 31 a. Tvisteløsning ved brukerens rapporteringsplikt**
 
 Tvist om rapporteringsplikt etter [§ 31](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) kan, dersom partene er enige om det, bringes inn for Opphavsrettsnemnda, jf. [åndsverkloven § 65](lov-2018-06-15-40-aandsverkloven.md). Opphavsrettsnemnda kan på bindende måte fastsette omfanget av plikten og pålegge utlevering av informasjon.
 
-Ny § 32 a skal lyde:
+Ny [§ 32 a](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) skal lyde:
 
 **§ 32 a. Opplysninger til rettighetshavere om bruk av avtalelisens**
 
@@ -529,11 +529,11 @@ Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrim
 ## V
 
 1. Loven gjelder fra den tiden Kongen bestemmer[1]. De enkelte bestemmelsene kan settes i kraft til ulik tid.
-2. Endringene i åndsverkloven § 24 a gjelder pressepublikasjoner som første gang ble utgitt inntil to år og én dag før endringene trer i kraft.
+2. Endringene i [åndsverkloven § 24 a](lov-2018-06-15-40-aandsverkloven.md) gjelder pressepublikasjoner som første gang ble utgitt inntil to år og én dag før endringene trer i kraft.
 3. Endringene i [åndsverkloven § 57 fjerde ledd](lov-2018-06-15-40-aandsverkloven.md) gjelder også for avtaler som er inngått når endringene trer i kraft, men for disse avtalene får endringene først virkning fire år etter ikrafttredelsen av endringene, forutsatt at avtalene fortsatt gjelder på det tidspunktet.
 4. Endringene i [åndsverkloven § 69 tredje ledd](lov-2018-06-15-40-aandsverkloven.md) gjelder avtaler inngått senere enn fem år før endringene trer i kraft.
-5. Endringene i åndsverkloven § 69 a gjelder ikke før ett år etter at endringene trer i kraft. Opplysningsplikten omfatter kun opplysninger om bruk av rettigheter etter dette tidspunktet. Endringene i åndsverkloven § 69 a gjelder avtaler inngått senere enn fem år før endringene trer i kraft. For avtaler inngått før ikrafttredelsen gjelder opplysningsplikten kun dersom opphaveren viser at vedkommende trenger opplysningene for å vurdere om det er grunnlag for krav om vederlagsjustering etter [§ 69 tredje ledd](lov-2018-06-15-40-aandsverkloven.md) og anmoder om opplysninger til dette formålet.
-6. Endringene i åndsverkloven § 115 a gjelder også for avtaler som er inngått når endringene trer i kraft, men for disse avtalene får endringene først virkning to år etter ikrafttredelsen av endringene, forutsatt at avtalene fortsatt gjelder på det tidspunktet.
+5. Endringene i [åndsverkloven § 69 a](lov-2018-06-15-40-aandsverkloven.md) gjelder ikke før ett år etter at endringene trer i kraft. Opplysningsplikten omfatter kun opplysninger om bruk av rettigheter etter dette tidspunktet. Endringene i [åndsverkloven § 69 a](lov-2018-06-15-40-aandsverkloven.md) gjelder avtaler inngått senere enn fem år før endringene trer i kraft. For avtaler inngått før ikrafttredelsen gjelder opplysningsplikten kun dersom opphaveren viser at vedkommende trenger opplysningene for å vurdere om det er grunnlag for krav om vederlagsjustering etter [§ 69 tredje ledd](lov-2018-06-15-40-aandsverkloven.md) og anmoder om opplysninger til dette formålet.
+6. Endringene i [åndsverkloven § 115 a](lov-2018-06-15-40-aandsverkloven.md) gjelder også for avtaler som er inngått når endringene trer i kraft, men for disse avtalene får endringene først virkning to år etter ikrafttredelsen av endringene, forutsatt at avtalene fortsatt gjelder på det tidspunktet.
 7. Endringene i [åndsverkloven](lov-2018-06-15-40-aandsverkloven.md) og [lov om kollektiv forvaltning av opphavsrett mv.](lov-2021-05-28-49-lov-om-kollektiv-forvaltning-av-opphavsrett-mv.md) for øvrig gjelder ikke handlinger som er utført eller rettigheter som er ervervet før denne loven trer i kraft.
 8. Departementet kan gi nærmere overgangsregler.
 

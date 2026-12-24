@@ -27,11 +27,11 @@ a. skatt på formue og inntekt og tonnasjeskatt etter [skatteloven](lov-1999-03-
 
 [§ 4-2](lov-2005-06-17-67-skattebetalingsloven.md) nytt femte ledd skal lyde:
 
-(5) Terminskatt på inntekt som nevnt i [skatteloven § 20-3](lov-1999-03-26-14-skatteloven.md) utskrives etter bestemmelsene i kapittel 6a.
+(5) Terminskatt på inntekt som nevnt i [skatteloven § 20-3](lov-1999-03-26-14-skatteloven.md) utskrives etter bestemmelsene i [kapittel 6a](lov-2005-06-17-67-skattebetalingsloven.md).
 
 [§ 4-3 første punktum](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
 
-[Forvaltningslovens](lov-1967-02-10-forvaltningsloven.md) regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter [kapitlene 4](lov-2005-06-17-67-skattebetalingsloven.md) til [6](lov-2005-06-17-67-skattebetalingsloven.md) og terminskatt etter kapittel 6a.
+[Forvaltningslovens](lov-1967-02-10-forvaltningsloven.md) regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter [kapitlene 4](lov-2005-06-17-67-skattebetalingsloven.md) til [6](lov-2005-06-17-67-skattebetalingsloven.md) og terminskatt etter [kapittel 6a](lov-2005-06-17-67-skattebetalingsloven.md).
 
 [§ 4-4 første ledd](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
 
@@ -55,11 +55,11 @@ Arbeidsgiver som utbetaler lønn mv. til skattyter etter reglene i [skatteloven 
 
 Trukket skatt etter [§ 5-4 første ledd](lov-2005-06-17-67-skattebetalingsloven.md) og betalt skatt, jf. [§ 10-10 første ledd](lov-2005-06-17-67-skattebetalingsloven.md), omgjøres til forskudd på skatt når skattyter trer ut av kildeskatteordningen innenfor et inntektsår, jf. reglene i [skatteloven kapittel 21](lov-1999-03-26-14-skatteloven.md).
 
-Overskrift til nytt kapittel 6a skal lyde:
+Overskrift til nytt [kapittel 6a](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
 
 **Terminskatt**
 
-Ny § 6a-1 skal lyde:
+Ny [§ 6a-1](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
 
 **§ 6a-1. Terminskatt**
 
@@ -97,7 +97,7 @@ Annet ledd gjelder ikke utbetalinger etter skatteloven § 20-32.
 
 [§ 11-7 tredje ledd](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
 
-(3) Departementet kan i forskrift fastsette regler om renter når det på grunn av endringer i utskrevet terminskatt eller tilleggsinnbetalinger etter § 6a-1, er forskjell på innbetalingene av de fem første og de fem siste terminene.
+(3) Departementet kan i forskrift fastsette regler om renter når det på grunn av endringer i utskrevet terminskatt eller tilleggsinnbetalinger etter [§ 6a-1](lov-2005-06-17-67-skattebetalingsloven.md), er forskjell på innbetalingene av de fem første og de fem siste terminene.
 
 ## II
 

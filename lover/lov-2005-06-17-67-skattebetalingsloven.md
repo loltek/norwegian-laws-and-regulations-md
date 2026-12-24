@@ -942,7 +942,7 @@ Ansvarskrav etter [kapittel 16](lov-2005-06-17-67-skattebetalingsloven.md), ansv
 
 (3) Treffes det vedtak som innebærer tilbakebetaling av kompensasjon for merverdiavgift, skal beløpet betales tilbake senest tre uker etter at melding om vedtaket er sendt.
 
-(4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8, skal suppleringsskatt og renter etter [§ 11-2](lov-2005-06-17-67-skattebetalingsloven.md) betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
+(4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av [suppleringsskatteloven kapittel 8](lov-2024-01-12-1-suppleringsskatteloven.md), skal suppleringsskatt og renter etter [§ 11-2](lov-2005-06-17-67-skattebetalingsloven.md) betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
 
 *Endret ved [lover 22 juni 2012 nr. 43](lov-2012-06-22-43-a-opplysningsloven.md) (ikr. 1 jan 2015 iflg. [res. 26 sep 2014 nr. 1220](https://lovdata.no/forskrift/2014-09-26-1220)), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](https://lovdata.no/lov/2016-12-20-120)), [12 jan 2024 nr. 5](https://lovdata.no/lov/2024-01-12-5) (i kraft 1 jan 2024), [21 des 2026 nr. 98](lov-2026-12-21-98-endringslov-til-skattebetalingsloven.md). **Endres** ved lov [21 des 2026 nr. 98](lov-2026-12-21-98-endringslov-til-skattebetalingsloven.md) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).*
 

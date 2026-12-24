@@ -23,7 +23,7 @@ I [lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her
 
 i. kriminalomsorgen
 
-Ny § 84 c skal lyde:
+Ny [§ 84 c](lov-2008-05-15-35-utlendingsloven.md) skal lyde:
 
 **§ 84 c. Opplysningsplikt og unntak fra taushetsplikt for opplysninger om utlendinger i utlendingsinternat**
 
@@ -47,11 +47,11 @@ Kriminalomsorgen skal gjennom samarbeid med andre offentlige etater legge til re
 
 Utlendingsinternatets fellesområder kan overvåkes med kamera.
 
-Kriminalomsorgen kan behandle personopplysninger, herunder personopplysninger som nevnt i [personvernforordningen artikkel 9](lov-2018-06-15-38-personopplysningsloven.md) og [10](lov-2018-06-15-38-personopplysningsloven.md), når dette er nødvendig for å utøve myndighet eller utføre andre oppgaver etter [§ 107](lov-2008-05-15-35-utlendingsloven.md) til § 107 i.
+Kriminalomsorgen kan behandle personopplysninger, herunder personopplysninger som nevnt i [personvernforordningen artikkel 9](lov-2018-06-15-38-personopplysningsloven.md) og [10](lov-2018-06-15-38-personopplysningsloven.md), når dette er nødvendig for å utøve myndighet eller utføre andre oppgaver etter [§ 107](lov-2008-05-15-35-utlendingsloven.md) til [§ 107 i](lov-2008-05-15-35-utlendingsloven.md).
 
 For å ivareta formålet med oppholdet på internatet og overholdelse av utlendingens rettigheter skal kriminalomsorgen føre register med opplysninger om beslutninger som tas, ankomster, gjennomførte kontrolltiltak, bruk av makt og maktmidler, hendelser, interne flyttinger, utpasseringer, tidspunkt for tilsyn og behandling fra helsepersonell.
 
-Kongen kan gi utfyllende bestemmelser i forskrift til [§ 107](lov-2008-05-15-35-utlendingsloven.md) til § 107 i.
+Kongen kan gi utfyllende bestemmelser i forskrift til [§ 107](lov-2008-05-15-35-utlendingsloven.md) til [§ 107 i](lov-2008-05-15-35-utlendingsloven.md).
 
 [§ 107 a](lov-2008-05-15-35-utlendingsloven.md) skal lyde:
 
@@ -65,7 +65,7 @@ Dersom det er forhold ved den enkelte som gjør innlåsing etter annet ledd ufor
 
 Når en utlending har oppholdt seg i internatet i 72 timer og vært innlåst etter annet ledd, skal kriminalomsorgen foreta en grundigere vurdering av om innlåsingen skal videreføres. Det skal også vurderes om innlåsing kan reduseres i tid per døgn. Videreføres innlåsingen, skal tiltaket deretter vurderes på nytt minst én gang per uke så lenge oppholdet varer.
 
-Nye §§ 107 b til 107 i skal lyde:
+Nye [§§ 107 b](lov-2008-05-15-35-utlendingsloven.md) til [107 i](lov-2008-05-15-35-utlendingsloven.md) skal lyde:
 
 **§ 107 b. Midlertidig fratakelse av gjenstander**
 
@@ -99,7 +99,7 @@ Det kan ikke gjennomføres kontrolltiltak etter bestemmelsen her overfor utlendi
 
 **§ 107 d. Fellesskap og utelukkelse fra fellesskap**
 
-Utlendingen har rett til fellesskap med andre under oppholdet i utlendingsinternatet. Utlendingen kan bare utelukkes fra fellesskap når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige. Det kan heller ikke besluttes utelukkelse dersom tiltaket sammen med andre tiltak etter [§ 107](lov-2008-05-15-35-utlendingsloven.md) til § 107 g vil innebære et uforholdsmessig inngrep overfor utlendingen.
+Utlendingen har rett til fellesskap med andre under oppholdet i utlendingsinternatet. Utlendingen kan bare utelukkes fra fellesskap når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige. Det kan heller ikke besluttes utelukkelse dersom tiltaket sammen med andre tiltak etter [§ 107](lov-2008-05-15-35-utlendingsloven.md) til [§ 107 g](lov-2008-05-15-35-utlendingsloven.md) vil innebære et uforholdsmessig inngrep overfor utlendingen.
 
 Kriminalomsorgen kan utelukke en utlending fra fellesskap helt eller delvis når dette er strengt nødvendig for å
 
@@ -128,7 +128,7 @@ Utelukkelse etter annet ledd bokstav f kan ikke overstige syv dager. Regionalt n
 
 **§ 107 e. Generelle vilkår for kriminalomsorgens bruk av makt og maktmidler**
 
-Kriminalomsorgen kan bare benytte makt overfor en utlending under opphold i utlendingsinternatet når dette er strengt nødvendig for å gjennomføre tiltak etter [§ 107 a](lov-2008-05-15-35-utlendingsloven.md) til § 107 d, og kan bare benytte maktmiddel når dette har hjemmel i § 107 f eller § 107 g og Kriminalomsorgsdirektoratet har godkjent maktmiddelet for bruk ved utlendingsinternatet.
+Kriminalomsorgen kan bare benytte makt overfor en utlending under opphold i utlendingsinternatet når dette er strengt nødvendig for å gjennomføre tiltak etter [§ 107 a](lov-2008-05-15-35-utlendingsloven.md) til [§ 107 d](lov-2008-05-15-35-utlendingsloven.md), og kan bare benytte maktmiddel når dette har hjemmel i [§ 107 f](lov-2008-05-15-35-utlendingsloven.md) eller [§ 107 g](lov-2008-05-15-35-utlendingsloven.md) og Kriminalomsorgsdirektoratet har godkjent maktmiddelet for bruk ved utlendingsinternatet.
 
 Det kan bare benyttes makt eller maktmidler når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige og inngrepet ikke vil innebære et uforholdsmessig inngrep.
 
@@ -138,7 +138,7 @@ Beslutning om bruk av maktmiddel skal treffes av enhetsleder eller den som enhet
 
 **§ 107 f. Kriminalomsorgens adgang til å bruke maktmidler**
 
-Kriminalomsorgen kan benytte håndjern, strips eller spyttbeskytter, eller en kombinasjon av disse, når vilkårene etter § 107 e er oppfylt og bruken er strengt nødvendig for å
+Kriminalomsorgen kan benytte håndjern, strips eller spyttbeskytter, eller en kombinasjon av disse, når vilkårene etter [§ 107 e](lov-2008-05-15-35-utlendingsloven.md) er oppfylt og bruken er strengt nødvendig for å
 
 a. hindre alvorlig angrep eller skade på person
 b. hindre andre fysiske angrep på person når angrepet er egnet til å skape frykt, smerte eller annet betydelig ubehag
@@ -181,7 +181,7 @@ Hvis overføringen til sikkerhetscelle overstiger tre døgn, overtar regionalt n
 
 Kriminalomsorgens beslutninger etter loven her kan treffes av lokalt nivå i kriminalomsorgen med mindre det følger av lov eller instruks fra Kriminalomsorgsdirektoratet at beslutningsmyndigheten ligger til overordnet nivå i kriminalomsorgen.
 
-[Forvaltningsloven](lov-1967-02-10-forvaltningsloven.md) gjelder for kriminalomsorgens utførelse av oppgaver etter loven her. Saksbehandlingen, beslutningen og underretning om beslutningen til utlendingen kan være muntlig når tidsmessige grunner gjør det nødvendig. For beslutninger som kan påklages, er klagefristen syv dager. Ved beslutning om utelukkelse fra fellesskap etter § 107 d eller overføring til sikkerhetscelle etter § 107 g løper klagefristen først fra det tidspunktet utelukkelsen eller overføringen opphører.
+[Forvaltningsloven](lov-1967-02-10-forvaltningsloven.md) gjelder for kriminalomsorgens utførelse av oppgaver etter loven her. Saksbehandlingen, beslutningen og underretning om beslutningen til utlendingen kan være muntlig når tidsmessige grunner gjør det nødvendig. For beslutninger som kan påklages, er klagefristen syv dager. Ved beslutning om utelukkelse fra fellesskap etter § 107 d eller overføring til sikkerhetscelle etter [§ 107 g](lov-2008-05-15-35-utlendingsloven.md) løper klagefristen først fra det tidspunktet utelukkelsen eller overføringen opphører.
 
 Enhver som er tilsatt i eller utfører tjeneste eller arbeid for kriminalomsorgen, har taushetsplikt om det som vedkommende i forbindelse med tjenesten får vite om forhold av betydning for sikkerheten ved utlendingsinternatet og om opplysninger knyttet til forestående tvangsreturer og andre opplysninger som det av hensyn til politiets operative virksomhet eller arbeid med tvangsreturer er behov for å holde hemmelig.
 
