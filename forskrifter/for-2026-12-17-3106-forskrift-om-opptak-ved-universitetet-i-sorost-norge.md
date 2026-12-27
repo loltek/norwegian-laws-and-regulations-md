@@ -78,8 +78,8 @@ Faglig kvalifiserte søkere rangeres etter innstilling fra partnerbedrift.
 (1) Søkere rangeres etter en av følgende:
 
 a. søknadstidspunkt
-b. i henhold til [§ 4](https://lovdata.no/forskrift/2026-12-17-3106/§4).
-c. i henhold til [§ 7](https://lovdata.no/forskrift/2026-12-17-3106/§7).
+b. i henhold til [§ 4](for-2026-12-17-3106-forskrift-om-opptak-ved-universitetet-i-sorost-norge.md).
+c. i henhold til [§ 7](for-2026-12-17-3106-forskrift-om-opptak-ved-universitetet-i-sorost-norge.md).
 
 (2) Søkere til studier som finansieres av ekstern aktør, kan rangeres etter avtale med oppdragsgiver.
 
@@ -126,9 +126,9 @@ d. generell studiekompetanse.
 
 (2) Studier med opptaksprøver kan rangeres på en av følgende måter:
 
-a. poengberegning etter [§ 3](https://lovdata.no/forskrift/2026-12-17-3106/§3) alene,
+a. poengberegning etter [§ 3](for-2026-12-17-3106-forskrift-om-opptak-ved-universitetet-i-sorost-norge.md) alene,
 b. opptaksprøve alene,
-c. poengberegning etter [§ 3](https://lovdata.no/forskrift/2026-12-17-3106/§3) og opptaksprøve.
+c. poengberegning etter [§ 3](for-2026-12-17-3106-forskrift-om-opptak-ved-universitetet-i-sorost-norge.md) og opptaksprøve.
 
 (3) Ved bruk av poengberegning og opptaksprøve etter annet ledd bokstav c skal forholdet mellom poengberegning og opptaksprøve være likt.
 
@@ -179,7 +179,7 @@ Søknadsfrister til studier som følger av denne forskrift fastsettes av rektor.
 
 (4) Følgende søkere kan som hovedregel ikke innvilges reservert studieplass
 
-a. søkere som er innvilget betinget opptak etter [§ 14](https://lovdata.no/forskrift/2026-12-17-3106/§14)
+a. søkere som er innvilget betinget opptak etter [§ 14](for-2026-12-17-3106-forskrift-om-opptak-ved-universitetet-i-sorost-norge.md)
 b. søkere utenfor EU/EØS
 c. søkere til industrimaster- og næringsmaster
 d. søkere til opptak til 2. eller 3. året.

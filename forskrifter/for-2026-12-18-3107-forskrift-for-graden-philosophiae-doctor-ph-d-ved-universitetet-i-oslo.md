@@ -60,7 +60,7 @@ Vedtak om opptak fattes av fakultetet selv. Vedtaket baseres på en samlet vurde
 Opptak skal nektes om:
 
 - avtaler med ekstern tredjepart er til hinder for offentliggjøring og offentlig forsvar av avhandlingen
-- søkeren ikke vil kunne oppfylle kravet om at minimum ett år av doktorgradsprogrammet skal gjennomføres etter at vedkommende er tatt opp på doktorgradsprogrammet, jf. [§ 5-3](https://lovdata.no/forskrift/2026-12-18-3107/§5-3).
+- søkeren ikke vil kunne oppfylle kravet om at minimum ett år av doktorgradsprogrammet skal gjennomføres etter at vedkommende er tatt opp på doktorgradsprogrammet, jf. [§ 5-3](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md).
 
 Fakultetet selv kan fastsette ytterligere vilkår for opptak.
 
@@ -70,7 +70,7 @@ Opptaksvedtaket skal fastsette opptaksperioden og oppnevne minst en veileder.
 
 Ph.d.-utdanningen er normert til 3 års fulltidsstudier. Det er ikke anledning til å planlegge gjennomføring av ph.d.-utdanningen med en progresjon som gir lengre studieløp enn 6 år. Fakultetet selv kan fastsette strengere krav til progresjon.
 
-Det skal normalt søkes om opptak på et ph.d.-program innen 3 måneder etter oppstart av det forskningsprosjekt som skal lede frem til ph.d.-graden. Dersom det gjenstår mindre enn 1 års fulltidsarbeid med doktorgradsprosjektet, skal søkeren avvises, jf. [§ 5-2](https://lovdata.no/forskrift/2026-12-18-3107/§5-2).
+Det skal normalt søkes om opptak på et ph.d.-program innen 3 måneder etter oppstart av det forskningsprosjekt som skal lede frem til ph.d.-graden. Dersom det gjenstår mindre enn 1 års fulltidsarbeid med doktorgradsprosjektet, skal søkeren avvises, jf. [§ 5-2](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md).
 
 Ved lovhjemlede avbrudd forlenges opptaksperioden tilsvarende.
 
@@ -94,7 +94,7 @@ Ph.d.-kandidater som er ansatt ved Universitetet i Oslo kan sies opp fra sin sti
 
 ## § 6. Ph.d.-avtalen
 
-Opptak på ett av universitetets ph.d.-programmer formaliseres ved at det inngås en avtale mellom ph.d.-kandidat, veileder, grunnenhet og fakultet. Avtalen regulerer partenes rettigheter og plikter i opptaksperioden. Veileder som oppnevnes etter opptakstidspunktet skal tiltre avtalen umiddelbart etter oppnevning. Minst én veileder skal være oppnevnt ved opptakstidspunktet, jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-18-3107/§7-2).
+Opptak på ett av universitetets ph.d.-programmer formaliseres ved at det inngås en avtale mellom ph.d.-kandidat, veileder, grunnenhet og fakultet. Avtalen regulerer partenes rettigheter og plikter i opptaksperioden. Veileder som oppnevnes etter opptakstidspunktet skal tiltre avtalen umiddelbart etter oppnevning. Minst én veileder skal være oppnevnt ved opptakstidspunktet, jf. [§ 7-2](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md).
 
 For ph.d.-kandidater med finansiering fra, ansettelse hos eller som mottar andre bidrag fra en ekstern part, skal det inngås egen avtale mellom kandidaten, universitetet og den eksterne parten i tråd med UiOs retningslinjer for slikt samarbeid. Avtalen skal normalt foreligge sammen med opptaksavtalen.
 
@@ -217,7 +217,7 @@ Veiledere kan innkalles til møter i bedømmelseskomiteen for å gjøre rede for
 
 ## § 14-2. Omarbeiding av innlevert avhandling
 
-Bedømmelseskomiteen kan på grunnlag av den innleverte avhandlingen og eventuelt tilleggsmateriale, jf. [§ 14-1](https://lovdata.no/forskrift/2026-12-18-3107/§14-1), anbefale at fakultetet gir tillatelse til mindre omarbeiding før endelig innstilling foreligger. Komiteen skal gi en konkret oversikt over hva kandidaten må omarbeide.
+Bedømmelseskomiteen kan på grunnlag av den innleverte avhandlingen og eventuelt tilleggsmateriale, jf. [§ 14-1](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md), anbefale at fakultetet gir tillatelse til mindre omarbeiding før endelig innstilling foreligger. Komiteen skal gi en konkret oversikt over hva kandidaten må omarbeide.
 
 Fakultetet selv beslutter om kandidaten skal gis anledning til å omarbeide.
 
@@ -229,11 +229,11 @@ Dersom komiteen finner at dyptgripende endringer vedrørende teori, hypotese, ma
 
 Bedømmelseskomiteen avgir innstilling om hvorvidt arbeidet er verdig til å forsvares for doktorgraden. Innstillingen og eventuelle dissenser skal begrunnes.
 
-Dersom fakultetet ikke har fastsatt annen frist i [§ 14-2](https://lovdata.no/forskrift/2026-12-18-3107/§14-2), skal bedømmelseskomiteens innstilling foreligge innen tre måneder etter at komiteen har mottatt avhandlingen.
+Dersom fakultetet ikke har fastsatt annen frist i [§ 14-2](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md), skal bedømmelseskomiteens innstilling foreligge innen tre måneder etter at komiteen har mottatt avhandlingen.
 
 Bedømmelseskomiteens innstilling oversendes fakultetet. Fakultetet forelegger denne for ph.d.-kandidaten, som gis en frist på 10 arbeidsdager til å fremme skriftlige merknader til innstillingen. Hvis ph.d.-kandidaten ikke ønsker å fremme merknader skal ph.d.-kandidaten snarest underrette fakultetet skriftlig om dette.
 
-Ph.d.-kandidatens eventuelle merknader skal sendes fakultetet. Fakultetet selv fatter vedtak i saken i samsvar med [§ 15](https://lovdata.no/forskrift/2026-12-18-3107/§15).
+Ph.d.-kandidatens eventuelle merknader skal sendes fakultetet. Fakultetet selv fatter vedtak i saken i samsvar med [§ 15](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md).
 
 ## § 14-4. Retting av formelle feil i avhandlingen
 
@@ -265,9 +265,9 @@ Fakultetet selv kan fastsette krav om levering av sammendrag av avhandlingen.
 
 ## § 17-2. Offentliggjøring
 
-Avhandlingen skal være offentlig tilgjengelig senest to uker før dato for offentlig forsvar av avhandlingen. Avhandlingen gjøres tilgjengelig i den form den ble innlevert til bedømmelse, eventuelt etter omarbeiding på grunnlag av komiteens foreløpige kommentarer, jf. [§ 14-2](https://lovdata.no/forskrift/2026-12-18-3107/§14-2).
+Avhandlingen skal være offentlig tilgjengelig senest to uker før dato for offentlig forsvar av avhandlingen. Avhandlingen gjøres tilgjengelig i den form den ble innlevert til bedømmelse, eventuelt etter omarbeiding på grunnlag av komiteens foreløpige kommentarer, jf. [§ 14-2](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md).
 
-Det kan ikke legges restriksjoner på offentliggjøring, herunder publisering, av en doktorgradsavhandling, med unntak av en på forhånd avtalt utsettelse av datoen for offentliggjørelse. Slik utsettelse kan finne sted når forskerutdanningen delvis eller i sin helhet er finansiert av ekstern part, for at den eksterne part skal kunne ta stilling til eventuell patentering. Ekstern part kan ikke stille krav om at hele eller deler av doktorgradsavhandlingen ikke skal kunne offentliggjøres eller publiseres, jf. [§ 5-2](https://lovdata.no/forskrift/2026-12-18-3107/§5-2).
+Det kan ikke legges restriksjoner på offentliggjøring, herunder publisering, av en doktorgradsavhandling, med unntak av en på forhånd avtalt utsettelse av datoen for offentliggjørelse. Slik utsettelse kan finne sted når forskerutdanningen delvis eller i sin helhet er finansiert av ekstern part, for at den eksterne part skal kunne ta stilling til eventuell patentering. Ekstern part kan ikke stille krav om at hele eller deler av doktorgradsavhandlingen ikke skal kunne offentliggjøres eller publiseres, jf. [§ 5-2](for-2026-12-18-3107-forskrift-for-graden-philosophiae-doctor-ph-d-ved-universitetet-i-oslo.md).
 
 Ved publisering av ph.d.-avhandlingen skal ph.d.-kandidater ansatt ved Universitetet i Oslo følge hovedregelen for adressering ved universitetet, og oppgi Universitetet i Oslo som adresse. Eksternt ansatte ph.d.-kandidater skal oppgi Universitetet i Oslo samt hovedarbeidsgivers adresse på publikasjoner. Dette gjelder også arbeider som helt eller hovedsakelig er utført under ph.d.-utdanningen, men som publiseres senere.
 

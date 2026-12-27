@@ -58,7 +58,7 @@ Utvalget fastsetter selv sin godtgjørelse og hvordan betalingen av godtgjørels
 
 Departementets vedtak om foreløpig eller endelig fastsetting av normpris kan kreves overprøvd av Kongen dersom vedtaket er truffet av departementet som førsteinstans eller hvis departementet har omgjort et tidligere vedtak av Petroleumsprisrådet uten klage.
 
-Bestemmelsene i [§ 5 første ledd](https://lovdata.no/forskrift/2026-12-18-3091/§5/ledd/1) gjelder tilsvarende.
+Bestemmelsene i [§ 5 første ledd](for-2026-12-18-3091-forskrift-om-fastsetting-av-normpriser.md) gjelder tilsvarende.
 
 ### § 7.
 

@@ -1,6 +1,5 @@
 # Forskrift for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst.
 
-- **Korttittel:** Forskr. for andeler i petroleumsforekomst
 - **Datokode:** FOR-1988-12-02-998
 - **DokumentID:** SF/forskrift/1988-12-02-998
 - **Departement:** Finansdepartementet
@@ -11,7 +10,7 @@
 - **Siste endring i kraft:** 2017-01-01
 - **Sist endret ved:** forskrift 09.12.2016 nr. 1493 fra 2017-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Fastsatt ved kgl.res. 2. desember 1988 med hjemmel i petroleumsskatteloven av 13. juni 1975 nr. 35 § 10 annet og tredje ledd. Fremmet av Finans- og tolldepartementet (nå Finansdepartementet). Endret ved forskrift 9 des 2016 nr. 1493.
+- **Merknad:** Fastsatt ved kgl.res. 2. desember 1988 med hjemmel i petroleumsskatteloven av 13. juni 1975 nr. 35 § 10 annet og tredje ledd. Fremmet av Finans- og tolldepartementet (nå Finansdepartementet). Endret ved forskrift 9 des 2016 nr. 1493. Oppheves ved forskrift 18 des 2026 nr. 3089 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1988-12-02-998>
 
 ## § 1.

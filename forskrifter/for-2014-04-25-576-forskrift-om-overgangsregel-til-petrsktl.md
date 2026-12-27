@@ -12,7 +12,7 @@
 - **Siste endring i kraft:** 2024-01-01
 - **Sist endret ved:** forskrift 18.12.2023 nr. 2278 fra 2024-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 25. april 2014 med hjemmel i lov 21. juni 2013 nr. 66 om endringar i lov 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. del IV ledd nr. 3. Endret ved forskrift 18 des 2023 nr. 2278 (i kraft 1 jan 2024).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 25. april 2014 med hjemmel i lov 21. juni 2013 nr. 66 om endringar i lov 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. del IV ledd nr. 3. Endret ved forskrift 18 des 2023 nr. 2278 (i kraft 1 jan 2024). Oppheves ved forskrift 18 des 2026 nr. 3089 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2014-04-25-576>
 
 ## § 1. Produksjonsstart

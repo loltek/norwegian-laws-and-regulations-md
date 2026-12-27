@@ -12,7 +12,7 @@
 - **Sist endret ved:** forskrift 17.10.2022 nr. 1754
 - **Endrer:** forskrift 11.03.1976 nr. 1
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 30. april 1993 med hjemmel i lov av 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 3, § 5, § 5a og § 8. Fremmet av Finans- og tolldepartementet. Endret ved forskrifter 27 mars 1998 nr. 271, 11 april 2003 nr. 509, 19 des 2005 nr. 1623, 14 mars 2006 nr. 306, 29 juni 2007 nr. 836, 9 feb 2015 nr. 94, 17 okt 2022 nr. 1754.
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 30. april 1993 med hjemmel i lov av 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 3, § 5, § 5a og § 8. Fremmet av Finans- og tolldepartementet. Endret ved forskrifter 27 mars 1998 nr. 271, 11 april 2003 nr. 509, 19 des 2005 nr. 1623, 14 mars 2006 nr. 306, 29 juni 2007 nr. 836, 9 feb 2015 nr. 94, 17 okt 2022 nr. 1754. Oppheves ved forskrift 18 des 2026 nr. 3089 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1993-04-30-316>
 
 ## I

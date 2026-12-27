@@ -58,7 +58,7 @@ Følgende dokumentasjon skal være vedlagt søknaden:
 - Dokumentasjon på tidligere utdanning eller tilsvarende kvalifikasjoner.
 - Oversikt over tidligere vitenskapelige arbeider (disse må kunne fremvises på forespørsel).
 - Dokumentasjon på at nødvendige tillatelser er innhentet.
-- Medforfattererklæringer hvor dette er påkrevd i henhold til [§ 5-1](https://lovdata.no/forskrift/2026-12-18-3090/§5-1).
+- Medforfattererklæringer hvor dette er påkrevd i henhold til [§ 5-1](for-2026-12-18-3090-forskrift-for-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-oslo.md).
 - Erklæring om hvorvidt avhandlingen leveres inn til bedømmelse for første eller andre gang.
 - Erklæring om at avhandlingen ikke tidligere er levert inn og/eller bedømt ved annen norsk eller utenlandsk institusjon.
 
@@ -139,7 +139,7 @@ Bedømmelseskomiteens innstilling skal foreligge innen tre måneder etter at kom
 
 Bedømmelseskomiteens innstilling oversendes fakultetet. Fakultetet forelegger denne for kandidaten, som gis en frist på 10 arbeidsdager til å fremme skriftlige merknader til innstillingen. Hvis kandidaten ikke ønsker å fremme merknader skal kandidaten snarest underrette fakultetet skriftlig om dette.
 
-Kandidatens eventuelle merknader skal sendes fakultetet. Fakultetet fatter vedtak i saken i samsvar med [§ 9](https://lovdata.no/forskrift/2026-12-18-3090/§9).
+Kandidatens eventuelle merknader skal sendes fakultetet. Fakultetet fatter vedtak i saken i samsvar med [§ 9](for-2026-12-18-3090-forskrift-for-graden-doctor-philosophiae-dr-philos-ved-universitetet-i-oslo.md).
 
 ## § 8-3. Retting av formelle feil i avhandlingen
 

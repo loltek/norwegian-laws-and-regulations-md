@@ -14,7 +14,7 @@
 
 ### § 1-1. Vedtakets anvendelsesområde
 
-Dette vedtaket gjelder utskriving av skatt på inntekt og formue for inntektsåret 2027. Vedtaket legges også til grunn for utskriving av forskudd på skatt for inntektsåret 2027 etter reglene i [skattebetalingsloven kapittel 4](../lover/lov-2005-06-17-67-skattebetalingsloven.md) til 6a.
+Dette vedtaket gjelder utskriving av skatt på inntekt og formue for inntektsåret 2027. Vedtaket legges også til grunn for utskriving av forskudd på skatt for inntektsåret 2027 etter reglene i [skattebetalingsloven kapittel 4](../lover/lov-2005-06-17-67-skattebetalingsloven.md) til [6a](../lover/lov-2005-06-17-67-skattebetalingsloven.md).
 
 ### § 1-2. Forholdet til skattelovgivningen
 
@@ -122,7 +122,7 @@ Av inntekt vunnet ved petroleumsvirksomhet som nevnt i [skatteloven § 20-3 før
 
 ### § 4-3. Terminskatt
 
-Terminskatt for inntektsåret 2027 skrives ut og betales i samsvar med skattebetalingsloven kapittel 6a mv. Ved utskrivingen av terminskatt benyttes satsene ovenfor.
+Terminskatt for inntektsåret 2027 skrives ut og betales i samsvar med [skattebetalingsloven kapittel 6a](../lover/lov-2005-06-17-67-skattebetalingsloven.md) mv. Ved utskrivingen av terminskatt benyttes satsene ovenfor.
 
 ### § 4-4. Utbytte utdelt til utenlandsk eierselskap
 

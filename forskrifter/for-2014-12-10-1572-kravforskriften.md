@@ -9,11 +9,11 @@
 - **Publisert i:** I 2014 hefte 16
 - **Kunngjort:** 2014-12-12 15:00
 - **I kraft fra:** 2015-01-01
-- **Siste endring i kraft:** 2017-09-08
-- **Sist endret ved:** forskrift 08.09.2017 nr. 1363
+- **Siste endring i kraft:** 2026-12-21
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3112
 - **Endrer:** forskrift 06.12.2006 nr. 1356
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Statens jernbanetilsyn 10. desember 2014 med hjemmel i lov 11. juni 1993 nr. 100 om anlegg og drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m. (jernbaneloven) § 3d, § 4, § 5 og § 6, jf. forskrift 10. desember 2010 nr. 1569 om tillatelse til å drive trafikkvirksomhet og infrastruktur for sporvei, tunnelbane, forstadsbane og godsbane, samt sidespor, havnespor m.m. (tillatelsesforskriften) § 1-6. EØS-henvisninger: Meldt til EFTAs overvåkingsorgan om tekniske regler 14. oktober 2016, jf. lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 11, jf. § 10, jf. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Stadfestet 8. september 2017. Endret ved forskrifter 4 juni 2015 nr. 591, 19 des 2016 nr. 1736, 8 sep 2017 nr. 1362 (EØS-høring), 8 sep 2017 nr. 1363 (stadfestelse etter gjennomført EØS-høring).
+- **Merknad:** Hjemmel: Fastsatt av Statens jernbanetilsyn 10. desember 2014 med hjemmel i lov 11. juni 1993 nr. 100 om anlegg og drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m. (jernbaneloven) § 3d, § 4, § 5 og § 6, jf. forskrift 10. desember 2010 nr. 1569 om tillatelse til å drive trafikkvirksomhet og infrastruktur for sporvei, tunnelbane, forstadsbane og godsbane, samt sidespor, havnespor m.m. (tillatelsesforskriften) § 1-6. EØS-henvisninger: Meldt til EFTAs overvåkingsorgan om tekniske regler 14. oktober 2016, jf. lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 11, jf. § 10, jf. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Stadfestet 8. september 2017. Endret ved forskrifter 4 juni 2015 nr. 591, 19 des 2016 nr. 1736, 8 sep 2017 nr. 1362 (EØS-høring), 8 sep 2017 nr. 1363 (stadfestelse etter gjennomført EØS-høring), 21 des 2026 nr. 3112.
 - **Kilde:** <https://lovdata.no/forskrift/2014-12-10-1572>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -466,9 +466,11 @@ Infrastrukturen skal prosjekteres, bygges og testes i henhold til nasjonale og i
 
 Infrastrukturforvalter skal benytte prosesstandarden EN 50126 ved bygging av ny infrastruktur og ved endring av programmerbare tekniske systemer. Ved andre endringer av infrastruktur skal infrastrukturforvalter vurdere om endringen er av en slik karakter at bruk av EN 50126 er hensiktsmessig. Vurderingen skal dokumenteres.
 
-Infrastrukturforvalter skal benytte standardene EN 50128 og EN 50129 ved anskaffelse av nye signalanlegg og ved endring av elektroniske signalanlegg.
+Infrastrukturforvalter skal benytte standardene EN 50716 og EN 50129 ved anskaffelse av nye signalanlegg og ved endring av elektroniske signalanlegg.
 
 Der det ikke er oppgitt noe annet i denne forskriften er det den siste versjonen av standardene som gjelder.
+
+*Endret ved forskrift [21 des 2026 nr. 3112](https://lovdata.no/forskrift/2026-12-21-3112).*
 
 ### § 11-2. Trasé m.m.
 

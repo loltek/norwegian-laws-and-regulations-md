@@ -1,5 +1,5 @@
 {
-  "count": 5324,
+  "count": 5330,
   "documents": [
     {
       "based_on": [
@@ -8320,8 +8320,8 @@
       "last_updated": "2017-01-01",
       "legal_area": "",
       "ministry": "Finansdepartementet",
-      "path": "forskrifter/for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md",
-      "slug": "for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst",
+      "path": "forskrifter/for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md",
+      "slug": "for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu",
       "source_url": "https://lovdata.no/forskrift/1988-12-02-998",
       "title": "Forskrift for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst.",
       "type": "regulation"
@@ -18925,7 +18925,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-1999-11-19-1158",
-      "last_updated": "2026-09-10",
+      "last_updated": "2026-12-21",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-1999-11-19-1158-fsfin-forskrift-til-skatteloven.md",
@@ -29906,7 +29906,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2005-04-12-319",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-18",
       "legal_area": "",
       "ministry": "Helse- og omsorgsdepartementet; Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2005-04-12-319-forskrift-om-tilsetningsstoffer-i-forvarer.md",
@@ -51219,7 +51219,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2014-12-10-1572",
-      "last_updated": "2017-09-08",
+      "last_updated": "2026-12-21",
       "legal_area": "",
       "ministry": "Samferdselsdepartementet",
       "path": "forskrifter/for-2014-12-10-1572-kravforskriften.md",
@@ -55316,30 +55316,6 @@
       "slug": "for-2016-04-15-379-forskrift-om-eos-krav-til-sikkerhet-for-utstyr-til-elektronisk-kommunikasjon",
       "source_url": "https://lovdata.no/forskrift/2016-04-15-379",
       "title": "Forskrift om EØS-krav til sikkerhet for utstyr til elektronisk kommunikasjon",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
-        "lov/2003-12-19-124/§7",
-        "lov/2003-12-19-124/§8",
-        "lov/2003-12-19-124/§12",
-        "lov/2003-12-19-124/§14",
-        "lov/2003-12-19-124/§15",
-        "lov/2003-12-19-124/§19",
-        "lov/2003-12-19-124/§23",
-        "forskrift/2003-12-19-1790",
-        "forskrift/2004-05-05-884",
-        "lov/2004-12-17-101"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2016-05-19-542",
-      "last_updated": "2024-09-16",
-      "legal_area": "",
-      "ministry": "Landbruks- og matdepartementet",
-      "path": "forskrifter/for-2016-05-19-542-kjaeledyrforskriften.md",
-      "slug": "for-2016-05-19-542-kjaeledyrforskriften",
-      "source_url": "https://lovdata.no/forskrift/2016-05-19-542",
-      "title": "Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)",
       "type": "regulation"
     },
     {
@@ -96311,6 +96287,31 @@
     },
     {
       "based_on": [
+        "lov/2003-12-19-124/§7",
+        "lov/2003-12-19-124/§8",
+        "lov/2003-12-19-124/§11",
+        "lov/2003-12-19-124/§12",
+        "lov/2003-12-19-124/§14",
+        "lov/2003-12-19-124/§15",
+        "lov/2003-12-19-124/§19",
+        "lov/2003-12-19-124/§23",
+        "lov/2003-12-19-124/§28",
+        "lov/2003-12-19-124/§33",
+        "forskrift/2003-12-19-1790"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-17-3160",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-17-3160-kjaeledyrforskriften.md",
+      "slug": "for-2026-12-17-3160-kjaeledyrforskriften",
+      "source_url": "https://lovdata.no/forskrift/2026-12-17-3160",
+      "title": "Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2010-05-28-16/§14"
       ],
       "category": "sf",
@@ -96589,6 +96590,27 @@
     },
     {
       "based_on": [
+        "lov/1999-03-26-14/§20-2",
+        "lov/1999-03-26-14/§20-10",
+        "lov/1999-03-26-14/§20-12",
+        "lov/1999-03-26-14/§20-22",
+        "lov/1999-03-26-14/§20-40",
+        "lov/1999-03-26-14/§20-41",
+        "lov/1999-03-26-14/§20-50"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-18-3089",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-18-3089-endr-i-fsfin-forskrift-til-skatteloven.md",
+      "slug": "for-2026-12-18-3089-endr-i-fsfin-forskrift-til-skatteloven",
+      "source_url": "https://lovdata.no/forskrift/2026-12-18-3089",
+      "title": "Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2024-03-08-9/§3-4",
         "lov/2024-03-08-9/§4-2",
         "lov/2024-03-08-9/§13-1"
@@ -96763,6 +96785,21 @@
     },
     {
       "based_on": [
+        "lov/1814-05-17/§75"
+      ],
+      "category": "stv",
+      "date_code": "FOR-2026-12-18-3163",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Stortinget",
+      "path": "forskrifter/for-2026-12-18-3163-stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2027.md",
+      "slug": "for-2026-12-18-3163-stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2027",
+      "source_url": "https://lovdata.no/STV/forskrift/2026-12-18-3163",
+      "title": "Stortingsvedtak om inntekter ved tildeling av tillatelser for 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
         "lov/2022-03-11-9/§6-1",
         "forskrift/2022-10-19-1761"
       ],
@@ -96892,6 +96929,91 @@
       "slug": "for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027",
       "source_url": "https://lovdata.no/forskrift/2026-12-21-3149",
       "title": "Forskrift om regulering av fisket etter makrell i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§12",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3168",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3168-forskrift-om-regulering-av-fisket-etter-brosme-og-lange-nord-for-62-n-i-2027.md",
+      "slug": "for-2026-12-21-3168-forskrift-om-regulering-av-fisket-etter-brosme-og-lange-nord-for-62-n-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3168",
+      "title": "Forskrift om regulering av fisket etter brosme og lange nord for 62° N i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§13",
+        "lov/2008-06-06-37/§14",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§12",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3169",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3169-forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjoen-og-skagerrak-i-2027.md",
+      "slug": "for-2026-12-21-3169-forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjoen-og-skagerrak-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3169",
+      "title": "Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§16",
+        "lov/1976-12-17-91/§4",
+        "forskrift/1977-05-13-2/§14"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3170",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3170-forskrift-om-forbud-mot-fiske-i-gyteomraader-for-torsk-i-norges-okonomiske-sone-sor-for-62-i-2027.md",
+      "slug": "for-2026-12-21-3170-forskrift-om-forbud-mot-fiske-i-gyteomraader-for-torsk-i-norges-okonomiske-sone-sor-for-62-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3170",
+      "title": "Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§12",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3175",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3175-forskrift-om-regulering-av-fisket-etter-hyse-sor-for-62-grader-nord-i-nordsjoen-og-skagerrak-i-2027.md",
+      "slug": "for-2026-12-21-3175-forskrift-om-regulering-av-fisket-etter-hyse-sor-for-62-grader-nord-i-nordsjoen-og-skagerrak-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3175",
+      "title": "Forskrift om regulering av fisket etter hyse sør for 62 grader nord i Nordsjøen og Skagerrak i 2027",
       "type": "regulation"
     }
   ]

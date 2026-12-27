@@ -66,7 +66,7 @@ Bruken skal meldes til skattemyndighetene før den starter. Bruken skal meldes a
 
 Motorvognen skal utføres av leietaker eller leveres til utleiers representant her i landet før den innmeldte perioden utløper. Representanten skal i så fall sørge for gjenutførsel.
 
-***Endres** ved forskrift [21 des 2026 nr. 3140](https://lovdata.no/forskrift/2026-12-21-3140) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [21 des 2026 nr. 3140](for-2026-12-21-3140-endr-i-midlertidigforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 8. Personer med fast opphold i Norge – kortvarig bruk
 
@@ -84,7 +84,7 @@ Motorvognen må være stilt til rådighet av en arbeids- eller oppdragsgiver som
 
 Søknad om bruk sendes til skattemyndighetene før bruken starter.
 
-***Endres** ved forskrift [21 des 2026 nr. 3140](https://lovdata.no/forskrift/2026-12-21-3140) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [21 des 2026 nr. 3140](for-2026-12-21-3140-endr-i-midlertidigforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 10. Personer med fast opphold i Norge – privatlånt kjøretøy
 

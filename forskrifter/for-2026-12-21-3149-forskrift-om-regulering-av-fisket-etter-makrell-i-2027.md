@@ -18,7 +18,7 @@ Det er forbudt for norske fartøy å fiske og lande makrell i 2027.
 
 ### § 2. Totalkvote
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-21-3149/§1) kan norske fartøy med adgang til å delta, fiske og lande inntil 83 858 tonn makrell i Norges territorialfarvann, Norges økonomiske sone, fiskerisonen ved Jan Mayen, fiskevernsonen ved Svalbard og i internasjonalt farvann. Av dette kvantumet avsettes 955 tonn til forsknings- og undervisningskvoter, 1 300 tonn til agn og 287 tonn til rekrutteringskvoter for fartøy i lukket kystgruppe og 200 tonn til rekrutteringskvoter for fartøy i åpen kystgruppe.
+Uten hinder av forbudet i [§ 1](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande inntil 83 858 tonn makrell i Norges territorialfarvann, Norges økonomiske sone, fiskerisonen ved Jan Mayen, fiskevernsonen ved Svalbard og i internasjonalt farvann. Av dette kvantumet avsettes 955 tonn til forsknings- og undervisningskvoter, 1 300 tonn til agn og 287 tonn til rekrutteringskvoter for fartøy i lukket kystgruppe og 200 tonn til rekrutteringskvoter for fartøy i åpen kystgruppe.
 
 Av totalkvoten kan 50 315 tonn fiskes i Storbritannias økonomiske sone.
 
@@ -52,7 +52,7 @@ Dersom det beregnes at det vil gjenstå mer enn 10 % av en gruppekvote ved kvote
 
 Gruppekvotene angitt i forskriften er ikke justert for eventuelle overføringer av kvantum mellom kvoteår som beskrevet i første og andre ledd.
 
-Bestemmelsene i første til fjerde ledd gjelder ikke for gruppekvoten nevnt i [§ 5 bokstav c](https://lovdata.no/forskrift/2026-12-21-3149/§5/bokstav/c) for ikke-merkeregistrerte fartøy med adgang til å delta i fisket med landnot.
+Bestemmelsene i første til fjerde ledd gjelder ikke for gruppekvoten nevnt i [§ 5 bokstav c](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) for ikke-merkeregistrerte fartøy med adgang til å delta i fisket med landnot.
 
 ## Kapittel 2. Fiske i ringnotgruppen
 
@@ -79,7 +79,7 @@ Kvoteenheten for små ringnotfartøy er 1,0140 tonn. Av den totale fartøykvoten
 
 ### § 8. Kvotefleksibilitet over årsskiftet på fartøynivå
 
-Fartøy med ringnottillatelse og små ringnotfartøy kan overfiske fartøykvoten tildelt etter [§ 7](https://lovdata.no/forskrift/2026-12-21-3149/§7) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom fartøykvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028 med mindre departementet senest i reguleringen for 2028 bestemmer noe annet. Fartøy som benyttet adgangen til kvotefleksibilitet over årsskiftet i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
+Fartøy med ringnottillatelse og små ringnotfartøy kan overfiske fartøykvoten tildelt etter [§ 7](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom fartøykvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028 med mindre departementet senest i reguleringen for 2028 bestemmer noe annet. Fartøy som benyttet adgangen til kvotefleksibilitet over årsskiftet i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
 Fartøy som i 2027 benytter slumpfiskeordningen i henhold til [forskrift 4. mars 2005 nr. 193 om strukturkvoteordning mv. for havfiskeflåten § 15](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), kan ikke benytte adgangen til kvotefleksibilitet på fartøynivå.
 
@@ -107,13 +107,13 @@ Fartøy med makrelltråltillatelse som deltar som ringnotfartøy eller som kystf
 
 ### § 10. Kvotefleksibilitet over årsskiftet på fartøynivå
 
-Fartøy med makrelltråltillatelse kan overfiske fartøykvoten tildelt etter [§ 9](https://lovdata.no/forskrift/2026-12-21-3149/§9) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom fartøykvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028 med mindre departementet senest i reguleringen for 2028 bestemmer noe annet. Fartøy som benyttet adgangen til kvotefleksibilitet over årsskiftet i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
+Fartøy med makrelltråltillatelse kan overfiske fartøykvoten tildelt etter [§ 9](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom fartøykvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028 med mindre departementet senest i reguleringen for 2028 bestemmer noe annet. Fartøy som benyttet adgangen til kvotefleksibilitet over årsskiftet i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
 Fartøy som i 2027 benytter slumpfiskeordningen i henhold til [forskrift om strukturkvoteordning mv. for havfiskeflåten § 15](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), kan ikke benytte adgangen til kvotefleksibilitet på fartøynivå.
 
 ### § 11. Partråling
 
-Uten hinder av forbudet i [§§ 20](https://lovdata.no/forskrift/2026-12-21-3149/§20) og [21](https://lovdata.no/forskrift/2026-12-21-3149/§21) kan fartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
+Uten hinder av forbudet i [§§ 20](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) og [21](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) kan fartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
 
 a. Fartøyene må være skriftlig påmeldt som partrållag til Norges Sildesalgslag før fisket tar til.
 b. Fartøyene i partrållaget må fiske med samme redskap, og to fartøy kan dra med inntil 2 wire i hver sin vinge av trålredskapet. Det er ikke tillatt å nytte tråldører under partråling.
@@ -146,9 +146,9 @@ Kvoten til det enkelte fartøy beregnes ved å multiplisere fartøyets kvotefakt
 
 ### § 13. Kvotefleksibilitet over årsskiftet på fartøynivå
 
-Etter at fartøykvoten som tildeles etter [§ 12](https://lovdata.no/forskrift/2026-12-21-3149/§12) er utnyttet, kan det enkelte fartøy med hjemmelslengde og største lengde under 15 meter fiske og lande inntil 10 % av fartøykvoten i 2027. Fartøy som benytter denne adgangen i 2027 blir belastet et tilsvarende kvantum for kvoteåret 2028.
+Etter at fartøykvoten som tildeles etter [§ 12](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) er utnyttet, kan det enkelte fartøy med hjemmelslengde og største lengde under 15 meter fiske og lande inntil 10 % av fartøykvoten i 2027. Fartøy som benytter denne adgangen i 2027 blir belastet et tilsvarende kvantum for kvoteåret 2028.
 
-Fartøy med hjemmelslengde under 15 meter og største lengde på eller over 15 meter, samt fartøy med hjemmelslengde på eller over 15 meter, kan overfiske fartøykvoten tildelt etter [§ 12](https://lovdata.no/forskrift/2026-12-21-3149/§12) med inntil 10 % i 2027. Fartøy som benytter denne adgangen i 2027 vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom fartøykvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Adgangen til å overføre inntil 10 % ufisket kvantum til neste år er betinget av at det er registrert fangst på fartøyets deltakeradgang i inneværende år.
+Fartøy med hjemmelslengde under 15 meter og største lengde på eller over 15 meter, samt fartøy med hjemmelslengde på eller over 15 meter, kan overfiske fartøykvoten tildelt etter [§ 12](for-2026-12-21-3149-forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen i 2027 vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom fartøykvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Adgangen til å overføre inntil 10 % ufisket kvantum til neste år er betinget av at det er registrert fangst på fartøyets deltakeradgang i inneværende år.
 
 Fartøy som benyttet adgangen til kvotefleksibilitet over årsskiftet på fartøynivå i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 

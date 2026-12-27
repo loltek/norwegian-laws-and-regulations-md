@@ -11,7 +11,7 @@
 - **Siste endring i kraft:** 1999-07-01
 - **Sist endret ved:** forskrift 16.04.1999 nr. 390 fra 1999-07-01
 - **Gjelder for:** Norge
-- **Merknad:** Fastsatt ved kgl. res. 17. desember 1976 med hjemmel i lov av 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 8. Endret ved forskrift 16 april 1999 nr. 390 (bl.a. hjemmel).
+- **Merknad:** Fastsatt ved kgl. res. 17. desember 1976 med hjemmel i lov av 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 8. Endret ved forskrift 16 april 1999 nr. 390 (bl.a. hjemmel). Oppheves ved forskrift 18 des 2026 nr. 3089 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1976-12-17-8>
 
 ## § 1. Forskriftenes virkeområde.

@@ -118,7 +118,7 @@ Leder av internrevisjonen skal tilsettes og avskjediges av styret, ha rett til �
 
 Internrevisjonen skal gjennomføres i henhold til anerkjente standarder og løpende følge foretakets virksomhet.
 
-*Endret ved [forskrifter 9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 10. Uavhengig bekreftelse
 

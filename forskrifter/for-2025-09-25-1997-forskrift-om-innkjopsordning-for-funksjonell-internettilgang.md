@@ -7,8 +7,8 @@
 - **Kunngjort:** 2025-10-08 14:30
 - **I kraft fra:** 2026-12-16
 - **Siste endring i kraft:** 2026-12-16
-- **Sist endret ved:** forskrift 16.12.2026 nr. 3082
-- **Merknad:** Hjemmel: Fastsatt av Digitaliserings- og forvaltningsdepartementet 25. september 2025 til gjennomføring av Stortingets budsjettvedtak. Endret ved forskrift 16 des 2026 nr. 3082 (ikrafttredelse).
+- **Sist endret ved:** forskrift 16.12.2026 nr. 3158
+- **Merknad:** Hjemmel: Fastsatt av Digitaliserings- og forvaltningsdepartementet 25. september 2025 til gjennomføring av Stortingets budsjettvedtak. Endret ved forskrifter 16 des 2026 nr. 3082 (ikrafttredelse), 16 des 2026 nr. 3158.
 - **Kilde:** <https://lovdata.no/forskrift/2025-09-25-1997>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -55,13 +55,15 @@ Nasjonal kommunikasjonsmyndighet skal behandle søknader etter hvert som de komm
 
 ### § 7. Støttebeløp
 
-Støtte til søker om etablering av funksjonell internettilgang kan gis om den beregnede kostnaden for etablering av tilgang utgjør mer enn kr 5 000. Støtten som kan gis er oppad begrenset til kr 400 000.
+Støtte til søker om etablering av funksjonell internettilgang kan gis om den beregnede kostnaden for etablering av tilgang utgjør mer enn kr 10 000 (inkl. mva.). Støtten som kan gis er oppad begrenset til kr 500 000 (inkl. mva.).
 
-Søker må betale en egenandel for funksjonell internettilgang på kr 5 000.
+Søker må betale en egenandel for funksjonell internettilgang på kr 10 000 (inkl. mva.).
 
 Dersom det etter utlysning viser seg at den offentlige støtteandelen av kostnaden for etablering av funksjonell internettilgang overstiger det øvre taket for støtte etter første ledd, vil støtte ikke innvilges med mindre søker selv dekker det overskytende.
 
-I tilfeller der Nasjonal kommunikasjonsmyndighet finner det hensiktsmessig, kan to eller flere søknader slås sammen. Støttebeløpene kan i slike tilfeller også slås sammen. I slike tilfeller skal hver søker betale en egenandel på kr 5 000.
+I tilfeller der Nasjonal kommunikasjonsmyndighet finner det hensiktsmessig, kan to eller flere søknader slås sammen. Støttebeløpene kan i slike tilfeller også slås sammen. I slike tilfeller skal hver søker betale en egenandel på kr 10 000 (inkl. mva.), mens den samlede støtten som kan gis for et slikt fellestiltak vil være oppad begrenset til kr 500 000 (inkl. mva.) multiplisert med antall søkere i fellestiltaket.
+
+*Endret ved forskrift [16 des 2026 nr. 3158](https://lovdata.no/forskrift/2026-12-16-3158).*
 
 ### § 8. EØS-regelverket om statsstøtte
 

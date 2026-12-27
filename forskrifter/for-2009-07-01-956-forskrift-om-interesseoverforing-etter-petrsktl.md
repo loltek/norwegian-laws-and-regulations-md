@@ -13,7 +13,7 @@
 - **Sist endret ved:** forskrift 18.12.2023 nr. 2278 fra 2024-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-10-19 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 1. juli 2009 med hjemmel i lov 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 10 tredje ledd. Endret ved forskrifter 1 juli 2011 nr. 754, 15 feb 2012 nr. 150, 20 des 2012 nr. 1384, 9 des 2016 nr. 1549, 17 okt 2022 nr. 1753, 18 des 2023 nr. 2278 (i kraft 1 jan 2024). Rettet 16.02.2022 (struktur § 1 og § 8), 19.10.2022 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 1. juli 2009 med hjemmel i lov 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 10 tredje ledd. Endret ved forskrifter 1 juli 2011 nr. 754, 15 feb 2012 nr. 150, 20 des 2012 nr. 1384, 9 des 2016 nr. 1549, 17 okt 2022 nr. 1753, 18 des 2023 nr. 2278 (i kraft 1 jan 2024). Rettet 16.02.2022 (struktur § 1 og § 8), 19.10.2022 (tegnsetting i lister tilpasset universell utforming). Oppheves ved forskrift 18 des 2026 nr. 3089 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2009-07-01-956>
 
 ## I

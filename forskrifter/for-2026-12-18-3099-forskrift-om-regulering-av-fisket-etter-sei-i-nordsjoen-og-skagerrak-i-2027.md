@@ -19,7 +19,7 @@ b. I Skagerrak, avgrenset mot vest av en rett linje gjennom Hanstholmen fyr til 
 
 ## § 2. Totalkvote
 
-Uten hinder av [§ 1](https://lovdata.no/forskrift/2026-12-18-3099/§1) kan norske fartøy med adgang til å delta, fiske og lande inntil 23 085 tonn sei i Nordsjøen og i Skagerrak utenfor grunnlinjen i 2027. Av dette kvantumet avsettes 13 tonn til forsknings- og undervisningskvoter. Av totalkvoten kan inntil 11 800 tonn fiskes i britisk sone i Nordsjøen. Av totalkvoten kan inntil 18 942 tonn fiskes i EU-sonen i Nordsjøen og Skagerrak.
+Uten hinder av [§ 1](for-2026-12-18-3099-forskrift-om-regulering-av-fisket-etter-sei-i-nordsjoen-og-skagerrak-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande inntil 23 085 tonn sei i Nordsjøen og i Skagerrak utenfor grunnlinjen i 2027. Av dette kvantumet avsettes 13 tonn til forsknings- og undervisningskvoter. Av totalkvoten kan inntil 11 800 tonn fiskes i britisk sone i Nordsjøen. Av totalkvoten kan inntil 18 942 tonn fiskes i EU-sonen i Nordsjøen og Skagerrak.
 
 Alle kvanta i forskriften angis i rund vekt.
 
@@ -58,7 +58,7 @@ Fartøy med avgrenset nordsjøtråltillatelse som har fisket mer enn 325 tonn se
 
 Maksimalkvotene i første og andre ledd skal også dekke bifangst av sei i fartøyenes pelagiske trålfiske.
 
-Fartøy med nordsjøtråltillatelse eller avgrenset nordsjøtråltillatelse som også har adgang til å fiske sei med konvensjonelle redskaper, kan uten hinder av forbudet i [§ 10 første ledd](https://lovdata.no/forskrift/2026-12-18-3099/§10/ledd/1) fiske begge seikvotene. Fartøyet kan til sammen likevel ikke fiske mer enn den høyeste maksimalkvoten som gjelder for én av gruppene fartøyet deltar i.
+Fartøy med nordsjøtråltillatelse eller avgrenset nordsjøtråltillatelse som også har adgang til å fiske sei med konvensjonelle redskaper, kan uten hinder av forbudet i [§ 10 første ledd](for-2026-12-18-3099-forskrift-om-regulering-av-fisket-etter-sei-i-nordsjoen-og-skagerrak-i-2027.md) fiske begge seikvotene. Fartøyet kan til sammen likevel ikke fiske mer enn den høyeste maksimalkvoten som gjelder for én av gruppene fartøyet deltar i.
 
 ## § 8. Beregning av kvote ved utskifting og ombygging
 
@@ -66,7 +66,7 @@ Ved utskiftning eller forlengelse av fartøy med seitråltillatelse til større 
 
 ## § 9. Partråling
 
-Uten hinder av forbudet i [§ 10](https://lovdata.no/forskrift/2026-12-18-3099/§10) kan fartøy som partråler på de vilkår som fremgår av [forskrift 23. desember 2021 nr. 3910 om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser § 14](for-2021-12-23-3910-hostingsforskriften.md), fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten.
+Uten hinder av forbudet i [§ 10](for-2026-12-18-3099-forskrift-om-regulering-av-fisket-etter-sei-i-nordsjoen-og-skagerrak-i-2027.md) kan fartøy som partråler på de vilkår som fremgår av [forskrift 23. desember 2021 nr. 3910 om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser § 14](for-2021-12-23-3910-hostingsforskriften.md), fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten.
 
 ## § 10. Kvoteutnyttelse
 

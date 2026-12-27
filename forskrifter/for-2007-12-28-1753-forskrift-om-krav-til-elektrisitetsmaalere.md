@@ -28,7 +28,7 @@ Kontrollordninger for elektrisitetsmålere under bruk reguleres i kapittel 4 i f
 
 Forskriften setter ikke krav til elektromagnetisk stråling som avgis av måleinstrumentet.
 
-*Endret ved forskrifter [23 okt 2017 nr. 1682](https://lovdata.no/forskrift/2017-10-23-1682), [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [1 des 2023 nr. 1989](https://lovdata.no/forskrift/2023-12-01-1989) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [23 okt 2017 nr. 1682](https://lovdata.no/forskrift/2017-10-23-1682), [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [1 des 2023 nr. 1989](https://lovdata.no/forskrift/2023-12-01-1989) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ### § 2. Definisjoner
 
@@ -46,7 +46,7 @@ i. *klimatisk miljø:* omgivelser der elektrisitetsmålere kan benyttes. Det er 
 j. *forsyningsvirksomhet:* en leverandør av elektrisitet, gass, varme eller vann;
 k. *bruker:* den som er ansvarlig for målingen.
 
-*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 2 – Krav til elektrisitetsmålere som selges eller tilbys for salg
 
@@ -281,7 +281,7 @@ Elektrisitetsmålere skal ha klasseindeksene A, B eller C. Produsenten skal angi
 | Målerklasse B i temperaturområde + 5 °C ... + 30 °C | Benyttes for – ikke-transformatorkoblede målere for innendørs installasjon for bruk i næringsvirksomhet/lett industri, herunder fellesmålere i butikksentre – direktekoblede målere for bruk til belysning /oppvarming av offentlig vei |
 | Målerklasse C med valgfritt i temperaturområde | Kan benyttes for alle bruksområder. Må benyttes for – transformatorkoblede målere for bruk i næringsvirksomhet/lett industri, herunder fellesmålere i butikksentre – fellesmålere i borettslag med etterfølgende målere i serie – transformatorkoblede målere for belysning /oppvarming av offentlig vei |
 
-*Endret ved forskrift [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved forskrift [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 #### § 27. Angitte driftsbetingelser
 
@@ -332,7 +332,7 @@ Dersom en måler arbeider ved forskjellige temperaturområder, gjelder de releva
 
 En elektrisitetsmåler skal ikke reguleres slik at den systematisk måler i favør av en part.
 
-*Endret ved forskrifter [9 sep 2011 nr. 921](https://lovdata.no/forskrift/2011-09-09-921), [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [9 sep 2011 nr. 921](https://lovdata.no/forskrift/2011-09-09-921), [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 #### § 29. Tillatt påvirkning av forstyrrelser
 
@@ -409,7 +409,7 @@ Elektrisitetsmålere som er samsvarsvurdert i henhold til bestemmelsene i [kapit
 
 For elektrisitetsmålere med MID samsvarsvurdering gjelder tilsvarende maksimal tillatt målefeil under bruk som ved salg, jf. [§ 28](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md).
 
-*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ### § 38. Krav til elektrisitetsmålere med nasjonal samsvarsvurdering
 
@@ -437,7 +437,7 @@ For elektrisitetsmålere med nasjonal samsvarsvurdering gjelder maksimal tillatt
 | Itr ≤ I ≤ Imaks. eller 0,1Ib < I < Imaks. | 1 | 3 | 4,5 |
 | 2Itr ≤ I ≤ Imaks. eller 0,2Ib < I < Imaks. | ≠ 1 | 3 | 4,5 |
 
-*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ### § 39. Krav til elektrisitetsmålere uten samsvarsvurdering
 
@@ -462,7 +462,7 @@ For elektrisitetsmålere som ikke har samsvarsvurdering, gjelder maksimal tillat
 | *For direkte koblet* | *For transformator koblet* | *1* | *Klasse 0,*5 | *Klasse 1* | *Klasse 2* |
 | 0,1 Ib ≤ I < Imax | 0,1 In ≤ I < Imax | 1 | ± 2,5 | ± 3 | ± 4,5 |
 
-*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ### § 40. Øvrige krav til elektrisitetsmålere under bruk
 
@@ -482,25 +482,25 @@ Elektrisitetsmålere som ikke tilfredsstiller kravene i [kapittel 3](for-2007-12
 
 For elektrisitetsmålere gjøres det unntak fra plikten til å melde om plombebrudd i henhold til [forskrift om målenheter og måling § 5-5 andre](for-2007-12-20-1723-forskrift-om-maalenheter-og-maaling.md) og [fjerde ledd](for-2007-12-20-1723-forskrift-om-maalenheter-og-maaling.md).
 
-*Tilføyd ved forskrift [12 des 2024 nr. 3135](https://lovdata.no/forskrift/2024-12-12-3135) (i kraft 1 jan 2025). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [12 des 2024 nr. 3135](https://lovdata.no/forskrift/2024-12-12-3135) (i kraft 1 jan 2025). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 4 – Kontrollordninger for elektrisitetsmålere under bruk
 
 ### § 41b. Midlertidig overgangsordning for kontroll av målepunkt
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027), **oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027), **oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 42. Hvem som er ansvarlig
 
 Bestemmelsene i [kapittel 4](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md) retter seg mot bruker, jf. [§ 2](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md).
 
-*Tilføyd ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ### § 42a. Virkeområde
 
 [Kapittel 4](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md) gjelder ikke for elektrisitetsmålere som måler strømleveranse til elektriske kjøretøy.
 
-*Tilføyd ved forskrift [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ### § 43. Krav til kontroll av elektrisitetsmålere
 
@@ -514,7 +514,7 @@ Ved kontroll av elektrisitetsmålere som beskrevet i [§ 46](for-2007-12-28-1753
 
 Kontrollen skal utføres av et laboratorium som oppfyller kravene i [§ 54](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md).
 
-*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 42), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 42), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 44. Kontrollperioder
 
@@ -522,7 +522,7 @@ Første kontroll av måleren skal foretas innen 3 år etter produksjonsåret. De
 
 Elektrisitetsmålere som er reparert, skal alltid kontrolleres før de tas i bruk. Deretter skal de kontrolleres etter intervallene som angitt i første ledd.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 45). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 45). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 45. (Opphevet)
 
@@ -551,7 +551,7 @@ b. En av fasene skal være avbrutt i 3-fase, 3-wiresystem
    | 10 × Itr ved cos(φ) = 0,5 induktiv | Ib ved cos(φ) = 0,5 induktiv |
    | Minimum 0,6 x Imax ved cos(φ)= 1 | Minimum 0,6 x Imax ved cos(φ) = 1 |
 
-*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 43 (delvis)), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved forskrifter [20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 43 (delvis)), [21 des 2022 nr. 2508](https://lovdata.no/forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 47. Testprogram i felt
 
@@ -565,13 +565,13 @@ Dersom dette alternativet følges, skal testgruppen deles i to like deler, der d
 | ca. 10 x Itr | ca. Ib |
 | Minimum 0,6 x Imax | Minimum 0,6 x Imax |
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 43 (delvis)). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 43 (delvis)). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 48. Periodisk totalkontroll
 
 Ved periodisk totalkontroll kontrolleres alle målere. Alle elektrisitetsmålere som ikke oppfyller kravene, skal tas ut av bruk.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 46). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 46). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 49. Statistisk kontroll – gruppering
 
@@ -579,7 +579,7 @@ Statistisk kontroll kan gjennomføres på grupper sammensatt av ensartede måler
 
 Produksjonsåret for alle målere i en gruppe må være innenfor en periode på inntil tre år. Utgangspunktet for kontrollperiodene, jf. [§ 44](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md), fastsettes til medianverdien for gruppens produksjonsår.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 47). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 47). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 50. Statistisk kontroll – metode for utplukk
 
@@ -610,7 +610,7 @@ Et utplukk skal hentes fra en gruppe på en slik måte at det for hver enkelt m�
 
 Det kan gjøres et utplukk som skal erstatte det opprinnelige utplukket i en forhåndsdefinert rekkefølge. Rekkefølgen på målere som er plukket ut som reserver, skal dokumenteres. Reservene skal ikke inngå i kontrollgruppen, med mindre målerne skal erstattes i henhold til kriteriene i [§ 51](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md).
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 48). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 48). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 51. Kriterier for når en måler kan erstattes i det statistiske utplukket
 
@@ -624,25 +624,25 @@ e. måler har svært vanskelig adgang
 
 For at det statistiske grunnlaget skal opprettholdes, må måleren som er tatt ut erstattes av en ny måler blant reservene, jf. [§ 50](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md) fjerde ledd.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 49). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 49). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 52. Utskifting av elektrisitetsmålere som ikke oppfyller kravene ved statistisk kontroll
 
 Dersom elektrisitetsmålere i den statistiske kontrollen ikke oppfyller kravene, skal samtlige målere i gruppen byttes ut innen ett år. Enkeltmålere som har blitt testet og som oppfyller kravene i [kapittel 3](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md), trenger likevel ikke tas ut av bruk. Derimot skal den enkelte måler som ikke oppfyller kravene tas ut av bruk, selv om den statistiske kontrollen medfører at gruppen som sådan blir godkjent.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 50). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 50). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 53. Omgjøring av gruppering etter at kontroll er foretatt
 
 Justervesenet kan ved enkeltvedtak bestemme at gruppering av målere kan omgjøres. I disse tilfellene skal det gjøres nytt utplukk i henhold til [§ 49](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md) og [§ 50](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md). Kontrollen av disse nye gruppene skal være gjennomført innen ett år etter at enkeltvedtaket er fattet.
 
-*Tilføyd ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Tilføyd ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 54. Krav til laboratorier
 
 Laboratorier som skal gjennomføre kontroll av elektrisitetsmålere etter denne forskriften skal være akkreditert i henhold til NS-EN ISO/IEC 17025 for å utføre testene som er beskrevet i [§ 46](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md) og [§ 47](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md). Frem til 1. januar 2019 gjelder ikke krav om akkreditering for laboratorier som har blitt godkjent av Justervesenet til å gjennomføre slik kontroll.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 51). **Oppheves** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2028).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 51). **Oppheves** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2028).*
 
 ### § 55. Krav til internt kontrollsystem
 
@@ -654,7 +654,7 @@ Bruker av elektrisitetsmålere skal ha et internt kontrollsystem som oppfyller k
 
 På Justervesenets forespørsel skal brukere og andre som er involvert i å gjennomføre kontrollen i henhold til [kapittel 4](for-2007-12-28-1753-forskrift-om-krav-til-elektrisitetsmaalere.md), rapportere om dette til Justervesenet. Det skal rapporteres om kontrollen som er gjennomført, resultatene av kontrollen og de beslutninger som er tatt som følge av kontrollen. Opplysningene skal gis i det nødvendige omfanget som blir etterspurt for å dokumentere at forskriften er etterlevd, og i et standard digitalt format.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 53). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 53). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 5 – Avsluttende bestemmelser
 
@@ -662,13 +662,13 @@ På Justervesenets forespørsel skal brukere og andre som er involvert i å gjen
 
 Overtredelse av bestemmelsene i denne forskriften kan medføre pålegg av overtredelsesgebyr utmålt etter bestemmelsene i forskrift om målenheter og måling kapittel 7.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 54). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 54). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ### § 58. Ikrafttredelse
 
 Denne forskriften trer i kraft 1. januar 2008. Fra samme tid oppheves [forskrift 22. oktober 2004 nr. 1398](https://lovdata.no/forskrift/2004-10-22-1398) om krav til elektrisitetsmålere under bruk.
 
-*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 55). **Endres** ved forskrift [18 des 2026 nr. 3092](https://lovdata.no/forskrift/2026-12-18-3092) (i kraft 1 jan 2027).*
+*Endret ved [forskrift 20 des 2017 nr. 2295](https://lovdata.no/forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 55). **Endres** ved forskrift [18 des 2026 nr. 3092](for-2026-12-18-3092-forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmaalere.md) (i kraft 1 jan 2027).*
 
 ## Fotnoter
 

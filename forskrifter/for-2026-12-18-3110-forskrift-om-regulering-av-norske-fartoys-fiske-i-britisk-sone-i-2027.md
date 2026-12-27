@@ -16,13 +16,13 @@ Det er forbudt for norske fartøy å fiske i britisk sone i ICES' statistikkomr�
 
 ## § 2. Soneadgang ved fiske etter bunnfisk i britisk sone i Nordsjøen
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-18-3110/§1) kan norske fartøy som har adgang til å delta i de aktuelle fiskeriene, fiske inntil 20 000 tonn av Norges bunnfiskkvoter i britisk sone i ICES' statistikkområde 4 (Nordsjøen).
+Uten hinder av forbudet i [§ 1](for-2026-12-18-3110-forskrift-om-regulering-av-norske-fartoys-fiske-i-britisk-sone-i-2027.md) kan norske fartøy som har adgang til å delta i de aktuelle fiskeriene, fiske inntil 20 000 tonn av Norges bunnfiskkvoter i britisk sone i ICES' statistikkområde 4 (Nordsjøen).
 
 Den samlede soneadgangen etter første ledd inkluderer uunngåelig bifangst av sjøkreps ved direktefiske etter bunnfisk med stormasket trål med en minste maskevidde på 120 mm.
 
 ## § 3. Artsbegrensninger ved fiske etter bunnfisk i britisk sone i Nordsjøen
 
-Innenfor den samlede soneadgangen etter [§ 2](https://lovdata.no/forskrift/2026-12-18-3110/§2) kan norske fartøy til sammen fiske inntil følgende kvanta:
+Innenfor den samlede soneadgangen etter [§ 2](for-2026-12-18-3110-forskrift-om-regulering-av-norske-fartoys-fiske-i-britisk-sone-i-2027.md) kan norske fartøy til sammen fiske inntil følgende kvanta:
 
 a. 1 000 tonn hvitting
 b. 4 000 tonn lange
@@ -31,13 +31,13 @@ d. 1 500 tonn brosme
 e. 1 000 tonn lysing
 f. 1 000 tonn annen bunnfisk.
 
-Norske fartøy kan fiske torsk, hyse, sei og rødspette innenfor den samlede soneadgangen etter [§ 2](https://lovdata.no/forskrift/2026-12-18-3110/§2), i samsvar med bestemmelsene i reguleringsforskriftene for disse artene i 2027. Fangst av disse artene inngår ikke i kvoten for annen bunnfisk etter første ledd bokstav f.
+Norske fartøy kan fiske torsk, hyse, sei og rødspette innenfor den samlede soneadgangen etter [§ 2](for-2026-12-18-3110-forskrift-om-regulering-av-norske-fartoys-fiske-i-britisk-sone-i-2027.md), i samsvar med bestemmelsene i reguleringsforskriftene for disse artene i 2027. Fangst av disse artene inngår ikke i kvoten for annen bunnfisk etter første ledd bokstav f.
 
 Det er forbudt å fiske og lande blålange i britisk sone i Nordsjøen. Ved fiske etter andre arter er det likevel tillatt å ha inntil 10 % bifangst av blålange i vekt i de enkelte fangster og ved landing. Fangst av blålange skal avregnes mot kvoten for annen bunnfisk i første ledd bokstav f.
 
 ## § 4. Kvoter i britisk sone i ICES' statistikkområder 5.b. og 6.a.
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-18-3110/§1) kan norske fartøy som har adgang til å delta i de aktuelle fiskeriene, drive direktefiske innenfor følgende kvoter i britisk sone i ICES' statistikkområder 5.b. og 6.a.:
+Uten hinder av forbudet i [§ 1](for-2026-12-18-3110-forskrift-om-regulering-av-norske-fartoys-fiske-i-britisk-sone-i-2027.md) kan norske fartøy som har adgang til å delta i de aktuelle fiskeriene, drive direktefiske innenfor følgende kvoter i britisk sone i ICES' statistikkområder 5.b. og 6.a.:
 
 a. 300 tonn lange
 b. 320 tonn brosme.
@@ -54,7 +54,7 @@ Kvotene gjelder samlet for de to områdene.
 
 ## § 5. Kvoter i britisk sone i ICES' statistikkområde 2.a.
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-18-3110/§1) kan norske fartøy som har adgang til å delta i det aktuelle fiskeriet, fiske følgende kvanta i britisk sone i ICES' statistikkområde 2.a.:
+Uten hinder av forbudet i [§ 1](for-2026-12-18-3110-forskrift-om-regulering-av-norske-fartoys-fiske-i-britisk-sone-i-2027.md) kan norske fartøy som har adgang til å delta i det aktuelle fiskeriet, fiske følgende kvanta i britisk sone i ICES' statistikkområde 2.a.:
 
 a. 430 tonn blåkveite
 b. 70 tonn andre arter som bifangst.

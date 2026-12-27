@@ -235,7 +235,7 @@ Bekreftelsen etter første ledd skal inneholde opplysninger om når saksbehandli
 
 Søknad om tillatelse etter [finansforetaksloven § 6-1 annet ledd](../lover/lov-2015-04-10-17-finansforetaksloven.md), skal avgjøres innen en periode på 60 arbeidsdager, regnet fra det tidspunkt Finanstilsynet har bekreftet å ha mottatt meldingen. Har Finanstilsynet før det er gått 50 arbeidsdager framsatt skriftlig krav om ytterligere opplysninger, suspenderes dagene mellom datoen det er bedt om ytterligere opplysninger og datoen svaret fra erververen er mottatt, slik at saksbehandlingsperioden forlenges tilsvarende, men ikke i mer enn 20 arbeidsdager hvis erververen er undergitt tilsyn i eller er hjemmehørende i en EØS-stat eller i mer enn 30 arbeidsdager for andre erververe. Dersom det samtidig med ervervet søkes om tillatelse til å etablere holdingforetak i finanskonsern etter [finansforetaksloven § 17-3](../lover/lov-2015-04-10-17-finansforetaksloven.md) eller om å få unntak fra kravet til slik tillatelse etter [finansforetaksloven § 17-3a](../lover/lov-2015-04-10-17-finansforetaksloven.md), avbrytes fristen etter første punktum inntil denne søknaden er avgjort.
 
-Beregningen av saksbehandlingstid i saker etter denne forskriften § 13-8 gjelder tilsvarende for erverv som er omfattet av både [finansforetaksloven kapittel 6](../lover/lov-2015-04-10-17-finansforetaksloven.md) og [finansforetaksloven § 13-11a](../lover/lov-2015-04-10-17-finansforetaksloven.md).
+Beregningen av saksbehandlingstid i saker etter denne forskriften [§ 13-8](for-2016-12-09-1502-finansforetaksforskriften.md) gjelder tilsvarende for erverv som er omfattet av både [finansforetaksloven kapittel 6](../lover/lov-2015-04-10-17-finansforetaksloven.md) og [finansforetaksloven § 13-11a](../lover/lov-2015-04-10-17-finansforetaksloven.md).
 
 Har to eller flere erververe gitt melding om erverv av eierandeler i samme foretak, skal det ikke skje ubegrunnet forskjellsbehandling.
 
@@ -318,7 +318,7 @@ Finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital h
 
 [§ 9-2](for-2016-12-09-1502-finansforetaksforskriften.md) oppheves.
 
-Ny § 10-3 skal lyde:
+Ny [§ 10-3](for-2016-12-09-1502-finansforetaksforskriften.md) skal lyde:
 
 **§ 10-3. Beslutning om utbytte i finansforetak som ikke er organisert som aksjeselskap eller allmennaksjeselskap**
 
@@ -335,9 +335,9 @@ Hvis søknaden gjelder sammenslåing eller deling som skjer mellom foretak i sam
 a. et av foretakene som inngår i sammenslåingen eller delingen er underlagt regulering i et tredjeland, eller
 b. det er nødvendig å utveksle opplysninger med tilsynsmyndighet for antihvitvasking for foretakene som inngår i sammenslåingen eller delingen.
 
-Gjeldende [§§ 12-1](for-2016-12-09-1502-finansforetaksforskriften.md) til [12-6](for-2016-12-09-1502-finansforetaksforskriften.md) blir [§§ 12-2](for-2016-12-09-1502-finansforetaksforskriften.md) til 12-7.
+Gjeldende [§§ 12-1](for-2016-12-09-1502-finansforetaksforskriften.md) til [12-6](for-2016-12-09-1502-finansforetaksforskriften.md) blir [§§ 12-2](for-2016-12-09-1502-finansforetaksforskriften.md) til [12-7](for-2016-12-09-1502-finansforetaksforskriften.md).
 
-§ 12-7 skal lyde:
+[§ 12-7](for-2016-12-09-1502-finansforetaksforskriften.md) skal lyde:
 
 **§ 12-7. Overdragelse av porteføljer av individuelle kontrakter**
 
@@ -360,7 +360,7 @@ d. overvåke at foretakets risikopolicyer følges,
 e. vurdere om prisingen av foretakets produkter tar hensyn til foretakets forretningsmodell og risikostrategi,
 f. undersøke at godtgjørelsesordningene hensyntar risikoene i foretaket.
 
-Ny § 13-8 skal lyde:
+Ny [§ 13-8](for-2016-12-09-1502-finansforetaksforskriften.md) skal lyde:
 
 **§ 13-8. Behandling av meldinger om erverv som omfattes av finansforetaksloven § 13-11a**
 
@@ -422,7 +422,7 @@ Finanstilsynet kan i enkeltvedtak senke terskelverdien på 5 milliarder euro som
 
 For ansatte med vesentlig innvirkning foretakets risikoprofil med en årlig variabel godtgjørelse på inntil 20 000 euro og som ikke utgjør mer enn en tredjedel av den ansattes samlede årlige godtgjørelse, gjelder ikke [§ 15-4 trettende](for-2016-12-09-1502-finansforetaksforskriften.md) og [fjortende ledd](for-2016-12-09-1502-finansforetaksforskriften.md), og [sekstende ledd annet](for-2016-12-09-1502-finansforetaksforskriften.md) og [tredje punktum](for-2016-12-09-1502-finansforetaksforskriften.md).
 
-Ny § 15-5a skal lyde:
+Ny [§ 15-5a](for-2016-12-09-1502-finansforetaksforskriften.md) skal lyde:
 
 **§ 15-5a. Unntak for enkelte datterforetak**
 
@@ -453,7 +453,7 @@ Overskriften til [kapittel 22](for-2016-12-09-1502-finansforetaksforskriften.md)
 
 **Kapittel 22. Tilsyn, forvaltningstiltak, administrative sanksjoner og straff**
 
-Ny § 22-1 skal lyde:
+Ny [§ 22-1](for-2016-12-09-1502-finansforetaksforskriften.md) skal lyde:
 
 **§ 22-1. Øvre grense for tvangsmulkt og beregning av samlet årsomsetning**
 
@@ -609,7 +609,7 @@ Foretak der morselskapet er et eierforetak som definert i [finansforetaksloven �
 
 Denne delen fastsetter satsen for systemrisikobuffer for engasjementer i Norge, og angir fremgangsmåten for myndighetenes arbeid med å vurdere og fastsette satsen. Formålet med systemrisikobufferen er å gjøre foretakene mer solide og robuste overfor utlånstap og andre forstyrrelser som kan oppstå som følge av strukturelle sårbarheter i økonomien og annen systemrisiko av varig karakter, inkludert systemrisiko som stammer fra klimaendringer. Systemrisikobuffer kan ikke fastsettes for å dekke risikoer som er fullt ut dekket av beregningen etter CRR artikkel 92 nr. 3.
 
-Ny § 28a i del VII skal lyde:
+Ny [§ 28a](for-2014-08-22-1097-crr-crd-forskriften.md) i del VII skal lyde:
 
 **§ 28a. Vurdering av systemrisikobuffer for foretak som blir bundet av kapitalkravsgulvet i CRR**
 
@@ -619,7 +619,7 @@ Dersom et foretak blir bundet av kapitalkravsgulvet i CRR artikkel 92 nr. 3, ska
 
 Finansdepartementet kan i særlige tilfeller bestemme at foretak som oppfyller kriteriene i annet eller tredje ledd, ikke skal anses som systemviktige eller at foretak som utpekes som systemviktig skal ha en lavere eller høyere særskilt kapitalbuffer enn det som følger av annet og tredje ledd. Finansdepartementet kan også fastsette at andre foretak enn de som oppfyller minst ett av kriteriene i annet eller tredje ledd, likevel skal anses som systemviktige. Ved denne vurderingen skal Finansdepartementet legge vekt på kriteriene som er angitt i [§ 32](for-2014-08-22-1097-crr-crd-forskriften.md) og råd fra Finanstilsynet.
 
-Ny § 30a skal lyde:
+Ny [§ 30a](for-2014-08-22-1097-crr-crd-forskriften.md) skal lyde:
 
 **§ 30a. Systemviktige foretak som blir bundet av kapitalkravsgulvet i CRR**
 
@@ -646,7 +646,7 @@ Overskrift ny [del IX](for-2014-08-22-1097-crr-crd-forskriften.md) skal settes i
 
 **Del IX. Buffer for globalt systemviktige foretak**
 
-Nye [§§ 33](for-2014-08-22-1097-crr-crd-forskriften.md) til [35](for-2014-08-22-1097-crr-crd-forskriften.md) i ny del IX skal lyde:
+Nye [§§ 33](for-2014-08-22-1097-crr-crd-forskriften.md) til [35](for-2014-08-22-1097-crr-crd-forskriften.md) i ny [del IX](for-2014-08-22-1097-crr-crd-forskriften.md) skal lyde:
 
 **§ 33. Innhold og formål**
 
@@ -672,15 +672,15 @@ Finansdepartementet kan også beslutte at et foretak som er utpekt som globalt s
 
 Finanstilsynet skal hvert år gi et begrunnet råd til Finansdepartementet om det er norske foretak som bør anses som globalt systemviktige foretak, og oppfylle et særskilt bufferkrav, jf. forordning [(EU) nr. 1222/2014](https://lovdata.no/eu/32014r1222) som gjennomført i denne forskrift [§ 2 annet ledd](for-2014-08-22-1097-crr-crd-forskriften.md) nr. 36.
 
-Gjeldende [del IX](for-2014-08-22-1097-crr-crd-forskriften.md) blir del X.
+Gjeldende [del IX](for-2014-08-22-1097-crr-crd-forskriften.md) blir [del X](for-2014-08-22-1097-crr-crd-forskriften.md).
 
-Gjeldende [§§ 32](for-2014-08-22-1097-crr-crd-forskriften.md) til [§ 34](for-2014-08-22-1097-crr-crd-forskriften.md) i gjeldende [del IX](for-2014-08-22-1097-crr-crd-forskriften.md) blir [§§ 36](for-2014-08-22-1097-crr-crd-forskriften.md) til [38](for-2014-08-22-1097-crr-crd-forskriften.md) i del X.
+Gjeldende [§§ 32](for-2014-08-22-1097-crr-crd-forskriften.md) til [§ 34](for-2014-08-22-1097-crr-crd-forskriften.md) i gjeldende [del IX](for-2014-08-22-1097-crr-crd-forskriften.md) blir [§§ 36](for-2014-08-22-1097-crr-crd-forskriften.md) til [38](for-2014-08-22-1097-crr-crd-forskriften.md) i [del X](for-2014-08-22-1097-crr-crd-forskriften.md).
 
 [§ 38 første ledd første punktum](for-2014-08-22-1097-crr-crd-forskriften.md) skal lyde:
 
 Norges Bank treffer hvert kvartal beslutning om nivået på den motsykliske kapitalbuffersatsen for engasjementer i Norge, jf. [§ 37](for-2014-08-22-1097-crr-crd-forskriften.md).
 
-Gjeldende [del X](for-2014-08-22-1097-crr-crd-forskriften.md) blir del XI og skal lyde:
+Gjeldende [del X](for-2014-08-22-1097-crr-crd-forskriften.md) blir [del XI](for-2014-08-22-1097-crr-crd-forskriften.md) og skal lyde:
 
 **Del XI. Systemet for risikostyring og internkontroll**
 
@@ -852,11 +852,11 @@ Opplysningene skal revideres i henhold til [lov 20. november 2020 nr. 128 om rev
 
 [§ 45 tredje ledd](for-2014-08-22-1097-crr-crd-forskriften.md) oppheves.
 
-Gjeldende [del XII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny [del XIII](for-2014-08-22-1097-crr-crd-forskriften.md) og slik at gjeldende [§ 44](for-2014-08-22-1097-crr-crd-forskriften.md) i [del XII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny [§ 46](for-2014-08-22-1097-crr-crd-forskriften.md) i ny del XIII.
+Gjeldende [del XII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny [del XIII](for-2014-08-22-1097-crr-crd-forskriften.md) og slik at gjeldende [§ 44](for-2014-08-22-1097-crr-crd-forskriften.md) i [del XII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny [§ 46](for-2014-08-22-1097-crr-crd-forskriften.md) i ny [del XIII](for-2014-08-22-1097-crr-crd-forskriften.md).
 
-Gjeldende [del XIII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny del XIV og slik at gjeldende [§ 45](for-2014-08-22-1097-crr-crd-forskriften.md) i [del XIII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny § 47 i ny del XIV.
+Gjeldende [del XIII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny [del XIV](for-2014-08-22-1097-crr-crd-forskriften.md) og slik at gjeldende [§ 45](for-2014-08-22-1097-crr-crd-forskriften.md) i [del XIII](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny [§ 47](for-2014-08-22-1097-crr-crd-forskriften.md) i ny [del XIV](for-2014-08-22-1097-crr-crd-forskriften.md).
 
-Nye §§ 47a og 47b i ny del XIV skal lyde:
+Nye §§ 47a og 47b i ny [del XIV](for-2014-08-22-1097-crr-crd-forskriften.md) skal lyde:
 
 **§ 47a. Referanseporteføljer**
 
@@ -870,9 +870,9 @@ Basert på den innrapporterte informasjonen og informasjon fra Den europeiske ba
 
 Foretak, herunder tredjeparter som opptrer som rådgivere for foretakene, skal avstå fra aktiviteter som kan svekke en stresstest, som referansemåling, utveksling av informasjon seg imellom, avtaler om samordnet opptreden eller optimalisering av innsendelser for stresstester.
 
-Gjeldende [del XIV](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny del XV.
+Gjeldende [del XIV](for-2014-08-22-1097-crr-crd-forskriften.md) blir ny [del XV](for-2014-08-22-1097-crr-crd-forskriften.md).
 
-Gjeldende [§§ 46](for-2014-08-22-1097-crr-crd-forskriften.md) og [47](for-2014-08-22-1097-crr-crd-forskriften.md) i [del XIV](for-2014-08-22-1097-crr-crd-forskriften.md) blir [§§ 48](for-2014-08-22-1097-crr-crd-forskriften.md) og [49](for-2014-08-22-1097-crr-crd-forskriften.md) i ny del XV.
+Gjeldende [§§ 46](for-2014-08-22-1097-crr-crd-forskriften.md) og [47](for-2014-08-22-1097-crr-crd-forskriften.md) i [del XIV](for-2014-08-22-1097-crr-crd-forskriften.md) blir [§§ 48](for-2014-08-22-1097-crr-crd-forskriften.md) og [49](for-2014-08-22-1097-crr-crd-forskriften.md) i ny [del XV](for-2014-08-22-1097-crr-crd-forskriften.md).
 
 [§ 48 første ledd bokstav e](for-2014-08-22-1097-crr-crd-forskriften.md) skal lyde:
 

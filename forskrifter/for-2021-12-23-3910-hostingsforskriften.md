@@ -734,7 +734,7 @@ Det er forbudt å fiske fisk mindre enn:
 |  |  | a. | Gulål |  | 40 cm |
 |  |  | b. | Blankål |  | 37 cm |
 
-*Endret ved forskrifter [1 mars 2022 nr. 321](https://lovdata.no/forskrift/2022-03-01-321), [24 mai 2023 nr. 726](https://lovdata.no/forskrift/2023-05-24-726) (i kraft 1 juni 2023), [21 des 2023 nr. 2288](https://lovdata.no/forskrift/2023-12-21-2288) (i kraft 1 jan 2024), [12 juni 2025 nr. 1040](https://lovdata.no/forskrift/2025-06-12-1040). **Endres** ved forskrift [21 des 2026 nr. 3142](https://lovdata.no/forskrift/2026-12-21-3142) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [1 mars 2022 nr. 321](https://lovdata.no/forskrift/2022-03-01-321), [24 mai 2023 nr. 726](https://lovdata.no/forskrift/2023-05-24-726) (i kraft 1 juni 2023), [21 des 2023 nr. 2288](https://lovdata.no/forskrift/2023-12-21-2288) (i kraft 1 jan 2024), [12 juni 2025 nr. 1040](https://lovdata.no/forskrift/2025-06-12-1040). **Endres** ved forskrift [21 des 2026 nr. 3142](for-2026-12-21-3142-endr-i-hostingsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 48. Unntak fra minstemålbestemmelsene
 

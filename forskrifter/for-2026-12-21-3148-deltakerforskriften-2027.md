@@ -39,7 +39,7 @@ q. fisket etter kveite nord for 62 grader nord.
 
 I denne forskriften menes med:
 
-a. *«eier»:* fysisk person som direkte, eller indirekte gjennom foretak, innehar mer enn 50 prosent av eierandelene i et fiskefartøy. Dersom ingen fysisk person innehar mer enn 50 prosent av eierandelene i fiskefartøyet, ses det hen til en konstellasjon av fysiske personer som direkte, eller indirekte gjennom foretak, innehar mer enn 50 prosent av eierandelene i fiskefartøyet. Der det unntaksvis følger naturlig av sammenhengen skal en likevel med «eier» forstå fysisk eller juridisk person som direkte eier fartøyet. Dette gjelder enkelte bestemmelser i [kapittel III](https://lovdata.no/forskrift/2026-12-21-3148/kapIII) om tildeling av tillatelse eller ny adgang til å delta.
+a. *«eier»:* fysisk person som direkte, eller indirekte gjennom foretak, innehar mer enn 50 prosent av eierandelene i et fiskefartøy. Dersom ingen fysisk person innehar mer enn 50 prosent av eierandelene i fiskefartøyet, ses det hen til en konstellasjon av fysiske personer som direkte, eller indirekte gjennom foretak, innehar mer enn 50 prosent av eierandelene i fiskefartøyet. Der det unntaksvis følger naturlig av sammenhengen skal en likevel med «eier» forstå fysisk eller juridisk person som direkte eier fartøyet. Dette gjelder enkelte bestemmelser i [kapittel III](for-2026-12-21-3148-deltakerforskriften-2027.md) om tildeling av tillatelse eller ny adgang til å delta.
 b. *«deltakeradgang»:* adgang til å delta i et fiskeri hvor det er fastsatt et største antall fartøy som gis adgang til fiskeriet (lukket gruppe).
 c. *«høvedsmann»:* leder av mannskapet om bord, med ansvar for driften av fartøyet.
 d. *«lasteromsvolum»:* det totale volumet til et fartøys lasterom og tanker, herunder fryserom, kasserom og rom tilkoblet RSW-anlegg, som lovlig kan benyttes til føring av fangst. Lasterom og tanker som er innredet eller utrustet slik at de lovlig kan benyttes til føring av fangst skal regnes med i lasteromsvolumet selv om de ved avblending eller på andre lett reverserbare måter er gjort ubrukelige for føring av fangst. Følgende rom og tanker inngår ikke i lasteromsvolumet: Rom for biprodukter som f.eks. lever, rogn og torskehoder, melrom, rom for inntak av fisk eller for slog, blødetank, rom for bearbeiding av fangsten, ensillasjetanker, vannballasttanker, islagre og isrom, redskapsrom og rom for øvrig som ikke lovlig kan nyttes til føring av fangst. Fiskeridirektoratet kan gi retningslinjer som utfyller hva som skal regnes som lasteromsvolum.
@@ -54,9 +54,9 @@ For å kunne delta i lukket gruppe i et fiskeri i 2027, må fartøyet ha hatt ad
 
 Fiskeridirektoratet kan dispensere fra kravet i første ledd, dersom eieren av fartøyet har hatt tillitsverv i fiskeriorganisasjon eller offentlig verv, og vervet har medført at eieren ikke har hatt adgang til å delta. Slik tillatelse kan bare gis til eieren av et fartøy som kan vise til tidligere deltakelse med eget fartøy i det aktuelle fisket.
 
-Fiskeridirektoratet kan dispensere fra kravet i første ledd dersom eier av fartøyet i 2026 hadde et tilsagn etter [§ 49 tredje ledd](https://lovdata.no/forskrift/2026-12-21-3148/§49/ledd/3) om tillatelse til å delta i fisket med ubestemt erstatningsfartøy, og fartøyet deretter har fått tillatelse til å delta som erstatningsfartøy.
+Fiskeridirektoratet kan dispensere fra kravet i første ledd dersom eier av fartøyet i 2026 hadde et tilsagn etter [§ 49 tredje ledd](for-2026-12-21-3148-deltakerforskriften-2027.md) om tillatelse til å delta i fisket med ubestemt erstatningsfartøy, og fartøyet deretter har fått tillatelse til å delta som erstatningsfartøy.
 
-Kravet i første ledd gjelder ikke ved tildeling etter [§ 51](https://lovdata.no/forskrift/2026-12-21-3148/§51).
+Kravet i første ledd gjelder ikke ved tildeling etter [§ 51](for-2026-12-21-3148-deltakerforskriften-2027.md).
 
 ### § 5. (unntak fra vilkår om føring i fiskermanntallet)
 
@@ -68,7 +68,7 @@ Hvis eier av fartøy som deltar i lukket gruppe eier 50 % eller mer i annet fart
 
 Hvis eier av fartøy som deltar i åpen gruppe eier 50 % eller mer i annet fartøy, kan ikke sistnevnte fartøy delta i åpen gruppe i samme fiskeri.
 
-Hvis ingen enkeltperson alene kan anses som eier av fartøyet, jf. [§ 2 bokstav a](https://lovdata.no/forskrift/2026-12-21-3148/§2/bokstav/a), er det avgjørende etter første og andre ledd om enhver konstellasjon av enkeltpersoner som innehar mer enn 50 % av eierandelene i fartøyet, også innehar mer enn 50 % i det andre fartøyet.
+Hvis ingen enkeltperson alene kan anses som eier av fartøyet, jf. [§ 2 bokstav a](for-2026-12-21-3148-deltakerforskriften-2027.md), er det avgjørende etter første og andre ledd om enhver konstellasjon av enkeltpersoner som innehar mer enn 50 % av eierandelene i fartøyet, også innehar mer enn 50 % i det andre fartøyet.
 
 Hvis eier av fartøy som deltar i åpen gruppe inngår i konstellasjon av eiere som eier annet fartøy, og eierandelen i eierkonstellasjonen er nødvendig for oppfyllelse av aktivitetskravet i [deltakerloven § 6 andre ledd](../lover/lov-1999-03-26-15-deltakerloven.md), kan ikke sistnevnte fartøy delta i åpen gruppe i samme fiskeri.
 
@@ -98,9 +98,9 @@ For å kunne delta i fisket etter sei med garn, må fartøyet ha hatt adgang til
 
 For å kunne delta i fisket etter torsk i området sør for 62 grader nord, vest for en rett linje gjennom Lindesnes fyr og Hanstholm fyr, øst for fire grader vest og nord for 51 grader nord, må fartøyet ha hatt adgang til å delta i dette fisket i 2026.
 
-Når vilkårene for deltakelse i denne bestemmelsen og kravet til tidligere deltakelse i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) er oppfylt, har fartøyet adgang til å delta i lukket gruppe i dette fiske i 2027.
+Når vilkårene for deltakelse i denne bestemmelsen og kravet til tidligere deltakelse i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) er oppfylt, har fartøyet adgang til å delta i lukket gruppe i dette fiske i 2027.
 
-Dispensasjonsadgangen fra kravet til tidligere deltakelse i [§ 4 andre ledd](https://lovdata.no/forskrift/2026-12-21-3148/§4/ledd/2) gjelder ikke for dette fiskeriet.
+Dispensasjonsadgangen fra kravet til tidligere deltakelse i [§ 4 andre ledd](for-2026-12-21-3148-deltakerforskriften-2027.md) gjelder ikke for dette fiskeriet.
 
 #### § 10. (eierkonsentrasjon)
 
@@ -119,7 +119,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske etter torsk, hyse og se
 a. fartøyet må være registrert i merkeregisteret og ha mindre enn 500 m3 lasteromsvolum, med mindre det er gitt dispensasjon fra lengdebegrensningen som gjaldt før 2008 i henhold til de regler som gjaldt da dispensasjonen ble gitt.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter torsk, hyse og sei.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 13. (vilkår for å delta i åpen gruppe)
 
@@ -158,7 +158,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske etter torsk sør for 62
 a. fartøyet må være registrert i merkeregisteret og ha mindre enn 500 m3 lasteromsvolum, med mindre det er gitt dispensasjon fra lengdebegrensningen som gjaldt før 2008 i henhold til de regler som gjaldt da dispensasjonen ble gitt.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter torsk.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 16. (vilkår for å delta i åpen gruppe)
 
@@ -183,7 +183,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske med garn og snøre ette
 a. fartøyet må være registrert i merkeregisteret og ha mindre enn 500 m3 lasteromsvolum, med mindre det er gitt dispensasjon fra lengdebegrensningen som gjaldt før 2008 i henhold til de regler som gjaldt da dispensasjonen ble gitt.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for å delta i fiske med garn eller snøre eller not.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 Eier av fartøy større enn 13 meter største lengde, men mindre enn 500 m3 lasteromsvolum som deltok i fiske med garn eller snøre i 2010 uten å være ført på blad B i fiskermanntallet, kan, etter søknad til Fiskeridirektoratet, gis adgang til å delta uavhengig av vilkåret i første ledd bokstav b dersom eier og høvedsmann er ført i fiskermanntallet.
 
@@ -196,7 +196,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske med not etter makrell m
 a. fartøyet må være registrert i merkeregisteret og ha mindre enn 500 m3 lasteromsvolum, med mindre det er gitt dispensasjon fra lengdebegrensningen som gjaldt før 2008 i henhold til de regler som gjaldt da dispensasjonen ble gitt.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for å delta i fisket med not eller garn eller snøre.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 Fartøy med deltakeradgang etter første ledd kan benytte garn og snøre i den utstrekning den årlige forskriften om regulering av fisket etter makrell åpner for dette, og trål i den utstrekning dette er unntatt fra konsesjonskravet i medhold av [konsesjonsforskriften § 1-1 andre ledd fjerde punktum](for-2006-10-13-1157-konsesjonsforskriften.md). Slike fartøy kan benytte snurrevad i medhold av [høstingsforskriften § 4](for-2021-12-23-3910-hostingsforskriften.md) og [§ 5](for-2021-12-23-3910-hostingsforskriften.md) eller i medhold av dispensasjon tildelt etter den årlige forskriften om regulering av fisket etter makrell.
 
@@ -207,7 +207,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske med ringnot etter makre
 a. fartøyet må være registrert i merkeregisteret, og ha en hjemmelslengde mellom 21,35 og 28 meter.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter makrell med ringnot.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 Fartøy med deltakeradgang etter første ledd kan benytte trål i den utstrekning dette er unntatt fra konsesjonskravet i medhold av [konsesjonsforskriften § 1-1 andre ledd tredje](for-2006-10-13-1157-konsesjonsforskriften.md) og [fjerde punktum](for-2006-10-13-1157-konsesjonsforskriften.md). Slike fartøy kan benytte snurrevad i medhold av [høstingsforskriften § 4](for-2021-12-23-3910-hostingsforskriften.md) og [§ 5](for-2021-12-23-3910-hostingsforskriften.md) eller i medhold av dispensasjon tildelt etter den årlige forskriften om regulering av fisket etter makrell.
 
@@ -234,7 +234,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske etter sild må følgend
 a. fartøyet må være registrert i merkeregisteret og ha mindre enn 500 m3 lasteromsvolum, med mindre det er gitt dispensasjon fra lengdebegrensningen som gjaldt før 2008 i henhold til de regler som gjaldt da dispensasjonen ble gitt.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter sild med snurpenot eller landnot. Fartøy som benyttes til fiske ved lysing, skal ha særskilt lysebåt.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 Fartøy med deltakeradgang etter første ledd kan benytte trål i den utstrekning dette er unntatt fra konsesjonskravet i medhold av [konsesjonsforskriften § 1-1 andre ledd fjerde punktum](for-2006-10-13-1157-konsesjonsforskriften.md).
 
@@ -245,7 +245,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske etter sild med ringnot 
 a. fartøyet må være registrert i merkeregisteret, og ha en hjemmelslengde mellom 21,35 og 28 meter.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for å fiske etter sild med ringnot.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 Fartøy med deltakeradgang etter første ledd kan benytte trål i den utstrekning dette er unntatt fra konsesjonskravet i medhold av [konsesjonsforskriften § 1-1 andre ledd tredje punktum](for-2006-10-13-1157-konsesjonsforskriften.md).
 
@@ -272,7 +272,7 @@ For å delta i kystfartøygruppens fiske etter sei med not nord for 62 grader no
 a. fartøyet må være registrert i merkeregisteret og ha en største lengde på eller over 13 meter, men mindre enn 500 m3 lasteromsvolum, med mindre det er gitt dispensasjon fra lengdebegrensningen som gjaldt før 2008 i henhold til de regler som gjaldt da dispensasjonen ble gitt.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter sei med not.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 25. (vilkår for å delta i åpen gruppe)
 
@@ -297,7 +297,7 @@ For å delta i lukket gruppe i kystfartøygruppens fiske etter sei med not sør 
 a. fartøyet må være registrert i merkeregisteret og ha en største lengde på eller over 13 meter, men mindre enn 500 m3 lasteromsvolum, med mindre det er gitt dispensasjon fra lengdebegrensningen som gjaldt før 2008 i henhold til de regler som gjaldt da dispensasjonen ble gitt.
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter sei med not.
-d. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 27. (vilkår for å delta med not eller konvensjonelle redskap i åpen gruppe)
 
@@ -316,7 +316,7 @@ For å delta i kystfartøygruppens fiske etter reker sør for 62 grader nord må
 a. fartøyet må være registrert i merkeregisteret og ha en største lengde på eller over 11 meter.
 b. eier av fartøyet og høvedsmann må være ført i fiskermanntallet.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter reker med trål.
-d. Vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+d. Vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 29. (vilkår for å delta i åpen gruppe)
 
@@ -344,7 +344,7 @@ c. fartøyet må være egnet, bemannet og utstyrt for fiske etter norsk vårgyte
 d. fartøy som skal fiske med snurpenot, landnot eller snurrevad må ha hatt adgang til å delta i fisket i 2026 med samme redskap. I tillegg kan fartøy som hadde adgang til å delta i fisket i 2004, og som fortsatt har samme eier som før 1. juli 2004, delta. For eier av fartøy som nevnt i 2. pkt. som har søkt om utskifting eller fått tilsagn om utskifting før 24. november 2005, kan Fiskeridirektoratet etter søknad gi samme eier adgang til å delta i fisket med et erstatningsfartøy dersom de øvrige vilkårene er oppfylt. Fiskeridirektoratets klagesaksenhet er klageinstans.
 e. for å kunne delta i fisket med landnot må fartøyet ha en største lengde under 15 meter. Eiere av fartøy over 15 meter som ved søknad kan dokumentere landnotfiske ett av de siste 5 år kan likevel delta i fisket med landnot.
 
-Bestemmelsen om dispensasjon fra tidligere aktivitet i denne forskrift [§ 4 tredje ledd](https://lovdata.no/forskrift/2026-12-21-3148/§4/ledd/3) gjelder tilsvarende for kravet i første ledd bokstav d.
+Bestemmelsen om dispensasjon fra tidligere aktivitet i denne forskrift [§ 4 tredje ledd](for-2026-12-21-3148-deltakerforskriften-2027.md) gjelder tilsvarende for kravet i første ledd bokstav d.
 
 Eier av fartøy mellom 28 og 33,50 meter største lengde som hadde tillatelse til å delta i fisket etter norsk vårgytende sild i 1985, kan delta med fartøyet uavhengig av størrelsesvilkåret i første ledd bokstav a.
 
@@ -420,7 +420,7 @@ a. fartøyet må være registrert i merkeregisteret og ha en største lengde på
 b. eier av fartøyet og høvedsmann må være ført på blad B i fiskermanntallet,
 c. fartøyet må være egnet, bemannet og utstyrt for å fiske etter lange og brosme med line,
 d. fartøyet har ikke deltakeradgang i fisket etter torsk, hyse, sei mv. for konvensjonelle havfiskefartøy,
-e. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+e. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 36. (vilkår for å delta i åpen gruppe)
 
@@ -438,7 +438,7 @@ For å kunne delta i lukket gruppe i kystfartøygruppens fangst av kongekrabbe i
 
 a. fartøyet må være registrert i merkeregisteret, være egnet, bemannet og utstyrt for fangst av kongekrabbe og være på eller over 6 meter største lengde og under 21 meter største lengde
 b. eier av fartøyet og høvedsmannen må være ført i fiskermanntallet
-c. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+c. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 38. (vilkår for å delta i åpen gruppe)
 
@@ -464,7 +464,7 @@ For å kunne delta i lukket gruppe i fisket etter reker i Grønlands økonomiske
 
 a. fartøyet må være registrert i merkeregisteret og tildelt reketråltillatelse i medhold av [konsesjonsforskriften § 3-1](for-2006-10-13-1157-konsesjonsforskriften.md)
 b. fartøyet må være skriftlig påmeldt til Fiskeridirektoratet
-c. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+c. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 40. (vilkår for deltakelse i åpen gruppe)
 
@@ -483,7 +483,7 @@ a. fartøyet må ha største lengde under 15 meter og være registrert i merkere
 b. eier av fartøyet og høvedsmann må være ført i fiskermanntallet på blad B.
 c. fartøyet må være egnet, bemannet og utstyrt for fiske etter leppefisk.
 d. det må foreligge leveringsavtale med godkjent kjøper før fartøyet starter opp fisket etter leppefisk. Leveringsavtalen skal fremvises i forbindelse med kontroll og ellers på forespørsel fra Fiskeridirektoratet, Kystvakten eller fiskesalgslagene.
-e. vilkårene i [§ 4](https://lovdata.no/forskrift/2026-12-21-3148/§4) må være oppfylt.
+e. vilkårene i [§ 4](for-2026-12-21-3148-deltakerforskriften-2027.md) må være oppfylt.
 
 #### § 42. (vilkår for å delta i åpen gruppe)
 
@@ -555,9 +555,9 @@ Adgang for ny eier til å delta i fisket medfører at selgers adgang til å delt
 
 ### § 48. (tildeling av adgang til å delta til erstatning for tilsvarende deltakeradgang)
 
-Fiskeridirektoratet kan tildele adgang til å delta i et fiskeri for et bestemt fartøy dersom fartøyeier eller eier av et annet fartøy oppgir tilsvarende deltakeradgang for et annet fartøy. Bestemmelsene i [§ 49 femte ledd](https://lovdata.no/forskrift/2026-12-21-3148/§49/ledd/5) og [§ 50](https://lovdata.no/forskrift/2026-12-21-3148/§50) gjelder tilsvarende ved slik tildeling.
+Fiskeridirektoratet kan tildele adgang til å delta i et fiskeri for et bestemt fartøy dersom fartøyeier eller eier av et annet fartøy oppgir tilsvarende deltakeradgang for et annet fartøy. Bestemmelsene i [§ 49 femte ledd](for-2026-12-21-3148-deltakerforskriften-2027.md) og [§ 50](for-2026-12-21-3148-deltakerforskriften-2027.md) gjelder tilsvarende ved slik tildeling.
 
-Bestemmelsene i [§ 46 første ledd andre punktum](https://lovdata.no/forskrift/2026-12-21-3148/§46/ledd/1/setning/2) og [tredje ledd](https://lovdata.no/forskrift/2026-12-21-3148/§46/ledd/3) og [§ 47](https://lovdata.no/forskrift/2026-12-21-3148/§47) gjelder tilsvarende ved søknad om tildeling etter første ledd første punktum dersom fartøyet som oppgir deltakeradgang har annen eier enn fartøyet som ønskes tildelt deltakeradgang.
+Bestemmelsene i [§ 46 første ledd andre punktum](for-2026-12-21-3148-deltakerforskriften-2027.md) og [tredje ledd](for-2026-12-21-3148-deltakerforskriften-2027.md) og [§ 47](for-2026-12-21-3148-deltakerforskriften-2027.md) gjelder tilsvarende ved søknad om tildeling etter første ledd første punktum dersom fartøyet som oppgir deltakeradgang har annen eier enn fartøyet som ønskes tildelt deltakeradgang.
 
 ### § 49. (utskifting av fartøy med deltakeradgang)
 
@@ -575,7 +575,7 @@ Det kan ikke gis tillatelse til utskifting dersom fartøyets kvotegrunnlag i lø
 
 Disse særreglene gjelder ved utskiftning av fartøy som har deltakeradgang i fisket etter torsk, hyse og sei mv. for konvensjonelle havfiskefartøy og i fisket etter torsk, hyse og sei for fartøy som har mindre enn 500 m3 lasteromsvolum som fisker med konvensjonelle redskap nord for 62 grader nord.
 
-Det kan ikke gis tillatelse etter [§ 49](https://lovdata.no/forskrift/2026-12-21-3148/§49) dersom søker er tildelt torsketråltillatelse, pelagisk tråltillatelse, seitråltillatelse eller ringnottillatelse etter [forskrift 13. oktober 2006 nr. 1157 (konsesjonsforskriften) § 2-1](for-2006-10-13-1157-konsesjonsforskriften.md), [§ 2-6](for-2006-10-13-1157-konsesjonsforskriften.md), [§ 2-14](for-2006-10-13-1157-konsesjonsforskriften.md) og [§ 4-1](for-2006-10-13-1157-konsesjonsforskriften.md) for erstatningsfartøyet.
+Det kan ikke gis tillatelse etter [§ 49](for-2026-12-21-3148-deltakerforskriften-2027.md) dersom søker er tildelt torsketråltillatelse, pelagisk tråltillatelse, seitråltillatelse eller ringnottillatelse etter [forskrift 13. oktober 2006 nr. 1157 (konsesjonsforskriften) § 2-1](for-2006-10-13-1157-konsesjonsforskriften.md), [§ 2-6](for-2006-10-13-1157-konsesjonsforskriften.md), [§ 2-14](for-2006-10-13-1157-konsesjonsforskriften.md) og [§ 4-1](for-2006-10-13-1157-konsesjonsforskriften.md) for erstatningsfartøyet.
 
 ### § 51. (tildeling av adgang til å delta ved uttreden av særlig kvoteordning)
 
@@ -585,9 +585,9 @@ Fiskeridirektoratet kan ved uttreden av særlig kvoteordning tildele ett bestemt
 
 Ved forlis og havari som medfører vesentlig driftsavbrudd for fartøy med deltakeradgang, kan Fiskeridirektoratet gi tillatelse til å benytte leiefartøy til å fiske i lukket gruppe.
 
-Dersom levering av fartøy fra verft til kjøper som har fått forhåndstilsagn om tillatelse etter [§ 49 tredje ledd](https://lovdata.no/forskrift/2026-12-21-3148/§49/ledd/3) blir vesentlig forsinket i forhold til frist fastsatt i bindende avtale om fartøykjøp, og dette skyldes at fartøyet har blitt ødelagt som følge av uforutsette hendelser som brann og lignende, kan Fiskeridirektoratet gi tillatelse til å benytte leiefartøy til å delta i lukket gruppe.
+Dersom levering av fartøy fra verft til kjøper som har fått forhåndstilsagn om tillatelse etter [§ 49 tredje ledd](for-2026-12-21-3148-deltakerforskriften-2027.md) blir vesentlig forsinket i forhold til frist fastsatt i bindende avtale om fartøykjøp, og dette skyldes at fartøyet har blitt ødelagt som følge av uforutsette hendelser som brann og lignende, kan Fiskeridirektoratet gi tillatelse til å benytte leiefartøy til å delta i lukket gruppe.
 
-Ved kontrahering av nybygg kan Fiskeridirektoratet gi tillatelse til å benytte leiefartøy til å delta i lukket gruppe. Det er en forutsetning at søker har forhåndstilsagn om utskiftingstillatelse etter [§ 49 tredje ledd](https://lovdata.no/forskrift/2026-12-21-3148/§49/ledd/3), og at leiefartøyet ikke har fisket i henhold til annen leiefartøytillatelse i løpet av siste to år. Det er videre en forutsetning at søker enten har inngått bindende kontrakt om kjøp av nybygg med levering senest om to år, eller bindende kontrakt om kjøp av nybygg med levering senest innen utløpet av inneværende kalenderår og kan dokumentere at levering av nybygg er forsinket som følge av forhold utenfor rederiets kontroll.
+Ved kontrahering av nybygg kan Fiskeridirektoratet gi tillatelse til å benytte leiefartøy til å delta i lukket gruppe. Det er en forutsetning at søker har forhåndstilsagn om utskiftingstillatelse etter [§ 49 tredje ledd](for-2026-12-21-3148-deltakerforskriften-2027.md), og at leiefartøyet ikke har fisket i henhold til annen leiefartøytillatelse i løpet av siste to år. Det er videre en forutsetning at søker enten har inngått bindende kontrakt om kjøp av nybygg med levering senest om to år, eller bindende kontrakt om kjøp av nybygg med levering senest innen utløpet av inneværende kalenderår og kan dokumentere at levering av nybygg er forsinket som følge av forhold utenfor rederiets kontroll.
 
 Tillatelse etter tredje ledd kan ikke gis lengre varighet enn utskiftingstillatelsens varighet. Tillatelse etter tredje ledd tredje punktum første alternativ kan ikke gis ut over bindende avtalt dato for levering av nybygg. Tillatelse etter tredje ledd tredje punktum andre alternativ kan ikke gis lengre varighet enn det er dokumentert forsinkelse.
 

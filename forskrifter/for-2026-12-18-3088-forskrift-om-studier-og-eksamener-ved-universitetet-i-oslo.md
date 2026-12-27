@@ -13,7 +13,7 @@
 
 ## § 1. Virkeområde
 
-(1) Forskriften gjelder for grader, studier og eksamener ved Universitetet i Oslo. For forskerutdanningen gjelder forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Oslo. Om overgangsregler, se [§ 10](https://lovdata.no/forskrift/2026-12-18-3088/§10).
+(1) Forskriften gjelder for grader, studier og eksamener ved Universitetet i Oslo. For forskerutdanningen gjelder forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Oslo. Om overgangsregler, se [§ 10](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 (2) Forskriften gjelder studenter som har opptak til og er deltagere i flerårige, ettårige, mer kortvarige studier eller i enkeltemner, herunder videreutdanningstilbud og studieopphold tilknyttet utvekslingsavtaler.
 
@@ -147,7 +147,7 @@ Dersom fordypningen er i realfag, er det ikke krav om examen facultatum. Disse g
 
 (5) Ved nedlegging av studieprogram, studieretninger, emnegrupper og emner skal vedtaksorganet fastsette overgangstid for undervisning og eksamen.
 
-(6) Universitetsdirektøren kan i nærmere regler til [§ 3-2](https://lovdata.no/forskrift/2026-12-18-3088/§3-2) fastsette bestemmelser om vedtaksprosess og saksbehandling ved etablering, endring og nedlegging av studieprogram, studieretninger, emnegrupper og emner.
+(6) Universitetsdirektøren kan i nærmere regler til [§ 3-2](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette bestemmelser om vedtaksprosess og saksbehandling ved etablering, endring og nedlegging av studieprogram, studieretninger, emnegrupper og emner.
 
 ## § 3-3. Program- og studieretningsbeskrivelser
 
@@ -157,7 +157,7 @@ Dersom fordypningen er i realfag, er det ikke krav om examen facultatum. Disse g
 
 (3) Fakultetet kan endre programbeskrivelser og studieretningsbeskrivelser.
 
-(4) Universitetsdirektøren kan i nærmere regler til [§ 3-3](https://lovdata.no/forskrift/2026-12-18-3088/§3-3) fastsette bestemmelser om innholdet i og utformingen av program- og studieretningsbeskrivelser.
+(4) Universitetsdirektøren kan i nærmere regler til [§ 3-3](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette bestemmelser om innholdet i og utformingen av program- og studieretningsbeskrivelser.
 
 ## § 3-4. Emnebeskrivelser
 
@@ -165,7 +165,7 @@ Dersom fordypningen er i realfag, er det ikke krav om examen facultatum. Disse g
 
 (2) Fakultetet kan endre emnebeskrivelser. Rektor endrer likevel emnebeskrivelsen for Examen philosophicum.
 
-(3) Universitetsdirektøren kan i nærmere regler til [§ 3-4](https://lovdata.no/forskrift/2026-12-18-3088/§3-4) fastsette bestemmelser om innholdet i og utformingen av emnebeskrivelser.
+(3) Universitetsdirektøren kan i nærmere regler til [§ 3-4](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette bestemmelser om innholdet i og utformingen av emnebeskrivelser.
 
 ## § 3-5. Godkjenning av utdanning og kompetanse
 
@@ -175,7 +175,7 @@ Dersom fordypningen er i realfag, er det ikke krav om examen facultatum. Disse g
 
 (3) Ved faglig vurdering av utenlandsk doktorgrad kan fakultetet kreve vederlag i tråd med [uh-loven § 9-6](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md).
 
-(4) Fakultetet selv kan i nærmere regler til [§ 3-5](https://lovdata.no/forskrift/2026-12-18-3088/§3-5) fastsette bestemmelser om godskriving, fritak og godkjenning for bestemte grader, studieprogram, emnegrupper eller emner ved fakultetet.
+(4) Fakultetet selv kan i nærmere regler til [§ 3-5](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette bestemmelser om godskriving, fritak og godkjenning for bestemte grader, studieprogram, emnegrupper eller emner ved fakultetet.
 
 (5) Interne og eksterne emner som kan godkjennes i henhold til [uh-lovens §§ 9-1](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og [9-3](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og er bestått de siste ti år, kan inngå i mastergraden i rettsvitenskap. Etter søknad kan fakultetet godkjenne at også emner som er eldre enn ti år inngår i graden. Juridiske emner som kan inngå i studieprogrammet, og som er avlagt de siste ti årene, kan medføre godkjenning av eldre juridiske emner.
 
@@ -191,7 +191,7 @@ Dersom fordypningen er i realfag, er det ikke krav om examen facultatum. Disse g
 
 (5) For mastergrad av 5 års omfang og for graden cand.theol. ved Universitetet i Oslo, kan fakultetet gi fritak fra den respektive gradens krav om examen philosophicum eller examen facultatum dersom kandidaten har fått innpasset en bachelorgrad eller et tilsvarende utdanningsløp av minimum 3 års omfang hvor det ikke er krav om examen philosophicum eller examen facultatum.
 
-(6) Universitetsdirektøren kan i nærmere regler til [§ 3-6](https://lovdata.no/forskrift/2026-12-18-3088/§3-6) fastsette bestemmelser om godskriving og fritak for examen philosophicum og examen facultatum.
+(6) Universitetsdirektøren kan i nærmere regler til [§ 3-6](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette bestemmelser om godskriving og fritak for examen philosophicum og examen facultatum.
 
 ## § 4. Undervisning
 
@@ -202,9 +202,9 @@ Dersom fordypningen er i realfag, er det ikke krav om examen facultatum. Disse g
 - Høstsemesteret, 19 uker: ca 13. august–ca 21. desember
 - Vårsemesteret, 21 uker: ca 7. januar–ca 15. juni
 
-Innen disse tidsrom skal undervisning og ordinær eksamen avholdes. Om fastsettelse av nøyaktig start- og sluttdato for semesterets varighet, se [§ 10-1](https://lovdata.no/forskrift/2026-12-18-3088/§10-1).
+Innen disse tidsrom skal undervisning og ordinær eksamen avholdes. Om fastsettelse av nøyaktig start- og sluttdato for semesterets varighet, se [§ 10-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
-(2) Studieprogrammene i farmasi, klinisk ernæring, medisin, odontologi og psykologi (cand.psychol.) kan ha annen start- og sluttdato for semesteret. Denne må kunngjøres før studie- eller semesterstart for de aktuelle studentene, jf. [§ 10-1](https://lovdata.no/forskrift/2026-12-18-3088/§10-1).
+(2) Studieprogrammene i farmasi, klinisk ernæring, medisin, odontologi og psykologi (cand.psychol.) kan ha annen start- og sluttdato for semesteret. Denne må kunngjøres før studie- eller semesterstart for de aktuelle studentene, jf. [§ 10-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 (3) I vårsemesteret skal det ikke være undervisning mandag, tirsdag og onsdag før skjærtorsdag. Helligdager som kan falle i månedene mars, april, mai og juni samt 1. og 17. mai, innebærer årlige tilpasninger av undervisningsopplegget.
 
@@ -234,7 +234,7 @@ Innen disse tidsrom skal undervisning og ordinær eksamen avholdes. Om fastsette
 
 (3) Fakultetet kan avlyse undervisningen i et emne dersom det melder seg for få søkere/påmeldte til emnet. Fakultetet skal sørge for at programstudenter som har emnet som obligatorisk emne likevel har anledning til å fullføre studieløpet sitt på normert tid.
 
-(4) Fakultetet kan gjøre emner som har ledige undervisningsplasser tilgjengelige for enkeltemnestudenter, jf. [§ 7](https://lovdata.no/forskrift/2026-12-18-3088/§7). Ledige undervisningsplasser tildeles kvalifiserte søkere i den rekkefølgen de melder seg inntil emnet er fullt.
+(4) Fakultetet kan gjøre emner som har ledige undervisningsplasser tilgjengelige for enkeltemnestudenter, jf. [§ 7](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md). Ledige undervisningsplasser tildeles kvalifiserte søkere i den rekkefølgen de melder seg inntil emnet er fullt.
 
 (5) For helsefaglige utdanninger gjelder [helsepersonellovens](../lover/lov-1999-07-02-64-helsepersonelloven.md) regler i tillegg til Universitetet i Oslos regler om gjennomføring av undervisning, jf. lovens [§ 4](../lover/lov-1999-07-02-64-helsepersonelloven.md) om forsvarlig behandling og [§ 5](../lover/lov-1999-07-02-64-helsepersonelloven.md) om bruk av medhjelpere. En veileder/instruktør med autorisasjon etter [helsepersonelloven](../lover/lov-1999-07-02-64-helsepersonelloven.md) kan med umiddelbar virkning ta studenten ut av undervisningssituasjonen dersom det oppstår fare for brudd på [helsepersonellovens](../lover/lov-1999-07-02-64-helsepersonelloven.md) bestemmelser.
 
@@ -250,7 +250,7 @@ Innen disse tidsrom skal undervisning og ordinær eksamen avholdes. Om fastsette
 
 (5) Oppfølgingen av manglende godkjenning av obligatorisk aktivitet må så vidt mulig gjennomføres på en måte som innebærer at eksamen kan avlegges i tilknytning til semesteret.
 
-(6) Obligatoriske aktiviteter er omfattet av bestemmelsene om fusk i [uh-loven § 12-4](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md). Denne forskriften [§ 5-7 fjerde ledd](https://lovdata.no/forskrift/2026-12-18-3088/§5-7/ledd/4), [§ 6-2 sjette ledd](https://lovdata.no/forskrift/2026-12-18-3088/§6-2/ledd/6) og [7-6 sjette ledd](https://lovdata.no/forskrift/2026-12-18-3088/§7-6/ledd/6) gjelder så langt de passer også for obligatoriske aktiviteter.
+(6) Obligatoriske aktiviteter er omfattet av bestemmelsene om fusk i [uh-loven § 12-4](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md). Denne forskriften [§ 5-7 fjerde ledd](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md), [§ 6-2 sjette ledd](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) og [7-6 sjette ledd](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) gjelder så langt de passer også for obligatoriske aktiviteter.
 
 ## § 5. Eksamen
 
@@ -279,7 +279,7 @@ Innen disse tidsrom skal undervisning og ordinær eksamen avholdes. Om fastsette
 
 ## § 5-2. Eksamensdato for examen philosophicum
 
-Eksamen for examen philosophicum skal ordinært ha fast ukedag og tilnærmet en fast uke i semesteret. Andre eksamener kan ordinært ikke legges til dette tidspunkt. Om fastsettelse av eksamensdato for examen philosophicum, se [§ 10-1](https://lovdata.no/forskrift/2026-12-18-3088/§10-1).
+Eksamen for examen philosophicum skal ordinært ha fast ukedag og tilnærmet en fast uke i semesteret. Andre eksamener kan ordinært ikke legges til dette tidspunkt. Om fastsettelse av eksamensdato for examen philosophicum, se [§ 10-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 ## § 5-3. Eksamenssted
 
@@ -323,7 +323,7 @@ Eksamen for examen philosophicum skal ordinært ha fast ukedag og tilnærmet en 
 
 (6) Fakultetet avgjør søknad om dispensasjon med hensyn til antall eksamensforsøk og med hensyn til gjentak av eksamen.
 
-(7) For eksamener i masterstudiet i rettsvitenskap har en eksamenskandidat en kvote på til sammen fire gjentak av bestått eksamen. I kvoten teller også ikke bestått, trekk under eksamen og ikke møtt til eksamen. Eksamenskandidaten velger selv når i studiet gjentakene skal benyttes gitt at emnesperrereglementet eller øvrige begrensinger i adgangen til å gjenta eksamen som følger av denne forskrift ikke er til hinder for dette. Gjentak avlagt våren 2008 eller tidligere teller ikke med i kvoten. For studenter med opptak til masterstudiet som får innpasset studieårsemner på programmet, reduseres kvoten med ett forsøk for hvert studieår som innpasses. Det blir telt som ett forsøk i kvoten dersom det er ønskelig å avlegge ett studieårsemne som allerede er innpasset. For overgangsordninger, se [§ 10](https://lovdata.no/forskrift/2026-12-18-3088/§10).
+(7) For eksamener i masterstudiet i rettsvitenskap har en eksamenskandidat en kvote på til sammen fire gjentak av bestått eksamen. I kvoten teller også ikke bestått, trekk under eksamen og ikke møtt til eksamen. Eksamenskandidaten velger selv når i studiet gjentakene skal benyttes gitt at emnesperrereglementet eller øvrige begrensinger i adgangen til å gjenta eksamen som følger av denne forskrift ikke er til hinder for dette. Gjentak avlagt våren 2008 eller tidligere teller ikke med i kvoten. For studenter med opptak til masterstudiet som får innpasset studieårsemner på programmet, reduseres kvoten med ett forsøk for hvert studieår som innpasses. Det blir telt som ett forsøk i kvoten dersom det er ønskelig å avlegge ett studieårsemne som allerede er innpasset. For overgangsordninger, se [§ 10](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 (8) Dersom en student ikke består en praksisperiode i Lektorprogrammet eller i praktisk-pedagogisk utdanning, kan studenten gjennomføre samme praksisperiode bare en gang til. Fakultetet definerer hva som er en praksisperiode.
 
@@ -331,7 +331,7 @@ Eksamen for examen philosophicum skal ordinært ha fast ukedag og tilnærmet en 
 
 ## § 5-7. Gjennomføring av eksamen
 
-(1) Fakultetet har ansvaret for gjennomføringen av eksamen i emner som fakultetet administrerer. Fakultetet selv kan i nærmere regler til [§ 5-7](https://lovdata.no/forskrift/2026-12-18-3088/§5-7) fastsette bestemmelser om gjennomføringen av fakultetets eksamener.
+(1) Fakultetet har ansvaret for gjennomføringen av eksamen i emner som fakultetet administrerer. Fakultetet selv kan i nærmere regler til [§ 5-7](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette bestemmelser om gjennomføringen av fakultetets eksamener.
 
 (2) Fakultetet selv kan for kliniske prøver gjøre unntak fra regelen om at muntlige eksamener skal være offentlige.
 
@@ -343,7 +343,7 @@ Eksamen for examen philosophicum skal ordinært ha fast ukedag og tilnærmet en 
 
 ## § 6-1. Karaktersystem
 
-(1) Universitetsdirektøren kan i nærmere regler til [§ 6-1](https://lovdata.no/forskrift/2026-12-18-3088/§6-1) fastsette hvilke generelle, kvalitative beskrivelser som ved Universitetet i Oslo skal brukes for [uh-lovens](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) graderte karakterskala.
+(1) Universitetsdirektøren kan i nærmere regler til [§ 6-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette hvilke generelle, kvalitative beskrivelser som ved Universitetet i Oslo skal brukes for [uh-lovens](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) graderte karakterskala.
 
 (2) Når [uh-lovens](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) karakterskala bestått / ikke bestått benyttes ved Universitetet i Oslo, skal dette være et selvstendig vurderingsuttrykk uten sammenheng med den graderte karakterskalaen.
 
@@ -393,7 +393,7 @@ Eksamenskandidatens anonymitet skal sikres så langt det er faglig eller praktis
 
 (4) En programstudent må på fastsatt måte og innen fastsatt frist hvert semester registrere seg for semesteret med undervisnings- og eksamensmelding.
 
-(5) En programstudent må ordinært følge studieprogresjonen for studieprogrammets fastsatte emner for det enkelte semester. Jf. likevel [§ 7-2](https://lovdata.no/forskrift/2026-12-18-3088/§7-2) om permisjon, endret studieprogresjon og tilrettelegging og [§ 7-3](https://lovdata.no/forskrift/2026-12-18-3088/§7-3) om tap av studierett og ny studierett.
+(5) En programstudent må ordinært følge studieprogresjonen for studieprogrammets fastsatte emner for det enkelte semester. Jf. likevel [§ 7-2](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) om permisjon, endret studieprogresjon og tilrettelegging og [§ 7-3](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) om tap av studierett og ny studierett.
 
 (6) En programstudent i et studieprogram som har egenbetaling fra studenter, må på fastsatt måte og innen fastsatt frist betale det beløpet som er fastsatt som egenbetalingen for studieprogrammet, jf. [universitets- og høyskoleloven § 2-6](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) og [§ 6-2](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) samt [universitets- og høyskoleforskriften kapittel 4](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md).
 
@@ -409,20 +409,20 @@ Eksamenskandidatens anonymitet skal sikres så langt det er faglig eller praktis
 
 (4) En programstudent som på grunn av funksjonsnedsettelse, helsetilstand eller annen spesiell grunn trenger tilrettelagt undervisning, kan på fastsatt måte og innen fastsatt frist søke om tilrettelagt undervisning. En programstudent som får behov for tilrettelagt undervisning etter den fastsatte fristen og kan dokumentere at behovet oppsto etter fristen, må sende søknaden snarest mulig etter at behovet oppsto.
 
-(5) En programstudent som har foreldrepermisjon, kan velge å betale semesteravgift og eventuell annen fastsatt avgift og bekrefte utdanningsplanen i permisjonsperioden, jf. [§ 7-1](https://lovdata.no/forskrift/2026-12-18-3088/§7-1). En programstudent som gjenopptar studiene etter foreldrepermisjon, skal prioriteres først ved inntreden i kull med begrenset kapasitet.
+(5) En programstudent som har foreldrepermisjon, kan velge å betale semesteravgift og eventuell annen fastsatt avgift og bekrefte utdanningsplanen i permisjonsperioden, jf. [§ 7-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md). En programstudent som gjenopptar studiene etter foreldrepermisjon, skal prioriteres først ved inntreden i kull med begrenset kapasitet.
 
 (6) En programstudent i et studieprogram som er organisert i kull, kan på fastsatt måte og innen fastsatt frist søke om overføring til lavere kull ved forsinkelse i studiegjennomføringen. Overføring til lavere kull forutsetter at det er ledig plass i kullet.
 
 (7) En programstudent som har hatt lengre fravær fra studieprogrammene i farmasi, klinisk ernæring, medisin, odontologi, psykologi (cand.psychol.) eller fra spesialistutdanningen i odontologi, kan av fakultetet pålegges å gjennomføre fastsatte prøver som må være godkjent før programstudenten får adgang til å gå videre i studiet.
 
-(8) Universitetsdirektøren kan i nærmere regler til [§ 7-2](https://lovdata.no/forskrift/2026-12-18-3088/§7-2) fastsette utfyllende bestemmelser om permisjon. Fakultetet selv kan i nærmere regler til [§ 7-2](https://lovdata.no/forskrift/2026-12-18-3088/§7-2) fastsette egne bestemmelser om søknadsgrunner og dokumentasjon for øvrige saker i tilknytning til paragrafen her.
+(8) Universitetsdirektøren kan i nærmere regler til [§ 7-2](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette utfyllende bestemmelser om permisjon. Fakultetet selv kan i nærmere regler til [§ 7-2](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette egne bestemmelser om søknadsgrunner og dokumentasjon for øvrige saker i tilknytning til paragrafen her.
 
 ## § 7-3. Krav til en programstudent mht. tap av studierett og ny studierett
 
 (1) En programstudent mister studieretten til studieprogrammet dersom programstudenten:
 
-a. ikke fyller kravene til studierett og studieprogresjon angitt i [§ 7-1](https://lovdata.no/forskrift/2026-12-18-3088/§7-1) og [§ 7-2](https://lovdata.no/forskrift/2026-12-18-3088/§7-2).
-b. har benyttet maksimalt antall forsøk uten å ha fått godkjent obligatorisk aktivitet eller bestått eksamen i et emne som er obligatorisk for studieprogrammet, jf. [§ 4-4](https://lovdata.no/forskrift/2026-12-18-3088/§4-4) og [§ 5-6](https://lovdata.no/forskrift/2026-12-18-3088/§5-6).
+a. ikke fyller kravene til studierett og studieprogresjon angitt i [§ 7-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) og [§ 7-2](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
+b. har benyttet maksimalt antall forsøk uten å ha fått godkjent obligatorisk aktivitet eller bestått eksamen i et emne som er obligatorisk for studieprogrammet, jf. [§ 4-4](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) og [§ 5-6](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 c. har oppnådd grad eller slutteksamen, og fakultetet har ikke gitt forlengelse av studieretten.
 
 (2) En programstudent kan beholde studieretten til studieprogrammet ved forsinkelser i studieløpet dersom programstudenten har bestått emner med minst:
@@ -434,7 +434,7 @@ c. har oppnådd grad eller slutteksamen, og fakultetet har ikke gitt forlengelse
 - 150 studiepoeng etter 5 år i et flerårig studieprogram
 - 180 studiepoeng etter 6 år i et flerårig studieprogram.
 
-For fem- og seksårige studieprogram og for studieprogram som inneholder emner større enn 30 studiepoeng gjelder bestemmelsen tilsvarende. Innvilgede permisjoner og andre godkjente forlengelser av studietiden skal tas hensyn til ved beregning av forsinkelse, jf. [§ 7-2](https://lovdata.no/forskrift/2026-12-18-3088/§7-2).
+For fem- og seksårige studieprogram og for studieprogram som inneholder emner større enn 30 studiepoeng gjelder bestemmelsen tilsvarende. Innvilgede permisjoner og andre godkjente forlengelser av studietiden skal tas hensyn til ved beregning av forsinkelse, jf. [§ 7-2](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 (3) For medisinstudiet gjelder følgende bestemmelse i stedet for bestemmelsene i andre ledd:
 
@@ -477,7 +477,7 @@ Forutsatt at det er mulig å avlegge eksamen i emnet uten undervisningsopptak ti
 
 (3) En privatist må på fastsatt måte og innen fastsatt frist registrere seg for semesteret med eksamensmelding.
 
-(4) En privatist må på fastsatt måte og innen fastsatt frist betale eksamensgebyr, jf. [§ 10](https://lovdata.no/forskrift/2026-12-18-3088/§10).
+(4) En privatist må på fastsatt måte og innen fastsatt frist betale eksamensgebyr, jf. [§ 10](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 (5) En programstudent som avlegger eksamen i et emne uten undervisningsopptak til emnet, skal ikke regnes som privatist når programstudenten har studierett til et studieprogram hvor emnet kan inngå.
 
@@ -528,9 +528,9 @@ I vurderingen av om en handling skal regnes som fusk / forsøk på fusk, skal un
 
 (4) Betalingspliktige programstudenter som har betalt full studieavgift for et studieår eller et semester, kan ta ekstra emner i det samme studieåret eller semesteret uten å betale ny studieavgift.
 
-(5) Betalingspliktige programstudenter som har betalt studieavgift for hele programmets varighet, men blir forsinket, kan fullføre programmet uten å betale ny studieavgift. Dersom disse studentene ønsker å ta andre emner, gjelder [punkt 3](https://lovdata.no/forskrift/2026-12-18-3088/a3).
+(5) Betalingspliktige programstudenter som har betalt studieavgift for hele programmets varighet, men blir forsinket, kan fullføre programmet uten å betale ny studieavgift. Dersom disse studentene ønsker å ta andre emner, gjelder [punkt 3](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
-(6) Betalingspliktige programstudenter som får innvilget permisjon, betaler ikke studieavgift i permisjonsperioden med mindre de avlegger emner, jf. [punkt 3](https://lovdata.no/forskrift/2026-12-18-3088/a3).
+(6) Betalingspliktige programstudenter som får innvilget permisjon, betaler ikke studieavgift i permisjonsperioden med mindre de avlegger emner, jf. [punkt 3](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 (7) Betalingspliktige programstudenter som reiser på utveksling, skal betale studieavgift til Universitetet i Oslo også under utvekslingsoppholdet.
 
@@ -544,11 +544,11 @@ I vurderingen av om en handling skal regnes som fusk / forsøk på fusk, skal un
 
 (1) Fakultetet selv utsteder vitnemål for fullførte grader og studieprogram, og vitnemål utstedes ordinært digitalt. Alle studieenheter som inngår i graden eller studieprogrammet, skal framkomme på vitnemålet.
 
-(2) En kandidat kan på fastsatt måte og innen fastsatt frist be om nytt digitalt vitnemål ved forbedret karakter i emner som framkommer på vitnemålet, jf. [§ 10-1](https://lovdata.no/forskrift/2026-12-18-3088/§10-1).
+(2) En kandidat kan på fastsatt måte og innen fastsatt frist be om nytt digitalt vitnemål ved forbedret karakter i emner som framkommer på vitnemålet, jf. [§ 10-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 (3) Fakultetet sørger for utstedelsen av karakterutskrifter. Karakterutskrifter skal inneholde en oversikt over alle emner en person har bestått ved Universitetet i Oslo.
 
-(4) Universitetsdirektøren kan i nærmere regler til [§ 8](https://lovdata.no/forskrift/2026-12-18-3088/§8) fastsette bestemmelser om utformingen og utstedelsen av vitnemål, karakterutskrifter og diploma supplement.
+(4) Universitetsdirektøren kan i nærmere regler til [§ 8](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) fastsette bestemmelser om utformingen og utstedelsen av vitnemål, karakterutskrifter og diploma supplement.
 
 ## § 9. Annullering av eksamen eller prøve, bortvisning, utestenging mv.
 
@@ -599,15 +599,15 @@ Ved Universitetet i Oslo skal det foregå skikkethetsvurdering i følgende utdan
 
 ## § 10-1. Datoer og frister
 
-(1) Universitetsdirektøren fastsetter følgende i nærmere regler til [§ 10-1](https://lovdata.no/forskrift/2026-12-18-3088/§10-1):
+(1) Universitetsdirektøren fastsetter følgende i nærmere regler til [§ 10-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md):
 
-- Nøyaktig dato for start og avslutning av hvert høst- og vårsemester, jf [§ 4-1](https://lovdata.no/forskrift/2026-12-18-3088/§4-1).
-- Eksamensdato for examen philosophicum for hvert høst- og vårsemester, jf [§ 5-2](https://lovdata.no/forskrift/2026-12-18-3088/§5-2).
-- Søknads-, betalings- og meldefristene som skal gjelde for hvert høst- og vårsemester, jf [§§ 7-1](https://lovdata.no/forskrift/2026-12-18-3088/§7-1), [7-4](https://lovdata.no/forskrift/2026-12-18-3088/§7-4), [7-5](https://lovdata.no/forskrift/2026-12-18-3088/§7-5), [7-6](https://lovdata.no/forskrift/2026-12-18-3088/§7-6) og [8](https://lovdata.no/forskrift/2026-12-18-3088/§8).
+- Nøyaktig dato for start og avslutning av hvert høst- og vårsemester, jf [§ 4-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
+- Eksamensdato for examen philosophicum for hvert høst- og vårsemester, jf [§ 5-2](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
+- Søknads-, betalings- og meldefristene som skal gjelde for hvert høst- og vårsemester, jf [§§ 7-1](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md), [7-4](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md), [7-5](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md), [7-6](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) og [8](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
-(2) Universitetsdirektøren kan etter søknad dispensere fra fristene for betaling av semesteravgift (for programstudenter, enkeltemnestudenter og privatister) og for bekreftelse av utdanningsplan (for programstudenter). Fakultetet kan etter søknad dispensere fra øvrige frister i [§ 7](https://lovdata.no/forskrift/2026-12-18-3088/§7).
+(2) Universitetsdirektøren kan etter søknad dispensere fra fristene for betaling av semesteravgift (for programstudenter, enkeltemnestudenter og privatister) og for bekreftelse av utdanningsplan (for programstudenter). Fakultetet kan etter søknad dispensere fra øvrige frister i [§ 7](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
-(3) Fakultetet selv fastsetter nøyaktig dato for start og avslutning av hvert semester for studieprogrammene som er nevnt i [§ 4-1, andre ledd](https://lovdata.no/forskrift/2026-12-18-3088/§4-1/ledd/2).
+(3) Fakultetet selv fastsetter nøyaktig dato for start og avslutning av hvert semester for studieprogrammene som er nevnt i [§ 4-1, andre ledd](for-2026-12-18-3088-forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md).
 
 ## § 10-2. Eksamensgebyr for privatister
 

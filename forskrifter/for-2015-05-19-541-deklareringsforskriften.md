@@ -130,7 +130,7 @@ Gebyret er kr 890,– for hvert av de 100 første deklareringspliktige kjemikali
 
 Samlet gebyr skal ikke overstige faktiske kostnader knyttet til myndighetenes kontroll med kjemikalier. Miljødirektoratet kan endre gebyrsatsene i samsvar med endringer i konsumprisindeksen i perioden 1. oktober til 30. september. Satsene skal avrundes til nærmeste 10 kr. Slik endring trer i kraft den påfølgende 1. januar.
 
-*Endret ved forskrifter [27 okt 2023 nr. 1825](https://lovdata.no/forskrift/2023-10-27-1825) (i kraft 1 jan 2024), [30 okt 2024 nr. 2920](https://lovdata.no/forskrift/2024-10-30-2920) (i kraft 1 jan 2025), [11 des 2025 nr. 2493](https://lovdata.no/forskrift/2025-12-11-2493) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 3138](https://lovdata.no/forskrift/2026-12-08-3138) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [27 okt 2023 nr. 1825](https://lovdata.no/forskrift/2023-10-27-1825) (i kraft 1 jan 2024), [30 okt 2024 nr. 2920](https://lovdata.no/forskrift/2024-10-30-2920) (i kraft 1 jan 2025), [11 des 2025 nr. 2493](https://lovdata.no/forskrift/2025-12-11-2493) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 3138](for-2026-12-08-3138-endr-i-deklareringsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 12. Innkreving og nedsettelse/frafall av gebyr
 

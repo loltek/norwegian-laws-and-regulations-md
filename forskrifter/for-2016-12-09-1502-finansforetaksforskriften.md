@@ -50,7 +50,7 @@ Foretak som driver finansieringsvirksomhet etter første ledd, pålegges opplysn
 
 [Finansforetaksloven § 3-7](../lover/lov-2015-04-10-17-finansforetaksloven.md) gjelder så langt den passer for foretak som driver finansieringsvirksomhet etter første ledd.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 1-6. Unntak for AutoPASS-utstedere
 
@@ -62,7 +62,7 @@ Foretak som driver finansieringsvirksomhet etter første ledd, pålegges opplysn
 
 [Finansforetaksloven § 3-7](../lover/lov-2015-04-10-17-finansforetaksloven.md) gjelder så langt den passer for AutoPASS-utstedere som driver finansieringsvirksomhet etter første ledd
 
-*Tilføyd ved forskrift [7 mai 2019 nr. 568](https://lovdata.no/forskrift/2019-05-07-568). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [7 mai 2019 nr. 568](https://lovdata.no/forskrift/2019-05-07-568). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 1-7. Unntak for visse typer betalingstjenester
 
@@ -123,7 +123,7 @@ E-pengetoken som definert i forordning [(EU) 2023/1114](https://lovdata.no/eu/32
 
 [Finansforetaksloven § 6-2](../lover/lov-2015-04-10-17-finansforetaksloven.md) tredje ledd, § 6-4 fjerde ledd, § 12-10, § 13-5 annet ledd og § 13-6 annet til syvende ledd, samt § 6-1 siste ledd i forskriften her gjelder ikke for betalingsforetak.
 
-*Endret ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 2-1a. Krav til ansvarsforsikring for betalingsfullmektiger
 
@@ -175,7 +175,7 @@ Betalingsforetak som driver andre forretningsaktiviteter enn betalingstjenester 
 
 [Finansforetaksloven § 12-10](../lover/lov-2015-04-10-17-finansforetaksloven.md), [§ 13-5](../lover/lov-2015-04-10-17-finansforetaksloven.md) annet ledd og [§ 13-6](../lover/lov-2015-04-10-17-finansforetaksloven.md) annet til syvende ledd gjelder ikke for e-pengeforetak.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 2-8. Bruk av agenter
 
@@ -379,7 +379,7 @@ Finansforetaket skal gi Finanstilsynet melding ved skifte av leder for nøkkelfu
 
 Finansforetak skal gi melding til Finanstilsynet når personer som nevnt i [finansforetaksloven § 3-1](../lover/lov-2015-04-10-17-finansforetaksloven.md) fjerde ledd er skiftet ut fordi de ikke lenger oppfyller egnethetskravene.
 
-***Oppheves** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Oppheves** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 3-2. Tilleggskrav til søknad om tillatelse som betalingsforetak og e-pengeforetak
 
@@ -394,7 +394,7 @@ f. En beskrivelse av foretakets kontroll med eventuelle agenter og filialer, jf.
 
 Denne bestemmelsen gjelder ikke for søknad om begrenset tillatelse som betalingsforetak.
 
-*Tilføyd ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019, se endringen for overgangsregler), endret ved forskrift [20 aug 2026 nr. 1657](https://lovdata.no/forskrift/2026-08-20-1657) (i kraft 1 sep 2026). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019, se endringen for overgangsregler), endret ved forskrift [20 aug 2026 nr. 1657](https://lovdata.no/forskrift/2026-08-20-1657) (i kraft 1 sep 2026). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 3-3. Gjennomføring av forordning
 
@@ -402,7 +402,7 @@ Denne bestemmelsen gjelder ikke for søknad om begrenset tillatelse som betaling
 
 [EØS-avtalen vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9) forordning [(EU) 2019/411](https://lovdata.no/eu/32019r0411) om supplerende regler til europaparlamentets- og rådsdirektiv [(EU) 2015/2366](https://lovdata.no/eu/32015l2366) hva gjelder tekniske reguleringsstandarder som fastsetter tekniske krav til utvikling, drift og vedlikehold av det elektroniske sentrale registeret og om adgang til informasjon fra dette gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-*Tilføyd ved forskrift [19 april 2023 nr. 514](https://lovdata.no/forskrift/2023-04-19-514) (i kraft 20 april 2023), endret ved forskrift [19 april 2023 nr. 516](https://lovdata.no/forskrift/2023-04-19-516) (i kraft 20 april 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [19 april 2023 nr. 514](https://lovdata.no/forskrift/2023-04-19-514) (i kraft 20 april 2023), endret ved forskrift [19 april 2023 nr. 516](https://lovdata.no/forskrift/2023-04-19-516) (i kraft 20 april 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 4. Norske finansforetaks virksomhet i annen EØS-stat
 
@@ -496,7 +496,7 @@ Distribusjon og innløsning av elektroniske penger kan skje gjennom fysiske elle
 
 ## Kapittel 5. Utenlandske foretaks virksomhet her i riket
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 5-1. Gjenforsikringsvirksomhet
 
@@ -542,7 +542,7 @@ Melding om betalingsforetak eller e-pengeforetak som skal drive grensekryssende 
 
 Melding om agent for betalingsforetak eller e-pengeforetak skal inneholde informasjon som angitt i [finansforetaksforskriften § 4-5](for-2016-12-09-1502-finansforetaksforskriften.md). Internkontrollordning som angitt i [§ 4-5](for-2016-12-09-1502-finansforetaksforskriften.md) annet ledd bokstav b skal oppdateres fortløpende, og det skal uten ugrunnet opphold gis melding til Finanstilsynet ved vesentlige endringer. Dersom Finanstilsynet har innvendinger mot foretakets bruk av agenten, kan Finanstilsynet melde fra til hjemstaten om dette. Agenten kan starte opp virksomhet når den er registrert i hjemstatens nasjonale register.
 
-*Endret ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019). **Oppheves** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019). **Oppheves** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 5-9. Gjennomføring av forordning
 
@@ -550,15 +550,15 @@ Melding om agent for betalingsforetak eller e-pengeforetak skal inneholde inform
 
 Første ledd er ikke til hinder for at Finanstilsynet kan kreve at det utpekes sentralt kontaktpunkt etter [hvitvaskingsforskriften § 7-2](for-2018-09-14-1324-hvitvaskingsforskriften.md).
 
-*Tilføyd ved forskrift [27 april 2023 nr. 626](https://lovdata.no/forskrift/2023-04-27-626) (i kraft 28 april 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [27 april 2023 nr. 626](https://lovdata.no/forskrift/2023-04-27-626) (i kraft 28 april 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### Del II. Utenlandske kredittinstitusjoner mv.
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### Del III. Betalingsforetak og e-pengeforetak
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 6. Kontroll med eiere av kvalifiserte eierandeler i finansforetak
 
@@ -589,19 +589,19 @@ Finanstilsynet skal omgående skriftlig bekrefte at melding om erverv av kvalifi
 
 I saker som skal avgjøres av Finansdepartementet, skal Finanstilsynet ha avgitt sin tilrådning innen førti arbeidsdager etter at Finanstilsynet har bekreftet å ha mottatt melding som nevnt i første ledd, med mindre annet bestemmes av departementet.
 
-***Endres** ved forskrift [7 des 2026 nr. 2689](for-2026-12-07-2689-endr-i-verdipapirforskriften-og-finansforetaksforskriften.md) (i kraft 1 jan 2027). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [7 des 2026 nr. 2689](for-2026-12-07-2689-endr-i-verdipapirforskriften-og-finansforetaksforskriften.md) (i kraft 1 jan 2027). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 6-2. Erverver fra annen stat i Det europeisk økonomiske samarbeidsområde
 
 Dersom erververen er en bank, et kredittforetak, forsikringsforetak, verdipapirforetak, forvaltningsselskap for verdipapirfond eller forvalter av alternative investeringsfond med tillatelse i en annen EØS-stat, skal Finanstilsynet konsultere myndighetene i foretakets hjemstat. Det samme gjelder dersom erververen er morselskap for slikt foretak med tillatelse i en annen EØS-stat eller en fysisk eller juridisk person som kontrollerer et foretak med tillatelse i en annen EØS-stat.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 6-3. Avhendelse av kvalifiserte eierandeler
 
 I melding om avhendelse av kvalifisert eierandel på annen måte enn over børs, skal avhender oppgi erververs navn, adresse og organisasjons- eller fødselsnummer.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 6-4. Meldeplikt for finansforetak om nye eiere mv.
 
@@ -611,13 +611,13 @@ Finansforetak som har aksjer eller egenkapitalbevis notert på et regulert marke
 
 Oversikten etter første og andre ledd skal inneholde eiernes navn, adresse og organisasjons- eller fødselsnummer. Eierandelens størrelse skal framgå av oversikten.
 
-*Endret ved forskrift [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 6-5. Meldeplikt for foretak som eier kvalifiserte eierandeler i finansforetak
 
 Foretak som eier kvalifiserte eierandeler i et finansforetak, skal snarest gi Finanstilsynet melding om endringer i foretakets styre eller daglig ledelse og om nye eiere av kvalifiserte eierandeler i foretaket som foretaket kjenner. Endringen skal inneholde de aktuelle personenes fulle navn, adresse og organisasjons- eller fødselsnummer.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 7. Etablering av finansforetak
 
@@ -699,13 +699,13 @@ hvor valgkomiteens forslag er lagt frem til gjennomsyn.
 
 I foretak som ikke har internrevisjon, skal revisor gi en årlig bekreftelse til styret om risikostyringen og internkontrollen.
 
-*Endret ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 8-4. Unntak fra adgang til å vedtektsfeste at det samlede styret i foretaket skal fungere som foretakets revisjonsutvalg
 
 Finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital høyere enn 20 milliarder kroner, kan ikke fastsette i vedtektene at det samlede styret i foretaket skal fungere som foretakets revisjonsutvalg, med mindre unntakene i [finansforetaksloven § 8-18](../lover/lov-2015-04-10-17-finansforetaksloven.md) annet ledd kommer til anvendelse.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 8-5. Valgkomité
 
@@ -719,7 +719,7 @@ Første ledd gjelder ikke finansforetak som er datterforetak i finanskonsern.
 
 [Allmennaksjeloven § 8-2](../lover/lov-1997-06-13-45-allmennaksjeloven.md) annet ledd gjelder tilsvarende for finansforetak som ikke er organisert som aksjeselskap eller allmennaksjeselskap.
 
-*Tilføyd ved forskrift [24 feb 2021 nr. 539](https://lovdata.no/forskrift/2021-02-24-539) (i kraft 1 mars 2021). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [24 feb 2021 nr. 539](https://lovdata.no/forskrift/2021-02-24-539) (i kraft 1 mars 2021). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 9. Tillitsvalgte og ansatte
 
@@ -742,7 +742,7 @@ Finanstilsynet kan ved enkeltvedtak tillate at styremedlemmer kan inneha inntil 
 
 Foretakets styre skal inneha tilstrekkelig kunnskap og erfaring til å kunne forstå foretakets virksomhet, herunder risikofaktorer forbundet med virksomheten. Styremedlemmer skal kunne vurdere, utfordre og føre tilsyn med de beslutningene som treffes av foretakets daglige ledelse.
 
-*Endret ved forskrifter [5 mai 2017 nr. 544](https://lovdata.no/forskrift/2017-05-05-544), [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Oppheves** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [5 mai 2017 nr. 544](https://lovdata.no/forskrift/2017-05-05-544), [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Oppheves** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 10. Egenkapital
 
@@ -772,7 +772,7 @@ Eventuelle goodwillposter skal trekkes fra i beregningen av bokført verdi per e
 
 ### § 10-3. Beslutning om utbytte i finansforetak som ikke er organisert som aksjeselskap eller allmennaksjeselskap
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### Del I. Obligasjoner med fortrinnsrett
 
@@ -1031,7 +1031,7 @@ Finanstilsynet skal innhente samtykke til overdragelsen fra tilsynsmyndigheten i
 
 Ved overdragelse til forsikringsforetak etablert utenfor EØS-området skal Finanstilsynet innhente bekreftelse fra tilsynsmyndigheten til overtakende foretak om at overdragelsen ikke er i strid med lovgivningen i denne staten, samt at tilsynsmyndigheten samtykker i overdragelsen.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 12-2. Plikter overfor forsikringstakere i porteføljen som overdras
 
@@ -1041,7 +1041,7 @@ Forsikringstakerne har rett til å si opp forsikringsavtalen innen fire uker ett
 
 Dersom informasjonsplikten ikke oppfylles, eller blir oppfylt senere enn fire uker før overdragelsen skal gjennomføres, har forsikringstaker oppsigelsesrett i fire uker etter vedkommende burde kjent til overdragelsen og adgangen til å si opp avtalen.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 12-3. Overdragelse av pensjonsordning fra pensjonsforetak i annen EØS-stat til norsk pensjonsforetak
 
@@ -1061,7 +1061,7 @@ Finanstilsynet skal treffe vedtak innen tre måneder etter at det har mottatt fu
 
 Ved overdragelse av pensjonsordning som er underlagt lovgivningen i en annen EØS-stat, kan virksomheten starte syv uker etter at tillatelsen er gitt, eller på et tidligere tidspunkt hvis pensjonsforetaket har mottatt opplysninger om lovgivningen som gjelder for pensjonsordningen.
 
-*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 12-4. Krav til søknad
 
@@ -1075,7 +1075,7 @@ e. navn på arbeidsgiverforetaket og adressen til arbeidsgiverforetakets hovedko
 f. dokumentasjon fra pensjonsforetaket som pensjonsordningen overdras fra om at arbeidsgiverforetaket og et flertall av medlemmene har gitt forhåndsgodkjennelse til overdragelsen etter lovgivningen som gjelder for pensjonsordningen,
 g. opplysninger om relevant lovgivning som gjelder for pensjonsordningen.
 
-*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 12-5. Overdragelse av pensjonsordning fra norsk pensjonsforetak til pensjonsforetak i annen EØS-stat
 
@@ -1087,17 +1087,17 @@ a. de langsiktige interessene til eventuelle gjenværende medlemmer og forsikred
 b. medlemmenes eller de forsikredes individuelle rettigheter ikke er de samme etter overdragelsen,
 c. eiendelene som skal overdras ikke er tilstrekkelige og hensiktsmessige til å dekke forpliktelsene som overdras.
 
-*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 12-6. Overdragelser av porteføljer av individuelle kontrakter
 
 Bestemmelsene i § 12-3 til § 12-5 gjelder tilsvarende for overdragelse av portefølje av individuelle kontrakter utgått fra kollektive pensjonsordninger tegnet etter reglene i [foretakspensjonsloven](../lover/lov-2000-03-24-16-foretakspensjonsloven.md), [innskuddspensjonsloven](../lover/lov-2000-11-24-81-innskuddspensjonsloven.md) eller [tjenestepensjonsloven](../lover/lov-2013-12-13-106-tjenestepensjonsloven.md) og porteføljer av kontrakter som omfattes av pensjonsforetakets konsesjon.
 
-*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 12-7. Overdragelse av porteføljer av individuelle kontrakter
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 13. Krav til virksomheten i finansforetak
 
@@ -1111,7 +1111,7 @@ a. finansforetak som er heleid datterforetak i finanskonsern hvor morselskapet h
 b. kredittforetak som utsteder obligasjoner med fortrinnsrett
 c. finansieringsforetak som ikke har aksjer eller egenkapitalbevis notert på regulert marked, eller utestående obligasjoner eller sertifikater med samlet pålydende på 100 millioner euro eller mer.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 13-2. Risikoutvalgets oppgaver
 
@@ -1123,7 +1123,7 @@ c. minst årlig gjennomgå foretakets risikopolicyer,
 d. overvåke at foretakets risikopolicyer følges,
 e. vurdere om prisingen av foretakets produkter tar hensyn til foretakets forretningsmodell og risikostrategi.
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 13-3. Sikring av betalingsmidler i betalingsforetak og e-pengeforetak
 
@@ -1182,7 +1182,7 @@ Pensjonsforetak kan inkludere informasjon etter [finansforetaksloven § 13-23](.
 
 ### § 13-8. Behandling av meldinger om erverv som omfattes av finansforetaksloven § 13-11a
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 14. Kapital- og soliditetskrav
 
@@ -1196,7 +1196,7 @@ Holdingforetak i forsikringskonsern skal innen 15. februar hvert år rapportere 
 
 Finanstilsynet kan bestemme at første og annet ledd også skal gjelde holdingforetak i finanskonsern som er unntatt fra kapitalkravsregler for banker mv. etter CRR artikkel 15.
 
-*Endret ved forskrift [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### Del II. Kapitalkrav for betalingsforetak og e-pengeforetak
 
@@ -1263,13 +1263,13 @@ Faktoren k som skal benyttes etter første ledd bokstav b og c, skal være
 a. 0,5 i de tilfeller der foretaket bare yter de betalingstjenestene som er oppført i [finansavtaleloven § 11](https://lovdata.no/lov/1999-06-25-46/§11) første ledd bokstav d,
 b. 1,0 i de tilfeller der foretaket yter de betalingstjenestene som er oppført i [finansavtaleloven § 11](https://lovdata.no/lov/1999-06-25-46/§11) første ledd bokstav a-c.
 
-*Endret ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 feb 2019 nr. 147](https://lovdata.no/forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 15. Godtgjørelsesordninger i finansforetak
 
 ### Del I. Godtgjørelsesordninger for kredittinstitusjoner og verdipapirforetak
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 15-1. Virkeområde og generelle krav til godtgjørelsesordninger
 
@@ -1291,7 +1291,7 @@ g. godtgjørelsesordningen skal skille klart mellom kriteriene for å fastsette 
    a. den faste godtgjørelsen primært fastsettes på bakgrunn av relevant erfaring og avtalte arbeids- og ansvarsoppgaver, og
    b. den variable godtgjørelsen gjenspeiler bærekraftige og risikotilpassede prestasjoner, samt prestasjoner utover det som kreves for å oppfylle avtalte arbeids- og ansvarsoppgaver.
 
-*Endret ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 15-2. Ansatte med vesentlig innvirkning på foretakets risikoprofil
 
@@ -1303,7 +1303,7 @@ c. ansatte som har rett til en betydelig godtgjørelse i det forutgående regnsk
    i. samlet godtgjørelse til den ansatte er lik eller høyere enn 500 000 euro, og er lik eller høyere enn gjennomsnittlig godtgjørelse til personer som nevnt i bokstav a, og
    ii. den ansatte utfører arbeid i en vesentlig forretningsenhet og arbeidets art har vesentlig innflytelse på forretningsenhetens risikoprofil.
 
-*Endret ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 15-3. Godtgjørelsesutvalg
 
@@ -1311,7 +1311,7 @@ Foretak som ikke er mindre og ikke-komplekse etter [CRR/CRD IV-forskriften § 2a
 
 Godtgjørelsesutvalget skal forberede alle beslutninger om godtgjørelse som skal treffes av styret. Leder og medlemmer av godtgjørelsesutvalget skal bestå av medlemmer av styret som ikke deltar i den daglige ledelsen av det aktuelle foretaket. I foretak der ansatte inngår i styret etter [finansforetaksloven § 8-4](../lover/lov-2015-04-10-17-finansforetaksloven.md), skal godtgjørelsesutvalget ha én eller flere representanter for de ansatte. Godtgjørelsesutvalget skal ved saksforberedelsen ta hensyn til de langsiktige interessene til aksje- eller egenkapitalbeviseiere, investorer og andre interessenter i foretaket, og til allmenhetens interesser. Finanstilsynet kan tillate ett felles godtgjørelsesutvalg for foretak i samme konsern.
 
-*Endret ved forskrifter [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 15-4. Krav til variabel godtgjørelse
 
@@ -1358,7 +1358,7 @@ Ansatte med vesentlig innvirkning på foretakets risikoprofil skal ikke ha avtal
 
 Variabel godtgjørelse skal ikke utbetales gjennom eierandeler i tilknyttede selskaper (indre selskap), eller gjennom andre finansielle ordninger eller metoder som innebærer en omgåelse av reglene om godtgjørelse i [finansforetaksloven kapittel 15](../lover/lov-2015-04-10-17-finansforetaksloven.md) og forskriften her eller av CRR, jf. [CRR/CRD IV-forskriften § 2](for-2014-08-22-1097-crr-crd-forskriften.md) første ledd.
 
-*Endret ved forskrifter [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 15-5. Delvis unntak fra § 15-4 for visse foretak og grupper av ansatte
 
@@ -1370,11 +1370,11 @@ Finanstilsynet kan i enkeltvedtak senke terskelverdien på 5 milliarder euro som
 
 For ansatte med vesentlig innvirkning foretakets risikoprofil med en årlig variabel godtgjørelse på inntil 20 000 euro og som ikke utgjør mer enn en tredjedel av den ansattes samlede årlige godtgjørelse, gjelder ikke [§ 15-4](for-2016-12-09-1502-finansforetaksforskriften.md) trettende og fjortende ledd, og sekstende ledd annet og tredje punktum.
 
-*Endret ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 15-5a. Unntak for enkelte datterforetak
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 15-6. Særregler for foretak som mottar statlig støtte
 
@@ -1674,7 +1674,7 @@ Med forsikringskonsern menes et finanskonsern som utelukkende består av forsikr
 
 Finanstilsynet kan bestemme at første ledd også skal gjelde holdingforetak i finanskonsern som er unntatt fra kapitalkravsregler for banker mv. etter CRR artikkel 15.
 
-*Endret ved forskrift [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Endret ved forskrift [19 des 2019 nr. 2111](https://lovdata.no/forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 17-2. Eierforetak som morselskap til et finansforetak
 
@@ -2078,7 +2078,7 @@ Finanstilsynet kan bestemme at krav etter annet ledd også skal gjelde for krise
 
 Finanstilsynet skal som hovedregel ikke fastsette et minstekrav utover tapsabsorberingsbeløpet etter [§ 20-5](for-2016-12-09-1502-finansforetaksforskriften.md) for et foretak som etter krisetiltaksplanen skal avvikles (avviklingsforetak). Finanstilsynet kan i enkelttilfeller likevel fastsette minstekrav utover tapsabsorberingsbeløpet etter [§ 20-5](for-2016-12-09-1502-finansforetaksforskriften.md), og skal i vurderingen av om et slikt krav kan rettferdiggjøres ta hensyn til virkningen på finansiell stabilitet, herunder hensynet til innskuddsgarantiordningens finansielle kapasitet og risikoen for smitte til det øvrige finansielle systemet.
 
-*Tilføyd ved forskrift [19 des 2018 nr. 2144](https://lovdata.no/forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrifter [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [30 nov 2026 nr. 2588](https://lovdata.no/forskrift/2026-11-30-2588) (i kraft 1 des 2026). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [19 des 2018 nr. 2144](https://lovdata.no/forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrifter [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [30 nov 2026 nr. 2588](https://lovdata.no/forskrift/2026-11-30-2588) (i kraft 1 des 2026). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 20-5. Tapsabsorberingsbeløp
 
@@ -2164,7 +2164,7 @@ c. gjelden overstiger ikke:
    i. summen av gjeld utstedt av foretak innen samme krisehåndteringskonsern og ansvarlig kapital utstedt etter [finansforetaksloven § 20-25](../lover/lov-2015-04-10-17-finansforetaksloven.md) bokstav a og b fratrukket
    ii. beløp fastsatt i samsvar med [finansforetaksforskriften § 20-9](for-2016-12-09-1502-finansforetaksforskriften.md) andre ledd.
 
-*Tilføyd ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022), endret ved forskrift [29 aug 2025 nr. 1755](https://lovdata.no/forskrift/2025-08-29-1755). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022), endret ved forskrift [29 aug 2025 nr. 1755](https://lovdata.no/forskrift/2025-08-29-1755). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 20-7b. Konvertibel gjeld for datterforetak
 
@@ -2179,7 +2179,7 @@ f. har avtalevilkår som hverken eksplisitt eller indirekte gir kreditor rett ti
 g. etter avtalevilkårene ikke gir innehaver rett til å kreve førtidig betaling av renter eller hovedstol, annet enn som ledd i insolvensbehandling eller oppløsning av datterforetaket, og
 h. er gjenstand for renteberegning som ikke påvirkes av datterforetakets eller morforetakets kredittvurdering.
 
-*Tilføyd ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 #### § 20-7c. Minstekrav til summen av ansvarlig kapital og konvertibel gjeld for datterforetak som ikke er krisehåndteringsenhet
 
@@ -2785,11 +2785,11 @@ Virkningene av reorganiserings- eller avviklingstiltak for en pågående rettssa
 
 ## Kapittel 22. Straff. Sanksjoner
 
-***Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 22-1. Øvre grense for tvangsmulkt og beregning av samlet årsomsetning
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 23. Ikrafttredelse og overgangsbestemmelser
 
@@ -2801,4 +2801,4 @@ Forskriften trer i kraft 1. januar 2017.
 
 ### § 23-2. (Opphevet)
 
-*Tilføyd ved forskrift [16 des 2016 nr. 1662](https://lovdata.no/forskrift/2016-12-16-1662) (i kraft 1 jan 2017), opphevet ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Tilføyes** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [16 des 2016 nr. 1662](https://lovdata.no/forskrift/2016-12-16-1662) (i kraft 1 jan 2017), opphevet ved forskrift [31 mai 2022 nr. 1009](https://lovdata.no/forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Tilføyes** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*

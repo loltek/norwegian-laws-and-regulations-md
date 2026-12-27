@@ -267,7 +267,7 @@ i. bidra til effektiv gjennomføring av risikostyringssystemet, særlig med hens
 
 (1) Forsikringsforetak skal gi særskilt melding til Finanstilsynet i tilfeller der personer som nevnt i [finansforetaksloven § 3-1](../lover/lov-2015-04-10-17-finansforetaksloven.md) fjerde ledd er skiftet ut fordi de ikke lenger oppfyller kravene til egnethet i loven [§ 3-5](../lover/lov-2015-04-10-17-finansforetaksloven.md).
 
-***Oppheves** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+***Oppheves** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 7. Kapitalkravstillegg
 

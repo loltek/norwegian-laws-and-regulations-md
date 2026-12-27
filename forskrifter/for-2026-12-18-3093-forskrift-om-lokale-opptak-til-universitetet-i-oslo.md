@@ -69,7 +69,7 @@ e. videreutdanninger.
 
 (1) All utdanning, praksis og andre forhold som skal gi grunnlag for opptak skal på fastsatt måte være dokumentert før søknadsfristens utløp.
 
-(2) Søkere som avslutter utdanning som skal gi grunnlag for opptak etter søknadsfristens utløp, må sende inn foreløpig dokumentasjon innen søknadsfristen. Søkerne skal på fastsatt måte og innen fastsatt frist sende inn endelig dokumentasjon. Jf. også [§ 9](https://lovdata.no/forskrift/2026-12-18-3093/§9).
+(2) Søkere som avslutter utdanning som skal gi grunnlag for opptak etter søknadsfristens utløp, må sende inn foreløpig dokumentasjon innen søknadsfristen. Søkerne skal på fastsatt måte og innen fastsatt frist sende inn endelig dokumentasjon. Jf. også [§ 9](for-2026-12-18-3093-forskrift-om-lokale-opptak-til-universitetet-i-oslo.md).
 
 (3) Søkere som ikke kan vise fram originaldokumentasjon ved forespørsel, vil få avslag på søknad om opptak.
 
@@ -81,7 +81,7 @@ e. videreutdanninger.
 
 (1) For opptak til halvannet- og toårige masterprogram kreves det en fullført norsk bachelorgrad eller tilsvarende fullført utdanningsløp, jf. [universitets- og høyskoleforskriften § 2-6](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md) og [§ 2-10](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md).
 
-(2) Grunnutdanningen skal dekke krav til faglig fordypning på minimum 80 studiepoeng, jf. [universitets- og høyskoleforskriften § 2-6](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md) og [§ 2-10](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md). Fakultetet kan fastsette krav til den faglige fordypningens innhold og omfang i programbeskrivelsen. Vektet karaktergjennomsnitt i den faglige fordypningen skal være minst C (norsk bokstavkarakterskala) eller tilsvarende, jf. [§ 4-2](https://lovdata.no/forskrift/2026-12-18-3093/§4-2).
+(2) Grunnutdanningen skal dekke krav til faglig fordypning på minimum 80 studiepoeng, jf. [universitets- og høyskoleforskriften § 2-6](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md) og [§ 2-10](for-2024-06-28-1392-universitets-og-hoyskoleforskriften.md). Fakultetet kan fastsette krav til den faglige fordypningens innhold og omfang i programbeskrivelsen. Vektet karaktergjennomsnitt i den faglige fordypningen skal være minst C (norsk bokstavkarakterskala) eller tilsvarende, jf. [§ 4-2](for-2026-12-18-3093-forskrift-om-lokale-opptak-til-universitetet-i-oslo.md).
 
 (3) Dersom en søker ikke dekker kravet til faglig fordypning eller kravet til vektet karaktergjennomsnitt på bakgrunn av bacheloremner, kan søkeren bruke masteremner til å dekke disse kravene. Emner som brukes i opptaksgrunnlaget til et masterprogram kan ikke godkjennes som del av det samme masterprogrammet.
 
@@ -109,7 +109,7 @@ e. videreutdanninger.
 
 ## § 4-3. Rangering av søkere
 
-(1) Dersom det er flere kvalifiserte søkere enn antall plasser, skal søkerne rangeres. Kvalifiserte søkere får en poengsum basert på vektet karaktergjennomsnitt for emnene som inngår i kravet til faglig fordypning samt eventuelle tilleggspoeng, jf. [§ 4-2](https://lovdata.no/forskrift/2026-12-18-3093/§4-2). Søkere med høy poengsum rangeres foran søkere med lav poengsum.
+(1) Dersom det er flere kvalifiserte søkere enn antall plasser, skal søkerne rangeres. Kvalifiserte søkere får en poengsum basert på vektet karaktergjennomsnitt for emnene som inngår i kravet til faglig fordypning samt eventuelle tilleggspoeng, jf. [§ 4-2](for-2026-12-18-3093-forskrift-om-lokale-opptak-til-universitetet-i-oslo.md). Søkere med høy poengsum rangeres foran søkere med lav poengsum.
 
 (2) Kvalifiserte søkere som ikke kan poengberegnes, skal rangeres i forhold til poengberegnede søkere ved hjelp av en individuell skjønnsmessig vurdering. For å få tilbud om opptak kreves det likeverdige ferdigheter og kunnskaper med søkere som får tilbud om opptak etter rangering på grunnlag av poengberegning.
 
@@ -124,7 +124,7 @@ b. Underrepresentert kjønn.
 
 (1) Dersom det er færre kvalifiserte søkere enn studieplasser til et masterprogram, kan det gis betinget opptak til søkere som mangler inntil 20 studiepoeng av grunnutdanningen og/eller den faglige fordypningen. Betinget opptak gis bare til søkere som har generell studiekompetanse. Fakultetet kan fastsette bruk av betinget opptak i programbeskrivelsen.
 
-(2) Ved betinget opptak settes manglende eksamener til laveste bestått-karakter (E) ved beregning av karaktergjennomsnitt, jf. [§ 4-2](https://lovdata.no/forskrift/2026-12-18-3093/§4-2).
+(2) Ved betinget opptak settes manglende eksamener til laveste bestått-karakter (E) ved beregning av karaktergjennomsnitt, jf. [§ 4-2](for-2026-12-18-3093-forskrift-om-lokale-opptak-til-universitetet-i-oslo.md).
 
 (3) Ved betinget opptak skal manglende eksamener avlegges og bestås senest innen 1 år. Hvis kravet ikke oppfylles, mister studenten studieplassen.
 
@@ -144,7 +144,7 @@ b. Underrepresentert kjønn.
 
 ## § 5-2. Beregning av karaktergjennomsnitt
 
-Beregning av karaktergjennomsnitt skal gjøres på samme måte som for halvannet- og toårige masterprogram, jf. [§ 4-2](https://lovdata.no/forskrift/2026-12-18-3093/§4-2).
+Beregning av karaktergjennomsnitt skal gjøres på samme måte som for halvannet- og toårige masterprogram, jf. [§ 4-2](for-2026-12-18-3093-forskrift-om-lokale-opptak-til-universitetet-i-oslo.md).
 
 ## § 5-3. Rangering av søkere
 
@@ -209,4 +209,4 @@ b. Graduate Management Admission Test (GMAT) med minst 600 poeng.
 
 (3) Rektor kan etter en nærmere vurdering fravike bestemmelsene i denne forskriften ved inngåelse av samarbeidsavtale om felles- eller dobbelgrad.
 
-(4) Forskriften trer i kraft umiddelbart. Samtidig oppheves [forskrift 12. februar 2014 nr. 130 om lokale opptak til Universitetet i Oslo](for-2014-02-12-130-forskrift-om-lokale-opptak-til-uio.md).
+(4) Forskriften trer i kraft umiddelbart. Samtidig oppheves [forskrift 12. februar 2014 nr. 130 om lokale opptak til Universitetet i Oslo](https://lovdata.no/forskrift/2014-02-12-130).

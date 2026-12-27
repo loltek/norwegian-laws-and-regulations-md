@@ -36,7 +36,7 @@ c. militær transport av eksplosive stoffer og gjenstander i klasse 1, samt tran
 d. politiets transport av farlig gods ved kontroll og annen myndighetsutøvelse
 e. tollvesenets transport av farlig gods ved kontroll og annen myndighetsutøvelse.
 
-*Endret ved [forskrifter 14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](https://lovdata.no/forskrift/2026-12-21-3147) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](for-2026-12-21-3147-forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods.md) (i kraft 1 jan 2027).*
 
 ### § 3. Definisjoner
 
@@ -69,7 +69,7 @@ klasser:
 
 *Tom, ikke rengjort tank* – tank, inklusiv stasjonær tank, som inneholder mindre væske eller gass i væskefase enn 15 prosent av tankens volum, og maksimalt 1500 kg.
 
-*Endret ved [forskrifter 13 jan 2014 nr. 26](https://lovdata.no/forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](https://lovdata.no/forskrift/2026-12-21-3147) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 13 jan 2014 nr. 26](https://lovdata.no/forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](https://lovdata.no/forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](https://lovdata.no/forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](for-2026-12-21-3147-forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 2 – Alminnelige bestemmelser
 

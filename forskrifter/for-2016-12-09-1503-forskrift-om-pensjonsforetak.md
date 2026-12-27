@@ -373,7 +373,7 @@ Aktuarfunksjonen skal også påse at tilordning av avkastning og overskudd ved f
 
 Finanstilsynet kan ved enkeltvedtak unnta pensjonsforetak som forvalter pensjonsordninger med færre enn 100 medlemmer fra kravet om uavhengig kontrollfunksjon for internrevisjon i [finansforetaksloven § 8-16](../lover/lov-2015-04-10-17-finansforetaksloven.md) og [§ 13-5](../lover/lov-2015-04-10-17-finansforetaksloven.md) annet ledd og forskrifter om internrevisjonsfunksjon gitt i medhold av bestemmelsene.
 
-*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](https://lovdata.no/forskrift/2026-12-18-3087) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 28. Egenvurdering av risiko
 
