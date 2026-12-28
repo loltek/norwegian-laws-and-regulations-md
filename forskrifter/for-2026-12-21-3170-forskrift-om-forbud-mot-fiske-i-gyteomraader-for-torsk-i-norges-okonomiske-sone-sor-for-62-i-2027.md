@@ -28,7 +28,7 @@ Det er forbudt å fiske i Norges økonomiske sone i følgende avgrensede område
 
 ## § 3. Unntak
 
-Forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-21-3170/§2) gjelder ikke fiske med ringnot eller pelagisk trål.
+Forbudet i [§ 2](for-2026-12-21-3170-forskrift-om-forbud-mot-fiske-i-gyteomraader-for-torsk-i-norges-okonomiske-sone-sor-for-62-i-2027.md) gjelder ikke fiske med ringnot eller pelagisk trål.
 
 ## § 4. Bemyndigelse
 

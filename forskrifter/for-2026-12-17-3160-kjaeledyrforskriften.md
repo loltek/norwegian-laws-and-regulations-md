@@ -40,11 +40,11 @@ Forordning [(EU) 2026/636](https://lovdata.no/eu/32026r0636) som fastsetter list
 
 Hunder, katter og ildere som kun forflyttes mellom Norge og Sverige trenger ikke å være vaksinert mot rabies.
 
-Unntaket i første ledd gjelder ikke for forflytning av hunder, katter og ildre med ukjent bakgrunn, herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende, som ikke oppfyller kravene i [§ 8](https://lovdata.no/forskrift/2026-12-17-3160/§8).
+Unntaket i første ledd gjelder ikke for forflytning av hunder, katter og ildre med ukjent bakgrunn, herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende, som ikke oppfyller kravene i [§ 8](for-2026-12-17-3160-kjaeledyrforskriften.md).
 
 ## § 7. Avsluttende behandling mot revens dvergbendelorm ved bruk av 28-dagers unntaket
 
-Unntaket i forordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131) artikkel 10 nr. 2, som gjennomført i [§ 3](https://lovdata.no/forskrift/2026-12-17-3160/§3), om regelmessig behandling mot revens dvergbendelorm med et intervall som ikke overstiger 28 dager gjelder for forflytning av hunder til Norge fra andre EØS-stater.
+Unntaket i forordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131) artikkel 10 nr. 2, som gjennomført i [§ 3](for-2026-12-17-3160-kjaeledyrforskriften.md), om regelmessig behandling mot revens dvergbendelorm med et intervall som ikke overstiger 28 dager gjelder for forflytning av hunder til Norge fra andre EØS-stater.
 
 Når behandlingsregimet beskrevet i første ledd avsluttes, skal den siste behandlingen gis i Norge etter siste innreise.
 
@@ -114,7 +114,7 @@ c. Når det gjelder forflytning fra et tredjeland, at dyrene kommer fra et land 
 
 Ikke-kommersiell forflytning til Norge av kjæledyr fra tredjestater eller territorier skal skje over Oslo Lufthavn eller Storskog. Ikke-kommersiell forflytning av kjæledyr fra Svalbard kan i tillegg skje over Tromsø Lufthavn, Tromsø Havn og Bodø Havn.
 
-Unntatt fra kravet i første ledd er forflytning av hunder, katter, ildere og fugler fra tredjestater eller territorier på listen i [§ 5](https://lovdata.no/forskrift/2026-12-17-3160/§5), jf. forordning [(EU) 2026/636](https://lovdata.no/eu/32026r0636) vedlegg I og vedlegg III.
+Unntatt fra kravet i første ledd er forflytning av hunder, katter, ildere og fugler fra tredjestater eller territorier på listen i [§ 5](for-2026-12-17-3160-kjaeledyrforskriften.md), jf. forordning [(EU) 2026/636](https://lovdata.no/eu/32026r0636) vedlegg I og vedlegg III.
 
 ## § 14. Tiltak, tilsyn og vedtak
 
@@ -130,7 +130,7 @@ Mattilsynet kan i særskilte tilfelle dispensere fra bestemmelsene i denne forsk
 
 ## § 17. Ikrafttredelse
 
-Denne forskriften trer i kraft straks. Fra samme tidspunkt oppheves [forskrift 19. mai 2016 nr. 542 om ikke-kommersiell forflytning av kjæledyr](for-2016-05-19-542-kjaeledyrforskriften.md).
+Denne forskriften trer i kraft straks. Fra samme tidspunkt oppheves [forskrift 19. mai 2016 nr. 542 om ikke-kommersiell forflytning av kjæledyr](https://lovdata.no/forskrift/2016-05-19-542).
 
 ## Vedlegg 1 Modell for identifikasjonsdokument for ikke-kommersiell forflytning av fem eller færre fugler til Norge fra EØS-stater, jf. kjæledyrforskriften § 9 / Model identification document for non-commercial movement of five or less birds into Norway from EEA-states, c.f the Norwegian Pets Regulation § 9
 

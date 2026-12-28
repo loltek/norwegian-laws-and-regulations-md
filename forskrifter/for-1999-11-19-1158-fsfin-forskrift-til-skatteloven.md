@@ -5730,7 +5730,7 @@ Den risikofrie renten ved fremføring av negativ grunnrenteinntekt, jf. [skattel
 
 ## Kapittel 20. Særregler om skattlegging av utenlandske arbeidstakere mv. (kildeskatteordning)
 
-*Tilføyd ved [forskrift 18 des 2018 nr. 2130](https://lovdata.no/forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](https://lovdata.no/forskrift/2023-12-18-2098) (tidligere kapittel 19). **Endres** ved forskrift [18 des 2026 nr. 3089](https://lovdata.no/forskrift/2026-12-18-3089) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 18 des 2018 nr. 2130](https://lovdata.no/forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](https://lovdata.no/forskrift/2023-12-18-2098) (tidligere kapittel 19). **Endres** ved forskrift [18 des 2026 nr. 3089](for-2026-12-18-3089-endr-i-fsfin-forskrift-til-skatteloven.md) (i kraft 1 jan 2027).*
 
 ### § 20-1. Anvendelsesområde
 
@@ -5778,7 +5778,7 @@ Har skattyter som blir bosatt i riket, jf. skatteloven 2-1, brutto kapitalinntek
 
 ## Kapittel 21. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
-*Endret ved [forskrifter 18 des 2018 nr. 2130](https://lovdata.no/forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), [18 des 2023 nr. 2098](https://lovdata.no/forskrift/2023-12-18-2098) (tidligere kapittel 20). **Endres** ved forskrift [18 des 2026 nr. 3089](https://lovdata.no/forskrift/2026-12-18-3089) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 18 des 2018 nr. 2130](https://lovdata.no/forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), [18 des 2023 nr. 2098](https://lovdata.no/forskrift/2023-12-18-2098) (tidligere kapittel 20). **Endres** ved forskrift [18 des 2026 nr. 3089](for-2026-12-18-3089-endr-i-fsfin-forskrift-til-skatteloven.md) (i kraft 1 jan 2027).*
 
 ### § 21-1. Ikrafttredelse
 

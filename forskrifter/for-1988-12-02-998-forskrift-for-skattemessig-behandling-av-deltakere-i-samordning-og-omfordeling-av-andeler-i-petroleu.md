@@ -35,7 +35,7 @@ For driftsmidler som avskrives etter saldometode, jf. [skatteloven § 14-40](../
 
 (2) Redusere akkumulerte avskrivninger og akkumulert friinntekt med de beløp som tilsvarer henholdsvis det som er avskrevet for meget, og det som er gitt for meget i friinntekt i tidligere år basert på grunnlagene etter samordningen eller omfordelingen. Reduksjonene som skal gjøres etter forrige punktum skal tillegges deltagernes respektive inntektsgrunnlag.
 
-(3) Inntektsføre ethvert vederlag som mottas i forbindelse med samordningen eller omfordelingen i den utstrekning det overstiger den reduksjon som gjøres i grunnlaget for avskrivninger etter [§ 2](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) nr. 1. Hvis det vederlag som mottas er lavere enn den reduksjon som gjøres i grunnlaget for avskrivninger etter [§ 2](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) nr. 1, skal differansen føres til utgift.
+(3) Inntektsføre ethvert vederlag som mottas i forbindelse med samordningen eller omfordelingen i den utstrekning det overstiger den reduksjon som gjøres i grunnlaget for avskrivninger etter [§ 2](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) nr. 1. Hvis det vederlag som mottas er lavere enn den reduksjon som gjøres i grunnlaget for avskrivninger etter [§ 2](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) nr. 1, skal differansen føres til utgift.
 
 *Endret ved [forskrift 9 des 2016 nr. 1493](https://lovdata.no/forskrift/2016-12-09-1493) (i kraft 1 jan 2017).*
 
@@ -49,13 +49,13 @@ For driftsmidler som avskrives etter saldometode, jf. [skatteloven § 14-40](../
 
 (2) Øke avskrivninger og friinntekt med beløp som tilsvarer henholdsvis det som er avskrevet for lite og det som er gitt for lite i friinntekt i tidligere år basert på grunnlagene etter samordningen eller omfordelingen.
 
-(3) Utgiftsføre ethvert vederlag som utredes i forbindelse med samordningen eller omfordelingen i den utstrekning det overstiger den økning som gjøres i grunnlaget for avskrivninger etter [§ 3](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) nr. 1. Hvis det vederlag som utredes er lavere enn den økning som gjøres i grunnlaget for avskrivninger etter [§ 3](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) nr. 1, skal differansen føres til inntekt.
+(3) Utgiftsføre ethvert vederlag som utredes i forbindelse med samordningen eller omfordelingen i den utstrekning det overstiger den økning som gjøres i grunnlaget for avskrivninger etter [§ 3](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) nr. 1. Hvis det vederlag som utredes er lavere enn den økning som gjøres i grunnlaget for avskrivninger etter [§ 3](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) nr. 1, skal differansen føres til inntekt.
 
 *Endret ved [forskrift 9 des 2016 nr. 1493](https://lovdata.no/forskrift/2016-12-09-1493) (i kraft 1 jan 2017).*
 
 ## § 4.
 
-Enhver samordning eller omfordeling som omfattes av [§ 1](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) skal gis skattemessig virkning som om den var foretatt 1. januar i det året samordningen eller omfordelingen er gjennomført. Friinntekt i året for samordningen eller omfordelingen beregnes likevel ut fra grunnlaget for friinntekt etter at samordningen eller omfordelingen er gjennomført.
+Enhver samordning eller omfordeling som omfattes av [§ 1](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) skal gis skattemessig virkning som om den var foretatt 1. januar i det året samordningen eller omfordelingen er gjennomført. Friinntekt i året for samordningen eller omfordelingen beregnes likevel ut fra grunnlaget for friinntekt etter at samordningen eller omfordelingen er gjennomført.
 
 ## § 5.
 
@@ -63,13 +63,13 @@ Beløp som skal utgiftsføres og inntektsføres etter disse forskriftene skal be
 
 ## § 6.
 
-Dersom en samordning eller omfordeling ikke omfattes av [§ 1](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md), kan deltakerne i fellesskap søke Finansdepartementet eller den det gir fullmakt, om at bestemmelsene i denne forskriften likevel skal gjøres gjeldende.
+Dersom en samordning eller omfordeling ikke omfattes av [§ 1](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md), kan deltakerne i fellesskap søke Finansdepartementet eller den det gir fullmakt, om at bestemmelsene i denne forskriften likevel skal gjøres gjeldende.
 
 ## § 7.
 
-Dersom samtlige deltakere i en samordning som nevnt i [§ 1](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) annet ledd er enige om at de ønsker en annen skattemessig behandling lagt til grunn enn det som følger av disse forskriftene, kan de samlet søke Finansdepartementet om at en konkret, alternativ løsning legges til grunn. Ved vurderingen av en slik søknad skal Finansdepartementet påse at den samlede skatteeffekten for samordningen ikke blir ufordelaktig for staten i forhold til om reglene i denne forskriften var lagt til grunn. Selskapene plikter å legge frem det materialet som blir ansett nødvendig for å ta stilling til søknaden på en ensartet måte for samtlige berørte selskaper i den aktuelle samordningen eller omfordelingen. Departementet kan sette vilkår for samtykket.
+Dersom samtlige deltakere i en samordning som nevnt i [§ 1](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) annet ledd er enige om at de ønsker en annen skattemessig behandling lagt til grunn enn det som følger av disse forskriftene, kan de samlet søke Finansdepartementet om at en konkret, alternativ løsning legges til grunn. Ved vurderingen av en slik søknad skal Finansdepartementet påse at den samlede skatteeffekten for samordningen ikke blir ufordelaktig for staten i forhold til om reglene i denne forskriften var lagt til grunn. Selskapene plikter å legge frem det materialet som blir ansett nødvendig for å ta stilling til søknaden på en ensartet måte for samtlige berørte selskaper i den aktuelle samordningen eller omfordelingen. Departementet kan sette vilkår for samtykket.
 
-Bestemmelsen i første ledd gjelder tilsvarende for de deltakerne som er undergitt norsk beskatning ved samordning eller omfordeling av andeler i petroleumsforekomster som nevnt i [§ 1](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) dersom forekomsten strekker seg over på et annet lands kontinentalsokkel.
+Bestemmelsen i første ledd gjelder tilsvarende for de deltakerne som er undergitt norsk beskatning ved samordning eller omfordeling av andeler i petroleumsforekomster som nevnt i [§ 1](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) dersom forekomsten strekker seg over på et annet lands kontinentalsokkel.
 
 Dersom departementet finner at en skattemessig løsning som det er søkt om samtykke til etter denne paragraf er så omfattende eller teknisk komplisert at det vil medføre vesentlige administrative eller tekniske problemer å vurdere, gjennomføre eller kontrollere de elementer løsningen består av, skal departementet ikke gi samtykke til løsningen.
 
@@ -77,7 +77,7 @@ Dersom departementet finner at en skattemessig løsning som det er søkt om samt
 
 ## § 8.
 
-De deltakerne som gjennomfører en samordning eller omfordeling etter bestemmelsene i denne forskriften skal, sammen eller hver for seg, overlevere et dokument til Finansdepartementet eller den det gir fullmakt som viser de regnskapsmessige og skattemessige effekter og endringer samordningen eller omfordelingen har medført, jf. [§ 2](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) og [§ 3](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md) i denne forskriften. Dokumentet skal overleveres senest samtidig med levering av skattemeldingen for det år samordningen eller omfordelingen er foretatt.
+De deltakerne som gjennomfører en samordning eller omfordeling etter bestemmelsene i denne forskriften skal, sammen eller hver for seg, overlevere et dokument til Finansdepartementet eller den det gir fullmakt som viser de regnskapsmessige og skattemessige effekter og endringer samordningen eller omfordelingen har medført, jf. [§ 2](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) og [§ 3](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md) i denne forskriften. Dokumentet skal overleveres senest samtidig med levering av skattemeldingen for det år samordningen eller omfordelingen er foretatt.
 
 Hver deltaker som gjennomfører en samordning eller omfordeling etter bestemmelsene i denne forskriften, skal levere et eksemplar av dokumentet som er nevnt i første ledd, i original eller kopi til Oljeskattekontoret, sammen med skattemeldingen for det år samordningen eller omfordelingen er foretatt.
 

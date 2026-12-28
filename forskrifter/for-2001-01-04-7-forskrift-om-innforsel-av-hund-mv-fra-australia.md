@@ -25,7 +25,7 @@ Formålet med denne forskrift er å forebygge spredning av virussjukdommene Hend
 
 ### § 2. Virkeområde
 
-Forskriften gjelder for hund, katt og flygehund fra Malaysia og flygehund og katt fra Australia. Forskriften gjelder i tillegg til [forskrift 20. februar 2004 nr. 464](https://lovdata.no/forskrift/2004-02-20-464) om dyrehelsemessige betingelser for import og eksport av levende dyr, sæd, egg og embryo og [forskrift 19. mai 2016 nr. 542](for-2016-05-19-542-kjaeledyrforskriften.md) om ikke- kommersiell forflytning av kjæledyr.
+Forskriften gjelder for hund, katt og flygehund fra Malaysia og flygehund og katt fra Australia. Forskriften gjelder i tillegg til [forskrift 20. februar 2004 nr. 464](https://lovdata.no/forskrift/2004-02-20-464) om dyrehelsemessige betingelser for import og eksport av levende dyr, sæd, egg og embryo og [forskrift 19. mai 2016 nr. 542](https://lovdata.no/forskrift/2016-05-19-542) om ikke- kommersiell forflytning av kjæledyr.
 
 *Endret ved [forskrift 19 mai 2016 nr. 543](https://lovdata.no/forskrift/2016-05-19-543) (i kraft 1 juni 2016).*
 

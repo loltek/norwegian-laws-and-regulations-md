@@ -19,9 +19,9 @@ b. I Skagerrak, det vil si utenfor den norske grunnlinjen og videre avgrenset mo
 
 ## § 2. Totalkvoter
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-21-3169/§1) kan norske fartøy med adgang til å delta, fiske og lande inntil 1 027 tonn torsk i Nordsjøen. Av dette kvantum avsettes 10 tonn til forsknings- og undervisningskvoter. Av totalkvoten kan inntil 1 027 tonn fiskes i EU-sonen. Av totalkvoten kan inntil 1 027 tonn fiskes i britisk sone.
+Uten hinder av forbudet i [§ 1](for-2026-12-21-3169-forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjoen-og-skagerrak-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande inntil 1 027 tonn torsk i Nordsjøen. Av dette kvantum avsettes 10 tonn til forsknings- og undervisningskvoter. Av totalkvoten kan inntil 1 027 tonn fiskes i EU-sonen. Av totalkvoten kan inntil 1 027 tonn fiskes i britisk sone.
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-21-3169/§1) kan norske fartøy fiske inntil 35 tonn torsk i Skagerrak utenfor grunnlinjene.
+Uten hinder av forbudet i [§ 1](for-2026-12-21-3169-forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjoen-og-skagerrak-i-2027.md) kan norske fartøy fiske inntil 35 tonn torsk i Skagerrak utenfor grunnlinjene.
 
 Alle kvanta i forskriften angis i rund vekt.
 

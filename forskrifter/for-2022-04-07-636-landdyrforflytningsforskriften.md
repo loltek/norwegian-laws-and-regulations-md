@@ -23,7 +23,7 @@ Forskriften utfyller bestemmelsene i [dyrhelseforskriften 6. april 2022 nr. 631]
 
 Landdyr som omfattes av denne forskriften er landpattedyr, fugler, bier og humler.
 
-Forskriften gjelder for driftsansvarlige som holder, flytter, transporterer eller samler holdte og ville landdyr og rugeegg. Den gjelder også for driftsansvarlige som flytter animalske produkter fra landdyr og for kompetente myndigheter. Forskriften gjelder for kjæledyreiere som flytter hunder, katter og ildere mellom EØS-stat der forflytningen ikke omfattes av [kjæledyrforskriften](for-2016-05-19-542-kjaeledyrforskriften.md).
+Forskriften gjelder for driftsansvarlige som holder, flytter, transporterer eller samler holdte og ville landdyr og rugeegg. Den gjelder også for driftsansvarlige som flytter animalske produkter fra landdyr og for kompetente myndigheter. Forskriften gjelder for kjæledyreiere som flytter hunder, katter og ildere mellom EØS-stat der forflytningen ikke omfattes av [kjæledyrforskriften](https://lovdata.no/forskrift/2016-05-19-542).
 
 ### § 2. Saklig virkeområde
 

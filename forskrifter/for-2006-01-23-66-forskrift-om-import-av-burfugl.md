@@ -26,7 +26,7 @@ Forskriften gjelder ikke for burfugl i privat eie som skal innføres fra Andorra
 
 ## § 2. Generelle krav
 
-Burfugl i privat eie fra tredjeland skal i tillegg til denne forskriften innføres i henhold til [forskrift 19. mai 2016 nr. 542](for-2016-05-19-542-kjaeledyrforskriften.md) om ikke-kommersiell forflytning av kjæledyr.
+Burfugl i privat eie fra tredjeland skal i tillegg til denne forskriften innføres i henhold til [forskrift 19. mai 2016 nr. 542](https://lovdata.no/forskrift/2016-05-19-542) om ikke-kommersiell forflytning av kjæledyr.
 
 *Endret ved [forskrift 19 mai 2016 nr. 543](https://lovdata.no/forskrift/2016-05-19-543) (i kraft 1 juni 2016).*
 
@@ -68,7 +68,7 @@ I en overgangsperiode frem til 31. mars 2011 kan fugler holdt som selskapsdyr hv
 
 Forsendelsen med fuglene skal innføres over Oslo Lufthavn Gardermoen og skal ved ankomst kontrolleres ved den veterinære grensekontrollstasjonen på stedet. Grensekontrollstasjonen skal varsles minst 24 timer på forhånd om forsendelsen og tid for ankomst.
 
-Dersom kontrollen avdekker at dyrene ikke oppfyller vilkårene i denne forskriften, gjelder bestemmelsene i [forskrift 19. mai 2016 nr. 542](for-2016-05-19-542-kjaeledyrforskriften.md) om ikke-kommersiell forflytning av kjæledyr ([kjæledyrforskriften) § 2](for-2016-05-19-542-kjaeledyrforskriften.md) første ledd, jf. forordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) artikkel 35.
+Dersom kontrollen avdekker at dyrene ikke oppfyller vilkårene i denne forskriften, gjelder bestemmelsene i [forskrift 19. mai 2016 nr. 542](https://lovdata.no/forskrift/2016-05-19-542) om ikke-kommersiell forflytning av kjæledyr ([kjæledyrforskriften) § 2](https://lovdata.no/forskrift/2016-05-19-542/§2) første ledd, jf. forordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) artikkel 35.
 
 *Endret ved [forskrift 3 jan 2018 nr. 4](https://lovdata.no/forskrift/2018-01-03-4).*
 

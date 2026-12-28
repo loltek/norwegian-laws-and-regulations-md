@@ -1,5 +1,5 @@
 {
-  "count": 5330,
+  "count": 5338,
   "documents": [
     {
       "based_on": [
@@ -79816,11 +79816,18 @@
     {
       "based_on": [
         "lov/2024-01-12-1/§1-5",
-        "lov/2024-01-12-1/§5-7"
+        "lov/2024-01-12-1/§5-7",
+        "lov/2024-01-12-1/§8-10",
+        "lov/2024-01-12-1/§8-11",
+        "lov/2024-01-12-1/§8-12",
+        "lov/2024-01-12-1/§8-13",
+        "lov/2024-01-12-1/§8-14",
+        "lov/2024-01-12-1/§8-15",
+        "lov/2024-01-12-1/§8-20"
       ],
       "category": "sf",
       "date_code": "FOR-2024-03-26-541",
-      "last_updated": "2025-12-22",
+      "last_updated": "2026-12-21",
       "legal_area": "",
       "ministry": "Finansdepartementet",
       "path": "forskrifter/for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md",
@@ -97014,6 +97021,179 @@
       "slug": "for-2026-12-21-3175-forskrift-om-regulering-av-fisket-etter-hyse-sor-for-62-grader-nord-i-nordsjoen-og-skagerrak-i-2027",
       "source_url": "https://lovdata.no/forskrift/2026-12-21-3175",
       "title": "Forskrift om regulering av fisket etter hyse sør for 62 grader nord i Nordsjøen og Skagerrak i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2024-01-12-1/§1-5",
+        "lov/2024-01-12-1/§8-10",
+        "lov/2024-01-12-1/§8-11",
+        "lov/2024-01-12-1/§8-12",
+        "lov/2024-01-12-1/§8-13",
+        "lov/2024-01-12-1/§8-14",
+        "lov/2024-01-12-1/§8-15",
+        "lov/2024-01-12-1/§8-20"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3194",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Finansdepartementet",
+      "path": "forskrifter/for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md",
+      "slug": "for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3194",
+      "title": "Forskrift om endring i forskrift til utfylling og gjennomføring mv. av suppleringsskatteloven av 12. januar 2024 nr. 1",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§13",
+        "lov/2008-06-06-37/§14",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§27",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/1999-03-26-15/§12",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99",
+        "forskrift/2001-10-16-4686"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-21-3195",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027.md",
+      "slug": "for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-21-3195",
+      "title": "Forskrift om regulering av fisket etter sild i Nordsjøen og Skagerrak i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§13",
+        "lov/2008-06-06-37/§14",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§20"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-22-3201",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-22-3201-forskrift-om-regulering-av-fisket-etter-kolmule-i-2027.md",
+      "slug": "for-2026-12-22-3201-forskrift-om-regulering-av-fisket-etter-kolmule-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-22-3201",
+      "title": "Forskrift om regulering av fisket etter kolmule i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91",
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "forskrift/1977-06-03-6/§3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-22-3204",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md",
+      "slug": "for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-22-3204",
+      "title": "Forskrift om regulering av fisket etter torsk i fiskevernsonen ved Svalbard i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91",
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "forskrift/1977-06-03-6/§3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-22-3205",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-22-3205-forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2027.md",
+      "slug": "for-2026-12-22-3205-forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-22-3205",
+      "title": "Forskrift om regulering av fisket etter hyse i fiskevernsonen ved Svalbard i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1976-12-17-91",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "forskrift/1977-06-03-6/§3"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-22-3206",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-22-3206-forskrift-om-forbud-mot-aa-fiske-norsk-vaargytende-sild-i-fiskevernsonen-ved-svalbard-i-2027.md",
+      "slug": "for-2026-12-22-3206-forskrift-om-forbud-mot-aa-fiske-norsk-vaargytende-sild-i-fiskevernsonen-ved-svalbard-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-22-3206",
+      "title": "Forskrift om forbud mot å fiske norsk vårgytende sild i fiskevernsonen ved Svalbard i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/1925-07-17-11/§4",
+        "forskrift/1978-04-28-20/§1",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§59",
+        "lov/2003-06-27-57/§5"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-22-3207",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-22-3207-forskrift-om-forbud-mot-aa-fiske-norsk-vaargytende-sild-i-territorialfarvannet-ved-svalbard-i-2027.md",
+      "slug": "for-2026-12-22-3207-forskrift-om-forbud-mot-aa-fiske-norsk-vaargytende-sild-i-territorialfarvannet-ved-svalbard-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-22-3207",
+      "title": "Forskrift om forbud mot å fiske norsk vårgytende sild i territorialfarvannet ved Svalbard i 2027",
+      "type": "regulation"
+    },
+    {
+      "based_on": [
+        "lov/2008-06-06-37/§11",
+        "lov/2008-06-06-37/§12",
+        "lov/2008-06-06-37/§14",
+        "lov/2008-06-06-37/§16",
+        "lov/2008-06-06-37/§27",
+        "lov/2008-06-06-37/§36",
+        "lov/2008-06-06-37/§37",
+        "lov/2008-06-06-37/§59",
+        "lov/1999-03-26-15/§12",
+        "lov/1999-03-26-15/§20",
+        "lov/1999-03-26-15/§21",
+        "forskrift/2000-02-11-99"
+      ],
+      "category": "sf",
+      "date_code": "FOR-2026-12-22-3208",
+      "last_updated": null,
+      "legal_area": "",
+      "ministry": "Nærings- og fiskeridepartementet",
+      "path": "forskrifter/for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md",
+      "slug": "for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027",
+      "source_url": "https://lovdata.no/forskrift/2026-12-22-3208",
+      "title": "Forskrift om regulering av fisket etter norsk vårgytende sild i 2027",
       "type": "regulation"
     }
   ]

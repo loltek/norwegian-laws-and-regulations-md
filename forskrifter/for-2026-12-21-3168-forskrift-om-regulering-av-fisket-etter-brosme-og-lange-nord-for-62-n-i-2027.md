@@ -18,7 +18,7 @@ Det er forbudt for norske fartøy å fiske og lande brosme og lange nord for 62�
 
 ### § 2. Totalkvoter
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-21-3168/§1) kan norske fartøy med adgang til å delta i fisket, fiske og lande inntil 8 748 tonn brosme og 6 906 tonn lange nord for 62° N.
+Uten hinder av forbudet i [§ 1](for-2026-12-21-3168-forskrift-om-regulering-av-fisket-etter-brosme-og-lange-nord-for-62-n-i-2027.md) kan norske fartøy med adgang til å delta i fisket, fiske og lande inntil 8 748 tonn brosme og 6 906 tonn lange nord for 62° N.
 
 ### § 3. Gruppekvoter for fartøy i lukket gruppe
 

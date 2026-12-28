@@ -19,7 +19,7 @@ b. I Skagerrak, det vil si avgrenset mot vest av en rett linje gjennom Hanstholm
 
 ## § 2. Totalkvoter
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-21-3175/§1) kan norske fartøy fiske og lande inntil:
+Uten hinder av forbudet i [§ 1](for-2026-12-21-3175-forskrift-om-regulering-av-fisket-etter-hyse-sor-for-62-grader-nord-i-nordsjoen-og-skagerrak-i-2027.md) kan norske fartøy fiske og lande inntil:
 
 a. 17 132 tonn hyse i Nordsjøen. Av totalkvoten kan inntil 2 500 tonn fiskes i britisk sone. Av totalkvoten kan inntil 14 255 tonn fiskes i EU-sonen.
 b. 192 tonn hyse i Skagerrak. I tillegg kan inntil 1 713 tonn av den norske kvoten i Nordsjøen fiskes i Skagerrak.

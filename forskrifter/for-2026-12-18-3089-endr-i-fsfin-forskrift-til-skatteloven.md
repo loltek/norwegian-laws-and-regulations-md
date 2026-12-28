@@ -382,7 +382,7 @@ Forskriften trer i kraft 1. januar 2027. Fra samme tidspunkt oppheves følgende 
 - [Forskrift 17. desember 1976 nr. 7 om bruk av normpris ved skattefastsettingen (Undersjøiske naturforekomster mv.)](for-1976-12-17-7-forskrift-om-bruk-av-normpris-ved-skattefastsettingen.md)
 - [Forskrift 17. desember 1976 nr. 8 om regnskap for skattepliktige som driver petroleumsutvinning og rørledningstransport](for-1976-12-17-8-forskrift-om-regnskap-for-oljeskattepliktige.md)
 - [Forskrift 5. september 1980 nr. 4 om utskriving, betaling og avregning av terminskatt m.v](for-1980-09-05-4-forskrift-om-utskriving-m-v-av-terminskatt.md).
-- [Forskrift 2. desember 1988 nr. 998 for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst](for-1988-12-02-998-forskr-for-andeler-i-petroleumsforekomst.md)
+- [Forskrift 2. desember 1988 nr. 998 for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst](for-1988-12-02-998-forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleu.md)
 - [Forskrift 30. april 1993 nr. 316 om skattlegging av inntekt vunnet ved utvinning og rørledningstransport av petroleum](for-1993-04-30-316-forskrift-om-skatt-av-petroleumsvirksomhet.md)
 - [Forskrift 1. juli 2009 nr. 956 om samtykke til overdragelse av tillatelse og interesseoverføring etter petroleumsskatteloven § 10](for-2009-07-01-956-forskrift-om-interesseoverforing-etter-petrsktl.md)
 - [Forskrift 25. april 2014 nr. 576 om utfylling og gjennomføring av overgangsregel i lov 21. juni 2013 nr. 66 om endringer i lov 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v.](for-2014-04-25-576-forskrift-om-overgangsregel-til-petrsktl.md)
