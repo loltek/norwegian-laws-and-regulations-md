@@ -8,11 +8,11 @@
 - **Hjemmel:** lov 04.12.1992 nr. 130/§3; lov 15.06.2001 nr. 75/§23; lov 15.06.2001 nr. 75/§24; lov 15.06.2001 nr. 75/§37; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§8; lov 19.12.2003 nr. 124/§10; lov 19.12.2003 nr. 124/§11; lov 19.12.2003 nr. 124/§12; lov 19.12.2003 nr. 124/§13; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§16; lov 19.12.2003 nr. 124/§19; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§28; lov 19.12.2003 nr. 124/§29; lov 19.12.2003 nr. 124/§33; forskrift 19.12.2003 nr. 1790; forskrift 16.01.2004 nr. 93; lov 19.06.2009 nr. 97/§10; lov 19.06.2009 nr. 97/§30; lov 19.06.2009 nr. 97/§37; forskrift 11.06.2010 nr. 814; forskrift 05.05.2004 nr. 884
 - **Kunngjort:** 2022-04-28 16:00
 - **I kraft fra:** 2022-04-28
-- **Siste endring i kraft:** 2024-09-22
-- **Sist endret ved:** forskrift 22.09.2024 nr. 2406
+- **Siste endring i kraft:** 2026-12-17
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3159
 - **Rettsområde:** Landbruk, jakt og skogbruk > Dyrevern. Veterinær; Landbruk, jakt og skogbruk > Landbruk. Dyrehold
 - **Siste rettelse:** 2022-06-21 (tekst til 32019R2035 tilføyd)
-- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet 7. april 2022 med hjemmel i lov 4. desember 1992 nr. 130 om husdyravl § 3, lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 23, § 24 og § 37 og lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 7, § 8, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 19, § 23, § 28, § 29 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 16. januar 2004 nr. 93, og lov 19. juni 2009 nr. 97 om dyrevelferd § 10, § 30 og § 37, jf. delegeringsvedtak 11. juni 2010 nr. 814, 5 mai 2022 nr. 848. Tilføyd hjemmel: delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13g (forordning (EU) 2019/2035 som endret ved forordning (EU) 2020/1625 og forordning (EU) 2021/2168), nr. 13q (forordning (EU) 2021/520 som endret ved forordning (EU) 2021/1064) og nr. 13x (forordning (EU) 2022/1345), og del 4.1 nr. 3b (forordning (EU) 2021/963) og nr. 3c (forordning (EU) 2021/577 som endret ved forordning (EU) 2022/524) Endret ved forskrifter 5 mai 2022 nr. 848, 16 juni 2022 nr. 1150, 1 juli 2022 nr. 1300, 30 aug 2022 nr. 1509 (i kraft 16 sep 2022), 5 feb 2024 nr. 207, 22 sep 2024 nr. 2406. Rettet 21.06.2022 (tekst til 32019R2035 tilføyd).
+- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet 7. april 2022 med hjemmel i lov 4. desember 1992 nr. 130 om husdyravl § 3, lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 23, § 24 og § 37 og lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 7, § 8, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 19, § 23, § 28, § 29 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 16. januar 2004 nr. 93, og lov 19. juni 2009 nr. 97 om dyrevelferd § 10, § 30 og § 37, jf. delegeringsvedtak 11. juni 2010 nr. 814, 5 mai 2022 nr. 848. Tilføyd hjemmel: delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13g (forordning (EU) 2019/2035 som endret ved forordning (EU) 2020/1625, forordning (EU) 2021/2168 og forordning (EU) 2026/132), nr. 13q (forordning (EU) 2021/520 som endret ved forordning (EU) 2021/1064) og nr. 13x (forordning (EU) 2022/1345), og del 4.1 nr. 3b (forordning (EU) 2021/963) og nr. 3c (forordning (EU) 2021/577 som endret ved forordning (EU) 2022/524). Endret ved forskrifter 5 mai 2022 nr. 848, 16 juni 2022 nr. 1150, 1 juli 2022 nr. 1300, 30 aug 2022 nr. 1509 (i kraft 16 sep 2022), 5 feb 2024 nr. 207, 22 sep 2024 nr. 2406, 17 des 2026 nr. 3159. Rettet 21.06.2022 (tekst til 32019R2035 tilføyd).
 - **Kilde:** <https://lovdata.no/forskrift/2022-04-07-637>
 
 ## Kapittel I. Virkeområde, definisjoner og gjennomføring
@@ -43,27 +43,33 @@ Definisjonene av «bigård», «bikubemateriell» og «anlegg med næringsrettet
 
 ### § 4. Krav til registrering, godkjenning, registre, journalføring og sporbarhet
 
-[EØS-avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13g (forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) som endret ved forordning [(EU) 2020/1625](https://lovdata.no/eu/32020r1625) og forordning [(EU) 2021/2168](https://lovdata.no/eu/32021r2168)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) om utfylling av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg, som inntatt i [EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13g, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-[EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13x (forordning [(EU) 2022/1345](https://lovdata.no/eu/32022r1345)) om fastsettelse av regler for gjennomføring av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) når det gjelder registrering og godkjenning av anlegg som holder landdyr og samler inn, produserer, bearbeider eller oppbevarer avlsmateriale gjelder som forskrift med de tilpasninger som følger av [vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+- forordning [(EU) 2020/1625](https://lovdata.no/eu/32020r1625)
+- forordning [(EU) 2021/2168](https://lovdata.no/eu/32021r2168)
+- forordning [(EU) 2026/132](https://lovdata.no/eu/32026r0132).
 
-*Endret ved forskrifter [16 juni 2022 nr. 1150](https://lovdata.no/forskrift/2022-06-16-1150), [5 feb 2024 nr. 207](https://lovdata.no/forskrift/2024-02-05-207).*
+Forordning [(EU) 2022/1345](https://lovdata.no/eu/32022r1345) om fastsettelse av regler for gjennomføring av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) når det gjelder registrering og godkjenning av anlegg som holder landdyr og samler inn, produserer, bearbeider eller oppbevarer avlsmateriale, som inntatt i [EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13x, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+
+*Endret ved forskrifter [16 juni 2022 nr. 1150](https://lovdata.no/forskrift/2022-06-16-1150), [5 feb 2024 nr. 207](https://lovdata.no/forskrift/2024-02-05-207), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 5. Krav til identifikasjon og registrering av storfe, svin, sauer, geiter, dyr av kamelfamilien, hjortedyr og fugler av papegøyefamilien
 
-[EØS avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13q (forordning [(EU) 2021/520](https://lovdata.no/eu/32021r0520) som endret ved forordning [(EU) 2021/1064](https://lovdata.no/eu/32021r1064)) om fastsettelse av regler for anvendelse av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til sporing av visse holdte landdyr gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2021/520](https://lovdata.no/eu/32021r0520) om fastsettelse av regler for anvendelse av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til sporing av visse holdte landdyr, som inntatt i [EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13q, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2021/1064](https://lovdata.no/eu/32021r1064).
 
-*Endret ved forskrift [5 mai 2022 nr. 848](https://lovdata.no/forskrift/2022-05-05-848).*
+*Endret ved forskrifter [5 mai 2022 nr. 848](https://lovdata.no/forskrift/2022-05-05-848), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 6. Krav til identifikasjon og registrering av hestedyr
 
-[EØS avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) [kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) del 4.1. nr. 3b (forordning [(EU) 2021/963](https://lovdata.no/eu/32021r0963)) om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) og (EU) 2019/6 med hensyn til identifikasjon og registrering av hestedyr og om fastsettelse av maler for identifikasjonsdokumenter for disse dyrene gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2021/963](https://lovdata.no/eu/32021r0963) om fastsettelse av regler for anvendelsen av forordningene [(EU) 2016/429](https://lovdata.no/eu/32016r0429), [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) og (EU) 2019/6 med hensyn til identifikasjon og registrering av hestedyr og om fastsettelse av maler for identifikasjonsdokumenter for disse dyrene, som inntatt i [EØS avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 4.1. nr. 3b, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 6a. Krav til innhold og format av opplysninger om visse typer medisinering i identifikasjonsdokumentet til hestedyr
 
-[EØS avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) kapittel 1.1 del 4.1 nr. 3c (forordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577) som endret ved forordning [(EU) 2022/524](https://lovdata.no/eu/32022r0524)) om utfylling av europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) med hensyn til innholdet i og formatet på informasjonen som er nødvendig for å anvende artikkel 112 nr. 4 og artikkel 115 nr. 5, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, nevnt i artikkel 8 nr. 4 i den forordningen gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577) om utfylling av forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) med hensyn til innholdet i og formatet på informasjonen som er nødvendig for å anvende artikkel 112 nr. 4 og artikkel 115 nr. 5, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, nevnt i artikkel 8 nr. 4 i den forordningen, som inntatt i [EØS-avtalens vedlegg I kapittel 1.1](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kap1.1) del 4.1 nr. 3c, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2022/524](https://lovdata.no/eu/32022r0524).
 
-*Tilføyd ved forskrift [30 aug 2022 nr. 1509](https://lovdata.no/forskrift/2022-08-30-1509) (i kraft 16 sep 2022).*
+*Tilføyd ved forskrift [30 aug 2022 nr. 1509](https://lovdata.no/forskrift/2022-08-30-1509) (i kraft 16 sep 2022), endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ## Kapittel II. Utfyllende nasjonale bestemmelser om registrering og sertifisering av anlegg
 
@@ -198,15 +204,17 @@ Driftsansvarlige for anlegg som holder storfe eller svin er unntatt fra kravet o
 
 *Endret ved forskrift [1 juli 2022 nr. 1300](https://lovdata.no/forskrift/2022-07-01-1300).*
 
-## Kapittel IV. Utfyllende nasjonale bestemmelser om identifikasjon og merking av storfe, sauer, geiter, svin, dyr av kamelfamilien, hjortedyr, hunder, katter, ildere, fugler av papegøyefamilien og honningbier
+## Kapittel IV. Utfyllende nasjonale bestemmelser om identifikasjon og merking av storfe, sauer, geiter, svin, dyr av kamelfamilien, hjortedyr og honningbier
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 18. Godkjenning og bestilling av identifikasjonsmerker
 
-Produsenter eller leverandører av identifikasjonsmerker til storfe, sauer, geiter, svin, dyr av kamelfamilien eller hjortedyr, skal søke Mattilsynet om godkjenning av merkene i samsvar med de framgangsmåter Mattilsynet fastsetter. Det samme gjelder produsenter eller leverandører av injiserbare signalgivere til fugler av papegøyefamilien.
-
-Injiserbare signalgivere til hunder, katter eller ildere, anses som godkjent dersom de oppfyller de tekniske kravene til signalgivere i del 2 nr. 2 i vedlegg II til forordning [(EU) 2021/520](https://lovdata.no/eu/32021r0520), som er gjennomført i [§ 5](for-2022-04-07-637-landdyrsporbarhetsforskriften.md).
+Produsenter eller leverandører av identifikasjonsmerker til storfe, sauer, geiter, svin, dyr av kamelfamilien eller hjortedyr, skal søke Mattilsynet om godkjenning av merkene i samsvar med de framgangsmåter Mattilsynet fastsetter.
 
 Driftsansvarlige for storfe, sauer, geiter, svin eller dyr av kamelfamilien eller hjortedyr, skal bestille identifikasjonsmerker til sine anlegg i samsvar med de framgangsmåter Mattilsynet fastsetter.
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 19. Oppbygging av norske identifikasjonskoder
 
@@ -448,13 +456,67 @@ Dersom hestedyret ugjenkallelig blir erklært til ikke å være beregnet til kon
 
 Den driftsansvarlige for hestedyret er unntatt fra å fremlegge dyrets identifikasjonsdokument for vedkommende myndighet eller organ med delegerte oppgaver, eller selv å ajourføre det nasjonale hesteregisteret, når den behandlende veterinæren handler i samsvar med første ledd.
 
-## Kapittel VIII. Administrative bestemmelser
+## Kapittel VIII. Utfyllende nasjonale bestemmelser om sporbarhet av hunder, katter, ildere og fugler av papegøyefamilien
 
-### § 49. Tiltak, tilsyn og vedtak
+*Kapittel tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+### § 49. Autoriserte veterinærer som kan identifisere og utstede pass til hunder, katter og ildere
+
+Implantering av injiserbare signalgivere i hunder, katter og ildere og utstedelse av pass til dyr av disse artene i henhold til [§ 4 første ledd](for-2022-04-07-637-landdyrsporbarhetsforskriften.md), jf. forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) artikkel 70 bokstav b og artikkel 71a, skal i Norge utføres av autoriserte veterinærer.
+
+Fysiske personer som er autorisert som veterinær av Mattilsynet og veterinærer som har lisens fra Mattilsynet i henhold til [lov 15. juni 2001 nr. 75 om veterinærer og dyrehelsepersonell § 9](../lover/lov-2001-06-15-75-dyrehelsepersonelloven.md) jf. [§ 4](for-2022-04-07-637-landdyrsporbarhetsforskriften.md) og [§ 5 annet](for-2022-04-07-637-landdyrsporbarhetsforskriften.md) og [tredje ledd](for-2022-04-07-637-landdyrsporbarhetsforskriften.md) er å anse som autoriserte veterinærer med ansvar og myndighet til å implantere injiserbare signalgivere, utstede pass, journalføre opplysninger og håndtere blanke pass etter [§ 4 første ledd](for-2022-04-07-637-landdyrsporbarhetsforskriften.md), jf. forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) artikkel 70 bokstav b, artikkel 71a og artikkel 71b nr. 2 og 3.
+
+Delegeringen av oppgaver etter annet ledd gjelder med vilkår om at de autoriserte veterinærene opptrer upartisk og ikke har interessekonflikter knyttet til utførelse av oppgavene.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+### § 50. Godkjenning av injiserbare signalgivere til bruk på hunder, katter og ildere
+
+Injiserbare signalgivere er godkjent til bruk på hunder, katter og ildere dersom signalgiverne er sertifisert av International Committee for Animal Recording (ICAR) på grunnlag av at de oppfyller de tekniske kravene i [§ 4 første ledd](for-2022-04-07-637-landdyrsporbarhetsforskriften.md), jf. forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) artikkel 70a bokstav a og vedlegg IV, samt at ICAR har tildelt produsenten av signalgiveren en udelt produsentkode som fremgår av det unike serienummeret som skal vises av signalgiverne. Fra 1. januar 2028 må det unike serienummeret i tillegg starte med Norges landskode etter ISO-standard 3166.
+
+Produsenter og leverandører av injiserbare signalgivere skal bare bruke Norges landskode i identifikasjonskoden som vises av signalgiverne dersom Mattilsynet har gitt dem tillatelse til det. Slike tillatelser kan gis for et avgrenset tidsrom eller på nærmere bestemte vilkår, herunder at landskoden kun skal brukes i identifikasjonskoder av bestemte nummerserier.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+### § 51. Godkjenning av injiserbare signalgivere til bruk på fugler av papegøyefamilien
+
+Injiserbare signalgivere er godkjent til bruk på fugler av papegøyefamilien dersom signalgiverne er sertifisert av International Committee for Animal Recording (ICAR) på grunnlag av at de oppfyller de tekniske kravene i [§ 5](for-2022-04-07-637-landdyrsporbarhetsforskriften.md), jf. forordning [(EU) 2021/520](https://lovdata.no/eu/32021r0520) vedlegg II del 2 nr. 2.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+### § 52. Tidsrom for oppbevaring av opplysninger som skal journalføres ved utstedelse av pass til hunder, katter og ildere
+
+Opplysningene som skal journalføres ved utstedelse av pass til hunder, katter og ildere skal oppbevares av den autoriserte veterinæren i minst 10 år.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+### § 53. Produksjon, distribusjon, omfordeling og retur av blanke pass til hunder, katter og ildere
+
+Blanke pass kan bare produseres av den som har avtale med Mattilsynet om det.
+
+Passprodusenten skal bare distribuere de blanke passene til autoriserte veterinærer.
+
+Distribusjon av blanke pass fra passprodusenten til de autoriserte veterinærene kan likevel skje via distributører. I slike tilfeller skal passprodusenten registrere og deretter oppbevare opplysninger om hver enkelt distributørs navn og kontaktinformasjon, sammen med numrene på passene som er levert til vedkommende, i minst 10 år. Distributørene skal bare distribuere de blanke passene videre til autoriserte veterinærer.
+
+Den som distribuerer blanke pass til autoriserte veterinærer, skal rapportere opplysninger om hver enkelt veterinærs navn og kontaktinformasjon, sammen med numrene på de blanke passene som er distribuert til vedkommende, til Mattilsynet. Opplysningene skal rapporteres til Mattilsynet innen 48 timer etter at de blanke passene er distribuert.
+
+Autoriserte veterinærer kan inngå avtale med den som har distribuert de blanke passene til dem om å omfordele passene til andre autoriserte veterinærer. De skal i så fall sende distributøren opplysninger om det unike nummeret på passene som skal omfordeles, navn og kontakt informasjon til avgivende og mottakende veterinær og en skriftlig aksept fra mottakende veterinær. Distributøren som omfordeler de blanke passene skal rapportere opplysninger om avgivende og mottakende veterinærs navn og kontaktinformasjon, sammen med numrene på de omfordelte blanke passene, til Mattilsynet. Opplysningene skal rapporteres til Mattilsynet innen 48 timer etter at de blanke passene er omfordelt.
+
+Ved retur av blanke pass etter [§ 4 første ledd](for-2022-04-07-637-landdyrsporbarhetsforskriften.md), jf. forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) artikkel 71b nr. 3, skal den autoriserte veterinæren returnere de blanke passene til returadressen Mattilsynet offentliggjør på sine nettsider.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+## Kapittel IX. Administrative bestemmelser
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere kapittel VIII).*
+
+### § 54. Tiltak, tilsyn og vedtak
 
 Mattilsynet gjennomfører tiltak, fører tilsyn og fatter nødvendige vedtak for å oppnå etterlevelse av bestemmelser gitt i eller i medhold av denne forskriften.
 
-### § 50. Organer med delegerte oppgaver
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 49).*
+
+### § 55. Organer med delegerte oppgaver
 
 Norsk hestesenter, Norsk Varmblod og Norsk ponniavlsforening tillegges ansvar og myndighet som organer med delegerte oppgaver etter følgende bestemmelser i [§ 6](for-2022-04-07-637-landdyrsporbarhetsforskriften.md), jf. forordning [(EU) 2021/963](https://lovdata.no/eu/32021r0963):
 
@@ -474,13 +536,17 @@ m. Tilføyelse av avsnitt III til identifikasjonsdokument som er utstedt før ik
 
 Norske avlslag delegeres myndighet til å utlevere identifikasjonsdokumentene de selv utsteder etter [§ 6](for-2022-04-07-637-landdyrsporbarhetsforskriften.md), jf. forordning [(EU) 2021/963](https://lovdata.no/eu/32021r0963) artikkel 22 nr. 2. Avlslagene tillegges i tillegg ansvar og myndighet som organer med delegerte oppgaver etter bestemmelsene i første ledd bokstavene b, c, d, g, h, i, j, k, l og m.
 
-### § 51. Kontaktopplysninger til organer med delegerte oppgaver
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 50).*
+
+### § 56. Kontaktopplysninger til organer med delegerte oppgaver
 
 Organer med delegerte oppgaver skal rapportere følgende opplysninger til Mattilsynet for offentliggjøring på Mattilsynets internettsider: organets navn, postadresse, telefonnummer og e-postadresse, samt navnet, adressen og den 6-sifrede UELN-kompatible identifikasjonskoden til organets database.
 
 Opplysningene skal rapporteres innen 3 uker etter at denne forskriften trer i kraft. Senere endringer av opplysningene skal rapporteres fortløpende.
 
-### § 52. Maksimalsatser for identifikasjon og registrering av hestedyr
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 51).*
+
+### § 57. Maksimalsatser for identifikasjon og registrering av hestedyr
 
 For utstedelse og utlevering av et identifikasjonsdokument, et duplikat av identifikasjonsdokumentet eller en erstatning av identifikasjonsdokumentet, med registrering av identifikasjonsopplysninger om hestedyret i det nasjonale hesteregisteret, kan organet med delegerte oppgaver kreve en godtgjørelse på maksimum kr 1595.
 
@@ -488,19 +554,27 @@ For registrering av identifikasjonsopplysninger om hestedyret i det nasjonale he
 
 Godtgjørelsen omhandlet i første ledd skal inkludere porto for forsendelser fra organet, signalgiveren dyret om nødvendig skal injiseres med, eventuelle midlertidige identifikasjonsdokumenter til dyret, samt oppdatering av identifikasjonsdokumentet og identifikasjonsopplysninger om hestedyret i det nasjonale hesteregisteret i hele dyrets levetid.
 
-### § 53. Klage på vedtak fattet av organ med delegerte oppgaver
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 52).*
+
+### § 58. Klage på vedtak fattet av organ med delegerte oppgaver
 
 Enkeltvedtak fattet av organ med delegerte oppgaver kan påklages til Mattilsynet ved Hovedkontoret, jf. [lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) kapittel VI](../lover/lov-1967-02-10-forvaltningsloven.md). Klagen sendes til det organet som fattet vedtaket. Dersom vedtaksorganet ønsker å opprettholde vedtaket, oversendes klagen med en begrunnet innstilling til klageinstansen.
 
-### § 54. Straff
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 53).*
+
+### § 59. Straff
 
 Overtredelse av bestemmelser gitt i denne forskriften eller enkeltvedtak gitt i medhold av forskriften, er straffbart i henhold til [husdyravlsloven § 7](../lover/lov-1992-12-04-130-husdyravlsloven.md), [dyrehelsepersonelloven § 37](../lover/lov-2001-06-15-75-dyrehelsepersonelloven.md) og [matloven § 28](../lover/lov-2003-12-19-124-matloven.md) og [dyrevelferdsloven § 37](../lover/lov-2009-06-19-97-dyrevelferdsloven.md).
 
-### § 55. Dispensasjon
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 54).*
+
+### § 60. Dispensasjon
 
 Mattilsynet kan i særskilte tilfelle dispensere fra bestemmelsene i denne forskriften, forutsatt at det ikke vil stride mot Norges internasjonale forpliktelser, herunder [EØS-avtalen](../lover/lov-1992-11-27-109-eos-loven.md).
 
-### § 56. Overgangsbestemmelser
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 55).*
+
+### § 61. Overgangsbestemmelser
 
 Rugerier og anlegg for hold av fjørfe, som er sertifisert etter [forskrift 18. november 1994 nr. 1020 om sertifisering av fjørfevirksomheter](https://lovdata.no/forskrift/1994-11-18-1020), regnes som registrert og sertifisert etter [dyrehelseforskriften](for-2022-04-06-631-dyrehelseforskriften.md) og denne forskriften.
 
@@ -510,9 +584,13 @@ Identifikasjonsmerker som er godkjent etter [forskrift 9. juli 2010 nr. 1131 om 
 
 Identitetskort for værer og bukker, som er utstedt etter [forskrift 30. november 2005 nr. 1356 om merking, registrering og rapportering av småfe](https://lovdata.no/forskrift/2005-11-30-1356), regnes som utstedt etter denne forskriften.
 
-### § 57. Ikrafttredelse
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 56).*
+
+### § 62. Ikrafttredelse
 
 Denne forskriften trer i kraft fra den blir kunngjort i Norsk Lovtidend.
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 57).*
 
 ## Vedlegg I. Program for overvåkning av Newcastle disease i anlegg som holder fjørfe, som nevnt i § 9
 
@@ -546,9 +624,9 @@ For å gjøre det lett å finne frem til ordlyden i de forordningene som blir gj
 
 ### Konsolidert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) om krav til registrering, godkjenning, registre, journalføring og sporbarhet
 
-*Endret ved forskrift [16 juni 2022 nr. 1150](https://lovdata.no/forskrift/2022-06-16-1150).*
+*Endret ved forskrifter [16 juni 2022 nr. 1150](https://lovdata.no/forskrift/2022-06-16-1150), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
-Nedenfor gjengis til informasjon norsk oversettelse av grunnrettsakten, forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035). Grunnrettsakten er endret ved forordning [(EU) 2020/1625](https://lovdata.no/eu/32020r1625) og forordning [(EU) 2021/2168](https://lovdata.no/eu/32021r2168). Alle endringer av grunnrettsakten er innarbeidet i nedenfor.
+Nedenfor gjengis til informasjon norsk oversettelse av grunnrettsakten, forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035). Grunnrettsakten er endret ved forordning [(EU) 2020/1625](https://lovdata.no/eu/32020r1625), forordning [(EU) 2021/2168](https://lovdata.no/eu/32021r2168) og forordning [(EU) 2026/132](https://lovdata.no/eu/32026r0132). Alle endringer av grunnrettsakten er innarbeidet i nedenfor.
 
 ►**B** Forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg
 
@@ -559,6 +637,8 @@ som endret ved:
 ►**M1** Delegert Kommisjonsforordning [(EU) 2020/1625](https://lovdata.no/eu/32020r1625) av 25. august 2020
 
 ►**M2** Forordning [(EU) 2021/2168](https://lovdata.no/eu/32021r2168)
+
+►**M3** Forordning [(EU) 2026/132](https://lovdata.no/eu/32026r0132) av 20. januar 2026
 
 #### Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg
 
@@ -1697,22 +1777,86 @@ Sporing av holdte hunder, katter og ildrer
 Avsnitt 1  
 Identifikasjonsmerker
 
+►**M3**
+
 **Artikkel 70  
 Plikter for driftsansvarlige som holder hunder, katter og ildrer, med hensyn til identifikasjonsmerker og -metoder for disse dyrene og deres påsetting og bruk**
 
-Driftsansvarlige som holder hunder, katter og ildrer, skal sikre at
+Driftsansvarlige som holder hunder, katter og ildrer, skal, når disse dyrene forflyttes til en annen medlemsstat, sikre at
 
-a. disse dyrene kan identifiseres individuelt med en injiserbar signalgiver som angitt i bokstav e) i vedlegg III dersom de flyttes til en annen medlemsstat,
-b. den injiserbare signalgiveren som er beregnet på å implanteres i dyret, er godkjent av vedkommende myndighet,
-c. de stiller til rådighet for vedkommende myndighet, og ved behov for andre driftsansvarlige, den leserenheten som til enhver tid gjør det mulig å kontrollere dyrets individuelle identifikasjon, dersom den implanterte injiserbare signalgiveren ikke er godkjent av vedkommende myndighet.
+a. dyrene identifiseres individuelt ved hjelp av en implantert injiserbar signalgiver som oppført i bokstav e) i vedlegg III,
+b. implanteringen av den injiserbare signalgiveren nevnt i bokstav a) i denne artikkelen, utføres av enten
+   i. en offentlig veterinær eller en godkjent veterinær, som definert i artikkel 2 nr. 1 i delegert kommisjonsforordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131)[31], som besluttet av vedkommende myndighet, eller
+   ii. en fysisk eller juridisk person som er godkjent i samsvar med artikkel 14 nr. 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), der en medlemsstat tilbyr dette.
+
+►**M3**
+
+**Artikkel 70a  
+Midler for identifikasjon av holdte hunder, katter og ildrer**
+
+De injiserbare signalgiverne som brukes til å identifisere holdte hunder, katter og ildrer, som fastsatt i artikkel 70 bokstav a), skal
+
+a. oppfylle de tekniske kravene fastsatt i vedlegg IV,
+b. vise en individuell identifikasjonskode som ikke kan gjentas eller omprogrammeres, og
+   i. som inneholder et unikt serienummer, og
+   ii. som fra 1. januar 2028 begynner med koden, i samsvar med ISO-standard 3166, til landet der de holdte hundene, kattene og ildrene først ble identifisert.
+c. være godkjent av vedkommende myndighet i den medlemsstaten der de holdte hundene, kattene og ildrene først ble identifisert. ◄**M3**
 
 Avsnitt 2  
 Identifikasjonsdokument
 
+►**M3**
+
 **Artikkel 71  
 Identifikasjonsdokument for holdte hunder, katter og ildrer**
 
-Driftsansvarlige som holder hunder, katter og ildrer, skal sikre at hvert av disse dyrene ved forflytning til en annen medlemsstat ledsages av et identifikasjonsdokument nevnt i artikkel 6 bokstav d) i forordning (EU) nr. 576/2013 som er behørig utfylt og utstedt i samsvar med artikkel 22 i nevnte forordning.
+1. Driftsansvarlige som holder hunder, katter og ildrer, skal sikre at hvert av disse dyrene ved forflytning til en annen medlemsstat ledsages av et identifikasjonsdokument i form av et pass, som fastsatt i vedlegg I til Kommisjonens gjennomføringsforordning [(EU) 2026/705](https://lovdata.no/eu/32026r0705)[32], som er behørig utfylt og utstedt i samsvar med artikkel 71a.
+
+2. Passet nevnt i nr. 1 skal inneholde poster for innsetting av opplysningene fastsatt i vedlegg V.
+
+3. Passet omhandlet i nr. 1 skal ha et nummer som består av utstedelsesstatens ISO-kode i samsvar med ISO 3166-standarden, etterfulgt av en entydig alfanumerisk kode.
+
+4. Den driftsansvarlige for det aktuelle dyret skal anses å overholde denne artikkelen dersom et pass som ikke er i samsvar med disse kravene, ble
+
+a. utarbeidet i samsvar med standardpasset fastsatt ved kommisjonsvedtak [2003/803/EF](https://lovdata.no/eu/32003d0803)[33] og utstedt før 29. desember 2014, eller
+b. utarbeidet i samsvar med standardpasset angitt i del 1 i vedlegg III til Kommisjonens gjennomføringsforordning [(EU) nr. 577/2013](https://lovdata.no/eu/32013r0577)[34] og utstedt før 22. april 2026.
+
+►**M3**
+
+**Artikkel 71a  
+Utstedelse og utfylling av passet**
+
+1. Bare offentlige veterinærer eller godkjente veterinærer, som definert i artikkel 2 nr. 1 i delegert forordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131), som fastsatt av vedkommende myndighet, skal utstede passet nevnt i artikkel 71 nr. 1.
+
+2. Veterinærene nevnt i nr. 1 skal bare utstede et pass etter at
+
+a. de har kontrollert at den holdte hunden, katten eller ilderen er behørig identifisert i samsvar med artikkel 70,
+b. de relevante postene i passet er behørig utfylt med opplysningene oppført i vedlegg V bokstav a) til g),
+c. den driftsansvarlige har signert passet,
+d. de har fylt ut de relevante postene i passet med opplysningene nevnt i bokstav j) til n) i vedlegg V til denne forordningen, og slik bekreftet at vilkårene fastsatt i artikkel 53 bokstav c) og d) i delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688)[35] er oppfylt, dersom det er relevant,
+e. de har signert passet og fylt inn utstedelsesdatoen nevnt i vedlegg V bokstav i).
+
+Posten med opplysningene nevnt i vedlegg V bokstav l) kan også fylles ut og bekreftes av en annen veterinær enn veterinærene nevnt i nr. 1 i denne artikkelen.
+
+3. Ved utstedelse av passet nevnt i artikkel 71 nr. 1 skal veterinærene nevnt i nr. 1 føre journal over opplysningene nevnt i artikkel 71 nr. 3 og i bokstav a) til f) i vedlegg V i en minsteperiode som skal fastsettes av vedkommende myndighet, men som skal være på minst tre år.
+
+**Artikkel 71b  
+Blankopass**
+
+1. Vedkommende myndighet skal bare gjøre blankopass i papirform tilgjengelig for offentlige veterinærer eller godkjente veterinærer som definert i artikkel 2 nr. 1 i delegert forordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131).
+
+2. De godkjente veterinærene som har tilgang til blankopass som nevnt i nr. 1, skal ikke videredistribuere disse blankopassene.
+
+3. De godkjente veterinærene skal returnere alle tilgjengelige blankopass til vedkommende myndighet når
+
+a. de ikke lenger har godkjenning fra vedkommende myndighet til å utstede pass, eller
+b. den aktuelle passmodellen ikke lenger kan brukes i samsvar med gjeldende lovgivning.
+
+Når en passmodell nevnt i bokstav b) ikke lenger kan brukes, skal blankopass tilintetgjøres av eller under tilsyn av vedkommende myndighet.
+
+4. Vedkommende myndighet skal føre journal over navnene og kontaktopplysningene til de godkjente veterinærene som de har tilgjengeliggjort blankopass for, med henvisning til nummeret nevnt i artikkel 71 nr. 3, samt over navnene og kontaktopplysningene til de godkjente veterinærene som har returnert blankopass i samsvar med nr. 3 i denne artikkelen.
+
+5. Opplysningene nevnt i nr. 4 skal oppbevares i en minsteperiode som skal fastsettes av vedkommende myndighet, men som skal være på minst tre år.◄**M3**
 
 Avsnitt 3  
 Sporing av kjæledyr
@@ -2279,14 +2423,14 @@ Programmene for sykdomsovervåking skal minst omfatte sykdomsagensene og de oppf
          - 20 kyllinger av andresortering fra hver opprinnelsesflokk, som finnes i et klekkeapparat den dagen det tas prøve.
 - Behandling av prøver og analysemetoder:
   a. Prøvene som er tatt, skal gjennomgå
-     i. serologisk testing[31],
+     i. serologisk testing[36],
      ii. bakteriologisk testing, enten som et alternativ eller tillegg til serologisk testing nevnt i punkt i). Prøver for bakteriologisk testing skal imidlertid ikke tas fra fjørfe eller egg som er behandlet med antimikrobielle preparater i de siste to til tre ukene før testing.
   b. Innsamlede prøver skal behandles slik:
      i. Direkte anriking i selenitt-cystein-buljong for feces-/mekoniumprøver og tarmprøver, eller annet egnet medium for prøver der konkurrerende flora forventes.
      ii. Ikke-selektiv forutgående anriking fulgt av selektiv anriking i Rappaport-Vassiliadis soyabuljong (RVS-buljong) eller Müller-Kauffmann tetrationat-novobiocin-buljong (MKTTn) for prøver (av f.eks. embryoer som er døde i egget) der mengden konkurrerende flora forventes å være minimal.
      iii. Direkte platespredning av aseptisk innsamlet vev på minimalt selektiv agar, f.eks. MacConkey-agar.
      iv. *Salmonella* Pullorum og *Salmonella* gallinarum vokser ikke lett i MSRV-mediet (modifisert halvfast Rappaport Vassiladis) som brukes til overvåking av zoonotisk*Salmonella* spp. i Unionen, men er egnet for*Salmonella arizonae.*
-     v. Påvisningsmetodene skal kunne skille mellom serologiske reaksjoner på infeksjon med *Salmonella* Pullorum og *Salmonella* Gallinarum og serologiske reaksjoner som skyldes bruk av *Salmonella* Enteritidis-vaksine, der denne vaksinen er brukt[32]. Slik vaksinasjon skal derfor ikke foretas dersom det skal anvendes serologisk overvåking. Dersom vaksinasjon er foretatt, skal det anvendes bakteriologisk testing, men den anvendte bekreftelsesmetoden skal kunne skille mellom levende vaksinestammer og feltstammer.
+     v. Påvisningsmetodene skal kunne skille mellom serologiske reaksjoner på infeksjon med *Salmonella* Pullorum og *Salmonella* Gallinarum og serologiske reaksjoner som skyldes bruk av *Salmonella* Enteritidis-vaksine, der denne vaksinen er brukt[37]. Slik vaksinasjon skal derfor ikke foretas dersom det skal anvendes serologisk overvåking. Dersom vaksinasjon er foretatt, skal det anvendes bakteriologisk testing, men den anvendte bekreftelsesmetoden skal kunne skille mellom levende vaksinestammer og feltstammer.
 - Resultater:  
   En flokk anses som positiv når det etter positive resultater på testene foretatt i samsvar med nr. 2.3–2.6, bekreftes infeksjon med sykdomsagensene ved en ny test av egnet type.
 
@@ -2346,6 +2490,34 @@ f. Elektronisk fotmerke.
 g. Tatovering.
 h. Fotring.
 
+►**M3**
+
+##### VEDLEGG IV TEKNISKE KRAV TIL SIGNALGIVERE SOM BRUKES TIL Å IDENTIFISERE HUNDER, KATTER OG ILDRER
+
+Signalgivere som brukes til individuell identifikasjon av hunder, katter og ildrer, skal
+
+a. overholde kodestrukturen og de tekniske spesifikasjonene for radiofrekvensidentifikasjon, som definert i ISO-standard 11784 og 11785,
+b. vurderes i samsvar med ISO-standard 24631-1 for å sikre overholdelse av ISO-standard 11784 og 11785.
+
+##### VEDLEGG V OPPLYSNINGER SOM PASS FOR HUNDER, KATTER OG ILDRER SKAL INNEHOLDE
+
+Pass for hunder, katter og ildrer skal inneholde følgende opplysninger:
+
+a. Signalgiverens plassering eller, dersom det er relevant, tatoveringens plassering.
+b. Dato for påsetting, eller dersom det er relevant, dato for avlesing av signalgiveren eller tatoveringen.
+c. Den individuelle identifikasjonskoden som vises av signalgiveren eller, dersom det er relevant, tatoveringen.
+d. Navn og fødselsdato oppgitt av driftsansvarlig eller, dersom det er relevant, kjæledyreieren.
+e. Art, rase, kjønn, farge og alle viktige eller framtredende trekk ved eller egenskaper hos kjæledyret.
+f. Navn og kontaktopplysninger til driftsansvarlig eller, dersom det er relevant, kjæledyreieren.
+g. Navn, kontaktopplysninger og underskrift til veterinæren som utsteder eller fyller ut passet.
+h. Underskriften til driftsansvarlig eller, dersom det er relevant, kjæledyreieren.
+i. Utstedelsesdato for passet.
+j. Opplysninger om rabiesvaksinasjonen.
+k. Dato for blodprøvetaking i forbindelse med test med rabies-antistofftitrering.
+l. Opplysninger om behandling mot infestasjon med *Echinococcus multilocularis*.
+m. Overholdelse av eventuelle risikoreduserende tiltak for andre sykdommer enn infeksjon med rabiesvirus og infestasjon med *Echinococcus multilocularis*.
+n. Andre relevante opplysninger om kjæledyrets helsetilstand.◄**M3**
+
 ### Forordning [(EU) 2022/1345](https://lovdata.no/eu/32022r1345) om tilleggsopplysninger som kreves ved registrering eller godkjenning av rugerier og anlegg som holder landdyr
 
 *Tilføyd ved forskrift [5 feb 2024 nr. 207](https://lovdata.no/forskrift/2024-02-05-207).*
@@ -2372,12 +2544,12 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til traktaten om Den europeiske unions virkemåte,
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[33], særlig artikkel 120 nr. 1 og artikkel 120 nr. 2 bokstav c), d) og f), og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[38], særlig artikkel 120 nr. 1 og artikkel 120 nr. 2 bokstav c), d) og f), og
 
 ut fra følgende betraktninger:
 
 1. Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter sporbarhetskrav for holdte landdyr og avlsmateriale og gir Kommisjonen myndighet til å vedta gjennomføringsrettsakter i forbindelse med dette.
-2. Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035)[34] utfyller forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) ved å fastsette nærmere regler for sporing av holdte landdyr og rugeegg.
+2. Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035)[39] utfyller forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) ved å fastsette nærmere regler for sporing av holdte landdyr og rugeegg.
 3. For å sikre ensartet anvendelse i Unionen av reglene for sporbarhet i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) bør det vedtas visse regler gjennom denne forordningen.
 4. I artikkel 112, 113 og 115 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er det fastsatt at driftsansvarlige som holder storfe, sauer, geiter og svin, har plikt til å oversende opplysninger om sine dyr til databasene som er opprettet i samsvar med artikkel 109 nr. 1 i nevnte forordning. For å sikre at alle oppdateringer oversendes regelmessig til disse databasene, er det nødvendig å fastsette fristene for oversending av disse opplysningene i denne forordningen.
 5. Opplysningene som oversendes av driftsansvarlige om holdte dyr av storfe, sau, geit og svin, bør dessuten etter oversendingen være tilgjengelige for dem med hensyn til deres dyr og anlegg. I denne forordningen bør det derfor fastsettes regler for ensartet tilgang til data registrert i databaser som er opprettet i samsvar med artikkel 109 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
@@ -2388,7 +2560,7 @@ ut fra følgende betraktninger:
 10. For å sikre ensartet bruk av identifikasjon og sporing i hele Unionen bør fristene for påsetting av identifikasjonsmerker på holdte dyr av storfe, sau, geit, svin og kamelfamilien, holdte hjortedyr og holdte fugler av papegøyefamilien fastsettes i denne forordningen.
 11. Fram til datoen for anvendelse av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) omfatter Unionens regler for sporing forskjellige unntak fra identifikasjons- og registreringssystemet for noen kategorier av dyr, for eksempel dyr som holdes under ekstensive forhold. Disse reglene bør gjennomgås, og det bør brukes en balansert og harmonisert tilnærming for unntakene fra identifikasjons- og registreringssystemet, samtidig som det tas hensyn til både relevante risikoer og tiltakenes forholdsmessighet og effektivitet. Det bør derfor fastsettes nye regler som gjenspeiler denne tilnærmingen i denne forordningen.
 12. Det er til enhver tid viktig å sikre full sporbarhet for holdte dyr av storfe, sau, geit, svin og kamelfamilien, holdte hjortedyr og holdte fugler av papegøyefamilien, og å unngå aktiviteter som kan gå ut over sporbarheten. Fjerning, endring og utskifting av identifikasjonsmerker er aktiviteter som kan gå ut over sporbarheten. Derfor skal slike aktiviteter bare utføres etter at vedkommende myndighet har gitt de driftsansvarlige tillatelse til å utføre dem. Visse regler for fjerning, endring og utskifting er fastsatt i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035). Det trengs ytterligere bestemmelser om disse aktivitetene, blant annet frister, for å kunne håndtere særlige aspekter, og disse bestemmelsene bør fastsettes i denne forordningen.
-13. For å sikre en smidig overgang til den nye rettslige rammen bør driftsansvarlige i medlemsstatene fortsatt kunne bruke de identifikasjonsmerkene som er godkjent før 21. april 2021 i samsvar med europaparlaments- og rådsforordning [(EF) nr. 1760/2000](https://lovdata.no/eu/32000r1760)[35], rådsforordning [(EF) nr. 21/2004](https://lovdata.no/eu/32004r0021)[36] og rådsdirektiv [2008/71/EF](https://lovdata.no/eu/32008l0071)[37], og i samsvar med de rettsaktene som er vedtatt på grunnlag av disse forordningene og dette direktivet, i en overgangsperiode på høyst to år fra datoen denne forordningen får anvendelse.
+13. For å sikre en smidig overgang til den nye rettslige rammen bør driftsansvarlige i medlemsstatene fortsatt kunne bruke de identifikasjonsmerkene som er godkjent før 21. april 2021 i samsvar med europaparlaments- og rådsforordning [(EF) nr. 1760/2000](https://lovdata.no/eu/32000r1760)[40], rådsforordning [(EF) nr. 21/2004](https://lovdata.no/eu/32004r0021)[41] og rådsdirektiv [2008/71/EF](https://lovdata.no/eu/32008l0071)[42], og i samsvar med de rettsaktene som er vedtatt på grunnlag av disse forordningene og dette direktivet, i en overgangsperiode på høyst to år fra datoen denne forordningen får anvendelse.
 14. Ettersom forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) får anvendelse fra 21. april 2021, bør denne forordningen også få anvendelse fra nevnte dato.
 15. Tiltakene fastsatt i denne forordningen er i samsvar med uttalelsen fra Den faste komité for planter, dyr, næringsmidler og fôr.
 
@@ -2400,7 +2572,7 @@ VEDTATT DENNE FORORDNINGEN:
 
 ►**M1**
 
-Denne forordningen fastsetter regler for medlemsstatene[38] om:
+Denne forordningen fastsetter regler for medlemsstatene[43] om:
 
 ◄**M1**
 
@@ -2601,7 +2773,7 @@ Den får anvendelse fra 21. april 2021.
 
 | *Type opplysninger* | *Beskrivelse* | *Format* |
 | --- | --- | --- |
-| Dyrets identifikasjonskode | Landkode | Ett av følgende alternativer: Bokstavkode: ISO 3166-1 alfa-2-kode[39] Numerisk kode: ISO 3166-1 numerisk kode |
+| Dyrets identifikasjonskode | Landkode | Ett av følgende alternativer: Bokstavkode: ISO 3166-1 alfa-2-kode[44] Numerisk kode: ISO 3166-1 numerisk kode |
 |  | Entydig kode for hvert dyr | 12 numeriske tegn |
 | Elektronisk identifikator (valgfri) |  | Ett av følgende alternativer: – elektronisk øremerke – vombolus – injiserbar signalgiver – elektronisk fotmerke |
 | Anleggets entydige registreringsnummer |  | Landkode etterfulgt av 12 alfanumeriske tegn |
@@ -2663,24 +2835,24 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til traktaten om Den europeiske unions virkemåte,
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet[40] («dyrehelseforordningen»), særlig artikkel 120 nr. 1 og 2,
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet[45] («dyrehelseforordningen»), særlig artikkel 120 nr. 1 og 2,
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) av 8. juni 2016 om avlstekniske vilkår og avstamningsvilkår for avl, handel med og innførsel til Unionen av renrasede avlsdyr, hybridavlsdyr av svin og avlsmateriale fra dem og om endring av forordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), rådsdirektiv [89/608/EØF](https://lovdata.no/eu/31989l0608) og [90/425/EØF](https://lovdata.no/eu/31990l0425) og om oppheving av visse rettsakter med hensyn til dyreavl («dyreavlsforordningen»)[41], særlig artikkel 32 nr. 2,
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) av 8. juni 2016 om avlstekniske vilkår og avstamningsvilkår for avl, handel med og innførsel til Unionen av renrasede avlsdyr, hybridavlsdyr av svin og avlsmateriale fra dem og om endring av forordning [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), rådsdirektiv [89/608/EØF](https://lovdata.no/eu/31989l0608) og [90/425/EØF](https://lovdata.no/eu/31990l0425) og om oppheving av visse rettsakter med hensyn til dyreavl («dyreavlsforordningen»)[46], særlig artikkel 32 nr. 2,
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om veterinærpreparater og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082)[42], særlig artikkel 109 nr. 2, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om veterinærpreparater og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082)[47], særlig artikkel 109 nr. 2, og
 
 ut fra følgende betraktninger:
 
 1. I forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er det blant annet fastsatt alminnelige regler for medlemsstatenes ansvar for å opprette et system for identifikasjon og registrering av holdte landdyr, herunder hestedyr. I henhold til nevnte forordning skal medlemsstatene opprette og vedlikeholde en elektronisk database over holdte landdyr (heretter kalt «den elektroniske databasen»). I forordningen er det også fastsatt minstekrav til hvilke opplysninger om hestedyr som skal registreres i den elektroniske databasen: en unik kode for hestedyret (heretter kalt «unik kode»), identifikasjonsmetoden for hestedyret og anlegget der dyret vanligvis holdes. Det fastsettes også plikter for driftsansvarlige som holder hestedyr. De skal sikre at hvert enkelt av disse dyrene identifiseres: ved hjelp av en unik kode, ett enkelt, korrekt utfylt identifikasjonsdokument som er gyldig i hele dyrets levetid (heretter kalt «identifikasjonsdokumentet som er gyldig i hele dyrets levetid»), og et fysisk identifikasjonsmerke eller en annen metode som entydig knytter hestedyret til ett enkelt, korrekt utfylt identifikasjonsdokument som er gyldig i hele dyrets levetid.
 2. I forordning [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) fastsettes regler for avl og avstamning for handel med avlsdyr og avlsmateriale fra dem, og for innførsel av dem til Unionen, herunder regler for utstedelse av avlssertifikater som følger avlsdyrene. Det er særlig fastsatt at visse opplysninger som kreves i henhold til nevnte forordning for renrasede avlsdyr av hest, skal inngå i ett enkelt identifikasjonsdokument for hestedyr som er gyldig i hele dyrets levetid.
 3. I forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) er det fastsatt regler for omsetning, framstilling, import, eksport, levering, distribusjon, legemiddelovervåking, kontroll og bruk av veterinærpreparater, og det fastsettes blant annet særlige regler for tilførsel av veterinærpreparater til dyr bestemt til næringsmiddelproduksjon, herunder hestedyr. I forordningen er det særlig fastsatt krav til registrering av hestedyr og hvilke opplysninger som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid.
-4. Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035)[43], som ble vedtatt innenfor rammen av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), inneholder en vid definisjon av registrerte hestedyr og fastsetter tilleggskrav til identifikasjon av hestedyr samt regler for utstedelse av duplikater og erstatningsdokumenter. I forordningen er det også fastsatt at identifikasjonsdokumentet som er gyldig i hele dyrets levetid, skal inneholde et valideringsmerke eller, når det gjelder registrerte hester, en lisens som dokumenterer at dyret har en høyere helsestatus, slik at det kan omfattes av de særlige vilkårene for forflytning som er fastsatt i delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688)[44].
-5. I delegert kommisjonsforordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577)[45] er det fastsatt regler for innholdet i og formatet på opplysningene som er nødvendige for anvendelsen av artikkel 112 nr. 4 og artikkel 115 nr. 5 i forordning (EU) 2019/6, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid. Det gjelder i all hovedsak opplysninger om hvorvidt et enkelt hestedyr er utelukket fra slakting til konsum eller har fått medisinsk behandling med stoffer som anses som vesentlige for behandling av hestedyr, eller som gir ytterligere kliniske fordeler sammenlignet med andre tilgjengelige behandlingsalternativer for hestedyr, og der tilbakeholdingstiden for hestedyr skal være seks måneder.
-6. I henhold til artikkel 108 nr. 5 bokstav c) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) kan medlemsstatene når det er hensiktsmessig utpeke en annen myndighet eller bemyndige et annet organ eller en fysisk person til å sikre den praktiske anvendelsen av identifikasjons- og registreringssystemet, herunder utstedelse av identifikasjonsdokumenter. Kapittel III i europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625)[46] inneholder nærmere regler og vilkår for denne delegeringen. I henhold til artikkel 8 nr. 1 i rådsdirektiv 90/427/EØF[47] er organisasjoner og lag som fører eller oppretter stambøker, dessuten forpliktet til å utstede identifikasjonsdokumenter for registrerte dyr av hestefamilien. Nevnte direktiv oppheves imidlertid ved forordning [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) med virkning fra 21. april 2021. Det er derfor usikkert i hvilken grad medlemsstatene vil delegere den praktiske anvendelsen av systemet for identifikasjon av hestedyr til avlslag, organisasjoner som administrerer konkurranse- eller løpshester, eller andre organer med delegerte oppgaver. I denne forordningen bør det derfor fastsettes at disse oppgavene helt eller delvis kan delegeres til disse organene med delegerte oppgaver, og klargjøres hvilken rolle avlslag og organisasjoner som administrerer konkurranse- eller løpshester, skal ha i forbindelse med identifikasjon av hestedyr.
-7. De fleste merknadene fra den offentlige høringen om dette dokumentet[48] gjaldt avlslagenes utstedelse av identifikasjonsdokumenter. Lignende synspunkter er framsatt av en rekke medlemsstater. En særlig utfordring var utstedelsen av avlssertifikater for hestedyr som er innført i stambøker opprettet av avlslag som er anerkjent i andre medlemsstater enn medlemsstaten der dyret ble født.
+4. Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035)[48], som ble vedtatt innenfor rammen av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), inneholder en vid definisjon av registrerte hestedyr og fastsetter tilleggskrav til identifikasjon av hestedyr samt regler for utstedelse av duplikater og erstatningsdokumenter. I forordningen er det også fastsatt at identifikasjonsdokumentet som er gyldig i hele dyrets levetid, skal inneholde et valideringsmerke eller, når det gjelder registrerte hester, en lisens som dokumenterer at dyret har en høyere helsestatus, slik at det kan omfattes av de særlige vilkårene for forflytning som er fastsatt i delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688)[49].
+5. I delegert kommisjonsforordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577)[50] er det fastsatt regler for innholdet i og formatet på opplysningene som er nødvendige for anvendelsen av artikkel 112 nr. 4 og artikkel 115 nr. 5 i forordning (EU) 2019/6, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid. Det gjelder i all hovedsak opplysninger om hvorvidt et enkelt hestedyr er utelukket fra slakting til konsum eller har fått medisinsk behandling med stoffer som anses som vesentlige for behandling av hestedyr, eller som gir ytterligere kliniske fordeler sammenlignet med andre tilgjengelige behandlingsalternativer for hestedyr, og der tilbakeholdingstiden for hestedyr skal være seks måneder.
+6. I henhold til artikkel 108 nr. 5 bokstav c) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) kan medlemsstatene når det er hensiktsmessig utpeke en annen myndighet eller bemyndige et annet organ eller en fysisk person til å sikre den praktiske anvendelsen av identifikasjons- og registreringssystemet, herunder utstedelse av identifikasjonsdokumenter. Kapittel III i europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625)[51] inneholder nærmere regler og vilkår for denne delegeringen. I henhold til artikkel 8 nr. 1 i rådsdirektiv 90/427/EØF[52] er organisasjoner og lag som fører eller oppretter stambøker, dessuten forpliktet til å utstede identifikasjonsdokumenter for registrerte dyr av hestefamilien. Nevnte direktiv oppheves imidlertid ved forordning [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) med virkning fra 21. april 2021. Det er derfor usikkert i hvilken grad medlemsstatene vil delegere den praktiske anvendelsen av systemet for identifikasjon av hestedyr til avlslag, organisasjoner som administrerer konkurranse- eller løpshester, eller andre organer med delegerte oppgaver. I denne forordningen bør det derfor fastsettes at disse oppgavene helt eller delvis kan delegeres til disse organene med delegerte oppgaver, og klargjøres hvilken rolle avlslag og organisasjoner som administrerer konkurranse- eller løpshester, skal ha i forbindelse med identifikasjon av hestedyr.
+7. De fleste merknadene fra den offentlige høringen om dette dokumentet[53] gjaldt avlslagenes utstedelse av identifikasjonsdokumenter. Lignende synspunkter er framsatt av en rekke medlemsstater. En særlig utfordring var utstedelsen av avlssertifikater for hestedyr som er innført i stambøker opprettet av avlslag som er anerkjent i andre medlemsstater enn medlemsstaten der dyret ble født.
 8. For å gjøre systemet for identifikasjon av hestedyr mer praktisk samtidig som kravene i artikkel 110 nr. 1 bokstav a) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) oppfylles, bør det i denne forordningen fastsettes at avlslag og organisasjoner og lag som administrerer konkurranse- eller løpshester, kan utstede identifikasjonsdokumenter for registrerte hestedyr selv om disse ikke er organer med delegerte oppgaver. I så fall vil utstedelsen av identifikasjonsdokumentet begrenses til utfylling av de nødvendige opplysningene, trykking og innbinding samt registrering av opplysningene i databaser, mens vedkommende myndighet eller organet med delegerte oppgaver vil utlevere dokumentet til den driftsansvarlige som har søkt om det. Eksisterende driftssystemer for utstedelse og utlevering av identifikasjonsdokumenter som er gyldige i hele dyrets levetid, foretatt av organer med delegerte oppgaver i nært samarbeid med avlslag og organisasjoner og lag som administrerer konkurranse- eller løpshester, bør ikke berøres av disse bestemmelsene.
 9. Identifikasjonsdokumenter som er gyldige i hele dyrets levetid, bør ikke utstedes med mindre de er behørig utfylt med de identifikasjonsopplysningene som kreves i henhold til unionsretten, som også bør registreres i den elektroniske databasen i samsvar med denne forordningen.
-10. Den elektroniske databasen opprettet i samsvar med artikkel 109 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som inneholder opplysningene i samsvar med artikkel 64 i delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), bør være tilgjengelig på ulike sikkerhetsnivåer for driftsansvarlige, ansvarlige veterinærer samt vedkommende myndigheter eller organer med delegerte oppgaver i andre medlemsstater. Det bør dessuten oppfordres til utveksling av elektroniske data mellom medlemsstatene for å gjøre det lettere å spore hestedyr og kontrollere integriteten i næringsmiddelkjeden. Det er derfor nødvendig å fastsette minstekrav til slik datautveksling, idet det tas hensyn til kravene i artikkel 108 nr. 4 bokstav d) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og de relevante standardene nevnt i artikkel 37 i Kommisjonens gjennomføringsforordning (EU) 2019/1715[49].
+10. Den elektroniske databasen opprettet i samsvar med artikkel 109 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som inneholder opplysningene i samsvar med artikkel 64 i delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), bør være tilgjengelig på ulike sikkerhetsnivåer for driftsansvarlige, ansvarlige veterinærer samt vedkommende myndigheter eller organer med delegerte oppgaver i andre medlemsstater. Det bør dessuten oppfordres til utveksling av elektroniske data mellom medlemsstatene for å gjøre det lettere å spore hestedyr og kontrollere integriteten i næringsmiddelkjeden. Det er derfor nødvendig å fastsette minstekrav til slik datautveksling, idet det tas hensyn til kravene i artikkel 108 nr. 4 bokstav d) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og de relevante standardene nevnt i artikkel 37 i Kommisjonens gjennomføringsforordning (EU) 2019/1715[54].
 11. Et betydelig antall medlemsstater foretrekker et enkelt format på identifikasjonsdokumentet som er gyldig i hele dyrets levetid, med bare de opplysningene som kreves i samsvar med artikkel 65 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) og artikkel 1 i delegert forordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577), men dette enkle formatet vil ikke være tilstrekkelig til at identifikasjonsdokumentet som er gyldig i hele dyrets levetid, vil kunne brukes til flere formål og følge hestedyr ved avl eller idrett. Det er derfor berettiget å fastsette et format på identifikasjonsdokumentet som er gyldig i hele dyrets levetid, som gjør det mulig å utstede dokumentet i samsvar med minstekravene til dyrs og menneskers helse, samt i et utvidet format som også er egnet for avls-, konkurranse- og veddeløpsformål.
 12. Undersøkelser som nylig er gjennomført i medlemsstatene, har vist at merking av hestedyr bare med injiserbar signalgiver kanskje ikke er tilstrekkelig til å sikre identifikasjon av hestedyret, særlig ikke med henblikk på vern av folkehelsen. En beskrivelse av hestedyret som består av en beskrivelse og et oversiktsdiagram som angir ervervede og nedarvede fenotypiske egenskaper, for eksempel hvite mønstre, særlige farger, virvler, arr og om nødvendig kastanjenes form, er derfor et nødvendig utfyllende tillegg ved identifikasjonen for å hindre bedragersk slakting av hestedyr som tidligere har vært utelukket fra slakting til konsum.
 13. For å sikre at hestedyr beskrives korrekt i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, og som følger dyrene, bør medlemsstatenes vedkommende myndigheter, eller eventuelt organer med delegerte oppgaver, bestrebe seg på å følge beste praksis og gi opplæring til personalet som har ansvar for beskrivelsen av hestedyrene.
@@ -2690,33 +2862,33 @@ ut fra følgende betraktninger:
 17. I samsvar med artikkel 66 nr. 1 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) skal driftsansvarlige sikre at hestedyr til enhver tid følges av ett enkelt identifikasjonsdokument som er gyldig i hele dyrets levetid. Uavhengig av om dyret flyttes, innebærer dette kravet at identifikasjonsdokumentet som er gyldig i hele dyrets levetid, overdras fra den tidligere eieren til den nye eieren når hestedyret skifter eier.
 18. Selv om hestedyr alltid skal følges av sitt identifikasjonsdokument som er gyldig i hele dyrets levetid, i samsvar med gjeldende unionsregelverk, bør det i denne forordningen fastsettes unntak fra dette kravet dersom det er umulig eller upraktisk å bevare identifikasjonsdokumentet i hele levetiden til dyret, eller dersom dette dokumentet ikke er utstedt fordi hestedyret skal slaktes før det når alderen der første identifikasjon kreves.
 19. Når det gjelder daglig forflytning på medlemsstatenes nasjonale territorium, synes plastkort eller smartkort samt smarttelefon- eller nettbrettapplikasjoner som viser de vesentlige opplysningene i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, å være et nyttig tillegg til identifikasjonsdokumentet som er gyldig i hele dyrets levetid, og det bør i denne forordningen fastsettes visse regler for bruk av slike løsninger.
-20. Videre har kravet om at identifikasjonsdokumentet som er gyldig i hele dyrets levetid, skal følge skrotten av hestedyret til den virksomheten eller det anlegget som er godkjent i samsvar med artikkel 24 nr. 1 i europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069)[50], vist seg å være upraktisk i visse situasjoner, og det bør derfor begrenses til de situasjonene som er beskrevet i kapittel III bokstav a) iii) i vedlegg III til kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142)[51], eller være omfattet av nasjonal lovgivning.
-21. Hestedyr kan på et tidspunkt i livet bli hestedyr som er beregnet på slakting. Enhovede dyr, synonymt med hestedyr, er definert som «tamme hov- og klovdyr» i nr. 1.2 i vedlegg I til europaparlaments- og rådsforordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853)[52], som fastsetter særlige hygieneregler for næringsmidler av animalsk opprinnelse.
-22. For å forhindre at signalgivere kommer inn i næringsmiddelkjeden, skal den delen av kjøttet fra hestedyr som det ikke har vært mulig å fjerne signalgiveren fra på slaktetidspunktet, erklæres uegnet til konsum i samsvar med artikkel 45 bokstav m) i Kommisjonens gjennomføringsforordning (EU) 2019/627[53]. For å gjøre det lettere å finne implanterte signalgivere bør implantasjonsstedet standardiseres og angis i identifikasjonsdokumentet som er gyldig i hele dyrets levetid.
-23. UELN-systemet (Universal Equine Life Number – universelt individnummer for hestedyr) er godkjent på verdensbasis av de største hesteavls-, konkurranse- og veddeløpsorganisasjonene. Systemet er utarbeidet på initiativ fra World Breeding Federation for Sport Horses (WBFSH), International Stud-Book Committee (ISBC), World Arabian Horse Organization (WAHO), European Conference of Arabian Horse Organisations (ECAHO), International Anglo-Arabian Confederation (CIAA), Det internasjonale rideforbund (FEI) og Den europeiske travunion (UET). Opplysninger om dette systemet finnes på UELN-nettstedet([54]) som drives av det franske instituttet for hester og ridning (IFCE).
+20. Videre har kravet om at identifikasjonsdokumentet som er gyldig i hele dyrets levetid, skal følge skrotten av hestedyret til den virksomheten eller det anlegget som er godkjent i samsvar med artikkel 24 nr. 1 i europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069)[55], vist seg å være upraktisk i visse situasjoner, og det bør derfor begrenses til de situasjonene som er beskrevet i kapittel III bokstav a) iii) i vedlegg III til kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142)[56], eller være omfattet av nasjonal lovgivning.
+21. Hestedyr kan på et tidspunkt i livet bli hestedyr som er beregnet på slakting. Enhovede dyr, synonymt med hestedyr, er definert som «tamme hov- og klovdyr» i nr. 1.2 i vedlegg I til europaparlaments- og rådsforordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853)[57], som fastsetter særlige hygieneregler for næringsmidler av animalsk opprinnelse.
+22. For å forhindre at signalgivere kommer inn i næringsmiddelkjeden, skal den delen av kjøttet fra hestedyr som det ikke har vært mulig å fjerne signalgiveren fra på slaktetidspunktet, erklæres uegnet til konsum i samsvar med artikkel 45 bokstav m) i Kommisjonens gjennomføringsforordning (EU) 2019/627[58]. For å gjøre det lettere å finne implanterte signalgivere bør implantasjonsstedet standardiseres og angis i identifikasjonsdokumentet som er gyldig i hele dyrets levetid.
+23. UELN-systemet (Universal Equine Life Number – universelt individnummer for hestedyr) er godkjent på verdensbasis av de største hesteavls-, konkurranse- og veddeløpsorganisasjonene. Systemet er utarbeidet på initiativ fra World Breeding Federation for Sport Horses (WBFSH), International Stud-Book Committee (ISBC), World Arabian Horse Organization (WAHO), European Conference of Arabian Horse Organisations (ECAHO), International Anglo-Arabian Confederation (CIAA), Det internasjonale rideforbund (FEI) og Den europeiske travunion (UET). Opplysninger om dette systemet finnes på UELN-nettstedet([59]) som drives av det franske instituttet for hester og ridning (IFCE).
 24. UELN-systemet er egnet til å tildele et hestedyr en unik kode som nevnt i artikkel 109 nr. 1 bokstav d) i) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), ved dyrets første identifikasjon. Når koder tildeles den elektroniske databasen eller databasene som er opprettet av organer med delegerte oppgaver eller avlslag innenfor rammen av medlemsstatenes elektroniske database, bør kodene til disse databasene og formatet på den registrerte unike koden for de enkelte hestedyrene ikke føre til forveksling med kodene i det fastsatte UELN-systemet. Listen over tildelte UELN-koder bør derfor konsulteres før en ny kode tildeles en database for registrering av identifikasjonsopplysninger om hestedyr.
 25. Registrering av en unik UELN-kompatibel kode og bruk av den for å identifisere vedkommende myndigheter eller det organet med delegerte oppgaver som har fått i oppgave å utstede identifikasjonsdokumenter for hestedyr som er gyldige i hele dyrets levetid, bør også gjøre det lettere for vedkommende myndighet å levere tilbake det enkelte identifikasjonsdokumentet som er gyldig i hele dyrets levetid, når hestedyret er slaktet eller har dødd. Medlemsstatene bør om mulig gjøre bruk av de kontaktorganene som de har utpekt i samsvar med artikkel 103 i europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625), for å lette kommunikasjonen mellom vedkommende myndigheter med henblikk på gjensidig bistand.
-26. Verdens dyrehelseorganisasjon (OIE) har i samarbeid med International Horse Sports Confederation (IHSC) utarbeidet anbefalinger for sikker internasjonal forflytning av konkurransehester og begrepet høypresterende hester med høy helsestatus (HHP)([55]). I kapittel 4.17 i OIEs helseregelverk for landdyr[56] er det angitt anbefalinger om opprettelse av en delpopulasjon av hester med høy helsestatus, og i kapittel 5.12 i nevnte regelverk fastsettes et standardpass til bruk ved internasjonal forflytning av konkurransehester.
-27. I tillegg regulerer internasjonale private avtaler hvorvidt renrasede avlsdyr av hest er berettiget til å delta i internasjonale konkurranser. Tatt i betraktning hestesektorens internasjonale dimensjon bør Kommisjonen ta hensyn til disse avtalene for å opprettholde retten for disse renrasede avlsdyrene av hest til å delta i internasjonale konkurranser og ha adgang til konkurranser som organiseres i samsvar med artikkel 4 nr. 2 første strekpunkt bokstav a) i rådsdirektiv [90/428/EØF](https://lovdata.no/eu/31990l0428)[57].
-28. Som unntak fra artikkel 91 nr. 3 i delegert forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) kan gyldigheten av helsesertifikatet som kreves ved forflytning til en annen medlemsstat, forlenges fra 10 til 30 dager på vilkårene fastsatt i artikkel 92 i nevnte forordning, forutsatt at det treffes visse ytterligere helsetiltak, herunder tiltak for å forebygge andre sykdommer som rammer hestedyr enn de sykdommene som er oppført for disse artene i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[58].
+26. Verdens dyrehelseorganisasjon (OIE) har i samarbeid med International Horse Sports Confederation (IHSC) utarbeidet anbefalinger for sikker internasjonal forflytning av konkurransehester og begrepet høypresterende hester med høy helsestatus (HHP)([60]). I kapittel 4.17 i OIEs helseregelverk for landdyr[61] er det angitt anbefalinger om opprettelse av en delpopulasjon av hester med høy helsestatus, og i kapittel 5.12 i nevnte regelverk fastsettes et standardpass til bruk ved internasjonal forflytning av konkurransehester.
+27. I tillegg regulerer internasjonale private avtaler hvorvidt renrasede avlsdyr av hest er berettiget til å delta i internasjonale konkurranser. Tatt i betraktning hestesektorens internasjonale dimensjon bør Kommisjonen ta hensyn til disse avtalene for å opprettholde retten for disse renrasede avlsdyrene av hest til å delta i internasjonale konkurranser og ha adgang til konkurranser som organiseres i samsvar med artikkel 4 nr. 2 første strekpunkt bokstav a) i rådsdirektiv [90/428/EØF](https://lovdata.no/eu/31990l0428)[62].
+28. Som unntak fra artikkel 91 nr. 3 i delegert forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) kan gyldigheten av helsesertifikatet som kreves ved forflytning til en annen medlemsstat, forlenges fra 10 til 30 dager på vilkårene fastsatt i artikkel 92 i nevnte forordning, forutsatt at det treffes visse ytterligere helsetiltak, herunder tiltak for å forebygge andre sykdommer som rammer hestedyr enn de sykdommene som er oppført for disse artene i vedlegget til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[63].
 29. I samsvar med avsnitt II nr. 1 og 2 i vedlegg II til forordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853) skal driftsansvarlige for næringsmiddelforetak som driver slakterier, blant annet sikre at de framgangsmåtene som de har innført, garanterer at ethvert dyr, eller når det er relevant, hvert parti dyr som ankommer slakteriet, er korrekt identifisert.
 30. I samsvar med avsnitt III nr. 1–3 i vedlegg II til forordning (EF) nr. 853/2004 skal dessuten den driftsansvarlige på slakteriet motta, kontrollere og reagere på opplysninger om næringsmiddelkjeden ved å sørge for opplysninger om opprinnelse, historikk og håndtering av dyr beregnet på næringsmiddelproduksjon. I samsvar med avsnitt III nr. 7 i vedlegg II til nevnte forordning, kan vedkommende myndighet tillate at visse opplysninger om næringsmiddelkjeden for hestedyr sendes til slakteriet sammen med dyrene i stedet for at de sendes på forhånd. Det identifikasjonsdokumentet som følger hestedyr til slakting, bør derfor utfylle disse opplysningene om næringsmiddelkjeden. I samsvar med nevnte avsnitt III nr. 8 skal driftsansvarlige for næringsmiddelforetak kontrollere de passene som følger hestedyr, for å sikre at dyret ikke er utelukket fra slakting til konsum. Dersom driftsansvarlige for næringsmiddelforetak mottar dyret til slakting, skal de innlevere passet til den offentlige veterinæren.
-31. I forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) defineres dyr bestemt til næringsmiddelproduksjon med en henvisning til definisjonen i artikkel 2 bokstav b) i europaparlaments- og rådsforordning [(EF) nr. 470/2009](https://lovdata.no/eu/32009r0470)[59]. Visse bestemmelser i forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006), herunder bestemmelsene fastsatt i artikkel 112 og 115, får anvendelse på dyrearter som anses for å være bestemt til næringsmiddelproduksjon, og omfatter derfor enkeltdyr som ikke er beregnet på konsum, men som tilhører en art som lovlig brukes til konsum i Unionen.
-32. Med tanke på den spesifikke situasjonen til hestedyr som er født som dyr av en art bestemt til næringsmiddelproduksjon, men som ikke alltid er alet opp primært for dette formålet, og som i de fleste tilfeller ikke holdes i hele sin levetid av driftsansvarlige for næringsmiddelforetak som definert i artikkel 3 nr. 3 i europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178)[60], er det nødvendig å fastsette en framgangsmåte som sikrer sammenheng mellom kontrollene av identifikasjonsdokumentet som er gyldig i hele dyrets levetid, av hensyn til folkehelsen og håndteringen av identifikasjonsdokumentet som er gyldig i hele dyrets levetid, i samsvar med denne forordningen.
+31. I forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) defineres dyr bestemt til næringsmiddelproduksjon med en henvisning til definisjonen i artikkel 2 bokstav b) i europaparlaments- og rådsforordning [(EF) nr. 470/2009](https://lovdata.no/eu/32009r0470)[64]. Visse bestemmelser i forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006), herunder bestemmelsene fastsatt i artikkel 112 og 115, får anvendelse på dyrearter som anses for å være bestemt til næringsmiddelproduksjon, og omfatter derfor enkeltdyr som ikke er beregnet på konsum, men som tilhører en art som lovlig brukes til konsum i Unionen.
+32. Med tanke på den spesifikke situasjonen til hestedyr som er født som dyr av en art bestemt til næringsmiddelproduksjon, men som ikke alltid er alet opp primært for dette formålet, og som i de fleste tilfeller ikke holdes i hele sin levetid av driftsansvarlige for næringsmiddelforetak som definert i artikkel 3 nr. 3 i europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178)[65], er det nødvendig å fastsette en framgangsmåte som sikrer sammenheng mellom kontrollene av identifikasjonsdokumentet som er gyldig i hele dyrets levetid, av hensyn til folkehelsen og håndteringen av identifikasjonsdokumentet som er gyldig i hele dyrets levetid, i samsvar med denne forordningen.
 33. Den elektroniske databasen som medlemsstatene skal opprette, er derfor også et viktig verktøy ved kontroll av visse opplysninger i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, før det treffes en beslutning om å ta imot hestedyret til slakting til konsum. Dersom opplysningene om utelukkelse fra slakting til konsum i det relevante avsnittet i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, ikke stemmer overens med opplysningene i den elektroniske databasen, bør det gis forrang til de opplysningene fra en av disse kildene som medfører at hestedyret utelukkes fra slakting til konsum.
 34. Dersom hestedyrets identitet ikke kan fastslås med sikkerhet, kan det være nødvendig å utelukke det fra slakting til konsum. Det er derfor nødvendig å fastsette regler som gjør det mulig å dokumentere at et hestedyr utelukkes fra slakting til konsum, uavhengig av tilførsel av et preparat som brukes i samsvar med artikkel 112 nr. 4 i forordning (EU) 2019/6.
 35. Ettersom tilførsel av et preparat i samsvar med artikkel 112 nr. 4 i forordning (EU) 2019/6 fortsatt er den eneste grunnen til å utelukke et hestedyr fra slakting til konsum, med mindre vedkommende myndighet krever dette av administrative årsaker, bør det ikke lenger være nødvendig at den driftsansvarlige med ansvar for dyret kontrasignerer når et hestedyr utelukkes fra slakting til konsum i samsvar med Unionens regelverk.
 36. Samtidig bør tilførsel til et hestedyr av veterinærpreparater som er godkjent i samsvar med artikkel 8 nr. 4 i forordning (EU) 2019/6, tillates først etter at dyret er blitt utelukket fra slakting til konsum etter tilførsel av et preparat i samsvar med artikkel 112 nr. 4 i nevnte forordning.
-37. I samsvar med artikkel 109 nr. 2 i forordning (EU) 2019/6 er det også nødvendig å fastsette et standardskjema for de opplysningene som kreves for å tilføre preparater som er oppført på listen over stoffer som er opprettet i samsvar med artikkel 115 nr. 5 i nevnte forordning. Listen over stoffer som er vesentlige for behandling av hestedyr, eller som gir ytterligere kliniske fordeler sammenlignet med andre tilgjengelige behandlingsalternativer for hestedyr, og der tilbakeholdingstiden for hestedyr er seks måneder, er i dag fastsatt i kommisjonsforordning [(EF) nr. 1950/2006](https://lovdata.no/eu/32006r1950)[61].
+37. I samsvar med artikkel 109 nr. 2 i forordning (EU) 2019/6 er det også nødvendig å fastsette et standardskjema for de opplysningene som kreves for å tilføre preparater som er oppført på listen over stoffer som er opprettet i samsvar med artikkel 115 nr. 5 i nevnte forordning. Listen over stoffer som er vesentlige for behandling av hestedyr, eller som gir ytterligere kliniske fordeler sammenlignet med andre tilgjengelige behandlingsalternativer for hestedyr, og der tilbakeholdingstiden for hestedyr er seks måneder, er i dag fastsatt i kommisjonsforordning [(EF) nr. 1950/2006](https://lovdata.no/eu/32006r1950)[66].
 38. Formatet på opplysningene som er nødvendige ved anvendelsen av artikkel 115 nr. 5 i forordning (EU) 2019/6, og som skal inngå i identifikasjonsdokumentet for hestedyr som er gyldig i hele dyrets levetid, er også egnet til registrering av en administrativ midlertidig oppheving i minst seks måneder av slakting til konsum av hestedyr bestemt til næringsmiddelproduksjon i de tilfellene der det på strenge vilkår utstedes et duplikat av ett enkelt identifikasjonsdokument som er gyldig i hele dyrets levetid, uten at dyret utelukkes fra slakting til konsum.
-39. Reglene fastsatt i rådsdirektiv [96/22/EF](https://lovdata.no/eu/31996l0022)[62] får anvendelse på landbruksdyr, herunder hestedyr, samt på viltlevende dyr av disse artene som er oppdrettet på en driftsenhet. I henhold til artikkel 7 i nevnte direktiv kan handel med registrerte dyr av hestefamilien som har blitt tilført veterinærpreparater som inneholder allyltrenbolon eller beta-agonister for avlstekniske formål, som angitt i artikkel 4 i nevnte direktiv, finne sted før utløpet av tilbakeholdingstiden, forutsatt at vilkårene for tilførselen av disse produktene er oppfylt og behandlingstypen og -datoen oppføres i sertifikatet eller passet som følger disse dyrene.
-40. Ved delegert kommisjonsforordning [(EU) 20/692](https://lovdata.no/eu/32020r0692)[63] fastsettes blant annet vilkår for innførsel til Unionen av hestedyr fra tredjeland og for håndtering av disse dyrene etter innførsel. Det bør ved denne forordningen fastsettes en bestemmelse om at hestedyr som innføres til Unionen, skal identifiseres innen 30 dager. Ettersom et stort antall hester ankommer Unionen midlertidig, bør fristen på 30 dager begynne etter at tollprosedyren som kreves for frigivelse for fri omsetning fastsatt i europaparlaments- og rådsforordning [(EU) nr. 952/2013](https://lovdata.no/eu/32013r0952)[64], er avsluttet.
-41. Registrerte konkurranse- og løpshester omfattes av bestemmelsene i artikkel 136 nr. 1 bokstav b), artikkel 139 nr. 1 og artikkel 141 nr. 1 i delegert kommisjonsforordning [(EU) 2015/2446](https://lovdata.no/eu/32015r2446)[65] når det gjelder prosedyren for midlertidig innførsel. I henhold til disse bestemmelsene kan blant annet varene fortolles gjennom «enhver annen handling», herunder bare gjennom det faktum at varene krysser grensen til Unionens tollområde nevnt i artikkel 141 nr. 1 bokstav d) i nevnte forordning.
+39. Reglene fastsatt i rådsdirektiv [96/22/EF](https://lovdata.no/eu/31996l0022)[67] får anvendelse på landbruksdyr, herunder hestedyr, samt på viltlevende dyr av disse artene som er oppdrettet på en driftsenhet. I henhold til artikkel 7 i nevnte direktiv kan handel med registrerte dyr av hestefamilien som har blitt tilført veterinærpreparater som inneholder allyltrenbolon eller beta-agonister for avlstekniske formål, som angitt i artikkel 4 i nevnte direktiv, finne sted før utløpet av tilbakeholdingstiden, forutsatt at vilkårene for tilførselen av disse produktene er oppfylt og behandlingstypen og -datoen oppføres i sertifikatet eller passet som følger disse dyrene.
+40. Ved delegert kommisjonsforordning [(EU) 20/692](https://lovdata.no/eu/32020r0692)[68] fastsettes blant annet vilkår for innførsel til Unionen av hestedyr fra tredjeland og for håndtering av disse dyrene etter innførsel. Det bør ved denne forordningen fastsettes en bestemmelse om at hestedyr som innføres til Unionen, skal identifiseres innen 30 dager. Ettersom et stort antall hester ankommer Unionen midlertidig, bør fristen på 30 dager begynne etter at tollprosedyren som kreves for frigivelse for fri omsetning fastsatt i europaparlaments- og rådsforordning [(EU) nr. 952/2013](https://lovdata.no/eu/32013r0952)[69], er avsluttet.
+41. Registrerte konkurranse- og løpshester omfattes av bestemmelsene i artikkel 136 nr. 1 bokstav b), artikkel 139 nr. 1 og artikkel 141 nr. 1 i delegert kommisjonsforordning [(EU) 2015/2446](https://lovdata.no/eu/32015r2446)[70] når det gjelder prosedyren for midlertidig innførsel. I henhold til disse bestemmelsene kan blant annet varene fortolles gjennom «enhver annen handling», herunder bare gjennom det faktum at varene krysser grensen til Unionens tollområde nevnt i artikkel 141 nr. 1 bokstav d) i nevnte forordning.
 42. Renrasede avlsdyr av hest som innføres til Unionen for avlsformål, kan omfattes av prosedyren for innenlands bearbeiding som fastsatt i artikkel 256 i forordning (EU) nr. 952/2013, der ikke-EU-varer kan brukes innenfor Unionens tollområde i en eller flere bearbeidingsprosesser uten at disse varene omfattes av importavgift, andre avgifter eller handelspolitiske tiltak, såfremt de ikke innebærer et forbud mot å innføre varer til eller utføre varer fra Unionens tollområde. Prosedyren for innenlands bearbeiding gir mulighet for at avlshestene og avlsresultatet deres kan frigis for fri omsetning eller gjeneksporteres ved avslutningen av bearbeidingsprosessene, sammen med andre alternative måter å avslutte denne prosedyren på.
-43. Når ett enkelt identifikasjonsdokument som er gyldig i hele dyrets levetid, utstedes for et hestedyr som ble innført til Unionen fra et tredjeland og ble frigitt for fri omsetning, bør vedkommende myndighet etter innførsel til Unionen utelukke hestedyret fra å ha status som et dyr som kan slaktes til konsum, dersom opprinnelsestredjelandet ikke er oppført i kommisjonsbeslutning [2011/163/EU](https://lovdata.no/eu/32011d0163)[66] eller det er andre årsaker til ikke å godkjenne helseattestasjonen i nr. II.1.6 i det offisielle sertifikatet som følger hestedyret til grensen fastsatt i Kommisjonens gjennomføringsforordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403)[67].
-44. I delegert kommisjonsforordning [(EU) 2017/1940](https://lovdata.no/eu/32017r1940)[68] fastsettes innholdet i og formatet til avlssertifikater utstedt for renrasede avlsdyr av hest som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid. I denne forordningen bør det derfor fastsettes regler for registrering av opplysninger om renrasede avlsdyr av hest i avlssertifikatet i identifikasjonsdokumentet som er gyldig i hele dyrets levetid.
-45. I rådsforordning (EF) nr. 1/2005[69] defineres «registrerte dyr av hestefamilien» med henvisning til rådsdirektiv [90/426/EØF](https://lovdata.no/eu/31990l0426)[70]. Ettersom dette begrepet ikke brukes i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), bør det presiseres at begrepet er synonymt med «registrert hestedyr» som definert i denne forordningen.
-46. Med henblikk på en ensartet anvendelse av Unionens regelverk for identifikasjon av hestedyr i medlemsstatene, og for å sikre at regelverket er tydelig og oversiktlig, bør datoene nevnt i artikkel 86 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) fastsettes i denne gjennomføringsforordningen. Ettersom delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) får anvendelse fra 21. april 2021, bør denne forordningen også få anvendelse fra den datoen. Ettersom delegert forordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577) først får anvendelse fra 28. januar 2022, bør imidlertid vedlegg I til Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262)[71] fortsatt få anvendelse til og med 27. januar 2022.
+43. Når ett enkelt identifikasjonsdokument som er gyldig i hele dyrets levetid, utstedes for et hestedyr som ble innført til Unionen fra et tredjeland og ble frigitt for fri omsetning, bør vedkommende myndighet etter innførsel til Unionen utelukke hestedyret fra å ha status som et dyr som kan slaktes til konsum, dersom opprinnelsestredjelandet ikke er oppført i kommisjonsbeslutning [2011/163/EU](https://lovdata.no/eu/32011d0163)[71] eller det er andre årsaker til ikke å godkjenne helseattestasjonen i nr. II.1.6 i det offisielle sertifikatet som følger hestedyret til grensen fastsatt i Kommisjonens gjennomføringsforordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403)[72].
+44. I delegert kommisjonsforordning [(EU) 2017/1940](https://lovdata.no/eu/32017r1940)[73] fastsettes innholdet i og formatet til avlssertifikater utstedt for renrasede avlsdyr av hest som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid. I denne forordningen bør det derfor fastsettes regler for registrering av opplysninger om renrasede avlsdyr av hest i avlssertifikatet i identifikasjonsdokumentet som er gyldig i hele dyrets levetid.
+45. I rådsforordning (EF) nr. 1/2005[74] defineres «registrerte dyr av hestefamilien» med henvisning til rådsdirektiv [90/426/EØF](https://lovdata.no/eu/31990l0426)[75]. Ettersom dette begrepet ikke brukes i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), bør det presiseres at begrepet er synonymt med «registrert hestedyr» som definert i denne forordningen.
+46. Med henblikk på en ensartet anvendelse av Unionens regelverk for identifikasjon av hestedyr i medlemsstatene, og for å sikre at regelverket er tydelig og oversiktlig, bør datoene nevnt i artikkel 86 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) fastsettes i denne gjennomføringsforordningen. Ettersom delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) får anvendelse fra 21. april 2021, bør denne forordningen også få anvendelse fra den datoen. Ettersom delegert forordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577) først får anvendelse fra 28. januar 2022, bør imidlertid vedlegg I til Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262)[76] fortsatt få anvendelse til og med 27. januar 2022.
 47. Tiltakene fastsatt i denne forordningen er i samsvar med uttalelse fra Den faste komité for planter, dyr, næringsmidler og fôr, Den faste komité for veterinærpreparater og Den faste komité for avlsspørsmål.
 
 VEDTATT DENNE FORORDNINGEN:
@@ -3770,14 +3942,14 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til [traktaten om Den europeiske unions virkemåte](https://lovdata.no/eu/12016e),
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082)[72], særlig artikkel 109 nr. 1, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082)[77], særlig artikkel 109 nr. 1, og
 
 ut fra følgende betraktninger:
 
-1. I samsvar med artikkel 8 nr. 4 i forordning (EU) 2019/6 er det ikke nødvendig å inngi visse data som normalt kreves i forbindelse med markedsføringstillatelsen for et legemiddel til dyr, for legemidler beregnet på hestedyr som i «identifikasjonsdokumentet som er gyldig i hele dyrets levetid» nevnt i artikkel 114 nr. 1 bokstav c) i europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)[73] er erklært å ikke være beregnet på slakting til konsum.
+1. I samsvar med artikkel 8 nr. 4 i forordning (EU) 2019/6 er det ikke nødvendig å inngi visse data som normalt kreves i forbindelse med markedsføringstillatelsen for et legemiddel til dyr, for legemidler beregnet på hestedyr som i «identifikasjonsdokumentet som er gyldig i hele dyrets levetid» nevnt i artikkel 114 nr. 1 bokstav c) i europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)[78] er erklært å ikke være beregnet på slakting til konsum.
 2. I artikkel 112 i forordning (EU) 2019/6 er det fastsatt et unntak for dyrearter som ikke er bestemt til næringsmiddelproduksjon, fra regelen om at et legemiddel til dyr må brukes i samsvar med vilkårene for markedsføringstillatelsen. I samsvar med artikkel 112 nr. 4 får det unntaket også anvendelse på en veterinærs behandling av et hestedyr, forutsatt at det i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, er erklært å ikke være beregnet på slakting til konsum.
 3. Ved artikkel 115 nr. 5 i forordning (EU) 2019/6 gis Kommisjonen myndighet til ved hjelp av gjennomføringsrettsakter å opprette en liste over stoffer som er av avgjørende betydning for behandling av hestedyr, eller som medfører ytterligere klinisk nytte sammenlignet med andre behandlingsalternativer som er tilgjengelige for hestedyr, og der tilbakeholdingstiden for hestedyr er seks måneder. For å sikre vern av forbrukerne bør opplysningene om en behandling som er gitt i samsvar med artikkel 115 nr. 5, dokumenteres i identifikasjonsdokumentet som er gyldig i hele dyrets levetid.
-4. Idet det tas hensyn til hestedyrs levetid og særtrekkene ved identifikasjonsdokumentet som ledsager dem, bør gyldige identifikasjonsdokumenter som er utstedt i samsvar med kommisjonsvedtak [93/623/EØF](https://lovdata.no/eu/31993d0623)[74] og [2000/68/EF](https://lovdata.no/eu/32000*0068)[75], kommisjonsforordning [(EF) nr. 504/2008](https://lovdata.no/eu/32008r0504)[76] og Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262)[77], anses for å oppfylle kravene til innhold og format når det gjelder den informasjonen som er nødvendig for å gi en behandling med et legemiddel til dyr i samsvar med artikkel 112 nr. 4, eller en behandling som inneholder et stoff som er oppført på listen opprettet i samsvar med artikkel 115 nr. 5 i forordning (EU) 2019/6, i formatet fastsatt i denne forordningen.
+4. Idet det tas hensyn til hestedyrs levetid og særtrekkene ved identifikasjonsdokumentet som ledsager dem, bør gyldige identifikasjonsdokumenter som er utstedt i samsvar med kommisjonsvedtak [93/623/EØF](https://lovdata.no/eu/31993d0623)[79] og [2000/68/EF](https://lovdata.no/eu/32000*0068)[80], kommisjonsforordning [(EF) nr. 504/2008](https://lovdata.no/eu/32008r0504)[81] og Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262)[82], anses for å oppfylle kravene til innhold og format når det gjelder den informasjonen som er nødvendig for å gi en behandling med et legemiddel til dyr i samsvar med artikkel 112 nr. 4, eller en behandling som inneholder et stoff som er oppført på listen opprettet i samsvar med artikkel 115 nr. 5 i forordning (EU) 2019/6, i formatet fastsatt i denne forordningen.
 5. Denne forordningen bør få anvendelse fra 28. januar 2022 i samsvar med anvendelsesdatoen fastsatt i forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006).
 6. I samsvar med artikkel 147 nr. 5 i forordning (EU) 2019/6 har Kommisjonen rådført seg med sakkyndige utpekt av hver medlemsstat.
 
@@ -3909,96 +4081,106 @@ b. Formatet på erklæringen nevnt i bokstav a) skal være kompatibelt med en ti
 
 **30.** Kommisjonsvedtak [2009/712/EF](https://lovdata.no/eu/32009d0712) av 18. september 2009 om gjennomføring av rådsdirektiv [2008/73/EF](https://lovdata.no/eu/32008l0073) med omsyn til Internett-baserte informasjonssider som inneheld lister over verksemder og laboratorium som er godkjende av medlemsstatane i samsvar med fellesskapsregelverket på veterinærområdet og det avlstekniske området (EUT L 247 av 19.9.2009, s. 13).
 
-**31.** Hos andre fuglearter enn Galliformes kan serologiske tester av og til gi som resultat et uakseptabelt antall falskt positive reaksjoner.
+**31.** Delegert kommisjonsforordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131) av 20. januar 2026 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved ikke-kommersiell forflytning av kjæledyr (EUT L 2026/131 av 27. mars 2026, ELI: http://data.europa.eu/eli/reg_del/2026/131/oj).◄**M3**
 
-**32.** Det finnes på nåværende tidspunkt ingen test som kan skille mellom reaksjon på infeksjon med Salmonella Pullorum og Salmonella Gallinarum og reaksjon på vaksinasjon for denne serotypen.
+**32.** Kommisjonens gjennomføringsforordning [(EU) 2026/705](https://lovdata.no/eu/32026r0705) av 20. mars 2026 om fastsettelse av maler for identifikasjonsdokumenter og erklæringer for ikke-kommersielle forflytninger av kjæledyr (EUT L 2026/705 av 27.3.2026, ELI: http://data.europa.eu/eli/reg_impl/2026/705/oj).
 
-**33.** EUT L 84 av 31.3.2016, s. 1.
+**33.** Kommisjonsvedtak [2003/803/EF](https://lovdata.no/eu/32003d0803) av 26. november 2003 om opprettelse av et standardpass for forflytning av hunder, katter og ildrer innenfor Fellesskapet (EUT L 312 av 27.11.2003, s. 1, ELI: http://data.europa.eu/eli/dec/2003/803/oj).
 
-**34.** Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg (EUT L 314 av 5.12.2019, s. 115).
+**34.** Kommisjonens gjennomføringsforordning [(EU) nr. 577/2013](https://lovdata.no/eu/32013r0577) av 28. juni 2013 om modellen for identifikasjonsdokumentene for ikke-kommersiell forflytning av hunder, katter og ildrer, om fastsettelse av lister over territorier og tredjestater og om krav til formatet til, utformingen av og språket i erklæringene som godtgjør samsvar med visse vilkår fastsatt i europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) (EUT L 178 av 28.6.2013, s. 109, ELI: http://data.europa.eu/eli/reg_impl/2013/577/oj).◄**M3**
 
-**35.** Europaparlaments- og rådsforordning [(EF) nr. 1760/2000](https://lovdata.no/eu/32000r1760) av 17. juli 2000 om opprettelse av et system for identifikasjon og registrering av storfe og om merking av storfekjøtt og storfekjøttprodukter og om oppheving av rådsforordning [(EF) nr. 820/97](https://lovdata.no/eu/31997r0820) (EFT L 204 av 11.8.2000, s. 1).
+**35.** Delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140, ELI: http://data.europa.eu/eli/reg_del/2020/688/oj).
 
-**36.** Rådsforordning [(EF) nr. 21/2004](https://lovdata.no/eu/32004r0021) av 17. desember 2003 om opprettelse av et system for identifikasjon og registrering av sauer og geiter og om endring av forordning [(EF) nr. 1782/2003](https://lovdata.no/eu/32003r1782) og direktiv [92/102/EØF](https://lovdata.no/eu/31992l0102) og 64/432/EØF (EUT L 5 av 9.1.2004, s. 8).
+**36.** Hos andre fuglearter enn Galliformes kan serologiske tester av og til gi som resultat et uakseptabelt antall falskt positive reaksjoner.
 
-**37.** Rådsdirektiv [2008/71/EF](https://lovdata.no/eu/32008l0071) av 15. juli 2008 om identifikasjon og registrering av svin (EUT L 213 av 8.8.2008, s. 31).
+**37.** Det finnes på nåværende tidspunkt ingen test som kan skille mellom reaksjon på infeksjon med Salmonella Pullorum og Salmonella Gallinarum og reaksjon på vaksinasjon for denne serotypen.
 
-**38.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstatene eller Unionen i denne forordningen Det forente kongerike med hensyn til Nord-Irland
+**38.** EUT L 84 av 31.3.2016, s. 1.
 
-**39.** Unntatt for Hellas, der tobokstavkoden «EL» skal brukes.
+**39.** Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg (EUT L 314 av 5.12.2019, s. 115).
 
-**40.** EUT L 84 av 31.3.2016, s. 1.
+**40.** Europaparlaments- og rådsforordning [(EF) nr. 1760/2000](https://lovdata.no/eu/32000r1760) av 17. juli 2000 om opprettelse av et system for identifikasjon og registrering av storfe og om merking av storfekjøtt og storfekjøttprodukter og om oppheving av rådsforordning [(EF) nr. 820/97](https://lovdata.no/eu/31997r0820) (EFT L 204 av 11.8.2000, s. 1).
 
-**41.** EUT L 171 av 29.6.2016, s. 66.
+**41.** Rådsforordning [(EF) nr. 21/2004](https://lovdata.no/eu/32004r0021) av 17. desember 2003 om opprettelse av et system for identifikasjon og registrering av sauer og geiter og om endring av forordning [(EF) nr. 1782/2003](https://lovdata.no/eu/32003r1782) og direktiv [92/102/EØF](https://lovdata.no/eu/31992l0102) og 64/432/EØF (EUT L 5 av 9.1.2004, s. 8).
 
-**42.** EUT L 4 av 7.1.2019, s. 43.
+**42.** Rådsdirektiv [2008/71/EF](https://lovdata.no/eu/32008l0071) av 15. juli 2008 om identifikasjon og registrering av svin (EUT L 213 av 8.8.2008, s. 31).
 
-**43.** Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for godkjenning av anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg (EUT L 314 av 5.12.2019, s. 115).
+**43.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstatene eller Unionen i denne forordningen Det forente kongerike med hensyn til Nord-Irland
 
-**44.** Delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140).
+**44.** Unntatt for Hellas, der tobokstavkoden «EL» skal brukes.
 
-**45.** Delegert kommisjonsforordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577) av 29. januar 2021 om utfylling av europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) med hensyn til innholdet i og formatet på opplysningene som er nødvendige for anvendelsen av artikkel 112 nr. 4 og artikkel 115 nr. 5, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, som er nevnt i artikkel 8 nr. 4 i nevnte forordning (EUT L 123 av 9.4.2021, s. 3).
+**45.** EUT L 84 av 31.3.2016, s. 1.
 
-**46.** Europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) av 15. mars 2017 om offentlig kontroll og annen offentlig virksomhet som gjennomføres for å sikre anvendelsen av næringsmiddel- og fôrvareregelverket samt regler for dyrs helse og velferd, plantehelse og plantevernmidler, om endring av europaparlaments- og rådsforordning [(EF) nr. 999/2001](https://lovdata.no/eu/32001r0999), [(EF) nr. 396/2005](https://lovdata.no/eu/32005r0396), [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069), [(EF) nr. 1107/2009](https://lovdata.no/eu/32009r1107), [(EU) nr. 1151/2012](https://lovdata.no/eu/32012r1151), [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2016/2031](https://lovdata.no/eu/32016r2031), rådsforordning (EF) nr. 1/2005 og [(EF) nr. 1099/2009](https://lovdata.no/eu/32009r1099) samt rådsdirektiv [98/58/EF](https://lovdata.no/eu/31998l0058), [1999/74/EF](https://lovdata.no/eu/31999l0074), [2007/43/EF](https://lovdata.no/eu/32007l0043), [2008/119/EF](https://lovdata.no/eu/32008l0119) og [2008/120/EF](https://lovdata.no/eu/32008l0120) og om oppheving av europaparlaments- og rådsforordning [(EF) nr. 854/2004](https://lovdata.no/eu/32004r0854) og [(EF) nr. 882/2004](https://lovdata.no/eu/32004r0882), rådsdirektiv [89/608/EØF](https://lovdata.no/eu/31989l0608), [89/662/EØF](https://lovdata.no/eu/31989l0662), [90/425/EØF](https://lovdata.no/eu/31990l0425), [91/496/EØF](https://lovdata.no/eu/31991l0496), [96/23/EF](https://lovdata.no/eu/31996l0023), [96/93/EF](https://lovdata.no/eu/31996l0093) og [97/78/EF](https://lovdata.no/eu/31997l0078) og rådsvedtak [92/438/EØF](https://lovdata.no/eu/31992d0438) (forordningen om offentlig kontroll) (EUT L 95 av 7.4.2017, s. 1).
+**46.** EUT L 171 av 29.6.2016, s. 66.
 
-**47.** Rådsdirektiv [90/427/EØF](https://lovdata.no/eu/31990l0427) av 26. juni 1990 om vilkår med hensyn til avl og avstamning ved handel med dyr av hestefamilien innenfor Fellesskapet (EFT L 224 av 18.8.1990, s. 55).
+**47.** EUT L 4 av 7.1.2019, s. 43.
 
-**48.** https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/11855-Laying-down-rules-on-equine-passports
+**48.** Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for godkjenning av anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg (EUT L 314 av 5.12.2019, s. 115).
 
-**49.** Kommisjonens gjennomføringsforordning [(EU) 2019/1715](https://lovdata.no/eu/32019r1715) av 30. september 2019 om fastsettelse av regler for driften av informasjonsstyringssystemet for offentlig kontroll og dets systemkomponenter («IMSOC-forordningen») (EUT L 261 av 14.10.2019, s. 37).
+**49.** Delegert kommisjonsforordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140).
 
-**50.** Europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) av 21. oktober 2009 om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om oppheving av forordning [(EF) nr. 1774/2002](https://lovdata.no/eu/32002r1774) (forordningen om animalske biprodukter) (EUT L 300 av 14.11.2009, s. 1).
+**50.** Delegert kommisjonsforordning [(EU) 2021/577](https://lovdata.no/eu/32021r0577) av 29. januar 2021 om utfylling av europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) med hensyn til innholdet i og formatet på opplysningene som er nødvendige for anvendelsen av artikkel 112 nr. 4 og artikkel 115 nr. 5, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, som er nevnt i artikkel 8 nr. 4 i nevnte forordning (EUT L 123 av 9.4.2021, s. 3).
 
-**51.** Kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142) av 25. februar 2011 om gjennomføring av europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om gjennomføring av rådsdirektiv [97/78/EF](https://lovdata.no/eu/31997l0078) med hensyn til visse prøver og produkter som er unntatt fra veterinærkontroll på grensen i henhold til nevnte direktiv (EUT L 54 av 26.2.2011, s. 1).
+**51.** Europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) av 15. mars 2017 om offentlig kontroll og annen offentlig virksomhet som gjennomføres for å sikre anvendelsen av næringsmiddel- og fôrvareregelverket samt regler for dyrs helse og velferd, plantehelse og plantevernmidler, om endring av europaparlaments- og rådsforordning [(EF) nr. 999/2001](https://lovdata.no/eu/32001r0999), [(EF) nr. 396/2005](https://lovdata.no/eu/32005r0396), [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069), [(EF) nr. 1107/2009](https://lovdata.no/eu/32009r1107), [(EU) nr. 1151/2012](https://lovdata.no/eu/32012r1151), [(EU) nr. 652/2014](https://lovdata.no/eu/32014r0652), [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2016/2031](https://lovdata.no/eu/32016r2031), rådsforordning (EF) nr. 1/2005 og [(EF) nr. 1099/2009](https://lovdata.no/eu/32009r1099) samt rådsdirektiv [98/58/EF](https://lovdata.no/eu/31998l0058), [1999/74/EF](https://lovdata.no/eu/31999l0074), [2007/43/EF](https://lovdata.no/eu/32007l0043), [2008/119/EF](https://lovdata.no/eu/32008l0119) og [2008/120/EF](https://lovdata.no/eu/32008l0120) og om oppheving av europaparlaments- og rådsforordning [(EF) nr. 854/2004](https://lovdata.no/eu/32004r0854) og [(EF) nr. 882/2004](https://lovdata.no/eu/32004r0882), rådsdirektiv [89/608/EØF](https://lovdata.no/eu/31989l0608), [89/662/EØF](https://lovdata.no/eu/31989l0662), [90/425/EØF](https://lovdata.no/eu/31990l0425), [91/496/EØF](https://lovdata.no/eu/31991l0496), [96/23/EF](https://lovdata.no/eu/31996l0023), [96/93/EF](https://lovdata.no/eu/31996l0093) og [97/78/EF](https://lovdata.no/eu/31997l0078) og rådsvedtak [92/438/EØF](https://lovdata.no/eu/31992d0438) (forordningen om offentlig kontroll) (EUT L 95 av 7.4.2017, s. 1).
 
-**52.** Europaparlaments- og rådsforordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853) av 29. april 2004 om fastsettelse av særlige hygieneregler for næringsmidler av animalsk opprinnelse (EUT L 139 av 30.4.2004, s. 55).
+**52.** Rådsdirektiv [90/427/EØF](https://lovdata.no/eu/31990l0427) av 26. juni 1990 om vilkår med hensyn til avl og avstamning ved handel med dyr av hestefamilien innenfor Fellesskapet (EFT L 224 av 18.8.1990, s. 55).
 
-**53.** Kommisjonens gjennomføringsforordning [(EU) 2019/627](https://lovdata.no/eu/32019r0627) av 15. mars 2019 om fastsettelse av ensartede praktiske ordninger for gjennomføringen av offentlig kontroll av produkter av animalsk opprinnelse beregnet på konsum i samsvar med europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625), og om endring av kommisjonsforordning [(EF) nr. 2074/2005](https://lovdata.no/eu/32005r2074) når det gjelder offentlig kontroll (EUT L 131 av 17.5.2019, s. 51).
+**53.** https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/11855-Laying-down-rules-on-equine-passports
 
-**54.** http://www.ueln.net
+**54.** Kommisjonens gjennomføringsforordning [(EU) 2019/1715](https://lovdata.no/eu/32019r1715) av 30. september 2019 om fastsettelse av regler for driften av informasjonsstyringssystemet for offentlig kontroll og dets systemkomponenter («IMSOC-forordningen») (EUT L 261 av 14.10.2019, s. 37).
 
-**55.** Verdens dyrehelseorganisasjon (OIE), Facilitation of International Competition Horse Movement. OIE – IHSC partnership for safe international movements of competition horses. https://www.oie.int/en/scientific-expertise/specific-information-and-recommendations/international-competition-horse-movement/
+**55.** Europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) av 21. oktober 2009 om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om oppheving av forordning [(EF) nr. 1774/2002](https://lovdata.no/eu/32002r1774) (forordningen om animalske biprodukter) (EUT L 300 av 14.11.2009, s. 1).
 
-**56.** https://www.oie.int/en/standard-setting/terrestrial-code/access-online/ (2019-utgaven).
+**56.** Kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142) av 25. februar 2011 om gjennomføring av europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om gjennomføring av rådsdirektiv [97/78/EF](https://lovdata.no/eu/31997l0078) med hensyn til visse prøver og produkter som er unntatt fra veterinærkontroll på grensen i henhold til nevnte direktiv (EUT L 54 av 26.2.2011, s. 1).
 
-**57.** Rådsdirektiv [90/428/EØF](https://lovdata.no/eu/31990l0428) av 26. juni 1990 om handel med dyr av hestefamilien beregnet på konkurranser og om fastsettelse av vilkår for deltakelse i konkurranser (EFT L 224 av 18.8.1990, s. 60).
+**57.** Europaparlaments- og rådsforordning [(EF) nr. 853/2004](https://lovdata.no/eu/32004r0853) av 29. april 2004 om fastsettelse av særlige hygieneregler for næringsmidler av animalsk opprinnelse (EUT L 139 av 30.4.2004, s. 55).
 
-**58.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
+**58.** Kommisjonens gjennomføringsforordning [(EU) 2019/627](https://lovdata.no/eu/32019r0627) av 15. mars 2019 om fastsettelse av ensartede praktiske ordninger for gjennomføringen av offentlig kontroll av produkter av animalsk opprinnelse beregnet på konsum i samsvar med europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625), og om endring av kommisjonsforordning [(EF) nr. 2074/2005](https://lovdata.no/eu/32005r2074) når det gjelder offentlig kontroll (EUT L 131 av 17.5.2019, s. 51).
 
-**59.** Europaparlaments- og rådsforordning [(EF) nr. 470/2009](https://lovdata.no/eu/32009r0470) av 6. mai 2009 om framgangsmåter i Fellesskapet for å fastsette grenseverdier for restmengder av farmakologisk virksomme stoffer i næringsmidler av animalsk opprinnelse, om oppheving av rådsforordning [(EØF) nr. 2377/90](https://lovdata.no/eu/31990r2377) og om endring av europaparlaments- og rådsdirektiv [2001/82/EF](https://lovdata.no/eu/32001l0082) og europaparlaments- og rådsforordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726) (EUT L 152 av 16.6.2009, s. 11).
+**59.** http://www.ueln.net
 
-**60.** Europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178) av 28. januar 2002 om fastsettelse av allmenne prinsipper og krav i næringsmiddelregelverket, om opprettelse av Den europeiske myndighet for næringsmiddeltrygghet og om fastsettelse av framgangsmåter i forbindelse med næringsmiddeltrygghet (EFT L 31 av 1.2.2002, s. 1).
+**60.** Verdens dyrehelseorganisasjon (OIE), Facilitation of International Competition Horse Movement. OIE – IHSC partnership for safe international movements of competition horses. https://www.oie.int/en/scientific-expertise/specific-information-and-recommendations/international-competition-horse-movement/
 
-**61.** Kommisjonsforordning [(EF) nr. 1950/2006](https://lovdata.no/eu/32006r1950) av 13. desember 2006 om opprettelse av en liste over stoffer som er vesentlige for behandling av dyr av hestefamilien, og stoffer som gir ytterligere kliniske fordeler, i samsvar med europaparlaments- og rådsdirektiv [2001/82/EF](https://lovdata.no/eu/32001l0082) om innføring av et fellesskapsregelverk for veterinærpreparater (EUT L 367 av 22.12.2006, s. 33).
+**61.** https://www.oie.int/en/standard-setting/terrestrial-code/access-online/ (2019-utgaven).
 
-**62.** Rådsdirektiv [96/22/EF](https://lovdata.no/eu/31996l0022) av 29. april 1996 om forbud mot bruk av visse stoffer med hormonell eller tyreostatisk virkning samt beta-agonister innenfor husdyrhold og om oppheving av direktiv [81/602/EØF](https://lovdata.no/eu/31981l0602), [88/146/EØF](https://lovdata.no/eu/31988l0146) og [88/299/EØF](https://lovdata.no/eu/31988l0299) (EFT L 125 av 23.5.1996, s. 3).
+**62.** Rådsdirektiv [90/428/EØF](https://lovdata.no/eu/31990l0428) av 26. juni 1990 om handel med dyr av hestefamilien beregnet på konkurranser og om fastsettelse av vilkår for deltakelse i konkurranser (EFT L 224 av 18.8.1990, s. 60).
 
-**63.** Delegert kommisjonsforordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for innførsel til Unionen og forflytning og håndtering etter innførsel av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse (EUT L 174 av 3.6.2020, s. 379).
+**63.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
 
-**64.** Europaparlaments- og rådsforordning [(EU) nr. 952/2013](https://lovdata.no/eu/32013r0952) av 9. oktober 2013 om fastsettelse av Unionens tollkodeks (EUT L 269 av 10.10.2013, s. 1).
+**64.** Europaparlaments- og rådsforordning [(EF) nr. 470/2009](https://lovdata.no/eu/32009r0470) av 6. mai 2009 om framgangsmåter i Fellesskapet for å fastsette grenseverdier for restmengder av farmakologisk virksomme stoffer i næringsmidler av animalsk opprinnelse, om oppheving av rådsforordning [(EØF) nr. 2377/90](https://lovdata.no/eu/31990r2377) og om endring av europaparlaments- og rådsdirektiv [2001/82/EF](https://lovdata.no/eu/32001l0082) og europaparlaments- og rådsforordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726) (EUT L 152 av 16.6.2009, s. 11).
 
-**65.** Delegert kommisjonsforordning [(EU) 2015/2446](https://lovdata.no/eu/32015r2446) av 28. juli 2015 om utfylling av europaparlaments- og rådsforordning [(EU) nr. 952/2013](https://lovdata.no/eu/32013r0952) med hensyn til nærmere regler for visse bestemmelser i Unionens tollkodeks (EUT L 343 av 29.12.2015, s. 1).
+**65.** Europaparlaments- og rådsforordning [(EF) nr. 178/2002](https://lovdata.no/eu/32002r0178) av 28. januar 2002 om fastsettelse av allmenne prinsipper og krav i næringsmiddelregelverket, om opprettelse av Den europeiske myndighet for næringsmiddeltrygghet og om fastsettelse av framgangsmåter i forbindelse med næringsmiddeltrygghet (EFT L 31 av 1.2.2002, s. 1).
 
-**66.** Kommisjonsbeslutning [2011/163/EU](https://lovdata.no/eu/32011d0163) av 16. mars 2011 om godkjenning av planer framlagt av tredjestater i samsvar med artikkel 29 i rådsdirektiv 96/23/EF (EUT L 70 av 17.3.2011, s. 40).
+**66.** Kommisjonsforordning [(EF) nr. 1950/2006](https://lovdata.no/eu/32006r1950) av 13. desember 2006 om opprettelse av en liste over stoffer som er vesentlige for behandling av dyr av hestefamilien, og stoffer som gir ytterligere kliniske fordeler, i samsvar med europaparlaments- og rådsdirektiv [2001/82/EF](https://lovdata.no/eu/32001l0082) om innføring av et fellesskapsregelverk for veterinærpreparater (EUT L 367 av 22.12.2006, s. 33).
 
-**67.** Kommisjonens gjennomføringsforordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) av 24. mars 2021om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2017/625](https://lovdata.no/eu/32017r0625) med hensyn til maler for helsesertifikater og maler for kombinerte helsesertifikater/offisielle sertifikater til bruk ved innførsel til Unionen og forflytning mellom medlemsstatene av forsendelser av visse kategorier av landdyr og avlsmateriale fra disse, offisiell utstedelse av slike sertifikater og oppheving av beslutning [2010/470/EU](https://lovdata.no/eu/32010d0470) (EUT L 113 av 31.3.2021, s. 1).
+**67.** Rådsdirektiv [96/22/EF](https://lovdata.no/eu/31996l0022) av 29. april 1996 om forbud mot bruk av visse stoffer med hormonell eller tyreostatisk virkning samt beta-agonister innenfor husdyrhold og om oppheving av direktiv [81/602/EØF](https://lovdata.no/eu/31981l0602), [88/146/EØF](https://lovdata.no/eu/31988l0146) og [88/299/EØF](https://lovdata.no/eu/31988l0299) (EFT L 125 av 23.5.1996, s. 3).
 
-**68.** Delegert kommisjonsforordning [(EU) 2017/1940](https://lovdata.no/eu/32017r1940) av 13. juli 2017 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) med hensyn til innholdet i og formatet til avlssertifikater utstedt for renrasede avlsdyr av hest som inngår i ett enkelt identifikasjonsdokument for dyr av hestefamilien som er gyldig i hele dyrets levetid (EUT L 275 av 25.10.2017, s. 1).
+**68.** Delegert kommisjonsforordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for innførsel til Unionen og forflytning og håndtering etter innførsel av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse (EUT L 174 av 3.6.2020, s. 379).
 
-**69.** Rådsforordning (EF) nr. 1/2005 av 22. desember 2004 om vern av dyr under transport og tilknyttet virksomhet, og om endring av direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432) og [93/119/EF](https://lovdata.no/eu/31993l0119) og forordning [(EF) nr. 1255/97](https://lovdata.no/eu/31997r1255) (EUT L 3 av 5.1.2005, s. 1).
+**69.** Europaparlaments- og rådsforordning [(EU) nr. 952/2013](https://lovdata.no/eu/32013r0952) av 9. oktober 2013 om fastsettelse av Unionens tollkodeks (EUT L 269 av 10.10.2013, s. 1).
 
-**70.** Rådsdirektiv [90/426/EØF](https://lovdata.no/eu/31990l0426) av 26. juni 1990 om krav til dyrehelse ved forflytning av dyr av hestefamilien og import av slike dyr fra tredjestater (EFT L 224 av 18.8.1990, s. 42).
+**70.** Delegert kommisjonsforordning [(EU) 2015/2446](https://lovdata.no/eu/32015r2446) av 28. juli 2015 om utfylling av europaparlaments- og rådsforordning [(EU) nr. 952/2013](https://lovdata.no/eu/32013r0952) med hensyn til nærmere regler for visse bestemmelser i Unionens tollkodeks (EUT L 343 av 29.12.2015, s. 1).
 
-**71.** Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262) av 17. februar 2015 om fastsettelse av regler i henhold til rådsdirektiv [90/427/EØF](https://lovdata.no/eu/31990l0427) og [2009/156/EF](https://lovdata.no/eu/32009l0156) for metoder for identifikasjon av dyr av hestefamilien (hestepassforordningen) (EUT L 59 av 3.3.2015, s. 1).
+**71.** Kommisjonsbeslutning [2011/163/EU](https://lovdata.no/eu/32011d0163) av 16. mars 2011 om godkjenning av planer framlagt av tredjestater i samsvar med artikkel 29 i rådsdirektiv 96/23/EF (EUT L 70 av 17.3.2011, s. 40).
 
-**72.** EUT L 4 av 7.1.2019, s. 43.
+**72.** Kommisjonens gjennomføringsforordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) av 24. mars 2021om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2017/625](https://lovdata.no/eu/32017r0625) med hensyn til maler for helsesertifikater og maler for kombinerte helsesertifikater/offisielle sertifikater til bruk ved innførsel til Unionen og forflytning mellom medlemsstatene av forsendelser av visse kategorier av landdyr og avlsmateriale fra disse, offisiell utstedelse av slike sertifikater og oppheving av beslutning [2010/470/EU](https://lovdata.no/eu/32010d0470) (EUT L 113 av 31.3.2021, s. 1).
 
-**73.** Europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseregelverket») (EUT L 84 av 31.3.2016, s. 1).
+**73.** Delegert kommisjonsforordning [(EU) 2017/1940](https://lovdata.no/eu/32017r1940) av 13. juli 2017 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/1012](https://lovdata.no/eu/32016r1012) med hensyn til innholdet i og formatet til avlssertifikater utstedt for renrasede avlsdyr av hest som inngår i ett enkelt identifikasjonsdokument for dyr av hestefamilien som er gyldig i hele dyrets levetid (EUT L 275 av 25.10.2017, s. 1).
 
-**74.** Kommisjonsvedtak [93/623/EØF](https://lovdata.no/eu/31993d0623) av 20. oktober 1993 om fastsettelse av identifikasjonsdokumentet (passet) som skal følge registrerte dyr av hestefamilien (EFT L 298 av 3.12.1993, s. 45).
+**74.** Rådsforordning (EF) nr. 1/2005 av 22. desember 2004 om vern av dyr under transport og tilknyttet virksomhet, og om endring av direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432) og [93/119/EF](https://lovdata.no/eu/31993l0119) og forordning [(EF) nr. 1255/97](https://lovdata.no/eu/31997r1255) (EUT L 3 av 5.1.2005, s. 1).
 
-**75.** Kommisjonsvedtak [2000/68/EF](https://lovdata.no/eu/32000d0068) av 22. desember 1999 om endring av kommisjonsvedtak [93/623/EØF](https://lovdata.no/eu/31993d0623) og om fastsettelse av identifikasjon for avls- og produksjonsdyr av hestefamilien (EFT L 23 av 28.1.2000, s. 72).
+**75.** Rådsdirektiv [90/426/EØF](https://lovdata.no/eu/31990l0426) av 26. juni 1990 om krav til dyrehelse ved forflytning av dyr av hestefamilien og import av slike dyr fra tredjestater (EFT L 224 av 18.8.1990, s. 42).
 
-**76.** Kommisjonsforordning [(EF) nr. 504/2008](https://lovdata.no/eu/32008r0504) av 6. juni 2008 om gjennomføring av rådsdirektiv [90/426/EØF](https://lovdata.no/eu/31990l0426) og [90/427/EØF](https://lovdata.no/eu/31990*0427) med hensyn til metoder for identifisering av dyr av hestefamilien (EUT L 149 av 7.6.2008, s. 3).
+**76.** Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262) av 17. februar 2015 om fastsettelse av regler i henhold til rådsdirektiv [90/427/EØF](https://lovdata.no/eu/31990l0427) og [2009/156/EF](https://lovdata.no/eu/32009l0156) for metoder for identifikasjon av dyr av hestefamilien (hestepassforordningen) (EUT L 59 av 3.3.2015, s. 1).
 
-**77.** Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262) av 17. februar 2015 om fastsettelse av regler i henhold til rådsdirektiv [90/427/EØF](https://lovdata.no/eu/31990l0427) og [2009/156/EF](https://lovdata.no/eu/32009*0156) for metoder for identifikasjon av dyr av hestefamilien (hestepassforordningen) (EUT L 59 av 3.3.2015, s. 1).
+**77.** EUT L 4 av 7.1.2019, s. 43.
+
+**78.** Europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseregelverket») (EUT L 84 av 31.3.2016, s. 1).
+
+**79.** Kommisjonsvedtak [93/623/EØF](https://lovdata.no/eu/31993d0623) av 20. oktober 1993 om fastsettelse av identifikasjonsdokumentet (passet) som skal følge registrerte dyr av hestefamilien (EFT L 298 av 3.12.1993, s. 45).
+
+**80.** Kommisjonsvedtak [2000/68/EF](https://lovdata.no/eu/32000d0068) av 22. desember 1999 om endring av kommisjonsvedtak [93/623/EØF](https://lovdata.no/eu/31993d0623) og om fastsettelse av identifikasjon for avls- og produksjonsdyr av hestefamilien (EFT L 23 av 28.1.2000, s. 72).
+
+**81.** Kommisjonsforordning [(EF) nr. 504/2008](https://lovdata.no/eu/32008r0504) av 6. juni 2008 om gjennomføring av rådsdirektiv [90/426/EØF](https://lovdata.no/eu/31990l0426) og [90/427/EØF](https://lovdata.no/eu/31990*0427) med hensyn til metoder for identifisering av dyr av hestefamilien (EUT L 149 av 7.6.2008, s. 3).
+
+**82.** Kommisjonens gjennomføringsforordning [(EU) 2015/262](https://lovdata.no/eu/32015r0262) av 17. februar 2015 om fastsettelse av regler i henhold til rådsdirektiv [90/427/EØF](https://lovdata.no/eu/31990l0427) og [2009/156/EF](https://lovdata.no/eu/32009*0156) for metoder for identifikasjon av dyr av hestefamilien (hestepassforordningen) (EUT L 59 av 3.3.2015, s. 1).

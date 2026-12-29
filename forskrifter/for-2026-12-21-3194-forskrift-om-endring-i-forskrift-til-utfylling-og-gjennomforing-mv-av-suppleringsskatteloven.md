@@ -33,7 +33,7 @@ I [forskrift 26. mars 2024 nr. 541 til utfylling og gjennomføring mv. av supple
 
 Endringene under I trer i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31. desember 2025.
 
-§§ 8-10-1 til 8-10-19 samt endringene i [§ 5-3-2](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) trer likevel i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31. desember 2026.
+[§§ 8-10-1](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) til [8-10-19](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) samt endringene i [§ 5-3-2](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) trer likevel i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31. desember 2026.
 
 For regnskapsår som begynner 31. desember 2025 eller senere kan en rapporterende konsernenhet velge forenklet effektiv skattesats Safe Harbour for en testet jurisdiksjon dersom:
 

@@ -18,7 +18,7 @@ Det er forbudt for norske fartøy å fiske og lande norsk vårgytende sild i 202
 
 ### § 2. Totalkvote
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-22-3208/§1) kan norske fartøy med adgang til å delta, fiske og lande inntil 377 381 tonn norsk vårgytende sild i Norges territorialfarvann og økonomiske sone nord for 62° N, fiskerisonen ved Jan Mayen og internasjonalt farvann. Av dette kvantumet avsettes 890 tonn til forsknings- og undervisningskvote, 750 tonn til agn, 422 tonn til rekrutteringskvoter for fartøy i lukket kystgruppe og 200 tonn til rekrutteringskvotebonus for fartøy i åpen kystgruppe.
+Uten hinder av forbudet i [§ 1](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande inntil 377 381 tonn norsk vårgytende sild i Norges territorialfarvann og økonomiske sone nord for 62° N, fiskerisonen ved Jan Mayen og internasjonalt farvann. Av dette kvantumet avsettes 890 tonn til forsknings- og undervisningskvote, 750 tonn til agn, 422 tonn til rekrutteringskvoter for fartøy i lukket kystgruppe og 200 tonn til rekrutteringskvotebonus for fartøy i åpen kystgruppe.
 
 ### § 3. Gruppekvote for ringnotfartøy
 
@@ -63,13 +63,13 @@ Kvoteenheten fastsettes til 4,2538.
 
 ### § 8. Kvotefleksibilitet på fartøynivå
 
-Fartøy med ringnottillatelse kan overfiske kvoten tildelt etter [§ 7](https://lovdata.no/forskrift/2026-12-22-3208/§7) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
+Fartøy med ringnottillatelse kan overfiske kvoten tildelt etter [§ 7](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
 Fartøy som i 2027 benytter slumpfiskeordningen i henhold til [forskrift 4. mars 2005 nr. 193 om strukturkvoteordning mv for havfiskeflåten § 15](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), kan ikke benytte adgangen til kvotefleksibilitet på fartøynivå.
 
 ### § 9. Partråling
 
-Uten hinder av forbudet i [§§ 22](https://lovdata.no/forskrift/2026-12-22-3208/§22) og [23](https://lovdata.no/forskrift/2026-12-22-3208/§23) kan ringnotfartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
+Uten hinder av forbudet i [§§ 22](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) og [23](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) kan ringnotfartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
 
 a. Fartøyene må være skriftlig påmeldt som partrållag til Norges Sildesalgslag før fisket tar til.
 b. Fartøyene i partrållaget må fiske med samme redskap, og to fartøy kan dra med inntil 2 wire i hver sin vinge av trålredskapet. Det er ikke tillatt å nytte tråldører under partråling.
@@ -101,13 +101,13 @@ Kvoteenheten fastsettes til 2,8295.
 
 ### § 11. Kvotefleksibilitet på fartøynivå
 
-Fartøyene kan overfiske kvoten tildelt etter [§ 10](https://lovdata.no/forskrift/2026-12-22-3208/§10) med inntil 10 % i 2027. Fartøy som benytter denne adgangen, vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
+Fartøyene kan overfiske kvoten tildelt etter [§ 10](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen, vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
 Fartøy som i 2027 benytter slumpfiskeordningen i tråd med [forskrift om strukturkvoteordning mv. for havfiskeflåten § 15](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), kan ikke benytte adgangen til kvotefleksibilitet på fartøynivå.
 
 ### § 12. Partråling
 
-Uten hinder av forbudet i [§§ 22](https://lovdata.no/forskrift/2026-12-22-3208/§22) og [23](https://lovdata.no/forskrift/2026-12-22-3208/§23) kan fartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
+Uten hinder av forbudet i [§§ 22](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) og [23](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) kan fartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
 
 a. Fartøyene må være skriftlig påmeldt som partrållag til Norges Sildesalgslag før fisket tar til.
 b. Fartøyene i partrållaget må fiske med samme redskap, og to fartøy kan dra med inntil 2 wire i hver sin vinge av trålredskapet. Det er ikke tillatt å nytte tråldører under partråling.
@@ -153,7 +153,7 @@ Når et fartøy gis tillatelse til å fiske flere kvoter av norsk vårgytende si
 
 ### § 14. Kvotefleksibilitet på fartøynivå
 
-Fartøy i lukket gruppe kan overfiske kvoten tildelt etter [§ 13](https://lovdata.no/forskrift/2026-12-22-3208/§13) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028.
+Fartøy i lukket gruppe kan overfiske kvoten tildelt etter [§ 13](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028.
 
 Fartøy som benyttet adgangen i 2026 i medhold av [forskrift 19. desember 2025 nr. 2844 om regulering av fisket etter norsk vårgytende sild (nvg) i 2026](for-2025-12-19-2844-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-nvg-i-2026.md), blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
@@ -179,7 +179,7 @@ Fartøy som er tildelt rekrutteringskvotebonus kan fiske og lande en fartøykvot
 
 ### § 16. Partråling
 
-Uten hinder av forbudet i [§§ 22](https://lovdata.no/forskrift/2026-12-22-3208/§22) og [23](https://lovdata.no/forskrift/2026-12-22-3208/§23) kan kystfartøy med adgang til å bruke flytetrål etter [forskrift 13. oktober 2006 nr. 1157 om spesielle tillatelser til å drive enkelte former for fiske og fangst (konsesjonsforskriften) § 1-1 andre ledd tredje punktum](for-2006-10-13-1157-konsesjonsforskriften.md) som partråler, på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
+Uten hinder av forbudet i [§§ 22](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) og [23](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) kan kystfartøy med adgang til å bruke flytetrål etter [forskrift 13. oktober 2006 nr. 1157 om spesielle tillatelser til å drive enkelte former for fiske og fangst (konsesjonsforskriften) § 1-1 andre ledd tredje punktum](for-2006-10-13-1157-konsesjonsforskriften.md) som partråler, på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
 
 a. Fartøyene må være skriftlig påmeldt som partrållag til Norges Sildesalgslag før fisket tar til.
 b. Fartøyene i partrållaget må fiske med samme redskap, og to fartøy kan dra med inntil 2 wire i hver sin vinge av trålredskapet. Det er ikke tillatt å nytte tråldører under partråling.
@@ -233,7 +233,7 @@ Fiskeridirektoratet kan endre og oppheve bestemmelsene i paragrafen, herunder be
 
 ### § 21. Stenging av fiskefelt ved fare for neddreping, innblanding m.m.
 
-Uten hensyn til bestemmelsene i [§§ 19](https://lovdata.no/forskrift/2026-12-22-3208/§19) og [20](https://lovdata.no/forskrift/2026-12-22-3208/§20) kan Fiskeridirektoratet ved fare for neddreping, innblanding av norsk vårgytende sild under minstemål eller innblanding av torsk, hyse, sei og uer, i alle områder hvor det fiskes etter norsk vårgytende sild, stenge og gjenåpne områder for fiske i bestemte områder og til bestemte tider, og kan sette nærmere vilkår, herunder forby omsetning direkte fra notkast og anvise til fiske i andre områder.
+Uten hensyn til bestemmelsene i [§§ 19](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) og [20](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md) kan Fiskeridirektoratet ved fare for neddreping, innblanding av norsk vårgytende sild under minstemål eller innblanding av torsk, hyse, sei og uer, i alle områder hvor det fiskes etter norsk vårgytende sild, stenge og gjenåpne områder for fiske i bestemte områder og til bestemte tider, og kan sette nærmere vilkår, herunder forby omsetning direkte fra notkast og anvise til fiske i andre områder.
 
 Tilsvarende kan Fiskeridirektoratet forby fiske med fartøy over 28 meter største lengde i nærmere avgrensede områder dersom det oppstår fare for redskapskollisjoner. Fiskeridirektoratet kan påby bruk av rist ved eventuell adgang til å fiske i stengte områder.
 

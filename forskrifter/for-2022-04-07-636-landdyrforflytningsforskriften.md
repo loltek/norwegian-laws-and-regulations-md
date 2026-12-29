@@ -8,22 +8,24 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§3; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§12; lov 19.12.2003 nr. 124/§13; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§16; lov 19.12.2003 nr. 124/§19; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§28; forskrift 19.12.2003 nr. 1790; forskrift 05.05.2004 nr. 884
 - **Kunngjort:** 2022-04-28 16:00
 - **I kraft fra:** 2022-04-28
-- **Siste endring i kraft:** 2025-11-07
-- **Sist endret ved:** forskrift 07.11.2025 nr. 2218
+- **Siste endring i kraft:** 2026-12-17
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3159
 - **Rettsområde:** Landbruk, jakt og skogbruk > Dyrevern. Veterinær; Landbruk, jakt og skogbruk > Landbruk. Dyrehold
 - **Siste rettelse:** 2022-06-22 (tekst til (EU) 2020/688 tilføyd)
-- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet 7. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 7, § 12, § 13, § 14, § 15, § 16, § 19, § 23 og § 28, jf. delegeringsvedtak 19. desember 2003 nr. 1790. Tilføyd hjemmel: Delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13s (forordning (EU) 2020/688 som endret ved forordning (EU) 2021/1706, forordning (EU) 2023/118, forordning (EU) 2023/2515 og forordning (EU) 2024/3160). Endret ved forskrifter 1 juli 2022 nr. 1300, 19 okt 2023 nr. 1675, 11 des 2023 nr. 1998, 21 aug 2024 nr. 1995 (i kraft 1 sep 2024), 24 sep 2024 nr. 2287, 25 april 2025 nr. 683 (i kraft 1 mai 2025), 27 okt 2025 nr. 2131, 7 nov 2025 nr. 2218. Rettet 21.06.2022 (tekst til (EU) 2020/688 tilføyd).
+- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet 7. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 7, § 12, § 13, § 14, § 15, § 16, § 19, § 23 og § 28, jf. delegeringsvedtak 19. desember 2003 nr. 1790. Tilføyd hjemmel: Delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13s (forordning (EU) 2020/688 som endret ved forordning (EU) 2021/1706, forordning (EU) 2023/118, forordning (EU) 2023/2515, forordning (EU) 2024/3160 og forordning (EU) 2026/133) og nr. 13n (forordning (EU) 2020/2154). Endret ved forskrifter 1 juli 2022 nr. 1300, 19 okt 2023 nr. 1675, 11 des 2023 nr. 1998, 21 aug 2024 nr. 1995 (i kraft 1 sep 2024), 24 sep 2024 nr. 2287, 25 april 2025 nr. 683 (i kraft 1 mai 2025), 27 okt 2025 nr. 2131, 7 nov 2025 nr. 2218, 17 des 2026 nr. 3159. Rettet 21.06.2022 (tekst til (EU) 2020/688 tilføyd).
 - **Kilde:** <https://lovdata.no/forskrift/2022-04-07-636>
 
 ## Kapittel I. Virkeområde, definisjoner og gjennomføring
 
 ### § 1. Saklig virkeområde
 
-Forskriften utfyller bestemmelsene i [dyrhelseforskriften 6. april 2022 nr. 631](for-2022-04-06-631-dyrehelseforskriften.md), som gjennomfører forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) ved å gi utfyllende bestemmelser om forflytning av holdte og ville landdyr, rugeegg og animalske produkter fra landdyr innenfor EØS.
+Forskriften utfyller bestemmelsene i [forskrift 6. april 2022 nr. 631 om dyrehelse](for-2022-04-06-631-dyrehelseforskriften.md), som gjennomfører forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) ved å gi utfyllende bestemmelser om forflytning av holdte og ville landdyr, rugeegg og animalske produkter fra landdyr innenfor EØS.
 
 Landdyr som omfattes av denne forskriften er landpattedyr, fugler, bier og humler.
 
 Forskriften gjelder for driftsansvarlige som holder, flytter, transporterer eller samler holdte og ville landdyr og rugeegg. Den gjelder også for driftsansvarlige som flytter animalske produkter fra landdyr og for kompetente myndigheter. Forskriften gjelder for kjæledyreiere som flytter hunder, katter og ildere mellom EØS-stat der forflytningen ikke omfattes av [kjæledyrforskriften](https://lovdata.no/forskrift/2016-05-19-542).
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 2. Saklig virkeområde
 
@@ -40,13 +42,21 @@ Definisjonene angitt i [dyrehelseforskriften](for-2022-04-06-631-dyrehelseforskr
 
 ### § 4. Flytting av landdyr og rugeegg i Norge og EØS-området
 
-[EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13s (forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) endret ved forordning [(EU) 2021/1706](https://lovdata.no/eu/32021r1706), forordning [(EU) 2023/118](https://lovdata.no/eu/32023r0118), forordning [(EU) 2023/2515](https://lovdata.no/eu/32023r2515) og forordning [(EU) 2024/3160](https://lovdata.no/eu/32024r3160)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen gjelder som forskrift med de tilpasninger som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) om utfylling av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13s, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-*Endret ved forskrifter [11 des 2023 nr. 1998](https://lovdata.no/forskrift/2023-12-11-1998), [24 sep 2024 nr. 2287](https://lovdata.no/forskrift/2024-09-24-2287), [27 okt 2025 nr. 2131](https://lovdata.no/forskrift/2025-10-27-2131).*
+- forordning [(EU) 2021/1706](https://lovdata.no/eu/32021r1706)
+- forordning [(EU) 2023/118](https://lovdata.no/eu/32023r0118)
+- forordning [(EU) 2023/2515](https://lovdata.no/eu/32023r2515)
+- forordning [(EU) 2024/3160](https://lovdata.no/eu/32024r3160)
+- forordning [(EU) 2026/133](https://lovdata.no/eu/32026r0133).
+
+*Endret ved forskrifter [11 des 2023 nr. 1998](https://lovdata.no/forskrift/2023-12-11-1998), [24 sep 2024 nr. 2287](https://lovdata.no/forskrift/2024-09-24-2287), [27 okt 2025 nr. 2131](https://lovdata.no/forskrift/2025-10-27-2131), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 5. Flytting av animalske produkter fra landdyr i Norge og EØS-området
 
-[EØS-avtalens vedlegg I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) [kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1) del 1.1 nr. 13n (forordning [(EU) 2020/2154](https://lovdata.no/eu/32020r2154)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse, utstedelse av sertifikater og melding ved forflytning innenfor Unionen av produkter av animalsk opprinnelse fra landdyr gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2020/2154](https://lovdata.no/eu/32020r2154) om utfylling av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse, utstedelse av sertifikater og melding ved forflytning innenfor Unionen av produkter av animalsk opprinnelse fra landdyr, som inntatt i [EØS-avtalens vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13n, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ## Kapittel II. Utfyllende nasjonale bestemmelser – Generelle bestemmelser
 
@@ -61,6 +71,14 @@ Kravene om rengjøring og desinfisering av transportmidler i [§ 4](for-2022-04-
 Kravene om rengjøring og desinfisering av transportmidler i [§ 4](for-2022-04-07-636-landdyrforflytningsforskriften.md), jf. forordning [(EU) 2020/688](https://lovdata.no/eu/32020*0688) artikkel 4 bokstav b), gjelder ikke ved transport av holdte landdyr eller rugeegg mellom anlegg som tilhører samme forsyningskjede i Norge dersom transportmiddelet som brukes, rengjøres og desinfiseres etter endt bruk samme dag som det er brukt for å transportere dyr.
 
 *Endret ved forskrift [1 juli 2022 nr. 1300](https://lovdata.no/forskrift/2022-07-01-1300).*
+
+### § 7a. Autoriserte veterinærer som kan gi rabiesvaksiner til hunder, katter og ildere
+
+Rabiesvaksinasjonen i henhold til [§ 4](for-2022-04-07-636-landdyrforflytningsforskriften.md), jf. forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) vedlegg VII del 1 skal i Norge utføres av autoriserte veterinærer. Fysiske personer som er autorisert som veterinær av Mattilsynet og veterinærer som har lisens fra Mattilsynet i henhold til [lov 15. juni 2001 nr. 75 om veterinærer og dyrehelsepersonell § 9](../lover/lov-2001-06-15-75-dyrehelsepersonelloven.md) jf. [§ 4](../lover/lov-2001-06-15-75-dyrehelsepersonelloven.md) og [§ 5 annet](../lover/lov-2001-06-15-75-dyrehelsepersonelloven.md) og [tredje ledd](../lover/lov-2001-06-15-75-dyrehelsepersonelloven.md) er å anse som autoriserte veterinærer med ansvar og myndighet til å vaksinere hunder, katter og ildere etter nevnte bestemmelse.
+
+Delegeringen av oppgaver etter første ledd gjelder med vilkår om at de autoriserte veterinærene opptrer upartisk og ikke har interessekonflikter knyttet til utførelse av oppgaven.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 8. Unntak om oppsamling på transportmiddel før forflytning av hov- og klovdyr og fjørfe til EØS-området
 
@@ -356,23 +374,61 @@ Egenerklæringen skal overleveres til den driftsansvarlige på anlegget dyret re
 
 *Tilføyd ved forskrift [19 okt 2023 nr. 1675](https://lovdata.no/forskrift/2023-10-19-1675).*
 
-## Kapittel V. Administrative bestemmelser
+## Kapittel V. Nasjonale bestemmelser – Forflytning av hunder, katter og ildere med ukjent bakgrunn herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende
 
-### § 27. Tiltak, tilsyn og vedtak
+*Kapittel tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+### § 27. Forflytning av hunder, katter og ildre med ukjent bakgrunn herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende til Norge
+
+Hunder, katter eller ildre med ukjent bakgrunn, herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende, som flyttes til Norge, skal i tillegg til vilkårene i denne forskriften, [dyrehelseforskriften](for-2022-04-06-631-dyrehelseforskriften.md) og [landdyrsporbarhetsforskriften](for-2022-04-07-637-landdyrsporbarhetsforskriften.md);
+
+a. ha vært holdt i anlegget på avsenderstedet de siste 6 måneder før forflytting, uten å ha vært i kontakt med andre dyr av dårligere helsestatus eller dyr som er kommet inn i anlegget i løpet av den perioden eller,
+b. ha gyldig test for rabiesantistoffer i henhold til [dyreimportforskrift § 3](for-2022-04-06-633-dyreimportforskriften.md), jf forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) vedlegg XXI punkt 1.
+
+Første ledd gjelder ikke for slike hunder, katter og ildere som flyttes til anlegg i Norge som på forhånd har en godkjenning som dyremottak i henhold til [landdyrsporbarhetsforskrift § 4](for-2022-04-07-637-landdyrsporbarhetsforskriften.md) jf. forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) artikkel 11.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+### § 28. Hold av hunder, katter eller ildre med ukjent bakgrunn, herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende, fra andre EØS-stater i godkjente anlegg i Norge
+
+Driftsansvarlig på anlegg som nevnt i [§ 27 annet ledd](for-2022-04-07-636-landdyrforflytningsforskriften.md) skal sørge for at hunder, katter eller ildre med ukjent bakgrunn, herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende, fra andre EØS-stater holdes i isolasjon eller kun i fellesskap med dyr av samme helsestatus. Isolasjonsstedet skal være utformet og plassert slik at smitte ikke spres.
+
+Den driftsansvarlige i anlegget skal melde fra til Mattilsynet ved ethvert tegn på sykdom hos dyret i isolasjonsperioden.
+
+Dyret må ikke fjernes fra isolasjon, herunder flyttes til annet sted, med mindre;
+
+a. dyrets helsestatus har vært kjent de siste 6 måneder og dyret i perioden ikke har vært i kontakt med andre holdte dyr av dårligere helsestatus eller dyr som er kommet inn i anlegget i løpet av denne perioden eller
+b. dyret har gyldig test for rabiesantistoffer i henhold til [dyreimportforskrift § 3](for-2022-04-06-633-dyreimportforskriften.md), jf. forordning [(EU) 2020/692](https://lovdata.no/eu/32020r0692) vedlegg XXI punkt 1.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
+
+## Kapittel VI. Administrative bestemmelser
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere kapittel V).*
+
+### § 29. Tiltak, tilsyn og vedtak
 
 Mattilsynet gjennomfører tiltak, fører tilsyn og kan fatte nødvendige vedtak, for å oppnå etterlevelse av bestemmelser gitt i eller i medhold av denne forskriften.
 
-### § 28. Straff
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 27).*
+
+### § 30. Straff
 
 Overtredelse av bestemmelser gitt i denne forskriften eller enkeltvedtak gitt i medhold av forskriften, er straffbart i henhold til [matloven § 28](../lover/lov-2003-12-19-124-matloven.md).
 
-### § 29. Dispensasjon
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 28).*
+
+### § 31. Dispensasjon
 
 Mattilsynet kan i særskilte tilfelle dispensere fra bestemmelsene i denne forskriften, forutsatt at det ikke vil stride mot Norges internasjonale forpliktelser, herunder [EØS-avtalen](../lover/lov-1992-11-27-109-eos-loven.md).
 
-### § 30. Ikrafttredelse
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 29).*
+
+### § 32. Ikrafttredelse
 
 Denne forskriften trer i kraft fra den blir kunngjort i Norsk Lovtidend.
+
+*Endret ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159) (tidligere § 30).*
 
 ## Vedlegg I. Nasjonale overvåkingsprogrammer etter [§ 11](for-2022-04-07-636-landdyrforflytningsforskriften.md)
 
@@ -466,9 +522,9 @@ For å gjøre det lett å finne frem til ordlyden i de forordningene som blir gj
 
 ### Konsolidert forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) om dyrehelsekrav for forflytning av landdyr og rugeegg innenfor EØS
 
-*Endret ved forskrifter [11 des 2023 nr. 1998](https://lovdata.no/forskrift/2023-12-11-1998), [24 sep 2024 nr. 2287](https://lovdata.no/forskrift/2024-09-24-2287), [27 okt 2025 nr. 2131](https://lovdata.no/forskrift/2025-10-27-2131).*
+*Endret ved forskrifter [11 des 2023 nr. 1998](https://lovdata.no/forskrift/2023-12-11-1998), [24 sep 2024 nr. 2287](https://lovdata.no/forskrift/2024-09-24-2287), [27 okt 2025 nr. 2131](https://lovdata.no/forskrift/2025-10-27-2131), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
-Nedenfor gjengis til informasjon konsolidert versjon av grunnrettsakten, forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688). Grunnrettsakten er endret ved forordning [(EU) 2021/1706](https://lovdata.no/eu/32021r1706), forordning [(EU) 2023/118](https://lovdata.no/eu/32023r0118), forordning [(EU) 2023/2515](https://lovdata.no/eu/32023r2515) og forordning [(EU) 2024/3160](https://lovdata.no/eu/32024r3160). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
+Nedenfor gjengis til informasjon konsolidert versjon av grunnrettsakten, forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688). Grunnrettsakten er endret ved forordning [(EU) 2021/1706](https://lovdata.no/eu/32021r1706), forordning [(EU) 2023/118](https://lovdata.no/eu/32023r0118), forordning [(EU) 2023/2515](https://lovdata.no/eu/32023r2515), forordning [(EU) 2024/3160](https://lovdata.no/eu/32024r3160) og forordning [(EU) 2026/133](https://lovdata.no/eu/32026r0133). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2020/688](https://lovdata.no/eu/32020r0688) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen
 
@@ -478,6 +534,7 @@ som endret ved:
 - ►**M2** Delegert kommisjonsforordning [(EU) 2023/118](https://lovdata.no/eu/32023r0118) av 23. september 2022
 - ►**M3** Delegert kommisjonsforordning [(EU) 2023/2515](https://lovdata.no/eu/32023r2515) av 8. september 2023
 - ►**M4** Delegert kommisjonsforordning [(EU) 2024/3160](https://lovdata.no/eu/32024r3160) av 9. oktober 2024
+- ►**M5** forordning [(EU) 2026/133](https://lovdata.no/eu/32026r0133) av 20. januar 2026
 
 #### DELEGERT KOMMISJONSFORORDNING (EU) 2020/688 av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning (EU) 2016/429 med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen
 
@@ -1648,6 +1705,8 @@ b. Regelmessige undersøkelser ved den epidemiologiske enheten som er utført i 
 Avsnitt 3  
 Hunder, katter og ildrer
 
+►**M5**
+
 **Artikkel 53  
 Krav ved forflytning av hunder, katter og ildrer til andre medlemsstater**
 
@@ -1655,14 +1714,13 @@ De driftsansvarlige skal bare flytte hunder, katter og ildrer til en annen medle
 
 a. Dyrene er individuelt identifisert  
    enten
-   i. i samsvar med artikkel 70 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035),eller
-   i. med en lett leselig tatovering som er påført før 3. juli 2011.►**M3**
-b. Dyrene ledsages av et individuelt identifikasjonsdokument som fastsatt i artikkel 71 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), og følgende gjelder:  
-   ◄**M3**
-   i. Det identifiserte dyret kommer fra et anlegg der det ikke er rapportert om infeksjon med rabiesvirus hos holdte landdyr i løpet av de siste 30 dagene før avsendelse, og har gjennomgått en fullstendig første runde med rabiesvaksine minst 21 dager før forflytningen, eller er blitt revaksinert mot rabies i samsvar med gyldighetskravene i del 1 i vedlegg VII. Dette kravet får ikke anvendelse på hunder, katter og ildrer som flyttes i samsvar med artikkel 54 nr. 1 og 2.
-   ii. Dersom det gjelder hunder, har de gjennomgått risikoreduserende tiltak for infestasjon med *Echinococcus multilocularis* i samsvar med del 2 nr. 1 i vedlegg VII, og dersom det er relevant, når det gjelder hunder, katter eller ildrer, for andre sykdommer i samsvar med del 2 nr. 3 i vedlegg VII innen fristen fastsatt der, før de innføres til en medlemsstat eller en sone i denne som kan kreve at disse tiltakene iverksettes. Dette kravet får ikke anvendelse på hunder, katter og ildrer som flyttes i samsvar med artikkel 54 nr. 2.►**M1**
-c. Dyr som samles opp etter at de har forlatt opprinnelsesanlegget, samles i oppsamlingssentraler for hunder, katter og ildrer som er godkjent i samsvar med artikkel 10 i delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035).  
-   ◄**M1**
+   i. med en injiserbar signalgiver som implanteres i samsvar med artikkel 70 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), og som oppfyller kravene fastsatt i artikkel 70a i samme delegerte forordning,eller
+   i. med en lett leselig tatovering som er påført før 3. juli 2011.
+b. Dyrene kommer fra anlegg der det ikke er rapportert om infeksjon med rabiesvirus hos holdte landdyr i løpet av de siste 30 dagene før avsendelsesdatoen.
+c. Dyrene har gjennomgått en fullstendig første runde med rabiesvaksine minst 21 dager før forflytningsdatoen eller er blitt revaksinert mot rabies i samsvar med gyldighetskravene i del 1 i vedlegg VII. Dette kravet får imidlertid ikke anvendelse på hunder, katter og ildrer som flyttes i samsvar med artikkel 54 nr. 1 og 2.
+d. Dersom det gjelder hunder som flyttes til en medlemsstat eller en sone i denne med sykdomsfri status for infestasjon med *Echinococcus multilocularis*, har de gjennomgått de risikoreduserende tiltakene for infestasjon med *Echinococcus multilocularis* i samsvar med del 2 nr. 1 i vedlegg VII innen fristen fastsatt i del 2 nr. 2 i samme vedlegg før de innføres til medlemsstaten eller sonen. Dette kravet får imidlertid ikke anvendelse på hunder som flyttes i samsvar med artikkel 54 nr. 2.
+e. Dyrene ledsages av et individuelt identifikasjonsdokument som fastsatt i artikkel 71 nr. 1 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) som dokumenterer og bekrefter at kravene fastsatt i bokstav c) og d), er oppfylt.
+f. Dyr som samles etter at de har forlatt opprinnelsesanlegget, samles i oppsamlingssentraler for hunder, katter og ildrer som er godkjent i samsvar med artikkel 10 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035). ◄**M5**
 
 **Artikkel 54  
 Unntak fra kravene med hensyn til vaksinasjon mot rabies og behandling mot infestasjon med Echinococcus multilocularis**
@@ -1683,11 +1741,15 @@ Hvis en ikke-kommersiell forflytning av hunder, katter eller ildrer som holdes s
 
 a. Dyrene er individuelt identifisert  
    enten
-   i. i samsvar med artikkel 70 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035),eller
+
+   ►**M5**
+   i. med en injiserbar signalgiver som implanteres i samsvar med artikkel 70 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), og som oppfyller kravene fastsatt i artikkel 70a i samme delegerte forordning, ◄**M5**eller
    i. med en lett leselig tatovering som er påført før 3. juli 2011.
-b. Dyrene ledsages av et individuelt identifikasjonsdokument som fastsatt i artikkel 71 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) som dokumenterer følgende:
-   i. Det identifiserte dyret har gjennomgått en fullstendig første runde med rabiesvaksine minst 21 dager før avsendelse, eller er blitt revaksinert mot rabies i samsvar med gyldighetskravene i del 1 i vedlegg VII. Denne bestemmelsen får ikke anvendelse på hunder, katter og ildrer som flyttes i samsvar med artikkel 56.
-   ii. Dersom det gjelder hunder, har de gjennomgått risikoreduserende tiltak for infestasjon med *Echinococcus multilocularis* i samsvar med del 2 nr. 1 i vedlegg VII, og dersom det er relevant, når det gjelder hunder, katter eller ildrer, for andre sykdommer i samsvar med del 2 nr. 3 i vedlegg VII innen fristen fastsatt der, før de innføres til en medlemsstat eller en sone i denne som kan kreve at disse tiltakene iverksettes.
+
+   ►**M5**
+b. Dyrene ledsages av et individuelt identifikasjonsdokument som nevnt i artikkel 71 nr. 1 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) som dokumenterer følgende:
+   i. Hvert dyr har gjennomgått en fullstendig første runde med rabiesvaksine minst 21 dager før forflytningsdatoen eller er blitt revaksinert mot rabies i samsvar med gyldighetskravene i del 1 i vedlegg VII. Dette kravet får imidlertid ikke anvendelse på hunder, katter og ildrer som flyttes i samsvar med artikkel 56.
+   ii. Dersom det gjelder hunder som flyttes til en medlemsstat eller en sone i denne med sykdomsfri status for *Echinococcus multilocularis*, har de gjennomgått de risikoreduserende tiltakene for infestasjon med *Echinococcus multilocularis* i samsvar med del 2 nr. 1 i vedlegg VII innen fristen fastsatt i del 2 nr. 2 i samme vedlegg før de innføres til medlemsstaten eller sonen. ◄**M5**
 
 **Artikkel 56  
 Unntak fra kravet om vaksinasjon mot rabies ved andre forflytninger av hunder, katter og ildrer enn ikke-kommersiell forflytning**
@@ -1715,8 +1777,11 @@ Krav ved forflytning av andre kjøttetere til andre medlemsstater**
 a. Dyrene er enten individuelt identifisert eller identifisert som en gruppe dyr av samme art som holdes sammen under forflytningen til bestemmelsesstedet.
 b. Dyrene kommer fra et anlegg der det ikke er rapportert om infeksjon med rabiesvirus hos holdte landdyr i løpet av de siste 30 dagene før avsendelse.
 c. Dyret har gjennomgått en fullstendig første runde med rabiesvaksine minst 21 dager før avsendelse, eller er blitt revaksinert mot rabies i samsvar med gyldighetskravene i del 1 i vedlegg VII.
-d. Dersom det gjelder dyr av hundefamilien, har dyrene gjennomgått risikoreduserende tiltak for infestasjon med *Echinococcus multilocularis* i samsvar med del 2 nr. 2 i vedlegg VII innen fristen fastsatt der, før de innføres til en medlemsstat eller en sone i denne som kan kreve at disse tiltakene iverksettes.
-e. I den grad det er vedtatt tiltak i henhold til forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) for andre infeksjoner enn rabies som er listeført for kjøttetere eller visse arter av kjøttetere, har dyrene av de artene som omfattes av disse tiltakene, gjennomgått risikoreduserende tiltak i samsvar med del 2 nr. 3 i vedlegg VII for disse kjøttetende artene innen fristen fastsatt der, før de innføres til en medlemsstat eller en sone i denne som kan kreve at disse tiltakene iverksettes for dyr som tilhører disse kjøttetende artene.
+
+   ►**M5**
+d. Dersom det gjelder dyr av hundefamilien som flyttes til en medlemstat eller en sone i denne med sykdomsfri status for *Echinococcus multilocularis*, har dyrene gjennomgått de risikoreduserende tiltakene for infestasjon med *Echinococcus multilocularis* i samsvar med del 2 nr. 3 i vedlegg VII til denne forordningen innen fristen fastsatt i den delen før de innføres til medlemsstaten eller sonen. ◄**M5**
+
+►**M5** ◄**M5**
 
 2. Som unntak fra nr. 1 bokstav c) og d) kan driftsansvarlige flytte andre kjøttetere som ikke er vaksinert mot rabies, og dyr av hundefamilien som ikke er behandlet mot infestasjon med *Echinococcus multilocularis*, når dyrene transporteres direkte til
 
@@ -1835,7 +1900,9 @@ Særlige regler for forflytning av omreisende sirkus og dyreforestillinger til a
 a. De gir vedkommende myndighet i medlemsstaten der det omreisende sirkuset eller dyreforestillingen befinner seg, en reiserute for sin planlagte forflytning til en annen medlemsstat minst ti virkedager før avreisen.
 b. Transportdokumentet nevnt i artikkel 77 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) som ledsager alle dyr som skal flyttes, er korrekt oppdatert,  
    og
-   i. det individuelle identifikasjonsdokumentet for hver hund, katt og ilder som skal flyttes, som nevnt i artikkel 71 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), er korrekt utfylt med opplysningene nevnt i artikkel 53 bokstav b) i) og ii),
+
+   ►**M5**
+   i. det individuelle identifikasjonsdokumentet for hver hund, katt og ilder som skal flyttes, som nevnt i artikkel 71 nr. 1 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), er korrekt utfylt med opplysningene nevnt i artikkel 53 bokstav b), c) og d) i denne forordningen, ◄**M5**
    ii. identifikasjonsdokumentet for gruppen av holdte fugler som skal flyttes, som nevnt i artikkel 79 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035), er korrekt oppdatert.
 c. I løpet av de siste tolv månedene før avsendelse
    i. har storfe, sauer, geiter, dyr av kamelfamilien og hjortedyr med negativt resultat gjennomgått en test for infeksjon med *Brucella abortus, B. melitensis* og *B. suis* ved hjelp av en av de diagnostiske metodene som er angitt i del 1 i vedlegg I,
@@ -1940,11 +2007,11 @@ Kravene om utstedelse av helsesertifikat fastsatt i artikkel 143 nr. 1 i forordn
 **Artikkel 71  
 Helsesertifikat for visse holdte landdyr**
 
-►**M1**
+►**M5**
 
-1. De driftsansvarlige skal bare flytte fugler i fangenskap, bortsett fra brevduer til idrettsarrangementer, honningbier, humler, bortsett fra humler fra godkjente produksjonsanlegg som er isolert fra det omgivende miljøet, primater, hunder, katter, ildrer og andre kjøttetere til en annen medlemsstat dersom de ledsages av et helsesertifikat utstedt av vedkommende myndighet i opprinnelsesmedlemsstaten.
+1. De driftsansvarlige, eller kjæledyrholdere dersom det er relevant, skal bare flytte fugler i fangenskap (bortsett fra brevduer til idrettsarrangementer), honningbier, humler (bortsett fra humler fra godkjente produksjonsanlegg som er isolert fra det omgivende miljøet), primater, hunder, katter, ildrer og andre kjøttetere til en annen medlemsstat dersom de ledsages av et helsesertifikat utstedt av vedkommende myndighet i opprinnelsesmedlemsstaten.
 
-◄**M1**
+◄**M5**
 
 ►**M2**
 
@@ -2546,19 +2613,42 @@ Svekkede levende vaksiner mot infeksjon med Newcastle disease-virus skal framsti
 a. mindre enn 0,4 dersom minst 107 EID50 (50 % Embryo Infectious Dose) er gitt til hver fugl som inngår i ICPI-testen, eller
 b. mindre enn 0,5 dersom minst 108 EID50 er gitt til hver fugl som inngår i ICPI-testen.
 
-##### VEDLEGG VII GYLDIGHET AV VAKSINASJON MOT RABIES OG RISIKOREDUSERENDE TILTAK FOR ANDRE SYKDOMMER ENN RABIES
+►**M5**
 
-###### Del 1 Gyldighet av vaksinasjon mot rabies for hunder, katter, ildrer og andre kjøttetere
+##### VEDLEGG VII KRAV TIL GYLDIGHETEN AV VAKSINASJON MOT RABIES OG RISIKOREDUSERENDE TILTAK FOR ANDRE SYKDOMMER ENN RABIES
 
-Gyldighetskravene til vaksinasjon mot infeksjon med rabiesvirus nevnt i artikkel 53 bokstav b) i), artikkel 55 bokstav b) i) og artikkel 58 nr. 1 bokstav c) er de som er fastsatt i vedlegg III til europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576)[18].
+###### Del 1 Krav til gyldigheten av vaksinasjon mot rabies for hunder, katter, ildrer og andre kjøttetere
 
-Dersom det ikke er godkjent noen vaksine mot rabies i en medlemsstat for andre kjøttetere enn hunder, katter og ildrer, skal rabiesvaksinasjonen som foretas i samsvar med artikkel 10 nr. 1 i direktiv 2001/82/EF, anses som gyldig.
+1. Rabiesvaksinen skal oppfylle følgende krav:
+   a. Den skal være en vaksine som ikke er en levende modifisert vaksine, og den skal tilhøre en av følgende kategorier:
+      i. En inaktivert vaksine med minst én antigen enhet per dose.
+      ii. En rekombinant vaksine som uttrykker det immuniserende glykoproteinet av rabiesviruset i en levende virusvektor.
+   b. Dersom den gis
+      i. i en medlemsstat, skal den ha fått en markedsføringstillatelse i samsvar med europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006)[18],
+      ii. i et tredjeland eller et territorium, skal den ha fått en godkjenning eller lisens av vedkommende myndighet og minst oppfylle kravene fastsatt i den relevante delen av kapittelet om rabies i Verdens dyrehelseorganisasjons (WOAH) landdyrhåndbok (*Manual of Diagnostic Tests and Vaccines for Terrestrial Animals*).
+2. En vaksinasjon mot rabies skal oppfylle følgende vilkår:
+   a. Vaksinen skal være gitt av en offentlig veterinær eller en godkjent veterinær, som definert i artikkel 2 nr. 1 i delegert kommisjonsforordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131)[19], som besluttet av vedkommende myndighet.
+   b. Dyret skal være minst tolv uker gammelt på tidspunktet for grunnvaksinasjonen.
+   c. Vaksinasjonsdatoen skal angis av en veterinær, som nevnt i bokstav a), i det relevante avsnittet i identifikasjonsdokumentet nevnt i artikkel 71 nr. 1 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035).
+   d. Vaksinasjonsdatoen nevnt i bokstav c) skal ikke falle før datoen for identifikasjon eller datoen for avlesing av identifikasjonsmerket angitt i det relevante avsnittet i identifikasjonsdokumentet nevnt i artikkel 71 nr. 1 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035).
+   e. Vaksinens gyldighetstid innledes når beskyttende immunitet er fastslått, som skal være minst 21 dager etter at vaksinasjonsprotokollen som produsenten krever for grunnvaksinasjonen, er fullført, og løper til utgangen av perioden for beskyttende immunitet i samsvar med de tekniske spesifikasjonene i markedsføringstillatelsen nevnt i nr. 1 bokstav b) punkt i) eller godkjenningen eller lisensen nevnt i nr. 1 bokstav b) punkt ii) for rabiesvaksinen i medlemsstaten eller tredjelandet eller på territoriet der vaksinen gis.
 
-###### Del 2 Risikoreduserende tiltak for andre sykdommer enn rabies
+      Vaksinasjonens gyldighetstid skal angis av en veterinær, som nevnt i bokstav a), i det relevante avsnittet i identifikasjonsdokumentet nevnt i artikkel 71 nr. 1 i delegert forordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035).
+   f. En revaksinasjon skal anses som en grunnvaksinasjon dersom den ikke ble foretatt innenfor gyldighetstiden nevnt i bokstav e) for en tidligere vaksinasjon.
 
-1. De risikoreduserende tiltakene for infestasjon med *Echinococcus multilocularis* nevnt i artikkel 53 bokstav b) ii) og artikkel 55 bokstav b) ii) er de som er fastsatt i delegert kommisjonsforordning [(EU) 2018/772](https://lovdata.no/eu/32018r0772)[19] kombinert med Kommisjonens gjennomføringsforordning [(EU) 2018/878](https://lovdata.no/eu/32018r0878)[20].
-2. Som unntak fra nr. 1 skal behandlingen nevnt i artikkel 58 nr. 1 bokstav d) av andre dyr av hundefamilien enn hunder mot infestasjon med *Echinococcus multilocularis*, gjennomføres og dokumenteres høyst 48 timer før innførsel til en medlemsstat eller en sone i denne som er oppført i vedlegget til gjennomføringsforordning [(EU) 2018/878](https://lovdata.no/eu/32018r0878).
-3. De risikoreduserende tiltakene for andre sykdommer enn infeksjon med rabiesvirus og infestasjon med *Echinococcus multilocularis* nevnt i artikkel 53 bokstav b) ii) og artikkel 55 bokstav b) ii), er de forebyggende helsetiltakene som gjelder for de relevante artene av kjøttetere vedtatt i samsvar med artikkel 19 nr. 1 i forordning (EU) nr. 576/2013.
+###### Del 2 Risikoreduserende tiltak for infestasjon med Echinococcus multilocularis
+
+1. Behandlingen mot infestasjon med *Echinococcus multilocularis* nevnt i artikkel 53 bokstav d) og artikkel 55 bokstav b) punkt ii) skal gis av en veterinær og bestå av et legemiddel mot dyr
+   a. som inneholder en egnet dose
+      i. praziquantel eller
+      ii. andre farmakologisk virksomme stoffer som alene eller i kombinasjon har vist seg å redusere byrden av kjønnsmodne og ikke kjønnsmodne tarmlevende former av *Echinococcus multilocularis* hos hunder minst like effektivt som praziquantel, og
+   b. som har fått enten
+      i. en markedsføringstillatelse i samsvar med europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) eller
+      ii. en godkjenning eller lisens fra vedkommende myndighet i et tredjeland.
+2. Behandlingen nevnt i nr. 1 skal være gitt innenfor en periode som innledes høyst 120 timer og avsluttes minst 24 timer før datoen for den planlagte innførselen til en medlemsstat eller en sone i denne med sykdomsfri status for *Echinococcus multilocularis*.
+3. For andre dyr av hundefamilien enn hunder skal behandlingen nevnt i artikkel 58 nr. 1 bokstav d) mot infestasjon med *Echinococcus multilocularis* bestå av et legemiddel til dyr som nevnt i nr. 1, og den skal ha blitt gitt tidligst 48 timer før innførsel til en medlemsstat eller en sone i denne med sykdomsfri status for *Echinococcus multilocularis.*
+
+◄**M5**
 
 ##### VEDLEGG VIII OPPLYSNINGER SOM SKAL INNGÅ I HELSESERTIFIKATER OG MELDINGER
 
@@ -2699,8 +2789,6 @@ Nedenfor gjengis til informasjon dansk oversettelse av grunnrettsakten, forordni
 
 **17.** Kommisjonsforordning [(EU) nr. 142/2011](https://lovdata.no/eu/32011r0142) av 25. februar 2011 om gjennomføring av europaparlaments- og rådsforordning [(EF) nr. 1069/2009](https://lovdata.no/eu/32009r1069) om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om gjennomføring av rådsdirektiv [97/78/EF](https://lovdata.no/eu/31997l0078) med hensyn til visse prøver og produkter som er unntatt fra veterinærkontroll på grensen i henhold til nevnte direktiv (EUT L 54 av 26.2.2011, s. 1).
 
-**18.** Europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) av 12. juni 2013 om ikke-kommersiell forflytning av kjæledyr og om oppheving av forordning [(EF) nr. 998/2003](https://lovdata.no/eu/32003r0998) (EUT L 178 av 28.6.2013, s. 1).
+**18.** Europaparlaments- og rådsforordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) av 11. desember 2018 om legemidler til dyr og om oppheving av direktiv [2001/82/EF](https://lovdata.no/eu/32001l0082) (EUT L 4 av 7.1.2019, s. 43, ELI: http://data.europa.eu/eli/reg/2019/6/oj).
 
-**19.** Delegert kommisjonsforordning [(EU) 2018/772](https://lovdata.no/eu/32018r0772) av 21. november 2017 om utfylling av europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) med hensyn til forebyggende helsetiltak for å bekjempe infeksjon med Echinococcus multilocularis hos hunder, og om oppheving av delegert forordning [(EU) nr. 1152/2011](https://lovdata.no/eu/32011r1152) (EUT L 130 av 28.5.2018, s. 1).
-
-**20.** Kommisjonenes gjennomføringsforordning [(EU) 2018/878](https://lovdata.no/eu/32018r0878) av 18. juni 2018 om vedtakelse av listen over medlemsstater eller deler av medlemsstaters territorium som overholder reglene for kategorisering fastsatt i artikkel 2 nr. 2 og 3 i delegert forordning [(EU) 2018/772](https://lovdata.no/eu/32018r0772) med hensyn til anvendelse av forebyggende helsetiltak for å bekjempe infeksjon med Echinococcus multilocularis hos hunder (EUT L 155 av 19.6.2018, s. 1).
+**19.** Delegert kommisjonsforordning [(EU) 2026/131](https://lovdata.no/eu/32026r0131) av 20. januar 2026 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til krav til dyrehelse ved ikke-kommersiell forflytning av kjæledyr (EUT L, 2026/131, 27.3.2026, ELI: http://data.europa.eu/eli/reg_del/2026/131/oj).

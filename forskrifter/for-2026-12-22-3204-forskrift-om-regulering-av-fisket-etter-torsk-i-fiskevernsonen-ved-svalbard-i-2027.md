@@ -20,23 +20,23 @@ Det er forbudt å fiske torsk i fiskevernsonen ved Svalbard med mindre annet er 
 
 ## § 3. Kvoter
 
-Uten hensyn til forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-22-3204/§2) kan norske og russiske fartøy fiske nordøst-arktisk torsk i fiskevernsonen ved Svalbard innenfor rammen av de kvoter som er fastsatt for fartøy fra disse land.
+Uten hensyn til forbudet i [§ 2](for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md) kan norske og russiske fartøy fiske nordøst-arktisk torsk i fiskevernsonen ved Svalbard innenfor rammen av de kvoter som er fastsatt for fartøy fra disse land.
 
-Uten hensyn til forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-22-3204/§2) kan fartøy fra EU fiske 8 793 tonn nordøst-arktisk torsk i fiskevernsonen ved Svalbard.
+Uten hensyn til forbudet i [§ 2](for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md) kan fartøy fra EU fiske 8 793 tonn nordøst-arktisk torsk i fiskevernsonen ved Svalbard.
 
-Uten hensyn til forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-22-3204/§2) kan fartøy fra Færøyene fiske 644 tonn nordøst-arktisk torsk i fiskevernsonen ved Svalbard.
+Uten hensyn til forbudet i [§ 2](for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md) kan fartøy fra Færøyene fiske 644 tonn nordøst-arktisk torsk i fiskevernsonen ved Svalbard.
 
-Uten hensyn til forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-22-3204/§2) kan fartøy fra Storbritannia fiske 2 933 tonn nordøst-arktisk torsk i fiskevernsonen ved Svalbard.
+Uten hensyn til forbudet i [§ 2](for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md) kan fartøy fra Storbritannia fiske 2 933 tonn nordøst-arktisk torsk i fiskevernsonen ved Svalbard.
 
 ## § 4. Fartøy med adgang til å fiske i NØS
 
-Fartøy med adgang til å fiske nordøst-arktisk torsk i Norges økonomiske sone er unntatt fra begrensningene i [§ 3](https://lovdata.no/forskrift/2026-12-22-3204/§3).
+Fartøy med adgang til å fiske nordøst-arktisk torsk i Norges økonomiske sone er unntatt fra begrensningene i [§ 3](for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md).
 
 Fiske i fiskevernsonen kan etter unntaket i første ledd kun finne sted innenfor rammen av de fastsatte kvoter av nordøst-arktisk torsk, og skal komme til fradrag i disse.
 
 ## § 5. Bifangst
 
-Innblanding av nordøst-arktisk torsk i fisket etter andre fiskearter på inntil 10 % er unntatt fra begrensningene i [§ 3](https://lovdata.no/forskrift/2026-12-22-3204/§3).
+Innblanding av nordøst-arktisk torsk i fisket etter andre fiskearter på inntil 10 % er unntatt fra begrensningene i [§ 3](for-2026-12-22-3204-forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md).
 
 ## § 6. Bemyndigelse
 

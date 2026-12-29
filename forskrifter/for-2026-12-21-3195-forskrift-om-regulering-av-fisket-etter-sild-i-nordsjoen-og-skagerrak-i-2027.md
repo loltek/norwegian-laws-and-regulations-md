@@ -21,7 +21,7 @@ b. I Skagerrak, avgrenset i vest av en rett linje gjennom Hanstholm fyr til Lind
 
 ### § 2. Totalkvote
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-21-3195/§1) kan norske fartøy som har adgang til å delta, fiske og lande:
+Uten hinder av forbudet i [§ 1](for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027.md) kan norske fartøy som har adgang til å delta, fiske og lande:
 
 a. Inntil 108 241 tonn sild i norsk sone i Nordsjøen. Av dette kvantum avsettes 575 tonn til forskings- og undervisningsformål og 200 tonn til rekrutteringskvoter for fartøy i åpen kystgruppe. Av totalkvoten kan inntil 18 805 tonn fiskes i britisk sone i ICES' statistikkområde 4. Av totalkvoten kan inntil 2 700 tonn fiskes i EU-sonen i ICES' statistikkområde 4 og 7d.
 b. Inntil 250 tonn sild i Skagerrak.
@@ -82,7 +82,7 @@ Kvoteenheten for små ringnotfartøy fastsettes til 1,3593. Av den totale fartø
 
 ### § 8. Kvotefleksibilitet på fartøynivå
 
-Det enkelte fartøy kan overfiske kvoten tildelt etter [§ 7](https://lovdata.no/forskrift/2026-12-21-3195/§7) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
+Det enkelte fartøy kan overfiske kvoten tildelt etter [§ 7](for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
 Fartøy som i 2027 benytter slumpfiskeordningen i tråd med [forskrift 4. mars 2005 nr. 193 om strukturkvoteordning mv. for havfiskeflåten § 15](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), kan ikke benytte adgangen til kvotefleksibilitet på fartøynivå.
 
@@ -108,13 +108,13 @@ Kvoteenheten fastsettes til 0,5943. Av den totale fartøykvoten kan en maksimalk
 
 ### § 10. Kvotefleksibilitet på fartøynivå
 
-Det enkelte fartøy kan overfiske kvoten tildelt etter [§ 9](https://lovdata.no/forskrift/2026-12-21-3195/§9) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
+Det enkelte fartøy kan overfiske kvoten tildelt etter [§ 9](for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten til 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
 Fartøy som i 2025 benytter slumpfiskeordningen i tråd med [forskrift 4. mars 2005 nr. 193 om strukturkvoteordning mv. for havfiskeflåten § 15](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), kan ikke benytte adgangen til kvotefleksibilitet på fartøynivå.
 
 ### § 11. Partråling
 
-Uten hinder av forbudet i [§§ 16](https://lovdata.no/forskrift/2026-12-21-3195/§16) og [17](https://lovdata.no/forskrift/2026-12-21-3195/§17) kan fartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
+Uten hinder av forbudet i [§§ 16](for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027.md) og [17](for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027.md) kan fartøy som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
 
 a. Fartøyene må være skriftlig påmeldt som partrållag til Norges Sildesalgslag før fisket tar til.
 b. Fartøyene i partrållaget må fiske med samme redskap, og to fartøy kan dra med inntil 2 wire i hver sin vinge av trålredskapet. Det er ikke tillatt å nytte tråldører under partråling.
@@ -161,7 +161,7 @@ Fartøy som er tildelt rekrutteringskvote i medhold av rekrutteringskvotebonusor
 
 ### § 14. Kvotefleksibilitet på fartøynivå
 
-Etter at kvoten som tildeles etter [§ 12](https://lovdata.no/forskrift/2026-12-21-3195/§12) er utnyttet, kan det enkelte fartøy overfiske kvoten med inntil 10 % av fartøyets garanterte kvote i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Fartøy som benyttet adgangen i 2026 blir belastet et tilsvarende kvantum for kvoteåret 2027.
+Etter at kvoten som tildeles etter [§ 12](for-2026-12-21-3195-forskrift-om-regulering-av-fisket-etter-sild-i-nordsjoen-og-skagerrak-i-2027.md) er utnyttet, kan det enkelte fartøy overfiske kvoten med inntil 10 % av fartøyets garanterte kvote i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Fartøy som benyttet adgangen i 2026 blir belastet et tilsvarende kvantum for kvoteåret 2027.
 
 ### § 15. Beregning av kvote ved utskifting og ombygging
 
@@ -229,7 +229,7 @@ Fiskere som er ført i fiskermanntallet kan bruke not i fisket etter agn til ege
 
 I perioden fra og med 15. februar til og med 30. april er det forbudt å fiske all sild i området mellom 62° N og en rett linje mellom Lindesnes fyr og Hanstholm fyr innenfor 12 nautiske mil regnet fra grunnlinjene.
 
-Unntak fra forbudet i første ledd kan fremkomme i [forskrift om regulering av fisket etter norsk vårgytende sild i 2027](https://lovdata.no/forskrift/2026-12-22-3208).
+Unntak fra forbudet i første ledd kan fremkomme i [forskrift om regulering av fisket etter norsk vårgytende sild i 2027](for-2026-12-22-3208-forskrift-om-regulering-av-fisket-etter-norsk-vaargytende-sild-i-2027.md).
 
 Sild som fiskes innenfor grunnlinjene i området mellom 62° N og 61° N i perioden 1. januar til 15. februar skal avregnes kvoten for norsk vårgytende sild.
 

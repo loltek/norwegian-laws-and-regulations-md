@@ -20,13 +20,13 @@ Det er forbudt å fiske hyse i fiskevernsonen ved Svalbard med mindre annet er f
 
 ## § 3. Kvoter
 
-Uten hensyn til forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-22-3205/§2) kan norske og russiske fartøy fiske hyse i fiskevernsonen ved Svalbard innenfor rammen av de kvoter som er fastsatt for fartøy fra disse land, og dette fisket skal komme til fradrag i disse kvotene.
+Uten hensyn til forbudet i [§ 2](for-2026-12-22-3205-forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2027.md) kan norske og russiske fartøy fiske hyse i fiskevernsonen ved Svalbard innenfor rammen av de kvoter som er fastsatt for fartøy fra disse land, og dette fisket skal komme til fradrag i disse kvotene.
 
-Uten hensyn til forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-22-3205/§2) kan grønlandske fartøy fiske hyse i fiskevernsonen ved Svalbard, innenfor rammen av den totale kvoten av hyse som er avtalt for fartøy fra Grønland for fiske i Norges økonomiske sone nord for 62° N, og dette fisket skal komme til fradrag i denne kvoten.
+Uten hensyn til forbudet i [§ 2](for-2026-12-22-3205-forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2027.md) kan grønlandske fartøy fiske hyse i fiskevernsonen ved Svalbard, innenfor rammen av den totale kvoten av hyse som er avtalt for fartøy fra Grønland for fiske i Norges økonomiske sone nord for 62° N, og dette fisket skal komme til fradrag i denne kvoten.
 
 ## § 4. Bifangst
 
-Uten hensyn til forbudet i [§ 2](https://lovdata.no/forskrift/2026-12-22-3205/§2) kan fartøy fra EU, Færøyene og Storbritannia ha innblanding av hyse i fisket etter andre fiskearter på inntil 14 % per hal.
+Uten hensyn til forbudet i [§ 2](for-2026-12-22-3205-forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2027.md) kan fartøy fra EU, Færøyene og Storbritannia ha innblanding av hyse i fisket etter andre fiskearter på inntil 14 % per hal.
 
 ## § 5. Bemyndigelse
 

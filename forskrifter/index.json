@@ -1,5 +1,5 @@
 {
-  "count": 5338,
+  "count": 5337,
   "documents": [
     {
       "based_on": [
@@ -26282,7 +26282,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2003-07-09-945",
-      "last_updated": "2016-06-01",
+      "last_updated": "2026-12-17",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet",
       "path": "forskrifter/for-2003-07-09-945-forskrift-om-tiltak-mot-apekoppvirus.md",
@@ -31903,24 +31903,6 @@
       "slug": "for-2006-01-20-52-vedtak-om-navnendring-fra-nye-kripos-til-kripos",
       "source_url": "https://lovdata.no/INS/forskrift/2006-01-20-52",
       "title": "Vedtak om endring av navn fra Nye Kripos til Kripos.",
-      "type": "regulation"
-    },
-    {
-      "based_on": [
-        "lov/2003-12-19-124/§12",
-        "lov/2003-12-19-124/§15",
-        "lov/2003-12-19-124/§19",
-        "lov/2003-12-19-124/§23"
-      ],
-      "category": "sf",
-      "date_code": "FOR-2006-01-23-66",
-      "last_updated": "2018-01-03",
-      "legal_area": "",
-      "ministry": "Landbruks- og matdepartementet",
-      "path": "forskrifter/for-2006-01-23-66-forskrift-om-import-av-burfugl.md",
-      "slug": "for-2006-01-23-66-forskrift-om-import-av-burfugl",
-      "source_url": "https://lovdata.no/forskrift/2006-01-23-66",
-      "title": "Forskrift om særskilte beskyttelsestiltak i forbindelse med aviær influensa ved import av burfugl i privat eie fra visse tredjeland",
       "type": "regulation"
     },
     {
@@ -73799,7 +73781,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-627",
-      "last_updated": "2026-11-01",
+      "last_updated": "2026-12-17",
       "legal_area": "Landbruk, jakt og skogbruk > Dyrevern. Veterinær; Landbruk, jakt og skogbruk > Landbruk. Dyrehold",
       "ministry": "Helse- og omsorgsdepartementet; Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-627-landdyrhelsesertifikatforskriften.md",
@@ -73892,7 +73874,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-06-632",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-17",
       "legal_area": "",
       "ministry": "Landbruks- og matdepartementet; Nærings- og fiskeridepartementet",
       "path": "forskrifter/for-2022-04-06-632-dyrehelseovervaakningsforskriften.md",
@@ -74007,7 +73989,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-07-636",
-      "last_updated": "2025-11-07",
+      "last_updated": "2026-12-17",
       "legal_area": "Landbruk, jakt og skogbruk > Dyrevern. Veterinær; Landbruk, jakt og skogbruk > Landbruk. Dyrehold",
       "ministry": "Landbruks- og matdepartementet",
       "path": "forskrifter/for-2022-04-07-636-landdyrforflytningsforskriften.md",
@@ -74046,7 +74028,7 @@
       ],
       "category": "sf",
       "date_code": "FOR-2022-04-07-637",
-      "last_updated": "2024-09-22",
+      "last_updated": "2026-12-17",
       "legal_area": "Landbruk, jakt og skogbruk > Dyrevern. Veterinær; Landbruk, jakt og skogbruk > Landbruk. Dyrehold",
       "ministry": "Landbruks- og matdepartementet",
       "path": "forskrifter/for-2022-04-07-637-landdyrsporbarhetsforskriften.md",

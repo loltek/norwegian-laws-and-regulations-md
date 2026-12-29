@@ -8,10 +8,10 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§9; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§16; lov 19.12.2003 nr. 124/§19; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§33; forskrift 19.12.2003 nr. 1790; forskrift 05.05.2004 nr. 884
 - **Kunngjort:** 2022-04-28 16:00
 - **I kraft fra:** 2022-04-28, 2022-04-18
-- **Siste endring i kraft:** 2026-11-01
-- **Sist endret ved:** forskrift 29.10.2026 nr. 2202 fra 2026-11-01
+- **Siste endring i kraft:** 2026-12-17
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3159
 - **Rettsområde:** Landbruk, jakt og skogbruk > Dyrevern. Veterinær; Landbruk, jakt og skogbruk > Landbruk. Dyrehold
-- **Merknad:** Hjemmel: Fastsatt av Mattilsynet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 9, § 14, § 15, § 16, § 19, § 23 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13p (forordning (EU) 2021/403 endret ved forordning (EU) 2021/619) og innledende del nr. 7 (forordning (EU) 2021/1329, forordning (EU) 2022/7, forordning (EU) 2022/55, forordning (EU) 2022/250, forordning (EU) 2022/497, forordning (EU) 2023/308, forordning (EU) 2024/351, forordning (EU) 2024/399, forordning (EU) 2024/1044, forordning (EU) 2025/243, forordning (EU) 2025/544, forordning (EU) 2025/2615, forordning (EU) 2026/318 og forordning (EU) 2026/1127). Endret ved forskrifter 20 feb 2023 nr. 251 (i kraft 2 mars 2023), 1 mars 2024 nr. 372, 14 mai 2024 nr. 784, 1 mars 2024 nr. 373 (i kraft 3 sep 2024), 30 april 2025 nr. 723, 30 april 2025 nr. 724 (i kraft 12 mai 2025), 1 aug 2025 nr. 1583, 26 aug 2025 nr. 1726, 8 jan 2026 nr. 21, 9 mars 2026 nr. 395 (i kraft 12 mars 2026), 29 okt 2026 nr. 2202 (i kraft 1 nov 2026).
+- **Merknad:** Hjemmel: Fastsatt av Mattilsynet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 9, § 14, § 15, § 16, § 19, § 23 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13p (forordning (EU) 2021/403 endret ved forordning (EU) 2021/619 og forordning (EU) 2026/848) og innledende del nr. 7 (forordning (EU) 2021/1329, forordning (EU) 2022/7, forordning (EU) 2022/55, forordning (EU) 2022/250, forordning (EU) 2022/497, forordning (EU) 2023/308, forordning (EU) 2024/351, forordning (EU) 2024/399, forordning (EU) 2024/1044, forordning (EU) 2025/243, forordning (EU) 2025/544, forordning (EU) 2025/2615, forordning (EU) 2026/318 og forordning (EU) 2026/1127). Endret ved forskrifter 20 feb 2023 nr. 251 (i kraft 2 mars 2023), 1 mars 2024 nr. 372, 14 mai 2024 nr. 784, 1 mars 2024 nr. 373 (i kraft 3 sep 2024), 30 april 2025 nr. 723, 30 april 2025 nr. 724 (i kraft 12 mai 2025), 1 aug 2025 nr. 1583, 26 aug 2025 nr. 1726, 8 jan 2026 nr. 21, 9 mars 2026 nr. 395 (i kraft 12 mars 2026), 29 okt 2026 nr. 2202 (i kraft 1 nov 2026), 17 des 2026 nr. 3159.
 - **Kilde:** <https://lovdata.no/forskrift/2022-04-06-627>
 
 ## § 1. Virkeområde
@@ -38,9 +38,10 @@ Forordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) om fastsettelse av 
 - forordning [(EU) 2025/544](https://lovdata.no/eu/32025r0544)
 - forordning [(EU) 2025/2615](https://lovdata.no/eu/32025r2615)
 - forordning [(EU) 2026/318](https://lovdata.no/eu/32026r0318)
-- forordning [(EU) 2026/1127](https://lovdata.no/eu/32026r1127).
+- forordning [(EU) 2026/1127](https://lovdata.no/eu/32026r1127)
+- forordning [(EU) 2026/848](https://lovdata.no/eu/32026r0848).
 
-*Endret ved forskrifter [20 feb 2023 nr. 251](https://lovdata.no/forskrift/2023-02-20-251) (i kraft 2 mars 2023), [1 mars 2024 nr. 372](https://lovdata.no/forskrift/2024-03-01-372), [14 mai 2024 nr. 784](https://lovdata.no/forskrift/2024-05-14-784), [1 mars 2024 nr. 373](https://lovdata.no/forskrift/2024-03-01-373) (i kraft 3 sep 2024), [30 april 2025 nr. 723](https://lovdata.no/forskrift/2025-04-30-723), [30 april 2025 nr. 724](https://lovdata.no/forskrift/2025-04-30-724) (i kraft 12 mai 2025), [8 jan 2026 nr. 21](https://lovdata.no/forskrift/2026-01-08-21), [9 mars 2026 nr. 395](https://lovdata.no/forskrift/2026-03-09-395) (i kraft 12 mars 2026), [29 okt 2026 nr. 2202](https://lovdata.no/forskrift/2026-10-29-2202) (i kraft 1 nov 2026).*
+*Endret ved forskrifter [20 feb 2023 nr. 251](https://lovdata.no/forskrift/2023-02-20-251) (i kraft 2 mars 2023), [1 mars 2024 nr. 372](https://lovdata.no/forskrift/2024-03-01-372), [14 mai 2024 nr. 784](https://lovdata.no/forskrift/2024-05-14-784), [1 mars 2024 nr. 373](https://lovdata.no/forskrift/2024-03-01-373) (i kraft 3 sep 2024), [30 april 2025 nr. 723](https://lovdata.no/forskrift/2025-04-30-723), [30 april 2025 nr. 724](https://lovdata.no/forskrift/2025-04-30-724) (i kraft 12 mai 2025), [8 jan 2026 nr. 21](https://lovdata.no/forskrift/2026-01-08-21), [9 mars 2026 nr. 395](https://lovdata.no/forskrift/2026-03-09-395) (i kraft 12 mars 2026), [29 okt 2026 nr. 2202](https://lovdata.no/forskrift/2026-10-29-2202) (i kraft 1 nov 2026), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ## § 3. Særregler for handel med Sveits
 
@@ -66,13 +67,13 @@ Endringene gjennomført ved forordning [(EU) 2022/497](https://lovdata.no/eu/320
 
 ## Forordninger
 
-### Konsolidert forordning (EU) 2021/403 om helsesertifikater for landdyr og avlsmateriale fra disse
+### Konsolidert forordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) om helsesertifikater for landdyr og avlsmateriale fra disse
 
-*Endret ved [forskrifter 20 feb 2023 nr. 251](https://lovdata.no/forskrift/2023-02-20-251) (i kraft 2 mars 2023), [1 mars 2024 nr. 372](https://lovdata.no/forskrift/2024-03-01-372), [14 mai 2024 nr. 784](https://lovdata.no/forskrift/2024-05-14-784), [1 mars 2024 nr. 373](https://lovdata.no/forskrift/2024-03-01-373) (i kraft 3 sep 2024), [30 april 2025 nr. 723](https://lovdata.no/forskrift/2025-04-30-723), [30 april 2025 nr. 724](https://lovdata.no/forskrift/2025-04-30-724) (i kraft 12 mai 2025), [1 aug 2025 nr. 1583](https://lovdata.no/forskrift/2025-08-01-1583), [26 aug 2025 nr. 1726](https://lovdata.no/forskrift/2025-08-26-1726), [8 jan 2026 nr. 21](https://lovdata.no/forskrift/2026-01-08-21), [9 mars 2026 nr. 395](https://lovdata.no/forskrift/2026-03-09-395) (i kraft 12 mars 2026), [29 okt 2026 nr. 2202](https://lovdata.no/forskrift/2026-10-29-2202) (i kraft 1 nov 2026).*
+*Endret ved [forskrifter 20 feb 2023 nr. 251](https://lovdata.no/forskrift/2023-02-20-251) (i kraft 2 mars 2023), [1 mars 2024 nr. 372](https://lovdata.no/forskrift/2024-03-01-372), [14 mai 2024 nr. 784](https://lovdata.no/forskrift/2024-05-14-784), [1 mars 2024 nr. 373](https://lovdata.no/forskrift/2024-03-01-373) (i kraft 3 sep 2024), [30 april 2025 nr. 723](https://lovdata.no/forskrift/2025-04-30-723), [30 april 2025 nr. 724](https://lovdata.no/forskrift/2025-04-30-724) (i kraft 12 mai 2025), [1 aug 2025 nr. 1583](https://lovdata.no/forskrift/2025-08-01-1583), [26 aug 2025 nr. 1726](https://lovdata.no/forskrift/2025-08-26-1726), [8 jan 2026 nr. 21](https://lovdata.no/forskrift/2026-01-08-21), [9 mars 2026 nr. 395](https://lovdata.no/forskrift/2026-03-09-395) (i kraft 12 mars 2026), [29 okt 2026 nr. 2202](https://lovdata.no/forskrift/2026-10-29-2202) (i kraft 1 nov 2026), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 Nedenfor gjengis til informasjon norsk oversettelse av forordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) med de endringer og tillegg som følger av EØS-tilpasningen av rettsakten i samsvar med vedlegg I og protokoll I til [EØS-avtalen](../lover/lov-1992-11-27-109-eos-loven.md).
 
-Forordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) er konsolidert med endringer gjennomført ved forordning [(EU) 2021/619](https://lovdata.no/eu/32021r0619), forordning [(EU) 2021/1329](https://lovdata.no/eu/32021r1329), forordning [(EU) 2022/37](https://lovdata.no/eu/32022r0037), forordning [(EU) 2022/55](https://lovdata.no/eu/32022r0055) og forordning [(EU) 2022/250](https://lovdata.no/eu/32022r0250).
+Forordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) er konsolidert med endringer gjennomført ved forordning [(EU) 2021/619](https://lovdata.no/eu/32021r0619), forordning [(EU) 2021/1329](https://lovdata.no/eu/32021r1329), forordning [(EU) 2022/37](https://lovdata.no/eu/32022r0037), forordning [(EU) 2022/55](https://lovdata.no/eu/32022r0055), forordning [(EU) 2022/250](https://lovdata.no/eu/32022r0250), forordning [(EU) 2022/497](https://lovdata.no/eu/32022r0497), forordning [(EU) 2023/308](https://lovdata.no/eu/32023r0308), forordning [(EU) 2024/351](https://lovdata.no/eu/32024r0351), forordning [(EU) 2024/399](https://lovdata.no/eu/32024r0399), forordning [(EU) 2024/1044](https://lovdata.no/eu/32024r1044), forordning [(EU) 2025/243](https://lovdata.no/eu/32025r0243), forordning [(EU) 2025/544](https://lovdata.no/eu/32025r0544), forordning [(EU) 2025/2615](https://lovdata.no/eu/32025r2615), forordning [(EU) 2026/318](https://lovdata.no/eu/32026r0318) og forordning [(EU) 2026/1127](https://lovdata.no/eu/32026r1127) og forordning [(EU) 2026/848](https://lovdata.no/eu/32026r0848).
 
 ►**B** Kommisjonsforordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403) av 24. mars 2021
 
@@ -94,6 +95,7 @@ som endret ved:
 - ►**M13** Kommisjonsforordning [(EU) 2025/2615](https://lovdata.no/eu/32025r2615) av 17. desember 2025
 - ►**M14** Kommisjonsforordning [(EU) 2026/318](https://lovdata.no/eu/32026r0318) av 12. februar 2026.
 - ►**M15** Kommisjonsforordning [(EU) 2026/1127](https://lovdata.no/eu/32026r1127) av 8. mai 2026.
+- ►**M16** Kommisjonsforordning [(EU) 2026/848](https://lovdata.no/eu/32026r0848) av 10. april 2026
 - ►**C3** Korrigendum OJ L 2025/90605, 18.07.2025, (2024/351)
 - ►**C4** Korrigendum OJ L 2025/90618, 29.07.2025, (2024/1044)
 
@@ -623,9 +625,9 @@ For å lese vedleggene til rettsakten se PDF-filene nedenfor.
 
 ### Forordninger i PDF
 
-*Endret ved forskrifter [1 mars 2024 nr. 372](https://lovdata.no/forskrift/2024-03-01-372), [14 mai 2024 nr. 784](https://lovdata.no/forskrift/2024-05-14-784), [1 mars 2024 nr. 373](https://lovdata.no/forskrift/2024-03-01-373) (i kraft 3 sep 2024), [30 april 2025 nr. 723](https://lovdata.no/forskrift/2025-04-30-723), [30 april 2025 nr. 724](https://lovdata.no/forskrift/2025-04-30-724) (i kraft 12 mai 2025), [1 aug 2025 nr. 1583](https://lovdata.no/forskrift/2025-08-01-1583), [26 aug 2025 nr. 1726](https://lovdata.no/forskrift/2025-08-26-1726), [8 jan 2026 nr. 21](https://lovdata.no/forskrift/2026-01-08-21), [9 mars 2026 nr. 395](https://lovdata.no/forskrift/2026-03-09-395) (i kraft 12 mars 2026), [29 okt 2026 nr. 2202](https://lovdata.no/forskrift/2026-10-29-2202) (i kraft 1 nov 2026).*
+*Endret ved forskrifter [1 mars 2024 nr. 372](https://lovdata.no/forskrift/2024-03-01-372), [14 mai 2024 nr. 784](https://lovdata.no/forskrift/2024-05-14-784), [1 mars 2024 nr. 373](https://lovdata.no/forskrift/2024-03-01-373) (i kraft 3 sep 2024), [30 april 2025 nr. 723](https://lovdata.no/forskrift/2025-04-30-723), [30 april 2025 nr. 724](https://lovdata.no/forskrift/2025-04-30-724) (i kraft 12 mai 2025), [1 aug 2025 nr. 1583](https://lovdata.no/forskrift/2025-08-01-1583), [26 aug 2025 nr. 1726](https://lovdata.no/forskrift/2025-08-26-1726), [8 jan 2026 nr. 21](https://lovdata.no/forskrift/2026-01-08-21), [9 mars 2026 nr. 395](https://lovdata.no/forskrift/2026-03-09-395) (i kraft 12 mars 2026), [29 okt 2026 nr. 2202](https://lovdata.no/forskrift/2026-10-29-2202) (i kraft 1 nov 2026), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
-Nedenfor gjengis forordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403), forordning [(EU) 2021/1329](https://lovdata.no/eu/32021r1329), forordning [(EU) 2022/37](https://lovdata.no/eu/32022r0037), forordning [(EU) 2022/55](https://lovdata.no/eu/32022r0055), forordning [(EU) 2022/250](https://lovdata.no/eu/32022r0250), forordning [(EU) 2022/497](https://lovdata.no/eu/32022r0497), forordning [(EU) 2024/351](https://lovdata.no/eu/32024r0351), forordning [(EU) 2024/399](https://lovdata.no/eu/32024r0399), forordning [(EU) 2024/1044](https://lovdata.no/eu/32024r1044), forordning [(EU) 2025/243](https://lovdata.no/eu/32025r0243), forordning [(EU) 2025/544](https://lovdata.no/eu/32025r0544), forordning [(EU) 2025/2615](https://lovdata.no/eu/32025r2615), forordning [(EU) 2026/318](https://lovdata.no/eu/32026r0318) og forordning [(EU) 2026/1127](https://lovdata.no/eu/32026r1127).
+Nedenfor gjengis forordning [(EU) 2021/403](https://lovdata.no/eu/32021r0403), forordning [(EU) 2021/1329](https://lovdata.no/eu/32021r1329), forordning [(EU) 2022/37](https://lovdata.no/eu/32022r0037), forordning [(EU) 2022/55](https://lovdata.no/eu/32022r0055), forordning [(EU) 2022/250](https://lovdata.no/eu/32022r0250), forordning [(EU) 2022/497](https://lovdata.no/eu/32022r0497), forordning [(EU) 2024/351](https://lovdata.no/eu/32024r0351), forordning [(EU) 2024/399](https://lovdata.no/eu/32024r0399), forordning [(EU) 2024/1044](https://lovdata.no/eu/32024r1044), forordning [(EU) 2025/243](https://lovdata.no/eu/32025r0243), forordning [(EU) 2025/544](https://lovdata.no/eu/32025r0544), forordning [(EU) 2025/2615](https://lovdata.no/eu/32025r2615), forordning [(EU) 2026/318](https://lovdata.no/eu/32026r0318), forordning [(EU) 2026/1127](https://lovdata.no/eu/32026r1127) og forordning [(EU) 2026/848](https://lovdata.no/eu/32026r0848).
 
 #### Forordning (EU) 2021/403
 
@@ -710,6 +712,12 @@ For å lese forordning [(EU) 2026/318](https://lovdata.no/eu/32026r0318), med en
 For å lese forordning [(EU) 2026/1127](https://lovdata.no/eu/32026r1127), med endringene i vedlegg I kap. 1, 2, 5, 6, 9, 10, 11, 12, 13, 14, 23, 30, 33, 38, 40, 45, 49, 58, 64 og 65 se her: [pdf-fil](https://lovdata.no/static/SF/32026r1127d-01.pdf).
 
 *Tilføyd ved forskrift [29 okt 2026 nr. 2202](https://lovdata.no/forskrift/2026-10-29-2202) (i kraft 1 nov 2026).*
+
+#### Forordning [(EU) 2026/848](https://lovdata.no/eu/32026r0848)
+
+For å lese forordning [(EU) 2026/848](https://lovdata.no/eu/32026r0848) (dansk utgave), med oppdaterte helsesertifikater i vedlegg I og II knyttet til hunder, katter, ildre og andre rovdyr, se her: [pdf-fil](https://lovdata.no/static/SF/32026r0848d-01.pdf).
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ## Fotnoter
 

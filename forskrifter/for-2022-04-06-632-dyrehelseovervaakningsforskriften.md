@@ -8,10 +8,10 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§3; lov 19.12.2003 nr. 124/§6; lov 19.12.2003 nr. 124/§7; lov 19.12.2003 nr. 124/§10; lov 19.12.2003 nr. 124/§11; lov 19.12.2003 nr. 124/§12; lov 19.12.2003 nr. 124/§13; lov 19.12.2003 nr. 124/§14; lov 19.12.2003 nr. 124/§15; lov 19.12.2003 nr. 124/§17; lov 19.12.2003 nr. 124/§19; lov 19.12.2003 nr. 124/§23; lov 19.12.2003 nr. 124/§28; lov 19.12.2003 nr. 124/§33; forskrift 19.12.2003 nr. 1790; forskrift 05.05.2004 nr. 884
 - **Kunngjort:** 2022-04-28 16:00
 - **I kraft fra:** 2022-04-28
-- **Siste endring i kraft:** 2026-12-11
-- **Sist endret ved:** forskrift 11.12.2026 nr. 2785
+- **Siste endring i kraft:** 2026-12-17
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3159
 - **Siste rettelse:** 2022-08-11 (tilføyd fulltekst forordning (EU) 2020/2002 og (EU) 2020/689)
-- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 6, § 7, § 10, § 11, § 12, § 13, § 14, § 15, § 17, § 19, § 23, § 28 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13h (forordning (EU) 2020/689 endret ved forordning (EU) 2021/881 og forordning (EU) 2023/1798), nr. 13b (forordning (EU) 2020/690), nr. 13k (forordning (EU) 2020/2002 endret ved forordning (EU) 2022/1183 og forordning (EU) 2023/1451), nr. 13r (forordning (EU) 2021/620 endret ved forordning (EU) 2021/1008, forordning (EU) 2021/1911, forordning (EU) 2022/214, forordning (EU) 2022/1218, forordning (EU) 2023/150, forordning (EU) 2023/1071, forordning (EU) 2023/2057, forordning (EU) 2023/2618, forordning (EU) 2024/566, forordning (EU) 2024/1332, forordning (EU) 2024/2032, forordning (EU) 2024/2692, forordning (EU) 2025/330, forordning (EU) 2025/1401, forordning (EU) 2026/293 og forordning (EU) 2026/766), nr. 13o (beslutning (EU) 2021/260 endret ved beslutning (EU) 2023/749, beslutning (EU) 2023/2626, beslutning (EU) 2025/403 og beslutning (EU) 2026/837) og nr. 13y (forordning (EU) 2024/2623). Endret ved forskrifter 14 juni 2022 nr. 1054, 1 juli 2022 nr. 1300, 8 juli 2022 nr. 1333, 11 juli 2022 nr. 1361, 20 mars 2023 nr. 362, 21 mars 2023 nr. 406, 26 sep 2023 nr. 1517, 30 okt 2023 nr. 1731, 11 des 2023 nr. 1992, 14 des 2023 nr. 2085, 14 des 2023 nr. 2086, 15 feb 2024 nr. 278, 29 april 2024 nr. 688, 3 juli 2024 nr. 1524, 8 juli 2024 nr. 1722, 28 okt 2024 nr. 2599, 10 feb 2025 nr. 169, 17 mars 2025 nr. 468, 16 juni 2025 nr. 1045, 16 juni 2025 nr. 1046, 26 sep 2025 nr. 1957, 27 okt 2025 nr. 2132, 4 mai 2026 nr. 740, 28 sep 2026 nr. 1927, 11 des 2026 nr. 2785. Rettet 20.07.2022 (tilføyd fulltekst beslutning (EU) 2021/260), 11.08.2022 (tilføyd fulltekst forordning (EU) 2020/2002 og (EU) 2020/689).
+- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 6. april 2022 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3, § 6, § 7, § 10, § 11, § 12, § 13, § 14, § 15, § 17, § 19, § 23, § 28 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884. EØS-henvisninger: EØS-avtalen vedlegg I kap. I del 1.1 nr. 13h (forordning (EU) 2020/689 endret ved forordning (EU) 2021/881, forordning (EU) 2023/1798 og forordning (EU) 2026/134), nr. 13b (forordning (EU) 2020/690), nr. 13k (forordning (EU) 2020/2002 endret ved forordning (EU) 2022/1183 og forordning (EU) 2023/1451), nr. 13r (forordning (EU) 2021/620 endret ved forordning (EU) 2021/1008, forordning (EU) 2021/1911, forordning (EU) 2022/214, forordning (EU) 2022/1218, forordning (EU) 2023/150, forordning (EU) 2023/1071, forordning (EU) 2023/2057, forordning (EU) 2023/2618, forordning (EU) 2024/566, forordning (EU) 2024/1332, forordning (EU) 2024/2032, forordning (EU) 2024/2692, forordning (EU) 2025/330, forordning (EU) 2025/1401, forordning (EU) 2026/293 og forordning (EU) 2026/766), nr. 13o (beslutning (EU) 2021/260 endret ved beslutning (EU) 2023/749, beslutning (EU) 2023/2626, beslutning (EU) 2025/403 og beslutning (EU) 2026/837) og nr. 13y (forordning (EU) 2024/2623). Endret ved forskrifter 14 juni 2022 nr. 1054, 1 juli 2022 nr. 1300, 8 juli 2022 nr. 1333, 11 juli 2022 nr. 1361, 20 mars 2023 nr. 362, 21 mars 2023 nr. 406, 26 sep 2023 nr. 1517, 30 okt 2023 nr. 1731, 11 des 2023 nr. 1992, 14 des 2023 nr. 2085, 14 des 2023 nr. 2086, 15 feb 2024 nr. 278, 29 april 2024 nr. 688, 3 juli 2024 nr. 1524, 8 juli 2024 nr. 1722, 28 okt 2024 nr. 2599, 10 feb 2025 nr. 169, 17 mars 2025 nr. 468, 16 juni 2025 nr. 1045, 16 juni 2025 nr. 1046, 26 sep 2025 nr. 1957, 27 okt 2025 nr. 2132, 4 mai 2026 nr. 740, 28 sep 2026 nr. 1927, 11 des 2026 nr. 2785, 17 des 2026 nr. 3159. Rettet 20.07.2022 (tilføyd fulltekst beslutning (EU) 2021/260), 11.08.2022 (tilføyd fulltekst forordning (EU) 2020/2002 og (EU) 2020/689).
 - **Kilde:** <https://lovdata.no/forskrift/2022-04-06-632>
 
 ## Kapittel I. Virkeområde og gjennomføring
@@ -26,7 +26,7 @@ c. EØS-overvåkningsprogrammer og hvilke sykdommer det kan opprettes sykdomsfri
 d. Melding og rapportering av listeførte sykdommer til Unionen, utforming av skjema og framgangsmåten for søknader og rapportering av resultater fra overvåknings- og utryddelsesprogram, samt godkjenning av sykdomsfri status, og Unionens datainformasjonssystem.
 e. Godkjenning av nasjonale tiltak i henhold til dyrehelseforordningens artikkel 226 (3).
 
-*Endret ved forskrift [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
+*Endret ved forskrifter [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 2. Stedlig virkeområde
 
@@ -34,9 +34,13 @@ Forskriften gjelder for norsk land- og sjøterritorium, på norske luft- og sjø
 
 ### § 3. Overvåkning, utryddelsesprogrammer og sykdomsfri status
 
-Forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) om utfylling av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13h, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2021/881](https://lovdata.no/eu/32021r0881) og forordning [(EU) 2023/1798](https://lovdata.no/eu/32023r1798).
+Forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) om utfylling av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer, som inntatt i [EØS-avtalen vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13h, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](https://lovdata.no/avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-*Endret ved forskrifter [15 feb 2024 nr. 278](https://lovdata.no/forskrift/2024-02-15-278), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
+- forordning [(EU) 2021/881](https://lovdata.no/eu/32021r0881)
+- forordning [(EU) 2023/1798](https://lovdata.no/eu/32023r1798)
+- forordning [(EU) 2026/134](https://lovdata.no/eu/32026r0134).
+
+*Endret ved forskrifter [15 feb 2024 nr. 278](https://lovdata.no/forskrift/2024-02-15-278), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
 ### § 4. EØS-overvåkningsprogrammer og segmenter
 
@@ -205,11 +209,11 @@ Områder i Norge med utryddelsesprogram for noen sykdommer som gjelder akvatiske
 
 For å gjøre det lett å finne frem til ordlyden i de forordningene som blir gjennomført, gjengir vi dem i dette avsnittet. Teksten nedenfor er kun til informasjon, og er ikke en del av forskriften.
 
-### Konsolidert forordning (EU) 2020/689 om overvåkning, utryddelsesprogrammer og sykdomsfri status
+### Konsolidert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) om overvåkning, utryddelsesprogrammer og sykdomsfri status
 
-*Endret ved forskrift [15 feb 2024 nr. 278](https://lovdata.no/forskrift/2024-02-15-278).*
+*Endret ved forskrifter [15 feb 2024 nr. 278](https://lovdata.no/forskrift/2024-02-15-278), [17 des 2026 nr. 3159](https://lovdata.no/forskrift/2026-12-17-3159).*
 
-Nedenfor gjengis til informasjon norsk konsolidert oversettelse av forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689). Grunnrettsakten er endret ved forordning [(EU) 2021/881](https://lovdata.no/eu/32021r0881) og [(EU) 2023/1798](https://lovdata.no/eu/32023r1798). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
+Nedenfor gjengis til informasjon norsk konsolidert oversettelse av forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689). Grunnrettsakten er endret ved forordning [(EU) 2021/881](https://lovdata.no/eu/32021r0881), forordning [(EU) 2023/1798](https://lovdata.no/eu/32023r1798) og forordning [(EU) 2026/134](https://lovdata.no/eu/32026r0134). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer
 
@@ -217,6 +221,7 @@ Som endret ved:
 
 - ►**M1** Forordning [(EU) 2021/881](https://lovdata.no/eu/32021r0881) av 23. mars 2021
 - ►**M3** Forordning [(EU) 2023/1798](https://lovdata.no/eu/32023r1798)
+- ►**M4** Forordning [(EU) 2026/134](https://lovdata.no/eu/32026r0134) av 20. januar 2026
 
 #### DELEGERT KOMMISJONSFORORDNING (EU) 2020/689 av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning (EU) 2016/429 med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer
 
@@ -476,13 +481,16 @@ c. avsnitt 3 i vedlegg III for enzootisk bovin leukose (EBL),
 d. avsnitt 4 i vedlegg III for infeksiøs bovin rhinotrakeitt/infeksiøs pustuløs vulvovaginitt (IBR/IPV),
 e. avsnitt 5 i vedlegg III for infeksjon med pseudorabiesvirus (ADV),
 f. avsnitt 6 i vedlegg III for bovin virusdiaré (BVD),
-g. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for hemoragisk virusseptikemi (VHS),
-h. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for infeksiøs hematopoietisk nekrose (IHN),
-i. del II kapittel 2 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med HPR-deletert infeksiøs lakseanemi-virus (HPR-deletert ILAV),
-j. del II kapittel 3 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Marteilia refringens*,
-k. del II kapittel 4 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia exitiosa*,
-l. del II kapittel 5 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia ostreae*,
-m. del II kapittel 6 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med hvitflekksyndromvirus (WSSV).
+
+   ►**M4**
+g. avsnitt 7 i vedlegg III for infestasjon med *Echinococcus multilocularis*,◄**M4**
+h. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for hemoragisk virusseptikemi (VHS),
+i. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for infeksiøs hematopoietisk nekrose (IHN),
+j. del II kapittel 2 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med HPR-deletert infeksiøs lakseanemi-virus (HPR-deletert ILAV),
+k. del II kapittel 3 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Marteilia refringens*,
+l. del II kapittel 4 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia exitiosa*,
+m. del II kapittel 5 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia ostreae*,
+n. del II kapittel 6 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med hvitflekksyndromvirus (WSSV).
 
 **Artikkel 7  
 Bidrag fra offentlige kontroller og annen offentlig virksomhet til overvåking av dyrehelse**
@@ -1589,13 +1597,16 @@ g. del I kapittel 2 avsnitt 1 i vedlegg V for status som fri for infeksjon med R
 h. del II kapittel 4 avsnitt 1 i vedlegg V for status som fri for infeksjon med BTV.
 i. del III avsnitt 1 i vedlegg V for status som fri for infestasjon med *Varroa* spp.,
 j. del IV avsnitt 1 i vedlegg V for status som fri for infeksjon med Newcastle disease-virus uten vaksinasjon,
-k. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for VHS,
-l. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for IHN,
-m. del II kapittel 2 avsnitt 2 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
-n. del II kapittel 3 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
-o. del II kapittel 4 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
-p. del II kapittel 5 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
-q. del II kapittel 6 avsnitt 2 i vedlegg VI for status som fri for infeksjon med WSSV.
+
+   ►**M4**
+k. del V avsnitt 2 i vedlegg V for status som fri for infestasjon med *Echinococcus multilocularis*,◄**M4**
+l. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for VHS,
+m. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for IHN,
+n. del II kapittel 2 avsnitt 2 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
+o. del II kapittel 3 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
+p. del II kapittel 4 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
+q. del II kapittel 5 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
+r. del II kapittel 6 avsnitt 2 i vedlegg VI for status som fri for infeksjon med WSSV.
 
 Avsnitt 2  
 Godkjenning av sykdomsfri status for segmenter der det holdes akvakulturdyr
@@ -1779,13 +1790,16 @@ g. del I kapittel 2 avsnitt 2 i vedlegg V for status som fri for infeksjon med R
 h. del II kapittel 4 avsnitt 2 i vedlegg V for status som fri for infeksjon med BTV,
 i. del III avsnitt 2 i vedlegg V for status som fri for infestasjon med *Varroa spp.*,
 j. del IV avsnitt 2 i vedlegg V for status som fri for infeksjon med Newcastle disease-virus uten vaksinasjon,
-k. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for VHS,
-l. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for IHN,
-m. del II kapittel 2 avsnitt 4 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
-n. del II kapittel 3 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
-o. del II kapittel 4 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
-p. del II kapittel 5 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
-q. del II kapittel 6 avsnitt 4 i vedlegg VI for status som fri for infeksjon med WSSV.
+
+   ►**M4**
+k. del V avsnitt 3 i vedlegg V for status som fri for infestasjon med *Echinococcus multilocularis*,◄**M4**
+l. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for VHS,
+m. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for IHN,
+n. del II kapittel 2 avsnitt 4 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
+o. del II kapittel 3 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
+p. del II kapittel 4 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
+q. del II kapittel 5 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
+r. del II kapittel 6 avsnitt 4 i vedlegg VI for status som fri for infeksjon med WSSV.
 
 **Artikkel 82  
 Suspensjon, tilbakekalling og gjeninnføring av sykdomsfri status**
@@ -1848,9 +1862,12 @@ g. Fri for infeksjon med Newcastle disease-virus uten vaksinasjon dersom status 
 h. Fri for VHS dersom status som fri for VHS ble tildelt i samsvar med rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088)[25].
 i. Fri for IHN dersom status som fri for IHN ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
 j. Fri for infeksjon med HPR-deletert ILAV dersom status som fri for infeksjon med HPR-deletert ILAV ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
-k. Fri for infeksjon med *Bonamia ostreae* dersom status som fri for infeksjon med *Bonamia ostreae* ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
-l. Fri for infeksjon med *Marteilia refringens* dersom status som fri for infeksjon med *Marteilia refringens* ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
-m. Fri for infeksjon med WSSV dersom status som fri for hvitflekksykdom ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
+
+   ►**M4**
+k. Fri for infestasjon med *Echinococcus multilocularis* dersom status som fri for *Echinococcus multilocularis* ble tildelt i samsvar med europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576)[27].◄**M4**
+l. Fri for infeksjon med *Bonamia ostreae* dersom status som fri for infeksjon med *Bonamia ostreae* ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
+m. Fri for infeksjon med *Marteilia refringens* dersom status som fri for infeksjon med *Marteilia refringens* ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
+n. Fri for infeksjon med WSSV dersom status som fri for hvitflekksykdom ble tildelt i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088).
 
 2. Segmentene i medlemsstatene med sykdomsfri status som er godkjent før denne forordningens anvendelsesdato, skal anses å ha en godkjent sykdomsfri status i samsvar med denne forordningen når det gjelder følgende statuser:
 
@@ -2157,20 +2174,20 @@ Overvåking av HPAI skal omfatte overvåking av holdte og viltlevende dyr av art
 
 |  | *Metoder:* | *Matrise:* |
 | --- | --- | --- |
-| Uvaksinert storfe | BoHV-1 I-ELISA[27] | Individuelle serumprøver[30] Melkeprøver |
-|  | gB B-ELISA[28] | Individuelle serumprøver[30] |
+| Uvaksinert storfe | BoHV-1 I-ELISA[28] | Individuelle serumprøver[31] Melkeprøver |
+|  | gB B-ELISA[29] | Individuelle serumprøver[31] |
 |  |  | Individuelle kjøttsaftprøver |
-| DIVA-vaksinert storfe (med en deletert gE-vaksine) | gE B-ELISA[29] | Individuelle serumprøver |
+| DIVA-vaksinert storfe (med en deletert gE-vaksine) | gE B-ELISA[30] | Individuelle serumprøver |
 |  |  | Individuelle kjøttsaftprøver |
 
 ###### Avsnitt 5 Infeksjon med pseudorabiesvirus (ADV)
 
 |  | *Metoder:* | *Matrise:* |
 | --- | --- | --- |
-| Uvaksinerte svin | ADV ELISA[31] | Individuelle prøver av eller høyst fem samleprøver av serum (eller plasma) |
+| Uvaksinerte svin | ADV ELISA[32] | Individuelle prøver av eller høyst fem samleprøver av serum (eller plasma) |
 |  |  | Individuelle prøver av eller høyst fem samleprøver av filterpapir |
 |  |  | Individuelle kjøttsaftprøver |
-| DIVA-vaksinerte svin (med en deletert gE-vaksine) | gE ELISA[32] | Individuelle serumprøver |
+| DIVA-vaksinerte svin (med en deletert gE-vaksine) | gE ELISA[33] | Individuelle serumprøver |
 
 ###### Avsnitt 6 Bovin virusdiaré (BVD)
 
@@ -2180,6 +2197,13 @@ Overvåking av HPAI skal omfatte overvåking av holdte og viltlevende dyr av art
 2. Serologiske tester:
    a. I-ELISA
    b. B-ELISA
+
+►**M4**
+
+###### Avsnitt 7 Infestasjon med *Echinococcus multilocularis*
+
+1. Sedimentering og telling (SCT) eller en metode med tilsvarende følsomhet og spesifisitet med henblikk på påvisning av parasitten *Echinococcus multilocularis* i tarminnhold.
+2. Polymerasekjedereaksjon (PCR) eller en metode med tilsvarende følsomhet og spesifisitet med henblikk på påvisning av artsspesifikk deoksyribonukleinsyre (DNA) fra vev eller egg av parasitten *Echinococcus multilocularis* i tarminnhold eller avføring.◄**M4**
 
 ##### VEDLEGG IV SYKDOMSSPESIFIKKE KRAV FOR TILDELING, OPPRETTHOLDELSE, SUSPENSJON OG TILBAKEKALLING AV SYKDOMSFRI STATUS PÅ ANLEGGSNIVÅ SAMT SYKDOMSSPESIFIKKE KRAV FOR TILDELING OG OPPRETTHOLDELSE AV SYKDOMSFRI STATUS FOR MEDLEMSSTATER ELLER SONER
 
@@ -2864,7 +2888,7 @@ Tekniske krav til vaksinasjon mot rabies
 Avsnitt 1  
 Vaksinasjon av holdte dyr
 
-1. I forbindelse med utryddelsesprogrammer for infeksjon med rabiesvirus (RABV) skal bare identifiserte kjæledyr vaksineres mot rabies, og vaksinasjonen skal oppfylle kravene fastsatt i vedlegg III til europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576)[33].
+1. I forbindelse med utryddelsesprogrammer for infeksjon med rabiesvirus (RABV) skal bare identifiserte kjæledyr vaksineres mot rabies, og vaksinasjonen skal oppfylle kravene fastsatt i vedlegg III til europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576)[34].
 2. I forbindelse med utryddelsesprogrammer for infeksjon med RABV skal rabiesvaksinasjon av andre holdte dyr enn dem som er nevnt i nr. 1, være risikobasert og utføres for å verne mennesker mot eksponering for rabiesvirus, ved bruk av vaksiner som oppfyller kravene i nr. 1 bokstav a) og b) i vedlegg III til europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576).
 
 Avsnitt 2  
@@ -3032,7 +3056,7 @@ Forflytning av avlsmateriale
       iv. De har med negativt resultat vært gjenstand for en direkte diagnostisk metode utført på prøver som er tatt
           - ved første og siste uttak av sæd som skal sendes ut, og
           - under sæduttaksperioden: minst hver sjuende dag når det gjelder en virusisolasjonstest, eller minst hver 28. dag når det gjelder en PCR-test.
-   b. Storfeembryoer som har framkommet ved befruktning in vivo, kommer fra donordyr som ikke viser noen kliniske tegn på infeksjon med BTV på uttaksdagen, og de er tatt ut, bearbeidet og lagret i samsvar med del 2 i vedlegg III i delegert kommisjonsforordning [(EU) 2020/686](https://lovdata.no/eu/32020r0686)[34].
+   b. Storfeembryoer som har framkommet ved befruktning in vivo, kommer fra donordyr som ikke viser noen kliniske tegn på infeksjon med BTV på uttaksdagen, og de er tatt ut, bearbeidet og lagret i samsvar med del 2 i vedlegg III i delegert kommisjonsforordning [(EU) 2020/686](https://lovdata.no/eu/32020r0686)[35].
    c. Andre embryoer enn storfeembryoer som har framkommet ved befruktning in vivo, samt oocytter, kommer fra donordyr som oppfyller minst ett av følgende krav:
       i. De har vært beskyttet mot angrep fra vektorer i et vektorbeskyttet anlegg i minst de siste 60 dagene før uttaket av embryoer/oocytter begynte og mens uttaket pågikk.
       ii. De har med negativt resultat gjennomgått en serologisk test på prøver som er tatt mellom 28 og 60 dager etter datoen for hvert uttak av embryoer/oocytter.
@@ -3149,6 +3173,41 @@ c. tiltakene for sykdomsbekjempelse ble anvendt i høyst tre måneder for hvert 
 ◄**M3**
 
 1. Status som fri for infeksjon med NDV uten vaksinasjon som tildeles en medlemsstat eller en sone, påvirkes ikke av bekreftelse av infeksjon i en annen fuglepopulasjon, forutsatt at vedkommende myndighet, idet det tas hensyn til gjennomføringen av alle nødvendige tiltak for å hindre overføring av infeksjon med NDV til fjørfe og fugler i fangenskap av arter i ordenen *Galliformes*, har vurdert at statusen ikke ble satt i fare.
+
+►**M4**
+
+###### DEL V INFESTASJON MED *ECHINOCOCCUS MULTILOCULARIS*
+
+Avsnitt 1  
+Overvåking for å påvise fravær av infestasjon med *Echinococcus multilocularis* i populasjonen av ville hovedverter
+
+For å påvise fravær av infestasjon med *Echinococcus multilocularis* i populasjonen av ville hovedverter skal overvåkingen
+
+1. inneholde en beskrivelse av målpopulasjonen av ville hovedverter av hundefamilien, herunder tetthet, aldersstruktur og geografisk og kjønnsmessig fordeling, idet det tas hensyn til den relative risikoen for infestasjon med *Echinococcus multilocularis* hos forskjellige arter og delpopulasjoner av målpopulasjonen av ville hovedverter av hundefamilien,
+2. bestå av løpende innsamling i hver overvåkingsperiode på tolv måneder av prøver fra ville hovedverter av hundefamilien som har testet negativt med en av metodene nevnt i avsnitt 7 i vedlegg III,
+3. være utformet slik at den, med et egnet risikobasert eller representativt utvalg av ville hovedverter av hundefamilien, muliggjør påvisning av parasitten Echinococcus multilocularis dersom forekomsten i populasjonen av ville hovedverter i en epidemiologisk relevant geografisk enhet i medlemsstaten eller en sone i denne er høyst 1 % med et konfidensnivå på minst 95 %.
+
+Avsnitt 2  
+Tildeling av status som fri for infestasjon med *Echinococcus multilocularis* til en medlemsstat eller sone
+
+En medlemsstat eller en sone i denne kan bare tildeles status som fri for infestasjon med *Echinococcus multilocularis* dersom
+
+1. medlemsstaten i de siste tre sammenhengende tolvmånedersperiodene har gjennomført en årlig overvåking som i samsvar med artikkel 67 har vist at infestasjon med *Echinococcus multilocularis* ikke er etablert på grunn av fravær av rødrev, som ville hovedverter, på hele dens territorium,
+2. et av følgende vilkår er oppfylt dersom det forekommer populasjoner av ville hovedverter av hundefamilien, og forutsatt at det ikke har forekommet bekreftede tilfeller av infestasjon med *Echinococcus multilocularis* hos disse dyrene:
+   a. Det har ikke vært bekreftede tilfeller av infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien i løpet av de siste 25 årene i samsvar med artikkel 70 nr. 1 bokstav a), og kravene i artikkel 70 nr. 2 bokstav b) og d) har vært oppfylt de siste ti årene.
+   b. I de siste tre sammenhengende tolvmånedersperiodene har et årlig overvåkingsprogram, som oppfyller kravene i avsnitt 1, vist fravær av infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien.
+
+Avsnitt 3  
+Opprettholdelse av en medlemsstats eller sones status som fri for infestasjon med *Echinococcus multilocularis*
+
+Status som fri for infestasjon med *Echinococcus multilocularis* som er tildelt en medlemsstat eller sone i denne, kan bare opprettholdes dersom
+
+1. vedkommende myndighet i en medlemsstat eller sone i denne som er blitt tildelt status som fri for infestasjon med *Echinococcus multilocularis* i samsvar med avsnitt 2 nr. 1,
+   a. gjennomfører en årlig overvåking for å påvise forekomst av vill rødrev på sitt territorium,
+   b. umiddelbart underretter Kommisjonen og de andre medlemsstatene ved påvisning av vill rødrev,
+2. vedkommende myndighet i en medlemsstat eller sone i denne som er blitt tildelt status som fri for infestasjon med *Echinococcus multilocularis* i samsvar med avsnitt 2 nr. 2, gjennomfører en årlig overvåking som
+   a. viser at det ikke forekommer infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien i samsvar med kravene i avsnitt 1,
+   b. muliggjør tidlig påvisning av infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien.◄**M4**
 
 ##### VEDLEGG VI SÆRLIGE KRAV MED HENSYN TIL SYKDOMMER HOS AKVATISKE DYR
 
@@ -3270,9 +3329,9 @@ b. Dersom det er påvist VHS eller IHN under overvåkingen nevnt i bokstav a), s
 *Tabell 1.A*  
 *Ordning for medlemsstater, soner og segmenter i den toårige kontrollperioden nevnt i bokstav a) i) forut for oppnåelse av status som fri for VHS og status som fri for IHN*
 
-| *Type anlegg* | *Antall helsebesøk per år i hvert anlegg* | *Antall prøvetakinger per år i hvert anlegg* | *Antall fisk i prøven[35]* |  |
+| *Type anlegg* | *Antall helsebesøk per år i hvert anlegg* | *Antall prøvetakinger per år i hvert anlegg* | *Antall fisk i prøven[36]* |  |
 | --- | --- | --- | --- | --- |
-|  |  |  | *Antall fisk i vekst* | *Antall stamfisk[36]* |
+|  |  |  | *Antall fisk i vekst* | *Antall stamfisk[37]* |
 | a) Anlegg med stamfisk | 2 | 2 | 50 (første besøk) 75 (andre besøk) | 30 (første eller andre besøk) |
 | b) Anlegg med utelukkende stamfisk | 2 | 1 | 0 | 75 (første eller andre besøk) |
 | c) Anlegg uten stamfisk | 2 | 2 | 75 (første OG andre besøk) | 0 |
@@ -3281,9 +3340,9 @@ b. Dersom det er påvist VHS eller IHN under overvåkingen nevnt i bokstav a), s
 *Tabell 1.B*  
 *Ordning for medlemsstater, soner eller segmenter som bruker et redusert prøveantall i den fireårige kontrollperioden nevnt i bokstav a) ii) forut for oppnåelse av status som fri for VHS og status som fri for IHN*
 
-| *Type anlegg* | *Antall helsebesøk per år i hvert anlegg* | *Antall prøvetakinger per år i hvert anlegg* | *Antall fisk i prøven [37]* |  |
+| *Type anlegg* | *Antall helsebesøk per år i hvert anlegg* | *Antall prøvetakinger per år i hvert anlegg* | *Antall fisk i prøven [38]* |  |
 | --- | --- | --- | --- | --- |
-|  |  |  | *Antall fisk i vekst* | *Antall stamfisk[38]* |
+|  |  |  | *Antall fisk i vekst* | *Antall stamfisk[39]* |
 | *De første to årene* |  |  |  |  |
 | a) Anlegg med stamfisk | 2 | 1 | 30 (andre besøk) | 0 |
 | b) Anlegg med utelukkende stamfisk | 2 | 1 | 0 | 30 (første eller andre besøk) |
@@ -3337,7 +3396,7 @@ Opprettholdelse av status som fri for VHS og status som fri for IHN
 *Tabell 1.C*  
 *Ordning for medlemsstater, soner eller segmenter for å opprettholde status som fri for VHS eller status som fri for IHN*
 
-| *Risikonivå[39]* | *Antall helsebesøk per år i hvert anlegg* | *Antall fisk i prøven[40], [41]* |
+| *Risikonivå[40]* | *Antall helsebesøk per år i hvert anlegg* | *Antall fisk i prøven[41], [42]* |
 | --- | --- | --- |
 | Høyt | 1 per år | 30 |
 | Middels | 1 hvert 2. år | 30 |
@@ -3445,9 +3504,9 @@ Opprettholdelse av status som fri for infeksjon med HPR-deletert ILAV
 3. Status som sykdomsfri skal bare opprettholdes så lenge alle prøver som testes med de diagnostiske metodene beskrevet i avsnitt 5 nr. 2, gir negative resultater for HPR-deletert ILAV, og enhver mistanke om infeksjon med HPR-deletert ILAV er blitt utelukket i samsvar med de diagnostiske metodene beskrevet i avsnitt 5 nr. 3.
 
 *Tabell 2.B*  
-*Ordning for medlemsstater, soner eller segmenter for å opprettholde status som fri for infeksjon med HPR-deletert ILAV[42]*
+*Ordning for medlemsstater, soner eller segmenter for å opprettholde status som fri for infeksjon med HPR-deletert ILAV[43]*
 
-| *Risikonivå[43]* | *Antall helsebesøk per år* | *Antall laboratorieundersøkelser per år[44],[45]* | *Antall fisk i prøven* |
+| *Risikonivå[44]* | *Antall helsebesøk per år* | *Antall laboratorieundersøkelser per år[45],[46]* | *Antall fisk i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 2 | 2 | 30 |
 | Middels | 1 | 1 | 30 |
@@ -3568,7 +3627,7 @@ Opprettholdelse av status som fri for infeksjon med *Marteilia refringens*
 *Tabell 3.B*  
 *Ordning for medlemsstater, soner eller segmenter for opprettholdelse av sykdomsfri status med hensyn til Marteilia refringens*
 
-| *Risikonivå[46]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
+| *Risikonivå[47]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -3663,7 +3722,7 @@ Opprettholdelse av status som fri for infeksjon med *Bonamia exitiosa*
 *Tabell 4.B*  
 *Ordning for medlemsstater, soner eller segmenter for å opprettholde status som fri for infeksjon med Bonamia exitiosa*
 
-| *Risikonivå[47]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
+| *Risikonivå[48]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -3758,7 +3817,7 @@ Opprettholdelse av status som fri for infeksjon med *Bonamia ostreae*
 *Tabell 5.B*  
 *Ordning for medlemsstater, soner eller segmenter for å opprettholde status som fri for infeksjon med Bonamia ostreae*
 
-| *Risikonivå[48]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
+| *Risikonivå[49]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -3848,7 +3907,7 @@ Opprettholdelse av status som fri for infeksjon med WSSV
 *Tabell 6.B*  
 *Ordning for medlemsstater, soner eller segmenter for å opprettholde status som fri for infeksjon med WSSV*
 
-| *Risikonivå[49]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall krepsdyr i prøven* |
+| *Risikonivå[50]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall krepsdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -3918,7 +3977,7 @@ b. gjeninnsetting skjer med fisk som kommer fra anlegg som
 *Tabell 1*  
 *Overvåkingsprogram for VHS/IHN*
 
-| *Risikonivå[50]* | *Antall helsebesøk per år i hvert anlegg* | *Antall fisk i prøven[51]* |
+| *Risikonivå[51]* | *Antall helsebesøk per år i hvert anlegg* | *Antall fisk i prøven[52]* |
 | --- | --- | --- |
 | Høyt | 1 per år | 30 |
 | Middels | 1 hvert 2. år | 30 |
@@ -3948,10 +4007,10 @@ Særlige krav for å dokumentere gjennomføring av et overvåkingsprogram
 *Tabell 2*  
 *Overvåkingsprogram for HPR-deletert ILAV*
 
-| *Risikonivå[52]* | *Antall helsebesøk per år i hvert anlegg* | *Antall laboratorieundersøkelser per år* | *Antall fisk i prøven* |
+| *Risikonivå[53]* | *Antall helsebesøk per år i hvert anlegg* | *Antall laboratorieundersøkelser per år* | *Antall fisk i prøven* |
 | --- | --- | --- | --- |
-| Høyt | 2 | 2[53] | 30 |
-| Middels | 1 | 1[54] | 30 |
+| Høyt | 2 | 2[54] | 30 |
+| Middels | 1 | 1[55] | 30 |
 | Lavt | 1 hvert 2. år | 1 hvert 2. år | 30 |
 | Høyeste antall fisk per samleprøve: 5. |  |  |  |
 
@@ -3990,7 +4049,7 @@ Særlige krav for å dokumentere gjennomføring av et overvåkingsprogram
 *Tabell 3*  
 *Overvåkingsprogram for Marteilia refringens*
 
-| *Risikonivå[55]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
+| *Risikonivå[56]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -4033,7 +4092,7 @@ Særlige krav for å dokumentere gjennomføring av et overvåkingsprogram
 *Tabell 4*  
 *Overvåkingsprogram for infeksjon med Bonamia exitiosa*
 
-| *Risikonivå[56]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
+| *Risikonivå[57]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -4076,7 +4135,7 @@ Særlige krav for å dokumentere gjennomføring av et overvåkingsprogram
 *Tabell 5*  
 *Overvåkingsprogram for infeksjon med Bonamia ostreae*
 
-| *Risikonivå[57]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
+| *Risikonivå[58]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall bløtdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -4117,7 +4176,7 @@ Særlige krav for å dokumentere gjennomføring av et overvåkingsprogram
 *Tabell 6*  
 *Overvåkingsprogram for infeksjon med WSSV*
 
-| *Risikonivå[58]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall krepsdyr i prøven* |
+| *Risikonivå[59]* | *Antall helsebesøk i hvert anlegg/hver gruppe av anlegg* | *Antall laboratorieundersøkelser* | *Antall krepsdyr i prøven* |
 | --- | --- | --- | --- |
 | Høyt | 1 per år | 1 hvert 2. år | 150 |
 | Middels | 1 hvert 2. år | 1 hvert 2. år | 150 |
@@ -4154,18 +4213,18 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til traktaten om Den europeiske unions virkemåte,
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»),[59] særlig artikkel 30 nr. 1 bokstav a) og artikkel 37 nr. 4 første ledd bokstav b), og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»),[60] særlig artikkel 30 nr. 1 bokstav a) og artikkel 37 nr. 4 første ledd bokstav b), og
 
 ut fra følgende betraktninger:
 
 1. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsettes regler for forebygging og bekjempelse av sykdommer som kan overføres til dyr eller mennesker, blant annet regler for overvåking og utryddelse og for å gi segmenter status som sykdomsfri.
 2. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er det opprettet en harmonisert liste over smittsomme dyresykdommer («listeførte sykdommer») som utgjør en risiko for dyrehelsen eller folkehelsen i Unionen, enten det er i hele eller deler av Unionen.
 3. I artikkel 28 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsettes Unionens overvåkingsprogrammer for visse listeførte sykdommer. I henhold til artikkel 30 i nevnte forordning skal det ved hjelp av en gjennomføringsrettsakt fastsettes hvilke listeførte sykdommer som skal omfattes av Unionens overvåkingsprogrammer, herunder programmenes geografiske virkeområde.
-4. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) oppheves rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094)[60] med virkning fra 21. april 2021. Ved direktiv [2005/94/EF](https://lovdata.no/eu/32005l0094) er det fastsatt obligatoriske overvåkingsprogrammer for aviær influensa hos fjørfe og viltlevende fugl. De obligatoriske overvåkingsprogrammene for aviær influensa er fortsatt relevante for å sikre et høyt overvåkingsnivå i hele Unionen på grunn av den virkningen høypatogen aviær influensa har på dyrehelsen. Disse programmene bør også omfatte overvåking av visse områder med økt risiko for at lavpatogen aviær influensa-virus muterer til høypatogen aviær influensa-virus. Overvåkingen av aviær influensa bidrar også til kunnskap om virus som utgjør en potensiell zoonotisk risiko. Denne forpliktelsen bør derfor gjenspeiles i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) gjennom Unionens overvåkingsprogrammer for aviær influensa.
+4. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) oppheves rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094)[61] med virkning fra 21. april 2021. Ved direktiv [2005/94/EF](https://lovdata.no/eu/32005l0094) er det fastsatt obligatoriske overvåkingsprogrammer for aviær influensa hos fjørfe og viltlevende fugl. De obligatoriske overvåkingsprogrammene for aviær influensa er fortsatt relevante for å sikre et høyt overvåkingsnivå i hele Unionen på grunn av den virkningen høypatogen aviær influensa har på dyrehelsen. Disse programmene bør også omfatte overvåking av visse områder med økt risiko for at lavpatogen aviær influensa-virus muterer til høypatogen aviær influensa-virus. Overvåkingen av aviær influensa bidrar også til kunnskap om virus som utgjør en potensiell zoonotisk risiko. Denne forpliktelsen bør derfor gjenspeiles i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) gjennom Unionens overvåkingsprogrammer for aviær influensa.
 5. I samsvar med den harmoniserte listen over smittsomme dyresykdommer i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) skilles det mellom høypatogen aviær influensa og infeksjon med lavpatogen aviær influensa-virus. For å sikre sammenheng bør dette skillet gjenspeiles i virkeområdet for Unionens overvåkingsprogrammer.
-6. I delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[61] fastsettes blant annet kriteriene for å fastsette de listeførte sykdommene som omfattes av Unionens overvåkingsprogrammer, og innholdet i slike programmer. Høypatogen aviær influensa og infeksjon med lavpatogen aviær influensa-virus oppfyller disse kriteriene.
+6. I delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[62] fastsettes blant annet kriteriene for å fastsette de listeførte sykdommene som omfattes av Unionens overvåkingsprogrammer, og innholdet i slike programmer. Høypatogen aviær influensa og infeksjon med lavpatogen aviær influensa-virus oppfyller disse kriteriene.
 7. Ved artikkel 37 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) gis medlemsstatene rett til å søke om anerkjennelse av sykdomsfri status for segmenter med hensyn til visse listeførte sykdommer nevnt i [artikkel 9](https://lovdata.no/eu/32005l0094/a9) nr. 1 bokstav a), b) og c) i nevnte forordning. Det bør i en gjennomføringsrettsakt fastslås for hvilke av de listeførte sykdommene segmenter kan gis sykdomsfri status.
-8. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) oppheves rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088)[62] med virkning fra 21. april 2021. I henhold til direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088) skal det fastsettes sykdomsfrie segmenter for listeførte sykdommer hos akvatiske dyr, i tråd med OIEs helseregelverk for akvatiske dyr. For å gjøre det lettere å opprettholde segmenters status som sykdomsfrie bør sykdommene som inngår på denne listen over sykdommer hos akvatiske dyr, så langt som mulig brukes for de listeførte sykdommene som segmenter kan gis sykdomsfri status for innenfor rammen av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
+8. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) oppheves rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088)[63] med virkning fra 21. april 2021. I henhold til direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088) skal det fastsettes sykdomsfrie segmenter for listeførte sykdommer hos akvatiske dyr, i tråd med OIEs helseregelverk for akvatiske dyr. For å gjøre det lettere å opprettholde segmenters status som sykdomsfrie bør sykdommene som inngår på denne listen over sykdommer hos akvatiske dyr, så langt som mulig brukes for de listeførte sykdommene som segmenter kan gis sykdomsfri status for innenfor rammen av forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
 9. Ettersom bestemmelsene i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) som regulerer forholdene som omfattes av denne forordningen, får anvendelse fra 21. april 2021, bør denne forordningen få anvendelse fra den samme datoen.
 10. Tiltakene fastsatt i denne forordningen er i samsvar med uttalelse fra Den faste komité for planter, dyr, næringsmidler og fôr.
 
@@ -4244,17 +4303,17 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til traktaten om Den europeiske unions virkemåte,
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[63], særlig artikkel 23, artikkel 30 nr. 1 bokstav b), artikkel 35 og artikkel 40, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[64], særlig artikkel 23, artikkel 30 nr. 1 bokstav b), artikkel 35 og artikkel 40, og
 
 ut fra følgende betraktninger:
 
 1. I forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er det fastsatt regler for dyresykdommer som kan overføres til dyr eller mennesker, herunder bestemmelser om melding om og rapportering av sykdommer, Unionens overvåkingsprogrammer, utryddelsesprogrammer og sykdomsfri status.
-2. Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[64] utfyller forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og fastsetter regler for overvåking, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer. Kravene til opplysninger, formater og framgangsmåter for overvåking, utryddelsesprogrammer og sykdomsfri status bør fastsettes i denne forordningen.
+2. Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[65] utfyller forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og fastsetter regler for overvåking, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer. Kravene til opplysninger, formater og framgangsmåter for overvåking, utryddelsesprogrammer og sykdomsfri status bør fastsettes i denne forordningen.
 3. Listeførte sykdommer, som definert i artikkel 4 nr. 18 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), er listeført i samsvar med artikkel 5 nr. 1 i nevnte forordning. På grunnlag av de ulike sykdomsprofilene bør utbrudd av visse listeførte sykdommer i Unionen meldes umiddelbart, mens utbrudd av andre sykdommer i Unionen bør rapporteres.
 4. Idet det tas hensyn til sykdomsprofilen og helsestatusen til en bestemt medlemsstat, en bestemt sone eller et bestemt segment, bør det stilles krav om at et utbrudd av visse listeførte sykdommer umiddelbart meldes til Kommisjonen og de øvrige medlemsstatene for å sikre at nødvendige risikohåndteringstiltak gjennomføres raskt. En egen liste over disse listeførte sykdommene som krever umiddelbar melding i Unionen, bør fastsettes i denne forordningen sammen med en tidsramme for denne umiddelbare meldingen.
 5. Dyrehelsegarantier gjelder for sykdomsfrie medlemsstater, soner og segmenter for listeførte sykdommer som er nevnt i artikkel 9 nr. 1 bokstav b) og c) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Ettersom det ikke er obligatorisk å rapportere om overvåking som utføres for å opprettholde sykdomsfri status, er plikten til å melde om primærutbrudd av disse sykdommene innen 24 timer etter at de er bekreftet, berettiget.
 6. Ved sekundærutbrudd av listeførte sykdommer som det skal meldes om, er den veletablerte praksisen med å sende samlede meldinger ukentlig hensiktsmessig, idet det tas hensyn til sykdomsprofilen og helsestatusen til en medlemsstat, en sone eller et segment.
-7. I Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[65] er det fastsatt hvordan reglene for forebygging og bekjempelse av sykdom skal anvendes på kategoriene av listeførte sykdommer for de listeførte artene eller gruppene av listeførte arter. Når det gjelder medlemsstatenes plikt til å rapportere i Unionen om påvisning av kategori E-sykdommer i samsvar med nevnte forordning for de relevante listeførte artene eller gruppene av listeførte arter, bør kravene til framgangsmåter og opplysninger i forbindelse med slik rapportering fastsettes i denne forordningen.
+7. I Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[66] er det fastsatt hvordan reglene for forebygging og bekjempelse av sykdom skal anvendes på kategoriene av listeførte sykdommer for de listeførte artene eller gruppene av listeførte arter. Når det gjelder medlemsstatenes plikt til å rapportere i Unionen om påvisning av kategori E-sykdommer i samsvar med nevnte forordning for de relevante listeførte artene eller gruppene av listeførte arter, bør kravene til framgangsmåter og opplysninger i forbindelse med slik rapportering fastsettes i denne forordningen.
 8. For å sikre ensartede vilkår for gjennomføringen av melding og rapportering i Unionen bør det fastsettes regler for hvilke opplysninger som skal gis, regler for fastsettelse av nødvendige framgangsmåter, formater og data samt regler for listeføring av meldings- og rapporteringsregioner.
 9. Når det gjelder opplysningene som skal oversendes i forbindelse med en melding i Unionen som fastsatt i artikkel 19 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), bør noen av opplysningskravene beskrives nærmere for å sikre ensartet anvendelse av denne bestemmelsen og gjøre det lettere å legge inn data i det databaserte informasjonssystemet nevnt i artikkel 22 i samme forordning (informasjonssystemet for dyresykdommer (ADIS)).
 10. Når det gjelder rapportering i Unionen av listeførte sykdommer i samsvar med artikkel 20 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), bør det i denne forordningen presiseres hvilke opplysninger som skal gis om påvisning av listeførte sykdommer og utryddelsesprogrammer.
@@ -4574,7 +4633,7 @@ Den får anvendelse fra 21. april 2021.
 
 ##### VEDLEGG IV MELDINGS- OG RAPPORTERINGSREGIONER I MEDLEMSSTATENE I SAMSVAR MED ARTIKKEL 5
 
-| ►**M1** *Medlemsstat*[66] | *Meldings- og rapporteringsregioner* ◄**M1** |
+| ►**M1** *Medlemsstat*[67] | *Meldings- og rapporteringsregioner* ◄**M1** |
 | --- | --- |
 | Belgia | province – provincie |
 | Bulgaria | oблаcт |
@@ -4625,7 +4684,7 @@ Opplysninger som skal gis om programmer for utryddelse av kategori B- og C-sykdo
 
    ►**M2**
 6. Opplysninger om de berørte anleggene og dyrene i området i samsvar med nr. 5, etter sone dersom mer enn én sone omfattes av programmets geografiske virkeområde:
-   a. Antall anlegg der det per 31. desember holdes dyr fra målpopulasjonen, unntatt anlegg som omfattes av unntaket i samsvar med artikkel 19 i delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[67].
+   a. Antall anlegg der det per 31. desember holdes dyr fra målpopulasjonen, unntatt anlegg som omfattes av unntaket i samsvar med artikkel 19 i delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[68].
    b. Antall dyr fra målpopulasjonen som per 31. desember holdes i anleggene nevnt i bokstav a).
    c. Antall anlegg med sykdomsfri status per 31. desember, herunder anlegg med midlertidig opphevet sykdomsfri status, med eller uten vaksinasjon dersom det er relevant, av det antall anlegg som er nevnt i bokstav a).
    d. Antall dyr som holdes i anleggene nevnt i bokstav c).
@@ -4736,7 +4795,7 @@ c. Dersom det søkes om anerkjennelse av status som fri for infeksjon med WSSV:
 
 2. Opplysninger som omfatter minst de siste ti årene, og som skal inngå i søknader om anerkjennelse av status som fri for BVD på grunnlag av historiske data og overvåkingsdata, dersom det er rapportert om sykdommen i de siste 25 årene, og den er blitt utryddet i det berørte geografiske området:
 
-a. Antall anlegg som holder storfe, etter helsestatus[69], og antall storfe som holdes i disse anleggene, per 31. desember hvert år.
+a. Antall anlegg som holder storfe, etter helsestatus[70], og antall storfe som holdes i disse anleggene, per 31. desember hvert år.
 b. Teststrategi/-ordninger og diagnostiske metoder som brukes til å fastslå BVD-status for anlegg som holder storfe (infisert, ikke infisert).
 c. Teststrategi/-ordninger og diagnostiske metoder som brukes til å dokumentere at anlegg som holder storfe, opprettholder status som ikke infisert.
 d. Tiltak for å forhindre innføring av BVD-virus i det berørte geografiske området.
@@ -4870,7 +4929,7 @@ Opplysninger som skal inngå i programmer for utryddelse av kategori B- og C-syk
 3. Sykdommens navn.
 4. Geografisk virkeområde med en beskrivelse og avgrensing av de geografiske og administrative områdene som omfattes av utryddelsesprogrammet, samt navnet på sonene og regionene dersom mer enn én region omfattes av programmets geografiske virkeområde.
 5. En beskrivelse av den epidemiologiske situasjonen for hver sone eller region dersom mer enn én region omfattes av programmets geografiske virkeområde:
-   a. Antall anlegg der det per 31. desember holdes dyr fra målpopulasjonen, etter helsestatus[70], unntatt anlegg som omfattes av unntaket nevnt i nr. 6 bokstav f).
+   a. Antall anlegg der det per 31. desember holdes dyr fra målpopulasjonen, etter helsestatus[71], unntatt anlegg som omfattes av unntaket nevnt i nr. 6 bokstav f).
    b. Antall dyr fra målpopulasjonen som holdes i anleggene nevnt i bokstav a), etter helsestatus.
    c. Kart som viser tettheten for målpopulasjonen nevnt i bokstav b), etter helsestatus.
    d. Tidslinje med prevalens, insidensdata og, dersom det er relevant, utførte vaksinasjoner som omfatter minst de siste fem årene.
@@ -5016,7 +5075,7 @@ Opplysninger som skal inngå i programmer for utryddelse av kategori B- og C-syk
    b. forventet årlig økning i antall akvakulturanlegg og, dersom det er relevant, prøvetakingspunkter i viltlevende populasjoner, som har testet negativt,
    c. forventet vaksinasjonsdekning, dersom det er relevant.
 
-### Konsolidert forordning (EU) 2021/620 om godkjent sykdomsfri status og utryddelsesprogram i EU-stater
+### Konsolidert forordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620) om godkjent sykdomsfri status og utryddelsesprogram i EU-stater
 
 *Endret ved forskrifter [14 juni 2022 nr. 1054](https://lovdata.no/forskrift/2022-06-14-1054), [11 juli 2022 nr. 1361](https://lovdata.no/forskrift/2022-07-11-1361), [21 mars 2023 nr. 406](https://lovdata.no/forskrift/2023-03-21-406), [26 sep 2023 nr. 1517](https://lovdata.no/forskrift/2023-09-26-1517), [30 okt 2023 nr. 1731](https://lovdata.no/forskrift/2023-10-30-1731), [11 des 2023 nr. 1992](https://lovdata.no/forskrift/2023-12-11-1992), [8 juli 2024 nr. 1722](https://lovdata.no/forskrift/2024-07-08-1722), [28 okt 2024 nr. 2599](https://lovdata.no/forskrift/2024-10-28-2599), [10 feb 2025 nr. 169](https://lovdata.no/forskrift/2025-02-10-169), [17 mars 2025 nr. 468](https://lovdata.no/forskrift/2025-03-17-468), [16 juni 2025 nr. 1046](https://lovdata.no/forskrift/2025-06-16-1046), [27 okt 2025 nr. 2132](https://lovdata.no/forskrift/2025-10-27-2132), [4 mai 2026 nr. 740](https://lovdata.no/forskrift/2026-05-04-740), [11 des 2026 nr. 2785](https://lovdata.no/forskrift/2026-12-11-2785).*
 
@@ -5049,30 +5108,30 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til traktaten om Den europeiske unions virkemåte,
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[71], særlig artikkel 31 nr. 3, artikkel 36 nr. 4 og artikkel 37 nr. 4 bokstav a), og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[72], særlig artikkel 31 nr. 3, artikkel 36 nr. 4 og artikkel 37 nr. 4 bokstav a), og
 
 ut fra følgende betraktninger:
 
 1. Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter en ny rettslig ramme for forebygging og bekjempelse av sykdommer som kan overføres til dyr eller mennesker. Særlig fastsettes det i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) sykdomsspesifikke regler for de sykdommene som er listeført i samsvar med artikkel 5 nr. 1 i nevnte forordning (listeførte sykdommer), og i nevnte forordnings artikkel 9 fastsettes det hvordan disse reglene skal anvendes på forskjellige kategorier av listeførte sykdommer. Forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter også at medlemsstatene skal opprette obligatoriske utryddelsesprogrammer for de listeførte sykdommene nevnt i artikkel 9 nr. 1 bokstav b) i nevnte forordning og frivillige utryddelsesprogrammer for de listeførte sykdommene nevnt i artikkel 9 nr. 1 bokstav c) i nevnte forordning, samt at slike programmer skal godkjennes av Kommisjonen. Dessuten fastsettes det at Kommisjonen skal godkjenne sykdomsfri status eller ikke-vaksinert status for medlemsstater eller soner eller segmenter i disse med hensyn til visse listeførte sykdommer nevnt i artikkel 9 nr. 1 bokstav a), b) og c) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
-2. I Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[72] defineres listeførte sykdommer som kategori A–E-sykdommer, og det fastsettes at reglene for forebygging og bekjempelse av listeførte sykdommer nevnt i artikkel 9 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) skal gjelde for kategoriene av listeførte sykdommer for de listeførte artene og gruppene av listeførte arter som er angitt i tabellen i vedlegget til nevnte forordning. I denne forordningen bør det fastsettes regler som gjelder sykdommer i kategori A, B og C.
+2. I Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[73] defineres listeførte sykdommer som kategori A–E-sykdommer, og det fastsettes at reglene for forebygging og bekjempelse av listeførte sykdommer nevnt i artikkel 9 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) skal gjelde for kategoriene av listeførte sykdommer for de listeførte artene og gruppene av listeførte arter som er angitt i tabellen i vedlegget til nevnte forordning. I denne forordningen bør det fastsettes regler som gjelder sykdommer i kategori A, B og C.
 3. I forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) anses følgende sykdommer som listeførte sykdommer: infeksjon med *Brucella abortus, B. melitensis* og *B. suis*, infeksjon med *Mycobacterium tuberculosis*-kompleks (MTBC), infeksjon med rabiesvirus (RABV), enzootisk bovin leukose (EBL), infeksjon med blåtungevirus (serotype 1–24) (infeksjon med BTV), bovin virusdiaré (BVD), infeksiøs bovin rhinotrakeitt/infeksiøs pustuløs vulvovaginitt (IBR/IPV), infeksjon med pseudorabiesvirus (ADV), infestasjon med *Varroa* spp., infeksjon med Newcastle disease-virus, infeksjon med høypatogen aviær influensa (HPAI), hemoragisk virusseptikemi (VHS), infeksiøs hematopoietisk nekrose (IHN), infeksjon med HPR-deletert infeksiøs lakseanemi-virus (HPR-deletert ILAV), infeksjon med *Marteilia refringens*, infeksjon med *Bonamia exitiosa*, infeksjon med *Bonamia ostreae* og infeksjon med hvitflekksyndromvirus (WSSV). Alle disse listeførte sykdommene omfattes av definisjonene av kategori A-, kategori B- eller kategori C-sykdom fastsatt i gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882), og er oppført i tabellen i vedlegget til nevnte gjennomføringsforordning.
-4. Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[73] utfyller reglene i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) for utryddelsesprogrammer og sykdomsfri status for visse listeførte sykdommer hos landdyr, akvatiske dyr og andre dyr. I delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) er det særlig fastsatt kriterier for tildeling av sykdomsfri status for medlemsstater eller soner eller segmenter i disse samt krav om godkjenning av utryddelsesprogrammer for medlemsstater eller soner eller segmenter i disse.
+4. Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[74] utfyller reglene i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) for utryddelsesprogrammer og sykdomsfri status for visse listeførte sykdommer hos landdyr, akvatiske dyr og andre dyr. I delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) er det særlig fastsatt kriterier for tildeling av sykdomsfri status for medlemsstater eller soner eller segmenter i disse samt krav om godkjenning av utryddelsesprogrammer for medlemsstater eller soner eller segmenter i disse.
 5. I artikkel 85 i forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) er det fastsatt at medlemsstatene eller soner i disse med et utryddelsesprogram eller et overvåkingsprogram som er godkjent for kategori C-sykdommer før nevnte forordnings anvendelsesdato, skal anses å ha et godkjent utryddelsesprogram i samsvar med nevnte forordning i en periode på seks år fra nevnte forordnings anvendelsesdato. Denne begrensningen bør derfor angis i de relevante vedleggene til denne forordningen.
-6. I artikkel 280 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er det fastsatt regler for opprettholdelse av eksisterende sykdomsfri status eller eksisterende godkjente utryddelses- og overvåkingsprogrammer i medlemsstater eller soner eller segmenter i disse for visse listeførte sykdommer som er godkjent ved kommisjonsrettsakter vedtatt i samsvar med rådsdirektiv [64/432/EØF](https://lovdata.no/eu/31964l0432)[74], 91/68/EØF[75], 92/65/EØF[76], 2005/94/EF[77], 2006/88/EF[78] eller 2009/158/EF[79]. I tillegg utfyller artikkel 84 og 85 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) reglene i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) for dette ved å fastsette overgangstiltak for eksisterende sykdomsfri status og eksisterende godkjente utryddelses- og overvåkingsprogrammer med hensyn til disse listeførte sykdommene.
+6. I artikkel 280 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er det fastsatt regler for opprettholdelse av eksisterende sykdomsfri status eller eksisterende godkjente utryddelses- og overvåkingsprogrammer i medlemsstater eller soner eller segmenter i disse for visse listeførte sykdommer som er godkjent ved kommisjonsrettsakter vedtatt i samsvar med rådsdirektiv [64/432/EØF](https://lovdata.no/eu/31964l0432)[75], 91/68/EØF[76], 92/65/EØF[77], 2005/94/EF[78], 2006/88/EF[79] eller 2009/158/EF[80]. I tillegg utfyller artikkel 84 og 85 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) reglene i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) for dette ved å fastsette overgangstiltak for eksisterende sykdomsfri status og eksisterende godkjente utryddelses- og overvåkingsprogrammer med hensyn til disse listeførte sykdommene.
 7. Av hensyn til klarhet og åpenhet bør listene over eksisterende sykdomsfrie medlemsstater, soner og segmenter og eksisterende godkjente utryddelses- og overvåkingsprogrammer som er angitt i kommisjonsrettsaktene vedtatt i henhold til direktivene nevnt i artikkel 280 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og i visse direktiver nevnt i artikkel 84 og 85 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689), erstattes med listene i vedleggene til denne forordningen.
 8. For visse listeførte sykdommer er det i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) for første gang fastsatt regler for godkjenning av sykdomsfri status for medlemsstater eller soner eller segmenter i disse, og bestemmelsene i artikkel 280 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) får derfor ikke anvendelse på disse tilfellene. Dette gjelder for infeksjon med rabiesvirus (RABV), infeksjon med blåtungevirus (serotype 1–24) (infeksjon med BTV), bovin virusdiaré (BVD) eller infeksjon med *Bonamia exitiosa.* Flere medlemsstater har inngitt søknader til Kommisjonen om å få tildelt sykdomsfri status for disse listeførte sykdommene. Kommisjonens vurdering har vist at disse søknadene oppfyller kriteriene i del II kapittel 4 avsnitt 1 og 2 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689), der det er fastsatt regler for tildeling av sykdomsfri status for medlemsstater eller soner og segmenter i disse. Disse medlemsstatene eller de relevante sonene eller segmentene i disse bør derfor tildeles sykdomsfri status, og de bør oppføres i vedleggene til denne forordningen.
 9. For visse listeførte sykdommer er det i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) fastsatt regler for godkjenning av utryddelsesprogrammer for medlemsstater eller soner eller segmenter i disse som ikke omfattes av bestemmelsene i artikkel 280 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Dette gjelder for infeksjon med *Brucella abortus, B. melitensis* og *B. suis*, infeksjon med *Mycobacterium tuberculosis-kompleks* (MTBC), infeksjon med rabiesvirus (RABV), enzootisk bovin leukose (EBL), infeksjon med blåtungevirus (serotype 1-24) (infeksjon med BTV), bovin virusdiaré (BVD) eller infeksjon med *Bonamia exitiosa.* Flere medlemsstater har inngitt søknader til Kommisjonen om godkjenning av utryddelsesprogrammene for disse listeførte sykdommene. Kommisjonens vurdering har vist at disse søknadene oppfyller kriteriene i del II kapittel 2 og 3 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689), der det er fastsatt hvilke kriterier som skal være oppfylt for godkjenning av utryddelsesprogrammer for kategori B- og kategori C-sykdommer hos henholdsvis landdyr og akvatiske dyr. Disse utryddelsesprogrammene bør derfor godkjennes, og medlemsstatene eller soner og segmenter i disse bør oppføres i vedleggene til denne forordningen.
 10. For visse listeførte sykdommer har Kommisjonen ennå ikke mottatt søknader fra medlemsstatene om tildeling av sykdomsfri status eller om godkjenning av utryddelsesprogrammer, eller vurderingen av dem er ennå ikke avsluttet. Så snart søknadene er mottatt eller når vurderingen er avsluttet, kan de berørte medlemsstatene, sonene eller segmentene oppføres i vedleggene til denne forordningen.
 11. Når det gjelder infeksjon med *Brucella abortus, B. melitensis* og *B. suis*, har en medlemsstat dessuten nylig inngitt en søknad til Kommisjonen om tildeling av sykdomsfri status for en sone med hensyn til infeksjon med *Brucella abortus, B. melitensis* og *B. suis*. Kommisjonens vurdering har vist at søknaden oppfyller kriteriene i artikkel 71 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689), der det er fastsatt regler for anerkjennelse av sykdomsfri status på grunnlag av utryddelsesprogrammer. Denne sonen bør derfor få tildelt sykdomsfri status, og den bør oppføres i vedleggene til denne forordningen.
-12. Når det gjelder aviær influensa, er det i kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616)[80], som ble vedtatt i samsvar med direktiv [2005/94/EF](https://lovdata.no/eu/32005l0094), fastsatt at medlemsstatene skal godkjenne fjørfesegmenter og segmenter for andre fugler i fangenskap. Listen over godkjente segmenter er offentlig tilgjengelig, og Kommisjonens nettsted inneholder lenker til medlemsstatenes internettbaserte informasjonssider. Fjørfesegmenter og segmenter for andre fugler i fangenskap som er godkjent med hensyn til aviær influensa i samsvar med forordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616), bør opprettholde sin sykdomsfrie status i samsvar med forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og oppføres i vedleggene til denne forordningen.
-13. Kommisjonsvedtak [2003/467/EF](https://lovdata.no/eu/32003d0467)[81] inneholder listen over medlemsstater og regioner i disse med status som fri for tuberkulose, brucellose og EBL i samsvar med direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432). Disse medlemsstatene og regioner i disse bør oppføres i vedleggene til denne forordningen.
-14. Kommisjonsvedtak [93/52/EF](https://lovdata.no/eu/31993d0052)[82] inneholder listen over medlemsstater og regioner i disse med status som offisielt fri for brucellose (*B. melitensis*) i samsvar med direktiv [91/68/EØF](https://lovdata.no/eu/31991l0068). Disse medlemsstatene og regioner i disse bør oppføres i vedleggene til denne forordningen.
-15. Kommisjonens gjennomføringsbeslutning [2013/503/EU](https://lovdata.no/eu/32013d0503)[83] inneholder listen over medlemsstater eller territorier i disse som er anerkjent som fri for varroatose i samsvar med direktiv [92/65/EØF](https://lovdata.no/eu/31992l0065). Disse medlemsstatene eller territorier i disse bør oppføres i vedleggene til denne forordningen.
-16. I kommisjonsvedtak [94/963/EF](https://lovdata.no/eu/31994d0963)[84] og 95/98/EF[85] fastsettes Finlands og Sveriges status som områder hvor det ikke skal vaksineres mot Newcastle disease i samsvar med direktiv [2009/158/EF](https://lovdata.no/eu/32009l0158). Disse medlemsstatene bør oppføres i vedleggene til denne forordningen.
-17. Kommisjonsvedtak [2004/558/EU](https://lovdata.no/eu/32004d0558)[86] inneholder lister over regioner i medlemsstater som har status som fri for IBR, og regioner i medlemsstater som har et godkjent utryddelsesprogram for IBR i samsvar med direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432). Regionene med status som fri for IBR bør oppføres i vedleggene til denne forordningen, mens regionene med godkjente utryddelsesprogrammer for IBR bør opprettholde sitt program i et begrenset tidsrom i samsvar med forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) og oppføres i vedleggene til denne forordningen.
-18. Kommisjonsvedtak [2008/185/EU](https://lovdata.no/eu/32008d0185)[87] inneholder lister over medlemsstater eller regioner i disse som har status som fri for pseudorabies, og regioner som har et godkjent utryddelsesprogram for pseudorabies i samsvar med direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432). Disse medlemsstatene eller regioner i disse med status som fri for pseudorabies bør oppføres i vedleggene til denne forordningen, mens regioner med godkjente utryddelsesprogrammer for pseudorabies bør opprettholde sine programmer i et begrenset tidsrom i samsvar med forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) og oppføres i vedleggene til denne forordningen.
-19. Kommisjonsvedtak [2009/177/EU](https://lovdata.no/eu/32009d0177)[88] inneholder lister over medlemsstater og visse soner og segmenter med sykdomsfri status eller som er omfattet av godkjente programmer for overvåking eller utryddelse av listeførte sykdommer hos akvatiske dyr i samsvar med direktiv [2006/88/EØF](https://lovdata.no/eu/32006l0088). Den sykdomsfrie statusen for disse medlemsstatene, sonene og segmentene bør oppføres i vedleggene til denne forordningen, mens de godkjente programmene bør opprettholdes i et begrenset tidsrom i samsvar med artikkel 85 i forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) og oppføres i vedleggene til denne forordningen.
-20. Når det gjelder listeførte sykdommer hos akvatiske dyr, finnes det visse sykdomsfrie soner og segmenter samt godkjente overvåkingsprogrammer som ikke er oppført i vedtak [2009/177/EF](https://lovdata.no/eu/32009d0177), men lister over dem er offentlig tilgjengelige på medlemsstatenes internettbaserte informasjonssider i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088). Disse sonene og segmentene bør opprettholde sin sykdomsfrie status, mens programmene bør opprettholdes i et begrenset tidsrom i samsvar med artikkel 85 i forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689). Oppdatert informasjon om anleggene som ligger i disse sykdomsfrie sonene og segmentene, eller som omfattes av disse programmene, angis på det offentlig tilgjengelige nettstedet som er opprettet og vedlikeholdes i samsvar med artikkel 185 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og artikkel 21 nr. 2 i delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691)[89].
+12. Når det gjelder aviær influensa, er det i kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616)[81], som ble vedtatt i samsvar med direktiv [2005/94/EF](https://lovdata.no/eu/32005l0094), fastsatt at medlemsstatene skal godkjenne fjørfesegmenter og segmenter for andre fugler i fangenskap. Listen over godkjente segmenter er offentlig tilgjengelig, og Kommisjonens nettsted inneholder lenker til medlemsstatenes internettbaserte informasjonssider. Fjørfesegmenter og segmenter for andre fugler i fangenskap som er godkjent med hensyn til aviær influensa i samsvar med forordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616), bør opprettholde sin sykdomsfrie status i samsvar med forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og oppføres i vedleggene til denne forordningen.
+13. Kommisjonsvedtak [2003/467/EF](https://lovdata.no/eu/32003d0467)[82] inneholder listen over medlemsstater og regioner i disse med status som fri for tuberkulose, brucellose og EBL i samsvar med direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432). Disse medlemsstatene og regioner i disse bør oppføres i vedleggene til denne forordningen.
+14. Kommisjonsvedtak [93/52/EF](https://lovdata.no/eu/31993d0052)[83] inneholder listen over medlemsstater og regioner i disse med status som offisielt fri for brucellose (*B. melitensis*) i samsvar med direktiv [91/68/EØF](https://lovdata.no/eu/31991l0068). Disse medlemsstatene og regioner i disse bør oppføres i vedleggene til denne forordningen.
+15. Kommisjonens gjennomføringsbeslutning [2013/503/EU](https://lovdata.no/eu/32013d0503)[84] inneholder listen over medlemsstater eller territorier i disse som er anerkjent som fri for varroatose i samsvar med direktiv [92/65/EØF](https://lovdata.no/eu/31992l0065). Disse medlemsstatene eller territorier i disse bør oppføres i vedleggene til denne forordningen.
+16. I kommisjonsvedtak [94/963/EF](https://lovdata.no/eu/31994d0963)[85] og 95/98/EF[86] fastsettes Finlands og Sveriges status som områder hvor det ikke skal vaksineres mot Newcastle disease i samsvar med direktiv [2009/158/EF](https://lovdata.no/eu/32009l0158). Disse medlemsstatene bør oppføres i vedleggene til denne forordningen.
+17. Kommisjonsvedtak [2004/558/EU](https://lovdata.no/eu/32004d0558)[87] inneholder lister over regioner i medlemsstater som har status som fri for IBR, og regioner i medlemsstater som har et godkjent utryddelsesprogram for IBR i samsvar med direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432). Regionene med status som fri for IBR bør oppføres i vedleggene til denne forordningen, mens regionene med godkjente utryddelsesprogrammer for IBR bør opprettholde sitt program i et begrenset tidsrom i samsvar med forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) og oppføres i vedleggene til denne forordningen.
+18. Kommisjonsvedtak [2008/185/EU](https://lovdata.no/eu/32008d0185)[88] inneholder lister over medlemsstater eller regioner i disse som har status som fri for pseudorabies, og regioner som har et godkjent utryddelsesprogram for pseudorabies i samsvar med direktiv [64/432/EØF](https://lovdata.no/eu/31964l0432). Disse medlemsstatene eller regioner i disse med status som fri for pseudorabies bør oppføres i vedleggene til denne forordningen, mens regioner med godkjente utryddelsesprogrammer for pseudorabies bør opprettholde sine programmer i et begrenset tidsrom i samsvar med forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) og oppføres i vedleggene til denne forordningen.
+19. Kommisjonsvedtak [2009/177/EU](https://lovdata.no/eu/32009d0177)[89] inneholder lister over medlemsstater og visse soner og segmenter med sykdomsfri status eller som er omfattet av godkjente programmer for overvåking eller utryddelse av listeførte sykdommer hos akvatiske dyr i samsvar med direktiv [2006/88/EØF](https://lovdata.no/eu/32006l0088). Den sykdomsfrie statusen for disse medlemsstatene, sonene og segmentene bør oppføres i vedleggene til denne forordningen, mens de godkjente programmene bør opprettholdes i et begrenset tidsrom i samsvar med artikkel 85 i forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) og oppføres i vedleggene til denne forordningen.
+20. Når det gjelder listeførte sykdommer hos akvatiske dyr, finnes det visse sykdomsfrie soner og segmenter samt godkjente overvåkingsprogrammer som ikke er oppført i vedtak [2009/177/EF](https://lovdata.no/eu/32009d0177), men lister over dem er offentlig tilgjengelige på medlemsstatenes internettbaserte informasjonssider i samsvar med direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088). Disse sonene og segmentene bør opprettholde sin sykdomsfrie status, mens programmene bør opprettholdes i et begrenset tidsrom i samsvar med artikkel 85 i forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689). Oppdatert informasjon om anleggene som ligger i disse sykdomsfrie sonene og segmentene, eller som omfattes av disse programmene, angis på det offentlig tilgjengelige nettstedet som er opprettet og vedlikeholdes i samsvar med artikkel 185 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og artikkel 21 nr. 2 i delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691)[90].
 21. Ettersom listene angitt i vedtak [93/52/EØF](https://lovdata.no/eu/31993d0052), 94/963/EF, 95/98/EF, 2003/467/EF, 2004/558/EF, [2008/185/EF](https://lovdata.no/eu/32008d0185) og [2009/177/EF](https://lovdata.no/eu/32009d0177), forordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616) og gjennomføringsbeslutning [2013/503/EU](https://lovdata.no/eu/32013d0503) erstattes med listene angitt i vedleggene til denne forordningen, bør disse rettsaktene oppheves og erstattes med denne forordningen.
 22. I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap (utmeldingsavtalen), særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, får forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) samt kommisjonsrettsaktene som bygger på denne, anvendelse for og i Det forente kongerike med hensyn til Nord-Irland etter utgangen av overgangsperioden fastsatt i utmeldingsavtalen. Det forente kongerike (Nord-Irland) bør derfor oppføres i vedleggene til denne forordningen dersom det er relevant for Nord-Irland.
 23. Ettersom forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) får anvendelse fra 21. april 2021, bør denne forordningen også få anvendelse fra nevnte dato.
@@ -5082,7 +5141,7 @@ VEDTATT DENNE FORORDNINGEN:
 
 ##### Artikkel 1 Formål og virkeområde
 
-1. I denne forordningen fastsettes det gjennomføringsregler for de listeførte dyresykdommene nevnt i artikkel 9 nr. 1 bokstav a), b) og c) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til sykdomsfri status og ikke-vaksinert status for visse medlemsstater[90] eller soner eller segmenter i disse samt godkjenning av utryddelsesprogrammer for disse listeførte sykdommene.
+1. I denne forordningen fastsettes det gjennomføringsregler for de listeførte dyresykdommene nevnt i artikkel 9 nr. 1 bokstav a), b) og c) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til sykdomsfri status og ikke-vaksinert status for visse medlemsstater[91] eller soner eller segmenter i disse samt godkjenning av utryddelsesprogrammer for disse listeførte sykdommene.
 
 2. I vedleggene til denne forordningen er det oppført både medlemsstater eller soner eller segmenter i disse som skal anses å ha godkjent sykdomsfri status eller godkjente utryddelsesprogrammer i samsvar med artikkel 280 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), og dem hvis sykdomsfrie status og utryddelsesprogrammer skal godkjennes ved denne forordningen og også oppføres i vedleggene.
 
@@ -5305,7 +5364,7 @@ Den får anvendelse fra 21. april 2021.
 KAPITTEL 1  
 Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infeksjon med *Brucella abortus, B. melitensis* og *B. suis* hos storfepopulasjoner
 
-| Medlemsstat[91] | Territorium |
+| Medlemsstat[92] | Territorium |
 | --- | --- |
 | Belgia | Hele territoriet |
 | Tsjekkia | Hele territoriet |
@@ -5337,7 +5396,7 @@ Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infeksjon
 ►**M4** KAPITTEL 2  
 Medlemsstater eller soner i medlemsstater med sykdomsfri status med hensyn til infeksjon med *Brucella abortus, B. melitensis* og *B. suis* hos populasjoner av sau og geit
 
-| *Medlemsstat*[92] | *Territorium* |
+| *Medlemsstat*[93] | *Territorium* |
 | --- | --- |
 | Belgia | Hele territoriet |
 | Tsjekkia | Hele territoriet |
@@ -5445,7 +5504,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### ►**M4** DEL II Medlemsstater eller soner i medlemsstater med et godkjent utryddelsesprogram for infeksjon med MTBC
 
-| *Medlemsstat*[93] | *Territorium* |
+| *Medlemsstat*[94] | *Territorium* |
 | --- | --- |
 | Bulgaria | Hele territoriet |
 | ►**M15** – ◄**M15** |  |
@@ -5467,7 +5526,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### DEL I Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infeksjon med RABV
 
-| Medlemsstat[94] | Territorium |
+| Medlemsstat[95] | Territorium |
 | --- | --- |
 | Belgia | Hele territoriet |
 | Bulgaria | Hele territoriet |
@@ -5514,7 +5573,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### DEL I Medlemsstater eller soner i disse med sykdomsfri status med hensyn til EBL
 
-| Medlemsstat[95] | Territorium |
+| Medlemsstat[96] | Territorium |
 | --- | --- |
 | Belgia | Hele territoriet |
 | Tsjekkia | Hele territoriet |
@@ -5576,7 +5635,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### DEL I Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infeksjon med ADV
 
-| Medlemsstat[96] | Territorium |
+| Medlemsstat[97] | Territorium |
 | --- | --- |
 | Belgia | Hele territoriet |
 | Tsjekkia | Hele territoriet |
@@ -5635,7 +5694,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### DEL I Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infeksjon med BTV
 
-| Medlemsstat[97] | Territorium |
+| Medlemsstat[98] | Territorium |
 | --- | --- |
 | ►**M12** ►**M13**–◄**M12** ◄**M13** | ►**M12** ►**M13**–◄**M12** ◄**M13** |
 | ►**M12**–◄**M12** | ►**M12**–◄**M12** |
@@ -5697,7 +5756,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### DEL I Medlemsstater der hele territoriet har sykdomsfri status med hensyn til VHS, soner eller segmenter i medlemsstater der mer enn 75 % av medlemsstatens territorium har sykdomsfri status med hensyn til VHS, og soner eller segmenter i medlemsstater med sykdomsfri status med hensyn til VHS, der nedbørfeltet som forsyner disse sonene eller segmentene i medlemsstaten, deles med en annen medlemsstat eller et tredjeland
 
-| Medlemsstat[98] | Territorium |
+| Medlemsstat[99] | Territorium |
 | --- | --- |
 | ►**M10** Danmark | Hele territoriet ◄**M10** |
 | ►**M10** Estland | Hele territoriet ◄**M10** |
@@ -5717,7 +5776,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### DEL I Medlemsstater der hele territoriet har sykdomsfri status med hensyn til IHN, soner eller segmenter i medlemsstater der mer enn 75 % av medlemsstatens territorium har sykdomsfri status med hensyn til IHN, og soner eller segmenter i medlemsstater med sykdomsfri status med hensyn til IHN, der nedbørfeltet som forsyner disse sonene eller segmentene i medlemsstaten, deles med en annen medlemsstat eller et tredjeland
 
-| Medlemsstat[99] | Territorium |
+| Medlemsstat[100] | Territorium |
 | --- | --- |
 | ►**M3** – ◄**M3** |  |
 | ►**M10** Estland | Hele territoriet ◄**M10** |
@@ -5737,7 +5796,7 @@ Medlemsstater eller soner i disse med et godkjent utryddelsesprogram for *Brucel
 
 ###### DEL I Medlemsstater der hele territoriet har sykdomsfri status med hensyn til infeksjon med HPR-deletert ILAV, soner eller segmenter i medlemsstater der mer enn 75 % av medlemsstatens territorium har sykdomsfri status med hensyn til infeksjon med HPR-deletert ILAV, og soner eller segmenter i medlemsstater med sykdomsfri status med hensyn til infeksjon med HPR-deletert ILAV, der nedbørfeltet som forsyner disse sonene eller segmentene i medlemsstaten, deles med en annen medlemsstat eller et tredjeland
 
-| Medlemsstat[100] | Territorium |
+| Medlemsstat[101] | Territorium |
 | --- | --- |
 | Belgia | Hele territoriet |
 | Bulgaria | Hele territoriet |
@@ -5776,7 +5835,7 @@ Ingen på det nåværende tidspunkt.
 
 ###### DEL I Medlemsstater der hele territoriet har sykdomsfri status med hensyn til infeksjon med *Marteilia refringens*, soner eller segmenter i medlemsstater der mer enn 75 % av medlemsstatens territorium har sykdomsfri status med hensyn til infeksjon med *Marteilia refringens*, og soner eller segmenter i medlemsstater med sykdomsfri status med hensyn til infeksjon med *Marteilia refringens*, der nedbørfeltet som forsyner disse sonene eller segmentene i medlemsstaten, deles med en annen medlemsstat eller et tredjeland
 
-| Medlemsstat[101] | Territorium |
+| Medlemsstat[102] | Territorium |
 | --- | --- |
 | Irland | Hele territoriet |
 | ►**M14** Sverige | Hele territoriet ◄**M14** |
@@ -5803,7 +5862,7 @@ Ingen på det nåværende tidspunkt.
 
 ###### DEL I Medlemsstater der hele territoriet har sykdomsfri status med hensyn til infeksjon med *Bonamia ostreae*, soner eller segmenter i medlemsstater der mer enn 75 % av medlemsstatens territorium har sykdomsfri status med hensyn til infeksjon med *Bonamia ostreae*, og soner eller segmenter i medlemsstater med sykdomsfri status med hensyn til infeksjon med *Bonamia ostreae*, der nedbørfeltet som forsyner disse sonene eller segmentene i medlemsstaten, deles med en annen medlemsstat eller et tredjeland
 
-| Medlemsstat[102] | Territorium |
+| Medlemsstat[103] | Territorium |
 | --- | --- |
 | Estland | Hele territoriet |
 | Irland | Hele Irlands kystlinje, unntatt Cork Harbour, Galway Bay, Ballinakill Harbour, Clew Bay, Achill Sound, Loughmore, Blacksod Bay, Lough Foyle, Lough Swilly og Kilkieran Bay |
@@ -5840,7 +5899,7 @@ Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infestasj
 
 Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infestasjon med *Echinococcus multilocularis* i samsvar med vilkårene fastsatt i vedlegg V del V avsnitt 2 nr. 2 i delegert forordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689).
 
-| *Medlemsstat[103]* | *Territorium* |
+| *Medlemsstat[104]* | *Territorium* |
 | --- | --- |
 | Finland | Hele territoriet |
 | Irland | Hele territoriet |
@@ -5873,22 +5932,22 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til [traktaten om Den europeiske unions virkemåte](https://lovdata.no/eu/12016e),
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[104], særlig artikkel 226 nr. 3, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[105], særlig artikkel 226 nr. 3, og
 
 ut fra følgende betraktninger:
 
-1. I rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088)[105] fastsettes blant annet krav til dyrehelse som gjelder omsetning, import og transitt av akvakulturdyr og produkter av disse, forebyggende minstetiltak som tar sikte på å øke bevisstheten om sykdommer hos akvakulturdyr, og minstetiltak for sykdomsbekjempelse som skal iverksettes ved mistanke om eller utbrudd av visse sykdommer hos akvatiske dyr. Nevnte direktiv oppheves ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med virkning fra 21. april 2021.
+1. I rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088)[106] fastsettes blant annet krav til dyrehelse som gjelder omsetning, import og transitt av akvakulturdyr og produkter av disse, forebyggende minstetiltak som tar sikte på å øke bevisstheten om sykdommer hos akvakulturdyr, og minstetiltak for sykdomsbekjempelse som skal iverksettes ved mistanke om eller utbrudd av visse sykdommer hos akvatiske dyr. Nevnte direktiv oppheves ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med virkning fra 21. april 2021.
 2. Artikkel 9 nr. 1 bokstav d) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) gjelder regler for bekjempelse av listeførte sykdommer som det er nødvendig å iverksette tiltak mot for å forhindre spredning, enten ved innførsel til Unionen eller som følge av forflytning mellom medlemsstater.
 3. Unionens akvakultur er svært mangfoldig med hensyn til artene som oppdrettes og produksjonssystemene som brukes i medlemsstatene, og dette mangfoldet vil sannsynligvis øke over tid. Som følge av dette kan visse sykdommer som ikke er listeført i henhold til artikkel 9 nr. 1 bokstav d) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), likevel være relevante for visse medlemsstater, enten fordi artene finnes i disse medlemsstatene, eller på grunn av de metodene for akvakulturproduksjon som brukes i disse medlemsstatene. Dersom en annen sykdom enn en listeført sykdom som nevnt i artikkel 9 nr. 1 bokstav d) i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), utgjør en vesentlig risiko for helsen til akvatiske dyr i disse medlemsstatene, kan medlemsstatene treffe nasjonale tiltak i henhold til artikkel 226 nr. 1 i nevnte forordning for å bekjempe spredningen av sykdommen, forutsatt at disse tiltakene er hensiktsmessige og nødvendige for målene som skal nås.
 4. For å sikre at de nasjonale tiltakene som foreslås av en medlemsstat, er hensiktsmessige og nødvendige, skal Kommisjonen på forhånd underrettes om alle tiltak som kan påvirke forflytningen av akvatiske dyr mellom medlemsstater, slik at tiltakene kan godkjennes eller om nødvendig endres.
-5. Visse medlemsstater har fått godkjenning til å treffe nasjonale tiltak som har som formål å begrense visse sykdommers virkning på akvakulturdyr i henhold til artikkel 43 i direktiv 2006/88/EF. Kommisjonsbeslutning [2010/221/EU](https://lovdata.no/eu/32010d0221)[106] inneholder nærmere opplysninger om disse medlemsstatene og sykdommene som de har truffet nasjonale tiltak for.
-6. Visse medlemsstater har fått sykdomsfri status for koiherpesvirussykdom eller gjennomfører et godkjent utryddelses- eller overvåkingsprogram for denne sykdommen i henhold til direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088). Koiherpesvirussykdom er imidlertid nå listeført som en kategori E-sykdom i henhold til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[107], det vil si at den er en listeført sykdom som det er nødvendig å overvåke i Unionen. Den kan derfor vurderes for nasjonale tiltak i henhold til artikkel 226 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
+5. Visse medlemsstater har fått godkjenning til å treffe nasjonale tiltak som har som formål å begrense visse sykdommers virkning på akvakulturdyr i henhold til artikkel 43 i direktiv 2006/88/EF. Kommisjonsbeslutning [2010/221/EU](https://lovdata.no/eu/32010d0221)[107] inneholder nærmere opplysninger om disse medlemsstatene og sykdommene som de har truffet nasjonale tiltak for.
+6. Visse medlemsstater har fått sykdomsfri status for koiherpesvirussykdom eller gjennomfører et godkjent utryddelses- eller overvåkingsprogram for denne sykdommen i henhold til direktiv [2006/88/EF](https://lovdata.no/eu/32006l0088). Koiherpesvirussykdom er imidlertid nå listeført som en kategori E-sykdom i henhold til Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882)[108], det vil si at den er en listeført sykdom som det er nødvendig å overvåke i Unionen. Den kan derfor vurderes for nasjonale tiltak i henhold til artikkel 226 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
 7. For å sikre en smidig overgang til den nye ordningen i henhold til forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) skal de berørte medlemsstatene fra 21. april 2021 søke om godkjenning av nasjonale tiltak i henhold til artikkel 226 nr. 2 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
-8. Kommisjonen har vurdert tiltakene som de berørte medlemsstatene har foreslått, idet det er tatt hensyn til standardene fra Verdens dyrehelseorganisasjon (OIE)[108] og hvordan de aktuelle sykdommene og de foreslåtte tiltakene vil påvirke Unionen. Kommisjonen anser at de berørte medlemsstatene har vist at disse tiltakene er hensiktsmessige og nødvendige, og at det er berettiget at de godkjennes for å forhindre at de aktuelle sykdommene innføres til deres territorier, eller for å bekjempe spredning av sykdommene mellom medlemsstater. De berørte medlemsstatene bør oppføres i vedleggene til denne beslutningen der det er relevant.
+8. Kommisjonen har vurdert tiltakene som de berørte medlemsstatene har foreslått, idet det er tatt hensyn til standardene fra Verdens dyrehelseorganisasjon (OIE)[109] og hvordan de aktuelle sykdommene og de foreslåtte tiltakene vil påvirke Unionen. Kommisjonen anser at de berørte medlemsstatene har vist at disse tiltakene er hensiktsmessige og nødvendige, og at det er berettiget at de godkjennes for å forhindre at de aktuelle sykdommene innføres til deres territorier, eller for å bekjempe spredning av sykdommene mellom medlemsstater. De berørte medlemsstatene bør oppføres i vedleggene til denne beslutningen der det er relevant.
 9. I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap (utmeldingsavtalen), særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, får forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) samt kommisjonsrettsaktene som bygger på denne, anvendelse for og i Det forente kongerike med hensyn til Nord-Irland etter utgangen av overgangsperioden fastsatt i utmeldingsavtalen. Det forente kongerike (Nord-Irland) bør derfor oppføres i vedleggene til denne beslutningen der det er relevant.
 10. For å beskytte helsestatusen i medlemsstater med nasjonale tiltak som er godkjent for en bestemt sykdom i henhold til artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), skal forsendelser av arter av akvatiske dyr som er mottakelige for de aktuelle sykdommene, komme fra en medlemsstat eller en del av denne som er fri for den samme sykdommen. Slike forsendelser skal ledsages av et offisielt sertifikat som attesterer sykdomsfri status.
-11. Helsesertifikater som attesterer opprinnelsesstedet for en forsendelse beregnet på en medlemsstat eller en del av denne som har nasjonale tiltak som er godkjent i henhold til artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), inngår i de relevante malene for offisielle sertifikater til bruk ved forflytning av akvatiske dyr mellom medlemsstater angitt i Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236)[109]. Disse helsesertifikatene skal brukes når akvatiske dyr av listeførte arter er beregnet på en medlemsstat eller en del av denne som Kommisjonen har godkjent nasjonale tiltak for i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
-12. De nasjonale tiltakene som godkjennes ved denne beslutningen, bør få anvendelse bare så lenge de fortsatt er hensiktsmessige og nødvendige for å forhindre at sykdommene innføres til de berørte medlemsstatene, eller for å bekjempe spredning av sykdommene mellom medlemsstater. For at Kommisjonen skal kunne foreta en regelmessig vurdering av om disse tiltakene er hensiktsmessige og nødvendige, og for å gjøre det mulig å endre tiltakene ved behov, bør medlemsstatene oversende en årlig rapport til Kommisjonen med nærmere opplysninger om hvordan tiltakene har virket i det foregående året. Slike årlige rapporter og annen relevant rapportering bør inneholde visse opplysninger som er fastsatt i Kommisjonens gjennomføringsforordning [(EU) 2020/2002](https://lovdata.no/eu/32020r2002)[110].
+11. Helsesertifikater som attesterer opprinnelsesstedet for en forsendelse beregnet på en medlemsstat eller en del av denne som har nasjonale tiltak som er godkjent i henhold til artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), inngår i de relevante malene for offisielle sertifikater til bruk ved forflytning av akvatiske dyr mellom medlemsstater angitt i Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236)[110]. Disse helsesertifikatene skal brukes når akvatiske dyr av listeførte arter er beregnet på en medlemsstat eller en del av denne som Kommisjonen har godkjent nasjonale tiltak for i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429).
+12. De nasjonale tiltakene som godkjennes ved denne beslutningen, bør få anvendelse bare så lenge de fortsatt er hensiktsmessige og nødvendige for å forhindre at sykdommene innføres til de berørte medlemsstatene, eller for å bekjempe spredning av sykdommene mellom medlemsstater. For at Kommisjonen skal kunne foreta en regelmessig vurdering av om disse tiltakene er hensiktsmessige og nødvendige, og for å gjøre det mulig å endre tiltakene ved behov, bør medlemsstatene oversende en årlig rapport til Kommisjonen med nærmere opplysninger om hvordan tiltakene har virket i det foregående året. Slike årlige rapporter og annen relevant rapportering bør inneholde visse opplysninger som er fastsatt i Kommisjonens gjennomføringsforordning [(EU) 2020/2002](https://lovdata.no/eu/32020r2002)[111].
 13. Utryddelsesprogrammer som er godkjent i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), bør innen rimelig tid føre til en forbedring i sykdomssituasjonen. Av hensyn til konsekvens bør dette tidsrommet ikke være lenger enn det tidsrommet som et utryddelsesprogram for en kategori C-sykdom skal avsluttes innenfor. Anvendelsestiden for et utryddelsesprogram som er godkjent i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), bør derfor ikke overstige seks år regnet fra datoen for Kommisjonens opprinnelige godkjenning av programmet. I behørig begrunnede tilfeller og på anmodning fra den berørte medlemsstaten bør Kommisjonen ha mulighet til å forlenge anvendelsestiden for utryddelsesprogrammet med ytterligere seks år. Denne maksimale anvendelsestiden er fastsatt for å gi tilstrekkelig tid til å avslutte et utryddelsesprogram og samtidig hindre uforholdsmessige og langvarige forstyrrelser i forflytninger av akvatiske dyr innenfor Unionen.
 14. Av hensyn til klarhet i Unionens regelverk bør beslutning [2010/221/EU](https://lovdata.no/eu/32010d0221) oppheves.
 15. Ettersom forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) får anvendelse fra 21. april 2021, bør denne beslutningen også få anvendelse fra nevnte dato.
@@ -5921,13 +5980,13 @@ Medlemsstatene eller deler av disse som er oppført i andre og fjerde kolonne i 
 1. Akvatiske dyr av arter som er mottakelige for en bestemt sykdom angitt i andre kolonne i vedlegg III, kan bare flyttes til medlemsstater eller deler av disse som er oppført i andre og fjerde kolonne i tabellen i vedlegg I eller II, dersom de
 
 a. kommer fra en medlemsstat eller en del av denne som er oppført i andre og fjerde kolonne i tabellen i vedlegg I som fri for den aktuelle sykdommen,
-b. ledsages av et offisielt sertifikat som er utstedt av vedkommende myndighet i opprinnelsesmedlemsstaten og utarbeidet i samsvar med en relevant mal for helsesertifikat angitt i kapittel 1, 2, 3 eller 5 i vedlegg I til Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236)[113], som angir de garantiene som er relevante for de spesifikke, aktuelle nasjonale tiltakene.
+b. ledsages av et offisielt sertifikat som er utstedt av vedkommende myndighet i opprinnelsesmedlemsstaten og utarbeidet i samsvar med en relevant mal for helsesertifikat angitt i kapittel 1, 2, 3 eller 5 i vedlegg I til Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236)[114], som angir de garantiene som er relevante for de spesifikke, aktuelle nasjonale tiltakene.
 
 2. Som unntak fra nr. 1 bokstav a) kan akvatiske dyr av arter som er mottakelige for en bestemt sykdom angitt i andre kolonne i vedlegg III, bare flyttes til medlemsstater eller deler av disse som er oppført i andre og fjerde kolonne i tabellen i vedlegg I eller II, dersom
 
-a. dyrene er blitt holdt i karantene i en akvakulturvirksomhet som er godkjent i samsvar med artikkel 15 i delegert forordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691)[111], når det gjelder viltlevende akvatiske dyr,
+a. dyrene er blitt holdt i karantene i en akvakulturvirksomhet som er godkjent i samsvar med artikkel 15 i delegert forordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691)[112], når det gjelder viltlevende akvatiske dyr,
 b. medlemsstatene eller deler av disse er omfattet av nasjonale tiltak for infeksjon med Gyrodactylus salaris og
-   i. de akvatiske dyrene umiddelbart før forflytningen er blitt holdt på de vilkårene som er fastsatt i kapittel 10.3 artikkel 10.3.8 nr. 2 i helseregelverket for akvatiske dyr fra Verdens dyrehelseorganisasjon (OIE)[112],
+   i. de akvatiske dyrene umiddelbart før forflytningen er blitt holdt på de vilkårene som er fastsatt i kapittel 10.3 artikkel 10.3.8 nr. 2 i helseregelverket for akvatiske dyr fra Verdens dyrehelseorganisasjon (OIE)[113],
    ii. fiskeeggene er desinfisert og deretter oppbevart på de vilkårene som er fastsatt i kapittel 10.3 artikkel 10.3.8 nr. 3 i OIEs helseregelverk for akvatiske dyr.
 
 ◄**M1**
@@ -5971,7 +6030,7 @@ Utferdiget i Brussel 11. februar 2021.
 
 ►**M4**
 
-##### VEDLEGG I Medlemsstater[114] eller deler av medlemsstater som anses som frie for visse sykdommer som rammer akvatiske dyr, og som har fått godkjent nasjonale tiltak i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)
+##### VEDLEGG I Medlemsstater[115] eller deler av medlemsstater som anses som frie for visse sykdommer som rammer akvatiske dyr, og som har fått godkjent nasjonale tiltak i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)
 
 | *Sykdom* | *Medlemsstat* | *Kode* | *Geografisk avgrensning av området der de nasjonale tiltakene er godkjent* |  |
 | --- | --- | --- | --- | --- |
@@ -6033,7 +6092,7 @@ Utferdiget i Brussel 11. februar 2021.
 
 ►**M4**
 
-##### VEDLEGG II Medlemsstater[115] eller deler av medlemsstater som har utryddelsesprogrammer for visse sykdommer som rammer akvatiske dyr, og som har fått godkjent nasjonale tiltak i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)
+##### VEDLEGG II Medlemsstater[116] eller deler av medlemsstater som har utryddelsesprogrammer for visse sykdommer som rammer akvatiske dyr, og som har fått godkjent nasjonale tiltak i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)
 
 | *Sykdom* | *Medlemsstat* | *Kode* | *Geografisk avgrensning av området der de nasjonale tiltakene er godkjent* |  |
 | --- | --- | --- | --- | --- |
@@ -6045,7 +6104,7 @@ Utferdiget i Brussel 11. februar 2021.
 
 ◄**M4**
 
-##### VEDLEGG III ►**M5** Arter av akvatiske dyr som er mottakelige for sykdommer som visse medlemsstater[116] har truffet nasjonale tiltak mot i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)
+##### VEDLEGG III ►**M5** Arter av akvatiske dyr som er mottakelige for sykdommer som visse medlemsstater[117] har truffet nasjonale tiltak mot i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429)
 
 | *Sykdom* | *Mottakelige arter* |
 | --- | --- |
@@ -6072,22 +6131,22 @@ EUROPAKOMMISJONEN HAR
 
 under henvisning til [traktaten om Den europeiske unions virkemåte](https://lovdata.no/eu/12016e),
 
-under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[117], særlig artikkel 37 nr. 5, og
+under henvisning til europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) av 9. mars 2016 om smittsomme dyresykdommer og om endring og oppheving av visse rettsakter på dyrehelseområdet («dyrehelseforordningen»)[118], særlig artikkel 37 nr. 5, og
 
 ut fra følgende betraktninger:
 
 1. Ved forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsettes regler for forebygging og bekjempelse av dyresykdommer nevnt i forordningens artikkel 5, herunder regler for varsling og rapportering av sykdommer, overvåking, utryddelsesprogrammer og sykdomsfri status. Forordningens artikkel 37 nr. 1 gir medlemsstatene mulighet til å søke Kommisjonen om anerkjennelse av sykdomsfri status for segmenter med hensyn til listeførte sykdommer nevnt i forordningens artikkel 9 nr. 1 bokstav a) (kategori A-sykdommer).
-2. Segmentinndelingsmetoden fastsatt i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er i samsvar med de internasjonale standardene fra Verdens dyrehelseorganisasjon («WOAH»), særlig kapittel 4.4 og 4.5 i helsekoden for landdyr[118] om henholdsvis soneinndeling og segmentinndeling og om anvendelse av segmentinndeling, som er beregnet på å brukes av organisasjonens medlemmer som grunnlag for deres forskrifter om forebygging og bekjempelse av dyresykdommer.
+2. Segmentinndelingsmetoden fastsatt i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er i samsvar med de internasjonale standardene fra Verdens dyrehelseorganisasjon («WOAH»), særlig kapittel 4.4 og 4.5 i helsekoden for landdyr[119] om henholdsvis soneinndeling og segmentinndeling og om anvendelse av segmentinndeling, som er beregnet på å brukes av organisasjonens medlemmer som grunnlag for deres forskrifter om forebygging og bekjempelse av dyresykdommer.
 3. I artikkel 37 nr. 1 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) er det fastsatt alminnelige regler for anerkjennelse av sykdomsfri status med hensyn til kategori A-sykdommer for segmenter der det holdes landdyr, og denne forordningen bør fastsette utfyllende regler for vedkommende myndighets godkjenning av sykdomsfri status for slike segmenter.
 4. For at vedkommende myndighet skal kunne godkjenne sykdomsfri status med hensyn til kategori A-sykdommer i segmenter der det holdes landdyr, bør reglene fastsatt i denne forordningen omfatte alminnelige krav til slike segmenter, i tillegg til regler om ansvar og plikter for segmentansvarlig, krav til et felles forvaltningssystem for biosikkerhet og detaljerte krav og framgangsmåter for vedkommende myndighets godkjenning av slike segmenter, herunder segmenter som ligger på mer enn én medlemsstats territorium.
-5. Artikkel 2 i Kommisjonens gjennomføringsforordning [(EU) 2020/690](https://lovdata.no/eu/32020r0690)[119] fastsetter at de listeførte sykdommene som segmenter kan gis status som sykdomsfri for i samsvar med artikkel 37 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0492), er angitt i vedlegg II til den nevnte gjennomføringsforordningen. Ved denne forordningen bør det fastsettes særlige krav for vedkommende myndighets godkjenning av sykdomsfri status med hensyn til disse kategori A-sykdommene.
+5. Artikkel 2 i Kommisjonens gjennomføringsforordning [(EU) 2020/690](https://lovdata.no/eu/32020r0690)[120] fastsetter at de listeførte sykdommene som segmenter kan gis status som sykdomsfri for i samsvar med artikkel 37 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0492), er angitt i vedlegg II til den nevnte gjennomføringsforordningen. Ved denne forordningen bør det fastsettes særlige krav for vedkommende myndighets godkjenning av sykdomsfri status med hensyn til disse kategori A-sykdommene.
 6. For å hindre innføring og spredning av kategori A-sykdommer i et segment der det holdes landdyr, og for å bekjempe disse kategori A-sykdommene i Unionen, bør det i denne forordningen fastsettes detaljerte krav til særskilt overvåking og strenge bestemmelser om biosikkerhet. Reglene i denne forordningen bør også fastsette at visse anlegg, for eksempel anlegg der det holdes frittgående dyr eller anlegg for oppsamling som, selv om de har innført strenge biosikkerhetstiltak, fortsatt i seg selv utgjør en økt risiko for spredning av sykdommer på grunn av hyppig forflytning og blanding av dyr fra ulike kategorier eller med ulik helsestatus, ikke kan inngå i et segment med henblikk på godkjenning av sykdomsfri status med hensyn til kategori A-sykdommer.
 7. Det er krevende å etablere og opprettholde spesifikke sykdomsfrie segmenter med hensyn til kategori A-sykdommer, ettersom driftsansvarlige etter etableringen må sikre at dyrepopulasjonen er beskyttet og at dens særskilte helsestatus er bevart under alle omstendigheter, også og spesielt der det finnes en restriksjonssone for kategori A-sykdommen i nærheten av segmentet. De strengeste biosikkerhetstiltakene bør derfor gjelde for alle delene i segmentene, noe som bare kan oppnås gjennom et felles forvaltningssystem for biosikkerhet. Et slikt system krever streng styring, og for dette formålet bør derfor hver driftsansvarlig for et segment utpeke en segmentansvarlig med definerte oppgaver og ansvarsområder.
 8. Driftsansvarlige som søker vedkommende myndighet om godkjenning av sykdomsfri status med hensyn til kategori A-sykdommer for segmenter der det holdes landdyr, bør være kjent med kravene og framgangsmåtene for slike søknader. Det er derfor nødvendige å fastsette slike krav og framgangsmåter i denne forordningen.
 9. En søknad om godkjenning av sykdomsfri status med hensyn til en kategori A-sykdom for et segment der det holdes landdyr, bør ikke tillates når segmentet eller en del av dette ligger i en restriksjonssone for denne kategori A-sykdommen, ettersom det vil være vanskelig å etablere, opprettholde og verifisere effektive biosikkerhetsplaner når utbrudd av denne kategori A-sykdommen skjer i nærheten av segmentet.
 10. Artikkel 94–100 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) fastsetter alminnelige regler og framgangsmåter for godkjenning av visse typer anlegg, særlig dem som er nevnt i forordningens artikkel 94 nr. 1 bokstav e), som omfatter segmenter. Denne forordningen bør fastsette visse detaljerte framgangsmåter for vedkommende myndighet for godkjenning, midlertidig oppheving og tilbakekalling av sykdomsfri status med hensyn til kategori A-sykdommer i segmenter der det holdes landdyr. Dette skyldes kompleksiteten og spesifisiteten til forvaltningstiltakene for biosikkerhet for segmentene og forskjellene med hensyn til risiko for dyresykdommer mellom brudd på biosikkerhetstiltakene og den faktiske forekomsten i segmentet av den eller de kategori A-sykdommene som segmentet har fått sykdomsfri status for.
 11. De listeførte sykdommene for hvilke sykdomsfri status for segmenter kan fastsettes i samsvar med artikkel 37 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429), er angitt i vedlegg II til gjennomføringsforordning [(EU) 2020/690](https://lovdata.no/eu/32020r0690) og omfatter høypatogen aviær influensa og infeksjon med Newcastle disease-virus. Segmenter der det holdes fjørfe (fjørfesegmenter) som er gitt sykdomsfri status for høypatogen aviær influensa og Newcastle disease-virus, bør oppfylle flere bestemte krav, særlig en detaljert beskrivelse av fjørfesegmentet, et målrettet felles forvaltningssystem for biosikkerhet og verne- og overvåkingssystemer som er skreddersydd for å håndtere risikoen for innføring av disse to kategori A-sykdommene i fjørfesegmentet. Slike bestemte tekniske og detaljerte krav bør fastsettes i denne forordningen.
-12. De reglene som er fastsatt i denne forordningen for godkjenning av sykdomsfri status med hensyn til kategori A-sykdommer i segmenter der det holdes landdyr, avviker fra reglene som var gjeldende før anvendelsesdatoen for forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Når det gjelder landdyr, ble bruken av fjørfesegmenter tillatt i henhold til rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094)[120] med hensyn til aviær influensa. Segmenter som var godkjent i samsvar med nevnte direktiv og kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616)[121], som begge nå er opphevet, anses fortsatt å ha godkjent sykdomsfri status for høypatogen aviær influensa på grunnlag av overgangsbestemmelsene fastsatt i artikkel 280 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og i artikkel 84 nr. 2 bokstav a) i delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[122]. De segmentene i medlemsstatene som er anerkjent som frie for høypatogen aviær influensa, er oppført i vedlegg XI til Kommisjonens gjennomføringsforordning [(EU) nr. 2021/620](https://lovdata.no/eu/32021r0620)[123]. Denne sykdomsfrie statusen bør opprettholdes så lenge det er nødvendig for driftsansvarlige å søke om godkjenning av sykdomsfri status for segmenter i samsvar med denne forordningen. Det bør derfor fastsettes hensiktsmessige overgangsbestemmelser for å sikre en smidig overgang for den gjeldende anerkjente statusen som sykdomsfri for fjørfesegmenter som er oppført i vedlegg XI til gjennomføringsforordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620).
+12. De reglene som er fastsatt i denne forordningen for godkjenning av sykdomsfri status med hensyn til kategori A-sykdommer i segmenter der det holdes landdyr, avviker fra reglene som var gjeldende før anvendelsesdatoen for forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429). Når det gjelder landdyr, ble bruken av fjørfesegmenter tillatt i henhold til rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094)[121] med hensyn til aviær influensa. Segmenter som var godkjent i samsvar med nevnte direktiv og kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616)[122], som begge nå er opphevet, anses fortsatt å ha godkjent sykdomsfri status for høypatogen aviær influensa på grunnlag av overgangsbestemmelsene fastsatt i artikkel 280 nr. 3 i forordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og i artikkel 84 nr. 2 bokstav a) i delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689)[123]. De segmentene i medlemsstatene som er anerkjent som frie for høypatogen aviær influensa, er oppført i vedlegg XI til Kommisjonens gjennomføringsforordning [(EU) nr. 2021/620](https://lovdata.no/eu/32021r0620)[124]. Denne sykdomsfrie statusen bør opprettholdes så lenge det er nødvendig for driftsansvarlige å søke om godkjenning av sykdomsfri status for segmenter i samsvar med denne forordningen. Det bør derfor fastsettes hensiktsmessige overgangsbestemmelser for å sikre en smidig overgang for den gjeldende anerkjente statusen som sykdomsfri for fjørfesegmenter som er oppført i vedlegg XI til gjennomføringsforordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620).
 
 VEDTATT DENNE FORORDNINGEN:
 
@@ -6329,7 +6388,7 @@ Felles forvaltningssystem for biosikkerhet for et fjørfesegment
 AVSNITT 1  
 Særlige verne- og overvåkingstiltak for høypatogen aviær influensa
 
-1. Alle anleggene som utgjør en del av fjørfesegmentet, skal godkjennes i samsvar med artikkel 3 nr. 1 bokstav c) i) i denne forordningen, og oppfylle kravene for godkjenning av rugerier fastsatt i artikkel 7 i delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035)[124] eller kravene for godkjenning av anlegg der det holdes fjørfe fastsatt i artikkel 8 i forordningen. I tillegg skal følgende krav oppfylles:
+1. Alle anleggene som utgjør en del av fjørfesegmentet, skal godkjennes i samsvar med artikkel 3 nr. 1 bokstav c) i) i denne forordningen, og oppfylle kravene for godkjenning av rugerier fastsatt i artikkel 7 i delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035)[125] eller kravene for godkjenning av anlegg der det holdes fjørfe fastsatt i artikkel 8 i forordningen. I tillegg skal følgende krav oppfylles:
    a. Diagrammet nevnt i del III bokstav b) iii) i vedlegg I til denne forordningen skal vise plasseringen av anleggene der det holdes alle typer fjørfe, samt rugerier, oppdrettssteder, verpesteder, forsøkssteder, egglagre og alle steder der det oppbevares egg eller fjørfe. Det skal vise flyten av produkter og andre varer mellom disse stedene.
    b. En detaljert framgangsmåte skal regulere forflytning av fjørfe, egg og andre produkter fra disse. Fjørfe, egg og andre produkter fra disse som kommer inn i et anlegg som utgjør en del av fjørfesegmentet, skal komme fra et anlegg med sykdomsfri status med hensyn til høypatogen aviær influensa og skal kontrolleres for å sikre at de ikke utgjør noen risiko for innføring av høypatogen aviær influensa.
    c. Fjørfe og rugeegg som flyttes til eller innenfor fjørfesegmentet, skal identifiseres på en slik måte at de kan spores og ledsages av behørig dokumentert identifikasjon.
@@ -6340,7 +6399,7 @@ Særlige verne- og overvåkingstiltak for høypatogen aviær influensa
       i. minst hver sjette måned i produksjonsperioden dersom ingen utbrudd av høypatogen aviær influensa hos fjørfe eller andre fugler i fangenskap er bekreftet i løpet av de foregående seks månedene på medlemsstatens territorium
       ii. minst hver tredje måned dersom det er bekreftet utbrudd av sterkt sykdomsframkallende aviær influensa hos fjørfe eller andre fugler i fangenskap i løpet av de foregående seks månedene på medlemsstatens territorium
       iii. dersom en del av fjørfesegmentet ligger i en restriksjonssone på grunn av et utbrudd av høypatogen aviær influensa, innen en uke etter datoen for utbruddet og deretter minst hver 28. dag. Dessuten skal overvåkingen oppdateres slik at den omfatter daglig klinisk undersøkelse samt prøver som tas ukentlig på et representativt antall fugler som er syke eller funnet døde, for molekylær virologisk testing.
-   c. Prøvene skal sendes til et laboratorium utpekt i samsvar med artikkel 37 i europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625)[125] av vedkommende myndighet for å utføre testene, idet det tas hensyn til fuglenes vaksinasjonsstatus og hvilke typer vaksiner som er brukt.
+   c. Prøvene skal sendes til et laboratorium utpekt i samsvar med artikkel 37 i europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625)[126] av vedkommende myndighet for å utføre testene, idet det tas hensyn til fuglenes vaksinasjonsstatus og hvilke typer vaksiner som er brukt.
 3. Systemet for tidlig varsling nevnt i del I avsnitt 1 nr. 2 bokstav c) må bygge på en skriftlig protokoll med angivelse av framgangsmåtene for rapportering. Det skal være tilpasset artene av fjørfe som finnes i segmentet og deres mottakelighet for høypatogen aviær influensa, og skal
    a. angi tiltaksnivåer basert på resultater og definerte terskler for den passive og aktive overvåkingen som er beskrevet i nr. 2
    b. beskrive hvilke tiltak som skal treffes
@@ -6430,45 +6489,45 @@ Særlige verne- og overvåkingstiltak for Newcastle disease-virus
 
 **26.** Kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616) av 13. juli 2009 om gjennomføring av rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) med hensyn til godkjenning av fjørfeseksjoner og seksjoner av andre fugler i fangenskap med hensyn til aviær influensa, samt utfyllende forebyggende biosikkerhetstiltak i slike seksjoner (EUT L 181 av 14.7.2009, s. 16).
 
-**27.** I-ELISA for påvisning av antistoffer mot helvirus av BoHV-1. Det kan brukes samleprøver satt sammen av opptil 50 melkeprøver (fra enkeltdyr eller i bulk) til tester for tildeling og opptil 100 melkeprøver (fra enkeltdyr eller i bulk) til tester for opprettholdelse av status som fri for IBR/IPV.
+**27.** ►**M4**Europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) av 12. juni 2013 om ikke-kommersiell forflytning av kjæledyr og om oppheving av forordning [(EF) nr. 998/2003](https://lovdata.no/eu/32003r0998) (EUT L 178 av 28.6.2013, s. 1, ELI: http://data.europa.eu/eli/reg/2013/576/oj).◄**M4**
 
-**28.** B-ELISA for påvisning av antistoffer mot BoHV-1-gB-protein. Denne metoden kan også brukes når det vises til tester for påvisning av antistoffer mot helvirus av BoHV-1 i del IV i vedlegg IV.
+**28.** I-ELISA for påvisning av antistoffer mot helvirus av BoHV-1. Det kan brukes samleprøver satt sammen av opptil 50 melkeprøver (fra enkeltdyr eller i bulk) til tester for tildeling og opptil 100 melkeprøver (fra enkeltdyr eller i bulk) til tester for opprettholdelse av status som fri for IBR/IPV.
 
-**29.** B-ELISA for påvisning av antistoffer mot BoHV-1-gE-protein. Det kan brukes melkeprøver fra enkeltdyr ved testing for å dokumentere opprettholdelse av status som fri for IBR/IPV. Prøvene kan tas som samleprøver idet antallet prøver per samleprøve kan velges på grunnlag av dokumentasjon av at testen under alle omstendigheter i det daglige laboratoriearbeidet er tilstrekkelig følsom til å påvise en enkelt positiv prøve i samleprøven.
+**29.** B-ELISA for påvisning av antistoffer mot BoHV-1-gB-protein. Denne metoden kan også brukes når det vises til tester for påvisning av antistoffer mot helvirus av BoHV-1 i del IV i vedlegg IV.
 
-**30.** Ved testing for å dokumentere opprettholdelse av status som fri for IBR/IPV, kan prøver som er tatt fra enkeltdyr, samles til én prøve. Antallet prøver per samleprøve kan justeres på grunnlag av dokumentasjon som viser at testsystemet under alle omstendigheter i det daglige laboratoriearbeidet er tilstrekkelig følsomt til å påvise én svak positiv prøve i samleprøven med den justerte størrelsen.
+**30.** B-ELISA for påvisning av antistoffer mot BoHV-1-gE-protein. Det kan brukes melkeprøver fra enkeltdyr ved testing for å dokumentere opprettholdelse av status som fri for IBR/IPV. Prøvene kan tas som samleprøver idet antallet prøver per samleprøve kan velges på grunnlag av dokumentasjon av at testen under alle omstendigheter i det daglige laboratoriearbeidet er tilstrekkelig følsom til å påvise en enkelt positiv prøve i samleprøven.
 
-**31.** ELISA for påvisning av antistoffer mot helvirus av ADV, ADV-gB-protein eller ADV-gD-protein. For partikontroll av ADV-gB-testsett og ADV-gD-testsett eller ADV (helvirus)-testsett skal EF-referanseserum ADV 1, eller understandarder, gi et positivt resultat ved en fortynning på 1:2. Enhver av disse testene kan brukes når det vises til tester for påvisning av helvirus av ADV i del V i vedlegg IV.
+**31.** Ved testing for å dokumentere opprettholdelse av status som fri for IBR/IPV, kan prøver som er tatt fra enkeltdyr, samles til én prøve. Antallet prøver per samleprøve kan justeres på grunnlag av dokumentasjon som viser at testsystemet under alle omstendigheter i det daglige laboratoriearbeidet er tilstrekkelig følsomt til å påvise én svak positiv prøve i samleprøven med den justerte størrelsen.
 
-**32.** ELISA for påvisning av antistoffer mot ADV-gE-protein. For partikontroll skal EF-referanseserum ADV 1, eller understandarder, gi et positivt resultat ved en fortynning på 1:8.
+**32.** ELISA for påvisning av antistoffer mot helvirus av ADV, ADV-gB-protein eller ADV-gD-protein. For partikontroll av ADV-gB-testsett og ADV-gD-testsett eller ADV (helvirus)-testsett skal EF-referanseserum ADV 1, eller understandarder, gi et positivt resultat ved en fortynning på 1:2. Enhver av disse testene kan brukes når det vises til tester for påvisning av helvirus av ADV i del V i vedlegg IV.
 
-**33.** Europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) av 12. juni 2013 om ikke-kommersiell forflytning av kjæledyr og om oppheving av forordning [(EF) nr. 998/2003](https://lovdata.no/eu/32003r0998) (EUT L 178 av 28.6.2013, s. 1).
+**33.** ELISA for påvisning av antistoffer mot ADV-gE-protein. For partikontroll skal EF-referanseserum ADV 1, eller understandarder, gi et positivt resultat ved en fortynning på 1:8.
 
-**34.** Delegert kommisjonsforordning [(EU) 2020/686](https://lovdata.no/eu/32020r0686) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til godkjenning av anlegg for avlsmateriale og krav til sporbarhet og dyrehelse ved forflytning innenfor Unionen av avlsmateriale fra visse holdte landdyr (EUT L 174 av 3.6.2020, s. 1).
+**34.** Europaparlaments- og rådsforordning [(EU) nr. 576/2013](https://lovdata.no/eu/32013r0576) av 12. juni 2013 om ikke-kommersiell forflytning av kjæledyr og om oppheving av forordning [(EF) nr. 998/2003](https://lovdata.no/eu/32003r0998) (EUT L 178 av 28.6.2013, s. 1).
 
-**35.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
+**35.** Delegert kommisjonsforordning [(EU) 2020/686](https://lovdata.no/eu/32020r0686) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til godkjenning av anlegg for avlsmateriale og krav til sporbarhet og dyrehelse ved forflytning innenfor Unionen av avlsmateriale fra visse holdte landdyr (EUT L 174 av 3.6.2020, s. 1).
 
-**36.** Det skal tas prøver av rogn- eller spermvæske fra stamfisk på modningstidspunktet i forbindelse med stryking.
+**36.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
 
-**37.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
+**37.** Det skal tas prøver av rogn- eller spermvæske fra stamfisk på modningstidspunktet i forbindelse med stryking.
 
-**38.** Det skal tas prøver av rogn- eller spermvæske fra stamfisk på modningstidspunktet i forbindelse med stryking.
+**38.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
 
-**39.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
+**39.** Det skal tas prøver av rogn- eller spermvæske fra stamfisk på modningstidspunktet i forbindelse med stryking.
 
-**40.** Én prøve skal tas ved hvert helsebesøk.
+**40.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
 
-**41.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
+**41.** Én prøve skal tas ved hvert helsebesøk.
 
-**42.** Gjelder ikke for anlegg der det bare oppdrettes regnbueørret (*Oncorhynchus mykiss*) eller ørret (*Salmo trutta*) eller begge, og der vannforsyningen utelukkende er basert på ferskvannskilder uten populasjoner av atlanterhavslaks (*Salmo salar*).
+**42.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
 
-**43.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
+**43.** Gjelder ikke for anlegg der det bare oppdrettes regnbueørret (*Oncorhynchus mykiss*) eller ørret (*Salmo trutta*) eller begge, og der vannforsyningen utelukkende er basert på ferskvannskilder uten populasjoner av atlanterhavslaks (*Salmo salar*).
 
-**44.** Dersom det kreves to prøvetakinger hvert år, skal prøvene tas på våren og høsten.
+**44.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
 
-**45.** Dersom det kreves én prøvetaking hvert år, skal prøvene tas på våren eller høsten.
+**45.** Dersom det kreves to prøvetakinger hvert år, skal prøvene tas på våren og høsten.
 
-**46.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
+**46.** Dersom det kreves én prøvetaking hvert år, skal prøvene tas på våren eller høsten.
 
 **47.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
 
@@ -6476,17 +6535,17 @@ Særlige verne- og overvåkingstiltak for Newcastle disease-virus
 
 **49.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
 
-**50.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
+**50.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1, bortsett fra når det gjelder avhengige segmenter der alle anlegg anses å ha høy risiko.
 
-**51.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1. Høyeste antall fisk per samleprøve: 10.
+**51.** For kystsoner eller kystsegmenter skal prøvene tas tidligst tre uker etter at fisken er overført fra ferskvann til saltvann.
 
-**52.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1.
+**52.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1. Høyeste antall fisk per samleprøve: 10.
 
-**53.** Dersom det kreves to prøvetakinger hvert år, skal prøvene tas på våren og høsten.
+**53.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1.
 
-**54.** Dersom det kreves én prøvetaking hvert år, skal prøvene tas på våren eller høsten.
+**54.** Dersom det kreves to prøvetakinger hvert år, skal prøvene tas på våren og høsten.
 
-**55.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1.
+**55.** Dersom det kreves én prøvetaking hvert år, skal prøvene tas på våren eller høsten.
 
 **56.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1.
 
@@ -6494,75 +6553,75 @@ Særlige verne- og overvåkingstiltak for Newcastle disease-virus
 
 **58.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1.
 
-**59.** EUT L 84 av 31.3.2016, s. 1.
+**59.** Risikonivå som vedkommende myndighet har tildelt anlegget i samsvar med del I kapittel 2 nr. 1.
 
-**60.** Rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) av 20. desember 2005 om fellesskapstiltak for bekjempelse av aviær influensa, og om oppheving av direktiv [92/40/EØF](https://lovdata.no/eu/31992l0040) (EUT L 10 av 14.1.2006, s. 16).
+**60.** EUT L 84 av 31.3.2016, s. 1.
 
-**61.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
+**61.** Rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) av 20. desember 2005 om fellesskapstiltak for bekjempelse av aviær influensa, og om oppheving av direktiv [92/40/EØF](https://lovdata.no/eu/31992l0040) (EUT L 10 av 14.1.2006, s. 16).
 
-**62.** Rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) av 24. oktober 2006 om krav til dyrehelse for akvakulturdyr og produkter av disse, og om forebygging og bekjempelse av visse sykdommer hos vanndyr (EUT L 328 av 24.11.2006, s. 14).
+**62.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
 
-**63.** EUT L 84 av 31.3.2016, s. 1.
+**63.** Rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) av 24. oktober 2006 om krav til dyrehelse for akvakulturdyr og produkter av disse, og om forebygging og bekjempelse av visse sykdommer hos vanndyr (EUT L 328 av 24.11.2006, s. 14).
 
-**64.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
+**64.** EUT L 84 av 31.3.2016, s. 1.
 
-**65.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
+**65.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
 
-**66.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstat i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
+**66.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
 
-**67.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
+**67.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstat i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
 **68.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
 
-**69.** Infisert, ikke infisert, ukjent.
+**69.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
 
-**70.** Sykdomsfri, infisert eller ukjent.
+**70.** Infisert, ikke infisert, ukjent.
 
-**71.** EUT L 84 av 31.3.2016, s. 1.
+**71.** Sykdomsfri, infisert eller ukjent.
 
-**72.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
+**72.** EUT L 84 av 31.3.2016, s. 1.
 
-**73.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
+**73.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
 
-**74.** Rådsdirektiv [64/432/EØF](https://lovdata.no/eu/31964l0432) av 26. juni 1964 om dyrehelseproblemer ved handel med storfe og svin innenfor Fellesskapet (EFT 121 av 29.7.1964, s. 1977/64).
+**74.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211).
 
-**75.** Rådsdirektiv [91/68/EØF](https://lovdata.no/eu/31991l0068) av 28. januar 1991 om krav til dyrehelse ved handel med sau og geit innenfor Fellesskapet (EFT L 46 av 19.2.1991, s. 19).
+**75.** Rådsdirektiv [64/432/EØF](https://lovdata.no/eu/31964l0432) av 26. juni 1964 om dyrehelseproblemer ved handel med storfe og svin innenfor Fellesskapet (EFT 121 av 29.7.1964, s. 1977/64).
 
-**76.** Rådsdirektiv [92/65/EØF](https://lovdata.no/eu/31992l0065) av 13. juli 1992 om fastsettelse av krav til dyrehelse ved handel innenfor Fellesskapet med dyr, sæd, egg og embryoer som ikke omfattes av kravene til dyrehelse fastsatt i de særlige fellesskapsregler oppført i vedlegg A del I til direktiv [90/425/EØF](https://lovdata.no/eu/31990l0425), og ved innførsel av nevnte dyr, sæd, egg og embryoer til Fellesskapet (EFT L 268 av 14.9.1992, s. 54).
+**76.** Rådsdirektiv [91/68/EØF](https://lovdata.no/eu/31991l0068) av 28. januar 1991 om krav til dyrehelse ved handel med sau og geit innenfor Fellesskapet (EFT L 46 av 19.2.1991, s. 19).
 
-**77.** Rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) av 20. desember 2005 om fellesskapstiltak for bekjempelse av aviær influensa, og om oppheving av direktiv [92/40/EØF](https://lovdata.no/eu/31992l0040) (EUT L 10 av 14.1.2006, s. 16).
+**77.** Rådsdirektiv [92/65/EØF](https://lovdata.no/eu/31992l0065) av 13. juli 1992 om fastsettelse av krav til dyrehelse ved handel innenfor Fellesskapet med dyr, sæd, egg og embryoer som ikke omfattes av kravene til dyrehelse fastsatt i de særlige fellesskapsregler oppført i vedlegg A del I til direktiv [90/425/EØF](https://lovdata.no/eu/31990l0425), og ved innførsel av nevnte dyr, sæd, egg og embryoer til Fellesskapet (EFT L 268 av 14.9.1992, s. 54).
 
-**78.** Rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) av 24. oktober 2006 om krav til dyrehelse for akvakulturdyr og produkter av disse, og om forebygging og bekjempelse av visse sykdommer hos vanndyr (EUT L 328 av 24.11.2006, s. 14).
+**78.** Rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) av 20. desember 2005 om fellesskapstiltak for bekjempelse av aviær influensa, og om oppheving av direktiv [92/40/EØF](https://lovdata.no/eu/31992l0040) (EUT L 10 av 14.1.2006, s. 16).
 
-**79.** Rådsdirektiv [2009/158/EF](https://lovdata.no/eu/32009l0158) av 30. november 2009 om krav til dyrehelse for handel innenfor Fellesskapet med og import fra tredjestater av fjørfe og rugeegg (EUT L 343 av 22.12.2009, s. 74).
+**79.** Rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) av 24. oktober 2006 om krav til dyrehelse for akvakulturdyr og produkter av disse, og om forebygging og bekjempelse av visse sykdommer hos vanndyr (EUT L 328 av 24.11.2006, s. 14).
 
-**80.** Kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616) av 13. juli 2009 om gjennomføring av rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) med hensyn til godkjenning av fjørfeseksjoner og seksjoner av andre fugler i fangenskap med hensyn til aviær influensa, samt utfyllende forebyggende biosikkerhetstiltak i slike seksjoner (EUT L 181 av 14.7.2009, s. 16).
+**80.** Rådsdirektiv [2009/158/EF](https://lovdata.no/eu/32009l0158) av 30. november 2009 om krav til dyrehelse for handel innenfor Fellesskapet med og import fra tredjestater av fjørfe og rugeegg (EUT L 343 av 22.12.2009, s. 74).
 
-**81.** Kommisjonsvedtak [2003/467/EF](https://lovdata.no/eu/32003d0467) av 23. juni 2003 om fastsetjing av status for storfebuskapar i visse medlemsstatar eller regionar i medlemsstatar som offisielt frie for tuberkulose, brucellose og enzootisk bovin leukose (EUT L 156 av 25.6.2003, s. 74).
+**81.** Kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616) av 13. juli 2009 om gjennomføring av rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) med hensyn til godkjenning av fjørfeseksjoner og seksjoner av andre fugler i fangenskap med hensyn til aviær influensa, samt utfyllende forebyggende biosikkerhetstiltak i slike seksjoner (EUT L 181 av 14.7.2009, s. 16).
 
-**82.** Kommisjonsvedtak [93/52/EØF](https://lovdata.no/eu/31993d0052) av 21. desember 1992 om konstatering av at visse medlemsstater eller regioner oppfyller vilkårene med hensyn til brucellose (B. melitensis), og om anerkjenning av deres status som medlemsstater eller regioner offisielt fri for denne sykdommen (EFT L 13 av 21.1.1993, s. 14).
+**82.** Kommisjonsvedtak [2003/467/EF](https://lovdata.no/eu/32003d0467) av 23. juni 2003 om fastsetjing av status for storfebuskapar i visse medlemsstatar eller regionar i medlemsstatar som offisielt frie for tuberkulose, brucellose og enzootisk bovin leukose (EUT L 156 av 25.6.2003, s. 74).
 
-**83.** Kommisjonens gjennomføringsbeslutning [2013/503/EU](https://lovdata.no/eu/32013d0503) av 11. oktober 2013 om anerkjennelse av deler av Unionen som frie for varroatose hos bier og om tilleggsgarantier som kreves ved handel i Unionen og import for å verne om statusen som varroatosefri (EUT L 273 av 15.10.2013, s. 38).
+**83.** Kommisjonsvedtak [93/52/EØF](https://lovdata.no/eu/31993d0052) av 21. desember 1992 om konstatering av at visse medlemsstater eller regioner oppfyller vilkårene med hensyn til brucellose (B. melitensis), og om anerkjenning av deres status som medlemsstater eller regioner offisielt fri for denne sykdommen (EFT L 13 av 21.1.1993, s. 14).
 
-**84.** Kommisjonsvedtak [94/963/EF](https://lovdata.no/eu/31994d0963) av 28. desember 1994 om fastsetjing av statusen for Finland som område der det ikkje skal vaksinerast mot Newcastle disease (EFT L 371 av 31.12.1994, s. 29).
+**84.** Kommisjonens gjennomføringsbeslutning [2013/503/EU](https://lovdata.no/eu/32013d0503) av 11. oktober 2013 om anerkjennelse av deler av Unionen som frie for varroatose hos bier og om tilleggsgarantier som kreves ved handel i Unionen og import for å verne om statusen som varroatosefri (EUT L 273 av 15.10.2013, s. 38).
 
-**85.** Kommisjonsvedtak [95/98/EF](https://lovdata.no/eu/31995d0098) av 13. mars 1995 om fastsetjing av statusen for Sverige som område der det ikkje skal vaksinerast mot Newcastle disease (EFT L 75 av 4.4.1995, s. 28).
+**85.** Kommisjonsvedtak [94/963/EF](https://lovdata.no/eu/31994d0963) av 28. desember 1994 om fastsetjing av statusen for Finland som område der det ikkje skal vaksinerast mot Newcastle disease (EFT L 371 av 31.12.1994, s. 29).
 
-**86.** Kommisjonsvedtak [2004/558/EF](https://lovdata.no/eu/32004d0558) av 15. juli 2004 om gjennomføring av rådsdirektiv [64/432/EØF](https://lovdata.no/eu/31964l0432) med hensyn til tilleggsgarantier for infeksiøs bovin rhinotrakeitt hos storfe beregnet på handel innenfor Fellesskapet og godkjenning av utryddelsesprogrammene som visse medlemsstater har lagt fram (EUT L 249 av 23.7.2004, s. 20).
+**86.** Kommisjonsvedtak [95/98/EF](https://lovdata.no/eu/31995d0098) av 13. mars 1995 om fastsetjing av statusen for Sverige som område der det ikkje skal vaksinerast mot Newcastle disease (EFT L 75 av 4.4.1995, s. 28).
 
-**87.** Kommisjonsvedtak [2008/185/EF](https://lovdata.no/eu/32008d0185) av 21. februar 2008 om tilleggsgarantier med hensyn til pseudorabies ved handel med svin innenfor Fellesskapet og om kriterier for hvilke opplysninger som skal gis om denne sykdommen (EUT L 59 av 4.3.2008, s. 19).
+**87.** Kommisjonsvedtak [2004/558/EF](https://lovdata.no/eu/32004d0558) av 15. juli 2004 om gjennomføring av rådsdirektiv [64/432/EØF](https://lovdata.no/eu/31964l0432) med hensyn til tilleggsgarantier for infeksiøs bovin rhinotrakeitt hos storfe beregnet på handel innenfor Fellesskapet og godkjenning av utryddelsesprogrammene som visse medlemsstater har lagt fram (EUT L 249 av 23.7.2004, s. 20).
 
-**88.** Kommisjonsvedtak [2009/177/EF](https://lovdata.no/eu/32009d0177) av 31. oktober 2008 om gjennomføring av rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) med hensyn til programmer for overvåking og utryddelse samt sykdomsfri status for medlemsstater, soner og segmenter (EUT L 63 av 7.3.2009, s. 15).
+**88.** Kommisjonsvedtak [2008/185/EF](https://lovdata.no/eu/32008d0185) av 21. februar 2008 om tilleggsgarantier med hensyn til pseudorabies ved handel med svin innenfor Fellesskapet og om kriterier for hvilke opplysninger som skal gis om denne sykdommen (EUT L 59 av 4.3.2008, s. 19).
 
-**89.** Delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for akvakulturanlegg og transportører av akvatiske dyr (EUT L 174 av 3.6.2020, s. 345).
+**89.** Kommisjonsvedtak [2009/177/EF](https://lovdata.no/eu/32009d0177) av 31. oktober 2008 om gjennomføring av rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) med hensyn til programmer for overvåking og utryddelse samt sykdomsfri status for medlemsstater, soner og segmenter (EUT L 63 av 7.3.2009, s. 15).
 
-**90.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i denne forordningen Det forente kongerike med hensyn til Nord-Irland.
+**90.** Delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for akvakulturanlegg og transportører av akvatiske dyr (EUT L 174 av 3.6.2020, s. 345).
 
-**91.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
+**91.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i denne forordningen Det forente kongerike med hensyn til Nord-Irland.
 
-**92.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland. ◄**M4**
+**92.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
-**93.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
+**93.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland. ◄**M4**
 
 **94.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
@@ -6582,48 +6641,50 @@ Særlige verne- og overvåkingstiltak for Newcastle disease-virus
 
 **102.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
-**103.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i Windsor-avtalen (se felleserklæring nr. 1/2023 fra Unionen og Det forente kongerike i felleskomiteen nedsatt ved avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap (EUT L 102 av 17. april 2023, s. 87), sammenholdt med vedlegg 2 til nevnte avtale, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
+**103.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
-**104.** EUT L 84 av 31.3.2016, s. 1.
+**104.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i Windsor-avtalen (se felleserklæring nr. 1/2023 fra Unionen og Det forente kongerike i felleskomiteen nedsatt ved avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap (EUT L 102 av 17. april 2023, s. 87), sammenholdt med vedlegg 2 til nevnte avtale, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
-**105.** Rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) av 24. oktober 2006 om krav til dyrehelse for akvakulturdyr og produkter av disse, og om forebygging og bekjempelse av visse sykdommer hos vanndyr (EUT L 328 av 24.11.2006, s. 14).
+**105.** EUT L 84 av 31.3.2016, s. 1.
 
-**106.** Kommisjonsavgjerd [2010/221/EU](https://lovdata.no/eu/32010d0221) av 15. april 2010 om godkjenning av nasjonale tiltak for avgrensing av verknaden av visse sjukdommar hjå akvakulturdyr og viltlevande vassdyr i samsvar med artikkel 43 i rådsdirektiv 2006/88/EF (EUT L 98 av 20.4.2010, s. 7).
+**106.** Rådsdirektiv [2006/88/EF](https://lovdata.no/eu/32006l0088) av 24. oktober 2006 om krav til dyrehelse for akvakulturdyr og produkter av disse, og om forebygging og bekjempelse av visse sykdommer hos vanndyr (EUT L 328 av 24.11.2006, s. 14).
 
-**107.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
+**107.** Kommisjonsavgjerd [2010/221/EU](https://lovdata.no/eu/32010d0221) av 15. april 2010 om godkjenning av nasjonale tiltak for avgrensing av verknaden av visse sjukdommar hjå akvakulturdyr og viltlevande vassdyr i samsvar med artikkel 43 i rådsdirektiv 2006/88/EF (EUT L 98 av 20.4.2010, s. 7).
 
-**108.** OIEs helseregelverk for akvatiske dyr og OIEs håndbok for akvatiske dyr.
+**108.** Kommisjonens gjennomføringsforordning [(EU) 2018/1882](https://lovdata.no/eu/32018r1882) av 3. desember 2018 om anvendelsen av visse regler for forebygging og bekjempelse av sykdom som skal gjelde for kategorier av listeførte sykdommer, og om opprettelse av en liste over arter og grupper av arter som utgjør en betydelig risiko for spredning av disse listeførte sykdommene (EUT L 308 av 4.12.2018, s. 21).
 
-**109.** Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236) av 16. desember 2020 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2017/625](https://lovdata.no/eu/32017*0625) med hensyn til maler for helsesertifikater til bruk ved innførsel til Unionen og forflytning i Unionen av forsendelser av akvatiske dyr og visse produkter av animalsk opprinnelse fra akvatiske dyr samt offisiell utstedelse av slike sertifikater, og om oppheving av forordning [(EF) nr. 1251/2008](https://lovdata.no/eu/32008r1251) (EUT L 442 av 30.12.2020, s. 410).
+**109.** OIEs helseregelverk for akvatiske dyr og OIEs håndbok for akvatiske dyr.
 
-**110.** Kommisjonens gjennomføringsforordning [(EU) 2020/2002](https://lovdata.no/eu/32020r2002) av 7. desember 2020 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til melding om og rapportering av listeførte sykdommer i Unionen, med hensyn til formater og framgangsmåter for framlegging og rapportering av Unionens overvåkingsprogrammer og utryddelsesprogrammer og for søknad om anerkjennelse av sykdomsfri status og med hensyn til det databaserte informasjonssystemet (EUT L 412 av 8.12.2020, s. 1).
+**110.** Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236) av 16. desember 2020 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2017/625](https://lovdata.no/eu/32017*0625) med hensyn til maler for helsesertifikater til bruk ved innførsel til Unionen og forflytning i Unionen av forsendelser av akvatiske dyr og visse produkter av animalsk opprinnelse fra akvatiske dyr samt offisiell utstedelse av slike sertifikater, og om oppheving av forordning [(EF) nr. 1251/2008](https://lovdata.no/eu/32008r1251) (EUT L 442 av 30.12.2020, s. 410).
 
-**111.** Delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for akvakulturanlegg og transportører av akvatiske dyr (EUT L 174 av 3.6.2020, s. 345).
+**111.** Kommisjonens gjennomføringsforordning [(EU) 2020/2002](https://lovdata.no/eu/32020r2002) av 7. desember 2020 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til melding om og rapportering av listeførte sykdommer i Unionen, med hensyn til formater og framgangsmåter for framlegging og rapportering av Unionens overvåkingsprogrammer og utryddelsesprogrammer og for søknad om anerkjennelse av sykdomsfri status og med hensyn til det databaserte informasjonssystemet (EUT L 412 av 8.12.2020, s. 1).
 
-**112.** OIEs helseregelverk for akvatiske dyr, 2021, 23. utgave.
+**112.** Delegert kommisjonsforordning [(EU) 2020/691](https://lovdata.no/eu/32020r0691) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for akvakulturanlegg og transportører av akvatiske dyr (EUT L 174 av 3.6.2020, s. 345).
 
-**113.** Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236) av 16. desember 2020 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2017/625](https://lovdata.no/eu/32017R0625) med hensyn til maler for helsesertifikater til bruk ved innførsel til Unionen og forflytning i Unionen av forsendelser av akvatiske dyr og visse produkter av animalsk opprinnelse fra akvatiske dyr samt offisiell utstedelse av slike sertifikater, og om oppheving av forordning [(EF) nr. 1251/2008](https://lovdata.no/eu/32008r1251) (EUT L 442 av 30.12.2020, s. 410).
+**113.** OIEs helseregelverk for akvatiske dyr, 2021, 23. utgave.
 
-**114.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
+**114.** Kommisjonens gjennomføringsforordning [(EU) 2020/2236](https://lovdata.no/eu/32020r2236) av 16. desember 2020 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) og [(EU) 2017/625](https://lovdata.no/eu/32017R0625) med hensyn til maler for helsesertifikater til bruk ved innførsel til Unionen og forflytning i Unionen av forsendelser av akvatiske dyr og visse produkter av animalsk opprinnelse fra akvatiske dyr samt offisiell utstedelse av slike sertifikater, og om oppheving av forordning [(EF) nr. 1251/2008](https://lovdata.no/eu/32008r1251) (EUT L 442 av 30.12.2020, s. 410).
 
 **115.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
-**116.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i Windsor-avtalen sammenholdt med avtalens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
+**116.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i protokollen om Irland/Nord-Irland sammenholdt med protokollens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
-**117.** EUT L 84 av 31.3.2016, s. 1, ELI: http://data.europa.eu/eli/reg/2016/429/oj.
+**117.** I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i Windsor-avtalen sammenholdt med avtalens vedlegg 2, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
 
-**118.** https://www.woah.org/en/what-we-do/standards/codes-and-manuals/terrestrial-code-online-access/.
+**118.** EUT L 84 av 31.3.2016, s. 1, ELI: http://data.europa.eu/eli/reg/2016/429/oj.
 
-**119.** Kommisjonens gjennomføringsforordning [(EU) 2020/690](https://lovdata.no/eu/32020r0690) av 17. desember 2019 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til de listeførte sykdommene som er omfattet av Unionens overvåkingsprogrammer, det geografiske virkeområdet for slike programmer og for hvilke listeførte sykdommer segmenter kan gis status som sykdomsfri (EUT L 174 av 3.6.2020, s. 341, ELI: https://data.europa.eu/eli/reg_impl/2020/690/oj).
+**119.** https://www.woah.org/en/what-we-do/standards/codes-and-manuals/terrestrial-code-online-access/.
 
-**120.** Rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) av 20. desember 2005 om fellesskapstiltak for bekjempelse av aviær influensa, og om oppheving av direktiv [92/40/EØF](https://lovdata.no/eu/31992l0040) (EUT L 10 av 14.1.2006, s. 16, ELI: https://data.europa.eu/eli/dir/2005/94/oj).
+**120.** Kommisjonens gjennomføringsforordning [(EU) 2020/690](https://lovdata.no/eu/32020r0690) av 17. desember 2019 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til de listeførte sykdommene som er omfattet av Unionens overvåkingsprogrammer, det geografiske virkeområdet for slike programmer og for hvilke listeførte sykdommer segmenter kan gis status som sykdomsfri (EUT L 174 av 3.6.2020, s. 341, ELI: https://data.europa.eu/eli/reg_impl/2020/690/oj).
 
-**121.** Kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616) av 13. juli 2009 om gjennomføring av rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) med hensyn til godkjenning av fjørfeseksjoner og seksjoner av andre fugler i fangenskap med hensyn til aviær influensa, samt utfyllende forebyggende biosikkerhetstiltak i slike seksjoner (EUT L 181 av 14.7.2009, s. 16, ELI: https://data.europa.eu/eli/reg/2009/616/oj).
+**121.** Rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) av 20. desember 2005 om fellesskapstiltak for bekjempelse av aviær influensa, og om oppheving av direktiv [92/40/EØF](https://lovdata.no/eu/31992l0040) (EUT L 10 av 14.1.2006, s. 16, ELI: https://data.europa.eu/eli/dir/2005/94/oj).
 
-**122.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211, ELI: https://data.europa.eu/eli/reg_del/2020/689/oj).
+**122.** Kommisjonsforordning [(EF) nr. 616/2009](https://lovdata.no/eu/32009r0616) av 13. juli 2009 om gjennomføring av rådsdirektiv [2005/94/EF](https://lovdata.no/eu/32005l0094) med hensyn til godkjenning av fjørfeseksjoner og seksjoner av andre fugler i fangenskap med hensyn til aviær influensa, samt utfyllende forebyggende biosikkerhetstiltak i slike seksjoner (EUT L 181 av 14.7.2009, s. 16, ELI: https://data.europa.eu/eli/reg/2009/616/oj).
 
-**123.** Kommisjonens gjennomføringsforordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620) av 15. april 2021 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til godkjenning av sykdomsfri status og ikke-vaksinert status for visse medlemsstater eller for soner eller segmenter i disse medlemsstatene med hensyn til visse listeførte sykdommer og godkjenning av utryddelsesprogrammer for disse listeførte sykdommene (EUT L 131 av 16.4.2021, s. 78, ELI: https://data.europa.eu/eli/reg_impl/2021/620/oj).
+**123.** Delegert kommisjonsforordning [(EU) 2020/689](https://lovdata.no/eu/32020r0689) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer (EUT L 174 av 3.6.2020, s. 211, ELI: https://data.europa.eu/eli/reg_del/2020/689/oj).
 
-**124.** Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg (EUT L 314 av 5.12.2019, s. 115, ELI: http://data.europa.eu/eli/reg_del/2019/2035/oj).
+**124.** Kommisjonens gjennomføringsforordning [(EU) 2021/620](https://lovdata.no/eu/32021r0620) av 15. april 2021 om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til godkjenning av sykdomsfri status og ikke-vaksinert status for visse medlemsstater eller for soner eller segmenter i disse medlemsstatene med hensyn til visse listeførte sykdommer og godkjenning av utryddelsesprogrammer for disse listeførte sykdommene (EUT L 131 av 16.4.2021, s. 78, ELI: https://data.europa.eu/eli/reg_impl/2021/620/oj).
 
-**125.** Europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) av 15. mars 2017 om offentlig kontroll og annen offentlig virksomhet som gjennomføres for å sikre anvendelsen av næringsmiddel- og fôrvareregelverket samt regler for dyrs helse og velferd, plantehelse og plantevernmidler (EUT L 95 av 7.4.2017, s. 1, ELI: http://data.europa.eu/eli/reg/2017/625/oj).
+**125.** Delegert kommisjonsforordning [(EU) 2019/2035](https://lovdata.no/eu/32019r2035) av 28. juni 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](https://lovdata.no/eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg (EUT L 314 av 5.12.2019, s. 115, ELI: http://data.europa.eu/eli/reg_del/2019/2035/oj).
+
+**126.** Europaparlaments- og rådsforordning [(EU) 2017/625](https://lovdata.no/eu/32017r0625) av 15. mars 2017 om offentlig kontroll og annen offentlig virksomhet som gjennomføres for å sikre anvendelsen av næringsmiddel- og fôrvareregelverket samt regler for dyrs helse og velferd, plantehelse og plantevernmidler (EUT L 95 av 7.4.2017, s. 1, ELI: http://data.europa.eu/eli/reg/2017/625/oj).

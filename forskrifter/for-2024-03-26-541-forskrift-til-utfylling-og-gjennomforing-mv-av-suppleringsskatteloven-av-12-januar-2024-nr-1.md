@@ -95,7 +95,7 @@ b. inntekt fra enhet som er en unntatt enhet fordi enhetens aktivitet utelukkend
 c. inntekt fra enhet som er unntatt etter [suppleringsskatteloven § 1-3 andre ledd bokstav b](../lover/lov-2024-01-12-1-suppleringsskatteloven.md),
 d. inntekt fra enhet som ville vært unntatt etter [suppleringskatteloven § 1-3 andre ledd bokstav b](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) fordi enheten kun utfører aktivitet med tilknytning til eierens aktivitet.
 
-*Endret ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 1-4. Valuta
 
@@ -247,7 +247,7 @@ v. *verdipapiriseringsenhet:* en enhet som deltar i et verdipapiriseringsarrange
       - beløp som det, etter arrangementets vilkår, er nødvendig å beholde for å dekke eventuelle utbetalinger til egenkapitaleiere eller tilsvarende, og
       - beløp som det etter en rimelig tolkning av arrangementets vilkår er nødvendig å sette av for å sikre fremtidige betalinger som enheten etter arrangementets vilkår vil, eller sannsynligvis vil, være nødt til å betale, eller for å opprettholde eller forbedre enhetens kredittverdighet.
 
-*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 1-5-2. Hvor enheter og faste driftssteder anses lokalisert
 
@@ -366,7 +366,7 @@ i. *inntekt i form av gjeldsettergivelse:* inntekt i form av ettergivelse av gje
    2. oppstår i henhold til et arrangement der en eller flere kreditorer ikke har tilknytning til debitor, og det er rimelig å konkludere med at debitor ville ha vært insolvent innen tolv måneder, dersom det ikke hadde vært for ettergivelsen av gjelden til tredjepart under arrangementet, eller
    3. oppstår når debitors forpliktelser overstiger eiendelenes markedsverdi som fastsatt umiddelbart før gjeldsettergivelsen. Fritakelse skjer bare for ettergivelse der kreditor ikke har tilknytning til debitor, og bare for det laveste av det beløpet debitors forpliktelser overstiger markedsverdien av eiendelene med, som fastsatt umiddelbart før gjeldsettergivelsen, og reduksjonen av debitors skattefordeler som følge av gjeldsettergivelsen i henhold til skattelovgivningen i den jurisdiksjonen hvor debitor er lokalisert.
 
-*Endret ved forskrifter [24 april 2024 nr. 669](https://lovdata.no/forskrift/2024-04-24-669) (i kraft 26 mars 2024 med virkning for inntektsåret 2024), [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [24 april 2024 nr. 669](https://lovdata.no/forskrift/2024-04-24-669) (i kraft 26 mars 2024 med virkning for inntektsåret 2024), [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 3-2-2. Nærmere om beregningen av justert resultat
 
@@ -458,7 +458,7 @@ c. inntektene, kostnadene, overskuddet eller underskuddet ikke kan tilordnes et 
 
 (7) En enhet som behandles som et eget skattesubjekt for inntektsskatteformål i jurisdiksjonen der den er lokalisert, regnes som en hybrid enhet for enhetens inntekter, kostnader, overskudd eller underskudd så langt den er skattemessig transparent i jurisdiksjonen der referanseenheten er lokalisert. En enhet lokalisert i en jurisdiksjon som ikke har et selskapsskattesystem, regnes også som en hybrid enhet dersom den regnes som skattemessig transparent i jurisdiksjonen hvor enhetens direkte eller indirekte eiere er lokalisert, og enheten ikke regnes som en skattetransparent enhet etter femte fedd.
 
-*Endret ved forskrifter [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 3-5-2. Fordeling av restbeløp mellom referanseenheter
 
@@ -478,7 +478,7 @@ Restbeløpet, jf. [suppleringsskatteloven § 3-5 fjerde ledd](../lover/lov-2024-
 
 (3) Et ikke-kvalifisert refunderbart skattefradrag eller et ikke-refunderbart skattefradrag som strømmer gjennom en skattetransparent enhet til eieren, skal redusere eierens justerte skatt, med mindre skattefradraget er en kvalifisert skattefordel i transparent enhet, jf. [§ 1-5-1 tredje ledd bokstav g](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md).
 
-*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 4-1-2. Omfattede skatter
 
@@ -497,7 +497,7 @@ c. skatter knyttet til en endring som en konsernenhet gjør som følge av anvend
 d. diskvalifisert refunderbar selskapsskatt, og
 e. skatter betalt av et forsikringsforetak for avkastning til forsikringstakere.
 
-*Endret ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 4-1-3. Fordeling av omfattede skatter mellom konsernenheter
 
@@ -544,7 +544,7 @@ c. Deretter beregnes et forholdstall for kreditsamordning for hver av de aktuell
    3. For hovedenheten eller morselskapet skal forholdstallet tilsvare hovedenhetens eller morselskapets egen inntekt med utenlandsk kilde multiplisert med den aktuelle skattesatsen, fratrukket krediterbar utenlandsk skatt på inntekten med utenlandsk kilde.
 d. Til slutt fordeles det samlede skattebeløpet, jf. bokstav b første punktum, til hver av de aktuelle konsernenhetene. Beløpet fordeles forholdsmessig etter konsernenhetens forholdstall og summen av alle forholdstallene.
 
-*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [20 des 2024 nr. 3408](https://lovdata.no/forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2024 for regnskapsår som begynner etter 31 des 2023), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [20 des 2024 nr. 3408](https://lovdata.no/forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2024 for regnskapsår som begynner etter 31 des 2023), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 4-1-4. Endringer i skattesats og endringer etter rapportering
 
@@ -709,7 +709,7 @@ b. 1. januar 2025 og 31. desember 2026, og som avsluttes senest 30. juni 2028, n
 
 (18) Har en overtakende konsernenhet bokført en eiendel som er anskaffet ved en transaksjon som er omfattet av [suppleringsskatteloven § 4-3 fjerde ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), til virkelig verdi i sitt regnskap, kan den bruke den bokførte verdien for suppleringsskatteformål i alle etterfølgende år, hvis den ellers hadde hatt rett til å hensynta en utsatt skattefordel som tilsvarer 15 prosent av forskjellen mellom skattegrunnlaget og verdien fastsatt i samsvar med [suppleringsskatteloven § 4-3 fjerde ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md). I slike tilfeller skal det ikke oppstå noen utsatt skattefordel eller utsatt skatteforpliktelse som følge av overføringen etter [suppleringsskatteloven § 4-3 fjerde ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [20 des 2024 nr. 3408](https://lovdata.no/forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2024 for regnskapsår som begynner etter 31 des 2023), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [20 des 2024 nr. 3408](https://lovdata.no/forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2024 for regnskapsår som begynner etter 31 des 2023), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 4-3-2. Særregler for tilfeller hvor et konsern først omfattes av regler om nasjonal suppleringsskatt
 
@@ -721,7 +721,7 @@ c. utsatt skattefordel etter [suppleringsskatteloven § 4-4](../lover/lov-2024-0
 d. utsatt skatt og utsatte skattefordeler som har oppstått tidligere etter [suppleringsskatteloven § 4-3 første ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), skal elimineres, og bestemmelsen skal anvendes på nytt.
 e. [suppleringsskatteloven](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) § 4-3 tredje ledd skal gjelde for transaksjoner som er gjennomført etter 30. november 2021, men før det nye overgangsåret. Dersom det har vært betalbar nasjonal suppleringsskatt på grunn av bestemmelsen i [suppleringsskatteloven § 4-1 femte ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) basert på en utsatt skattefordel knyttet til et skattemessig tap, skal den utsatte skattefordelen ikke behandles som tilknyttet poster som er holdt utenfor ved beregningen av justert resultat etter [suppleringsskattelovens kapittel 3](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Endret ved forskrifter [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 4-4. Valgadgang ved underskudd
 
@@ -739,7 +739,7 @@ e. [suppleringsskatteloven](../lover/lov-2024-01-12-1-suppleringsskatteloven.md)
 
 (6) Dersom en enhet med deltakerfastsetting som er det øverste morselskapet i et konsern, gjør et valg om bruk av justert underskudd, skal den utsatte skattefordelen for det justerte underskuddet beregnes på grunnlag av det justerte underskuddet til enheten med deltakerfastsetting, etter reduksjon etter [suppleringsskatteloven § 7-1 andre ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Endret ved forskrifter [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrifter [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ## Kapittel 5. Beregning av suppleringsskatt
 
@@ -783,7 +783,7 @@ c. *kvalifiserende fysiske eiendeler:*
    4. Den bokførte verdien av de kvalifiserte fysiske eiendelene skal reduseres forholdsmessig dersom det øverste morselskapets justerte overskudd er redusert i samsvar med [suppleringsskatteloven § 7-2 første ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), eller dersom det justerte overskuddet til en konsernenhet som det øverste morselskapet har en eierinteresse i, er redusert i samsvar med [suppleringsskatteloven § 7-2 tredje ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 d. *bokført verdi av kvalifiserende fysiske eiendeler:* gjennomsnittet av bokført verdi ved inngående og utgående balanse som fastsatt ved utarbeidelsen av konsernregnskapet til det øverste morselskapet, inkludert justeringer som følge av oppkjøpsmetoden. Effekten av konserninterne salg skal elimineres. Bokførte verdier skal være inkludert balanseførte lønnskostnader og redusert med akkumulerte avskrivninger og nedskrivninger. Ved eventuell reversering av tidligere nedskrivning kan den bokførte verdien aldri overstige det som ville vært eiendelens bokførte verdi uten nedskrivninger. Verdiøkning av eiendelen og eventuell påfølgende økning i avskrivning, som skyldes regnskapsføring etter verdireguleringsmodellen, skal trekkes ut. Eiendeler omfattet av bokstav c nr. 2, skal medregnes uavhengig av om de er balanseført som immaterielle eiendeler i regnskapet eller etter regnskapsspråket som er brukt ved utarbeidelsen av konsernregnskapet.
 
-*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Endret ved forskrifter [30 aug 2024 nr. 2059](https://lovdata.no/forskrift/2024-08-30-2059) (med virkning fra og med inntektsåret 2024), [22 des 2025 nr. 2892](https://lovdata.no/forskrift/2025-12-22-2892) (i kraft straks med virkning fra inntektsåret 2024, for regnskapsår som begynner etter 31 des 2023), [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 ### § 5-3-3. Ansatte og eiendeler som deler av tiden befinner seg i en annen jurisdiksjon
 
@@ -836,11 +836,11 @@ b. *minoritetseid morselskap:* en minoritetseid konsernenhet som direkte eller i
 c. *minoritetseid underkonsern:* et minoritetseid morselskap og dets minoritetseide underenheter, og
 d. *minoritetseid underenhet:* en minoritetseid konsernenhet som et minoritetseid morselskap direkte eller indirekte har den kontrollerende eierinteressen i.
 
-*Endret ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Endret ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### § 5-7. (Opphevet)
 
-*Opphevet ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025). Opphevelsen omfattet § 5-7 til § 5-7-38. Se historisk versjon datert 20 des 2024 for innholdet før opphevelse.*
+*Opphevet ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025). Opphevelsen omfattet § 5-7 til § 5-7-38. Se historisk versjon datert 20 des 2024 for innholdet før opphevelse.*
 
 **E Midlertidige Safe Harbour-regler knyttet til skattefordelingsregelen**
 
@@ -848,7 +848,7 @@ d. *minoritetseid underenhet:* en minoritetseid konsernenhet som et minoritetsei
 
 For regnskapsår som ikke er lengre enn tolv måneder, og som begynner senest 31. desember 2025 og avsluttes senest 3. januar 2027, skal skattefordelingsbeløpet som er beregnet for det øverste morselskapets jurisdiksjon, settes til null for hvert regnskapsår dersom den nominelle selskapsskattesatsen i det øverste morselskapets jurisdiksjon er minst 20 prosent.
 
-*Tilføyd ved forskrift [20 des 2024 nr. 3408](https://lovdata.no/forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2025 for regnskapsår som begynner etter 31 des 2024), endret ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2025, for regnskapsår som begynner etter 31 des 2024). Opphevet ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft 4 jan 2027).*
+*Tilføyd ved forskrift [20 des 2024 nr. 3408](https://lovdata.no/forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2025 for regnskapsår som begynner etter 31 des 2024), endret ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2025, for regnskapsår som begynner etter 31 des 2024). Opphevet ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft 4 jan 2027).*
 
 ## Kapittel 6. Omorganiseringer og holdingstrukturer mv.
 
@@ -952,25 +952,25 @@ Et gjensidig forsikringsforetak som har eierinteresser i en investeringsenhet el
 
 ## Kapittel 8. Safe Harbour
 
-*Kapitlet tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Kapitlet tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### A. Generelle bestemmelser
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-1. Safe Harbour-regler
 
-Bruken av Safe Harbour er nærmere regulert i §§ 8-10 til 8-20.
+Bruken av Safe Harbour er nærmere regulert i [§§ 8-10](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) til [8-20](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md).
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### B. Safe Harbour-regler uten tidsbegrensning
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-10. Forenklet effektiv skattesats Safe Harbour
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025, se endringsforskriften romertall V for overgangsregel).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025, se endringsforskriften romertall V for overgangsregel).*
 
 #### § 8-10-1. Generelle bestemmelser
 
@@ -980,14 +980,14 @@ Bruken av Safe Harbour er nærmere regulert i §§ 8-10 til 8-20.
 
 (3) Rapporterende konsernenhet kan gjøre et ettårsvalg om at konsernenheter som ikke er minoritetseide, og investeringsenheter og forsikringsinvesteringsenheter som er lokalisert i samme jurisdiksjon etter [§ 1-5-2](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), skal anses å inngå i samme testede jurisdiksjon. Dette gjelder kun dersom
 
-a. hver testede jurisdiksjon, jf. [§ 1-5-1 første ledd bokstav u](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), er berettiget til å velge forenklet effektiv skattesats Safe Harbour etter § 8-10-18, og
+a. hver testede jurisdiksjon, jf. [§ 1-5-1 første ledd bokstav u](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), er berettiget til å velge forenklet effektiv skattesats Safe Harbour etter [§ 8-10-18](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), og
 b. investeringsenhetene og forsikringsinvesteringsenhetene og alle deres eiere er lokalisert i samme jurisdiksjon, og ingen av eierne har gjort et valg etter [suppleringsskatteloven § 7-5](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) eller [§ 7-6](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
 (4) Beregning av forenklet resultat og forenklet skatt kan baseres på aggregerte data for en testet jurisdiksjon. Dette gjelder så langt konsernets system for innhenting av data gir konsernet mulighet til å fordele resultat og skatt til testede jurisdiksjoner slik at det gir samme utfall som ved beregning etter prinsippene i [§ 1-5-1 andre ledd bokstav i](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) og [suppleringsskatteloven § 3-1 andre ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md). Gir beregning basert på aggregerte data et annet utfall, skal konsernet justere informasjonen som hentes fra systemet for datainnhenting, slik at utfallet blir det samme.
 
 (5) Fjerde ledd gjelder ikke når det følger av en jurisdiksjons kvalifiserte nasjonale suppleringsskatt at lokalt regnskapsspråk skal brukes, og konsernet derfor må bruke det regnskapsspråket til beregning av nasjonal suppleringsskatt. I slike tilfeller skal konsernet beregne forenklet resultat og forenklet skatt for den testede jurisdiksjonen basert på det lokale regnskapsspråket. Konsernet kan likevel, dersom den aktuelle jurisdiksjonen tillater det, velge å bruke regnskapsspråket som er brukt i konsernregnskapet, dersom dette er et autorisert regnskapsspråk. Konsernet må i så fall velge det for alle jurisdiksjoner som tillater det, og bruke det til alle beregningene etter reglene om forenklet effektiv skattesats Safe Harbour i alle de testede jurisdiksjonene. Valget må opprettholdes for senere år.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-2. Forenklet resultat
 
@@ -1000,7 +1000,7 @@ d. valgfrie justeringer.
 
 (2) Den testede jurisdiksjonens resultat før skatt utgjør det aggregerte regnskapsmessige resultatet, jf. [§ 1-5-1 andre ledd bokstav i](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), til konsernenhetene lokalisert i den testede jurisdiksjonen, tillagt den testede jurisdiksjonens skattekostnad, jf. § 8-10-7 andre ledd, men ikke medregnet utsatt skatt som er bokført på konsolidert nivå. Er det gjort et ettårsvalg etter § 8-10-10 første ledd bokstav a, skal beløpet som valget er gjort for, også legges til.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-3. Grunnleggende justeringer av den testede jurisdiksjonens resultat før skatt
 
@@ -1010,7 +1010,7 @@ a. fritatt utbytte, jf. [suppleringsskatteloven § 3-2 første ledd bokstav b](.
 b. fritatt egenkapitalgevinst eller -tap, jf. [suppleringsskatteloven § 3-2 første ledd bokstav c](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), og
 c. ikke anerkjente kostnader, jf. [§ 3-2-1 bokstav f](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), men slik at terskelen for å korrigere for bøter og gebyrer i denne sammenhengen skal være 250 000 euro.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-4. Bransjejusteringer av den testede jurisdiksjonens resultat før skatt
 
@@ -1020,7 +1020,7 @@ a. resultatet til forsikringsforetak etter [suppleringsskatteloven § 3-2 niende
 b. banker og forsikringsforetak sine endringer i egenkapital etter [suppleringsskatteloven § 3-2 tiende ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md). Dette gjelder uavhengig av om annen godkjent kjernekapital eller kapital med tilsvarende egenskaper for forsikringsforetak behandles som gjeld eller egenkapital i regnskapet, og
 c. inntekt fra internasjonal skipsfart og tilknyttet virksomhet i samsvar med [suppleringsskatteloven § 3-3](../lover/lov-2024-01-12-1-suppleringsskatteloven.md). Er samlet resultat fra internasjonal skipsfart og tilknyttet virksomhet positivt i den testede jurisdiksjonen, kan den rapporterende konsernenheten gjøre et femårsvalg om å ikke anvende [suppleringsskatteloven § 3-3](../lover/lov-2024-01-12-1-suppleringsskatteloven.md). Valget gjelder ikke for år der samlet resultat fra slik virksomhet er negativt. Valget gjelder kun for år hvor det er valgt forenklet effektiv skattesats Safe Harbour. Femårsperioden, jf. [§ 1-5-1 tredje ledd bokstav t](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), løper uavhengig av forholdene nevnt i de to foregående punktum.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-5. Betingede justeringer av den testede jurisdiksjonens resultat før skatt
 
@@ -1048,7 +1048,7 @@ h. Med fusjons- og oppkjøpstransaksjon menes en transaksjon der eiendeler og fo
    2. en omorganisering etter [§ 6-2-1 første ledd](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md).
 i. Med effekten av nye eller endrede balanseverdier menes forskjellen mellom verdien beregnet etter [suppleringsskatteloven § 6-1](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) og [§ 6-2](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) og den bokførte verdien av de eiendelene og forpliktelsene som er omfattet av fusjonen eller oppkjøpet, samt enhver korresponderende utsatt skattefordel og utsatt skatteforpliktelse som er reflektert i regnskapet.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-6. Valgfrie justeringer av den testede jurisdiksjonens resultat før skatt
 
@@ -1056,14 +1056,14 @@ i. Med effekten av nye eller endrede balanseverdier menes forskjellen mellom ver
 
 (2) Gjøres det valg etter [suppleringsskatteloven § 3-2 sjette ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), og forenklet effektiv skattesats Safe Harbour var valgt for noen av de foregående årene, må det gjøres nye beregninger for disse årene. Dersom de nye beregningene gir en forenklet effektiv skattesats som er under 15 prosent, må det beregnes effektiv skattesats og eventuell etterberegnet suppleringsskatt etter henholdsvis [suppleringsskatteloven § 5-2](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) og [§ 5-4](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-(3) Forenklingen for uvesentlige konsernenheter, jf. § 8-15-2, kan benyttes under forenklet effektiv skattesats Safe Harbour.
+(3) Forenklingen for uvesentlige konsernenheter, jf. [§ 8-15-2](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), kan benyttes under forenklet effektiv skattesats Safe Harbour.
 
 (4) Det skal justeres for forholdene nevnt i a og b, med mindre den rapporterende konsernenheten gjør et femårsvalg om å ikke gjøre justeringene. Valget gjelder inntil det oppheves, uavhengig av om det for det enkelte året etter valgåret er valgt forenklet effektiv skattesats Safe Harbour. Valget gjelder justering for:
 
 a. asymmetrisk behandling av gevinst eller tap på utenlandsk valuta, jf. [suppleringsskatteloven § 3-2 første ledd bokstav f](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), og
 b. avsatt pensjonskostnad eller -inntekt for en pensjonsplan med pensjonsfond, jf. [suppleringsskatteloven § 3-2 første ledd bokstav i](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-7. Forenklet skatt
 
@@ -1075,7 +1075,7 @@ c. valgfrie justeringer.
 
 (2) Den testede jurisdiksjonens skattekostnad utgjør summen av betalbar og utsatt skatt i det aggregerte regnskapsmessige resultatet til konsernenhetene som er lokalisert i den testede jurisdiksjonen, tillagt enhver utsatt skatt som er bokført på konsolidert nivå, og som gjelder disse konsernenhetene.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-8. Grunnleggende justeringer av den testede jurisdiksjonens skattekostnad
 
@@ -1096,7 +1096,7 @@ g. utsatt skatt som følger:
 
 (2) Er skattesatsen som er brukt til å beregne den utsatte skattekostnaden, høyere enn 15 prosent, skal den totale utsatte skattekostnaden som inngår i forenklet skatt, omregnes med en sats på 15 prosent. Er konsernets virksomhet i den testede jurisdiksjonen gjenstand for flere omfattede skatter med ulike satser og grunnlag, skal omregning skje ved bruk av en metode som er i samsvar med prinsippene for omregning av utsatt skatt i [suppleringsskatteloven](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-9. Forenklet justering for negativ skatt i år med forenklet underskudd
 
@@ -1112,7 +1112,7 @@ c. Overgangsperioden er en femårsperiode som begynner med overgangsåret.
 
 (3) Er det en overskytende negativ skattekostnad til fremføring igjen ved begynnelsen av et regnskapsår, skal denne tas med ved beregningen av forenklet skatt på samme måte som den tas med ved beregningen av justert skatt, jf. [suppleringsskatteloven § 4-1 femte ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-10. Valgfrie justeringer av den testede jurisdiksjonens skattekostnad
 
@@ -1126,7 +1126,7 @@ c. justere forenklet skatt og forenklet resultat for et kvalifisert refunderbart
 
 (3) Den rapporterende konsernenheten kan gjøre et valg etter [suppleringsskatteloven § 4-4](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) under forenklet effektiv skattesats Safe Harbour. Valget må gjøres for det første året konsernet har en konsernenhet lokalisert i jurisdiksjonen valget gjelder for, og gjelder for etterfølgende år uavhengig av om det for det enkelte året er valgt forenklet effektiv skattesats Safe Harbour.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-11. Overgangsår
 
@@ -1134,7 +1134,7 @@ c. justere forenklet skatt og forenklet resultat for et kvalifisert refunderbart
 
 (2) [Suppleringsskatteloven § 4-3](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), gjelder ved beregningen av forenklet resultat og forenklet skatt.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-12. Endringer etter årsslutt
 
@@ -1147,7 +1147,7 @@ c. justere forenklet skatt og forenklet resultat for et kvalifisert refunderbart
 a. den forenklede effektive skattesatsen for det tidligere regnskapsåret ikke ville ha vært under 15 prosent om forenklet skatt hadde blitt justert for nettoreduksjonen og for enhver korresponderende effekt for utsatt skatt for det tidligere regnskapsåret, eller
 b. den effektive skattesatsen, jf. [suppleringsskatteloven § 5-2 første ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), for det tidligere regnskapsåret ikke ville ha vært under 15 prosent om justert skatt hadde blitt justert for nettoreduksjonen og for enhver korresponderende effekt for utsatt skatt for det tidligere regnskapsåret.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-13. Fordeling av resultat og skatt mellom konsernenheter
 
@@ -1178,7 +1178,7 @@ b. omfattet skatt som nevnt i [§ 4-1-3](for-2024-03-26-541-forskrift-til-utfyll
 
 (8) Valg etter syvende ledd gjelder ikke for omfattet skatt nevnt i [§ 4-1-3 første ledd](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), når det for hovedenhetens testede jurisdiksjon er gjort et valg om å benytte forenkling for fast driftssted.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-14. Justering for konserninterne transaksjoner
 
@@ -1190,7 +1190,7 @@ b. omfattet skatt som nevnt i [§ 4-1-3](for-2024-03-26-541-forskrift-til-utfyll
 
 (4) Første ledd gjelder også for salg eller annen overføring av eiendeler mellom konsernenheter som er lokalisert i samme testede jurisdiksjon, når utfallet er et tap. Når den aktuelle jurisdiksjonens skatteregler, i stedet for å kreve justering til armlengdepris, ikke gir rett til fradrag for tap, skal det ikke-fradragsberettigede tapet anses å være en justering av internprisen.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-15. Øverste morselskap mv. er en enhet med deltakerfastsetting eller er underlagt regler om fradrag for utbytte
 
@@ -1210,7 +1210,7 @@ b. hele resultatet deles ut som fradragsberettiget utbytte.
 a. for et øverste morselskap som er en enhet med deltakerfastsetting: en eier som beskrevet i [suppleringsskatteloven § 7-1](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) første eller andre ledd, og
 b. for et øverste morselskap som er underlagt regler om fradrag for utbytte: en mottaker som beskrevet i [suppleringsskatteloven § 7-2 første ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md).
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-16. Skattetransparente enheter
 
@@ -1220,7 +1220,7 @@ b. for et øverste morselskap som er underlagt regler om fradrag for utbytte: en
 
 (3) Anses en investeringsenhet eller en forsikringsinvesteringsenhet som en skattetransparent enhet for alle sine eiere, som følge av et valg etter [suppleringsskatteloven § 7-5 første ledd](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), eller etter definisjonen i [§ 3-5-1 andre ledd](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), skal suppleringsskatten for enheten anses å være null for det regnskapsåret.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-17. Testede jurisdiksjoner som ikke kan ha effektiv skattesats Safe Harbour
 
@@ -1230,7 +1230,7 @@ a. statsløse konsernenheter, unntatt som nevnt i § 8-10-16 første og andre le
 b. investeringsenheter og forsikringsinvesteringsenheter, unntatt som nevnt i § 8-10-16 tredje ledd, og
 c. konsernenheter som den rapporterende konsernenheten har valgt å anvende regler om skatt ved utdeling etter [suppleringsskatteloven § 7-3](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) for, og hvor det er en utestående balanse på tilbakeføringskontoen for jurisdiksjonen ved begynnelsen av regnskapsåret.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-18. Kriterier for inntreden og gjeninntreden
 
@@ -1240,7 +1240,7 @@ c. konsernenheter som den rapporterende konsernenheten har valgt å anvende regl
 
 (3) Med berettiget Safe Harbour regel i andre ledd, menes forenklet beregningsmetode Safe Harbour for uvesentlige konsernenheter.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-10-19. Integritetsjusteringer
 
@@ -1263,11 +1263,11 @@ d. én skatt: skatter tas med bare én gang og kun i én jurisdiksjon.
 
 (7) Prinsippet om én kostnad og ett tap og prinsippet om én skatt gjelder ikke når kostnaden, tapet eller skatten omfattes av et valg om forenkling for fast driftssted.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31 des 2026).*
 
 #### § 8-11. Kvalifisert nasjonal suppleringsskatt Safe Harbour
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-11-1. Virkeområde
 
@@ -1288,31 +1288,31 @@ f. jurisdiksjonens regler om kvalifisert nasjonal suppleringsskatt omfatter fell
 
 (5) Denne paragrafen gjelder ikke for konsernenheter og felleskontrollert virksomhet og dens underenheter lokalisert i Norge ved beregning av nasjonal suppleringsskatt i Norge.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-12. Sidestilt regelverk Safe Harbour
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-12-1. Virkemåte
 
 Rapporterende konsernenhet kan velge at suppleringsskatt etter kvalifiserte regler om skatteinkludering og skattefordeling for et regnskapsår settes til null for en jurisdiksjon, dersom det øverste morselskapet i konsernet er lokalisert i en jurisdiksjon som har et regelverk som er godkjent av Inclusive Framework som kvalifisert sidestilt regelverk for det aktuelle regnskapsåret. Valget gjelder også for konsernets eierinteresse i felleskontrollert virksomhet og dens underenheter.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-13. Øverste morselskap Safe Harbour
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-13-1. Virkemåte
 
 Rapporterende konsernenhet kan velge at suppleringsskatt etter en kvalifisert regel om skattefordeling settes til null for det øverste morselskapets jurisdiksjon når det øverste morselskapet er lokalisert i en jurisdiksjon som har et regelverk som er godkjent av Inclusive Framework som kvalifisert regelverk for øverste morselskap for det aktuelle regnskapsåret.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-14. Substansbasert skatteinsentiv Safe Harbour
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-14-1. Hovedregel
 
@@ -1325,19 +1325,19 @@ b. suppleringsskatten som ville ha blitt beregnet for den testede jurisdiksjonen
 
 (3) Når det er gjort et valg om substansbasert skatteinsentiv Safe Harbour, skal justert skatt for konsernenhetene som er lokalisert i jurisdiksjonen, økes med det laveste av kvalifisert skatteinsentivbeløp som er brukt i regnskapsåret, jf. § 8-14-4 og substanstaket for den testede jurisdiksjonen, jf. § 8-14-5.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-14-2. Kvalifiserte skatteinsentiver
 
 Med kvalifisert skatteinsentiv menes et skatteinsentiv som er allment tilgjengelig, så langt det er beregnet på grunnlag av faktisk pådratte kostnader eller på grunnlag av mengde fysiske eiendeler produsert i jurisdiksjonen, herunder antall enheter eller reduserte utslipp. Insentiver som bare er beregnet på grunnlag av kostnader knyttet til inntekt som ikke inngår i justert resultat, og insentiver som er basert på produksjonens verdi, omfattes ikke. Et skatteinsentiv som er basert på kostnader, anses ikke som kvalifisert dersom verdien av skattefordelen ved insentivet overstiger de pådratte kostnadene. Ved vurderingen av om verdien overstiger kostnaden, skal den samlede verdien av alle skatteinsentiver for kostnaden legges til grunn. Med skatteinsentiv menes et insentiv som reduserer en nåværende eller fremtidig forpliktelse for en omfattet skatt i jurisdiksjonen. Insentiver som bare medfører tidfestingsforskjeller, herunder umiddelbar fradragsføring, anses ikke som kvalifiserte skatteinsentiver.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-14-3. Ettårsvalg for kvalifiserte refunderbare skattefradrag eller omsettelige skattefradrag
 
 Rapporterende konsernenhet kan velge å behandle et kvalifisert refunderbart skattefradrag eller et omsettelig skattefradrag helt eller delvis som et kvalifisert skatteinsentiv dersom dette også er et kvalifisert skatteinsentiv, jf. § 8-14-2. Valget er et ettårsvalg.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-14-4. Kvalifisert skatteinsentivbeløp som er brukt i regnskapsåret
 
@@ -1347,7 +1347,7 @@ a. reduksjonen i skatteforpliktelsen knyttet til omfattede skatter i regnskapså
 b. økt fradrag eller superfradrag krevd i regnskapsåret multiplisert med den lovbestemte skattesatsen, eller
 c. fritatt inntekt knyttet til kvalifiserende kostnader multiplisert med den lovbestemte skattesatsen, eller, dersom insentivet innebærer bruk av en fordelaktig skattesats på en inntekt knyttet til kvalifiserende kostnader, den aktuelle inntekten multiplisert med differansen mellom den lovbestemte og den fordelaktige skattesatsen.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-14-5. Substanstak
 
@@ -1360,11 +1360,11 @@ b. dersom konsernet gjør et femårsvalg for jurisdiksjonen, 1 prosent av bokfø
 
 (2) Opphever en rapporterende konsernenhet et valg om å bruke beregningen nevnt i første ledd bokstav b, skal avskrivningen for en kvalifiserende fysisk eiendel utelates ved bruk av første ledd bokstav a dersom den bokførte verdien av den eiendelen var tatt med i substanstaket et tidligere regnskapsår under substansbasert skatteinsentiv Safe Harbour.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-15. Forenklet beregningsmetode Safe Harbour
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-15-1. Forenklet beregningsmetode
 
@@ -1374,11 +1374,11 @@ a. justert overskudd i jurisdiksjonen er likt eller mindre enn det substansbaser
 b. gjennomsnittlig samlet inntekt i jurisdiksjonen er mindre enn 10 millioner euro og gjennomsnittlig samlet resultat er mindre enn 1 million euro, beregnet etter [suppleringsskatteloven § 5-5](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), eller
 c. den effektive skattesatsen beregnet etter [suppleringsskatteloven § 5-2](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), er minst 15 prosent.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-15-2. Særlig om uvesentlige konsernenheter
 
-(1) Ved vurderingen av om vilkårene i § 8-15-1 er oppfylt, kan det gjøres forenklede beregninger for uvesentlige konsernenheter. Som uvesentlige konsernenheter regnes enheter, herunder faste driftssteder, som er del av et konsern i samsvar med [§ 1-5-1 første ledd bokstav a nr. 1](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), men som er utelatt fra konsernregnskapet utelukkende på grunn av størrelse eller vesentlighetsgrunner. Et fast driftssted er kun uvesentlig dersom hovedenheten er en uvesentlig konsernenhet. Konsernregnskapet må være gjenstand for ekstern revisjon, og oppfylle kravene i [§ 1-5-1 andre ledd bokstav d nr. 1](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) eller [3](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md). For enheter som har en samlet inntekt på mer enn 50 millioner euro, kreves det i tillegg at enhetens regnskap er utarbeidet etter et akseptert eller autorisert regnskapsspråk.
+(1) Ved vurderingen av om vilkårene i [§ 8-15-1](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) er oppfylt, kan det gjøres forenklede beregninger for uvesentlige konsernenheter. Som uvesentlige konsernenheter regnes enheter, herunder faste driftssteder, som er del av et konsern i samsvar med [§ 1-5-1 første ledd bokstav a nr. 1](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md), men som er utelatt fra konsernregnskapet utelukkende på grunn av størrelse eller vesentlighetsgrunner. Et fast driftssted er kun uvesentlig dersom hovedenheten er en uvesentlig konsernenhet. Konsernregnskapet må være gjenstand for ekstern revisjon, og oppfylle kravene i [§ 1-5-1 andre ledd bokstav d nr. 1](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) eller [3](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md). For enheter som har en samlet inntekt på mer enn 50 millioner euro, kreves det i tillegg at enhetens regnskap er utarbeidet etter et akseptert eller autorisert regnskapsspråk.
 
 (2) De forenklede beregningene innebærer at de uvesentlige konsernenhetenes justerte overskudd, samlede inntekt og samlede resultat skal utgjøre den totale inntekten beregnet i samsvar med det aktuelle land-for-land-rapporteringsregelverket. De uvesentlige konsernenhetenes justerte skatter skal tilsvare påløpt inntektsskatt beregnet i samsvar med det aktuelle land-for-land-rapporteringsregelverket.
 
@@ -1386,15 +1386,15 @@ c. den effektive skattesatsen beregnet etter [suppleringsskatteloven § 5-2](../
 
 (4) Den rapporterende konsernenheten velger årlig om den forenklede beregningsmetoden for uvesentlige konsernenheter skal brukes. Valget gjøres for den enkelte uvesentlige konsernenheten.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ### C. Safe Harbour-regler med tidsbegrensning
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20. Land-for-land-rapportering Safe Harbour
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-1. Generelt
 
@@ -1432,7 +1432,7 @@ g. *resultat før skattekostnad:* konsernets resultat før skattekostnad i en ju
 
 (6) For beregninger etter første ledd bokstav a, skal total inntekt og resultat før skattekostnad for enheter holdt for salg, legges til ved beregningen for den testede jurisdiksjonen hvor enheten er lokalisert. For beregninger etter første ledd bokstav c, skal lønnskostnader og fysiske eiendeler for enheter som ikke er del av konsernet etter regelverket for land-for-land-rapportering, eller ikke er en konsernenhet under [suppleringsskatteloven](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), unntas fra beregningen i begge jurisdiksjoner. Det samme gjelder for konsernenheter som er lokalisert i ulike jurisdiksjoner etter [suppleringsskatteloven](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) og regelverket om land-for-land-rapportering.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-2. Effekter av oppkjøpsmetoden
 
@@ -1441,7 +1441,7 @@ Dersom effekter av oppkjøpsmetoden i det kvalifiserte regnskapet for en konsern
 a. konsernet ikke har levert land-for-land-rapport for et regnskapsår som starter etter 31. desember 2022, uten at effekter av oppkjøpsmetoden var medregnet, med mindre en endring i det kvalifiserte regnskapet var påkrevd som følge av offentlige reguleringer, og
 b. en eventuell reduksjon av konsernenhetens resultat som skyldes nedskriving av forretningsverdi knyttet til transaksjoner etter 30. november 2021, legges til i posten resultat før skattekostnad ved vurderingen av om vilkårene i § 8-20-1 første ledd bokstav b er oppfylt. Dersom utsatt skatt eller skattefordel knyttet til nedskrivingen ikke er regnskapsført, skal tilsvarende legges til ved vurderingen av om vilkårene i § 8-20-1 første ledd bokstav c er oppfylt. Tilsvarende skal den legges til ved vurderingen om § 8-20-1 første ledd bokstav b er oppfylt, men bare hvis regnskapet ikke også har en reversering av utsatt skatteforpliktelse, innregning eller økning av en utsatt skattefordel knyttet til nedskrivning av forretningsverdien.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-3. Hybride arbitrasjearrangementer
 
@@ -1476,13 +1476,13 @@ a. endret eller overført,
 b. utøvelsen av rettigheter eller plikter er forskjellig fra de som gjaldt før 18. desember 2023, eller
 c. den regnskapsmessige behandlingen av avtalen eller mellomværendet er endret.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-4. Felleskontrollert virksomhet
 
 Reglene om land-for-land-rapportering Safe Harbour gjelder også for felleskontrollert virksomhet og dens underenheter som om de var konsernenheter i et separat konsern. Resultat før skattekostnad og total inntekt for slike enheter utgjør det som fremgår av deres kvalifiserte regnskap.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-5. Øverste morselskap er en enhet med deltakerfastsetting eller omfattet av regler om fradrag for utbytte
 
@@ -1495,7 +1495,7 @@ Reglene om land-for-land-rapportering Safe Harbour gjelder også for felleskontr
 a. for et øverste morselskap med deltakerfastsetting: en eier som beskrevet i [suppleringsskatteloven § 7-1 første ledd bokstav a](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) til c,
 b. for et øverste morselskap som er underlagt regler om fradrag for utbytte: en eier som beskrevet i [suppleringsskatteloven § 7-2 første ledd bokstav a](../lover/lov-2024-01-12-1-suppleringsskatteloven.md) til e.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-6. Investeringsenheter og forsikringsinvesteringsenheter
 
@@ -1509,7 +1509,7 @@ c. resultat før skattekostnad og total inntekt, og tilknyttede skatter, skal ku
 
 (3) Første og andre ledd gjelder også for forsikringsinvesteringsenheter.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-7. Netto urealiserte tap basert på regnskapsføring til virkelig verdi
 
@@ -1517,7 +1517,7 @@ c. resultat før skattekostnad og total inntekt, og tilknyttede skatter, skal ku
 
 (2) Med netto urealisert tap basert på regnskapsføring til virkelig verdi menes summen av alle tap, redusert med eventuelle gevinster, som skyldes endringer i virkelig verdi av eierinteresser, med unntak for porteføljeinvesteringer.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-8. Unntak
 
@@ -1528,20 +1528,20 @@ b. sammensluttede konsern hvor en enkelt kvalifisert land-for-land-rapport ikke 
 c. jurisdiksjoner med konsernenheter som har valgt å være del av et anerkjent system med skatt ved utdeling etter [suppleringsskatteloven § 7-3](../lover/lov-2024-01-12-1-suppleringsskatteloven.md),
 d. jurisdiksjoner hvor konsernet ikke har benyttet seg av land-for-land-rapportering Safe Harbour for tidligere regnskapsår konsernet var omfattet av suppleringsskatteregler der, med mindre konsernet ikke hadde konsernenheter i jurisdiksjonen de foregående regnskapsårene. Tilsvarende gjelder dersom konsernet ikke kvalifiserer for land-for-land-rapportering Safe Harbour i jurisdiksjonen for tidligere regnskapsår.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 #### § 8-20-9. Konsern som ikke har plikt til å levere land-for-land-rapport
 
-Konsern som omfattes av [suppleringsskatteloven](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), men ikke plikter å levere land-for-land-rapport, kan benytte seg av reglene i § 8-20-1 til § 8-20-8 ved å gi relevante opplysninger på samme vilkår i sin melding for suppleringsskatt. Med samme vilkår menes beløp som ville ha vært rapportert i en kvalifisert land-for-land-rapport dersom konsernet hadde vært forpliktet til å levere land-for-land-rapport i samsvar med kravene i det øverste morselskapets jurisdiksjon. Dersom det øverste morselskapets jurisdiksjon ikke har regler om land-for-land-rapportering, skal beløpene beregnes basert på kravene som følger av den endelige rapporten om BEPS-handlingsplanens tiltak 13.
+Konsern som omfattes av [suppleringsskatteloven](../lover/lov-2024-01-12-1-suppleringsskatteloven.md), men ikke plikter å levere land-for-land-rapport, kan benytte seg av reglene i [§ 8-20-1](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) til [§ 8-20-8](for-2024-03-26-541-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) ved å gi relevante opplysninger på samme vilkår i sin melding for suppleringsskatt. Med samme vilkår menes beløp som ville ha vært rapportert i en kvalifisert land-for-land-rapport dersom konsernet hadde vært forpliktet til å levere land-for-land-rapport i samsvar med kravene i det øverste morselskapets jurisdiksjon. Dersom det øverste morselskapets jurisdiksjon ikke har regler om land-for-land-rapportering, skal beløpene beregnes basert på kravene som følger av den endelige rapporten om BEPS-handlingsplanens tiltak 13.
 
-*Tilføyd ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
+*Tilføyd ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).*
 
 ## Kapittel 9. Ikrafttredelse
 
-*Endret ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (tidligere kapittel 8).*
+*Endret ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (tidligere kapittel 8).*
 
 ### § 9-1. Ikrafttredelse
 
 Forskriften trer i kraft straks. Forskriften får virkning fra og med inntektsåret 2024, for regnskapsår som begynner etter 31. desember 2023.
 
-*Endret ved forskrift [21 des 2026 nr. 3194](https://lovdata.no/forskrift/2026-12-21-3194) (tidligere § 8-1).*
+*Endret ved forskrift [21 des 2026 nr. 3194](for-2026-12-21-3194-forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomforing-mv-av-suppleringsskatteloven.md) (tidligere § 8-1).*

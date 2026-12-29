@@ -16,7 +16,7 @@ Det er forbudt for norske fartøy å fiske og lande kolmule i 2027.
 
 ## § 2. Totalkvote
 
-Uten hinder av forbudet i [§ 1](https://lovdata.no/forskrift/2026-12-22-3201/§1) kan norske fartøy med adgang til å delta, fiske og lande inntil 296 173 tonn kolmule i Norges territorialfarvann og økonomiske sone, fiskerisonen ved Jan Mayen, fiskevernsonen ved Svalbard og i internasjonalt farvann. Av dette kvantum avsettes 30 tonn til forskningskvote.
+Uten hinder av forbudet i [§ 1](for-2026-12-22-3201-forskrift-om-regulering-av-fisket-etter-kolmule-i-2027.md) kan norske fartøy med adgang til å delta, fiske og lande inntil 296 173 tonn kolmule i Norges territorialfarvann og økonomiske sone, fiskerisonen ved Jan Mayen, fiskevernsonen ved Svalbard og i internasjonalt farvann. Av dette kvantum avsettes 30 tonn til forskningskvote.
 
 Av totalkvoten kan inntil 186 233 tonn fiskes i Færøyenes fiskerisone.
 
@@ -64,13 +64,13 @@ Kvoten og kvotefleksibilitetsgrunnlaget til det enkelte fartøy beregnes ved å 
 
 ## § 9. Kvotefleksibilitet over årsskiftet på fartøynivå
 
-Fartøy med kolmuletråltillatelse, pelagisk tråltillatelse eller nordsjøtråltillatelse kan overfiske kvoten tildelt etter [§ 6](https://lovdata.no/forskrift/2026-12-22-3201/§6) og [§ 7](https://lovdata.no/forskrift/2026-12-22-3201/§7) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten i 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
+Fartøy med kolmuletråltillatelse, pelagisk tråltillatelse eller nordsjøtråltillatelse kan overfiske kvoten tildelt etter [§ 6](for-2026-12-22-3201-forskrift-om-regulering-av-fisket-etter-kolmule-i-2027.md) og [§ 7](for-2026-12-22-3201-forskrift-om-regulering-av-fisket-etter-kolmule-i-2027.md) med inntil 10 % i 2027. Fartøy som benytter denne adgangen vil bli belastet et tilsvarende kvantum for kvoteåret 2028. Dersom kvoten ikke er oppfisket ved utløpet av 2027, godskrives inntil 10 % av denne kvoten i 2028. Fartøy som benyttet adgangen i 2026 blir belastet eller godskrevet et tilsvarende kvantum for kvoteåret 2027.
 
 Fartøy som i 2027 benytter slumpfiskeordningen i henhold til [forskrift 4. mars 2005 nr. 193 om strukturkvoteordning mv. for havfiskeflåten § 15](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), kan ikke benytte adgangen til kvotefleksibilitet på fartøynivå.
 
 ## § 10. Partråling
 
-Uten hinder av forbudene i [§ 11](https://lovdata.no/forskrift/2026-12-22-3201/§11) og [§ 12](https://lovdata.no/forskrift/2026-12-22-3201/§12) kan fartøy med pelagisk tråltillatelse eller nordsjøtråltillatelse som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
+Uten hinder av forbudene i [§ 11](for-2026-12-22-3201-forskrift-om-regulering-av-fisket-etter-kolmule-i-2027.md) og [§ 12](for-2026-12-22-3201-forskrift-om-regulering-av-fisket-etter-kolmule-i-2027.md) kan fartøy med pelagisk tråltillatelse eller nordsjøtråltillatelse som partråler på følgende vilkår fordele kvantumet ved landing, uavhengig av hvilket fartøy som fører fangsten:
 
 a. Fartøyene må være skriftlig påmeldt som partrållag til Norges Sildesalgslag før fisket tar til.
 b. Fartøyene i partrållaget må fiske med samme redskap, og to fartøy kan dra med inntil 2 wire i hver sin vinge av trålredskapet. Det er ikke tillatt å nytte tråldører under partråling.
