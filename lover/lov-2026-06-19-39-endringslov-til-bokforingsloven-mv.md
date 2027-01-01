@@ -15,37 +15,11 @@
 
 I [lov 19. november 2004 nr. 73 om bokføring](lov-2004-11-19-73-bokforingsloven.md) gjøres følgende endringer:
 
-[§ 3](lov-2004-11-19-73-bokforingsloven.md) skal lyde:
-
-**§ 3. Definisjoner**
-
-I denne lov menes med
-
-1. pliktig regnskapsrapportering: årsregnskap og annen rapportering av historiske regnskapsopplysninger til eksterne parter, gitt i skriftlig form til fastsatt tidspunkt og med et forhåndsdefinert innhold, og som er fastsatt i eller med hjemmel i lov. Departementet fastsetter i forskrift hva som er pliktig regnskapsrapportering etter denne loven.
-2. elektronisk regnskapssystem: programvare eller digitale tjenester som muliggjør produksjon av pliktig regnskapsrapportering, spesifikasjoner og automatisert behandling av elektronisk faktura, og som er innrettet slik at opplysningsplikten kan ivaretas.
-3. elektronisk faktura: et salgsdokument som kan utstedes, sendes og mottas i et strukturert, elektronisk format, som er egnet for automatisert behandling i regnskapssystemet.
+– – –
 
 [§ 7](lov-2004-11-19-73-bokforingsloven.md) nytt fjerde ledd skal lyde:
 
 Bokføring skal skje i et elektronisk regnskapssystem, med mindre departementet i forskrift eller enkeltvedtak har bestemt noe annet. Departementet kan i forskrift fastsette nærmere krav til elektroniske regnskapssystemer.
-
-[§ 10 annet ledd](lov-2004-11-19-73-bokforingsloven.md) skal lyde:
-
-Dokumentasjon for salg av varer og tjenester til andre bokføringspliktige skal utstedes i elektronisk fakturaformat, jf. [§ 3 nr. 3](lov-2004-11-19-73-bokforingsloven.md). Dokumentasjon for kjøp av varer og tjenester fra andre bokføringspliktige skal tilsvarende mottas i elektronisk fakturaformat.
-
-[§ 10 annet](lov-2004-11-19-73-bokforingsloven.md) og [tredje ledd](lov-2004-11-19-73-bokforingsloven.md) blir tredje og nytt fjerde ledd.
-
-[§ 10 fjerde ledd](lov-2004-11-19-73-bokforingsloven.md) skal lyde:
-
-Departementet kan i forskrift fastsette ytterligere krav til dokumentasjonens format og kan i forskrift eller enkeltvedtak gjøre unntak fra kravene i annet ledd om elektronisk fakturaformat.
-
-[§ 11 første ledd første punktum](lov-2004-11-19-73-bokforingsloven.md) skal lyde:
-
-Ved utarbeidelse av årsregnskap og næringsspesifikasjon skal det foreligge dokumentasjon for alle balanseposter med mindre de er ubetydelige.
-
-[§ 13 annet ledd](lov-2004-11-19-73-bokforingsloven.md) skal lyde:
-
-Regnskapsmateriale som nevnt i første ledd nr. 1 til 4 skal oppbevares i Norge i fem år etter regnskapsårets slutt. Regnskapsmateriale som nevnt i første ledd nr. 5 til 8 skal oppbevares i Norge i tre år og seks måneder etter regnskapsårets slutt. Originalt regnskapsmateriale kan erstattes ved overføring av regnskapsinformasjon til andre media hvis muligheten til å etterprøve pliktig regnskapsrapportering i regnskapsmaterialets oppbevaringstid ikke svekkes. Elektronisk faktura, jf. [§ 3 nr. 3](lov-2004-11-19-73-bokforingsloven.md), skal likevel oppbevares i sitt opprinnelige format. Departementet kan i forskrift fastsette nærmere krav til oppbevaringsmedier.
 
 – – –
 

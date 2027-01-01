@@ -6,8 +6,8 @@
 - **Departement:** Arbeids- og inkluderingsdepartementet
 - **Kunngjort:** 2020-11-06 11:50
 - **I kraft fra:** 2021-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 12.06.2026 nr. 22 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 12.06.2026 nr. 23 fra 2027-01-01
 - **Rettsområde:** Pensjons- og trygderett; Utlendingsrett
 - **Endrer:** lov 04.07.2003 nr. 80
 - **Siste rettelse:** 2022-03-10 (tegnsetting i lister tilpasset universell utforming)
@@ -220,15 +220,15 @@ Deltagere i introduksjonsprogram skal ha én samlet integreringsplan for deltage
 
 *Endret ved lov [20 juni 2025 nr. 35](lov-2025-06-20-35-endringslov-til-integreringsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1102](https://lovdata.no/forskrift/2025-06-20-1102)).*
 
-### § 16. Integreringskontrakt
+### § 16. Integreringserklæring
 
-Kommunen og deltageren skal inngå en integreringskontrakt samtidig som det utarbeides en integreringsplan etter [§ 15](lov-2020-11-06-127-integreringsloven.md). Kontrakten skal angi kommunens og deltagerens gjensidige forpliktelser.
+Deltageren skal signere en integreringserklæring i forbindelse med at det utarbeides en integreringsplan etter [§ 15](lov-2020-11-06-127-integreringsloven.md).
 
-Kommunen skal i kontrakten forplikte seg til å tilby introduksjonsprogram og opplæring i norsk og samfunnskunnskap etter [kapittel 4](lov-2020-11-06-127-integreringsloven.md) og [6](lov-2020-11-06-127-integreringsloven.md), slik at deltageren kan oppfylle sitt sluttmål etter [§§ 13](lov-2020-11-06-127-integreringsloven.md) eller [14](lov-2020-11-06-127-integreringsloven.md) og sitt norskmål etter [§ 31](lov-2020-11-06-127-integreringsloven.md).
+Integreringserklæringen skal angi deltagerens forpliktelser som deltager i introduksjonsprogrammet, og sentrale plikter og rettigheter som gjelder for personer som bor i Norge.
 
-Deltageren skal i kontrakten forplikte seg til å følge opp målene og elementene som er fastsatt i integreringsplanen, jf. [§ 15](lov-2020-11-06-127-integreringsloven.md).
+Departementet kan gi forskrift om innholdet i integreringserklæringen.
 
-*Endret ved lov [20 juni 2025 nr. 35](lov-2025-06-20-35-endringslov-til-integreringsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1102](https://lovdata.no/forskrift/2025-06-20-1102)). **Endres** ved lov [12 juni 2026 nr. 23](lov-2026-06-12-23-endringslov-til-integreringsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2188](https://lovdata.no/forskrift/2026-10-30-2188)).*
+*Endret ved lover [20 juni 2025 nr. 35](lov-2025-06-20-35-endringslov-til-integreringsloven-mv.md) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1102](https://lovdata.no/forskrift/2025-06-20-1102)), [12 juni 2026 nr. 23](lov-2026-06-12-23-endringslov-til-integreringsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2188](https://lovdata.no/forskrift/2026-10-30-2188)).*
 
 ### § 17. Fravær og permisjoner
 

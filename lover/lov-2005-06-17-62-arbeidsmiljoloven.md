@@ -6,8 +6,8 @@
 - **Departement:** Arbeids- og inkluderingsdepartementet
 - **Kunngjort:** 2005-06-17
 - **I kraft fra:** 2006-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 33 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Arbeidsrett > Ansettelse. Avskjed. Oppsigelse; Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Arbeidsmiljø; Arbeidsrett > Arbeidstvister; Arbeidsrett > Likestilling og diskriminering; Arbeidsrett > Offentlige tjenestemenn; Arbeidsrett > Tariffavtaler; HMS og beredskaps- og sikkerhetsrett > Helse, miljø og sikkerhet
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg XVIII.
 - **Endrer:** lov 04.02.1977 nr. 4
@@ -1256,9 +1256,9 @@ Arbeidsgiver skal informere arbeidstakerne om ledige stillinger i virksomheten. 
 
 (7) Reglene i denne paragraf gjelder tilsvarende for arbeidstaker som er sagt opp i forbindelse med at virksomheten går konkurs. Dette gjelder bare når virksomheten fortsetter eller gjenopptas og den under hensyn til sted, art, omfang og lignende må anses som en fortsettelse av den opprinnelige virksomhet.
 
-(8) Sjette ledd gjelder ikke ved konkurs, offentlig skifte av insolvent dødsbo eller ved overdragelse av virksomhet etter at det er åpnet gjeldsforhandlinger.
+(8) Sjette ledd gjelder ikke ved konkurs, offentlig skifte av insolvent dødsbo eller ved overdragelse av virksomhet etter at det er åpnet rekonstruksjonsforhandling.
 
-*Endret ved lover [21 des 2005 nr. 121](https://lovdata.no/lov/2005-12-21-121) (ikr. 1 jan 2006), [22 juni 2018 nr. 46](https://lovdata.no/lov/2018-06-22-46) (ikr. 1 jan 2019 iflg. [res. 22 juni 2018 nr. 944](https://lovdata.no/forskrift/2018-06-22-944)), [18 juni 2021 nr. 93](https://lovdata.no/lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](https://lovdata.no/forskrift/2021-06-18-1973)), [17 mars 2023 nr. 3](https://lovdata.no/lov/2023-03-17-3) (i kraft 1 jan 2024 iflg. [res. 17 mars 2023 nr. 341](https://lovdata.no/forskrift/2023-03-17-341)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [21 des 2005 nr. 121](https://lovdata.no/lov/2005-12-21-121) (ikr. 1 jan 2006), [22 juni 2018 nr. 46](https://lovdata.no/lov/2018-06-22-46) (ikr. 1 jan 2019 iflg. [res. 22 juni 2018 nr. 944](https://lovdata.no/forskrift/2018-06-22-944)), [18 juni 2021 nr. 93](https://lovdata.no/lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](https://lovdata.no/forskrift/2021-06-18-1973)), [17 mars 2023 nr. 3](https://lovdata.no/lov/2023-03-17-3) (i kraft 1 jan 2024 iflg. [res. 17 mars 2023 nr. 341](https://lovdata.no/forskrift/2023-03-17-341)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 14-3. Fortrinnsrett for deltidsansatte
 

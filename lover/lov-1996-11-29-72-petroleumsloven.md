@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1996-11-29-72
 - **Departement:** Energidepartementet
 - **I kraft fra:** 1997-07-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 20.06.2025 nr. 109 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Energirett > Petroleumsvirksomhet; EU/EØS-rett > Energi; Næringsrett > Industri
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IV nr. 12 (direktiv 94/22/EF), nr. 23 (direktiv 2009/73/EF).
 - **Siste rettelse:** 2024-01-01 (ansvarlig departement)
@@ -441,9 +441,9 @@ Ved pantsettelse av en andel i en tillatelse etter [§ 6-2](lov-1996-11-29-72-pe
 
 Departementet skal gi panthaver skriftlig varsel om tilbakekall eller oppgivelse av en tillatelse eller av en andel i denne med meddelelse om at panteretten bortfaller dersom tvangssalg ikke begjæres uten unødig opphold. Er tvangssalg begjært i rett tid, kan det ikke meddeles ny tillatelse i strid med panthavers rett.
 
-Panterett som nevnt i første ledd, kan ikke overdras eller pantsettes uten departementets samtykke. Den kan heller ikke uten slikt samtykke være gjenstand for utlegg, arrest eller gjeldsforhandling eller inngå i panthavers konkursbo.
+Panterett som nevnt i første ledd, kan ikke overdras eller pantsettes uten departementets samtykke. Den kan heller ikke uten slikt samtykke være gjenstand for utlegg, arrest eller rekonstruksjonsforhandling eller inngå i panthavers konkursbo.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Kapittel 7. Erstatningsansvar for forurensningsskade
 
@@ -573,7 +573,7 @@ Krav fastsatt av nemnden eller av klageinstansen er tvangsgrunnlag for utlegg et
 
 Ved oversittelse av fristen i annet ledd kan klageinstansen etter reglene i [forvaltningsloven § 31](lov-1967-02-10-forvaltningsloven.md) vedta at tingretten tar saken til behandling. Vedtak om fristoversittelsen kan ankes til tingretten.
 
-*Endret ved [lover 14 des 2001 nr. 98](https://lovdata.no/lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](https://lovdata.no/forskrift/2001-12-14-1416)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved [lover 14 des 2001 nr. 98](https://lovdata.no/lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](https://lovdata.no/forskrift/2001-12-14-1416)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 ## Kapittel 9. Særskilte krav til sikkerhet
 
@@ -737,9 +737,9 @@ Ved alvorlig overtredelse eller gjentatte overtredelser av denne lov, forskrifte
 
 Hvis det i en søknad om tillatelse er gitt uriktige opplysninger eller opplysninger av betydning er tilbakeholdt og det må antas at tillatelse ikke ville ha vært gitt om riktige eller fullstendige opplysninger hadde foreligget, kan tillatelsen tilbakekalles overfor vedkommende rettighetshaver.
 
-En tillatelse kan tilbakekalles dersom den sikkerhet rettighetshaver plikter å stille etter [§ 10-7](lov-1996-11-29-72-petroleumsloven.md) er vesentlig svekket, eller dersom selskapet eller annen sammenslutning som innehar tillatelsen oppløses eller tas under akkord- eller konkursbehandling.
+En tillatelse kan tilbakekalles dersom den sikkerhet rettighetshaver plikter å stille etter [§ 10-7](lov-1996-11-29-72-petroleumsloven.md), er vesentlig svekket, eller dersom selskapet eller annen sammenslutning som innehar tillatelsen, oppløses eller det åpnes rekonstruksjonsforhandling eller konkurs.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 10-14. Følgene av tilbakekall, oppgivelse av rettigheter eller bortfall av andre grunner
 
@@ -811,9 +811,9 @@ Midler til driften av selskapet bevilges av staten.
 
 Staten er direkte ansvarlig for de forpliktelser selskapet pådrar seg ved kontrakt eller på annen måte. Krav mot staten skal rettes til selskapet.
 
-Konkurs og gjeldsforhandling etter [lov 8. juni 1984 nr. 58](lov-1984-06-08-58-konkursloven.md) om gjeldsforhandling og konkurs (konkursloven) kan ikke åpnes i selskapet.
+Konkurs og rekonstruksjonsforhandling etter [lov 8. juni 1984 nr. 58 om rekonstruksjonsforhandling og konkurs](lov-1984-06-08-58-konkursloven.md) kan ikke åpnes i selskapet.
 
-*Tilføyd ved [lov 18 mai 2001 nr. 23](https://lovdata.no/lov/2001-05-18-23) (ikr. 17 juni 2001 iflg. [vedtak 15 juni 2001 nr. 636](https://lovdata.no/forskrift/2001-06-15-636)), endret ved [lov 20 des 2002 nr. 88](https://lovdata.no/lov/2002-12-20-88) (ikr. 1 jan 2003 iflg. [res. 20 des 2002 nr. 1697](https://lovdata.no/forskrift/2002-12-20-1697)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Tilføyd ved [lov 18 mai 2001 nr. 23](https://lovdata.no/lov/2001-05-18-23) (ikr. 17 juni 2001 iflg. [vedtak 15 juni 2001 nr. 636](https://lovdata.no/forskrift/2001-06-15-636)), endret ved lover [20 des 2002 nr. 88](https://lovdata.no/lov/2002-12-20-88) (ikr. 1 jan 2003 iflg. [res. 20 des 2002 nr. 1697](https://lovdata.no/forskrift/2002-12-20-1697)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 11-4. Låneopptak m.v.
 

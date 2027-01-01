@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/2003-12-12-108
 - **Departement:** Finansdepartementet
 - **I kraft fra:** 2004-01-01
-- **Siste endring i kraft:** 2022-06-15
-- **Sist endret ved:** lov 10.06.2022 nr. 39 fra 2022-06-15
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 21.12.2026 nr. 96 fra 2027-01-01
 - **Rettsområde:** Forvaltnings- og kommunalrett > Kommuner og fylkeskommuner; Skatte- og avgiftsrett > Merverdiavgift
 - **Endrer:** lov 17.02.1995 nr. 9
 - **Siste rettelse:** 2021-08-26 (faglige fotnoter fjernet, UU-tilpasset)
@@ -79,25 +79,13 @@ Krav om kompensasjon medtas i oppgaven for den periode beløpet er registrert i 
 
 *Opphevet ved [lov 27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)).*
 
-## § 9. Krav på kompensasjon
+## § 9. (Opphevet)
 
-Dersom skattemeldingen mottas etter utløpet av leveringsfristen skal kravet avvises. Med de begrensninger som følger av [§ 10](lov-2003-12-12-108-merverdiavgiftskompensasjonsloven.md) kan kravet tas med i skattemeldingen for en senere periode.
+*Endret ved [lover 10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), opphevet ved lov [21 des 2026 nr. 96](lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md) (i kraft 1 jan 2027).*
 
-*Endret ved [lover 10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)). **Oppheves** ved lov [21 des 2026 nr. 96](lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md) (i kraft 1 jan 2027).*
+## § 10. (Opphevet)
 
-## § 10. Foreldelse
-
-Foreldelsesfristen for krav om kompensasjon er sammenfallende med fristen for å sende inn skattemelding for sjette periode påfølgende år.
-
-For virksomheter som nevnt i [§ 2](lov-2003-12-12-108-merverdiavgiftskompensasjonsloven.md) bokstav a er foreldelsesfristen sammenfallende med fristen for å sende inn skattemelding for neste periode.
-
-Foreldelsesfristen etter første og annet ledd begynner å løpe den datoen kompensasjonsbeløpet er eller skulle ha vært registrert i regnskapssystemet etter bestemmelsene i [§ 6](lov-2003-12-12-108-merverdiavgiftskompensasjonsloven.md) annet ledd.
-
-Foreldelse avbrytes kun ved innsendelse av skattemelding for merverdiavgiftskompensasjon etter bestemmelsene i [skatteforvaltningsloven](lov-2016-05-27-14-skatteforvaltningsloven.md).
-
-Departementet kan i forskrift gi regler om avvikende foreldelsesfrist for enkelte situasjoner.
-
-*Endret ved [lover 25 juni 2004 nr. 42](https://lovdata.no/lov/2004-06-25-42), [10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [14 des 2007 nr. 108](https://lovdata.no/lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](https://lovdata.no/lov/2020-06-23-104). **Oppheves** ved lov [21 des 2026 nr. 96](lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md) (i kraft 1 jan 2027).*
+*Endret ved [lover 25 juni 2004 nr. 42](https://lovdata.no/lov/2004-06-25-42), [10 des 2004 nr. 77](lov-2004-12-10-77-endringslov-til-skatte-og-avgiftslovgivningen-mv.md) (ikr. 1 jan 2005), [14 des 2007 nr. 108](https://lovdata.no/lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov-2016-05-27-14-skatteforvaltningsloven.md) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](https://lovdata.no/forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](https://lovdata.no/lov/2020-06-23-104), opphevet ved lov [21 des 2026 nr. 96](lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md) (i kraft 1 jan 2027).*
 
 ## § 11. (Opphevet)
 

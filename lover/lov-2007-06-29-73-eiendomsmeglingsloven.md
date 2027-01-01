@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2007-06-29
 - **I kraft fra:** 2008-01-01, 2011-07-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 20.06.2025 nr. 106 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 41 fra 2027-01-01
 - **Rettsområde:** Fast eiendoms rettsforhold > Eiendomsmegling
 - **Endrer:** lov 16.06.1989 nr. 53
 - **Siste rettelse:** 2021-08-19 (faglige fotnoter fjernet, UU-tilpasset)
@@ -493,11 +493,11 @@ Oppdragstakeren kan ikke binde oppdragsgiveren overfor en tredjeperson uten sær
 3. utferdigelse av konsesjonssøknad og andre søknader, erklæringer e.l. og
 4. gjennomføringen av det økonomiske oppgjøret.
 
-(2) Oppdragstakere som bistår med oppgaver som nevnt i første ledd nr. 1, 2 eller 4 er etter [lov 12. desember 1975 nr. 59 om dokumentavgift](lov-1975-12-12-59-dokumentavgiftsloven.md), [lov 6. juni 2003 nr. 39 om burettslag](https://lovdata.no/lov/2003-06-06-39) og [lov 7. juni 1935 nr. 2 om tinglysing](lov-1935-06-07-2-tinglysingsloven.md), ansvarlig for at avgifter, gebyrer og renter knyttet til tinglysing av skjøte og andre dokumenter som har sammenheng med salget, blir betalt.
+(2) Oppdragstakere som bistår med oppgaver som nevnt i første ledd nr. 1, 2 eller 4 er etter [særavgiftsloven kapittel 21](lov-2026-06-19-41-saeravgiftsloven.md), [lov 6. juni 2003 nr. 39 om burettslag](https://lovdata.no/lov/2003-06-06-39) og [lov 7. juni 1935 nr. 2 om tinglysing](lov-1935-06-07-2-tinglysingsloven.md), ansvarlig for at avgifter, gebyrer og renter knyttet til tinglysing av skjøte og andre dokumenter som har sammenheng med salget, blir betalt.
 
 (3) Oppdragstakere som forestår oppgjør, skal sørge for at kjøperen har fått rettsvern for sitt erverv før kjøpesummen disponeres på vegne av selgeren. Departementet kan gi nærmere regler i forskrift om gjennomføring av det økonomiske oppgjøret, herunder unntak fra regelen i første punktum.
 
-*Endret ved lover [11 apr 2014 nr. 12](https://lovdata.no/lov/2014-04-11-12) (ikr. 1 juli 2014 iflg. [res. 11 apr 2014 nr. 547](https://lovdata.no/forskrift/2014-04-11-547)), [4 des 2015 nr. 96](https://lovdata.no/lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](https://lovdata.no/forskrift/2015-12-04-1399)), [10 april 2025 nr. 10](https://lovdata.no/lov/2025-04-10-10) (i kraft 1 juli 2025 iflg. [res. 10 juni 2025 nr. 987](https://lovdata.no/forskrift/2025-06-10-987), tidligere § 6-9). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
+*Endret ved lover [11 apr 2014 nr. 12](https://lovdata.no/lov/2014-04-11-12) (ikr. 1 juli 2014 iflg. [res. 11 apr 2014 nr. 547](https://lovdata.no/forskrift/2014-04-11-547)), [4 des 2015 nr. 96](https://lovdata.no/lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](https://lovdata.no/forskrift/2015-12-04-1399)), [10 april 2025 nr. 10](https://lovdata.no/lov/2025-04-10-10) (i kraft 1 juli 2025 iflg. [res. 10 juni 2025 nr. 987](https://lovdata.no/forskrift/2025-06-10-987), tidligere § 6-9), [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
 
 ## Kapittel 7. Vederlag. Utlegg
 

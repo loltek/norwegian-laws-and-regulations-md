@@ -5,8 +5,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2004-03-26
 - **I kraft fra:** 2004-07-01
-- **Siste endring i kraft:** 2020-01-01
-- **Sist endret ved:** lov 15.03.2019 nr. 6 fra 2020-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Obligasjoner; EU/EØS-rett > Finansielle tjenester; Konkurs, gjeld og pant > Gjeldsforhandling. Konkurs
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg XII nr. 4 (direktiv 2002/47).
 - **Siste rettelse:** 2021-08-26 (faglige fotnoter fjernet, UU-tilpasset)
@@ -80,9 +80,9 @@ Avtale om finansiell sikkerhetsstillelse kan inngås, finansiell sikkerhet kan s
 
 En sikkerhetsstillelse kan ikke omstøtes alene på det grunnlag at den er stilt for en finansiell forpliktelse som allerede er pådratt.
 
-Med felles gjeldsforfølgning menes gjeldsforhandling etter [konkursloven](lov-1984-06-08-58-konkursloven.md), konkurs og offentlig administrasjon.
+Med felles gjeldsforfølgning menes rekonstruksjonsforhandling etter [konkursloven](lov-1984-06-08-58-konkursloven.md), konkurs og offentlig administrasjon.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## § 6. Sluttavregning
 

@@ -6,8 +6,8 @@
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2019-06-14
 - **I kraft fra:** 2021-01-01
-- **Siste endring i kraft:** 2023-10-01
-- **Sist endret ved:** lov 16.06.2023 nr. 59 fra 2023-10-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Familie-, person- og barnerett > Arv; Familie-, person- og barnerett > Ekteskap og samboerskap (husstandsfellesskap); Familie-, person- og barnerett > Skifte
 - **Endrer:** lov/1930-02-21; lov 03.03.1972 nr. 5
 - **Siste rettelse:** 2021-07-02 (tegnsetting i lister tilpasset universell utforming)
@@ -875,14 +875,14 @@ Proklamaet har ikke betydning for krav som bygger på eiendomsrett. Proklamaet h
 Samme virkning som å melde krav har det:
 
 a. at arvingene erkjenner kravets riktighet overfor kreditor, bostyreren eller tingretten
-b. at kravet er blitt meldt under gjeldsforhandling eller konkurs i skyldnerens bo hvis dødsfallet fant sted før gjeldsforhandlingen eller konkursen ble avsluttet
+b. at kravet er blitt meldt under rekonstruksjonsforhandling eller konkurs i skyldnerens bo hvis dødsfallet fant sted før rekonstruksjonsforhandlingen eller konkursen ble avsluttet
 c. at sak er anlagt mot arvingene.
 
 I tilfelle som nevnt i første ledd bokstav c gjelder [foreldelsesloven § 15](lov-1979-05-18-18-foreldelsesloven.md) nr. 2 og [§ 22](lov-1979-05-18-18-foreldelsesloven.md) nr. 1 tilsvarende.
 
 Saksanlegg overfor en enkelt av arvingene avbryter ikke fristen for de andre. Den saksøkte kan likevel holde sitt regresskrav åpent hvis han eller hun innen en måned etter utløpet av proklamafristen melder kravet på foreskrevet måte.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### III. Arvingenes rett til å overta eiendeler på skiftet. Verdsettelse og oppgjør
 
@@ -1419,7 +1419,7 @@ En tvist behandles heller ikke som skiftetvist hvis den før det ble åpnet offe
 
 Med de begrensninger som følger av annet og tredje ledd, bestemmer retten saksforberedelsen frem til skiftetvisten er avgjort, herunder om skiftetvisten skal behandles skriftlig eller helt eller delvis muntlig.
 
-Tvisteloven første, annen, fjerde, femte og sjette del og § 9-6 gjelder tilsvarende for skiftetvister så langt de passer. [Tvisteloven kapittel 5](lov-2005-06-17-90-tvisteloven.md) og [6](lov-2005-06-17-90-tvisteloven.md) og [kapittel 16](lov-2005-06-17-90-tvisteloven.md) avsnitt III og [§§ 13-7](lov-2005-06-17-90-tvisteloven.md) og [13-8](lov-2005-06-17-90-tvisteloven.md) gjelder likevel ikke. Retten kan uten hensyn til første og annet punktum ved behov anvende [tvisteloven § 9-10](lov-2005-06-17-90-tvisteloven.md), [§ 9-16](lov-2005-06-17-90-tvisteloven.md), [§ 16-6](lov-2005-06-17-90-tvisteloven.md) tredje ledd og [§ 16-7](lov-2005-06-17-90-tvisteloven.md) annet til fjerde ledd.
+[Tvisteloven](lov-2005-06-17-90-tvisteloven.md) første, annen, fjerde, femte og sjette del og [§ 9-6](lov-2005-06-17-90-tvisteloven.md) gjelder tilsvarende for skiftetvister så langt de passer. [Tvisteloven kapittel 5](lov-2005-06-17-90-tvisteloven.md) og [6](lov-2005-06-17-90-tvisteloven.md) og [kapittel 16](lov-2005-06-17-90-tvisteloven.md) avsnitt III og [§§ 13-7](lov-2005-06-17-90-tvisteloven.md) og [13-8](lov-2005-06-17-90-tvisteloven.md) gjelder likevel ikke. Retten kan uten hensyn til første og annet punktum ved behov anvende [tvisteloven § 9-10](lov-2005-06-17-90-tvisteloven.md), [§ 9-16](lov-2005-06-17-90-tvisteloven.md), [§ 16-6](lov-2005-06-17-90-tvisteloven.md) tredje ledd og [§ 16-7](lov-2005-06-17-90-tvisteloven.md) annet til fjerde ledd.
 
 Før retten avsier dom skal partene gis anledning til å uttale seg muntlig eller skriftlig.
 
@@ -1489,17 +1489,17 @@ Etter at proklamafristen er utløpt, men før booppgjøret er fastsatt, kan arvi
 
 Reglene i første ledd gjelder tilsvarende for en ektefelle eller samboer, hvis ektefellen eller samboeren har hatt rett til å sitte i uskifte og sender melding til tingretten om at han eller hun vil benytte sin rett under forutsetning av at akkord blir brakt i stand. Retten utsteder i så fall uskifteattest etter [§ 97](lov-2019-06-14-21-arveloven.md) når stadfestelseskjennelsen er rettskraftig.
 
-Akkordforslaget må være i samsvar med [konkursloven § 30](lov-1984-06-08-58-konkursloven.md), og det skal fremsettes skriftlig overfor tingretten. Finner retten at det er utsikt til at forslaget kan bli vedtatt og stadfestet, skal den sende det til alle kjente kreditorer vedlagt en uttalelse om hvorvidt den anbefaler at det vedtas. Retten skal også uttale seg om sin vurdering av utsikten til og sikkerheten for at forslaget vil bli oppfylt fra arvingenes eller ektefellens eller samboerens side.
+Akkordforslaget må være i samsvar med [konkursloven § 123 annet](lov-1984-06-08-58-konkursloven.md) til [sjette ledd](lov-1984-06-08-58-konkursloven.md), og det skal fremsettes skriftlig overfor tingretten. Finner retten at det er utsikt til at forslaget kan bli vedtatt og stadfestet, skal den sende det til alle kjente kreditorer vedlagt en uttalelse om hvorvidt den anbefaler at det vedtas. Retten skal også uttale seg om sin vurdering av utsikten til og sikkerheten for at forslaget vil bli oppfylt fra arvingenes eller ektefellens eller samboerens side.
 
-Reglene i [konkursloven § 18](lov-1984-06-08-58-konkursloven.md) og [§§ 39](lov-1984-06-08-58-konkursloven.md) til [44](lov-1984-06-08-58-konkursloven.md) gjelder tilsvarende, likevel slik at retten trer i stedet for gjeldsnemnda. Retten kan gjøre unntak fra møteplikten etter [konkursloven § 39](lov-1984-06-08-58-konkursloven.md).
+Reglene i [konkursloven § 126 annet ledd](lov-1984-06-08-58-konkursloven.md) og [§§ 124](lov-1984-06-08-58-konkursloven.md), [124 a](lov-1984-06-08-58-konkursloven.md) og [124 b](lov-1984-06-08-58-konkursloven.md) gjelder tilsvarende, likevel slik at retten trer i stedet for bostyret og bostyreren.
 
-Etter avstemningen avgjør retten ved kjennelse om akkorden skal stadfestes. Hvis boets kontantbeholdning ikke er tilstrekkelig til å dekke massekrav og fortrinnsberettigede krav, kan akkorden stadfestes bare hvis det stilles betryggende sikkerhet for at det manglende beløpet vil bli innbetalt i tilfelle av stadfestelse. For øvrig gjelder [konkursloven § 38](lov-1984-06-08-58-konkursloven.md), [§§ 47](lov-1984-06-08-58-konkursloven.md) til [51](lov-1984-06-08-58-konkursloven.md), [§ 54](lov-1984-06-08-58-konkursloven.md) og [§ 55](lov-1984-06-08-58-konkursloven.md) tilsvarende.
+Etter avstemningen avgjør retten ved kjennelse om akkorden skal stadfestes. Hvis boets kontantbeholdning ikke er tilstrekkelig til å dekke massekrav og fortrinnsberettigede krav, kan akkorden stadfestes bare hvis det stilles betryggende sikkerhet for at det manglende beløpet vil bli innbetalt i tilfelle av stadfestelse. For øvrig gjelder [konkursloven § 124 c](lov-1984-06-08-58-konkursloven.md) tilsvarende.
 
 Blir akkorden stadfestet, skal skiftebehandlingen innstilles samtidig. Kunngjøring om at akkorden er blitt stadfestet og skiftebehandlingen innstilt, skal sendes til alle kjente kreditorer.
 
-Når kjennelsen om stadfestelse er rettskraftig, skal retten dekke massekravene og de fortrinnsberettigede kravene, eller sette inn i bank nødvendige beløp til dekning av omtvistede krav, jf. [konkursloven § 47](lov-1984-06-08-58-konkursloven.md) annet ledd.
+Når kjennelsen om stadfestelse er rettskraftig, skal retten dekke massekravene og de fortrinnsberettigede kravene, eller sette inn i bank nødvendige beløp til dekning av omtvistede krav, jf. [konkursloven § 40 første ledd](lov-1984-06-08-58-konkursloven.md), jf. [§ 124 c tredje ledd](lov-1984-06-08-58-konkursloven.md).
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Fjerde del. Avsluttende bestemmelser
 

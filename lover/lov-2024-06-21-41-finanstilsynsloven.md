@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2024-06-21 12:10
 - **I kraft fra:** 2025-04-01
-- **Siste endring i kraft:** 2026-08-01
-- **Sist endret ved:** lov 06.02.2026 nr. 2 fra 2026-08-01, lov 19.06.2026 nr. 39 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 40 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett; Erstatnings- og forsikringsrett > Ansvarsforsikringer; Erstatnings- og forsikringsrett > Livsforsikring; Erstatnings- og forsikringsrett > Skadeforsikring; Selskaper, fond og foreninger; EU/EØS-rett > Arbeids- og sosialpolitikk; Pensjons- og trygderett; EU/EØS-rett > Finansielle tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX, særlig nr. 1 (direktiv 2009/138/EF), nr. 14 (direktiv 2013/36/EU), nr. 23b (direktiv (EU) 2015/849), nr. 30 (direktiv 2009/65/EF), nr. 31ba (direktiv 2014/65/EU).
 - **Endrer:** lov 07.12.1956 nr. 1; lov 16.06.1989 nr. 69; lov 17.07.1998 nr. 56; lov 15.06.2001 nr. 59; lov 14.12.2001 nr. 95; lov 29.06.2007 nr. 73; lov 29.06.2007 nr. 75; lov 10.04.2015 nr. 17; lov 20.11.2020 nr. 128; lov 18.12.2020 nr. 146; lov 18.06.2021 nr. 136; lov 22.12.2021 nr. 163
@@ -313,7 +313,20 @@ Departementet kan i forskrift gi regler om Finanstilsynets behandling av saker s
 
 ### § 6-5. Offentliggjøring av vedtak om administrative sanksjoner mv.
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
+(1) Finanstilsynet skal i den utstrekning dette ikke vil være i strid med lovbestemt taushetsplikt, offentliggjøre vedtak om forvaltningstiltak eller administrative sanksjoner når det følger av EØS-retten at slik offentliggjøring skal skje.
+
+(2) Offentliggjøringen skal inneholde opplysninger om
+
+a. hvilken bestemmelse som er overtrådt
+b. arten av overtredelsen
+c. type sanksjon eller tiltak som er ilagt
+d. identiteten til den fysiske eller juridiske personen som er ilagt sanksjonen eller tiltaket.
+
+(3) Offentliggjorte vedtak skal være tilgjengelige på Finanstilsynets nettsted i minst fem år. Dersom offentliggjøringen skjer anonymisert, kan informasjonen beholdes lenger dersom det er nødvendig og forholdsmessig.
+
+(4) Departementet kan i forskrift gi nærmere regler om offentliggjøring etter denne paragrafen.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
 ## Kapittel 7 Ikrafttreden og overgangsbestemmelser. Endringer i andre lover
 

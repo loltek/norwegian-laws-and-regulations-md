@@ -6,6 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2024-06-21 12:10
 - **I kraft fra:** 2024-10-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 40 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Børs- og verdipapir; Selskaper, fond og foreninger > Fond; EU/EØS-rett > Finansielle tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 31bg (forordning (EU) nr. 1286/2014 endret ved forordning (EU) 2016/2340, (EU) 2019/1156 og (EU) 2021/2259).
 - **Merknad:** Prop. 51 LS (2023–2024), Innst. 292 L (2023–2024), Lovvedtak 79 (2023–2024). Stortingets første og andre gangs behandling hhv. 5. og 11. juni 2024. Fremmet av Finansdepartementet.
@@ -64,13 +66,23 @@ Departementet fastsetter de øvre grensene for overtredelsesgebyr for fysiske og
 
 ***Endres** ved lov [18 des 2026 nr. 83](lov-2026-12-18-83-endringslov-til-finansmarkedslovgivningen.md) (i kraft fra den tid Kongen bestemmer).*
 
-## § 8. Straff
+## § 8. Forbud mot å ha ledelsesfunksjon
+
+Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her.
+
+Et vedtak etter første ledd kan gis med varighet på inntil fem år.
+
+Departementet kan i forskrift gi regler som utfyller reglene i paragrafen her.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+
+## § 9. Straff
 
 Med bøter eller fengsel inntil ett år straffes den som forsettlig eller uaktsomt overtrer bestemmelser som angitt i [§ 7 første ledd](lov-2024-06-21-40-priips-loven.md).
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), blir § 9).*
+*Endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), tidligere § 8).*
 
-## § 9. Taushetsplikt
+## § 10. Taushetsplikt
 
 Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om identiteten til personer som har gitt meldinger, tips eller liknende opplysninger om overtredelser av loven og tilhørende forskrifter, og om andre opplysninger som kan gjøre identiteten kjent, med mindre bruk av opplysningene er nødvendig som ledd i ytterligere undersøkelser av overtredelsen eller etterfølgende rettsforfølgning av saken. Taushetsplikten etter første punktum gjelder også identiteten til den fysiske personen opplysningene gjelder. Taushetsplikten gjelder også overfor sakens parter og deres representanter.
 
@@ -78,19 +90,19 @@ Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet
 
 Departementet kan i forskrift gi regler som utfyller reglene i første og annet ledd.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), blir § 10).*
+*Endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), tidligere § 9).*
 
-## § 10. Ikrafttredelse og overgangsregler
+## § 11. Ikrafttredelse og overgangsregler
 
 Loven gjelder fra den tid[1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Departementet kan gi overgangsregler.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), blir § 11).*
+*Endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), tidligere § 10).*
 
-## § 11. Endringer i andre lover
+## § 12. Endringer i andre lover
 
 Fra den tid Kongen bestemmer gjøres følgende endringer i andre lover: – – –
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), blir § 12).*
+*Endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), tidligere § 11).*
 
 ## Fotnoter
 

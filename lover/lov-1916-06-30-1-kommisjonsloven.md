@@ -4,8 +4,8 @@
 - **Datokode:** LOV-1916-06-30-1
 - **DokumentID:** NL/lov/1916-06-30-1
 - **Departement:** Justis- og beredskapsdepartementet
-- **Siste endring i kraft:** 2002-07-01
-- **Sist endret ved:** lov 21.06.2002 nr. 34 fra 2002-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Næringsrett > Handel og tjenester
 - **Siste rettelse:** 2021-08-19 (faglige fotnoter fjernet, struktur)
 - **Merknad:** Lovens tittel endret ved lov 19 juni 1992 nr. 56. – Jf. lover 31 mai 1918 nr. 4 kap. 2, 19 juni 1992 nr. 56 (agentur).
@@ -269,11 +269,11 @@ Kommittenten kan naarsomhelst kalde tilbake det opdrag, han har git kommissionæ
 
 #### § 47.
 
-Kommer kommittenten eller kommisjonæren under konkurs, faller oppdraget bort. Det samme gjelder når det er nedlagt rådighetsforbud overfor kommittenten etter § 75 i lov om gjeldsforhandling og konkurs.
+Kommer kommittenten eller kommisjonæren under konkurs, faller oppdraget bort. Det samme gjelder når det er nedlagt rådighetsforbud overfor kommittenten etter [§ 75](lov-1984-06-08-58-konkursloven.md) i lov om rekonstruksjonsforhandling og konkurs.
 
-Når kommittenten går konkurs, gjelder likevel reglene i § 100 annet og fjerde ledd i lov om gjeldsforhandling og konkurs tilsvarende for kommisjonærens adgang til å slutte avtaler for kommittentens regning.
+Når kommittenten går konkurs, gjelder likevel reglene i [§ 100](lov-1984-06-08-58-konkursloven.md) annet og fjerde ledd i lov om rekonstruksjonsforhandling og konkurs tilsvarende for kommisjonærens adgang til å slutte avtaler for kommittentens regning.
 
-*Endret ved [lov 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 48.
 
@@ -341,9 +341,9 @@ Har kommissionæren godset i sin besiddelse, og forføier han uberettiget over d
 
 Ved avtale, som kommissionæren slutter for kommittentens regning, men i eget navn, faar tredjemand fordring kun paa kommissionæren og ikke paa kommittenten. Lovregler om krav mot tidligere salgsledd gjelder likevel tilsvarende for krav mot en kommittent.
 
-Tredjemand kan ikke grunde nogen ret overfor kommissionæren paa, at denne har krav paa at faa eller har faat gods eller penger av kommittenten til opfyldelse av avtalen. Dette gjelder også om det åpnes konkurs eller gjeldsforhandling i kommisjonærens bo.
+Tredjemand kan ikke grunde nogen ret overfor kommissionæren paa, at denne har krav paa at faa eller har faat gods eller penger av kommittenten til opfyldelse av avtalen. Dette gjelder også om det åpnes konkurs eller rekonstruksjonsforhandling i kommisjonærens bo.
 
-*Endret ved [lover 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [21 juni 2002 nr. 34](lov-2002-06-21-34-forbrukerkjopsloven.md) (ikr. 1 juli 2002). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved [lover 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [21 juni 2002 nr. 34](lov-2002-06-21-34-forbrukerkjopsloven.md) (ikr. 1 juli 2002), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 57.
 

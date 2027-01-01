@@ -6,8 +6,8 @@
 - **Departement:** Kultur- og likestillingsdepartementet
 - **Kunngjort:** 2017-06-16
 - **I kraft fra:** 2018-01-01
-- **Siste endring i kraft:** 2024-07-01
-- **Sist endret ved:** lov 14.06.2024 nr. 33 fra 2024-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 18.12.2026 nr. 79 fra 2027-01-01
 - **Rettsområde:** Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Likestilling og diskriminering; EU/EØS-rett > Arbeids- og sosialpolitikk; Familie-, person- og barnerett > Personrett. Personvern; Internasjonal rett > Folkerett; Internasjonal rett > Konvensjoner. Overenskomster; Samerett > Diskriminering
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg XVIII nr. 16d (direktiv 92/85/EØF), nr. 19 (direktiv 79/7/EØF), nr. 21 (direktiv 2010/41/EU), nr. 21b (direktiv 2006/54/EF), nr. 21c (direktiv 2004/113/EF), nr. 31a (direktiv 2010/18/EU). EØS-avtalen vedlegg XI nr. 5oc (direktiv (EU) 2016/2102).
 - **Endrer:** lov 21.06.2013 nr. 58; lov 21.06.2013 nr. 59; lov 21.06.2013 nr. 60; lov 21.06.2013 nr. 61
@@ -294,15 +294,15 @@ Kongen kan gi forskrift om standardisering av redegjørelsesplikten på likestil
 
 Virksomhetens ansatte og deres representanter, Diskrimineringsnemnda, Likestillings- og diskrimineringsombudet og forskere har rett til innsyn i dokumentasjon om likestillingsarbeid. Dersom dokumentasjonen som det gis innsyn i innebærer opplysninger, som kan knyttes til enkeltansattes lønn, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet eller kjønnsuttrykk, skal den som mottar opplysninger pålegges taushetsplikt og underskrive en taushetserklæring. Dette gjelder ikke opplysninger som er offentlige etter offentleglova.
 
-Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter [likestillings- og diskrimineringsloven § 26](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md).
+Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter [§ 26](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md).
 
-*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](https://lovdata.no/lov/2019-12-20-110)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](https://lovdata.no/lov/2019-12-20-110)), endret ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 26 c. Forankring i selskapers styre
 
-Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med [likestillings- og diskrimineringsloven §§ 26](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md) og [26 a](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md) og [regnskapsloven § 3-3 c](lov-1998-07-17-56-regnskapsloven.md).[1]
+Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med [§§ 26](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md) og [26 a](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md).
 
-*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved [lov 21 juni 2019 nr. 57](https://lovdata.no/lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](https://lovdata.no/forskrift/2019-06-21-776)), endret ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 27. Innhold i læremidler og undervisning
 
@@ -484,7 +484,7 @@ Digitaliseringsdirektoratet kan gi dispensasjon fra fristene dersom det vil vær
 
 ### § 42. Ikrafttredelse
 
-Loven gjelder fra den tid[2] Kongen bestemmer. Fra samme tid oppheves [lov 21. juni 2013 nr. 58](https://lovdata.no/lov/2013-06-21-58) om forbud mot diskriminering på grunn av seksuell orientering, kjønnsidentitet og kjønnsuttrykk, [lov 21. juni 2013 nr. 59](https://lovdata.no/lov/2013-06-21-59) om likestilling mellom kjønnene, [lov 21. juni 2013 nr. 60](https://lovdata.no/lov/2013-06-21-60) om forbud mot diskriminering på grunn av etnisitet, religion og livssyn og [lov 21. juni 2013 nr. 61](https://lovdata.no/lov/2013-06-21-61) om forbud mot diskriminering på grunn av nedsatt funksjonsevne.
+Loven gjelder fra den tid[1] Kongen bestemmer. Fra samme tid oppheves [lov 21. juni 2013 nr. 58](https://lovdata.no/lov/2013-06-21-58) om forbud mot diskriminering på grunn av seksuell orientering, kjønnsidentitet og kjønnsuttrykk, [lov 21. juni 2013 nr. 59](https://lovdata.no/lov/2013-06-21-59) om likestilling mellom kjønnene, [lov 21. juni 2013 nr. 60](https://lovdata.no/lov/2013-06-21-60) om forbud mot diskriminering på grunn av etnisitet, religion og livssyn og [lov 21. juni 2013 nr. 61](https://lovdata.no/lov/2013-06-21-61) om forbud mot diskriminering på grunn av nedsatt funksjonsevne.
 
 ### § 43. Videreføring av forskrifter
 
@@ -1064,6 +1064,4 @@ d. oppsigelser etter artikkel 21.
 
 ## Fotnoter
 
-**1.** Inkurie: Regnskapsloven § 3-3 c om redegjørelse om samfunnsansvar ble opphevet 1. november 2024.
-
-**2.** Fra 1 jan 2018 iflg. [res. 16 juni 2017 nr. 751](https://lovdata.no/forskrift/2017-06-16-751).
+**1.** Fra 1 jan 2018 iflg. [res. 16 juni 2017 nr. 751](https://lovdata.no/forskrift/2017-06-16-751).

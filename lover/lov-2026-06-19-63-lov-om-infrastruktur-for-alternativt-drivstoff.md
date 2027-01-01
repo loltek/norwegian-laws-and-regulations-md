@@ -11,10 +11,6 @@
 - **Merknad:** Prop. 71 LS (2025–2026), Innst. 350 L (2025–2026), Lovvedtak 56 (2025–2026). Stortingets første og andre gangs behandling hhv. 2. og 8. juni 2026. Fremmet av Samferdselsdepartementet.
 - **Kilde:** <https://lovdata.no/lov/2026-06-19-63>
 
-Følgende lov oppheves:
-
-- [Lov 19. juni 2020 nr. 95 om infrastruktur for alternativt drivstoff](lov-2020-06-19-95-lov-om-infrastruktur-for-alternativt-drivstoff.md).
-
 ## § 1. Gjennomføring av forordning om utbygging av infrastruktur for alternativt drivstoff
 
 Forordning [(EU) 2023/1804](https://lovdata.no/eu/32023r1804) om utbygging av infrastruktur for alternativt drivstoff, som inntatt i [EØS-avtalen vedlegg XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v13) nr. 5a, gjelder som lov. Forordningen gjelder med de tilpasninger som følger av [vedlegg XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v13), protokoll 1 til avtalen og avtalen for øvrig.

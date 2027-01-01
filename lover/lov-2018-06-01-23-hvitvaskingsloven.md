@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2018-06-01
 - **I kraft fra:** 2018-10-15
-- **Siste endring i kraft:** 2026-08-01
-- **Sist endret ved:** lov 06.02.2026 nr. 2 fra 2026-08-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 40 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Revisjon; EU/EØS-rett > Finansielle tjenester; Strafferett > Vinning > Hvitvasking
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 23b (direktiv (EU) 2015/849), nr. 23ba (forordning (EU) 2023/1113).
 - **Endrer:** lov 06.03.2009 nr. 11
@@ -667,11 +667,13 @@ Dersom tilsynsmyndigheten får mistanke om at det foreligger forhold med tilknyt
 
 (3) Opplysninger om ilagte forbud kan utveksles mellom tilsynsmyndighetene.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+(4) Et vedtak etter første eller annet ledd kan gis for et tidsrom av inntil fem år.
+
+*Endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 49. Overtredelsesgebyr
 
-(1) Dersom rapporteringspliktige eller noen som har handlet på vegne av et rapporteringspliktig foretak, har overtrådt [§§ 6](lov-2018-06-01-23-hvitvaskingsloven.md) til [8](lov-2018-06-01-23-hvitvaskingsloven.md), [kapittel 4](lov-2018-06-01-23-hvitvaskingsloven.md), [§§ 25](lov-2018-06-01-23-hvitvaskingsloven.md), [26](lov-2018-06-01-23-hvitvaskingsloven.md), [27](lov-2018-06-01-23-hvitvaskingsloven.md), [28](lov-2018-06-01-23-hvitvaskingsloven.md), [30](lov-2018-06-01-23-hvitvaskingsloven.md), [35](lov-2018-06-01-23-hvitvaskingsloven.md), [36](lov-2018-06-01-23-hvitvaskingsloven.md), [39](lov-2018-06-01-23-hvitvaskingsloven.md), [42](lov-2018-06-01-23-hvitvaskingsloven.md) eller [52](lov-2018-06-01-23-hvitvaskingsloven.md) eller forskrift gitt i medhold av disse bestemmelsene, kan tilsynsmyndigheten ilegge den rapporteringspliktige overtredelsesgebyr. For ileggelse av overtredelsesgebyr til rapporteringspliktige foretak gjelder [forvaltningsloven § 46 første ledd første punktum](lov-1967-02-10-forvaltningsloven.md). Rapporteringspliktige som ikke er foretak, må ha utvist forsett eller grov uaktsomhet.
+(1) Dersom rapporteringspliktige eller noen som har handlet på vegne av et rapporteringspliktig foretak, forsettlig eller uaktsomt har overtrådt [§§ 6](lov-2018-06-01-23-hvitvaskingsloven.md) til [8](lov-2018-06-01-23-hvitvaskingsloven.md), [kapittel 4](lov-2018-06-01-23-hvitvaskingsloven.md), [§§ 25](lov-2018-06-01-23-hvitvaskingsloven.md), [26](lov-2018-06-01-23-hvitvaskingsloven.md), [27](lov-2018-06-01-23-hvitvaskingsloven.md), [28](lov-2018-06-01-23-hvitvaskingsloven.md), [30](lov-2018-06-01-23-hvitvaskingsloven.md), [35](lov-2018-06-01-23-hvitvaskingsloven.md), [36](lov-2018-06-01-23-hvitvaskingsloven.md), [39](lov-2018-06-01-23-hvitvaskingsloven.md), [42](lov-2018-06-01-23-hvitvaskingsloven.md), forskrift gitt i medhold av disse bestemmelsene eller forskrift gitt i medhold av [§ 52](lov-2018-06-01-23-hvitvaskingsloven.md), kan tilsynsmyndigheten ilegge den rapporteringspliktige overtredelsesgebyr. Rapporteringspliktige som ikke er foretak, må ha utvist forsett eller grov uaktsomhet.
 
 (2) Når overtredelsesgebyr ilegges foretak etter første ledd, kan overtredelsesgebyr i tillegg ilegges styremedlemmer eller daglig leder eller person i tilsvarende stilling i foretak uten styre eller daglig leder dersom vedkommende har utvist forsett eller grov uaktsomhet.
 
@@ -685,7 +687,7 @@ Dersom tilsynsmyndigheten får mistanke om at det foreligger forhold med tilknyt
 
 (7) Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen har opphørt. Foreldelsesfristen avbrytes ved at tilsynsmyndigheten sender forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
 
-*Endret ved lover [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1108](https://lovdata.no/forskrift/2022-06-22-1108)), [27 mai 2025 nr. 19](https://lovdata.no/lov/2025-05-27-19) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 869](https://lovdata.no/forskrift/2025-05-27-869)), [20 juni 2025 nr. 47](https://lovdata.no/lov/2025-06-20-47) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1110](https://lovdata.no/forskrift/2025-06-20-1110)). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+*Endret ved lover [22 juni 2022 nr. 79](https://lovdata.no/lov/2022-06-22-79) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1108](https://lovdata.no/forskrift/2022-06-22-1108)), [27 mai 2025 nr. 19](https://lovdata.no/lov/2025-05-27-19) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 869](https://lovdata.no/forskrift/2025-05-27-869)), [20 juni 2025 nr. 47](https://lovdata.no/lov/2025-06-20-47) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1110](https://lovdata.no/forskrift/2025-06-20-1110)), [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 50. Vurderingsmomenter for forbud mot å ha ledelsesfunksjon og vedtak om overtredelsesgebyr
 

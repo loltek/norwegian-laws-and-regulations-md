@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1980-02-08-2
 - **Departement:** Justis- og beredskapsdepartementet
 - **I kraft fra:** 1981-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 45 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Konkurs, gjeld og pant > Pant
 - **Siste rettelse:** 2022-04-25 (tegnsetting i lister tilpasset universell utforming)
 - **Merknad:** Lovens tittel endret ved lov 23 jan 2015 nr. 4 (ikr. 1 juli 2015 iflg. res. 12 mai 2015 nr. 494). – Jf. tidligere NL 5-7, forordning 12 mars 1790 og lover 12 okt 1857 nr. 3, 8 juni 1895 nr. 1, 3 juli 1914 nr. 3, 8 mars 1946 nr. 1 og 29 juni 1956 nr. 14.
@@ -63,14 +63,14 @@
 Når ikke annet følger av stiftelsesgrunnlaget for panteretten, omfatter panteretten også følgende tilleggskrav:
 
 a. omkostninger ved inndrivelse av pantekravet,
-b. renter som er opptjent senere enn to år før en panthaver begjærer tvangsdekning, forutsatt at dekning gjennomføres, eller senere enn to år før det åpnes gjeldsforhandling etter konkursloven eller gjeldsordningsloven, eller konkurs hos eieren.
+b. renter som er opptjent senere enn to år før en panthaver begjærer tvangsdekning, forutsatt at dekning gjennomføres, eller senere enn to år før det åpnes gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md), rekonstruksjonsforhandling eller konkurs hos eieren.
 c. grunnbyrdeytelse som er forfalt senere enn to år før tidspunkt som angitt under bokstav b,
 d. premie for brannforsikring og annen vanlig tingsskadeforsikring for senere enn ett år før det tidspunkt som er angitt under bokstav b, når panthaveren har betalt premien for eieren, og
 e. nødvendige utgifter til bevaring av og tilsyn med pantet, når panthaver har dekket slike utgifter under en konkurs etter avtale med bostyreren.
 
 Panteretten etter første ledd bokstav b for renter opptjent senere enn to år før det er åpnet gjeldsforhandling etter gjeldsordningsloven hos eieren består inntil to år etter at gjeldsordningsperioden er utløpt. Dersom panthaver begjærer tvangsdekning i gjeldsordningsperioden, eller etter opphevelse av en gjeldsordning, omfatter panteretten både renter opptjent senere enn to år før det ble åpnet gjeldsforhandling, og renter opptjent senere enn to år før begjæringen om tvangsdekning, forutsatt at dekning gjennomføres.
 
-*Endret ved [lover 26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [3 sep 1999 nr. 72](https://lovdata.no/lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](https://lovdata.no/forskrift/1999-09-03-983)), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved [lover 26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [3 sep 1999 nr. 72](https://lovdata.no/lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](https://lovdata.no/forskrift/1999-09-03-983)), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 1-6. Avkastning av pantet.
 
@@ -106,7 +106,7 @@ Panteretten etter første ledd bokstav b for renter opptjent senere enn to år f
 
 a. når plikten til å betale renter og avdrag blir vesentlig misligholdt,
 b. når pantet blir tvangssolgt,
-c. når det blir åpnet gjeldsforhandling eller konkurs hos skyldneren eller hos pantets eier,
+c. når det blir åpnet rekonstruksjonsforhandling eller konkurs hos skyldneren eller hos pantets eier,
 d. når eieren eller pantsetteren vesentlig misbruker sin råderett over pantet eller forøvrig vesentlig forsømmer sine plikter etter [§ 1-7](lov-1980-02-08-2-panteloven.md),
 e. når pantet går tapt eller blir skadet ved en tilfeldig begivenhet, og dette medfører at pantesikkerheten blir vesentlig forminsket.
 
@@ -114,7 +114,7 @@ e. når pantet går tapt eller blir skadet ved en tilfeldig begivenhet, og dette
 
 (3) Før innfrielse kan kreves etter reglene i første ledd bokstav d eller e, skal panthaveren gi eieren og pantsetteren varsel med en rimelig frist til å rette på forholdet, dersom det ikke er forbundet med fare å vente.
 
-*Endret ved [lover 4 mars 1983 nr. 4](https://lovdata.no/lov/1983-03-04-4), [26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [3 sep 1999 nr. 72](https://lovdata.no/lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](https://lovdata.no/forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved [lover 4 mars 1983 nr. 4](https://lovdata.no/lov/1983-03-04-4), [26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [3 sep 1999 nr. 72](https://lovdata.no/lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](https://lovdata.no/forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 1-10. Avhendelse og pantsettelse av panterett.
 
@@ -146,9 +146,9 @@ e. når pantet går tapt eller blir skadet ved en tilfeldig begivenhet, og dette
 
 ### § 1-13. Forholdet mellom flere panteretter.
 
-Når to eller flere har panterett i samme formuesgode, går den retten foran som først ble påheftet, om ikke annet er avtalt eller følger av reglene om rettsvern.
+Når to eller flere har panterett i samme formuesgode, går den retten foran som først ble påheftet, om ikke annet er avtalt eller følger av reglene om rettsvern eller av lov.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 1-14. Utløsning.
 
@@ -262,11 +262,9 @@ b. den tilhørende sameieandel i eiendomen.
 
 Med de unntak som er fastsatt i dette kapittel eller ved særskilt lov, kan avtalt panterett i løsøre bare få rettsvern etter reglene i [§ 3-2](lov-1980-02-08-2-panteloven.md).
 
-### § 3-1 a. Pant for lån under rekonstruksjonsforhandling
+### § 3-1 a. (Opphevet)
 
-Panterett etter [§ 3-4](lov-1980-02-08-2-panteloven.md), [§§ 3-8](lov-1980-02-08-2-panteloven.md) til [3-10](lov-1980-02-08-2-panteloven.md) og [§ 3-11](lov-1980-02-08-2-panteloven.md) til sikring av lån til finansiering under rekonstruksjonsforhandling etter § 19 i midlertidig lov om rekonstruksjon for å avhjelpe økonomiske problemer som følge av utbrudd av covid-19 går foran alle andre heftelser i formuesgodene pantsettelsen omfatter. Panteretten kan bare benyttes til å dekke slike lån.
-
-*Tilføyd ved [lov 7 mai 2020 nr. 38](lov-2020-05-07-38-rekonstruksjonsloven.md) (ikr. 11 mai 2020 iflg. [res. 7 mai 2020 nr. 947](https://lovdata.no/forskrift/2020-05-07-947)). **Oppheves** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Tilføyd ved [lov 7 mai 2020 nr. 38](lov-2020-05-07-38-rekonstruksjonsloven.md) (ikr. 11 mai 2020 iflg. [res. 7 mai 2020 nr. 947](https://lovdata.no/forskrift/2020-05-07-947)), opphevet ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 3-2. Håndpant.
 
@@ -483,9 +481,9 @@ Salgspant faller bort dersom det ved bearbeidelse eller påkostning har funnet s
 
 (1) Salgspant faller i alle tilfelle bort ett år etter den avtalte forfallstid for det krav panteretten skal sikre, og senest 5 år etter at salgstingen ble overgitt til kjøperen. Skal kjøpesummen eller lånet betales i avdrag, regnes ettårsfristen fra forfallstiden for det siste avdraget. Salgspant til sikkerhet for lån etter [folketrygdloven § 10-7](lov-1997-02-28-19-folketrygdloven.md) første ledd bokstav h til anskaffelse av motorvogn registrert i henhold til [vegtrafikkloven 18. juni 1965 nr. 4 § 15](lov-1965-06-18-4-vegtrafikkloven.md), jf. [§ 16](lov-1965-06-18-4-vegtrafikkloven.md), faller likevel bort senest 10 år etter at motorvognen ble overgitt til den stønadsberettigede.
 
-(2) Fristene i første ledd avbrytes ved at begjæring om tvangssalg eller tilbakelevering etter tvangsfullbyrdelsesloven kommer inn til namsmyndigheten eller ved at det blir reist søksmål for å kreve tingen utlevert. Fristene avbrytes også når det er åpnet gjeldsforhandling etter konkursloven eller gjeldsordningsloven eller konkurs hos skyldneren og salgspant uttrykkelig påberopes i fordringsanmeldelsen. Ved gjeldsordning etter gjeldsordningsloven skjer ingen foreldelse i gjeldsordningsperioden. Bestemmelsene i [lov av 18. mai 1979 nr. 18](lov-1979-05-18-18-foreldelsesloven.md) om foreldelse av fordringer [§ 3](lov-1979-05-18-18-foreldelsesloven.md) nr. 3, [§ 10](lov-1979-05-18-18-foreldelsesloven.md), [§ 21](lov-1979-05-18-18-foreldelsesloven.md) nr. 1 og [§ 22](lov-1979-05-18-18-foreldelsesloven.md) nr. 1, jfr. [§ 15](lov-1979-05-18-18-foreldelsesloven.md) nr. 1 og 2 og [§ 17](lov-1979-05-18-18-foreldelsesloven.md) nr. 1 og 2, gjelder tilsvarende så langt de passer.
+(2) Fristene i første ledd avbrytes ved at begjæring om tvangssalg eller tilbakelevering etter tvangsfullbyrdelsesloven kommer inn til namsmyndigheten eller ved at det blir reist søksmål for å kreve tingen utlevert. Fristene avbrytes også når det er åpnet gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md), rekonstruksjonsforhandling eller konkurs hos skyldneren og salgspant uttrykkelig påberopes i fordringsanmeldelsen. Ved gjeldsordning etter gjeldsordningsloven skjer ingen foreldelse i gjeldsordningsperioden. Bestemmelsene i [lov av 18. mai 1979 nr. 18](lov-1979-05-18-18-foreldelsesloven.md) om foreldelse av fordringer [§ 3](lov-1979-05-18-18-foreldelsesloven.md) nr. 3, [§ 10](lov-1979-05-18-18-foreldelsesloven.md), [§ 21](lov-1979-05-18-18-foreldelsesloven.md) nr. 1 og [§ 22](lov-1979-05-18-18-foreldelsesloven.md) nr. 1, jfr. [§ 15](lov-1979-05-18-18-foreldelsesloven.md) nr. 1 og 2 og [§ 17](lov-1979-05-18-18-foreldelsesloven.md) nr. 1 og 2, gjelder tilsvarende så langt de passer.
 
-*Endret ved [lover 21 juni 1985 nr. 82](https://lovdata.no/lov/1985-06-21-82), [26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [3 sep 1999 nr. 72](https://lovdata.no/lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](https://lovdata.no/forskrift/1999-09-03-983)), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved [lover 21 juni 1985 nr. 82](https://lovdata.no/lov/1985-06-21-82), [26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [3 sep 1999 nr. 72](https://lovdata.no/lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](https://lovdata.no/forskrift/1999-09-03-983)), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 3-22. Rett som likestilles med salgspant.
 
@@ -601,9 +599,7 @@ Bestemmelsene i [§ 4-6](lov-1980-02-08-2-panteloven.md) annet ledd, [§ 4-7](lo
 
 (3) Bestemmelsene i [§ 3-5](lov-1980-02-08-2-panteloven.md), [§ 4-4](lov-1980-02-08-2-panteloven.md) tredje ledd, [§ 4-6](lov-1980-02-08-2-panteloven.md), [§ 4-7](lov-1980-02-08-2-panteloven.md) og [§ 4-8](lov-1980-02-08-2-panteloven.md) gjelder tilsvarende for avtale etter nærværende paragraf. For næringsdrivende i landbruksnæring gjelder [§ 3-9](lov-1980-02-08-2-panteloven.md) fjerde ledd tilsvarende.
 
-(4) [§ 3-1 a](lov-1980-02-08-2-panteloven.md) gjelder tilsvarende for panterett etter denne paragrafen til sikring av lån til finansiering under rekonstruksjonsforhandling etter § 19 i midlertidig lov om rekonstruksjon for å avhjelpe økonomiske problemer som følge av utbrudd av covid-19.
-
-*Endret ved [lover 20 juli 1991 nr. 68](https://lovdata.no/lov/1991-07-20-68), [1 juni 2001 nr. 28](https://lovdata.no/lov/2001-06-01-28) (ikr. 1 juli 2001 iflg. [res. 1 juni 2001 nr. 560](https://lovdata.no/forskrift/2001-06-01-560)), [7 mai 2020 nr. 38](lov-2020-05-07-38-rekonstruksjonsloven.md) (ikr. 11 mai 2020 iflg. [res. 7 mai 2020 nr. 947](https://lovdata.no/forskrift/2020-05-07-947)), [30 april 2021 nr. 28](https://lovdata.no/lov/2021-04-30-28) (ikr. 15 mai 2021 iflg. [res. 30 april 2021 nr. 1334](https://lovdata.no/forskrift/2021-04-30-1334)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved [lover 20 juli 1991 nr. 68](https://lovdata.no/lov/1991-07-20-68), [1 juni 2001 nr. 28](https://lovdata.no/lov/2001-06-01-28) (ikr. 1 juli 2001 iflg. [res. 1 juni 2001 nr. 560](https://lovdata.no/forskrift/2001-06-01-560)), [7 mai 2020 nr. 38](lov-2020-05-07-38-rekonstruksjonsloven.md) (ikr. 11 mai 2020 iflg. [res. 7 mai 2020 nr. 947](https://lovdata.no/forskrift/2020-05-07-947)), [30 april 2021 nr. 28](https://lovdata.no/lov/2021-04-30-28) (ikr. 15 mai 2021 iflg. [res. 30 april 2021 nr. 1334](https://lovdata.no/forskrift/2021-04-30-1334)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### Patenter, varemerker og planteforedlerretter.
 
@@ -700,7 +696,7 @@ Reglene i dette kapittel gjelder
 a. panterett stiftet av namsmyndighetene ved utlegg (namsutlegg),
 b. panterett stiftet av tingretten i midler som er under skiftebehandling, til sikkerhet for ektefelles, arvings eller kreditors krav ifølge skiftet (skifteutlegg).
 
-*Endret ved [lover 26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [14 juni 2019 nr. 21](lov-2019-06-14-21-arveloven.md) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](https://lovdata.no/forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](https://lovdata.no/lov/2020-12-18-149).*
+*Endret ved [lover 26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [14 juni 2019 nr. 21](lov-2019-06-14-21-arveloven.md) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](https://lovdata.no/forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](https://lovdata.no/lov/2020-12-18-149)).*
 
 ### § 5-2. Utlegg i fast eiendom.
 
@@ -842,7 +838,7 @@ Lovbestemt pant i løsøre har rettsvern uten noen særskilt rettsvernsakt, fors
 
 ### § 6-4. Lovbestemt pant for boomkostninger
 
-(1) Konkursboet har lovbestemt pant i ethvert formuesgode beheftet med pant som tilhører skyldneren på konkursåpningstidspunktet og som kan være gjenstand for utlegg eller konkursbeslag. Panteretten utgjør fem prosent av formuesgodets beregnede verdi eller av det et salg av formuesgodet innbringer, men maksimalt 700 ganger rettsgebyret i hvert realregistrerte panteobjekt. Panteretten går foran annet lovbestemt pant og alle andre heftelser i formuesgodet. Panteretten kan bare benyttes til å dekke nødvendige boomkostninger.
+(1) Konkursboet har lovbestemt pant i ethvert formuesgode beheftet med pant som tilhører skyldneren på konkursåpningstidspunktet og som kan være gjenstand for utlegg eller konkursbeslag. Panteretten utgjør fem prosent av formuesgodets beregnede verdi eller av det et salg av formuesgodet innbringer, men maksimalt 700 ganger rettsgebyret i hvert realregistrerte panteobjekt. Panteretten går foran annet lovbestemt pant og alle andre heftelser i formuesgodet med unntak av panterett etter [konkursloven §§ 28](lov-1984-06-08-58-konkursloven.md) og [29](lov-1984-06-08-58-konkursloven.md). Panteretten kan bare benyttes til å dekke nødvendige boomkostninger.
 
 (2) Enhver panthaver eller annen interessert kan innløse boets panterett. Dersom flere ønsker å innløse, har den best prioriterte panthaveren fortrinnsrett til innløsning.
 
@@ -860,15 +856,11 @@ Lovbestemt pant i løsøre har rettsvern uten noen særskilt rettsvernsakt, fors
 
 (9) Konkursboet har ikke lovbestemt pant etter første ledd i formuesgoder som inngår i en finansiell sikkerhetsstillelse etter [lov 26. mars 2004 nr. 17](lov-2004-03-26-17-lov-om-finansiell-sikkerhetsstillelse.md) om finansiell sikkerhetsstillelse.
 
-*Tilføyd ved [lov 23 apr 2004 nr. 18](https://lovdata.no/lov/2004-04-23-18) (ikr. 1 juli 2005 iflg. [res. 17 des 2004 nr. 1665](https://lovdata.no/forskrift/2004-12-17-1665)), endret ved [lover 10 juni 2005 nr. 43](https://lovdata.no/lov/2005-06-10-43) (ikr. 1 jan 2006 iflg. [res. 16 des 2005 nr. 1526](https://lovdata.no/forskrift/2005-12-16-1526)), [16 mars 2007 nr. 11](https://lovdata.no/lov/2007-03-16-11) (ikr. 1 juni 2007 iflg. [res. 25 mai 2007 nr. 552](https://lovdata.no/forskrift/2007-05-25-552)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3), [14 juni 2019 nr. 21](lov-2019-06-14-21-arveloven.md) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](https://lovdata.no/forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](https://lovdata.no/lov/2020-12-18-149), [30 april 2021 nr. 28](https://lovdata.no/lov/2021-04-30-28) (ikr. 15 mai 2021 iflg. [res. 30 april 2021 nr. 1334](https://lovdata.no/forskrift/2021-04-30-1334), se endringsloven del VI for overgangsregel). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Tilføyd ved [lov 23 apr 2004 nr. 18](https://lovdata.no/lov/2004-04-23-18) (ikr. 1 juli 2005 iflg. [res. 17 des 2004 nr. 1665](https://lovdata.no/forskrift/2004-12-17-1665)), endret ved [lover 10 juni 2005 nr. 43](https://lovdata.no/lov/2005-06-10-43) (ikr. 1 jan 2006 iflg. [res. 16 des 2005 nr. 1526](https://lovdata.no/forskrift/2005-12-16-1526)), [16 mars 2007 nr. 11](https://lovdata.no/lov/2007-03-16-11) (ikr. 1 juni 2007 iflg. [res. 25 mai 2007 nr. 552](https://lovdata.no/forskrift/2007-05-25-552)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), [14 juni 2019 nr. 21](lov-2019-06-14-21-arveloven.md) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](https://lovdata.no/forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](https://lovdata.no/lov/2020-12-18-149)), [30 april 2021 nr. 28](https://lovdata.no/lov/2021-04-30-28) (ikr. 15 mai 2021 iflg. [res. 30 april 2021 nr. 1334](https://lovdata.no/forskrift/2021-04-30-1334), se endringsloven del VI for overgangsregel), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
-### § 6-5. Lovbestemt pant for lån under rekonstruksjonsforhandling
+### § 6-5. (Opphevet)
 
-(1) Den som yter lån til finansiering under rekonstruksjonsforhandling etter § 19 i midlertidig lov om rekonstruksjon for å avhjelpe økonomiske problemer som følge av utbrudd av covid-19, har lovbestemt pant i ethvert formuesgode beheftet med pant som tilhører skyldneren på tidspunktet da rekonstruksjonsforhandling ble åpnet, og som kan være gjenstand for utlegg eller konkursbeslag. Panteretten utgjør fem prosent av formuesgodets beregnede verdi eller av det et salg av formuesgodet innbringer, men maksimalt 700 ganger rettsgebyret i hvert realregistrerte panteobjekt. Panteretten går foran annet lovbestemt pant og alle andre heftelser i formuesgodet. Panteretten kan bare benyttes til å dekke lån som nevnt i første punktum. Benyttes panteretten etter denne paragrafen, reduseres boets panterett etter [§ 6-4](lov-1980-02-08-2-panteloven.md) tilsvarende.
-
-(2) Reglene i denne paragrafen gjelder med de begrensningene som følger av overenskomst med fremmed stat. [§ 6-4](lov-1980-02-08-2-panteloven.md) annet til syvende ledd og niende ledd gjelder tilsvarende.
-
-*Tilføyd ved [lov 7 mai 2020 nr. 38](lov-2020-05-07-38-rekonstruksjonsloven.md) (ikr. 11 mai 2020 iflg. [res. 7 mai 2020 nr. 947](https://lovdata.no/forskrift/2020-05-07-947)). **Oppheves** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Tilføyd ved [lov 7 mai 2020 nr. 38](lov-2020-05-07-38-rekonstruksjonsloven.md) (ikr. 11 mai 2020 iflg. [res. 7 mai 2020 nr. 947](https://lovdata.no/forskrift/2020-05-07-947)), opphevet ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Kap. 7. Ikrafttredelse, overgangsbestemmelser, opphevelse og endringer av andre lover.
 

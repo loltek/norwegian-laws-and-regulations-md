@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1979-05-18-18
 - **Departement:** Justis- og beredskapsdepartementet
 - **I kraft fra:** 1980-01-01, 1988-08-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 45 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Sivil- og straffeprosess > Sivilprosess/tvisteloven
 - **Endrer:** lov 27.07.1896 nr. 7
 - **Siste rettelse:** 2022-04-25 (tegnsetting i lister i loven tilpasset universell utforming)
@@ -92,7 +92,7 @@ b. den ansvarlige, eller noen denne hefter for, før opphøret av det skadegjør
 
 4. Foreldelsestiden kan ikke forlenges etter denne paragraf med mer enn til sammen 10 år. Fristene i [§ 9](lov-1979-05-18-18-foreldelsesloven.md) nr. 2 for krav på skadeserstatning m.m. kan ikke forlenges etter nærværende paragraf. Ellers gjelder paragrafen for andre frister og tilleggsfrister etter denne lov.
 
-*Endret ved [lover 13 juni 1997 nr. 43](https://lovdata.no/lov/1997-06-13-43), [25 juni 2004 nr. 51](https://lovdata.no/lov/2004-06-25-51) (ikr. 1 juli 2004 iflg. [res. 25 juni 2004 nr. 980](https://lovdata.no/forskrift/2004-06-25-980), gjelder også fordringer som ikke er foreldet når endringen trer i kraft), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved [lover 13 juni 1997 nr. 43](https://lovdata.no/lov/1997-06-13-43), [25 juni 2004 nr. 51](https://lovdata.no/lov/2004-06-25-51) (ikr. 1 juli 2004 iflg. [res. 25 juni 2004 nr. 980](https://lovdata.no/forskrift/2004-06-25-980), gjelder også fordringer som ikke er foreldet når endringen trer i kraft), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 ### § 11. (Krav i forbindelse med straffesak.)
 
@@ -109,13 +109,13 @@ inntrer foreldelse for ansvar vedkommende har pådratt seg i denne egenskap, tid
 
 2. For fordring ifølge forpliktelse som i henhold til selskapskontrakt påhviler et medlem til å gjøre tilskudd til selskapets masse, tar foreldelse først til å løpe når medlemskapet er opphørt og selskapet har fått underretning om det.
 
-*Endret ved [lover 13 juni 1997 nr. 44](lov-1997-06-13-44-aksjeloven.md) (ikr. 1 jan 1999 iflg. [res. 17 juli 1998 nr. 615](https://lovdata.no/forskrift/1998-07-17-615)), [26 mars 2010 nr. 9](lov-2010-03-26-9-vergemaalsloven.md) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](https://lovdata.no/forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](https://lovdata.no/lov/2013-04-05-12).*
+*Endret ved [lover 13 juni 1997 nr. 44](lov-1997-06-13-44-aksjeloven.md) (ikr. 1 jan 1999 iflg. [res. 17 juli 1998 nr. 615](https://lovdata.no/forskrift/1998-07-17-615)), [26 mars 2010 nr. 9](lov-2010-03-26-9-vergemaalsloven.md) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](https://lovdata.no/forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](https://lovdata.no/lov/2013-04-05-12)).*
 
 ### § 13. (Proklama.)
 
-Har skyldneren eller er det i hans bo innen utløpet av foreldelsesfristen utferdiget proklama, eller annen offentlige innkallelse med oppfordring til fordringshaverne om å melde sine krav innen en bestemt fastsatt frist, inntrer ikke foreldelse før denne fristen er ute. For rettidig anmeldt fordring inntrer ikke foreldelse før det er gått 1 år etter at meldefristen er utløpt. Ved konkurs, gjeldsforhandling etter konkursloven eller offentlig skifte gjelder [§§ 18](lov-1979-05-18-18-foreldelsesloven.md), [21](lov-1979-05-18-18-foreldelsesloven.md) og [22](lov-1979-05-18-18-foreldelsesloven.md) nr. [2](lov-1979-05-18-18-foreldelsesloven.md) og 3. Ved gjeldsforhandling etter gjeldsordningsloven gjelder [§ 18](lov-1979-05-18-18-foreldelsesloven.md) nr. 2, [§ 21](lov-1979-05-18-18-foreldelsesloven.md) nr. 3 fjerde punktum og [§ 22](lov-1979-05-18-18-foreldelsesloven.md) nr. 2.
+Har skyldneren eller er det i hans bo innen utløpet av foreldelsesfristen utferdiget proklama, eller annen offentlige innkallelse med oppfordring til fordringshaverne om å melde sine krav innen en bestemt fastsatt frist, inntrer ikke foreldelse før denne fristen er ute. For rettidig anmeldt fordring inntrer ikke foreldelse før det er gått 1 år etter at meldefristen er utløpt. Ved konkurs, rekonstruksjonsforhandling eller offentlig skifte gjelder [§§ 18](lov-1979-05-18-18-foreldelsesloven.md), [21](lov-1979-05-18-18-foreldelsesloven.md) og [22 nr. 2](lov-1979-05-18-18-foreldelsesloven.md) og [3](lov-1979-05-18-18-foreldelsesloven.md). Ved gjeldsforhandling etter gjeldsordningsloven gjelder [§ 18](lov-1979-05-18-18-foreldelsesloven.md) nr. 2, [§ 21](lov-1979-05-18-18-foreldelsesloven.md) nr. 3 fjerde punktum og [§ 22](lov-1979-05-18-18-foreldelsesloven.md) nr. 2.
 
-*Endret ved [lov 10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Avbrudd av foreldelse.
 
@@ -135,7 +135,7 @@ c. når fornærmede fremmer krav til pådømmelse i straffesak etter [straffepro
 
 3. Er det avtalt at tvist om en fordring skal avgjøres ved voldgift, avbrytes foreldelse når voldgiftsak er innledet etter [voldgiftsloven § 23](lov-2004-05-14-25-voldgiftsloven.md). Er det ellers hjemmel for annen særskilt avgjørelsesmåte, avbrytes foreldelse ved at fordringshaveren gjør det som fra dennes side trengs for å sette saken i gang. Bestemmelsen i nr. 2 bokstav b gjelder tilsvarende.
 
-*Endret ved [lover 14 mai 2004 nr. 25](lov-2004-05-14-25-voldgiftsloven.md) (ikr. 1 jan 2005 iflg. [res. 14 mai 2004 nr. 751](https://lovdata.no/forskrift/2004-05-14-751)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lover 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3) og [21 des 2007 nr. 127](https://lovdata.no/lov/2007-12-21-127), [14 juni 2019 nr. 21](lov-2019-06-14-21-arveloven.md) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](https://lovdata.no/forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](https://lovdata.no/lov/2020-12-18-149).*
+*Endret ved [lover 14 mai 2004 nr. 25](lov-2004-05-14-25-voldgiftsloven.md) (ikr. 1 jan 2005 iflg. [res. 14 mai 2004 nr. 751](https://lovdata.no/forskrift/2004-05-14-751)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lover 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3) og [21 des 2007 nr. 127](https://lovdata.no/lov/2007-12-21-127)), [14 juni 2019 nr. 21](lov-2019-06-14-21-arveloven.md) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](https://lovdata.no/forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](https://lovdata.no/lov/2020-12-18-149)).*
 
 ### § 15 a. (Gruppesøksmål)
 
@@ -145,7 +145,7 @@ c. når fornærmede fremmer krav til pådømmelse i straffesak etter [straffepro
 
 (3) For den som trer ut som gruppemedlem, fortsetter foreldelsesfristen å løpe fra det tidspunkt retten mottar melding om uttreden.
 
-*Tilføyd ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Tilføyd ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 ### § 16. (Administrativ avgjørelse m.m.)
 
@@ -170,17 +170,17 @@ d. tvist om krav mot den offentlige forvaltning som bringes inn for Sivilombudet
 
 4. For krav som kommunene inndriver som særnamsmyndighet, avbrytes foreldelsen når skyldneren er gitt varsel etter [tvangsfullbyrdelsesloven § 2-15 annet ledd](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md). For øvrig gjelder nr. 3 tilsvarende.
 
-*Endret ved [lover 26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [25 juni 2004 nr. 51](https://lovdata.no/lov/2004-06-25-51) (ikr. 1 juli 2004 iflg. [res. 25 juni 2004 nr. 980](https://lovdata.no/forskrift/2004-06-25-980), gjelder også fordringer som ikke er foreldet når endringen trer i kraft), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](https://lovdata.no/forskrift/2025-06-10-967) bokstav a).*
+*Endret ved [lover 26 juni 1992 nr. 86](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), [25 juni 2004 nr. 51](https://lovdata.no/lov/2004-06-25-51) (ikr. 1 juli 2004 iflg. [res. 25 juni 2004 nr. 980](https://lovdata.no/forskrift/2004-06-25-980), gjelder også fordringer som ikke er foreldet når endringen trer i kraft), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg).*
 
-### § 18. (Konkurs, gjeldsforhandling og skifte).
+### § 18. (Konkurs, rekonstruksjonsforhandling, gjeldsforhandling og skifte).
 
 1. Når fordringshaveren begjærer konkurs eller offentlig skifte, blir dermed foreldelse av hans fordring avbrutt.
 
-2. Er skyldnerens bo under konkurs, gjeldsforhandling etter [konkursloven](lov-1984-06-08-58-konkursloven.md), offentlig skifte, eller er det åpnet gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md), avbrytes ellers foreldelse når fordringshaveren anmelder fordringen i boet eller til namsmyndigheten. Foreldelse av alle fordringer som blir anmeldt innen utløpet av meldefristen i boet anses avbrutt den dag da det ble åpnet konkurs, gjeldsforhandling etter konkursloven eller gjeldsordningsloven eller offentlig skifte.
+2. Er skyldnerens bo under konkurs, rekonstruksjonsforhandling eller offentlig skifte, eller er det åpnet gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md), avbrytes ellers foreldelse når fordringshaveren anmelder fordringen i boet, eller til namsmannen. Foreldelse av alle fordringer som blir anmeldt innen utløpet av meldefristen i boet, anses avbrutt den dag da det ble åpnet konkurs, rekonstruksjonsforhandling, gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md) eller offentlig skifte.
 
 3. Avbrudd har virkning også i forhold til skyldneren og hans arvinger.
 
-*Endret ved [lover 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [7 juni 1985 nr. 52](https://lovdata.no/lov/1985-06-07-52), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [7 juni 1985 nr. 52](https://lovdata.no/lov/1985-06-07-52), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 19. (Prosessvarsel.)
 
@@ -188,7 +188,7 @@ d. tvist om krav mot den offentlige forvaltning som bringes inn for Sivilombudet
 
 2. Samme regel gjelder når fordringen avhenger av et rettsforhold som det er reist sak om av eller mot fordringshaveren.
 
-*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 ## Virkningen av avbrutt foreldelse.
 
@@ -208,7 +208,7 @@ Når foreldelse avbrytes ved erkjennelse etter [§ 14](lov-1979-05-18-18-forelde
 
 5. Er foreldelse avbrutt etter [§§ 15](lov-1979-05-18-18-foreldelsesloven.md) til [19](lov-1979-05-18-18-foreldelsesloven.md), løper ikke foreldelsesfristen for senere forfalte renter så lenge den rentebærende fordringen består.
 
-*Endret ved [lover 11 juni 1993 nr. 83](https://lovdata.no/lov/1993-06-11-83) (ikr. 1 aug 1993 iflg. [res. 23 juli 1993 nr. 764](https://lovdata.no/forskrift/1993-07-23-764) – får også virkning for tilfeller der foreldelsesfristen er avbrutt etter § 17 før ikrafttredelsen, med mindre fordringen ved ikrafttredelsen allerede var foreldet), [26 juni 1998 nr. 46](https://lovdata.no/lov/1998-06-26-46) (ikr. 1 okt 1998 iflg. [res. 26 juni 1998 nr. 600](https://lovdata.no/forskrift/1998-06-26-600)), [25 jan 2002 nr. 2](https://lovdata.no/lov/2002-01-25-2), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [25 juni 2004 nr. 51](https://lovdata.no/lov/2004-06-25-51) (ikr. 1 juli 2004 iflg. [res. 25 juni 2004 nr. 980](https://lovdata.no/forskrift/2004-06-25-980), gjelder også fordringer som ikke er foreldet når endringen trer i kraft), [20 des 2022 nr. 115](https://lovdata.no/lov/2022-12-20-115), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](https://lovdata.no/forskrift/2025-06-10-967) bokstav a).*
+*Endret ved [lover 11 juni 1993 nr. 83](https://lovdata.no/lov/1993-06-11-83) (ikr. 1 aug 1993 iflg. [res. 23 juli 1993 nr. 764](https://lovdata.no/forskrift/1993-07-23-764) – får også virkning for tilfeller der foreldelsesfristen er avbrutt etter § 17 før ikrafttredelsen, med mindre fordringen ved ikrafttredelsen allerede var foreldet), [26 juni 1998 nr. 46](https://lovdata.no/lov/1998-06-26-46) (ikr. 1 okt 1998 iflg. [res. 26 juni 1998 nr. 600](https://lovdata.no/forskrift/1998-06-26-600)), [25 jan 2002 nr. 2](https://lovdata.no/lov/2002-01-25-2), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [25 juni 2004 nr. 51](https://lovdata.no/lov/2004-06-25-51) (ikr. 1 juli 2004 iflg. [res. 25 juni 2004 nr. 980](https://lovdata.no/forskrift/2004-06-25-980), gjelder også fordringer som ikke er foreldet når endringen trer i kraft), [20 des 2022 nr. 115](https://lovdata.no/lov/2022-12-20-115), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg).*
 
 ### § 22. (Tilleggsfrist etter avvisning m.m.)
 
@@ -216,11 +216,11 @@ Når foreldelse avbrytes ved erkjennelse etter [§ 14](lov-1979-05-18-18-forelde
 
 2. Blir en begjæring om konkurs eller offentlig skifte, jfr. [§ 18](lov-1979-05-18-18-foreldelsesloven.md), ikke tatt til følge eller en rettidig anmeldt fordring ikke anerkjent i boet, varer virkningen av avbruddet i 1 år etter at det ble truffet avgjørelse, i tilfelle i høyere instans, om ikke å ta begjæringen til følge eller om ikke å anerkjenne eller prøve fordringen. Er formell beslutning om dette ikke truffet og meddelt fordringshaveren, regnes fristen fra den dag da behandlingen ble avsluttet, i tilfelle ved avgjørelse i høyere instans. Blir et forslag til frivillig eller tvungen gjeldsordning etter gjeldsordningsloven ikke vedtatt eller stadfestet, jf. [gjeldsordningsloven §§ 4-12](lov-1992-07-17-99-gjeldsordningsloven.md) og [5-4](lov-1992-07-17-99-gjeldsordningsloven.md), varer virkningen av avbruddet i 1 år etter at det ble truffet avgjørelse, i tilfelle i høyere instans, om å nekte stadfestelse av tvungen gjeldsordning, eller i 1 år etter at fristen for å ta stilling til frivillig gjeldsordning etter [gjeldsordningsloven § 4-12](lov-1992-07-17-99-gjeldsordningsloven.md) er løpt ut.
 
-3. Ved gjeldsforhandling etter loven gjelder bestemmelsen i nr. 2 annet punktum tilsvarende for rettidig anmeldt fordring.
+3. Ved rekonstruksjonsforhandling gjelder bestemmelsen i nr. 2 annet punktum tilsvarende for rettidig anmeldt fordring.
 
 4. Opphører et utleggstrekk som fordringen tar del i, inntrer ikke foreldelse før tidligst 1 år etter opphøret. Nr. 1 annet og tredje punktum gjelder tilsvarende.
 
-*Endret ved [lover 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [11 juni 1993 nr. 83](https://lovdata.no/lov/1993-06-11-83) (ikr. 1 aug 1993 iflg. [res. 23 juli 1993 nr. 764](https://lovdata.no/forskrift/1993-07-23-764) – får også virkning for tilfeller der foreldelsesfristen er avbrutt etter § 17 før ikrafttredelsen, med mindre fordringen ved ikrafttredelsen allerede var foreldet), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](https://lovdata.no/forskrift/2025-06-10-967) bokstav a). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [11 juni 1993 nr. 83](https://lovdata.no/lov/1993-06-11-83) (ikr. 1 aug 1993 iflg. [res. 23 juli 1993 nr. 764](https://lovdata.no/forskrift/1993-07-23-764) – får også virkning for tilfeller der foreldelsesfristen er avbrutt etter § 17 før ikrafttredelsen, med mindre fordringen ved ikrafttredelsen allerede var foreldet), [10 jan 2003 nr. 1](https://lovdata.no/lov/2003-01-10-1) (ikr. 1 juli 2003 iflg. [res. 10 jan 2003 nr. 15](https://lovdata.no/forskrift/2003-01-10-15)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), [25 april 2025 nr. 12](lov-2025-04-25-12-innkrevingsloven.md) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 23. (Avbrudd og avgjørelse i utlandet.)
 

@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2005-06-10
 - **I kraft fra:** 2006-07-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 07.05.2026 nr. 16 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 40 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Forsikring; Erstatnings- og forsikringsrett; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX del I nr. 31d (direktiv (EU) 2016/2341 som opphever direktiv 2003/41) og del V.
 - **Endrer:** lov 10.06.1988 nr. 39
@@ -387,9 +387,11 @@ Foretakets bufferfond skal være fordelt på de enkelte kontraktene. Foretaket f
 
 Dersom avkastningen tilordnet en kontrakt etter [§ 3-13](lov-2005-06-10-44-forsikringsvirksomhetsloven.md) første ledd i et år er negativ eller ikke er stor nok til å dekke det årlige kravet til økning i premiereserven etter premieberegningsgrunnlaget, kan kravet oppfylles ved bruk av bufferfond tilordnet kontrakten.
 
+For kontrakter etter [§ 3-16](lov-2005-06-10-44-forsikringsvirksomhetsloven.md) skal gjenværende bufferfond ved rettighetshavers død, når det ikke er etterlatte med krav på etterlattepensjon knyttet til kontrakten, fordeles til bufferfond tilordnet de øvrige kontraktene etter [§ 3-16](lov-2005-06-10-44-forsikringsvirksomhetsloven.md). Beløpet fordeles i henhold til beregningsgrunnlaget som følge av at foretakets forpliktelse overfor forsikrede som er død i løpet av året, er bortfalt, jf. [§ 3-9 tredje ledd](lov-2005-06-10-44-forsikringsvirksomhetsloven.md).
+
 Midler som er avsatt til bufferfond, kan i et senere år tilordnes kontrakten som overskudd.
 
-*Endret ved lover [19 juni 2009 nr. 48](https://lovdata.no/lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](https://lovdata.no/forskrift/2009-12-18-1603)), [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350), tidligere § 9-17), [22 des 2021 nr. 164](https://lovdata.no/lov/2021-12-22-164) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3810](https://lovdata.no/forskrift/2021-12-22-3810)), [16 juni 2023 nr. 43](https://lovdata.no/lov/2023-06-16-43) (i kraft 1 jan 2024 iflg. [res. 16 juni 2023 nr. 935](https://lovdata.no/forskrift/2023-06-16-935)). **Endres** ved lov [7 mai 2026 nr. 16](lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven.md) (i kraft 1 jan 2027 iflg. [forskrift 25 juni 2026 nr. 1341](../forskrifter/for-2026-06-25-1341-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensj.md)).*
+*Endret ved lover [19 juni 2009 nr. 48](https://lovdata.no/lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](https://lovdata.no/forskrift/2009-12-18-1603)), [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350), tidligere § 9-17), [22 des 2021 nr. 164](https://lovdata.no/lov/2021-12-22-164) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3810](https://lovdata.no/forskrift/2021-12-22-3810)), [16 juni 2023 nr. 43](https://lovdata.no/lov/2023-06-16-43) (i kraft 1 jan 2024 iflg. [res. 16 juni 2023 nr. 935](https://lovdata.no/forskrift/2023-06-16-935)), [7 mai 2026 nr. 16](lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven.md) (i kraft 1 jan 2027 iflg. [forskrift 25 juni 2026 nr. 1341](../forskrifter/for-2026-06-25-1341-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensj.md)).*
 
 ### § 3-19 a. Betinget egenkapitalbidrag for kontraktsfastsatte forpliktelser
 
@@ -828,9 +830,9 @@ I pensjonsordninger med innskuddspensjon omfatter pensjonsordningens midler pens
 
 Ved flytting overføres den forsikringskapital som er knyttet til pensjonsordningen beregnet på tidspunktet for oppsigelsestidens utløp. Pensjonsordningens andel av overskudd i flytteåret frem til tidspunktet for oppsigelsestidens utløp omfattes også. Betingede egenkapitalbidrag i samsvar med [§ 3-19 a](lov-2005-06-10-44-forsikringsvirksomhetsloven.md) omfattes ikke.
 
-Forvaltes pensjonsordningens midler i egen eller egne investeringsporteføljer, legges markedsverdien av porteføljen ved utløpet av oppsigelsesfristen til grunn ved verdiberegningen. Dette gjelder også avkastnings- og verdisikringsgarantier knyttet til porteføljene. [Foretakspensjonsloven § 11-1](lov-2000-03-24-16-foretakspensjonsloven.md) fjerde ledd gjelder tilsvarende.
+Markedsverdien av midlene ved utløpet av oppsigelsesfristen skal legges til grunn ved verdiberegningen. Dette gjelder også avkastnings- og verdisikringsgarantier knyttet til porteføljene. [Foretakspensjonsloven § 11-1](lov-2000-03-24-16-foretakspensjonsloven.md) fjerde ledd gjelder tilsvarende.
 
-*Endret ved lover [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350), tidligere § 11-7), [22 des 2021 nr. 164](https://lovdata.no/lov/2021-12-22-164) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3810](https://lovdata.no/forskrift/2021-12-22-3810)), [16 juni 2023 nr. 43](https://lovdata.no/lov/2023-06-16-43) (i kraft 1 jan 2024 iflg. [res. 16 juni 2023 nr. 935](https://lovdata.no/forskrift/2023-06-16-935)), [7 mai 2026 nr. 16](lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven.md) (i kraft 1 juni 2026 iflg. [forskrift 25 juni 2026 nr. 1341](../forskrifter/for-2026-06-25-1341-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensj.md), se forskrift for overgangsregel). **Endres** ved lov [7 mai 2026 nr. 16](lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven.md) (i kraft 1 jan 2027 iflg. [forskrift 25 juni 2026 nr. 1341](../forskrifter/for-2026-06-25-1341-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensj.md)).*
+*Endret ved lover [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350), tidligere § 11-7), [22 des 2021 nr. 164](https://lovdata.no/lov/2021-12-22-164) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3810](https://lovdata.no/forskrift/2021-12-22-3810)), [16 juni 2023 nr. 43](https://lovdata.no/lov/2023-06-16-43) (i kraft 1 jan 2024 iflg. [res. 16 juni 2023 nr. 935](https://lovdata.no/forskrift/2023-06-16-935)), [7 mai 2026 nr. 16](lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven.md) (i kraft 1 juni 2026 iflg. [forskrift 25 juni 2026 nr. 1341](../forskrifter/for-2026-06-25-1341-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensj.md), se forskrift for overgangsregel), [7 mai 2026 nr. 16](lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven.md) (i kraft 1 jan 2027 iflg. [forskrift 25 juni 2026 nr. 1341](../forskrifter/for-2026-06-25-1341-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensj.md)).*
 
 ### § 6-8. Premiereserve for uføreytelser
 
@@ -1046,17 +1048,53 @@ Finanstilsynet avgjør i tvilstilfelle om et foretak faller inn under første le
 
 *Endret ved lover [19 juni 2009 nr. 48](https://lovdata.no/lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](https://lovdata.no/forskrift/2009-12-18-1603)), [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350), tidligere § 15-8).*
 
-## Kapittel 9. Straffebestemmelser
+## Kapittel 9. Tilsyn, forvaltningstiltak, administrative sanksjoner og straff
 
-*Overskriften endret ved [lov 10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350)). Kapittelet **endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+*Overskriften endret ved lover [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350)), [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
-### § 9-1. Straffeansvar
+### § 9-1. Finanstilsynets taushetsplikt mv.
+
+Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler sanksjoner og andre tiltak som knytter seg til overtredelse av regler i loven her, eller forskrifter i medhold av loven, dersom offentliggjøring av opplysningene kan skape alvorlig uro på finansmarkedene eller påføre de berørte partene uforholdsmessig stor skade. [Forvaltningsloven § 13](lov-1967-02-10-forvaltningsloven.md) og [§§ 13 b](lov-1967-02-10-forvaltningsloven.md) til [13 e](lov-1967-02-10-forvaltningsloven.md) gjelder ikke for opplysninger som nevnt i første punktum.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+
+### § 9-2. Overtredelsesgebyr
+
+Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av [§ 2-3](lov-2005-06-10-44-forsikringsvirksomhetsloven.md), [§ 2-7](lov-2005-06-10-44-forsikringsvirksomhetsloven.md), [§ 3-8](lov-2005-06-10-44-forsikringsvirksomhetsloven.md), [§ 3-11 syvende ledd](lov-2005-06-10-44-forsikringsvirksomhetsloven.md) og [§ 3-23](lov-2005-06-10-44-forsikringsvirksomhetsloven.md) og forskrifter gitt i medhold av disse bestemmelsene. Medvirkning til overtredelse av disse bestemmelsene kan sanksjoneres på samme måte.
+
+Fysiske personer kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser begått av foretaket eller av noen som har handlet på foretakets vegne. Departementet kan i forskrift fastsette bestemmelser om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr.
+
+Fysiske personer kan ilegges overtredelsesgebyr på inntil 50 millioner kroner. Foretak kan ilegges overtredelsesgebyr på inntil 50 millioner kroner eller 10 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap, dersom dette utgjør et høyere beløp. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv [2013/34/EU](https://lovdata.no/eu/32013l0034), skal den relevante omsetningen være den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket. Overtredelsesgebyret kan fastsettes til inntil to ganger oppnådd fortjeneste eller unngått tap som følge av overtredelsen, dersom dette utgjør et høyere beløp enn etter første og annet punktum.
+
+Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen opphørte. Fristen avbrytes ved at Finanstilsynet sender forhåndsvarsel eller treffer vedtak om overtredelsesgebyr.
+
+Departementet kan fastsette utfyllende forskrifter til paragrafen her.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+
+### § 9-3. Momenter ved ileggelse og utmåling av overtredelsesgebyr
+
+Ved vurderingen av om overtredelsesgebyr skal ilegges og ved utmåling kan det tas hensyn til
+
+a. overtredelsens grovhet og varighet
+b. graden av skyld hos overtrederen
+c. overtrederens finansielle styrke, særlig samlet omsetning eller årsinntekt
+d. oppnådd fortjeneste eller unngått tap
+e. tap påført tredjemann som følge av overtredelsen
+f. vilje til å samarbeide med myndighetene
+g. tidligere overtredelser
+h. forhold som nevnt i [forvaltningsloven § 46 annet ledd](lov-1967-02-10-forvaltningsloven.md)
+i. andre relevante forhold.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+
+### § 9-4. Straffeansvar
 
 Tillits- eller tjenestemenn i institusjoner som er underlagt denne lov og som forsettlig eller uaktsomt overtrer loven eller bestemmelse eller pålegg gitt med hjemmel i loven eller som overtrer ellers gjeldende regelverk for virksomheten, straffes med bøter, eller under særlig skjerpende omstendigheter med fengsel inntil 1 år, dersom forholdet ikke går inn under noen strengere straffebestemmelse.
 
 Hvis et pålegg av tilsynet ikke blir etterkommet, kan vedkommende departement bestemme at de personer og/eller den institusjon, institusjonens morselskap eller morselskapet i det konsern institusjonen er en del av, som skal oppfylle pålegget, skal betale en daglig løpende mulkt til forholdet er rettet. Pålegg om mulkt er tvangsgrunnlag for utlegg.
 
-*Endret ved lover [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350), tidligere § 16-1). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), blir § 9-4).*
+*Endret ved lover [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), [10 apr 2015 nr. 17](lov-2015-04-10-17-finansforetaksloven.md) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](https://lovdata.no/forskrift/2015-04-10-350), tidligere § 16-1), [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988), tidligere § 9-1).*
 
 ## Kapittel 10. Ikrafttredelses- og overgangsregler
 

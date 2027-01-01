@@ -6,8 +6,8 @@
 - **Departement:** Energidepartementet
 - **Kunngjort:** 2019-03-22
 - **I kraft fra:** 2019-07-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 20.06.2025 nr. 109 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Næringsrett > Bergverk. Mineraler. Muting; Selskaper, fond og foreninger > Selskaper. Statsforetak
 - **Siste rettelse:** 2024-01-01 (ansvarlig departement)
 - **Kilde:** <https://lovdata.no/lov/2019-03-22-7>
@@ -425,9 +425,9 @@ Ved pantsettelse av en andel i en tillatelse etter [§ 7-2](lov-2019-03-22-7-hav
 
 Departementet skal gi en panthaver et skriftlig varsel om tilbakekall eller oppgivelse av en tillatelse eller av en andel i denne, med meddelelse om at panteretten bortfaller dersom det ikke begjæres tvangssalg uten unødig opphold. Er tvangssalg begjært i rett tid, kan det ikke meddeles en ny tillatelse i strid med panthaverens rett.
 
-En panterett som nevnt i første ledd kan ikke overdras eller pantsettes uten departementets samtykke. Den kan heller ikke uten et slikt samtykke være gjenstand for utlegg, arrest eller gjeldsforhandling eller inngå i panthaverens konkursbo.
+En panterett som nevnt i første ledd kan ikke overdras eller pantsettes uten departementets samtykke. Den kan heller ikke uten et slikt samtykke være gjenstand for utlegg, arrest eller rekonstruksjonsforhandling eller inngå i panthaverens konkursbo.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Kapittel 8. Særlige regler om erstatning til norske fiskere
 
@@ -543,7 +543,7 @@ a. det foreligger en grov eller gjentatt overtredelse av bestemmelser gitt i ell
 b. rettighetshaveren ikke etterkommer et pålegg om å rette eller stanse forhold som er i strid med bestemmelser gitt i eller i medhold av denne loven eller vedtak truffet etter denne loven
 c. tillatelsen er gitt på grunnlag av uriktige eller ufullstendige opplysninger om forhold av vesentlig betydning
 d. vesentlige forutsetninger som lå til grunn for å gi tillatelsen er bortfalt
-e. den sikkerheten som rettighetshaveren plikter å stille etter [§ 9-2](lov-2019-03-22-7-havbunnsmineralloven.md) er vesentlig svekket, eller selskapet eller sammenslutningen som innehar tillatelsen, oppløses eller tas under akkord- eller konkursbehandling.
+e. den sikkerheten som rettighetshaveren plikter å stille etter [§ 9-2](lov-2019-03-22-7-havbunnsmineralloven.md) er vesentlig svekket, selskapet eller sammenslutningen som innehar tillatelsen, oppløses, eller det åpnes rekonstruksjonsforhandling eller konkurs i selskapet eller sammenslutningen.
 
 En endring eller et tilbakekall av en tillatelse etter første ledd kan gjøres tidsbegrenset. Tidsbegrensede endringer eller tilbakekall kan gjøres betinget av at bestemte forhold utbedres eller endres.
 
@@ -551,7 +551,7 @@ Ved avgjørelser etter paragrafen her skal det tas hensyn til det økonomiske ta
 
 Departementet kan gi forskrift om endringer og tilbakekall av tillatelser.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 9-10. Følgene av tilbakekall, oppgivelse av rettigheter eller bortfall av andre grunner
 

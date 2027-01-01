@@ -6,8 +6,8 @@
 - **Departement:** Barne- og familiedepartementet
 - **Kunngjort:** 2020-04-24 12:00
 - **I kraft fra:** 2021-01-01, 2022-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 14.03.2025 nr. 3 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Familie-, person- og barnerett > Ekteskap og samboerskap (husstandsfellesskap); Familie-, person- og barnerett > Trossamfunn. Kirken; Kultur, idrett og underholdning > Arkiv
 - **Endrer:** lov 13.06.1969 nr. 25; lov 12.06.1981 nr. 64; lov 07.06.1996 nr. 31
 - **Siste rettelse:** 2022-03-10 (tegnsetting i lister tilpasset universell utforming)
@@ -158,11 +158,11 @@ Bestemmelsene i [§ 5 femte ledd bokstav b](lov-2020-04-24-31-trossamfunnsloven.
 
 Regnskapsloven gjelder for regnskapet til rettssubjektet Den norske kirke og for regnskapet til soknet, med mindre departementet har fastsatt annet i forskrift.
 
-Et sokn kan ikke tas under konkursbehandling eller begjære åpning av gjeldsforhandlinger etter konkursloven.
+Et sokn kan ikke tas under konkursbehandling eller begjære åpning av rekonstruksjonsforhandling etter konkursloven.
 
 Eiendeler som Den norske kirke mottar fra Opplysningsvesenets fond, skal ikke gi Den norske kirke økonomisk gevinst til fordel for sin alminnelige virksomhet.
 
-*Endret ved lover [25 juni 2024 nr. 58](lov-2024-06-25-58-lov-om-omdanning-av-opplysningsvesenets-fond-til-aksjeselskap.md), [14 mars 2025 nr. 3](https://lovdata.no/lov/2025-03-14-3) (i kraft 1 jan 2026 iflg. [res. 27. mai 2025 nr. 853](https://lovdata.no/forskrift/2025-05-27-853)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [25 juni 2024 nr. 58](lov-2024-06-25-58-lov-om-omdanning-av-opplysningsvesenets-fond-til-aksjeselskap.md), [14 mars 2025 nr. 3](https://lovdata.no/lov/2025-03-14-3) (i kraft 1 jan 2026 iflg. [res. 27. mai 2025 nr. 853](https://lovdata.no/forskrift/2025-05-27-853)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 15. Kirkebygg
 

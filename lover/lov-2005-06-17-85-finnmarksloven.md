@@ -6,8 +6,8 @@
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2005-06-17
 - **I kraft fra:** 2005-11-25, 2006-07-01, 2008-03-14
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 20.06.2025 nr. 102 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Landbruk, jakt og skogbruk > Jakt og innlandsfiske; Landbruk, jakt og skogbruk > Reindrift; Miljøvern, natur og friluftsliv > Naturmangfold/naturfredning; Miljøvern, natur og friluftsliv > Vannressurser; Samerett > Finnmark
 - **Endrer:** lov/1965-03-12
 - **Siste rettelse:** 2026-04-17 (oppdatert versjon av samisk oversettelse)
@@ -136,9 +136,9 @@ Finnmarkseiendommen skal registreres i foretaksregisteret.
 
 Fast eiendom som Finnmarkseiendommen eier og begrensede rettigheter som Finnmarkseiendommen har i fast eiendom som andre eier, kan ikke stilles som sikkerhet for gjeld eller andre forpliktelser og kan ikke være gjenstand for kreditorbeslag. Dette gjelder likevel ikke eiendommer og begrensede rettigheter i eiendommer som er fradelt ved offentlig delingsforretning og som er utlagt til bebyggelse og anlegg i planer etter plan- og bygningsloven, eller fradelte tomter som er bebygd.
 
-Det kan ikke åpnes konkurs eller gjeldsforhandling hos Finnmarkseiendommen.
+Det kan ikke åpnes konkurs eller rekonstruksjonsforhandling hos Finnmarkseiendommen.
 
-*Endret ved [lov 27 juni 2008 nr. 71](lov-2008-06-27-71-plan-og-bygningsloven.md) (ikr. 1 juli 2009 iflg. [res. 12 juni 2009 nr. 638](https://lovdata.no/forskrift/2009-06-12-638)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [27 juni 2008 nr. 71](lov-2008-06-27-71-plan-og-bygningsloven.md) (ikr. 1 juli 2009 iflg. [res. 12 juni 2009 nr. 638](https://lovdata.no/forskrift/2009-06-12-638)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 15. Utdeling av overskudd
 
@@ -373,7 +373,7 @@ d. den motparten kravet rettes mot
 
 Selv om fristen etter første ledd har løpt ut, skal utmarksdomstolen likevel behandle saker som kommer inn før alle saker fra samme felt er avsluttet, dersom den finner at saken egner seg for slik behandling og den kan behandles uten vesentlig forsinkelse for domstolens saksavvikling. Avgjørelser etter leddet her kan ikke angripes.
 
-*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 #### § 39. Avvisning
 
@@ -381,7 +381,7 @@ Saker som finnes ikke å egne seg for behandling i utmarksdomstolen, kan domstol
 
 Før en sak avvises, skal saksøkeren gis anledning til å uttale seg. Saken kan avvises uten at partene innkalles til rettsmøte. Avvisning etter paragrafen her kan ikke angripes.
 
-*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 #### § 40. Forening av saker, oppdeling m.m.
 
@@ -397,7 +397,7 @@ Før avgjørelser etter første ledd treffes skal partene gis anledning til å u
 
 Beslutninger etter paragrafen her kan ikke angripes.
 
-*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 #### § 41. Ansvaret for sakens opplysning m.m.
 
@@ -411,7 +411,7 @@ Rettsmøter til avhør av parter og vitner utenfor hovedforhandling kan holdes a
 
 Utmarksdomstolens avgjørelser kan påankes til Høyesterett når anke ikke er avskåret etter loven her.
 
-*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved [lov 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 #### § 43. Utgiftene ved saken
 
@@ -429,7 +429,7 @@ Når særlige grunner tilsier det, kan utmarksdomstolen pålegge en part helt el
 
 For behandlingen av saker for utmarksdomstolen betales det ikke gebyr. For anke over utmarksdomstolens avgjørelser gjelder [lov 17. desember 1982 nr. 86](lov-1982-12-17-86-rettsgebyrloven.md) om rettsgebyr [§ 8](lov-1982-12-17-86-rettsgebyrloven.md).
 
-*Endret ved [lover 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3), [16 des 2016 nr. 93](https://lovdata.no/lov/2016-12-16-93) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1609](https://lovdata.no/forskrift/2016-12-16-1609) og får bare anvendelse på søksmål som reises etter 8 des 2015, for så vidt gjelder utgifter pådratt etter lovens ikrafttredelse).*
+*Endret ved [lover 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), [16 des 2016 nr. 93](https://lovdata.no/lov/2016-12-16-93) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1609](https://lovdata.no/forskrift/2016-12-16-1609) og får bare anvendelse på søksmål som reises etter 8 des 2015, for så vidt gjelder utgifter pådratt etter lovens ikrafttredelse).*
 
 ### III Fellesregler
 
@@ -441,9 +441,9 @@ Om bruk av samisk språk gjelder [sameloven kapittel 3](lov-1987-06-12-56-samelo
 
 Rettskraftige dommer fra utmarksdomstolen samt erklæringer og avtaler som er avgitt eller inngått i samsvar med Finnmarkskommisjonens konklusjoner, kan bringes inn for jordskifteretten som gjennomfører grensemerking i terrenget, koordinatfesting og kartlegging av grensene i samsvar med dommen, erklæringen eller avtalen. Saksbehandlingsreglene i jordskiftelova gjelder så langt de passer. Jordskifteretten settes uten jordskiftemeddommere. Det skal ikke betales gebyr etter jordskiftelova §§ 7-2 til 7-4. Partene skal heller ikke betale for kostnadene ved grensemerking, koordinatfesting og kartlegging av grensene. For tinglysing gjelder [jordskiftelova § 6-31](https://lovdata.no/lov/2013-06-21-100/§6-31).
 
-For rettigheter som er fastlått i en rettskraftig dom fra utmarksdomstolen eller i en erklæring eller avtale i samsvar med Finnmarkskommisjonens konklusjoner, er offentligrettslige begrensninger i adgangen til å stifte eller overdra slike rettigheter ikke til hinder for at rettigheten tinglyses. Det betales ikke gebyr eller dokumentavgift ved tinglysingen.
+For rettigheter som er fastslått i en rettskraftig dom fra utmarksdomstolen eller i en erklæring eller avtale i samsvar med Finnmarkskommisjonens konklusjoner, er offentligrettslige begrensninger i adgangen til å stifte eller overdra slike rettigheter ikke til hinder for at rettigheten tinglyses. Det betales ikke gebyr ved tinglysingen.
 
-*Endret ved [lov 21 juni 2013 nr. 100](https://lovdata.no/lov/2013-06-21-100) (ikr. 1 jan 2016 iflg. [res. 21 juni 2013 nr. 736](https://lovdata.no/forskrift/2013-06-21-736)). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
+*Endret ved [lover 21 juni 2013 nr. 100](https://lovdata.no/lov/2013-06-21-100) (ikr. 1 jan 2016 iflg. [res. 21 juni 2013 nr. 736](https://lovdata.no/forskrift/2013-06-21-736)), [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
 
 #### § 46. Forholdet til annen lovgivning
 
@@ -451,7 +451,7 @@ Domstolloven kapittel 6 om ugildhet og offentleglova gjelder så langt de passer
 
 Domstolloven og tvisteloven gjelder så langt de passer for utmarksdomstolens virksomhet, dersom ikke annet er bestemt i loven her. [Advokatloven § 27 andre ledd](lov-2022-05-12-28-advokatloven.md) gjelder ikke for advokater som konstitueres som medlemmer av Utmarksdomstolen.
 
-*Endret ved [lover 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3), [19 mai 2006 nr. 16](https://lovdata.no/lov/2006-05-19-16) (ikr. 1 jan 2009 iflg. [res. 17 okt 2008 nr. 1118](https://lovdata.no/forskrift/2008-10-17-1118)), [20 des 2019 nr. 108](https://lovdata.no/lov/2019-12-20-108) (ikr. 1 jan 2020 iflg. [res. 20 des 2019 nr. 1927](https://lovdata.no/forskrift/2019-12-20-1927)), [7 mai 2021 nr. 34](https://lovdata.no/lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](https://lovdata.no/forskrift/2021-05-07-1416)), [9 juni 2023 nr. 27](https://lovdata.no/lov/2023-06-09-27) (i kraft 1 jan 2024 iflg. [res. 9 juni 2023 nr. 806](https://lovdata.no/forskrift/2023-06-09-806)), [12 mai 2022 nr. 28](lov-2022-05-12-28-advokatloven.md) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](https://lovdata.no/forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](https://lovdata.no/lov/2024-06-21-46)),*
+*Endret ved [lover 17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), [19 mai 2006 nr. 16](https://lovdata.no/lov/2006-05-19-16) (ikr. 1 jan 2009 iflg. [res. 17 okt 2008 nr. 1118](https://lovdata.no/forskrift/2008-10-17-1118)), [20 des 2019 nr. 108](https://lovdata.no/lov/2019-12-20-108) (ikr. 1 jan 2020 iflg. [res. 20 des 2019 nr. 1927](https://lovdata.no/forskrift/2019-12-20-1927)), [7 mai 2021 nr. 34](https://lovdata.no/lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](https://lovdata.no/forskrift/2021-05-07-1416)), [9 juni 2023 nr. 27](https://lovdata.no/lov/2023-06-09-27) (i kraft 1 jan 2024 iflg. [res. 9 juni 2023 nr. 806](https://lovdata.no/forskrift/2023-06-09-806)), [12 mai 2022 nr. 28](lov-2022-05-12-28-advokatloven.md) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](https://lovdata.no/forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](https://lovdata.no/lov/2024-06-21-46)),*
 
 #### § 47. Fullmakt til å gi nærmere regler
 

@@ -6,6 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2025-05-27 11:45
 - **I kraft fra:** 2025-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 40 fra 2027-01-01
 - **Rettsområde:** EU/EØS-rett > Finansielle tjenester; Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Obligasjoner
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 31r (forordning (EU) 2023/1114).
 - **Merknad:** Prop. 55 LS (2024–2025), Innst. 254 L (2024–2025), Lovvedtak 56 (2024–2025). Stortingets første og andre gangs behandling hhv. 15. og 20. mai 2025. Fremmet av Finansdepartementet.
@@ -97,9 +99,11 @@ c. domeneregistre eller domeneregisterførere å slette et fullt kvalifisert dom
 
 (1) Dersom styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i en kryptoeiendelstjenesteyter har overtrådt eller medvirket til overtredelse av bestemmelser gitt i eller i medhold av loven her, kan Finanstilsynet fatte vedtak om at vedkommende ikke kan ha ledelsesfunksjon i en kryptoeiendelstjenesteyter dersom overtredelsen eller medvirkningen til denne medfører at vedkommende må anses uskikket til å ha slik ledelsesfunksjon.
 
-(2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+(2) Et vedtak etter første ledd kan gis for et tidsrom av inntil fem år.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+(3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+
+*Endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ## § 11. Administrativ inndragning
 

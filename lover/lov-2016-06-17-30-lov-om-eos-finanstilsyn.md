@@ -5,8 +5,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2016-06-17 16:30
 - **I kraft fra:** 2016-10-03, 2017-01-01, Kongen bestemmer
-- **Siste endring i kraft:** 2025-07-01
-- **Sist endret ved:** lov 27.05.2025 nr. 20 fra 2025-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 06.02.2026 nr. 3 fra 2027-01-01
 - **Rettsområde:** EU/EØS-rett > Finansielle tjenester; Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Obligasjoner
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 31g (forordning (EU) nr. 1093/2010), nr. 31h (forordning (EU) nr. 1094/2010), nr. 31i (forordning (EU) nr. 1095/2010), nr. 31f (forordning (EU) nr. 1092/2010).
 - **Endrer:** lov 29.06.2007 nr. 75; lov 20.06.2014 nr. 30
@@ -15,9 +15,9 @@
 
 ## § 1. EØS-regler om Den europeiske banktilsynsmyndighet
 
-[EØS-avtalen vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9) nr. 31g (forordning [(EU) nr. 1093/2010](https://lovdata.no/eu/32010r1093)) om opprettelse av en europeisk tilsynsmyndighet (Den europeiske banktilsynsmyndighet) som endret ved forordning [(EU) nr. 1022/2013](https://lovdata.no/eu/32013r1022) og forordning [(EU) nr. 2023/1114](https://lovdata.no/eu/32023r1114), gjelder som lov med de tilpasninger som følger av [vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9), [protokoll 1](https://lovdata.no/avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig.
+[EØS-avtalen vedlegg IX](https://lovdata.no/avtale/avt-1992-05-02-1-v9) nr. 31g (forordning [(EU) nr. 1093/2010](https://lovdata.no/eu/32010r1093)) om opprettelse av en europeisk tilsynsmyndighet (Den europeiske banktilsynsmyndighet) som endret ved forordning [(EU) nr. 1022/2013](https://lovdata.no/eu/32013r1022) og forordning [(EU) 2019/2033](https://lovdata.no/eu/32019r2033), gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-*Endret ved lov [27 mai 2025 nr. 20](lov-2025-05-27-20-kryptoeiendelsloven.md) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 867](https://lovdata.no/forskrift/2025-05-27-867)). **Endres** ved lov [6 feb 2026 nr. 3](lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](https://lovdata.no/forskrift/2026-11-27-2561)).*
+*Endret ved lover [27 mai 2025 nr. 20](lov-2025-05-27-20-kryptoeiendelsloven.md) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 867](https://lovdata.no/forskrift/2025-05-27-867)), [6 feb 2026 nr. 3](lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](https://lovdata.no/forskrift/2026-11-27-2561)).*
 
 ## § 2. EØS-regler om Den europeiske tilsynsmyndighet for forsikring og tjenestepensjoner
 

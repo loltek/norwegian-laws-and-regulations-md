@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1985-06-21-79
 - **Departement:** Nærings- og fiskeridepartementet
 - **I kraft fra:** 1988-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 20.06.2025 nr. 106 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Fast eiendoms rettsforhold > Tinglysing. Registrering; Immaterialrett > Varemerke. Firma; Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper
 - **Siste rettelse:** 2021-08-24 (faglige fotnoter fjernet, struktur)
 - **Merknad:** Lovens tittel endret ved lov 5 sep 2003 nr. 91 (ikr. 1 mars 2004 iflg. res. 5 sep 2003 nr. 1118). – Jf. tidligere lover 3 juni 1874, 17 mai 1890 nr. 6, 2 juli 1910 nr. 5 §§ 26 -27.
@@ -242,7 +242,7 @@ En avgjørelse fra Patentstyret om å avvise eller avslå et krav om administrat
 
 Et vedtak fra Patentstyret om å oppheve registreringen av et foretaksnavn på grunnlag av [§ 3-6](lov-1985-06-21-79-foretaksnavneloven.md) kan bringes inn for domstolen av rettighetshaveren hvis klageretten etter [§ 3-7](lov-1985-06-21-79-foretaksnavneloven.md) har blitt brukt, og Klagenemnden har avgjort klagen. Søksmål må være reist innen to måneder etter den dagen da meldingen om avgjørelsen ble sendt til rettighetshaveren. Det kan ikke gis oppfriskning mot oversittelse av søksmålsfristen, som skal nevnes i meldingen om vedtaket. Søksmål rettes mot staten ved Klagenemnden.
 
-*Tilføyd ved lov [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), endret ved lover [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3), [22 juni 2012 nr. 58](https://lovdata.no/lov/2012-06-22-58) (ikr. 1 apr 2013 iflg. [res. 1 mars 2013 nr. 244](https://lovdata.no/forskrift/2013-03-01-244)).*
+*Tilføyd ved lov [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), endret ved lover [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), [22 juni 2012 nr. 58](https://lovdata.no/lov/2012-06-22-58) (ikr. 1 apr 2013 iflg. [res. 1 mars 2013 nr. 244](https://lovdata.no/forskrift/2013-03-01-244)).*
 
 ## Kapittel 4. Overdragelse mv. av foretaksnavn og sekundære forretningskjennetegn
 
@@ -322,7 +322,7 @@ For bruk av andre foretaksnavn enn dem som er vernet etter [§§ 3-2](lov-1985-0
 
 Den som bruker foretaksnavn i strid med denne lov straffes med bøter eller med fengsel inntil tre måneder, for så vidt ikke strengere straffebestemmelse kommer til anvendelse. Medvirkning straffes ikke.
 
-*Endret ved lover [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](https://lovdata.no/lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](https://lovdata.no/forskrift/2013-05-31-543)), tidligere § 6-1, [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015).*
+*Endret ved lover [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](https://lovdata.no/lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](https://lovdata.no/forskrift/2013-05-31-543), tidligere § 6-1), [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015).*
 
 ### § 6-3.
 
@@ -330,7 +330,7 @@ Den som forsettlig eller uaktsomt har brukt foretaksnavn i strid med annens rett
 
 Er bruken skjedd i god tro, kan retten i den utstrekning det finnes rimelig, pålegge brukeren å erstatte skaden, dog ikke ut over den vinning som må antas å være oppnådd.
 
-*Endret ved lover [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](https://lovdata.no/lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](https://lovdata.no/forskrift/2013-05-31-543)), tidligere § 6-2.*
+*Endret ved lover [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](https://lovdata.no/lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](https://lovdata.no/forskrift/2013-05-31-543), tidligere § 6-2).*
 
 ## Kapittel 7. Forskjellige bestemmelser
 
@@ -340,9 +340,9 @@ Er bruken skjedd i god tro, kan retten i den utstrekning det finnes rimelig, på
 
 Partsangivelse ved foretaksnavn i dokumenter skal skje ved at det fulle foretaksnavn skrives med tydelig leselige bokstaver, stemples e.l., og at den eller de signaturberettigede egenhendig skriver sitt navn.
 
-Trer en juridisk person i likvidasjon eller åpnes det gjeldsforhandling eller konkurs hos innehaveren av et foretaksnavn skal foretaksnavnet ved tegning av foretaksnavnet gis en tilføyelse som angir dette, jf. [foretaksregisterloven § 7-2](lov-2025-06-20-106-foretaksregisterloven.md).[1]
+Trer en juridisk person i likvidasjon eller åpnes det rekonstruksjonsforhandling eller konkurs hos innehaveren av et foretaksnavn skal foretaksnavnet ved tegning av foretaksnavnet gis en tilføyelse som angir dette, jf. [foretaksregisterloven § 7-2](lov-2025-06-20-106-foretaksregisterloven.md).[1]
 
-*Endret ved lover [27 nov 1992 nr. 118](https://lovdata.no/lov/1992-11-27-118), [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), [19 juni 2015 nr. 77](https://lovdata.no/lov/2015-06-19-77) (ikr. 1 juli 2015 iflg. [res. 19 juni 2015 nr. 675](https://lovdata.no/forskrift/2015-06-19-675)), [20 juni 2025 nr. 106](lov-2025-06-20-106-foretaksregisterloven.md) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1119](https://lovdata.no/forskrift/2025-06-20-1119)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [27 nov 1992 nr. 118](https://lovdata.no/lov/1992-11-27-118), [5 sep 2003 nr. 91](https://lovdata.no/lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](https://lovdata.no/forskrift/2003-09-05-1118)), [19 juni 2015 nr. 77](https://lovdata.no/lov/2015-06-19-77) (ikr. 1 juli 2015 iflg. [res. 19 juni 2015 nr. 675](https://lovdata.no/forskrift/2015-06-19-675)), [20 juni 2025 nr. 106](lov-2025-06-20-106-foretaksregisterloven.md) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1119](https://lovdata.no/forskrift/2025-06-20-1119)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Kapittel VIII. Ikrafttredelses- og overgangsbestemmelser
 

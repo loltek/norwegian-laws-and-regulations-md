@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1969-06-13-26
 - **Departement:** Justis- og beredskapsdepartementet
 - **I kraft fra:** 1969-07-01
-- **Siste endring i kraft:** 2022-07-01
-- **Sist endret ved:** lov 08.04.2022 nr. 22 fra 2022-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 47 fra 2027-01-01
 - **Rettsområde:** Erstatnings- og forsikringsrett > Skadeserstatning
 - **Siste rettelse:** 2022-04-26 (tegnsetting i lister tilpasset universell utforming)
 - **Merknad:** Lovens tittel endret ved lover 25 mai 1973 nr. 26, 21 juni 2017 nr. 91 (ikr. 1 juli 2017 iflg. res. 21 juni 2017 nr. 822). – Jf. tidligere NL 3-21-1 og 2, strl.ikrl. §§ 19 til 27.
@@ -118,7 +118,7 @@ Har skadelidte fått varig og betydelig skade av medisinsk art, svares særskilt
 
 2. Inntektstap frem til og med det året den skadelidte fyller 21 år, erstattes med et antall G etter forskrift gitt av Kongen. Det gis ikke erstatning etter første punktum ved lavere medisinsk invaliditet enn ti prosent.
 
-3. Inntektstap etter det året den skadelidte fyller 21 år, erstattes med 50,8 G og utmåles dette året. Dersom utmålingen likevel først skjer et senere år, fastsettes erstatningen til 51,8 G. Er den skadelidtes ervervsuførhet lavere enn 100 prosent, reduseres erstatningen etter første og annet punktum forholdsmessig. Har den skadelidte en uføregrad som ikke oppfyller kravet for å motta uføretrygd etter [folketrygdloven § 12-7](lov-1997-02-28-19-folketrygdloven.md), fastsettes erstatningen likevel til en forholdsmessig andel av et antall G etter regler gitt av Kongen i forskrift. Er det åpenbart at den skadelidte er 100 prosent varig ervervsufør, kan erstatningen fastsettes tidligere enn det året den skadelidte fyller 21 år. Skadevolderen eller dennes representant kan også når som helst oppfylle sin betalingsforpliktelse ved å betale en erstatning som om den skadelidte er 100 prosent varig ervervsufør. Utmåles erstatningen tidligere enn det året den skadelidte fyller 21 år, skal erstatningsbeløpet aldersjusteres etter regler fastsatt av Kongen i forskrift. Den erstatningsansvarlige kan pålegges å stille sikkerhet for den skadelidtes krav på erstatning etter dette leddet.
+3. Inntektstap etter det året den skadelidte fyller 21 år, erstattes med 63,4 G og utmåles dette året. Dersom utmålingen likevel først skjer et senere år, fastsettes erstatningen til 64 G. I den grad det er sannsynliggjort at erstatningen skal plasseres som bankinnskudd etter [vergemålsloven § 51 første ledd](lov-2010-03-26-9-vergemaalsloven.md), erstattes inntektstap som nevnt i første og annet punktum med henholdsvis 77,2 G og 77,3 G. Er den skadelidtes ervervsuførhet lavere enn 100 prosent, reduseres erstatningen etter første, annet og tredje punktum forholdsmessig. Har den skadelidte en uføregrad som ikke oppfyller kravet for å motta uføretrygd etter [folketrygdloven § 12-7](lov-1997-02-28-19-folketrygdloven.md), fastsettes erstatningen likevel til en forholdsmessig andel av et antall G etter regler gitt av Kongen i forskrift. Er det åpenbart at den skadelidte er 100 prosent varig ervervsufør, kan erstatningen fastsettes tidligere enn det året den skadelidte fyller 21 år. Skadevolderen eller dennes representant kan også når som helst oppfylle sin betalingsforpliktelse ved å betale en erstatning som om den skadelidte er 100 prosent varig ervervsufør. Utmåles erstatningen tidligere enn det året den skadelidte fyller 21 år, skal erstatningsbeløpet aldersjusteres etter regler fastsatt av Kongen i forskrift. Den erstatningsansvarlige kan pålegges å stille sikkerhet for den skadelidtes krav på erstatning etter dette leddet.
 
 4. Skadevolderen eller dennes representant plikter å gi en skadelidt med kjent adresse særskilt melding om rett til oppgjør etter tredje ledd det året den skadelidte fyller 19 år. Meldingen skal sendes ved rekommandert brev.
 
@@ -128,8 +128,10 @@ Har skadelidte fått varig og betydelig skade av medisinsk art, svares særskilt
 
 7. I tillegg til erstatning etter annet og tredje ledd eller etter sjette ledd erstattes tap i verdien av arbeid i heimen med
 
-a. 4 G ved varig tap av evnen til å utføre en vesentlig del av tyngre hjemmearbeid, eller
-b. 8 G ved varig tap av evnen til å utføre en vesentlig del av også lettere hjemmearbeid.
+a. 5 G ved varig tap av evnen til å utføre en vesentlig del av tyngre hjemmearbeid, eller
+b. 10 G ved varig tap av evnen til å utføre en vesentlig del av også lettere hjemmearbeid.
+
+I den grad det er sannsynliggjort at erstatningen skal plasseres som bankinnskudd etter [vergemålsloven § 51 første ledd](lov-2010-03-26-9-vergemaalsloven.md), erstattes tap som nevnt i første punktum bokstav a med 6,5 G og tap som nevnt i første punktum bokstav b med 13 G.
 
 8. Ved fastsettingen av erstatning etter paragrafen her skal det gjøres fradrag for forsikringsytelser i den utstrekning den erstatningsansvarlige har betalt premien.
 
@@ -141,7 +143,9 @@ b. 8 G ved varig tap av evnen til å utføre en vesentlig del av også lettere h
 
 12. Dersom retten av særlige grunner fastsetter erstatning etter denne bestemmelsen til terminbeløp, jf. [§ 3-9](lov-1969-06-13-26-skadeserstatningsloven.md), skal terminbeløpet fastsettes til et antall G og slik at det tas hensyn til den skadelidtes skattesituasjon.
 
-*Tilføyd ved lov [18 des 1987 nr. 96](https://lovdata.no/lov/1987-12-18-96), endret ved lover [28 feb 1997 nr. 19](lov-1997-02-28-19-folketrygdloven.md) (ikr. 1 mai 1997), [18 des 2015 nr. 124](https://lovdata.no/lov/2015-12-18-124) (ikr. 1 mars 2018 iflg. [res. 16 feb 2018 nr. 235](https://lovdata.no/forskrift/2018-02-16-235)). **Endres** ved lov [19 juni 2026 nr. 47](lov-2026-06-19-47-endringslov-til-skadeserstatningsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 aug 2026 nr. 1650](https://lovdata.no/forskrift/2026-08-21-1650), se endringsloven [del II](lov-2026-06-19-47-endringslov-til-skadeserstatningsloven.md) for overgangsregler).*
+13. I forskrift gitt av Kongen etter paragrafen her kan det fastsettes særlige utmålingsregler for tilfeller der det er sannsynlig at erstatningen skal plasseres som bankinnskudd etter [vergemålsloven § 51 første ledd](lov-2010-03-26-9-vergemaalsloven.md).
+
+*Tilføyd ved lov [18 des 1987 nr. 96](https://lovdata.no/lov/1987-12-18-96), endret ved lover [28 feb 1997 nr. 19](lov-1997-02-28-19-folketrygdloven.md) (ikr. 1 mai 1997), [18 des 2015 nr. 124](https://lovdata.no/lov/2015-12-18-124) (ikr. 1 mars 2018 iflg. [res. 16 feb 2018 nr. 235](https://lovdata.no/forskrift/2018-02-16-235)), [19 juni 2026 nr. 47](lov-2026-06-19-47-endringslov-til-skadeserstatningsloven.md) (i kraft 1 jan 2027 iflg. [res. 21 aug 2026 nr. 1650](https://lovdata.no/forskrift/2026-08-21-1650), se endringsloven [del II](lov-2026-06-19-47-endringslov-til-skadeserstatningsloven.md) for overgangsregler).*
 
 ### § 3-3. (erstatning for visse personlige krenkelser m.m.)
 
@@ -256,7 +260,7 @@ I den utstrekning selskapet ved forsikring for tingskade eller annen formuesskad
 a. transport-, sjø- og luftfartsforsikring når skaden er voldt i næringsvirksomhet
 b. ved kredittforsikring og garantiforsikring.
 
-2. Ved trafikkforsikring kan forsikringsselskapet kreve regress etter [bilansvarslova §§ 8](https://lovdata.no/lov/1961-02-03/§8), [12](https://lovdata.no/lov/1961-02-03/§12) og [13](https://lovdata.no/lov/1961-02-03/§13) uten hensyn til reglene i § 4-3.
+2. Ved trafikkforsikring kan forsikringsselskapet kreve regress etter [bilansvarslova §§ 8](https://lovdata.no/lov/1961-02-03/§8), [12](https://lovdata.no/lov/1961-02-03/§12) og [13](https://lovdata.no/lov/1961-02-03/§13) uten hensyn til reglene i [§ 4-3](lov-1969-06-13-26-skadeserstatningsloven.md).
 
 *Tilføyd ved lov [21 juni 1985 nr. 81](https://lovdata.no/lov/1985-06-21-81).*
 

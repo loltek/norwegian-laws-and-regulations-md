@@ -21,10 +21,6 @@ Endringar i følgjande lover:
 
 I [lov 28. februar 1997 nr. 19 om folketrygd](lov-1997-02-28-19-folketrygdloven.md) skal desse endringane gjerast:
 
-[§ 7-3 tredje ledd](lov-1997-02-28-19-folketrygdloven.md) skal lyde:
-
-Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 20 prosent av full gravferdsstønad.
-
 – – –
 
 [§ 8-50](lov-1997-02-28-19-folketrygdloven.md) skal lyde:
@@ -34,10 +30,6 @@ Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 20
 Når trygden yter sykepenger til et medlem som mottar uføretrygd etter [kapittel 12](lov-1997-02-28-19-folketrygdloven.md), kan sykepengegrunnlaget ikke overstige fastsatt inntekt etter uførhet, se [§ 12-9 tredje ledd](lov-1997-02-28-19-folketrygdloven.md).
 
 Til et medlem som deltar i tiltaket varig tilrettelagt arbeid etter [arbeidsmarkedsloven](lov-2004-12-10-76-arbeidsmarkedsloven.md), ytes det likevel sykepenger etter bestemmelsene i kapittelet her ut fra den arbeidsinntekten som medlemmet har i tillegg til uføretrygden.
-
-[§ 9-5 tredje ledd](lov-1997-02-28-19-folketrygdloven.md) skal lyde:
-
-Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter [§ 9-6 andre ledd](lov-1997-02-28-19-folketrygdloven.md) er oppfylt, gjelder retten til og med det kalenderåret barnet fyller 18 år. Vedtak om utvidet rett til omsorgspenger kan begrenses i tid dersom vilkårene for å gi utvidet rett ikke forventes å være oppfylt til og med det kalenderåret barnet fyller 18 år.
 
 – – –
 

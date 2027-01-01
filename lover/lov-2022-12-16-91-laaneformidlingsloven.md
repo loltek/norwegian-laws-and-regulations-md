@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2022-12-16 13:00
 - **I kraft fra:** 2023-07-01
-- **Siste endring i kraft:** 2026-08-01
-- **Sist endret ved:** lov 06.02.2026 nr. 2 fra 2026-08-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Revisjon; EU/EØS-rett > Finansielle tjenester; Strafferett > Vinning > Hvitvasking
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 31j (direktiv 2014/17/EU).
 - **Siste rettelse:** 2023-06-15 (EØS-informasjon)
@@ -214,11 +214,11 @@ a. ikke kan antas å ha de nødvendige kvalifikasjoner og yrkeserfaring til å u
 b. er dømt for straffbart forhold som gir grunn til å anta at vedkommende ikke vil kunne ivareta stillingen eller vervet på en forsvarlig måte,
 c. i stilling eller ved utøvelsen av andre verv har utvist en slik adferd at det er grunn til å anta at vedkommende ikke vil kunne ivareta stillingen eller vervet på en forsvarlig måte.
 
-(2) Kravene i første ledd bokstav b og c skal dokumenteres gjennom fremleggelse av ordinær politiattest etter [politiregisterloven § 40](lov-2010-05-28-16-politiregisterloven.md) og bekreftelse fra Brønnøysundregistrene om at personen ikke er under konkursbehandling, konkurskarantene eller gjeldsforhandling.
+(2) Kravene i første ledd bokstav b og c skal dokumenteres gjennom fremleggelse av ordinær politiattest etter [politiregisterloven § 40](lov-2010-05-28-16-politiregisterloven.md) og bekreftelse fra Brønnøysundregistrene om at personen ikke er under konkursbehandling, konkurskarantene eller rekonstruksjonsforhandling.
 
 (3) Departementet kan i forskrift fastsette nærmere krav til daglig leder og krav til styrets sammensetning, herunder krav til antall styremedlemmer, for låneformidlingsforetak.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 5-3. Melding om skifte av styret og ledelsen
 
@@ -390,19 +390,49 @@ h. låneformidlingsforetaket ikke etterkommer pålegg gitt av Finanstilsynet ell
 
 ### § 9-5. Forbud mot å ha ledelsesfunksjon
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+(1) Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her.
+
+(2) Et vedtak etter første ledd kan gis med varighet på inntil fem år.
+
+(3) Departementet kan i forskrift fastsette nærmere regler om forbud mot å ha ledelsesfunksjon.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 9-6. Overtredelsesgebyr
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+(1) Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av [§ 2-1](lov-2022-12-16-91-laaneformidlingsloven.md), [§ 2-3](lov-2022-12-16-91-laaneformidlingsloven.md), [§ 2-4](lov-2022-12-16-91-laaneformidlingsloven.md), [§ 3-1](lov-2022-12-16-91-laaneformidlingsloven.md), [§ 3-2](lov-2022-12-16-91-laaneformidlingsloven.md), [kapittel 5](lov-2022-12-16-91-laaneformidlingsloven.md), [§§ 7-1](lov-2022-12-16-91-laaneformidlingsloven.md) til [7-3](lov-2022-12-16-91-laaneformidlingsloven.md) og forskrifter gitt i medhold av disse bestemmelsene. Første punktum gjelder tilsvarende dersom noen har fått tillatelse ved hjelp av uriktige opplysninger eller andre uregelmessigheter. Medvirkning til overtredelse som nevnt i første og annet punktum kan sanksjoneres på samme måte.
+
+(2) Fysiske personer kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser begått av foretaket eller noen som har handlet på foretakets vegne. Departementet kan i forskrift fastsette bestemmelser om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr.
+
+(3) Fysiske personer kan ilegges overtredelsesgebyr på inntil 50 millioner kroner. Foretak kan ilegges overtredelsesgebyr på inntil 50 millioner kroner eller 5 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap, dersom dette utgjør et høyere beløp. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv [2013/34/EU](https://lovdata.no/eu/32013l0034), skal den relevante omsetningen være den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket. Overtredelsesgebyret kan fastsettes til inntil to ganger oppnådd fortjeneste eller unngått tap som følge av overtredelsen, dersom dette utgjør et høyere beløp enn etter første og annet punktum.
+
+(4) Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen opphørte. Fristen avbrytes ved at Finanstilsynet sender forhåndsvarsel eller treffer vedtak om overtredelsesgebyr.
+
+(5) Departementet kan i forskrift fastsette nærmere regler om overtredelsesgebyr.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 9-7. Momenter ved ileggelse og utmåling av overtredelsesgebyr
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+Ved vurderingen av om overtredelsesgebyr skal ilegges, og ved utmåling kan det tas hensyn til
+
+a. overtredelsens grovhet og varighet
+b. graden av skyld hos overtrederen
+c. overtrederens finansielle styrke, særlig samlet omsetning eller årsinntekt
+d. oppnådd fortjeneste eller unngått tap
+e. tap påført en tredjeperson som følge av overtredelsen
+f. vilje til å samarbeide med myndighetene
+g. tidligere overtredelser
+h. forhold som nevnt i [forvaltningsloven § 46 annet ledd](lov-1967-02-10-forvaltningsloven.md)
+i. andre relevante forhold.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 9-8. Finanstilsynets taushetsplikt mv.
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler forvaltningstiltak og administrative sanksjoner som gjelder overtredelse av regler gitt i eller i medhold av loven her, dersom offentliggjøring av opplysningene kan skape alvorlig uro på finansmarkedene eller påføre de berørte partene uforholdsmessig stor skade. [Forvaltningsloven § 13](lov-1967-02-10-forvaltningsloven.md) og [§§ 13 b](lov-1967-02-10-forvaltningsloven.md) til [13 e](lov-1967-02-10-forvaltningsloven.md) gjelder ikke for opplysninger som nevnt i første punktum.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ## Kapittel 10. Ikrafttredelsesregler og overgangsregler. Endringer i andre lover
 

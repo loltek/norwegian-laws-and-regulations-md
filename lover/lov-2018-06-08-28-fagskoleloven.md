@@ -6,8 +6,8 @@
 - **Departement:** Kunnskapsdepartementet
 - **Kunngjort:** 2018-06-08
 - **I kraft fra:** 2018-07-01, 2019-01-01
-- **Siste endring i kraft:** 2025-08-01
-- **Sist endret ved:** lov 20.06.2025 nr. 101 fra 2025-08-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 18.12.2026 nr. 79 fra 2027-01-01
 - **Rettsområde:** Skoler, universiteter og forskning > Skoler. Privatskoler
 - **Endrer:** lov 20.06.2003 nr. 56
 - **Siste rettelse:** 2025-09-16 (rettelse i § 28b)
@@ -527,7 +527,7 @@ Departementet kan gi forskrift om private fagskolers rapporteringsplikt og melde
 
 ### § 33. Regnskap og revisjon
 
-Private fagskoler er regnskapspliktige etter [regnskapsloven § 1-2](lov-1998-07-17-56-regnskapsloven.md) og i samsvar med kravet til organisasjonsform etter § 13. Private fagskoler som er små foretak etter [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md), skal følge reglene i [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md) for mellomstore foretak.
+Private fagskoler er regnskapspliktige etter [regnskapsloven § 1-2](lov-1998-07-17-56-regnskapsloven.md) og i samsvar med kravet til organisasjonsform etter [§ 13](lov-2018-06-08-28-fagskoleloven.md). [Regnskapslovens](lov-1998-07-17-56-regnskapsloven.md) unntak for små foretak gjelder ikke for private fagskoler.
 
 Private fagskoler skal ha et økonomisk skille mellom de akkrediterte delene av virksomheten og de ikke-akkrediterte delene av virksomheten. Regnskapene skal kunne dokumentere at fagskolen opprettholder et slikt skille mellom delene av virksomheten.
 
@@ -535,7 +535,7 @@ Regnskapene for private fagskoler skal revideres av statsautorisert eller regist
 
 Departementet kan gi forskrift om krav til regnskapet, dokumentasjon og revisjon.
 
-*Endret ved lover [21 juni 2019 nr. 61](https://lovdata.no/lov/2019-06-21-61) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 777](https://lovdata.no/forskrift/2019-06-21-777)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved lover [21 juni 2019 nr. 61](https://lovdata.no/lov/2019-06-21-61) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 777](https://lovdata.no/forskrift/2019-06-21-777)), [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 34. Pålegg om retting
 

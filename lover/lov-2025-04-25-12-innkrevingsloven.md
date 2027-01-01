@@ -195,7 +195,7 @@ Departementet kan i forskrift bestemme hvilken dekningsrekkefølge som skal gjel
 
 ## Kapittel 6. Motregning, avregning, utlegg samt tvangsdekning i enkle pengekrav
 
-### § 21. Motregning[1]
+### § 21. Motregning
 
 (1) Krav som kreves inn etter denne loven, kan motregnes i skyldnerens krav på tilgodebeløp på skatt og avgift. Innkrevingsmyndigheten skal ved motregning etter første punktum ta hensyn til reglene om beslagsfrihet i [dekningsloven kapittel 2](lov-1984-06-08-59-dekningsloven.md) dersom skyldneren krever det.
 
@@ -379,35 +379,33 @@ Innkrevingsmyndigheten gjennomfører utleggstrekk etablert av namsfogdene og utl
 
 ### § 40. Ikrafttredelse og overgangsbestemmelser
 
-(1) Loven gjelder fra den tid[2] Kongen bestemmer.
+(1) Loven gjelder fra den tid[1] Kongen bestemmer.
 
-(2) De enkelte bestemmelsene kan settes i kraft til ulik tid. Det kan fastsettes at bestemmelser skal tre i kraft til ulik tid for ulike skyldnere, namsmyndigheter, kreditorer, trekkpliktige og andre aktører, og for ulike krav.[3]
+(2) De enkelte bestemmelsene kan settes i kraft til ulik tid. Det kan fastsettes at bestemmelser skal tre i kraft til ulik tid for ulike skyldnere, namsmyndigheter, kreditorer, trekkpliktige og andre aktører, og for ulike krav.[2]
 
-(3) Kongen kan gi overgangsbestemmelser.[4]
+(3) Kongen kan gi overgangsbestemmelser.[3]
 
 ### § 41. Endringer i tvangsfullbyrdelsesloven
 
-Fra den tid[5] Kongen fastsetter, gjøres følgende endringer i [lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md): – – –
+Fra den tid[4] Kongen fastsetter, gjøres følgende endringer i [lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md): – – –
 
 *Endret ved lov [22 des 2025 nr. 124](https://lovdata.no/lov/2025-12-22-124).*
 
 ### § 42. Endringer i andre lover
 
-Fra den tid[6] Kongen fastsetter, gjøres følgende endringer i andre lover: – – –
+Fra den tid[5] Kongen fastsetter, gjøres følgende endringer i andre lover: – – –
 
 *Endret ved lov [22 des 2025 nr. 124](https://lovdata.no/lov/2025-12-22-124).*
 
 ## Fotnoter
 
-**1.** I kraft 1 jan 2027 iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967).
-
-**2.** Fra 1. januar 2026, med unntak av lovendringene om utlegg som i saker om utlegg kommer gradvis til anvendelse, se delegeringsvedtak [10 juni 2025 nr. 968](https://lovdata.no/forskrift/2025-06-10-968) og [12 juni 2025 nr. 1053](https://lovdata.no/forskrift/2025-06-12-1053), og [utrullingsforskriften](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md), iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967). Fra 18. september 2026 for endringen i [innkrevingsloven § 41](lov-2025-04-25-12-innkrevingsloven.md) av [tvangsfullbyrdelsesloven § 7-9](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) sjette ledd iflg. [res. 18 sep 2026 nr. 1813](https://lovdata.no/forskrift/2026-09-18-1813).  
+**1.** Fra 1. januar 2026, med unntak av lovendringene om utlegg som i saker om utlegg kommer gradvis til anvendelse, se delegeringsvedtak [10 juni 2025 nr. 968](https://lovdata.no/forskrift/2025-06-10-968) og [12 juni 2025 nr. 1053](https://lovdata.no/forskrift/2025-06-12-1053), og [utrullingsforskriften](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md), iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967). Fra 18. september 2026 for endringen i [innkrevingsloven § 41](lov-2025-04-25-12-innkrevingsloven.md) av [tvangsfullbyrdelsesloven § 7-9](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) sjette ledd iflg. [res. 18 sep 2026 nr. 1813](https://lovdata.no/forskrift/2026-09-18-1813).  
 Fra 1. januar 2027 for [innkrevingsloven § 21](lov-2025-04-25-12-innkrevingsloven.md) iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967).
 
-**3.** Se [forskrift 12. desember 2025 nr. 2508 om gradvis anvendelse av nytt regelverk om utlegg mv. (utrullingsforskriften)](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md).
+**2.** Se [forskrift 12. desember 2025 nr. 2508 om gradvis anvendelse av nytt regelverk om utlegg mv. (utrullingsforskriften)](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md).
 
-**4.** Se [forskrift 1. juli 2025 nr. 1418 om overgangsregler for innkrevingsloven og endringer i andre lover](../forskrifter/for-2025-07-01-1418-forskrift-om-overgangsregler-for-innkrevingsloven-og-endringer-i-andre-lover.md).
+**3.** Se [forskrift 1. juli 2025 nr. 1418 om overgangsregler for innkrevingsloven og endringer i andre lover](../forskrifter/for-2025-07-01-1418-forskrift-om-overgangsregler-for-innkrevingsloven-og-endringer-i-andre-lover.md).
 
-**5.** Fra 1. januar 2026, med unntak av lovendringene om utlegg som i saker om utlegg kommer gradvis til anvendelse, se delegeringsvedtak [10 juni 2025 nr. 968](https://lovdata.no/forskrift/2025-06-10-968) og [12 juni 2025 nr. 1053](https://lovdata.no/forskrift/2025-06-12-1053), og [utrullingsforskriften](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md), iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967). Fra 18. september 2026 for endringen av [tvangsfullbyrdelsesloven § 7-9](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) sjette ledd iflg. [res. 18 sep 2026 nr. 1813](https://lovdata.no/forskrift/2026-09-18-1813)
+**4.** Fra 1. januar 2026, med unntak av lovendringene om utlegg som i saker om utlegg kommer gradvis til anvendelse, se delegeringsvedtak [10 juni 2025 nr. 968](https://lovdata.no/forskrift/2025-06-10-968) og [12 juni 2025 nr. 1053](https://lovdata.no/forskrift/2025-06-12-1053), og [utrullingsforskriften](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md), iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967). Fra 18. september 2026 for endringen av [tvangsfullbyrdelsesloven § 7-9](lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) sjette ledd iflg. [res. 18 sep 2026 nr. 1813](https://lovdata.no/forskrift/2026-09-18-1813)
 
-**6.** Fra 1. januar 2026, med unntak av lovendringene om utlegg som i saker om utlegg kommer gradvis til anvendelse, se delegeringsvedtak [10 juni 2025 nr. 968](https://lovdata.no/forskrift/2025-06-10-968) og [12 juni 2025 nr. 1053](https://lovdata.no/forskrift/2025-06-12-1053), og [utrullingsforskriften](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md), iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967).
+**5.** Fra 1. januar 2026, med unntak av lovendringene om utlegg som i saker om utlegg kommer gradvis til anvendelse, se delegeringsvedtak [10 juni 2025 nr. 968](https://lovdata.no/forskrift/2025-06-10-968) og [12 juni 2025 nr. 1053](https://lovdata.no/forskrift/2025-06-12-1053), og [utrullingsforskriften](../forskrifter/for-2025-12-12-2508-utrullingsforskriften.md), iflg. [res. 10 juni 2025 nr. 967](https://lovdata.no/forskrift/2025-06-10-967).

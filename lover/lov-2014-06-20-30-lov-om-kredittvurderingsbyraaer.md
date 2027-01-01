@@ -5,8 +5,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2014-06-20 15:50
 - **I kraft fra:** 2015-01-01
-- **Siste endring i kraft:** 2025-07-01
-- **Sist endret ved:** lov 27.05.2025 nr. 18 fra 2025-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 40 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; EU/EØS-rett > Finansielle tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 31eb (forordning (EF) nr. 1060/2009).
 - **Siste rettelse:** 2021-09-09 (faglige fotnoter fjernet)
@@ -49,13 +49,13 @@ Finanstilsynet fører kontroll med tvangsgrunnlagets ekthet etter bestemmelsene 
 
 ## § 6. Sanksjoner ved overtredelse av reglene om bruk av kredittvurderinger
 
-Finanstilsynet kan ilegge foretaket overtredelsesgebyr dersom foretaket eller noen som har handlet på vegne av foretaket, har overtrådt kredittvurderingsbyråforordningen artikkel 4 nr. 1 som gjennomført i [§ 1](lov-2014-06-20-30-lov-om-kredittvurderingsbyraaer.md) eller forskrifter gitt til utfylling av disse bestemmelsene. Overtredelsesgebyr kan ilegges selv om ingen enkeltperson har utvist skyld.
+Finanstilsynet kan ilegge foretaket overtredelsesgebyr dersom foretaket eller noen som har handlet på vegne av foretaket, forsettlig eller uaktsomt har overtrådt kredittvurderingsbyråforordningen artikkel 4 nr. 1 som gjennomført i [§ 1](lov-2014-06-20-30-lov-om-kredittvurderingsbyraaer.md) eller forskrifter gitt til utfylling av disse bestemmelsene.
 
 Departementet kan gi forskrift om hvilke forhold som kan vektlegges ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved utmålingen, om standardisert utmåling og om øvre rammer for overtredelsesgebyr.
 
 Enhver som utfører tjeneste eller arbeid for Finanstilsynet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler tiltak og sanksjoner for overtredelse av kredittvurderingsbyråforordningen artikkel 4 nr. 1 som gjennomført i [§ 1](lov-2014-06-20-30-lov-om-kredittvurderingsbyraaer.md), dersom offentliggjøring av opplysningene kan skape alvorlig uro på finansmarkedene eller påføre de berørte parter uforholdsmessig stor skade.
 
-*Tilføyd ved lov [16 des 2016 nr. 91](https://lovdata.no/lov/2016-12-16-91) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1607](https://lovdata.no/forskrift/2016-12-16-1607)). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+*Tilføyd ved lov [16 des 2016 nr. 91](https://lovdata.no/lov/2016-12-16-91) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1607](https://lovdata.no/forskrift/2016-12-16-1607)), endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ## § 7. Forskrifter
 

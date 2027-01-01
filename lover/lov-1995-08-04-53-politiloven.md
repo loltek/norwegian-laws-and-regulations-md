@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1995-08-04-53
 - **Departement:** Justis- og beredskapsdepartementet
 - **I kraft fra:** 1995-10-01
-- **Siste endring i kraft:** 2026-10-01
-- **Sist endret ved:** lov 19.06.2026 nr. 49 fra 2026-10-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 51 fra 2027-01-01
 - **Rettsområde:** Forvaltnings- og kommunalrett > Politi
 - **Siste rettelse:** 2021-07-01 (faglige fotnoter fjernet, UU-tilpasset)
 - **Merknad:** Se tidligere lover 26 mai 1866 nr. 1, 17 juni 1869, 22 mai 1875, 28 mai 1881 nr. 6, 6 juni 1891 nr. 1, 12 juni 1914 nr. 3, 17 juni 1932 nr. 3, 19 mai 1933 nr. 8, 13 mars 1936 nr. 3, 29 mai 1936 nr. 1.
@@ -60,11 +60,11 @@ Politiet skal opptre saklig og upartisk og med omtanke for personers integritet,
 
 Politiet kan anvende makt under tjenesteutførelsen i den utstrekning det er nødvendig og forsvarlig.
 
-Politidirektoratet kan beslutte at politiet skal være bevæpnet i daglig tjeneste. Politidirektoratet gir nærmere bestemmelser om omfanget av bevæpningen, herunder knyttet til tid og sted, oppdragets art og på annen måte.
+Politiet skal i alminnelighet være bevæpnet med skytevåpen i tjenesten. Politidirektoratet skal gi nærmere bestemmelser om omfanget av bevæpningen, herunder om tjenestetyper og oppdrag som kan utføres ubevæpnet.
 
 Når tjenestehandlingen berører eller skjer overfor eller i nærvær av barn, skal barnets beste være et grunnleggende hensyn.
 
-*Endret ved lover [7 juni 2024 nr. 28](https://lovdata.no/lov/2024-06-07-28) (i kraft 7 juni 2024 iflg. [res. 7 juni 2024 nr. 929](https://lovdata.no/forskrift/2024-06-07-929)), [20 juni 2025 nr. 87](https://lovdata.no/lov/2025-06-20-87) (i kraft 20 juni 2025 iflg. [res. 20. juni 2025 nr. 1111](https://lovdata.no/forskrift/2025-06-20-1111)). **Endres** ved lov [19 juni 2026 nr. 51](lov-2026-06-19-51-endringslov-til-politiloven.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2356](https://lovdata.no/forskrift/2026-11-13-2356)).*
+*Endret ved lover [7 juni 2024 nr. 28](https://lovdata.no/lov/2024-06-07-28) (i kraft 7 juni 2024 iflg. [res. 7 juni 2024 nr. 929](https://lovdata.no/forskrift/2024-06-07-929)), [20 juni 2025 nr. 87](https://lovdata.no/lov/2025-06-20-87) (i kraft 20 juni 2025 iflg. [res. 20. juni 2025 nr. 1111](https://lovdata.no/forskrift/2025-06-20-1111)), [19 juni 2026 nr. 51](lov-2026-06-19-51-endringslov-til-politiloven.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2356](https://lovdata.no/forskrift/2026-11-13-2356)).*
 
 ### § 6 a. Kameraovervåking
 
@@ -431,12 +431,13 @@ a. som ledd i å forebygge et straffbart forhold som nevnt i [§ 17 b](lov-1995-
 b. som ledd i etterforsking av et straffbart forhold som nevnt i [§ 17 d](lov-1995-08-04-53-politiloven.md) første ledd, herunder som ledd i avhør av de mistenkte,
 c. som bevis for en terrorhandling, jf. [straffeloven §§ 131](lov-2005-05-20-28-straffeloven.md), [133](lov-2005-05-20-28-straffeloven.md) og [134](lov-2005-05-20-28-straffeloven.md),
 d. for å forebygge at noen uskyldig blir straffet,
-e. for å forhindre en alvorlig straffbar handling som kan krenke andres liv, helse eller frihet, eller
-f. for at Politiets sikkerhetstjeneste kan utlevere opplysninger til Etterretningstjenesten dersom det er nødvendig for forebyggelses- og sikkerhetsmessige formål.
+e. for å forhindre en alvorlig straffbar handling som kan krenke andres liv, helse eller frihet,
+f. for at Politiets sikkerhetstjeneste kan utlevere opplysninger til Etterretningstjenesten dersom det er nødvendig for forebyggelses- og sikkerhetsmessige formål, eller
+g. til testing og utvikling av informasjonssystemer som skal brukes innenfor [politiregisterlovens](lov-2010-05-28-16-politiregisterloven.md) virkeområde.
 
 Alle skal bevare taushet overfor uvedkommende om opplysninger om noens private forhold som de blir kjent med i forbindelse med bruken av tvangsmidler.
 
-*Tilføyd ved lov [17 juni 2005 nr. 87](https://lovdata.no/lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](https://lovdata.no/forskrift/2005-08-05-849)), endret ved lover [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), [16 juni 2017 nr. 59](https://lovdata.no/lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](https://lovdata.no/forskrift/2017-06-16-783)). **Endres** ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)). **Endres** ved lov [15 apr 2011 nr. 11](lov-2011-04-15-11-endringslov-om-datalagringsdirektivet.md) (ikr. fra den tid Kongen bestemmer).*
+*Tilføyd ved lov [17 juni 2005 nr. 87](https://lovdata.no/lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](https://lovdata.no/forskrift/2005-08-05-849)), endret ved lover [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), [16 juni 2017 nr. 59](https://lovdata.no/lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](https://lovdata.no/forskrift/2017-06-16-783)), [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)). **Endres** ved lov [15 apr 2011 nr. 11](lov-2011-04-15-11-endringslov-om-datalagringsdirektivet.md) (ikr. fra den tid Kongen bestemmer).*
 
 ### § 17 g. Beslutning om båndlegging
 

@@ -6,8 +6,8 @@
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2020-12-18 12:10
 - **I kraft fra:** 2023-01-01, Kongen bestemmer
-- **Siste endring i kraft:** 2026-08-01
-- **Sist endret ved:** lov 06.02.2026 nr. 2 fra 2026-08-01, lov 19.06.2026 nr. 45 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX, vedlegg XII og vedlegg XIX
 - **Endrer:** lov 22.05.1902 nr. 11; lov 25.06.1999 nr. 46; lov 20.06.2014 nr. 27
@@ -910,7 +910,7 @@ g. Dersom forbrukeren har gitt melding til selgeren om at varen kan hentes etter
 (1) Tjenesteyteren kan på vilkår som nevnt i denne paragrafen heve en avtale ved vesentlig mislighold fra kundens side. Det samme gjelder dersom
 
 a. tjenesteyteren har gjort det klart for kunden at fremlegging av opplysninger eller nødvendig dokumentasjon er en forutsetning for å kunne vurdere om kunden skal gis et tilbud om avtale på angitte vilkår, og det senere påvises at kunden bevisst har tilbakeholdt eller forfalsket opplysninger eller nødvendig dokumentasjon
-b. det blir åpnet konkurs eller gjeldsforhandling etter [konkursloven](lov-1984-06-08-58-konkursloven.md) hos kunden
+b. det blir åpnet konkurs eller rekonstruksjonsforhandling etter [konkursloven](lov-1984-06-08-58-konkursloven.md) hos kunden
 c. kunden avgår ved døden uten at det innen rimelig frist foreligger eller etter varsel blir stilt betryggende sikkerhet for oppfyllelse fra en samskyldner eller kausjonist
 d. kunden har stilt pant som sikkerhet for pengekravet og vilkårene i [panteloven § 1-9](lov-1980-02-08-2-panteloven.md) eller [sjøloven § 44](lov-1994-06-24-39-sjoloven.md) er oppfylt
 e. det er klart at avtalen vil bli vesentlig misligholdt, samtidig som et krav om at det omgående stilles betryggende sikkerhet for oppfyllelse av avtalen, ikke etterkommes.
@@ -925,7 +925,7 @@ e. det er klart at avtalen vil bli vesentlig misligholdt, samtidig som et krav o
 
 (6) Reglene om reklamasjon i [§ 3-47](lov-2020-12-18-146-finansavtaleloven.md) første ledd første punktum og annet ledd gjelder tilsvarende for tjenesteyterens hevingskrav.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 3-52. Virkningen av at tjenesteyteren hever avtalen
 
@@ -1828,9 +1828,9 @@ b. Tjenesteyteren kan kreve gebyr for oppsigelse av leieavtalen bare dersom det 
 
 (3) Kredittyteren skal uten ugrunnet opphold varsle kausjonisten i et skriftlig dokument hver gang det avtales utsettelse for betaling av avdrag eller renter utover tre måneder.
 
-(4) Blir kredittyteren kjent med at kredittkunden er død, at det er åpnet gjeldsforhandling eller konkurs i kredittkundens bo, eller at kredittkunden har søkt om gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md), skal kausjonisten varsles uten ugrunnet opphold.
+(4) Blir kredittyteren kjent med at kredittkunden er død, at det er åpnet rekonstruksjonsforhandling eller konkurs i kredittkundens bo, eller at kredittkunden har søkt om gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md), skal kausjonisten varsles uten ugrunnet opphold.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 6-4. Kausjonistens rett til opplysninger
 
@@ -1878,13 +1878,13 @@ c. resultatet av eventuelle undersøkelser som kredittyteren har foretatt av kre
 
 (1) Hvis kredittkunden har misligholdt kredittavtalen i ikke uvesentlig grad, eller det må antas at slikt mislighold vil inntre, har kausjonisten rett til å innfri kausjonsansvaret helt eller delvis. Kausjonisten skal i tilfelle varsle kredittyteren og kredittkunden om når betaling vil finne sted.
 
-(2) Varsel etter første ledd kan unnlates hvis kredittyteren har tatt rettslige skritt mot kredittkunden etter [§ 6-10](lov-2020-12-18-146-finansavtaleloven.md) eller har varslet kausjonisten om at slike skritt vil bli tatt. Det samme gjelder hvis kredittkunden har innledet gjeldsforhandlinger, har søkt om gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md) for namsfogden eller det er åpnet konkurs i kredittkundens bo.
+(2) Varsel etter første ledd kan unnlates hvis kredittyteren har tatt rettslige skritt mot kredittkunden etter [§ 6-10](lov-2020-12-18-146-finansavtaleloven.md) eller har varslet kausjonisten om at slike skritt vil bli tatt. Det samme gjelder hvis kredittkunden har innledet rekonstruksjonsforhandling, har søkt om gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md) for namsfogden eller det er åpnet konkurs i kredittkundens bo.
 
 (3) Ved innfrielse av kausjonsansvaret trer kausjonisten etter alminnelige regler inn i kredittavtalen og de sikkerhetene som er stilt for kredittyterens krav.
 
 (4) Kredittyteren kan hindre at kausjonisten trer inn i kredittavtalen ved å frita kausjonisten for kausjonsansvaret i samme utstrekning som innfrielsen ville ha fritatt kausjonisten for videre ansvar.
 
-*Endret ved lov [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 6-10. Kausjonens forfall mv.
 
@@ -1896,13 +1896,13 @@ c. resultatet av eventuelle undersøkelser som kredittyteren har foretatt av kre
 
 (4) Åpnes gjeldsforhandling etter [gjeldsordningsloven](lov-1992-07-17-99-gjeldsordningsloven.md) hos kredittkunden, kan krav rettes mot kausjonisten når gjeldsforhandlingsperioden etter [gjeldsordningsloven § 3-4](lov-1992-07-17-99-gjeldsordningsloven.md), jf. [§ 5-1](lov-1992-07-17-99-gjeldsordningsloven.md), er utløpt. Har kredittkunden stilt sikkerhet for gjelden som vil gi kredittyteren full dekning, gjelder likevel tredje ledd.
 
-(5) Blir kredittkundens bo tatt under konkursbehandling, eller blir det åpnet gjeldsforhandling etter [konkursloven](lov-1984-06-08-58-konkursloven.md), kan kredittyteren straks rette krav mot kausjonisten. Har kredittkunden stilt sikkerhet for gjelden som vil gi kredittyteren full dekning, gjelder likevel tredje ledd.
+(5) Blir kredittkundens bo tatt under konkursbehandling, eller blir det åpnet rekonstruksjonsforhandling etter [konkursloven](lov-1984-06-08-58-konkursloven.md), kan kredittyteren straks rette krav mot kausjonisten. Har kredittkunden stilt sikkerhet for gjelden som vil gi kredittyteren full dekning, gjelder likevel tredje ledd.
 
 (6) Når vilkårene i første til femte ledd er oppfylt, kan kredittyteren sende skriftlig påkrav til kausjonisten. Kausjonsansvaret forfaller til betaling 14 dager etter at påkravet er kommet frem.
 
 (7) Forfallsreglene i [panteloven § 1-9](lov-1980-02-08-2-panteloven.md) og [sjøloven § 44](lov-1994-06-24-39-sjoloven.md) gjelder ikke for realkausjon som omfattes av kapitlet her.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 6-11. Renter ved forsinket betaling
 

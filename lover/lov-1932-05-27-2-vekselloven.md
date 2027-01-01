@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1932-05-27-2
 - **Departement:** Justis- og beredskapsdepartementet
 - **I kraft fra:** 1932-11-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 45 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Betalingsformidling
 - **Siste rettelse:** 2021-08-12 (faglige fotnoter fjernet, struktur)
 - **Merknad:** Jf. lov 27 mai 1932 nr. 3 om chekker og lov 17 feb 1939 nr. 1 (gjeldsbrev), jf. lov 14 juli 1950 nr. 10 § 8 IV, a. – Jf. tidligere NL 5-13-6 til 21, lover 13 sep 1830, 20 aug 1842 og lov 7 mai 1880 med tilleggslov 21 juni 1913 nr. 2, 21 mai 1915 nr. 1 og 2, 13 mai 1921 nr. 3, 28 juli 1921 nr. 2 og 29 mai 1928 nr. 6.
@@ -335,10 +335,10 @@ Når forfallstid er inne, kan vekselinnehaveren, dersom vekslen ikke er blitt be
 Samme rett har vekselinnehaveren allerede før forfallstid:
 
 1. hvis aksept helt eller delvis er nektet;
-2. hvis trassaten, hva enten han har akseptert eller ikke, er kommet under konkurs eller har åpnet gjeldsforhandling etter loven, eller det ved tvangsforretning hos ham er funnet at han mangler midler til å betale sin gjeld, eller han har innstilt sine betalinger; eller
-3. hvis trassenten i tilfelle hvor han har forbudt vekslens forevisning til aksept, er kommet under konkurs eller har åpnet gjeldsforhandling etter loven.
+2. hvis trassaten, hva enten han har akseptert eller ikke, er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven, eller det ved tvangsforretning hos ham er funnet at han mangler midler til å betale sin gjeld, eller han har innstilt sine betalinger; eller
+3. hvis trassenten i tilfelle hvor han har forbudt vekslens forevisning til aksept, er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven.
 
-*Endret ved [lover 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [20 juni 2003 nr. 45](https://lovdata.no/lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](https://lovdata.no/forskrift/2003-06-20-712)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [20 juni 2003 nr. 45](https://lovdata.no/lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](https://lovdata.no/forskrift/2003-06-20-712)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 44.
 
@@ -352,9 +352,9 @@ Protest for manglende aksept fritar for forevisning til betaling og for protest 
 
 Hvis det ved tvangsforretning hos trassaten er funnet at han mangler midler til betaling av gjeld, eller han har innstilt sine betalinger kan vekselinnehaveren ikke søke regress før han har forevist vekslen for trassaten til betaling og opptatt protest.
 
-Hvis trassaten er kommet under konkurs eller har åpnet gjeldsforhandling etter loven, er det for iverksettelse av regress tilstrekkelig at vekselinnehaveren legger frem rettens bevitnelse for at konkurs eller gjeldsforhandling er åpnet. Det samme gjelder hvis en trassent, som har forbudt vekselens forevisning til aksept, er kommet under konkurs eller har åpnet gjeldsforhandling etter loven.
+Hvis trassaten er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven, er det for iverksettelse av regress tilstrekkelig at vekselinnehaveren legger frem rettens bevitnelse for at konkurs eller rekonstruksjonsforhandling er åpnet. Det samme gjelder hvis en trassent, som har forbudt vekselens forevisning til aksept, er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven.
 
-*Endret ved [lov 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved [lover 8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 45.
 
@@ -611,7 +611,7 @@ Har avbrytelsen av foreldelse funnet sted, uten at vekselsøksmålet bringes til
 
 Hvis avbrytelse av foreldelse hindres av nogen sådan omstendighet som omhandles i [§ 54](lov-1932-05-27-2-vekselloven.md), inntrer foreldelsen ikke i noget tilfelle før en måned efter hindringens ophør.
 
-*Endret ved [lover 14 feb 1969 nr. 9](https://lovdata.no/lov/1969-02-14-9), [8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lover 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3) og [21 des 2007 nr. 127](https://lovdata.no/lov/2007-12-21-127), [20 juni 2008 nr. 46](https://lovdata.no/lov/2008-06-20-46).*
+*Endret ved [lover 14 feb 1969 nr. 9](https://lovdata.no/lov/1969-02-14-9), [8 juni 1984 nr. 60](lov-1984-06-08-60-konkurslovgivningens-ikrafttredelseslov.md), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lover 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3) og [21 des 2007 nr. 127](https://lovdata.no/lov/2007-12-21-127)), [20 juni 2008 nr. 46](https://lovdata.no/lov/2008-06-20-46).*
 
 ### Kapitel XII. Almindelige bestemmelser.
 
@@ -750,7 +750,7 @@ Dersom det er nødvendig for at protesten skal kunne opptas i tide, kan namsfogd
 
 Tilkalling av vitne er ikke nødvendig.
 
-*Endret ved lover 21 juni 1963 nr. 7, 18 juni 1965 nr. 3, [25 juni 2004 nr. 53](https://lovdata.no/lov/2004-06-25-53) (ikr. 1 jan 2006 iflg. [res. 19 aug 2005 nr. 901](https://lovdata.no/forskrift/2005-08-19-901)) som endret ved [lov 17 juni 2005 nr. 84](https://lovdata.no/lov/2005-06-17-84), [11 mai 2017 nr. 26](https://lovdata.no/lov/2017-05-11-26) (ikr. 1 juni 2017 iflg. [res. 11 mai 2017 nr. 563](https://lovdata.no/forskrift/2017-05-11-563)), [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)).*
+*Endret ved lover 21 juni 1963 nr. 7, 18 juni 1965 nr. 3, [25 juni 2004 nr. 53](https://lovdata.no/lov/2004-06-25-53) (ikr. 1 jan 2006 iflg. [res. 19 aug 2005 nr. 901](https://lovdata.no/forskrift/2005-08-19-901), endring endret ved [lov 17 juni 2005 nr. 84](https://lovdata.no/lov/2005-06-17-84)), [11 mai 2017 nr. 26](https://lovdata.no/lov/2017-05-11-26) (ikr. 1 juni 2017 iflg. [res. 11 mai 2017 nr. 563](https://lovdata.no/forskrift/2017-05-11-563)), [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)).*
 
 #### § 88.
 

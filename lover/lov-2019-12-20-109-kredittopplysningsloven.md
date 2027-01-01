@@ -6,6 +6,8 @@
 - **Departement:** Barne- og familiedepartementet
 - **Kunngjort:** 2019-12-20
 - **I kraft fra:** 2022-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Familie-, person- og barnerett > Personrett. Personvern; Fast eiendoms rettsforhold > Tinglysing. Registrering; Forvaltnings- og kommunalrett > Statistikk. Registrering; IKT- og medierett > Personopplysninger; Konkurs, gjeld og pant > Gjeldsordning; Konkurs, gjeld og pant > Inkasso
 - **Endrer:** lov 07.06.1935 nr. 2; lov 13.05.1988 nr. 26; lov 03.06.1994 nr. 15; lov 16.06.2017 nr. 47
 - **Siste rettelse:** 2021-08-25 (UU-tilpasset)
@@ -80,9 +82,9 @@ Kredittopplysninger kan innhentes fra følgende kilder:
 7. den registrerte selv,
 8. register over kredittsperrer, jf. [§ 16](lov-2019-12-20-109-kredittopplysningsloven.md).
 
-Opplysninger om konkurs, akkord og gjeldsforhandlinger kan bare hentes fra Brønnøysundregistrene og Norsk lysingsblad.
+Opplysninger om konkurs, rekonstruksjonsforhandling og gjeldsforhandlinger kan bare hentes fra Brønnøysundregistrene og Norsk lysingsblad.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 10. Inkassoopplysninger
 

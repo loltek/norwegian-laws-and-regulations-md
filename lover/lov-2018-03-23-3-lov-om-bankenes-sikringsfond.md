@@ -5,8 +5,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2018-03-23 16:30
 - **I kraft fra:** 2019-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 40 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Banker
 - **Siste rettelse:** 2021-06-21 (faglige noter fjernet, struktur)
 - **Kilde:** <https://lovdata.no/lov/2018-03-23-3>
@@ -23,9 +23,9 @@
 
 (5) Bankenes sikringsfond har selvstendig partsevne etter [tvisteloven § 2-1](lov-2005-06-17-90-tvisteloven.md) første ledd bokstav f.
 
-(6) Konkurs eller akkordforhandlinger kan ikke åpnes i Bankenes sikringsfond.
+(6) Konkurs eller rekonstruksjonsforhandling kan ikke åpnes i Bankenes sikringsfond.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## § 2. Oppgaver
 

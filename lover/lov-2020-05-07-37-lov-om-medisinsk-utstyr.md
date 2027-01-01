@@ -5,8 +5,8 @@
 - **Departement:** Helse- og omsorgsdepartementet
 - **Kunngjort:** 2020-05-07 12:55
 - **I kraft fra:** 2020-05-07, 2021-05-26
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 44 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 21.12.2026 nr. 106 fra 2027-01-01
 - **Rettsområde:** EU/EØS-rett > Helse; Helse- og omsorgsrett; Næringsrett > Handel og tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg II kapittel XXX nr. 11 (forordning (EU) 2017/745), nr. 12 (forordning (EU) 2017/746).
 - **Endrer:** lov 12.01.1995 nr. 6; lov 21.12.2005 nr. 126
@@ -15,13 +15,16 @@
 
 ## § 1. Gjennomføring av forordningene om medisinsk utstyr
 
-Forordning [(EU) 2017/745](https://lovdata.no/eu/32017r0745) om medisinsk utstyr, som inntatt i [EØS-avtalen vedlegg II, kapittel XXX](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXXX) nr. 11, gjelder som lov. Forordningen gjelder med tilpasninger som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av:
+Forordning [(EU) 2017/745](https://lovdata.no/eu/32017r0745) om medisinsk utstyr, som inntatt i [EØS-avtalen vedlegg II, kapittel XXX](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXXX) nr. 11, gjelder som lov. Forordningen gjelder med tilpasninger som følger av vedlegg II, [protokoll 1](https://lovdata.no/avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig, og med endringene som følger av
 
 - forordning [(EU) 2020/561](https://lovdata.no/eu/32020r0561)
 - forordning [(EU) 2023/502](https://lovdata.no/eu/32023r0502)
 - forordning [(EU) 2023/607](https://lovdata.no/eu/32023r0607)
-- forordning [(EU) 2023/2197](https://lovdata.no/eu/32023r2197)
+- forordning [(EU) 2023/2197](https://lovdata.no/eu/32023r2197), som endret ved
+  - forordning [(EU) 2025/788](https://lovdata.no/eu/32025r0788)
+- forordning [(EU) 2024/568](https://lovdata.no/eu/32024r0568)
 - forordning [(EU) 2024/1860](https://lovdata.no/eu/32024r1860)
+- forordning [(EU) 2025/1920](https://lovdata.no/eu/32025r1920)
 
 Forordning [(EU) 2017/746](https://lovdata.no/eu/32017r0746) om in vitro-diagnostisk medisinsk utstyr, som inntatt i [EØS-avtalens vedlegg II, kapittel XXX](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXXX) nr. 12, gjelder som lov. Forordningen gjelder med tilpasninger som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av:
 
@@ -32,7 +35,7 @@ Forordning [(EU) 2017/746](https://lovdata.no/eu/32017r0746) om in vitro-diagnos
 
 Departementet kan gi forskrift om gjennomføring og utfylling av forordningene gjennomført i første og andre ledd. Departementet kan også gi forskrift om endringer av forordningene i samsvar med rettsakter som vedtas av EU-kommisjonen og innlemmes i [EØS-avtalen](lov-1992-11-27-109-eos-loven.md).
 
-*Endret ved lover [20 des 2024 nr. 97](https://lovdata.no/lov/2024-12-20-97), [20 juni 2025 nr. 76](https://lovdata.no/lov/2025-06-20-76) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1121](https://lovdata.no/forskrift/2025-06-20-1121)), [19 juni 2026 nr. 44](https://lovdata.no/lov/2026-06-19-44) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1235](https://lovdata.no/forskrift/2026-06-19-1235)). **Endres** ved lov [21 des 2026 nr. 106](lov-2026-12-21-106-endringslov-til-lov-om-medisinsk-utstyr.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3078](https://lovdata.no/forskrift/2026-12-21-3078)).*
+*Endret ved lover [20 des 2024 nr. 97](https://lovdata.no/lov/2024-12-20-97), [20 juni 2025 nr. 76](https://lovdata.no/lov/2025-06-20-76) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1121](https://lovdata.no/forskrift/2025-06-20-1121)), [19 juni 2026 nr. 44](https://lovdata.no/lov/2026-06-19-44) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1235](https://lovdata.no/forskrift/2026-06-19-1235)), [21 des 2026 nr. 106](lov-2026-12-21-106-endringslov-til-lov-om-medisinsk-utstyr.md) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3078](https://lovdata.no/forskrift/2026-12-21-3078)).*
 
 ## § 2. Saklig virkeområde
 

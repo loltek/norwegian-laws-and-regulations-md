@@ -6,8 +6,8 @@
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2018-06-01
 - **I kraft fra:** 2019-01-01
-- **Siste endring i kraft:** 2026-10-16
-- **Sist endret ved:** lov 23.06.2026 nr. 74 fra 2026-10-16
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01, lov 23.06.2026 nr. 74 fra 2026-10-16
 - **Rettsområde:** HMS og beredskaps- og sikkerhetsrett > Samfunnssikkerhet
 - **Endrer:** lov 20.03.1998 nr. 10
 - **Siste rettelse:** 2022-03-23 (tegnsetting i lister tilpasset universell utforming)
@@ -697,13 +697,13 @@ En leverandørklarering skal bare gis dersom det ikke er noen rimelig grunn til 
 
 Leverandøren skal gi klareringsmyndigheten alle opplysninger som kan ha betydning for leverandørklareringen.
 
-Leverandøren skal så snart som mulig orientere klareringsmyndigheten om endringer i styret eller ledelsen, endringer i eierstrukturen, flytting av lokaliteter og utstyr, åpning av gjeldsforhandling, begjæring om konkurs og annet som kan påvirke vurderingen av om leverandøren er sikkerhetsmessig skikket. Dersom det oppstår en sikkerhetsrisiko som ikke kan fjernes med forebyggende sikkerhetstiltak, kan klareringsmyndigheten inndra leverandørklareringen. Sikkerhetsgradert informasjon eller skjermingsverdige objekter eller infrastruktur kan ikke overføres til en ny eier eller inngå i bobehandling ved gjeldsforhandling eller konkurs hvis ikke klareringsmyndigheten har samtykket til det.
+Leverandøren skal så snart som mulig orientere klareringsmyndigheten om endringer i styret eller ledelsen, endringer i eierstrukturen, flytting av lokaliteter og utstyr, åpning av rekonstruksjonsforhandling, begjæring om konkurs og annet som kan påvirke vurderingen av om leverandøren er sikkerhetsmessig skikket. Dersom det oppstår en sikkerhetsrisiko som ikke kan fjernes med forebyggende sikkerhetstiltak, kan klareringsmyndigheten inndra leverandørklareringen. Sikkerhetsgradert informasjon eller skjermingsverdige objekter eller infrastruktur kan ikke overføres til en ny eier eller inngå i bobehandling ved rekonstruksjonsforhandling eller konkurs hvis ikke klareringsmyndigheten har samtykket til det.
 
 For øvrig gjelder reglene i [kapittel 8](lov-2018-06-01-24-sikkerhetsloven.md) så langt de passer.
 
 Kongen utpeker en klareringsmyndighet for leverandørklarering. Kongen kan gi forskrift om krav til leverandørklarering og varigheten av klareringen.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 9-4. Varslingsplikt og myndighet til å fatte vedtak ved anskaffelser til skjermingsverdig informasjonssystem, objekt og infrastruktur
 

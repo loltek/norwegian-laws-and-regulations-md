@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1997-02-28-19
 - **Departement:** Arbeids- og inkluderingsdepartementet
 - **I kraft fra:** 1997-05-01
-- **Siste endring i kraft:** 2026-12-21
-- **Sist endret ved:** lov 21.12.2026 nr. 93
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 21.12.2026 nr. 93 fra 2027-01-01
 - **Rettsområde:** Pensjons- og trygderett
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg VI nr. 1 (forordning (EF) nr. 883/2004), nr. 2 (forordning (EF) nr. 987/2009). EØS-avtalen vedlegg XVIII nr. 31a (direktiv (EU) 2019/1158).
 - **Siste rettelse:** 2026-01-09 (§ 12-14 (1) annet punktum opphevet)
@@ -1451,11 +1451,11 @@ Stønad til dekning av nødvendige utgifter til båretransport ytes etter denne 
 
 Det ytes bare stønad for transport i Norge og bilandene til nærmeste naturlige gravplass ved den avdødes bosted, inkludert transport i forbindelse med kremasjon. Stønad ytes dersom transporten overstiger 20 kilometer.
 
-Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 10 prosent av full gravferdsstønad.
+Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 20 prosent av full gravferdsstønad.
 
 Departementet gir forskrifter om stønad etter denne paragrafen.
 
-*Endret ved lov [20 des 2002 nr. 111](https://lovdata.no/lov/2002-12-20-111) (ikr. 1 jan 2003). **Endres** ved lov [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) (i kraft 1 jan 2027).*
+*Endret ved lover [20 des 2002 nr. 111](https://lovdata.no/lov/2002-12-20-111) (ikr. 1 jan 2003), [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) (i kraft 1 jan 2027).*
 
 #### § 7-4. Stønad ved dødsfall utenfor Norge
 
@@ -2192,9 +2192,9 @@ d. fordi barnet på grunn av sykdom trenger oppfølging i form av legebesøk mv.
 
 Retten til omsorgspenger etter første ledd gjelder også fosterforeldre.
 
-Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter [§ 9-6](lov-1997-02-28-19-folketrygdloven.md) andre ledd er oppfylt, gjelder retten til og med det året barnet fyller 18 år.
+Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter [§ 9-6 andre ledd](lov-1997-02-28-19-folketrygdloven.md) er oppfylt, gjelder retten til og med det kalenderåret barnet fyller 18 år. Vedtak om utvidet rett til omsorgspenger kan begrenses i tid dersom vilkårene for å gi utvidet rett ikke forventes å være oppfylt til og med det kalenderåret barnet fyller 18 år.
 
-*Endret ved lover [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99) (ikr. 1 jan 1998), [18 des 1998 nr. 86](https://lovdata.no/lov/1998-12-18-86) (ikr. 1 mars 1999), [21 des 2000 nr. 125](https://lovdata.no/lov/2000-12-21-125) (ikr. 1 jan 2001), [20 juni 2003 nr. 53](https://lovdata.no/lov/2003-06-20-53) (ikr. 1 juli 2003), [19 des 2014 nr. 79](https://lovdata.no/lov/2014-12-19-79) (ikr. 1 juli 2015), [20 des 2022 nr. 98](https://lovdata.no/lov/2022-12-20-98) (i kraft 1 jan 2023 iflg. [res. 20 des 2022 nr. 2309](https://lovdata.no/forskrift/2022-12-20-2309)). **Endres** ved lov [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) (i kraft 1 jan 2027).*
+*Endret ved lover [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99) (ikr. 1 jan 1998), [18 des 1998 nr. 86](https://lovdata.no/lov/1998-12-18-86) (ikr. 1 mars 1999), [21 des 2000 nr. 125](https://lovdata.no/lov/2000-12-21-125) (ikr. 1 jan 2001), [20 juni 2003 nr. 53](https://lovdata.no/lov/2003-06-20-53) (ikr. 1 juli 2003), [19 des 2014 nr. 79](https://lovdata.no/lov/2014-12-19-79) (ikr. 1 juli 2015), [20 des 2022 nr. 98](https://lovdata.no/lov/2022-12-20-98) (i kraft 1 jan 2023 iflg. [res. 20 des 2022 nr. 2309](https://lovdata.no/forskrift/2022-12-20-2309)), [21 des 2026 nr. 93](lov-2026-12-21-93-endringslov-til-folketrygdloven-og-enkelte-andre-lover.md) (i kraft 1 jan 2027).*
 
 ##### § 9-6. Antall dager med omsorgspenger
 
@@ -3230,13 +3230,13 @@ Et felles lokalt kontor i arbeids- og velferdsforvaltningen kan bare godkjenne e
 
 Med yrkesskade menes en personskade, en sykdom eller et dødsfall som skyldes en arbeidsulykke som skjer mens medlemmet er yrkesskadedekket, se [§§ 13-6](lov-1997-02-28-19-folketrygdloven.md) til [13-13](lov-1997-02-28-19-folketrygdloven.md).
 
-Som arbeidsulykke regnes en plutselig eller uventet ytre hending som medlemmet har vært utsatt for i arbeidet. Som arbeidsulykke regnes også en konkret tidsbegrenset ytre hending som medfører en påkjenning eller belastning som er usedvanlig i forhold til det som er normalt i vedkommende arbeid.
+Som arbeidsulykke regnes en plutselig ytre hending som medlemmet har vært utsatt for i arbeidet. Som arbeidsulykke regnes også en konkret tidsbegrenset hending som medfører en påkjenning eller belastning, når denne er utslag av en risiko ved arbeidet eller arbeidsstedet som ikke er helt bagatellmessig.
 
 Belastningslidelser som over tid har utviklet seg i muskel-/skjelett-systemet, regnes ikke som yrkesskade. Det samme gjelder lidelser som har utviklet seg som følge av psykiske påkjenninger eller belastninger over tid.
 
 Som personskade regnes også skade på protese og støttebandasje.
 
-***Endres** ved lov [23 juni 2026 nr. 64](lov-2026-06-23-64-endringslov-til-folketrygdloven.md) (i kraft 1 jan 2027 iflg. [res. 25 sep 2026 nr. 1893](https://lovdata.no/forskrift/2026-09-25-1893), se endringsloven for overgangsregel).*
+*Endret ved lov [23 juni 2026 nr. 64](lov-2026-06-23-64-endringslov-til-folketrygdloven.md) (i kraft 1 jan 2027 iflg. [res. 25 sep 2026 nr. 1893](https://lovdata.no/forskrift/2026-09-25-1893), se [endringslovens del II](lov-2026-06-23-64-endringslov-til-folketrygdloven.md) for overgangsregel).*
 
 #### § 13-4. Yrkessykdommer som likestilles med yrkesskade
 
@@ -3255,7 +3255,7 @@ Det er et vilkår at påvirkningen som nevnt i bokstav b har skjedd mens vedkomm
 
 Departementet oppretter et rådgivende yrkessykdomsutvalg som regelmessig skal vurdere hvilke sykdommer som bør likestilles med yrkesskade og inkluderes i forskrift gitt i medhold av første ledd andre punktum. Departementet oppnevner utvalgets leder, medlemmer og varamedlemmer. Departementet gir forskrift om utvalgets sammensetning og øvrige oppgaver.
 
-*Endret ved lov [10 juni 2025 nr. 30](lov-2025-06-10-30-endringslov-til-folketrygdloven.md) (i kraft 1 jan 2026 iflg. [res. 29 aug 2025 nr. 1743](https://lovdata.no/forskrift/2025-08-29-1743)). **Endres** ved lov [10 juni 2025 nr. 30](lov-2025-06-10-30-endringslov-til-folketrygdloven.md) (i kraft 1 mai 2027 iflg. [res. 27 nov 2026 nr. 2509](https://lovdata.no/forskrift/2026-11-27-2509), gjelder tredje og fjerde ledd). **Endres** ved lov [23 juni 2026 nr. 64](lov-2026-06-23-64-endringslov-til-folketrygdloven.md) (i kraft 1 mai 2027 iflg. [res. 27 nov 2026 nr. 2524](https://lovdata.no/forskrift/2026-11-27-2524), se endringsloven for overgangsregel).*
+*Endret ved lov [10 juni 2025 nr. 30](lov-2025-06-10-30-endringslov-til-folketrygdloven.md) (i kraft 1 jan 2026 iflg. [res. 29 aug 2025 nr. 1743](https://lovdata.no/forskrift/2025-08-29-1743)). **Endres** ved lov [10 juni 2025 nr. 30](lov-2025-06-10-30-endringslov-til-folketrygdloven.md) (i kraft 1 mai 2027 iflg. [res. 27 nov 2026 nr. 2509](https://lovdata.no/forskrift/2026-11-27-2509), gjelder tredje og fjerde ledd). **Endres** ved lov [23 juni 2026 nr. 64](lov-2026-06-23-64-endringslov-til-folketrygdloven.md) (i kraft 1 mai 2027 iflg. [res. 27 nov 2026 nr. 2524](https://lovdata.no/forskrift/2026-11-27-2524), se [endringslovens del II](lov-2026-06-23-64-endringslov-til-folketrygdloven.md) for overgangsregel).*
 
 #### § 13-5. Skadetidspunktet
 
@@ -5217,21 +5217,21 @@ Bestemmelsene i [§ 21-11 a](lov-1997-02-28-19-folketrygdloven.md) gjelder også
 
 *Tilføyd ved lov [3 mars 2023 nr. 2](https://lovdata.no/lov/2023-03-03-2) (i kraft 1 juli 2023 iflg. [res. 3 mars 2023 nr. 289](https://lovdata.no/forskrift/2023-03-03-289)).*
 
-#### § 21-12. Klage og anke i trygdesaker
+#### § 21-12. Klage i trygdesaker
 
 Vedtak etter folketrygdloven kan påklages til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer. Vedtak etter [kapittel 5](lov-1997-02-28-19-folketrygdloven.md) kan påklages til Nasjonalt klageorgan for helsetjenesten. Etter at denne klageadgangen er benyttet, kan klageinstansens vedtak, også vedtak om å avvise en klage, ankes inn for Trygderetten etter reglene i [lov 16. desember 1966 nr. 9](lov-1966-12-16-9-trygderettsloven.md) om anke til Trygderetten.
 
-Departementet kan bestemme at visse vedtak skal kunne bringes direkte inn for Trygderetten. Overprøving av en sak skal i sin helhet skje i Trygderetten dersom hensynet til sammenhengen i saken tilsier det.
+Departementet kan bestemme at visse vedtak skal kunne bringes inn for Trygderetten uten at vedtaket er påklaget etter første ledd. Overprøving av en sak skal i sin helhet skje i Trygderetten dersom hensynet til sammenhengen i saken tilsier det.
 
-Klage eller anke settes fram skriftlig eller muntlig for den enheten som Arbeids- og velferdsdirektoratet bestemmer. Klage eller anke over vedtak etter [kapittel 5](lov-1997-02-28-19-folketrygdloven.md) settes fram for det forvaltningsorgan som har truffet vedtaket, med mindre Helsedirektoratet bestemmer noe annet.
+Klage settes fram skriftlig eller muntlig for den enheten som Arbeids- og velferdsdirektoratet bestemmer. Klage over vedtak etter [kapittel 5](lov-1997-02-28-19-folketrygdloven.md) settes fram for det forvaltningsorgan som har truffet vedtaket, med mindre Helsedirektoratet bestemmer noe annet.
 
 Departementet kan bestemme at visse vedtak skal unntas fra anke til Trygderetten. Slike vedtak kan påklages etter reglene i [forvaltningsloven kapittel VI](lov-1967-02-10-forvaltningsloven.md) til nærmeste overordnede organ eller til det organ som Arbeids- og velferdsdirektoratet bestemmer eller til Nasjonalt klageorgan for helsetjenester.
 
-Fristen for klage og anke er seks uker, også i saker som nevnt i fjerde ledd.
+Fristen for klage er seks uker, også i saker som nevnt i fjerde ledd.
 
 Et vedtak etter folketrygdloven kan ikke bringes inn for de alminnelige domstolene før mulighetene til å klage og anke er nyttet fullt ut.
 
-*Endret ved lover [13 juni 1997 nr. 59](https://lovdata.no/lov/1997-06-13-59), [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99), [10 des 1999 nr. 84](https://lovdata.no/lov/1999-12-10-84), [16 juni 2006 nr. 20](lov-2006-06-16-20-nav-loven.md) (ikr. 1 juli 2006 iflg. [res. 16 juni 2006 nr. 631](https://lovdata.no/forskrift/2006-06-16-631)), [19 des 2008 nr. 109](https://lovdata.no/lov/2008-12-19-109) (ikr. 1 jan 2009 iflg. [res. 19 des 2008 nr. 1444](https://lovdata.no/forskrift/2008-12-19-1444)), [18 des 2009 nr. 133](https://lovdata.no/lov/2009-12-18-133), [18 des 2015 nr. 105](https://lovdata.no/lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](https://lovdata.no/forskrift/2015-12-18-1581)), [18 des 2015 nr. 121](https://lovdata.no/lov/2015-12-18-121) (ikr. 1 jan 2017 iflg. [res. 11 nov 2016 nr. 1309](https://lovdata.no/forskrift/2016-11-11-1309)), [16 juni 2017 nr. 43](lov-2017-06-16-43-endringslov-til-folketrygdloven-mv.md) (ikr. 1 jan 2018 med virkning fra 1 jan 2017), [20 des 2018 nr. 98](https://lovdata.no/lov/2018-12-20-98) (ikr. 1 jan 2019). **Endres** ved lov [20 juni 2025 nr. 38](lov-2025-06-20-38-endringslov-til-trygderettsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](https://lovdata.no/forskrift/2025-06-20-1113)).*
+*Endret ved lover [13 juni 1997 nr. 59](https://lovdata.no/lov/1997-06-13-59), [19 des 1997 nr. 99](https://lovdata.no/lov/1997-12-19-99), [10 des 1999 nr. 84](https://lovdata.no/lov/1999-12-10-84), [16 juni 2006 nr. 20](lov-2006-06-16-20-nav-loven.md) (ikr. 1 juli 2006 iflg. [res. 16 juni 2006 nr. 631](https://lovdata.no/forskrift/2006-06-16-631)), [19 des 2008 nr. 109](https://lovdata.no/lov/2008-12-19-109) (ikr. 1 jan 2009 iflg. [res. 19 des 2008 nr. 1444](https://lovdata.no/forskrift/2008-12-19-1444)), [18 des 2009 nr. 133](https://lovdata.no/lov/2009-12-18-133), [18 des 2015 nr. 105](https://lovdata.no/lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](https://lovdata.no/forskrift/2015-12-18-1581)), [18 des 2015 nr. 121](https://lovdata.no/lov/2015-12-18-121) (ikr. 1 jan 2017 iflg. [res. 11 nov 2016 nr. 1309](https://lovdata.no/forskrift/2016-11-11-1309)), [16 juni 2017 nr. 43](lov-2017-06-16-43-endringslov-til-folketrygdloven-mv.md) (ikr. 1 jan 2018 med virkning fra 1 jan 2017), [20 des 2018 nr. 98](https://lovdata.no/lov/2018-12-20-98) (ikr. 1 jan 2019), [20 juni 2025 nr. 38](lov-2025-06-20-38-endringslov-til-trygderettsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](https://lovdata.no/forskrift/2025-06-20-1113)).*
 
 #### § 21-12A. (Opphevet)
 

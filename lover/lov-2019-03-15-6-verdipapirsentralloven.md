@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2019-03-15
 - **I kraft fra:** 2020-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 45 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Obligasjoner; EU/EØS-rett > Finansielle tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 31bf (forordning (EU) nr. 909/2014). EØS-avtalen vedlegg XXII nr. 10g (direktiv (EU) 2017/828).
 - **Endrer:** lov 05.07.2002 nr. 64
@@ -235,13 +235,13 @@ Verdipapirsentralen kan kalle tilbake en kontoførers tillatelse etter [§ 6-2](
 2. ikke tar tillatelsen i bruk innen 12 måneder fra den ble gitt, gir uttrykkelig avkall på tillatelsen eller ikke har drevet virksomhet som kontofører de siste seks månedene
 3. har fått tillatelse til å være kontofører ved hjelp av uriktige eller mangelfulle opplysninger av vesentlig betydning
 4. vesentlig eller gjentatte ganger har overtrådt lov, forskrift eller verdipapirsentralens regelverk
-5. er besluttet oppløst eller avviklet, ikke klarer å oppfylle sine forpliktelser etter hvert som de forfaller, er under gjeldsforhandling, tvangsakkord eller konkursbehandling eller det er fattet vedtak om krisehåndtering av foretaket
+5. er besluttet oppløst eller avviklet, ikke klarer å oppfylle sine forpliktelser etter hvert som de forfaller, er under rekonstruksjonsforhandling, tvangsakkord eller konkursbehandling eller det er fattet vedtak om krisehåndtering av foretaket
 6. ikke gir verdipapirsentralen de opplysninger den trenger for å utføre sine oppgaver etter lov eller forskrift
 7. ikke oppfyller opplysningsplikten overfor eller pålegg om retting fra Finanstilsynet.
 
 Beslutninger om tilbakekall etter første ledd skal behandles etter reglene om behandling av klager fastsatt i medhold av verdipapirsentralforordningen artikkel 32 nr. 2.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 6-7. Avvikling av ordningen med kontoførere
 
@@ -315,7 +315,7 @@ Uten hinder av taushetsplikten etter [§ 8-1](lov-2019-03-15-6-verdipapirsentral
 
 1. En kontohaver har rett til å få alle opplysninger som er registrert på verdipapirkontoen.
 2. En panthaver eller rettighetshaver til en annen begrenset rettighet registrert på en verdipapirkonto har rett til å få alle opplysninger som er registrert på kontoen som kan ha betydning for rettigheten.
-3. Tingretten og namsfogden har rett til å få opplyst hvilke registrerte finansielle instrumenter som tilhører en saksøkt, en skyldner eller en person som er fratatt rettslig handleevne, og om det er øvrige begrensede rettigheter i disse. Føreren av Konkursregisteret, retten, bostyrer og leder av gjeldsnemnd som er oppnevnt av retten, har rett til å få alle opplysninger som er registrert om en konkursskyldner eller en skyldner som er under gjeldsforhandling, eller om en avdød ved skifte av insolvent dødsbo, herunder alle opplysninger om finansielle instrumenter som er innført i verdipapirsentralen. Tilsvarende gjelder for leder av administrasjonsstyret for finansforetak oppnevnt av Finansdepartementet eller Finanstilsynet.
+3. Tingretten og namsfogden har rett til å få opplyst hvilke registrerte finansielle instrumenter som tilhører en saksøkt, en skyldner eller en person som er fratatt rettslig handleevne, og om det er øvrige begrensede rettigheter i disse. Føreren av Konkursregisteret, retten, bostyrer og rekonstruktør som er oppnevnt av retten, har rett til å få alle opplysninger som er registrert om en konkursskyldner eller en skyldner som er under rekonstruksjonsforhandling, eller om en avdød ved skifte av insolvent dødsbo, herunder alle opplysninger om finansielle instrumenter som er innført i verdipapirsentralen. Tilsvarende gjelder for leder av administrasjonsstyret for finansforetak oppnevnt av Finansdepartementet eller Finanstilsynet.
 4. Enhver har rett til å få opplysninger som er registrert om et finansielt instrument, med mindre noe annet følger av lov eller forskrift.
 5. Dersom noen med hjemmel i lov har krav på opplysninger og opplysningene finnes i registeret i en verdipapirsentral, har vedkommende rett til å få disse opplysningene fra verdipapirsentralen.
 
@@ -323,7 +323,7 @@ Dersom noen med hjemmel i selskapslovgivning eller tilsvarende lovgivning i en a
 
 Departementet kan i forskrift gi nærmere regler om rett til innsyn, herunder utvide retten til innsyn etter bestemmelsen her og gi regler om en verdipapirsentrals adgang til å gi opplysninger til en annen verdipapirsentral som den har opprettet en forbindelse til etter verdipapirsentralforordningen artikkel 48.
 
-*Endret ved lover [30 april 2021 nr. 28](https://lovdata.no/lov/2021-04-30-28) (ikr. 15 mai 2021 iflg. [res. 30 april 2021 nr. 1334](https://lovdata.no/forskrift/2021-04-30-1334)), [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [30 april 2021 nr. 28](https://lovdata.no/lov/2021-04-30-28) (ikr. 15 mai 2021 iflg. [res. 30 april 2021 nr. 1334](https://lovdata.no/forskrift/2021-04-30-1334)), [19 juni 2026 nr. 45](lov-2026-06-19-45-endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](https://lovdata.no/forskrift/2026-06-19-1146)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 8-4. Opplysninger til bruk for forskning
 
@@ -417,9 +417,9 @@ Meldingen skal inneholde alle relevante opplysninger om verdipapirsentralens øk
 
 ### § 10-3. Konkursforbud
 
-Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i verdipapirsentraler med tillatelse etter denne lov.
+Rekonstruksjonsforhandling eller konkurs etter konkursloven kan ikke åpnes i verdipapirsentraler med tillatelse etter denne lov.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 10-4. Krisehåndtering
 
@@ -479,11 +479,13 @@ Departementet kan i forskrift gi nærmere regler om tvangssalg av finansielle in
 
 Dersom et styremedlem, en daglig leder eller en faktisk leder i en verdipapirsentral eller i en kredittinstitusjon som er utpekt etter verdipapirsentralforordningen artikkel 54, har overtrådt en bestemmelse som nevnt i verdipapirsentralforordningen artikkel 63 nr. 1 og overtredelsen medfører at vedkommende anses uskikket til å ha ledelsesfunksjon i foretaket, kan Finanstilsynet forby vedkommende å ha slike ledelsesfunksjoner. Tilsvarende gjelder overfor andre fysiske personer som kan holdes ansvarlig for overtredelsen.
 
-***Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+Et vedtak etter første ledd kan gis for et tidsrom av inntil fem år.
+
+*Endret ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 11-9. Overtredelsesgebyr
 
-Ved overtredelse av bestemmelse som nevnt i verdipapirsentralforordningen artikkel 63 nr. 1 kan Finanstilsynet ilegge overtredelsesgebyr. Tilsvarende gjelder ved overtredelse av plikten til å underrette verdipapirsentralen eller vedkommende myndigheter om erverv eller avhendelse av aksjer etter verdipapirsentralforordningen artikkel 27 nr. 7 annet avsnitt. Finanstilsynet kan også ilegge overtredelsesgebyr ved overtredelse av [§ 2-1](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 3-2](lov-2019-03-15-6-verdipapirsentralloven.md) første ledd, [§ 3-3](lov-2019-03-15-6-verdipapirsentralloven.md) annet ledd, [§ 4-1](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 4-2](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 4-3](lov-2019-03-15-6-verdipapirsentralloven.md) første og annet ledd, [§ 4-4](lov-2019-03-15-6-verdipapirsentralloven.md) første til femte ledd, § 4-5, [kapittel 5](lov-2019-03-15-6-verdipapirsentralloven.md), [kapittel 6](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 10-1](lov-2019-03-15-6-verdipapirsentralloven.md) første ledd, [§ 10-2](lov-2019-03-15-6-verdipapirsentralloven.md) eller §[§ 11-3](lov-2019-03-15-6-verdipapirsentralloven.md) til [11-5](lov-2019-03-15-6-verdipapirsentralloven.md) eller forskrifter gitt i medhold av disse bestemmelsene.
+Ved overtredelse av bestemmelse som nevnt i verdipapirsentralforordningen artikkel 63 nr. 1 kan Finanstilsynet ilegge overtredelsesgebyr. Tilsvarende gjelder ved overtredelse av plikten til å underrette verdipapirsentralen eller vedkommende myndigheter om erverv eller avhendelse av aksjer etter verdipapirsentralforordningen artikkel 27 nr. 7 annet avsnitt. Finanstilsynet kan også ilegge overtredelsesgebyr ved overtredelse av [§ 2-1](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 3-2](lov-2019-03-15-6-verdipapirsentralloven.md) første ledd, [§ 3-3](lov-2019-03-15-6-verdipapirsentralloven.md) annet ledd, [§ 4-1](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 4-2](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 4-3](lov-2019-03-15-6-verdipapirsentralloven.md) første og annet ledd, [§ 4-4](lov-2019-03-15-6-verdipapirsentralloven.md) første til femte ledd, [§ 4-5](lov-2019-03-15-6-verdipapirsentralloven.md), [kapittel 5](lov-2019-03-15-6-verdipapirsentralloven.md), [kapittel 6](lov-2019-03-15-6-verdipapirsentralloven.md), [§ 10-1](lov-2019-03-15-6-verdipapirsentralloven.md) første ledd, [§ 10-2](lov-2019-03-15-6-verdipapirsentralloven.md) eller §[§ 11-3](lov-2019-03-15-6-verdipapirsentralloven.md) til [11-5](lov-2019-03-15-6-verdipapirsentralloven.md) eller forskrifter gitt i medhold av disse bestemmelsene. Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på vegne av foretaket, forsettlig eller uaktsomt har begått en overtredelse som nevnt i dette leddet.
 
 Når overtredelsesgebyr kan ilegges foretak etter første ledd, kan overtredelsesgebyr i tillegg ilegges styremedlemmer, daglig leder eller faktisk leder i foretaket dersom vedkommende har utvist forsett eller grov uaktsomhet.
 
@@ -497,7 +499,7 @@ Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelse
 
 Departementet kan i forskrift gi nærmere regler om utmåling av overtredelsesgebyr.
 
-*Endret ved lov [11 juni 2021 nr. 84](lov-2021-06-11-84-endringslov-til-aksjelovgivningen-mv.md) (i kraft 1 juli 2023 iflg. [res. 2 sep 2022 nr. 1527](https://lovdata.no/forskrift/2022-09-02-1527)). **Endres** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+*Endret ved lover [11 juni 2021 nr. 84](lov-2021-06-11-84-endringslov-til-aksjelovgivningen-mv.md) (i kraft 1 juli 2023 iflg. [res. 2 sep 2022 nr. 1527](https://lovdata.no/forskrift/2022-09-02-1527)), [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 11-10. Vurderingsmomenter for forbud mot å ha ledelsesfunksjon og vedtak om overtredelsesgebyr
 

@@ -1,5 +1,5 @@
 {
-  "count": 685,
+  "count": 642,
   "documents": [
     {
       "date_code": "LOV-1687-04-15",
@@ -179,7 +179,7 @@
     },
     {
       "date_code": "LOV-1915-08-13-5",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Sivil- og straffeprosess > Domstolloven",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1915-08-13-5-domstolloven.md",
@@ -201,7 +201,7 @@
     },
     {
       "date_code": "LOV-1916-06-30-1",
-      "last_updated": "2002-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Næringsrett > Handel og tjenester",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1916-06-30-1-kommisjonsloven.md",
@@ -256,7 +256,7 @@
     },
     {
       "date_code": "LOV-1918-05-31-4",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Anskaffelser, avtaler, bygg og entrepriser > Avtaler",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1918-05-31-4-avtaleloven.md",
@@ -366,7 +366,7 @@
     },
     {
       "date_code": "LOV-1927-07-01-1",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Energirett > Elektrisitetsproduksjon og -forsyning; Fast eiendoms rettsforhold > Tinglysing. Registrering",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1927-07-01-1-kraftledningsregisterloven.md",
@@ -509,7 +509,7 @@
     },
     {
       "date_code": "LOV-1932-05-27-2",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Betalingsformidling",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1932-05-27-2-vekselloven.md",
@@ -538,17 +538,6 @@
       "slug": "lov-1932-06-17-6-lov-om-kvalitetskontroll-med-landbruksvarer",
       "source_url": "https://lovdata.no/lov/1932-06-17-6",
       "title": "Lov om kvalitetskontroll med landbruksvarer m.v.",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-1933-05-19-11",
-      "last_updated": "2017-01-01",
-      "legal_area": "Skatte- og avgiftsrett > Særavgifter",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-1933-05-19-11-saeravgiftsloven.md",
-      "slug": "lov-1933-05-19-11-saeravgiftsloven",
-      "source_url": "https://lovdata.no/lov/1933-05-19-11",
-      "title": "Lov om særavgifter (særavgiftsloven)",
       "type": "law"
     },
     {
@@ -597,7 +586,7 @@
     },
     {
       "date_code": "LOV-1935-06-07-2",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Fast eiendoms rettsforhold > Tinglysing. Registrering",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1935-06-07-2-tinglysingsloven.md",
@@ -970,17 +959,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-1959-06-19-2",
-      "last_updated": "2017-01-01",
-      "legal_area": "Skatte- og avgiftsrett > Særavgifter > Bilavgifter; Transport og kommunikasjoner > Havner; Transport og kommunikasjoner > Veitrafikk",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md",
-      "slug": "lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven",
-      "source_url": "https://lovdata.no/lov/1959-06-19-2",
-      "title": "Lov om avgifter vedrørende motorkjøretøyer og båter (motorkjøretøy- og båtavgiftsloven)",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-1961-06-12",
       "last_updated": "1971-10-13",
       "legal_area": "Internasjonal rett > Konvensjoner. Overenskomster; Sivil- og straffeprosess > Sivilprosess/tvisteloven",
@@ -1103,7 +1081,7 @@
     },
     {
       "date_code": "LOV-1966-12-16-9",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Pensjons- og trygderett; Sivil- og straffeprosess > Sivilprosess/tvisteloven",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "lover/lov-1966-12-16-9-trygderettsloven.md",
@@ -1169,7 +1147,7 @@
     },
     {
       "date_code": "LOV-1969-06-13-26",
-      "last_updated": "2022-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Erstatnings- og forsikringsrett > Skadeserstatning",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1969-06-13-26-skadeserstatningsloven.md",
@@ -1268,7 +1246,7 @@
     },
     {
       "date_code": "LOV-1973-03-09-14",
-      "last_updated": "2026-03-30",
+      "last_updated": "2027-01-01",
       "legal_area": "Helse- og omsorgsrett; Næringsrett > Handel og tjenester",
       "ministry": "Helse- og omsorgsdepartementet",
       "path": "lover/lov-1973-03-09-14-tobakksskadeloven.md",
@@ -1344,17 +1322,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-1975-06-13-35",
-      "last_updated": "2025-01-01",
-      "legal_area": "Energirett > Petroleumsvirksomhet; Skatte- og avgiftsrett > Petroleumsskatt",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-1975-06-13-35-petroleumsskatteloven.md",
-      "slug": "lov-1975-06-13-35-petroleumsskatteloven",
-      "source_url": "https://lovdata.no/lov/1975-06-13-35",
-      "title": "Lov om skattlegging av undersjøiske petroleumsforekomster mv. (petroleumsskatteloven)",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-1975-06-13-39",
       "last_updated": "2026-10-01",
       "legal_area": "Sivil- og straffeprosess > Straffeprosess/straffeprosessloven > Utlevering",
@@ -1363,17 +1330,6 @@
       "slug": "lov-1975-06-13-39-utleveringsloven",
       "source_url": "https://lovdata.no/lov/1975-06-13-39",
       "title": "Lov om utlevering av lovbrytere m.v. [utleveringsloven]",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-1975-12-12-59",
-      "last_updated": "2026-01-01",
-      "legal_area": "Fast eiendoms rettsforhold > Tinglysing. Registrering; Skatte- og avgiftsrett > Særavgifter > Dokumentavgift",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-1975-12-12-59-dokumentavgiftsloven.md",
-      "slug": "lov-1975-12-12-59-dokumentavgiftsloven",
-      "source_url": "https://lovdata.no/lov/1975-12-12-59",
-      "title": "Lov om dokumentavgift (dokumentavgiftsloven)",
       "type": "law"
     },
     {
@@ -1521,7 +1477,7 @@
     },
     {
       "date_code": "LOV-1979-05-18-18",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Sivil- og straffeprosess > Sivilprosess/tvisteloven",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1979-05-18-18-foreldelsesloven.md",
@@ -1532,7 +1488,7 @@
     },
     {
       "date_code": "LOV-1980-02-08-2",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Konkurs, gjeld og pant > Pant",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1980-02-08-2-panteloven.md",
@@ -1576,7 +1532,7 @@
     },
     {
       "date_code": "LOV-1981-05-22-25",
-      "last_updated": "2026-10-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Sivil- og straffeprosess > Straffeprosess/straffeprosessloven",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1981-05-22-25-straffeprosessloven.md",
@@ -1631,7 +1587,7 @@
     },
     {
       "date_code": "LOV-1982-12-17-86",
-      "last_updated": "2026-10-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Sivil- og straffeprosess > Sivilprosess/tvisteloven > Rettsgebyrloven",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1982-12-17-86-rettsgebyrloven.md",
@@ -1675,18 +1631,18 @@
     },
     {
       "date_code": "LOV-1984-06-08-58",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Konkurs, gjeld og pant > Gjeldsforhandling. Konkurs; Konkurs, gjeld og pant > Gjeldsordning",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1984-06-08-58-konkursloven.md",
       "slug": "lov-1984-06-08-58-konkursloven",
       "source_url": "https://lovdata.no/lov/1984-06-08-58",
-      "title": "Lov om gjeldsforhandling og konkurs (konkursloven)",
+      "title": "Lov om rekonstruksjonsforhandling og konkurs (konkursloven)",
       "type": "law"
     },
     {
       "date_code": "LOV-1984-06-08-59",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Konkurs, gjeld og pant > Dekningsrett; Konkurs, gjeld og pant > Gjeldsforhandling. Konkurs",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1984-06-08-59-dekningsloven.md",
@@ -1730,7 +1686,7 @@
     },
     {
       "date_code": "LOV-1985-06-21-79",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Fast eiendoms rettsforhold > Tinglysing. Registrering; Immaterialrett > Varemerke. Firma; Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper",
       "ministry": "Nærings- og fiskeridepartementet",
       "path": "lover/lov-1985-06-21-79-foretaksnavneloven.md",
@@ -1752,7 +1708,7 @@
     },
     {
       "date_code": "LOV-1985-06-21-83",
-      "last_updated": "2024-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Selskaper, fond og foreninger > Selskaper. Statsforetak",
       "ministry": "Nærings- og fiskeridepartementet",
       "path": "lover/lov-1985-06-21-83-selskapsloven.md",
@@ -1950,7 +1906,7 @@
     },
     {
       "date_code": "LOV-1989-06-16-69",
-      "last_updated": "2025-04-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Forsikring; Erstatnings- og forsikringsrett > Ansvarsforsikringer; Erstatnings- og forsikringsrett > Livsforsikring; Erstatnings- og forsikringsrett > Skadeforsikring",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1989-06-16-69-forsikringsavtaleloven.md",
@@ -2001,17 +1957,6 @@
       "slug": "lov-1990-06-29-50-energiloven",
       "source_url": "https://lovdata.no/lov/1990-06-29-50",
       "title": "Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-1990-12-21-72",
-      "last_updated": "2024-04-01",
-      "legal_area": "Energirett > Petroleumsvirksomhet; Forurensninger, klima og utslipp > Klimakvoter; Skatte- og avgiftsrett > Petroleumsskatt",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2.md",
-      "slug": "lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2",
-      "source_url": "https://lovdata.no/lov/1990-12-21-72",
-      "title": "Lov om avgift på utslipp av CO 2 i petroleumsvirksomhet på kontinentalsokkelen",
       "type": "law"
     },
     {
@@ -2181,7 +2126,7 @@
     },
     {
       "date_code": "LOV-1992-12-04-127",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "IKT- og medierett > Kringkasting",
       "ministry": "Kultur- og likestillingsdepartementet",
       "path": "lover/lov-1992-12-04-127-kringkastingsloven.md",
@@ -2269,7 +2214,7 @@
     },
     {
       "date_code": "LOV-1993-06-11-101",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "EU/EØS-rett > Transport; Transport og kommunikasjoner > Luftfart",
       "ministry": "Samferdselsdepartementet",
       "path": "lover/lov-1993-06-11-101-luftfartsloven.md",
@@ -2324,7 +2269,7 @@
     },
     {
       "date_code": "LOV-1994-06-24-39",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Transport og kommunikasjoner > Skipsfart",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1994-06-24-39-sjoloven.md",
@@ -2401,7 +2346,7 @@
     },
     {
       "date_code": "LOV-1995-08-04-53",
-      "last_updated": "2026-10-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Forvaltnings- og kommunalrett > Politi",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-1995-08-04-53-politiloven.md",
@@ -2478,7 +2423,7 @@
     },
     {
       "date_code": "LOV-1996-11-29-72",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Energirett > Petroleumsvirksomhet; EU/EØS-rett > Energi; Næringsrett > Industri",
       "ministry": "Energidepartementet",
       "path": "lover/lov-1996-11-29-72-petroleumsloven.md",
@@ -2500,7 +2445,7 @@
     },
     {
       "date_code": "LOV-1997-02-28-19",
-      "last_updated": "2026-12-21",
+      "last_updated": "2027-01-01",
       "legal_area": "Pensjons- og trygderett",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "lover/lov-1997-02-28-19-folketrygdloven.md",
@@ -2544,7 +2489,7 @@
     },
     {
       "date_code": "LOV-1997-06-13-44",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper",
       "ministry": "Nærings- og fiskeridepartementet",
       "path": "lover/lov-1997-06-13-44-aksjeloven.md",
@@ -2555,7 +2500,7 @@
     },
     {
       "date_code": "LOV-1997-06-13-45",
-      "last_updated": "2025-06-20",
+      "last_updated": "2027-01-01",
       "legal_area": "Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper",
       "ministry": "Nærings- og fiskeridepartementet",
       "path": "lover/lov-1997-06-13-45-allmennaksjeloven.md",
@@ -2643,7 +2588,7 @@
     },
     {
       "date_code": "LOV-1998-07-17-56",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Regnskap",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-1998-07-17-56-regnskapsloven.md",
@@ -2676,7 +2621,7 @@
     },
     {
       "date_code": "LOV-1999-01-29-6",
-      "last_updated": "2024-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Forvaltnings- og kommunalrett > Kommuner og fylkeskommuner; Selskaper, fond og foreninger",
       "ministry": "Kommunal- og distriktsdepartementet",
       "path": "lover/lov-1999-01-29-6-iks-loven.md",
@@ -2687,7 +2632,7 @@
     },
     {
       "date_code": "LOV-1999-03-26-14",
-      "last_updated": "2026-12-21",
+      "last_updated": "2027-01-01",
       "legal_area": "Skatte- og avgiftsrett > Inntekts- og formueskatt",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-1999-03-26-14-skatteloven.md",
@@ -2808,7 +2753,7 @@
     },
     {
       "date_code": "LOV-1999-12-17-95",
-      "last_updated": "2023-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-1999-12-17-95-betalingssystemloven.md",
@@ -3017,7 +2962,7 @@
     },
     {
       "date_code": "LOV-2001-06-15-93",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Helse- og omsorgsrett > Helseforetak; Selskaper, fond og foreninger",
       "ministry": "Helse- og omsorgsdepartementet",
       "path": "lover/lov-2001-06-15-93-helseforetaksloven.md",
@@ -3248,7 +3193,7 @@
     },
     {
       "date_code": "LOV-2003-12-12-108",
-      "last_updated": "2022-06-15",
+      "last_updated": "2027-01-01",
       "legal_area": "Forvaltnings- og kommunalrett > Kommuner og fylkeskommuner; Skatte- og avgiftsrett > Merverdiavgift",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2003-12-12-108-merverdiavgiftskompensasjonsloven.md",
@@ -3270,7 +3215,7 @@
     },
     {
       "date_code": "LOV-2003-12-19-124",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Fiskeri- og fangstrett og havbruk > Akvakultur. Havbruk; Fiskeri- og fangstrett og havbruk > Fangst; Fiskeri- og fangstrett og havbruk > Fiskeri; Landbruk, jakt og skogbruk > Landbruk. Dyrehold; Næringsrett > Mat og alkohol",
       "ministry": "Helse- og omsorgsdepartementet",
       "path": "lover/lov-2003-12-19-124-matloven.md",
@@ -3325,7 +3270,7 @@
     },
     {
       "date_code": "LOV-2004-03-26-17",
-      "last_updated": "2020-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Obligasjoner; EU/EØS-rett > Finansielle tjenester; Konkurs, gjeld og pant > Gjeldsforhandling. Konkurs",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2004-03-26-17-lov-om-finansiell-sikkerhetsstillelse.md",
@@ -3380,7 +3325,7 @@
     },
     {
       "date_code": "LOV-2004-11-19-73",
-      "last_updated": "2021-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Regnskap",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2004-11-19-73-bokforingsloven.md",
@@ -3501,7 +3446,7 @@
     },
     {
       "date_code": "LOV-2005-05-20-28",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Strafferett",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2005-05-20-28-straffeloven.md",
@@ -3534,7 +3479,7 @@
     },
     {
       "date_code": "LOV-2005-06-10-44",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Forsikring; Erstatnings- og forsikringsrett; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2005-06-10-44-forsikringsvirksomhetsloven.md",
@@ -3567,7 +3512,7 @@
     },
     {
       "date_code": "LOV-2005-06-17-62",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Arbeidsrett > Ansettelse. Avskjed. Oppsigelse; Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Arbeidsmiljø; Arbeidsrett > Arbeidstvister; Arbeidsrett > Likestilling og diskriminering; Arbeidsrett > Offentlige tjenestemenn; Arbeidsrett > Tariffavtaler; HMS og beredskaps- og sikkerhetsrett > Helse, miljø og sikkerhet",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "lover/lov-2005-06-17-62-arbeidsmiljoloven.md",
@@ -3589,7 +3534,7 @@
     },
     {
       "date_code": "LOV-2005-06-17-67",
-      "last_updated": "2026-12-21",
+      "last_updated": "2027-01-01",
       "legal_area": "Skatte- og avgiftsrett > Skattebetaling",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2005-06-17-67-skattebetalingsloven.md",
@@ -3611,7 +3556,7 @@
     },
     {
       "date_code": "LOV-2005-06-17-85",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Landbruk, jakt og skogbruk > Jakt og innlandsfiske; Landbruk, jakt og skogbruk > Reindrift; Miljøvern, natur og friluftsliv > Naturmangfold/naturfredning; Miljøvern, natur og friluftsliv > Vannressurser; Samerett > Finnmark",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2005-06-17-85-finnmarksloven.md",
@@ -3622,7 +3567,7 @@
     },
     {
       "date_code": "LOV-2005-06-17-90",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Sivil- og straffeprosess > Sivilprosess/tvisteloven",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2005-06-17-90-tvisteloven.md",
@@ -3644,7 +3589,7 @@
     },
     {
       "date_code": "LOV-2005-12-21-123",
-      "last_updated": "2020-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Selskaper, fond og foreninger > Fond",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2005-12-21-123-statens-pensjonsfond-loven.md",
@@ -3765,7 +3710,7 @@
     },
     {
       "date_code": "LOV-2007-06-29-73",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Fast eiendoms rettsforhold > Eiendomsmegling",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2007-06-29-73-eiendomsmeglingsloven.md",
@@ -3776,7 +3721,7 @@
     },
     {
       "date_code": "LOV-2007-06-29-75",
-      "last_updated": "2026-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; EU/EØS-rett > Finansielle tjenester; Selskaper, fond og foreninger > Fond",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2007-06-29-75-verdipapirhandelloven.md",
@@ -3831,7 +3776,7 @@
     },
     {
       "date_code": "LOV-2008-05-15-35",
-      "last_updated": "2026-10-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Utlendingsrett",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2008-05-15-35-utlendingsloven.md",
@@ -3985,7 +3930,7 @@
     },
     {
       "date_code": "LOV-2009-06-19-58",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Skatte- og avgiftsrett > Merverdiavgift",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2009-06-19-58-merverdiavgiftsloven.md",
@@ -4084,7 +4029,7 @@
     },
     {
       "date_code": "LOV-2010-05-28-16",
-      "last_updated": "2026-10-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Familie-, person- og barnerett > Personrett. Personvern; Forvaltnings- og kommunalrett > Statistikk. Registrering; Forvaltnings- og kommunalrett > Politi",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2010-05-28-16-politiregisterloven.md",
@@ -4216,7 +4161,7 @@
     },
     {
       "date_code": "LOV-2011-11-25-44",
-      "last_updated": "2025-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; Selskaper, fond og foreninger > Fond",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2011-11-25-44-verdipapirfondloven.md",
@@ -4436,7 +4381,7 @@
     },
     {
       "date_code": "LOV-2014-06-20-28",
-      "last_updated": "2026-04-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; Selskaper, fond og foreninger > Fond",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2014-06-20-28-aif-loven.md",
@@ -4447,7 +4392,7 @@
     },
     {
       "date_code": "LOV-2014-06-20-30",
-      "last_updated": "2025-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2014-06-20-30-lov-om-kredittvurderingsbyraaer.md",
@@ -4568,7 +4513,7 @@
     },
     {
       "date_code": "LOV-2015-04-10-17",
-      "last_updated": "2026-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Forsikring",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2015-04-10-17-finansforetaksloven.md",
@@ -4678,7 +4623,7 @@
     },
     {
       "date_code": "LOV-2015-12-04-95",
-      "last_updated": "2025-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Forsikring",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2015-12-04-95-referanseverdiloven.md",
@@ -4733,7 +4678,7 @@
     },
     {
       "date_code": "LOV-2016-05-27-14",
-      "last_updated": "2026-12-21",
+      "last_updated": "2027-01-01",
       "legal_area": "Skatte- og avgiftsrett > Skatteforvaltning",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2016-05-27-14-skatteforvaltningsloven.md",
@@ -4755,7 +4700,7 @@
     },
     {
       "date_code": "LOV-2016-06-17-30",
-      "last_updated": "2025-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "EU/EØS-rett > Finansielle tjenester; Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Obligasjoner",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2016-06-17-30-lov-om-eos-finanstilsyn.md",
@@ -4964,7 +4909,7 @@
     },
     {
       "date_code": "LOV-2017-06-16-50",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Arbeidsrett > Likestilling og diskriminering; Familie-, person- og barnerett > Personrett. Personvern; Internasjonal rett > Konvensjoner. Overenskomster; Menneskerettigheter; Sivil- og straffeprosess > Sivilprosess/tvisteloven",
       "ministry": "Kultur- og likestillingsdepartementet",
       "path": "lover/lov-2017-06-16-50-diskrimineringsombudsloven.md",
@@ -4975,7 +4920,7 @@
     },
     {
       "date_code": "LOV-2017-06-16-51",
-      "last_updated": "2024-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Likestilling og diskriminering; EU/EØS-rett > Arbeids- og sosialpolitikk; Familie-, person- og barnerett > Personrett. Personvern; Internasjonal rett > Folkerett; Internasjonal rett > Konvensjoner. Overenskomster; Samerett > Diskriminering",
       "ministry": "Kultur- og likestillingsdepartementet",
       "path": "lover/lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md",
@@ -5118,7 +5063,7 @@
     },
     {
       "date_code": "LOV-2018-03-23-3",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2018-03-23-3-lov-om-bankenes-sikringsfond.md",
@@ -5140,7 +5085,7 @@
     },
     {
       "date_code": "LOV-2018-06-01-23",
-      "last_updated": "2026-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Revisjon; EU/EØS-rett > Finansielle tjenester; Strafferett > Vinning > Hvitvasking",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2018-06-01-23-hvitvaskingsloven.md",
@@ -5151,7 +5096,7 @@
     },
     {
       "date_code": "LOV-2018-06-01-24",
-      "last_updated": "2026-10-16",
+      "last_updated": "2027-01-01",
       "legal_area": "HMS og beredskaps- og sikkerhetsrett > Samfunnssikkerhet",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2018-06-01-24-sikkerhetsloven.md",
@@ -5162,7 +5107,7 @@
     },
     {
       "date_code": "LOV-2018-06-08-28",
-      "last_updated": "2025-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Skoler, universiteter og forskning > Skoler. Privatskoler",
       "ministry": "Kunnskapsdepartementet",
       "path": "lover/lov-2018-06-08-28-fagskoleloven.md",
@@ -5239,7 +5184,7 @@
     },
     {
       "date_code": "LOV-2018-06-22-83",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Forvaltnings- og kommunalrett > Kommuner og fylkeskommuner",
       "ministry": "Kommunal- og distriktsdepartementet",
       "path": "lover/lov-2018-06-22-83-kommuneloven.md",
@@ -5272,7 +5217,7 @@
     },
     {
       "date_code": "LOV-2019-03-15-6",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Obligasjoner; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2019-03-15-6-verdipapirsentralloven.md",
@@ -5283,7 +5228,7 @@
     },
     {
       "date_code": "LOV-2019-03-22-7",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Næringsrett > Bergverk. Mineraler. Muting; Selskaper, fond og foreninger > Selskaper. Statsforetak",
       "ministry": "Energidepartementet",
       "path": "lover/lov-2019-03-22-7-havbunnsmineralloven.md",
@@ -5305,7 +5250,7 @@
     },
     {
       "date_code": "LOV-2019-06-14-21",
-      "last_updated": "2023-10-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Familie-, person- og barnerett > Arv; Familie-, person- og barnerett > Ekteskap og samboerskap (husstandsfellesskap); Familie-, person- og barnerett > Skifte",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2019-06-14-21-arveloven.md",
@@ -5415,7 +5360,7 @@
     },
     {
       "date_code": "LOV-2019-12-20-109",
-      "last_updated": "2021-08-25",
+      "last_updated": "2027-01-01",
       "legal_area": "Familie-, person- og barnerett > Personrett. Personvern; Fast eiendoms rettsforhold > Tinglysing. Registrering; Forvaltnings- og kommunalrett > Statistikk. Registrering; IKT- og medierett > Personopplysninger; Konkurs, gjeld og pant > Gjeldsordning; Konkurs, gjeld og pant > Inkasso",
       "ministry": "Barne- og familiedepartementet",
       "path": "lover/lov-2019-12-20-109-kredittopplysningsloven.md",
@@ -5514,7 +5459,7 @@
     },
     {
       "date_code": "LOV-2020-04-24-31",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Familie-, person- og barnerett > Ekteskap og samboerskap (husstandsfellesskap); Familie-, person- og barnerett > Trossamfunn. Kirken; Kultur, idrett og underholdning > Arkiv",
       "ministry": "Barne- og familiedepartementet",
       "path": "lover/lov-2020-04-24-31-trossamfunnsloven.md",
@@ -5536,24 +5481,13 @@
     },
     {
       "date_code": "LOV-2020-05-07-37",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "EU/EØS-rett > Helse; Helse- og omsorgsrett; Næringsrett > Handel og tjenester",
       "ministry": "Helse- og omsorgsdepartementet",
       "path": "lover/lov-2020-05-07-37-lov-om-medisinsk-utstyr.md",
       "slug": "lov-2020-05-07-37-lov-om-medisinsk-utstyr",
       "source_url": "https://lovdata.no/lov/2020-05-07-37",
       "title": "Lov om medisinsk utstyr",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2020-05-07-38",
-      "last_updated": "2026-06-19",
-      "legal_area": "Konkurs, gjeld og pant > Gjeldsforhandling. Konkurs; Konkurs, gjeld og pant > Gjeldsordning; Konkurs, gjeld og pant > Pant",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2020-05-07-38-rekonstruksjonsloven.md",
-      "slug": "lov-2020-05-07-38-rekonstruksjonsloven",
-      "source_url": "https://lovdata.no/lov/2020-05-07-38",
-      "title": "Midlertidig lov om rekonstruksjon for å avhjelpe økonomiske problemer som følge av utbrudd av covid-19 (rekonstruksjonsloven)",
       "type": "law"
     },
     {
@@ -5601,17 +5535,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2020-06-19-95",
-      "last_updated": "2023-07-01",
-      "legal_area": "EU/EØS-rett > Transport; Transport og kommunikasjoner",
-      "ministry": "Samferdselsdepartementet",
-      "path": "lover/lov-2020-06-19-95-lov-om-infrastruktur-for-alternativt-drivstoff.md",
-      "slug": "lov-2020-06-19-95-lov-om-infrastruktur-for-alternativt-drivstoff",
-      "source_url": "https://lovdata.no/lov/2020-06-19-95",
-      "title": "Lov om infrastruktur for alternativt drivstoff",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2020-06-23-110",
       "last_updated": null,
       "legal_area": "Skatte- og avgiftsrett > Folketrygdavgift > Arbeidsgiveravgift",
@@ -5646,7 +5569,7 @@
     },
     {
       "date_code": "LOV-2020-11-06-127",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Pensjons- og trygderett; Utlendingsrett",
       "ministry": "Arbeids- og inkluderingsdepartementet",
       "path": "lover/lov-2020-11-06-127-integreringsloven.md",
@@ -5657,7 +5580,7 @@
     },
     {
       "date_code": "LOV-2020-11-20-128",
-      "last_updated": "2025-04-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Revisjon",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2020-11-20-128-revisorloven.md",
@@ -5701,7 +5624,7 @@
     },
     {
       "date_code": "LOV-2020-12-18-146",
-      "last_updated": "2026-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring",
       "ministry": "Justis- og beredskapsdepartementet",
       "path": "lover/lov-2020-12-18-146-finansavtaleloven.md",
@@ -5866,7 +5789,7 @@
     },
     {
       "date_code": "LOV-2021-06-18-97",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Familie-, person- og barnerett > Barnevern",
       "ministry": "Barne- og familiedepartementet",
       "path": "lover/lov-2021-06-18-97-barnevernsloven.md",
@@ -5899,7 +5822,7 @@
     },
     {
       "date_code": "LOV-2021-12-22-163",
-      "last_updated": "2026-01-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Forsikring; Erstatnings- og forsikringsrett; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2021-12-22-163-forsikringsformidlingsloven.md",
@@ -6064,7 +5987,7 @@
     },
     {
       "date_code": "LOV-2022-12-16-91",
-      "last_updated": "2026-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Revisjon; EU/EØS-rett > Finansielle tjenester; Strafferett > Vinning > Hvitvasking",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2022-12-16-91-laaneformidlingsloven.md",
@@ -6206,17 +6129,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2023-12-20-104",
-      "last_updated": null,
-      "legal_area": "Selskaper, fond og foreninger > Fond; Energirett > Petroleumsvirksomhet; Forurensninger, klima og utslipp > Klimakvoter; Skatte- og avgiftsrett > Petroleumsskatt",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2023-12-20-104-endringslov-til-lov-om-statens-pensjonsfond.md",
-      "slug": "lov-2023-12-20-104-endringslov-til-lov-om-statens-pensjonsfond",
-      "source_url": "https://lovdata.no/lov/2023-12-20-104",
-      "title": "Lov om endringer i lov om Statens pensjonsfond",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2023-12-20-107",
       "last_updated": null,
       "legal_area": "Helse- og omsorgsrett; Næringsrett > Handel og tjenester",
@@ -6250,17 +6162,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2023-12-20-96",
-      "last_updated": null,
-      "legal_area": "Energirett > Petroleumsvirksomhet; Forurensninger, klima og utslipp > Klimakvoter; Skatte- og avgiftsrett > Petroleumsskatt",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2023-12-20-96-endringslov-til-lov-om-avgift-paa-utslipp-av-co-2.md",
-      "slug": "lov-2023-12-20-96-endringslov-til-lov-om-avgift-paa-utslipp-av-co-2",
-      "source_url": "https://lovdata.no/lov/2023-12-20-96",
-      "title": "Lov om oppheving av lov om avgift på utslipp av CO 2 i petroleumsvirksomhet på kontinentalsokkelen",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2024-01-12-1",
       "last_updated": "2026-12-21",
       "legal_area": "Skatte- og avgiftsrett",
@@ -6284,7 +6185,7 @@
     },
     {
       "date_code": "LOV-2024-03-08-9",
-      "last_updated": "2026-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Skoler, universiteter og forskning > Universiteter og høyskoler",
       "ministry": "Kunnskapsdepartementet",
       "path": "lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md",
@@ -6306,7 +6207,7 @@
     },
     {
       "date_code": "LOV-2024-06-21-40",
-      "last_updated": null,
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; Selskaper, fond og foreninger > Fond; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2024-06-21-40-priips-loven.md",
@@ -6317,7 +6218,7 @@
     },
     {
       "date_code": "LOV-2024-06-21-41",
-      "last_updated": "2026-08-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett; Erstatnings- og forsikringsrett > Ansvarsforsikringer; Erstatnings- og forsikringsrett > Livsforsikring; Erstatnings- og forsikringsrett > Skadeforsikring; Selskaper, fond og foreninger; EU/EØS-rett > Arbeids- og sosialpolitikk; Pensjons- og trygderett; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2024-06-21-41-finanstilsynsloven.md",
@@ -6394,7 +6295,7 @@
     },
     {
       "date_code": "LOV-2024-06-25-69",
-      "last_updated": "2025-01-06",
+      "last_updated": "2027-01-01",
       "legal_area": "Miljøvern, natur og friluftsliv; Næringsrett; EU/EØS-rett > Miljø og klima",
       "ministry": "Klima- og miljødepartementet",
       "path": "lover/lov-2024-06-25-69-baerekraftige-produkter-loven.md",
@@ -6416,7 +6317,7 @@
     },
     {
       "date_code": "LOV-2024-12-13-76",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "EU/EØS-rett > Informasjonssamfunnet; EU/EØS-rett > Justis og innenriks; IKT- og medierett > Telekommunikasjon",
       "ministry": "Digitaliserings- og forvaltningsdepartementet",
       "path": "lover/lov-2024-12-13-76-ekomloven.md",
@@ -6445,17 +6346,6 @@
       "slug": "lov-2024-12-20-96-abortloven",
       "source_url": "https://lovdata.no/lov/2024-12-20-96",
       "title": "Lov om abort (abortloven)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2025-02-28-2",
-      "last_updated": null,
-      "legal_area": "Helse- og omsorgsrett; Næringsrett > Handel og tjenester; Kultur, idrett og underholdning > Film; Næringsrett > Inn- og utførsel; Næringsrett > Mat og alkohol; IKT- og medierett > Kringkasting; Helse- og omsorgsrett > Legemidler. Apotek",
-      "ministry": "Kultur- og likestillingsdepartementet",
-      "path": "lover/lov-2025-02-28-2-endringslov-til-kringkastingsloven-mv.md",
-      "slug": "lov-2025-02-28-2-endringslov-til-kringkastingsloven-mv",
-      "source_url": "https://lovdata.no/lov/2025-02-28-2",
-      "title": "Lov om endringer i kringkastingsloven mv. (gjennomføring av endringsdirektiv til direktiv om audiovisuelle medietjenester mv.)",
       "type": "law"
     },
     {
@@ -6504,7 +6394,7 @@
     },
     {
       "date_code": "LOV-2025-05-27-20",
-      "last_updated": null,
+      "last_updated": "2027-01-01",
       "legal_area": "EU/EØS-rett > Finansielle tjenester; Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Obligasjoner",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2025-05-27-20-kryptoeiendelsloven.md",
@@ -6635,28 +6525,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2025-06-20-38",
-      "last_updated": null,
-      "legal_area": "Pensjons- og trygderett; Sivil- og straffeprosess > Sivilprosess/tvisteloven",
-      "ministry": "Arbeids- og inkluderingsdepartementet",
-      "path": "lover/lov-2025-06-20-38-endringslov-til-trygderettsloven-mv.md",
-      "slug": "lov-2025-06-20-38-endringslov-til-trygderettsloven-mv",
-      "source_url": "https://lovdata.no/lov/2025-06-20-38",
-      "title": "Lov om endringer i trygderettsloven mv. (ankeerklæring til Trygderetten, avgjørelse innen seks måneder mv.)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2025-06-20-39",
-      "last_updated": null,
-      "legal_area": "Arbeidsrett > Arbeidsforhold. Sysselsetting; Familie-, person- og barnerett > Barn og foreldre; Familie-, person- og barnerett > Barnevern; Familie-, person- og barnerett > Ekteskap og samboerskap (husstandsfellesskap); Helse- og omsorgsrett > Helseforetak; Helse- og omsorgsrett > Helsepersonell; Helse- og omsorgsrett > Pasientrettigheter; Skoler, universiteter og forskning > Barnehager; Skoler, universiteter og forskning > Skoler. Privatskoler; Pensjons- og trygderett > Utenfor folketrygdloven > Sosiale tjenester; Utlendingsrett",
-      "ministry": "Barne- og familiedepartementet",
-      "path": "lover/lov-2025-06-20-39-endringslov-til-barnevernsloven-mv.md",
-      "slug": "lov-2025-06-20-39-endringslov-til-barnevernsloven-mv",
-      "source_url": "https://lovdata.no/lov/2025-06-20-39",
-      "title": "Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet)",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2025-06-20-40",
       "last_updated": null,
       "legal_area": "Familie-, person- og barnerett > Barn og foreldre",
@@ -6698,28 +6566,6 @@
       "slug": "lov-2025-06-20-66-lov-om-informasjonstilgang-evaluering-av-etterretningstjenesteloven",
       "source_url": "https://lovdata.no/lov/2025-06-20-66",
       "title": "Lov om informasjonstilgang m.m. for Utvalget for evaluering av etterretningstjenesteloven",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2025-06-20-75",
-      "last_updated": null,
-      "legal_area": "Fiskeri- og fangstrett og havbruk > Akvakultur. Havbruk; Fiskeri- og fangstrett og havbruk > Fangst; Fiskeri- og fangstrett og havbruk > Fiskeri; Landbruk, jakt og skogbruk > Landbruk. Dyrehold; Næringsrett > Mat og alkohol",
-      "ministry": "Helse- og omsorgsdepartementet",
-      "path": "lover/lov-2025-06-20-75-endringslov-til-matloven.md",
-      "slug": "lov-2025-06-20-75-endringslov-til-matloven",
-      "source_url": "https://lovdata.no/lov/2025-06-20-75",
-      "title": "Lov om endringer i matloven (hjemmel for overtredelsesgebyr ved brudd på forskrift)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2025-06-20-80",
-      "last_updated": null,
-      "legal_area": "",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2025-06-20-80-endringslov-til-bilansvarslova.md",
-      "slug": "lov-2025-06-20-80-endringslov-til-bilansvarslova",
-      "source_url": "https://lovdata.no/lov/2025-06-20-80",
-      "title": "Lov om endringer i bilansvarslova (gjennomføring av endringsdirektiv til motorvognforsikringsdirektivet i norsk rett)",
       "type": "law"
     },
     {
@@ -6779,13 +6625,13 @@
     },
     {
       "date_code": "LOV-2025-06-20-95",
-      "last_updated": null,
+      "last_updated": "2027-01-01",
       "legal_area": "Familie-, person- og barnerett > Personrett. Personvern; IKT- og medierett > Personopplysninger; Kultur, idrett og underholdning > Idrett. Sport",
       "ministry": "Kultur- og likestillingsdepartementet",
-      "path": "lover/lov-2025-06-20-95-lov-om-behandling-av-personopplysninger-i-norges-idrettsforbund-mv.md",
-      "slug": "lov-2025-06-20-95-lov-om-behandling-av-personopplysninger-i-norges-idrettsforbund-mv",
+      "path": "lover/lov-2025-06-20-95-lov-om-behandling-av-personopplysninger-i-idretten.md",
+      "slug": "lov-2025-06-20-95-lov-om-behandling-av-personopplysninger-i-idretten",
       "source_url": "https://lovdata.no/lov/2025-06-20-95",
-      "title": "Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten",
+      "title": "Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten (lov om behandling av personopplysninger i idretten)",
       "type": "law"
     },
     {
@@ -6823,24 +6669,13 @@
     },
     {
       "date_code": "LOV-2026-02-06-2",
-      "last_updated": "2026-07-01",
+      "last_updated": "2027-01-01",
       "legal_area": "Bank, finans og regnskapsrett; EU/EØS-rett > Finansielle tjenester",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2026-02-06-2-folkefinansieringsloven.md",
       "slug": "lov-2026-02-06-2-folkefinansieringsloven",
       "source_url": "https://lovdata.no/lov/2026-02-06-2",
       "title": "Lov om folkefinansiering av næringsvirksomhet (folkefinansieringsloven)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-02-06-3",
-      "last_updated": null,
-      "legal_area": "Bank, finans og regnskapsrett > Banker; Bank, finans og regnskapsrett > Betalingsformidling; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Forsikring; Bank, finans og regnskapsrett > Obligasjoner; EU/EØS-rett > Finansielle tjenester; Selskaper, fond og foreninger > Fond",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv.md",
-      "slug": "lov-2026-02-06-3-endringslov-til-verdipapirhandelloven-mv",
-      "source_url": "https://lovdata.no/lov/2026-02-06-3",
-      "title": "Lov om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak)",
       "type": "law"
     },
     {
@@ -6863,17 +6698,6 @@
       "slug": "lov-2026-04-10-12-endringslov-til-sikkerhetsloven",
       "source_url": "https://lovdata.no/lov/2026-04-10-12",
       "title": "Lov om endringer i sikkerhetsloven (opplysningsplikt ved autorisasjon)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-05-07-16",
-      "last_updated": null,
-      "legal_area": "Bank, finans og regnskapsrett > Forsikring; Erstatnings- og forsikringsrett > Livsforsikring; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester; Pensjons- og trygderett",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven.md",
-      "slug": "lov-2026-05-07-16-endringslov-til-foretakspensjonsloven-og-forsikringsvirksomhetsloven",
-      "source_url": "https://lovdata.no/lov/2026-05-07-16",
-      "title": "Lov om endringer i foretakspensjonsloven og forsikringsvirksomhetsloven (forvaltning av garanterte pensjonsprodukter)",
       "type": "law"
     },
     {
@@ -6921,17 +6745,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-06-12-23",
-      "last_updated": null,
-      "legal_area": "Pensjons- og trygderett; Utlendingsrett",
-      "ministry": "Arbeids- og inkluderingsdepartementet",
-      "path": "lover/lov-2026-06-12-23-endringslov-til-integreringsloven.md",
-      "slug": "lov-2026-06-12-23-endringslov-til-integreringsloven",
-      "source_url": "https://lovdata.no/lov/2026-06-12-23",
-      "title": "Lov om endringer i integreringsloven (integreringserklæring)",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-06-12-24",
       "last_updated": null,
       "legal_area": "Erstatnings- og forsikringsrett > Livsforsikring; EU/EØS-rett > Finansielle tjenester; Pensjons- og trygderett; Selskaper, fond og foreninger",
@@ -6954,17 +6767,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-06-12-28",
-      "last_updated": null,
-      "legal_area": "Strafferett",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-06-12-28-endringslov-til-straffeloven.md",
-      "slug": "lov-2026-06-12-28-endringslov-til-straffeloven",
-      "source_url": "https://lovdata.no/lov/2026-06-12-28",
-      "title": "Lov om endringer i straffeloven (selvstendig inndragning m.m.)",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-06-19-33",
       "last_updated": null,
       "legal_area": "Arbeidsrett > Ansettelse. Avskjed. Oppsigelse; Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Arbeidsmiljø; Arbeidsrett > Arbeidstvister; Arbeidsrett > Likestilling og diskriminering; Arbeidsrett > Offentlige tjenestemenn; Arbeidsrett > Tariffavtaler; HMS og beredskaps- og sikkerhetsrett > Helse, miljø og sikkerhet",
@@ -6984,17 +6786,6 @@
       "slug": "lov-2026-06-19-34-endringslov-til-markedsforingsloven-mv",
       "source_url": "https://lovdata.no/lov/2026-06-19-34",
       "title": "Lov om endringer i markedsføringsloven mv. (gjennomføring av direktivet om styrket forbrukervern i det grønne skiftet)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-06-19-35",
-      "last_updated": null,
-      "legal_area": "Familie-, person- og barnerett > Barnevern",
-      "ministry": "Barne- og familiedepartementet",
-      "path": "lover/lov-2026-06-19-35-endringslov-til-barnevernsloven.md",
-      "slug": "lov-2026-06-19-35-endringslov-til-barnevernsloven",
-      "source_url": "https://lovdata.no/lov/2026-06-19-35",
-      "title": "Lov om endringer i barnevernsloven (bedre beskyttelse av barn på institusjon)",
       "type": "law"
     },
     {
@@ -7031,19 +6822,8 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-06-19-40",
-      "last_updated": null,
-      "legal_area": "Bank, finans og regnskapsrett; EU/EØS-rett > Finansielle tjenester; Selskaper, fond og foreninger; Strafferett > Vinning > Hvitvasking; Erstatnings- og forsikringsrett",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md",
-      "slug": "lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv",
-      "source_url": "https://lovdata.no/lov/2026-06-19-40",
-      "title": "Lov om endringer i finansforetaksloven mv. (gjennomføring av endringer i kapitalkravsdirektivet, taushetsplikt, overtredelsesgebyr mv.)",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-06-19-41",
-      "last_updated": null,
+      "last_updated": "2027-01-01",
       "legal_area": "Skatte- og avgiftsrett > Særavgifter",
       "ministry": "Finansdepartementet",
       "path": "lover/lov-2026-06-19-41-saeravgiftsloven.md",
@@ -7064,39 +6844,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-06-19-46",
-      "last_updated": null,
-      "legal_area": "Sivil- og straffeprosess > Straffeprosess/straffeprosessloven; Forvaltnings- og kommunalrett > Politi; Utlendingsrett; Familie-, person- og barnerett > Personrett. Personvern; Forvaltnings- og kommunalrett > Statistikk. Registrering; Stats-, statsforfatnings- og statsborgerrett > Grenser; Transport og kommunikasjoner > Havner",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md",
-      "slug": "lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv",
-      "source_url": "https://lovdata.no/lov/2026-06-19-46",
-      "title": "Lov om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-06-19-47",
-      "last_updated": null,
-      "legal_area": "Erstatnings- og forsikringsrett > Skadeserstatning",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-06-19-47-endringslov-til-skadeserstatningsloven.md",
-      "slug": "lov-2026-06-19-47-endringslov-til-skadeserstatningsloven",
-      "source_url": "https://lovdata.no/lov/2026-06-19-47",
-      "title": "Lov om endringer i skadeserstatningsloven (inntektstapserstatning til barn – kapitaliseringsrente)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-06-19-48",
-      "last_updated": null,
-      "legal_area": "Konkurs, gjeld og pant > Dekningsrett; Konkurs, gjeld og pant > Gjeldsforhandling. Konkurs; Konkurs, gjeld og pant > Gjeldsordning; Konkurs, gjeld og pant > Pant",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-06-19-48-endringslov-til-konkursloven-mv.md",
-      "slug": "lov-2026-06-19-48-endringslov-til-konkursloven-mv",
-      "source_url": "https://lovdata.no/lov/2026-06-19-48",
-      "title": "Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling)",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-06-19-50",
       "last_updated": null,
       "legal_area": "Utlendingsrett",
@@ -7105,17 +6852,6 @@
       "slug": "lov-2026-06-19-50-endringslov-til-utlendingsloven",
       "source_url": "https://lovdata.no/lov/2026-06-19-50",
       "title": "Lov om endringer i utlendingsloven (saksbehandlingsregler for kollektiv beskyttelse)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-06-19-51",
-      "last_updated": null,
-      "legal_area": "Forvaltnings- og kommunalrett > Politi",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-06-19-51-endringslov-til-politiloven.md",
-      "slug": "lov-2026-06-19-51-endringslov-til-politiloven",
-      "source_url": "https://lovdata.no/lov/2026-06-19-51",
-      "title": "Lov om endringer i politiloven (generell bevæpning av politiet)",
       "type": "law"
     },
     {
@@ -7138,17 +6874,6 @@
       "slug": "lov-2026-06-19-53-motorferdselloven",
       "source_url": "https://lovdata.no/lov/2026-06-19-53",
       "title": "Lov om motorferdsel i utmark og vassdrag (motorferdselloven)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-06-19-55",
-      "last_updated": null,
-      "legal_area": "Miljøvern, natur og friluftsliv; Næringsrett; EU/EØS-rett > Miljø og klima",
-      "ministry": "Klima- og miljødepartementet",
-      "path": "lover/lov-2026-06-19-55-endringslov-til-baerekraftige-produkter-loven.md",
-      "slug": "lov-2026-06-19-55-endringslov-til-baerekraftige-produkter-loven",
-      "source_url": "https://lovdata.no/lov/2026-06-19-55",
-      "title": "Lov om endringer i bærekraftige produkter-loven (hjemmel for bærekrafts- og utslippsreduksjonskriterier i EUs fornybardirektiv)",
       "type": "law"
     },
     {
@@ -7196,17 +6921,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-06-23-73",
-      "last_updated": null,
-      "legal_area": "Sivil- og straffeprosess > Straffeprosess/straffeprosessloven",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-06-23-73-endringslov-til-straffeprosessloven.md",
-      "slug": "lov-2026-06-23-73-endringslov-til-straffeprosessloven",
-      "source_url": "https://lovdata.no/lov/2026-06-23-73",
-      "title": "Lov om endringer i straffeprosessloven",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-06-23-75",
       "last_updated": null,
       "legal_area": "HMS og beredskaps- og sikkerhetsrett > Samfunnssikkerhet; IKT- og medierett > Personopplysninger; Sivil- og straffeprosess > Sivilprosess/tvisteloven; Sivil- og straffeprosess > Straffeprosess/straffeprosessloven",
@@ -7226,28 +6940,6 @@
       "slug": "lov-2026-12-11-78-endringslov-til-tobakksskadeloven",
       "source_url": "https://lovdata.no/lov/2026-12-11-78",
       "title": "Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-18-79",
-      "last_updated": null,
-      "legal_area": "Bank, finans og regnskapsrett > Regnskap; Bank, finans og regnskapsrett > Børs- og verdipapir; Bank, finans og regnskapsrett > Revisjon; Arbeidsrett > Arbeidsforhold. Sysselsetting; Arbeidsrett > Likestilling og diskriminering; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester; Familie-, person- og barnerett > Personrett. Personvern; Menneskerettigheter; Samerett > Diskriminering; Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper; Selskaper, fond og foreninger > Fond; Skoler, universiteter og forskning > Skoler. Privatskoler; Skoler, universiteter og forskning > Universiteter og høyskoler; Sivil- og straffeprosess > Sivilprosess/tvisteloven",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md",
-      "slug": "lov-2026-12-18-79-endringslov-til-regnskapsloven-mv",
-      "source_url": "https://lovdata.no/lov/2026-12-18-79",
-      "title": "Lov om endringer i regnskapsloven mv. (forenkling)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-18-80",
-      "last_updated": null,
-      "legal_area": "Bank, finans og regnskapsrett > Børs- og verdipapir; Selskaper, fond og foreninger > Fond",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-18-80-endringslov-til-verdipapirfondloven.md",
-      "slug": "lov-2026-12-18-80-endringslov-til-verdipapirfondloven",
-      "source_url": "https://lovdata.no/lov/2026-12-18-80",
-      "title": "Lov om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)",
       "type": "law"
     },
     {
@@ -7284,50 +6976,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-12-18-84",
-      "last_updated": null,
-      "legal_area": "Skatte- og avgiftsrett > Skattebetaling",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-18-84-endringslov-til-skattebetalingsloven.md",
-      "slug": "lov-2026-12-18-84-endringslov-til-skattebetalingsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-18-84",
-      "title": "Lov om endringer i skattebetalingsloven",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-18-85",
-      "last_updated": null,
-      "legal_area": "Skatte- og avgiftsrett > Skatteforvaltning",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven.md",
-      "slug": "lov-2026-12-18-85-endringslov-til-skatteforvaltningsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-18-85",
-      "title": "Lov om endringer i skatteforvaltningsloven",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-18-86",
-      "last_updated": null,
-      "legal_area": "Selskaper, fond og foreninger > Fond",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-18-86-endringslov-til-lov-om-statens-pensjonsfond.md",
-      "slug": "lov-2026-12-18-86-endringslov-til-lov-om-statens-pensjonsfond",
-      "source_url": "https://lovdata.no/lov/2026-12-18-86",
-      "title": "Lov om endringer i lov om Statens pensjonsfond",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-18-87",
-      "last_updated": null,
-      "legal_area": "Energirett > Petroleumsvirksomhet; Skatte- og avgiftsrett > Inntekts- og formueskatt; Skatte- og avgiftsrett > Petroleumsskatt",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-18-87-endringslov-til-skatteloven.md",
-      "slug": "lov-2026-12-18-87-endringslov-til-skatteloven",
-      "source_url": "https://lovdata.no/lov/2026-12-18-87",
-      "title": "Lov om endringer i skatteloven",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-12-18-88",
       "last_updated": null,
       "legal_area": "Utlendingsrett",
@@ -7336,28 +6984,6 @@
       "slug": "lov-2026-12-18-88-endringslov-til-utlendingsloven",
       "source_url": "https://lovdata.no/lov/2026-12-18-88",
       "title": "Lov om endringer i utlendingsloven (familiegjenforening med barn m.m.)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-18-89",
-      "last_updated": null,
-      "legal_area": "Sivil- og straffeprosess > Straffeprosess/straffeprosessloven; Strafferett",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md",
-      "slug": "lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv",
-      "source_url": "https://lovdata.no/lov/2026-12-18-89",
-      "title": "Lov om endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-18-90",
-      "last_updated": null,
-      "legal_area": "Utlendingsrett",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-12-18-90-endringslov-til-utlendingsloven.md",
-      "slug": "lov-2026-12-18-90-endringslov-til-utlendingsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-18-90",
-      "title": "Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)",
       "type": "law"
     },
     {
@@ -7372,28 +6998,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-12-21-100",
-      "last_updated": null,
-      "legal_area": "Skatte- og avgiftsrett > Skatteforvaltning",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-21-100-endringslov-til-skatteforvaltningsloven.md",
-      "slug": "lov-2026-12-21-100-endringslov-til-skatteforvaltningsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-21-100",
-      "title": "Lov om endringer i skatteforvaltningsloven",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-21-101",
-      "last_updated": null,
-      "legal_area": "Energirett > Petroleumsvirksomhet; Forurensninger, klima og utslipp > Klimakvoter; Skatte- og avgiftsrett > Petroleumsskatt",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-21-101-endringslov-til-lov-om-oppheving-av-lov-om-avgift-paa-utslipp-av-co-2.md",
-      "slug": "lov-2026-12-21-101-endringslov-til-lov-om-oppheving-av-lov-om-avgift-paa-utslipp-av-co-2",
-      "source_url": "https://lovdata.no/lov/2026-12-21-101",
-      "title": "Lov om endringer i lov om oppheving av lov om avgift på utslipp av CO 2 i petroleumsvirksomhet på kontinentalsokkelen",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-12-21-102",
       "last_updated": null,
       "legal_area": "Skatte- og avgiftsrett",
@@ -7405,17 +7009,6 @@
       "type": "law"
     },
     {
-      "date_code": "LOV-2026-12-21-104",
-      "last_updated": null,
-      "legal_area": "Skatte- og avgiftsrett > Særavgifter",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md",
-      "slug": "lov-2026-12-21-104-endringslov-til-saeravgiftsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-21-104",
-      "title": "Lov om endringer i særavgiftsloven",
-      "type": "law"
-    },
-    {
       "date_code": "LOV-2026-12-21-105",
       "last_updated": null,
       "legal_area": "EU/EØS-rett; Stats-, statsforfatnings- og statsborgerrett > Forsvaret",
@@ -7424,28 +7017,6 @@
       "slug": "lov-2026-12-21-105-forsvarsforsyningsloven",
       "source_url": "https://lovdata.no/lov/2026-12-21-105",
       "title": "Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-21-106",
-      "last_updated": null,
-      "legal_area": "EU/EØS-rett > Helse; Helse- og omsorgsrett; Næringsrett > Handel og tjenester",
-      "ministry": "Helse- og omsorgsdepartementet",
-      "path": "lover/lov-2026-12-21-106-endringslov-til-lov-om-medisinsk-utstyr.md",
-      "slug": "lov-2026-12-21-106-endringslov-til-lov-om-medisinsk-utstyr",
-      "source_url": "https://lovdata.no/lov/2026-12-21-106",
-      "title": "Lov om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-21-107",
-      "last_updated": null,
-      "legal_area": "Sivil- og straffeprosess > Sivilprosess/tvisteloven > Rettsgebyrloven",
-      "ministry": "Justis- og beredskapsdepartementet",
-      "path": "lover/lov-2026-12-21-107-endringslov-til-rettsgebyrloven.md",
-      "slug": "lov-2026-12-21-107-endringslov-til-rettsgebyrloven",
-      "source_url": "https://lovdata.no/lov/2026-12-21-107",
-      "title": "Lov om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
       "type": "law"
     },
     {
@@ -7490,50 +7061,6 @@
       "slug": "lov-2026-12-21-94-endringslov-til-trossamfunnsloven-mv",
       "source_url": "https://lovdata.no/lov/2026-12-21-94",
       "title": "Lov om endringer i trossamfunnsloven mv. (taushetsplikt)",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-21-95",
-      "last_updated": null,
-      "legal_area": "Skatte- og avgiftsrett > Inntekts- og formueskatt",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-21-95-endringslov-til-skatteloven.md",
-      "slug": "lov-2026-12-21-95-endringslov-til-skatteloven",
-      "source_url": "https://lovdata.no/lov/2026-12-21-95",
-      "title": "Lov om endringer i skatteloven",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-21-96",
-      "last_updated": null,
-      "legal_area": "Forvaltnings- og kommunalrett > Kommuner og fylkeskommuner; Skatte- og avgiftsrett > Merverdiavgift",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven.md",
-      "slug": "lov-2026-12-21-96-endringslov-til-merverdiavgiftskompensasjonsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-21-96",
-      "title": "Lov om endringer i merverdiavgiftskompensasjonsloven",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-21-98",
-      "last_updated": null,
-      "legal_area": "Skatte- og avgiftsrett > Skattebetaling",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-21-98-endringslov-til-skattebetalingsloven.md",
-      "slug": "lov-2026-12-21-98-endringslov-til-skattebetalingsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-21-98",
-      "title": "Lov om endringer i skattebetalingsloven",
-      "type": "law"
-    },
-    {
-      "date_code": "LOV-2026-12-21-99",
-      "last_updated": null,
-      "legal_area": "Skatte- og avgiftsrett > Merverdiavgift",
-      "ministry": "Finansdepartementet",
-      "path": "lover/lov-2026-12-21-99-endringslov-til-merverdiavgiftsloven.md",
-      "slug": "lov-2026-12-21-99-endringslov-til-merverdiavgiftsloven",
-      "source_url": "https://lovdata.no/lov/2026-12-21-99",
-      "title": "Lov om endringer i merverdiavgiftsloven",
       "type": "law"
     }
   ]

@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/2001-06-15-93
 - **Departement:** Helse- og omsorgsdepartementet
 - **I kraft fra:** 2002-01-01, 2001-07-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** lov 19.06.2026 nr. 43 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Helse- og omsorgsrett > Helseforetak; Selskaper, fond og foreninger
 - **Siste rettelse:** 2021-08-23 (faglige fotnoter fjernet)
 - **Merknad:** Sml. lov 30 aug 1991 nr. 71.
@@ -62,11 +62,11 @@ Forvaltningsloven gjelder for foretakenes virksomhet. I saker om ansettelse, opp
 
 [Lov 18. juli 1958 nr. 2 om offentlige tjenestetvister](lov-1958-07-18-2-tjenestetvistloven.md) og [lov 16. juni 2017 nr. 67 om statens ansatte mv.](lov-2017-06-16-67-statsansatteloven.md) gjelder ikke for foretak.
 
-Konkurs og gjeldsforhandling etter konkursloven kan ikke åpnes i foretak. Foretakenes eiendeler kan ikke være gjenstand for utlegg eller arrest.
+Konkurs og rekonstruksjonsforhandling etter konkursloven kan ikke åpnes i foretak. Foretakenes eiendeler kan ikke være gjenstand for utlegg eller arrest.
 
 Foretakene regnes som organer etter [arkivlova § 2 bokstav h](https://lovdata.no/lov/2025-06-20-96/§2/bokstav/h).
 
-*Endret ved [lover 19 mai 2006 nr. 16](https://lovdata.no/lov/2006-05-19-16) (ikr. 1 jan 2009 iflg. [res. 17 okt 2008 nr. 1118](https://lovdata.no/forskrift/2008-10-17-1118)), [10 juni 2022 nr. 37](https://lovdata.no/lov/2022-06-10-37), [20 juni 2025 nr. 96](https://lovdata.no/lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](https://lovdata.no/forskrift/2025-12-12-2510)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [19 mai 2006 nr. 16](https://lovdata.no/lov/2006-05-19-16) (ikr. 1 jan 2009 iflg. [res. 17 okt 2008 nr. 1118](https://lovdata.no/forskrift/2008-10-17-1118)), [10 juni 2022 nr. 37](https://lovdata.no/lov/2022-06-10-37), [20 juni 2025 nr. 96](https://lovdata.no/lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](https://lovdata.no/forskrift/2025-12-12-2510)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Kapittel 2. Partsstilling og ansvar
 
@@ -512,13 +512,13 @@ Fylkeskommunal, kommunal og statlig virksomhet eller del av slik virksomhet kan 
 
 Overføring til foretaket av forpliktelser knyttet til fylkeskommunen, kommunen og staten har frigjørende virkning for denne. Fordringshavere og andre rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at overføringen utgjør en bortfallsgrunn for rettsforholdet.
 
-Det skal ikke betales dokumentavgift etter § 6 i lov 12. desember 1975 nr. 59 om dokumentavgift, omregistreringsavgift etter § 1 i lov 19. juni 1959 nr. 2 om avgifter vedrørende kjøretøy og båter eller rettsgebyr etter § 21 i lov 17. desember 1982 nr. 86 om rettsgebyr i forbindelse med omdanninger i medhold av denne bestemmelsen.
+Det skal ikke betales rettsgebyr etter [tinglysingsloven § 12 b](lov-1935-06-07-2-tinglysingsloven.md) i forbindelse med omdanninger i medhold av denne bestemmelsen.
 
 Det som er bestemt i paragrafen her, gjelder tilsvarende ved overføring av virksomhet til foretak etter loven her fra heleid fylkeskommunalt, kommunalt og statlig selskap eller foretak.
 
 Bestemmelsene i paragrafen her gjelder også ved overføring av virksomhet mellom foretak etter loven her. Forrige punktum medfører ingen begrensninger i ansvaret etter [§ 7](lov-2001-06-15-93-helseforetaksloven.md).
 
-*Endret ved [lov 14 des 2012 nr. 86](https://lovdata.no/lov/2012-12-14-86) (ikr. 1 jan 2013 iflg. [res. 14 des 2012 nr. 1210](https://lovdata.no/forskrift/2012-12-14-1210)). **Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
+*Endret ved [lover 14 des 2012 nr. 86](https://lovdata.no/lov/2012-12-14-86) (ikr. 1 jan 2013 iflg. [res. 14 des 2012 nr. 1210](https://lovdata.no/forskrift/2012-12-14-1210)), [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
 
 ## Kapittel 15. Ikraftsettings- og overgangsbestemmelser. Endringer i andre lover
 
@@ -545,7 +545,7 @@ Loven gjelder fra den tid Kongen bestemmer.[1] Kongen kan sette i kraft de enkel
 7. Dersom det i forbindelse med overføring til staten av rettigheter og plikter, som nevnt i nr. 6 første ledd, overføres gjeld eller andre forpliktelser knyttet til virksomhetene, er det frigjørende for fylkeskommunen og kommunen.
 
    Kreditor og andre rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at den utgjør en bortfallsgrunn for rettsforholdet.
-8. Det skal ikke betales dokumentavgift etter [§ 6 i lov 12. desember 1975 nr. 59](lov-1975-12-12-59-dokumentavgiftsloven.md) om dokumentavgift, omregistreringsavgift etter [§ 1 i lov 19. juni 1959 nr. 2](lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md) om avgifter vedrørende kjøretøy og båter eller rettsgebyr etter §[§ 21](lov-1982-12-17-86-rettsgebyrloven.md) og [24](lov-1982-12-17-86-rettsgebyrloven.md) i [lov 17. desember 1982 nr. 86](lov-1982-12-17-86-rettsgebyrloven.md) om rettsgebyr i forbindelse med statens overtakelse av formuesposisjoner som er en direkte følge av denne loven.
+8. (Opphevet)
 9. Både staten og vedkommende fylkeskommune kan kreve at spørsmål som gjelder nærmere klargjøring og konkretisering av hvilke formuesposisjoner staten har rett og plikt til å overta fra den enkelte fylkeskommune etter nr. 6 første og annet ledd, skal avgjøres av en nemnd. Nemnda vurderer ikke hvilke konkrete gjeldsforpliktelser staten har rett og plikt til å tre inn i. Hvilke regionale helseforetak som skal overta de enkelte formuesposisjoner besluttes av departementet.
 
    Nemnda skal ha syv medlemmer. Departementet oppnevner tre medlemmer og varamedlemmer for disse til nemnda. Kommunenes Sentralforbund oppnevner tre medlemmer og varamedlemmer for disse til nemnda. I tillegg utpeker førstelagmannen i Borgarting leder for nemnda og leders varamedlem. Nemndas leder og leders varamedlem skal ha de egenskapene som er foreskrevet for dommere, se [domstolsloven § 53](lov-1915-08-13-5-domstolloven.md), jf. [§ 54](lov-1915-08-13-5-domstolloven.md) annet ledd.
@@ -556,7 +556,7 @@ Loven gjelder fra den tid Kongen bestemmer.[1] Kongen kan sette i kraft de enkel
 10. Spørsmål om rettigheter og plikter etter nr. 6 første og annet ledd, kan ikke bringes inn for de alminnelige domstoler før muligheten til å få saken avgjort av nemnd opprettet etter nr. 9 annet ledd, er nyttet.
 11. Klage over beslutninger truffet i medhold av denne loven, gir ikke oppsettende virkning for statens rettigheter og plikter etter nr. 6.
 
-***Endres** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
+*Endret ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
 
 ### § 53. Endring i andre lover
 

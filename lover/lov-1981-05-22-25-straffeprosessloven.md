@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1981-05-22-25
 - **Departement:** Justis- og beredskapsdepartementet
 - **I kraft fra:** 1986-01-01
-- **Siste endring i kraft:** 2026-10-01
-- **Sist endret ved:** lov 19.06.2026 nr. 49 fra 2026-10-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 18.12.2026 nr. 89 fra 2027-01-01
 - **Rettsområde:** Sivil- og straffeprosess > Straffeprosess/straffeprosessloven
 - **Endrer:** lov 01.07.1887 nr. 5; lov 21.02.1947 nr. 2
 - **Siste rettelse:** 2026-01-25 (note § 231)
@@ -2769,13 +2769,15 @@ g. for å gi opplysninger til kontrollutvalget,
 h. for å gi underretning etter [§ 216 j](lov-1981-05-22-25-straffeprosessloven.md),
 i. for at Politiets sikkerhetstjeneste kan utlevere opplysninger til Etterretningstjenesten dersom det er nødvendig for forebyggelses- og sikkerhetsmessige formål,
 j. i saker om erstatning etter [kapittel 31](lov-1981-05-22-25-straffeprosessloven.md),
-k. i sak om forbud mot en kriminell sammenslutning etter [kapittel 17 c](lov-1981-05-22-25-straffeprosessloven.md).
+k. i sak om forbud mot en kriminell sammenslutning etter [kapittel 17 c](lov-1981-05-22-25-straffeprosessloven.md),
+l. til testing og utvikling av informasjonssystemer som skal brukes innenfor [politiregisterlovens](lov-2010-05-28-16-politiregisterloven.md) virkeområde,
+m. som ledd i etterforskningen av sak om selvstendig inndragning eller som bevis for krav om selvstendig inndragning, såfremt slik bruk etter sakens art og forholdene ellers ikke vil være et uforholdsmessig inngrep, og oppklaring av saken uten bruk av opplysningene i vesentlig grad ville ha blitt vanskeliggjort.
 
 [§ 216 a](lov-1981-05-22-25-straffeprosessloven.md) annet ledd gjelder tilsvarende.
 
 Alle skal bevare taushet overfor uvedkommende om opplysninger om noens private forhold som de blir kjent med i forbindelse med kommunikasjonskontrollen.
 
-*Tilføyd ved lov [5 juni 1992 nr. 52](https://lovdata.no/lov/1992-06-05-52), endret ved lover [13 mai 1994 nr. 11](https://lovdata.no/lov/1994-05-13-11), [3 des 1999 nr. 82](https://lovdata.no/lov/1999-12-03-82) (ikr. 15 okt 2000 iflg. [res. 22 sep 2000 nr. 958](https://lovdata.no/forskrift/2000-09-22-958)), [21 juni 2013 nr. 86](https://lovdata.no/lov/2013-06-21-86) (ikr. 13 sep 2013 iflg. [res. 13 sep 2013 nr. 1078](https://lovdata.no/forskrift/2013-09-13-1078)), [17 juni 2016 nr. 54](https://lovdata.no/lov/2016-06-17-54) (ikr. 17 juni 2016 iflg. [res. 17 juni 2016 nr. 668](https://lovdata.no/forskrift/2016-06-17-668)), [16 juni 2017 nr. 59](https://lovdata.no/lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](https://lovdata.no/forskrift/2017-06-16-783)), [24 april 2020 nr. 33](https://lovdata.no/lov/2020-04-24-33) (ikr. 1 feb 2021 iflg. res. [11 des 2020 nr. 2702](https://lovdata.no/forskrift/2020-12-11-2702)), [18 juni 2021 nr. 128](https://lovdata.no/lov/2021-06-18-128) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1963](https://lovdata.no/forskrift/2021-06-18-1963)). **Endres** ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)). **Endres** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+*Tilføyd ved lov [5 juni 1992 nr. 52](https://lovdata.no/lov/1992-06-05-52), endret ved lover [13 mai 1994 nr. 11](https://lovdata.no/lov/1994-05-13-11), [3 des 1999 nr. 82](https://lovdata.no/lov/1999-12-03-82) (ikr. 15 okt 2000 iflg. [res. 22 sep 2000 nr. 958](https://lovdata.no/forskrift/2000-09-22-958)), [21 juni 2013 nr. 86](https://lovdata.no/lov/2013-06-21-86) (ikr. 13 sep 2013 iflg. [res. 13 sep 2013 nr. 1078](https://lovdata.no/forskrift/2013-09-13-1078)), [17 juni 2016 nr. 54](https://lovdata.no/lov/2016-06-17-54) (ikr. 17 juni 2016 iflg. [res. 17 juni 2016 nr. 668](https://lovdata.no/forskrift/2016-06-17-668)), [16 juni 2017 nr. 59](https://lovdata.no/lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](https://lovdata.no/forskrift/2017-06-16-783)), [24 april 2020 nr. 33](https://lovdata.no/lov/2020-04-24-33) (ikr. 1 feb 2021 iflg. res. [11 des 2020 nr. 2702](https://lovdata.no/forskrift/2020-12-11-2702)), [18 juni 2021 nr. 128](https://lovdata.no/lov/2021-06-18-128) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1963](https://lovdata.no/forskrift/2021-06-18-1963)), [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)), [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
 #### § 216 j.
 
@@ -3087,7 +3089,7 @@ Anmeldelse kan også skje til påtalemyndigheten.
 
 #### § 224.
 
-Etterforsking foretas når det som følge av anmeldelse eller andre omstendigheter er rimelig grunn til å undersøke om det foreligger straffbart forhold som forfølges av det offentlige.
+Etterforsking foretas når det som følge av anmeldelse eller andre omstendigheter er rimelig grunn til å undersøke om det foreligger straffbart forhold som forfølges av det offentlige, eller om det kan foretas inndragning.
 
 Etterforskningsplikten etter første ledd gjelder også der en mulig lovbryter ikke kan straffes fordi vedkommende var mellom 12 og 15 år på handlingstidspunktet. Riksadvokaten kan gi retningslinjer om den nærmere gjennomføringen og om begrensninger i plikten.
 
@@ -3095,7 +3097,7 @@ Har et barn som ikke er fylt 12 år, forøvet en ellers straffbar handling, kan 
 
 Ved brann og andre ulykker kan det foretas etterforsking om årsaken selv om det ikke er grunn til mistanke om straffbart forhold. Det samme gjelder når barn under 18 år dør plutselig og uventet.
 
-*Endret ved lover [17 juli 1992 nr. 100](https://lovdata.no/lov/1992-07-17-100), [21 mars 2003 nr. 18](https://lovdata.no/lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](https://lovdata.no/forskrift/2003-03-21-358)), [24 juni 2011 nr. 32](https://lovdata.no/lov/2011-06-24-32) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 652](https://lovdata.no/forskrift/2011-06-24-652)). **Endres** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+*Endret ved lover [17 juli 1992 nr. 100](https://lovdata.no/lov/1992-07-17-100), [21 mars 2003 nr. 18](https://lovdata.no/lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](https://lovdata.no/forskrift/2003-03-21-358)), [24 juni 2011 nr. 32](https://lovdata.no/lov/2011-06-24-32) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 652](https://lovdata.no/forskrift/2011-06-24-652)), [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
 #### § 225.
 
@@ -3111,7 +3113,7 @@ Etterforskning av straffbare handlinger forøvd om bord i norsk skip kan også f
 
 Formålet med etterforskningen er å skaffe til veie de nødvendige opplysninger for
 
-a. å avgjøre spørsmålet om tiltale,
+a. å avgjøre spørsmålet om tiltale eller om det kan foretas inndragning,
 b. å tjene som forberedelse for rettens behandling av spørsmålet om straffeskyld og eventuelt spørsmålet om fastsettelse av reaksjon,
 c. å avverge eller stanse straffbare handlinger,
 d. å fullbyrde straff og andre reaksjoner,
@@ -3124,7 +3126,7 @@ Etterforskingen skal være objektiv. Er en bestemt person mistenkt, skal etterfo
 
 Etterforskingen skal gjennomføres så raskt som mulig og slik at ingen unødig utsettes for mistanke eller ulempe.
 
-*Endret ved lover [11 juni 1999 nr. 39](https://lovdata.no/lov/1999-06-11-39) (ikr. 1 juli 1999), [21 mars 2003 nr. 18](https://lovdata.no/lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](https://lovdata.no/forskrift/2003-03-21-358)), [17 juni 2005 nr. 87](https://lovdata.no/lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](https://lovdata.no/forskrift/2005-08-05-849)), [20 juni 2014 nr. 49](lov-2014-06-20-49-konfliktraadsloven.md) (ikr. 1 juli 2014 iflg. [res. 20 juni 2014 nr. 795](https://lovdata.no/forskrift/2014-06-20-795)), [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570)), [18 juni 2021 nr. 97](lov-2021-06-18-97-barnevernsloven.md) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](https://lovdata.no/forskrift/2022-10-14-1739)). **Endres** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+*Endret ved lover [11 juni 1999 nr. 39](https://lovdata.no/lov/1999-06-11-39) (ikr. 1 juli 1999), [21 mars 2003 nr. 18](https://lovdata.no/lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](https://lovdata.no/forskrift/2003-03-21-358)), [17 juni 2005 nr. 87](https://lovdata.no/lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](https://lovdata.no/forskrift/2005-08-05-849)), [20 juni 2014 nr. 49](lov-2014-06-20-49-konfliktraadsloven.md) (ikr. 1 juli 2014 iflg. [res. 20 juni 2014 nr. 795](https://lovdata.no/forskrift/2014-06-20-795)), [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570)), [18 juni 2021 nr. 97](lov-2021-06-18-97-barnevernsloven.md) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](https://lovdata.no/forskrift/2022-10-14-1739)), [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
 #### § 227.
 
@@ -5002,39 +5004,81 @@ Overfor kjennelse som avviser en sak, eller som avviser en anke over dom, kommer
 
 ### Kap 28. Selvstendig inndragning
 
-*Kapitlet opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+*Kapitlet opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
-#### § 402. (Opphevet)
+#### § 402.
 
-*Endret ved lov [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+Sak om selvstendig inndragning etter [straffeloven § 68 a](lov-2005-05-20-28-straffeloven.md) behandles etter lovens alminnelige regler med de særreglene som følger av dette kapittelet.
 
-#### § 403. (Opphevet)
+*Endret ved lov [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
-*Endret ved lover [14 juni 1985 nr. 71](https://lovdata.no/lov/1985-06-14-71), [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), [1 nov 2019 nr. 71](https://lovdata.no/lov/2019-11-01-71) (ikr. 1 nov 2019 iflg. [res. 1 nov 2019 nr. 1449](https://lovdata.no/forskrift/2019-11-01-1449)), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+#### § 403.
 
-#### § 404. (Opphevet)
+Når det foreligger skjellig grunn til mistanke om at et formuesgode stammer fra lovbrudd, kan tvangsmidler som nevnt i [§ 192 tredje ledd nr. 3](lov-1981-05-22-25-straffeprosessloven.md), [§ 195 tredje ledd](lov-1981-05-22-25-straffeprosessloven.md), [§ 203](lov-1981-05-22-25-straffeprosessloven.md) og [§ 210](lov-1981-05-22-25-straffeprosessloven.md) brukes uten at det er påvist mistanke om et bestemt lovbrudd, såfremt vilkårene for tvangsmiddelbruken for øvrig er oppfylt.
 
-*Endret ved lov [14 juni 1985 nr. 71](https://lovdata.no/lov/1985-06-14-71), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+Er en ting som antas å kunne inndras, beslaglagt etter første ledd, jf. [§ 203](lov-1981-05-22-25-straffeprosessloven.md), skal eieren på begjæring gis adgang til å gjøre seg kjent med sakens dokumenter i den utstrekning det er nødvendig for at vedkommende skal kunne ivareta sine interesser i saken, og såfremt det kan skje uten skade eller fare for etterforskningen av saken eller andre saker eller for tredjeperson. Det samme gjelder når det er besluttet heftelse, jf. [§ 217](lov-1981-05-22-25-straffeprosessloven.md). Blir adgang til dokumentene nektet, kan spørsmålet kreves avgjort ved kjennelse av retten.
 
-#### § 405. (Opphevet)
+Ved avhør av eier gjelder reglene om mistenkte i [§§ 230](lov-1981-05-22-25-straffeprosessloven.md), [232](lov-1981-05-22-25-straffeprosessloven.md) og [232 a](lov-1981-05-22-25-straffeprosessloven.md) tilsvarende så langt de passer.
 
-*Opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+*Endret ved lover [14 juni 1985 nr. 71](https://lovdata.no/lov/1985-06-14-71), [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), [1 nov 2019 nr. 71](https://lovdata.no/lov/2019-11-01-71) (ikr. 1 nov 2019 iflg. [res. 1 nov 2019 nr. 1449](https://lovdata.no/forskrift/2019-11-01-1449)), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
-#### § 406. (Opphevet)
+#### § 404.
 
-*Endret ved lover [24 juni 1994 nr. 36](https://lovdata.no/lov/1994-06-24-36) (ikr. 1 juli 1997 iflg. [res. 13 juni 1997 nr. 573](https://lovdata.no/forskrift/1997-06-13-573)), [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+Krav om selvstendig inndragning fremmes mot eier av formuesgodet.
 
-#### § 407. (Opphevet)
+Hvis eierforholdet fremstår som uavklart eller eier er uten kjent oppholdssted i Norge, kan kravet fremmes mot en besitter. Andre enn saksøkte som er eller kan antas å være eier, skal så vidt mulig varsles.
 
-*Endret ved lover [11 juni 1993 nr. 80](https://lovdata.no/lov/1993-06-11-80) (ikr. 1 aug 1995), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), opphevet ved lov [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+Er det ingen med kjent oppholdssted i Norge som kan saksøkes etter reglene i første eller annet ledd, kan kravet fremmes uten at noen er gjort til saksøkt. Personer som er eller kan antas å være eier, skal så vidt mulig varsles. Varsel om saken skal også kunngjøres på den måten som er bestemt i [domstolloven § 181 første ledd](lov-1915-08-13-5-domstolloven.md).
 
-#### § 408. (Opphevet)
+Reglene i annet og tredje ledd gjelder ved krav om inndragning av et bestemt formuesgode og så langt det fremstår som rimelig av hensyn til eier og etter sakens art og forholdene for øvrig å fremme kravet etter disse reglene. Et varsel som nevnt i annet og tredje ledd skal opplyse om hva saken gjelder, at personer som er eller kan antas å være eier, har adgang til å utøve partsrettigheter, og at inndragningskravet uansett kan bli avgjort med bindende virkning for vedkommende.
 
-*Opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+Kreves det bortfall av en begrenset rettighet etter [straffeloven § 73](lov-2005-05-20-28-straffeloven.md), fremmes kravet mot rettighetshaveren. Reglene i annet til fjerde ledd gjelder tilsvarende.
 
-#### § 409. (Opphevet)
+*Endret ved lov [14 juni 1985 nr. 71](https://lovdata.no/lov/1985-06-14-71), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
-*Endret ved lover [11 juni 1993 nr. 80](https://lovdata.no/lov/1993-06-11-80) (ikr. 1 aug 1995), [17 jan 1997 nr. 11](https://lovdata.no/lov/1997-01-17-11) (ikr. 1 jan 2002 iflg. [lov 15 juni 2001 nr. 64](https://lovdata.no/lov/2001-06-15-64)), [26 mars 2010 nr. 9](lov-2010-03-26-9-vergemaalsloven.md) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](https://lovdata.no/forskrift/2013-04-05-338), endring endret ved lov [5 apr 2013 nr. 12](https://lovdata.no/lov/2013-04-05-12)), [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), endret ved lov [16 juni 2017 nr. 58](https://lovdata.no/lov/2017-06-16-58) (ikr. 1 jan 2018 iflg. [res. 13 okt 2017 nr. 1613](https://lovdata.no/forskrift/2017-10-13-1613)), [4 des 2020 nr. 135](https://lovdata.no/lov/2020-12-04-135) (ikr. 4 des 2020 iflg. res. [4 des 2020 nr. 2592](https://lovdata.no/forskrift/2020-12-04-2592)), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+#### § 405.
+
+Retten oppnevner offentlig advokat for saksøkte på samme vilkår som etter [§ 100 annet ledd første punktum](lov-1981-05-22-25-straffeprosessloven.md). Reglene i [kapittel 9](lov-1981-05-22-25-straffeprosessloven.md) gjelder tilsvarende.
+
+*Opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+
+#### § 406.
+
+Når påtalemyndigheten beslutter å fremme krav om selvstendig inndragning, sender den begjæring om dette til retten og lar begjæringen forkynne for saksøkte. Begjæringen skal inneholde saksøktes navn og bopel og angi hvilket formuesgode som kreves inndratt, og det faktiske og rettslige grunnlaget for kravet.
+
+Ved oversendelsen skal påtalemyndigheten opplyse om sitt syn på den videre behandlingen og gi retten de opplysningene som er nødvendige for behandlingen. Oversendelsen skal uttrykkelig angi eventuelle opplysninger som nevnt i [§ 216 i første ledd tredje punktum bokstav m](lov-1981-05-22-25-straffeprosessloven.md), jf. [§ 216 m sjette ledd](lov-1981-05-22-25-straffeprosessloven.md), og begrunne hvorfor vilkårene for å føre disse som bevis anses oppfylt.
+
+I stedet for å sende begjæring om selvstendig inndragning til retten kan påtalemyndigheten utferdige forelegg. Første ledd annet punktum, [§ 256 første ledd nr. 5](lov-2005-05-20-28-straffeloven.md) og [§§ 257](lov-2005-05-20-28-straffeloven.md) til [261](lov-2005-05-20-28-straffeloven.md) gjelder tilsvarende. Har forelegg vært utferdiget, kan dette tre i stedet for begjæring til retten.
+
+*Endret ved lover [24 juni 1994 nr. 36](https://lovdata.no/lov/1994-06-24-36) (ikr. 1 juli 1997 iflg. [res. 13 juni 1997 nr. 573](https://lovdata.no/forskrift/1997-06-13-573)), [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+
+#### § 407.
+
+På begjæring fra påtalemyndigheten kan saken avgjøres ved dom etter forenklet behandling, såfremt retten finner det klart at saken vil være tilstrekkelig opplyst uten hovedforhandling. Dommen avsies på grunnlag av sakens dokumenter og behandlingen i eventuelle rettsmøter under saksforberedelsen.
+
+Om ikke retten treffer avgjørelse etter første ledd, avgjøres saken etter muntlig behandling ved hovedforhandling. Ved hovedforhandlingen settes retten uten meddommere, unntatt i tilfeller som nevnt i [§ 277](lov-1981-05-22-25-straffeprosessloven.md).
+
+*Endret ved lover [11 juni 1993 nr. 80](https://lovdata.no/lov/1993-06-11-80) (ikr. 1 aug 1995), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), opphevet ved lov [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+
+#### § 408.
+
+Krav om selvstendig inndragning fremmes for tingretten i den rettskretsen der saksøkte bor eller oppholder seg, eller der saken antas lettest å kunne bli opplyst.
+
+Krav om selvstendig inndragning kan også fremmes mot siktede i forbindelse med sak som nevnt i [§ 1](lov-1981-05-22-25-straffeprosessloven.md) eller [§ 2](lov-1981-05-22-25-straffeprosessloven.md). Ved forening av saker gjelder reglene i [§ 13](lov-1981-05-22-25-straffeprosessloven.md) tilsvarende.
+
+*Opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
+
+#### § 409.
+
+Avgjørelse om inndragning av et bestemt formuesgode er bindende for alle som har interesser i formuesgodet.
+
+Dommen forkynnes for saksøkte og gjøres så vidt mulig kjent for andre som har utøvd partsrettigheter i saken. Er kravet fremmet uten saksøkt, skjer forkynning ved kunngjøring etter reglene i [domstolloven § 181 første ledd](lov-1915-08-13-5-domstolloven.md).
+
+Anke over dom besluttes av statsadvokaten. Dersom kravet er fremmet av politiet, kan politiet likevel vedta dommen.
+
+Fullbyrding av dom besluttes av den myndigheten som har fremmet kravet.
+
+*Endret ved lover [11 juni 1993 nr. 80](https://lovdata.no/lov/1993-06-11-80) (ikr. 1 aug 1995), [17 jan 1997 nr. 11](https://lovdata.no/lov/1997-01-17-11) (ikr. 1 jan 2002 iflg. [lov 15 juni 2001 nr. 64](https://lovdata.no/lov/2001-06-15-64)), [26 mars 2010 nr. 9](lov-2010-03-26-9-vergemaalsloven.md) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](https://lovdata.no/forskrift/2013-04-05-338), endring endret ved lov [5 apr 2013 nr. 12](https://lovdata.no/lov/2013-04-05-12)), [19 juni 2015 nr. 65](lov-2015-06-19-65-straffelovens-ikraftsettingslov.md) (ikr. 1 okt 2015), [16 juni 2017 nr. 58](https://lovdata.no/lov/2017-06-16-58) (ikr. 1 jan 2018 iflg. [res. 13 okt 2017 nr. 1613](https://lovdata.no/forskrift/2017-10-13-1613)), [4 des 2020 nr. 135](https://lovdata.no/lov/2020-12-04-135) (ikr. 4 des 2020 iflg. res. [4 des 2020 nr. 2592](https://lovdata.no/forskrift/2020-12-04-2592)), opphevet ved lov [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser), tilføyd ved lov [18 des 2026 nr. 89](lov-2026-12-18-89-endringslov-til-straffeprosessloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](https://lovdata.no/forskrift/2026-12-18-2983)).*
 
 #### § 410. (Opphevet)
 
@@ -5325,7 +5369,7 @@ For skade eller annen ulempe som andre enn siktede er påført ved granskning, r
 
 #### § 449.
 
-Krav om erstatning eller oppreisning etter strafforfølgning skal settes frem for det politidistriktet som har etterforsket saken. Sakens dokumenter sendes til departementet, som avgjør kravet. Departementet kan be påtalemyndigheten uttale seg om kravet. Departementets avgjørelse er ikke enkeltvedtak etter [forvaltningsloven](lov-1967-02-10-forvaltningsloven.md).
+Et krav om erstatning eller oppreisning etter straffeforfølgning skal settes frem for Statens sivilrettsforvaltning, som avgjør kravet. Statens sivilrettsforvaltning skal innhente sakens dokumenter og kan be påtalemyndigheten uttale seg om kravet. Statens sivilrettsforvaltnings avgjørelse er ikke et enkeltvedtak etter [forvaltningsloven](lov-1967-02-10-forvaltningsloven.md).
 
 Krav som er avgjort etter første ledd, kan bringes inn for retten. Saken reises ved stevning i den rettskrets hvor saksøkeren bor eller har opphold, eller for Oslo tingrett. Saken behandles etter reglene i [tvisteloven](lov-2005-06-17-90-tvisteloven.md).
 
@@ -5333,7 +5377,7 @@ En dommer som har deltatt ved avgjørelsen av straffesaken mot siktede, skal ikk
 
 Innsyn i opplysninger som hører til straffesaken, kan nektes på de vilkår som er fastsatt i [§ 242 a første ledd](lov-1981-05-22-25-straffeprosessloven.md). Reglene i [§ 242 a andre](lov-1981-05-22-25-straffeprosessloven.md) og [tredje ledd](lov-1981-05-22-25-straffeprosessloven.md) og [§ 292 a](lov-1981-05-22-25-straffeprosessloven.md) gjelder tilsvarende så langt de passer.
 
-*Endret ved lover [9 mai 2003 nr. 30](https://lovdata.no/lov/2003-05-09-30), [10 jan 2003 nr. 3](https://lovdata.no/lov/2003-01-10-3) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](https://lovdata.no/forskrift/2003-12-12-1471)), [9 mai 2003 nr. 30](https://lovdata.no/lov/2003-05-09-30) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](https://lovdata.no/forskrift/2003-12-12-1471)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570)), [28 mars 2025 nr. 5](lov-2025-03-28-5-lov-om-statens-kommisjon-for-partnerdrap.md) (i kraft 1 april 2025 iflg. [res. 28 mars 2025 nr. 544](https://lovdata.no/forskrift/2025-03-28-544)). **Endres** ved lov [23 juni 2026 nr. 73](lov-2026-06-23-73-endringslov-til-straffeprosessloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3077](https://lovdata.no/forskrift/2026-12-18-3077)).*
+*Endret ved lover [9 mai 2003 nr. 30](https://lovdata.no/lov/2003-05-09-30), [10 jan 2003 nr. 3](https://lovdata.no/lov/2003-01-10-3) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](https://lovdata.no/forskrift/2003-12-12-1471)), [9 mai 2003 nr. 30](https://lovdata.no/lov/2003-05-09-30) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](https://lovdata.no/forskrift/2003-12-12-1471)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)), [18 juni 2021 nr. 122](https://lovdata.no/lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](https://lovdata.no/forskrift/2022-04-08-570)), [28 mars 2025 nr. 5](lov-2025-03-28-5-lov-om-statens-kommisjon-for-partnerdrap.md) (i kraft 1 april 2025 iflg. [res. 28 mars 2025 nr. 544](https://lovdata.no/forskrift/2025-03-28-544)), [23 juni 2026 nr. 73](lov-2026-06-23-73-endringslov-til-straffeprosessloven.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3077](https://lovdata.no/forskrift/2026-12-18-3077)).*
 
 #### § 450.
 

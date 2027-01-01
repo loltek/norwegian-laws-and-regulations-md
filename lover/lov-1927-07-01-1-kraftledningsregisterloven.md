@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1927-07-01-1
 - **Departement:** Justis- og beredskapsdepartementet
 - **I kraft fra:** 1928-06-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 25.04.2025 nr. 12 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 41 fra 2027-01-01
 - **Rettsområde:** Energirett > Elektrisitetsproduksjon og -forsyning; Fast eiendoms rettsforhold > Tinglysing. Registrering
 - **Siste rettelse:** 2021-08-26 (faglige fotnoter fjernet, struktur, UU-tilpasset)
 - **Kilde:** <https://lovdata.no/lov/1927-07-01-1>
@@ -139,13 +139,9 @@ Om registreringen sendes melding til vedkommende departement.
 
 Foranstående bestemmelser kommer ikke til anvendelse, når et ledningsanlegg som i medhold av [§ 2](lov-1927-07-01-1-kraftledningsregisterloven.md), annet ledd, har vært å anse som en del av en registrert kraftledning, skifter eier på en sådan måte at den ophører å være del av den registrerte ledning. Sådant eierskifte er uten virkning for dem som før overdragelsen blev registrert, hadde panterett eller annen rettighet i ledningen.
 
-## § 14.
+## § 14. (Opphevet)
 
-– – –
-
-Av dokumenter vedkommende overdragelse av registrert kraftledning svares ikke stempelavgift.
-
-*Endret ved lov 4 feb 1938. **Oppheves** ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
+*Endret ved lov 4 feb 1938, opphevet ved lov [19 juni 2026 nr. 41](lov-2026-06-19-41-saeravgiftsloven.md) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](https://lovdata.no/forskrift/2026-10-30-2205)).*
 
 ## § 15.
 

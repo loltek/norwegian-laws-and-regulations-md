@@ -6,8 +6,8 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2021-12-22 11:05
 - **I kraft fra:** 2022-01-01, 2022-07-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 20.06.2025 nr. 106 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Bank, finans og regnskapsrett > Forsikring; Erstatnings- og forsikringsrett; EU/EØS-rett > Arbeids- og sosialpolitikk; EU/EØS-rett > Finansielle tjenester
 - **EU/EØS-henvisning:** EØS-avtalen vedlegg IX nr. 13e (direktiv (EU) 2016/97 endret ved direktiv (EU) 2018/411).
 - **Endrer:** lov 10.06.2005 nr. 44; lov 10.06.2005 nr. 41; lov 10.04.2015 nr. 17
@@ -261,13 +261,13 @@ Departementet kan gi forskrifter som gjør unntak fra, avgrenser eller utfyller 
 
 ### § 6-5. Krav til hederlig vandel
 
-Person som nevnt i §[§ 6-1](lov-2021-12-22-163-forsikringsformidlingsloven.md) til [6-4](lov-2021-12-22-163-forsikringsformidlingsloven.md) skal ikke være dømt for straffbart forhold eller i stilling eller ved utøvelsen av andre verv ha utvist adferd som gir grunn til å anta at vedkommende ikke vil kunne ivareta stillingen eller vervet på en forsvarlig måte. Person som nevnt i §[§ 6-1](lov-2021-12-22-163-forsikringsformidlingsloven.md) til [6-4](lov-2021-12-22-163-forsikringsformidlingsloven.md) skal heller ikke være under konkursbehandling, konkurskarantene eller gjeldsforhandling.
+Person som nevnt i [§§ 6-1](lov-2021-12-22-163-forsikringsformidlingsloven.md) til [6-4](lov-2021-12-22-163-forsikringsformidlingsloven.md) skal ikke være dømt for straffbart forhold eller i stilling eller ved utøvelsen av andre verv ha utvist adferd som gir grunn til å anta at vedkommende ikke vil kunne ivareta stillingen eller vervet på en forsvarlig måte. Person som nevnt i [§§ 6-1](lov-2021-12-22-163-forsikringsformidlingsloven.md) til [6-4](lov-2021-12-22-163-forsikringsformidlingsloven.md) skal heller ikke være under konkursbehandling, konkurskarantene, rekonstruksjonsforhandling eller gjeldsforhandling.
 
-Kravene i første ledd skal dokumenteres gjennom foreleggelse av ordinær politiattest etter [politiregisterloven § 40](lov-2010-05-28-16-politiregisterloven.md) og bekreftelse fra Brønnøysundregistrene om at personen ikke er under konkursbehandling, konkurskarantene eller gjeldsforhandling.
+Kravene i første ledd skal dokumenteres gjennom foreleggelse av ordinær politiattest etter [politiregisterloven § 40](lov-2010-05-28-16-politiregisterloven.md) og bekreftelse fra Brønnøysundregistrene om at personen ikke er under konkursbehandling, konkurskarantene, rekonstruksjonsforhandling eller gjeldsforhandling.
 
 Departementet kan gi forskrifter som gjør unntak fra, avgrenser eller utfyller bestemmelsene i paragrafen her. Departementet kan herunder gi regler om begrenset politiattest.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Kapittel 7. Forsikringer
 
@@ -489,15 +489,44 @@ Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen 
 
 ### § 10-6. Forbud mot å ha ledelsesfunksjon
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her. Vedtak som nevnt i første punktum kan også omfatte forbud mot å ha ledelsesfunksjon i forsikringsforetak.
+
+Et vedtak etter første ledd kan gis med varighet på inntil fem år.
+
+Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen her.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 10-7. Overtredelsesgebyr
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av [§ 3-1](lov-2021-12-22-163-forsikringsformidlingsloven.md), [§ 6-1](lov-2021-12-22-163-forsikringsformidlingsloven.md), [§ 6-5](lov-2021-12-22-163-forsikringsformidlingsloven.md), [§ 8-1](lov-2021-12-22-163-forsikringsformidlingsloven.md) og [§ 9-1](lov-2021-12-22-163-forsikringsformidlingsloven.md) og forskrifter i medhold av disse bestemmelsene. Første punktum gjelder tilsvarende dersom noen har fått tillatelse eller blitt registrert etter [§ 3-1](lov-2021-12-22-163-forsikringsformidlingsloven.md) ved hjelp av uriktige opplysninger eller andre uregelmessigheter. Medvirkning til overtredelse av bestemmelser nevnt i første og annet punktum kan sanksjoneres på samme måte.
+
+Fysiske personer kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser begått av foretaket eller noen som har handlet på foretakets vegne. Departementet kan i forskrift fastsette bestemmelser om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr.
+
+Fysiske personer kan ilegges overtredelsesgebyr på inntil 7 millioner kroner. Foretak kan ilegges overtredelsesgebyr på inntil 50 millioner kroner eller 5 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap, dersom dette utgjør et høyere beløp. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv [2013/34/EU](https://lovdata.no/eu/32013l0034), skal den relevante omsetningen være den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket. Overtredelsesgebyret kan fastsettes til inntil to ganger oppnådd fortjeneste eller unngått tap som følge av overtredelsen, dersom dette utgjør et høyere beløp enn etter første og annet punktum.
+
+Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen opphørte. Fristen avbrytes ved at Finanstilsynet sender forhåndsvarsel eller treffer vedtak om overtredelsesgebyr.
+
+Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen her.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ### § 10-8. Momenter ved ileggelse og utmåling av overtredelsesgebyr
 
-***Tilføyes** ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
+Ved vurderingen av om overtredelsesgebyr skal ilegges, og ved utmåling kan det tas hensyn til
+
+a. overtredelsens grovhet og varighet
+b. graden av skyld hos overtrederen
+c. overtrederens finansielle styrke, særlig samlet omsetning eller årsinntekt
+d. oppnådd fortjeneste eller unngått tap
+e. tap påført tredjemann som følge av overtredelsen
+f. vilje til å samarbeide med myndighetene
+g. overtrederens tiltak for å hindre gjentakelse
+h. tidligere overtredelser
+i. forhold som nevnt i [forvaltningsloven § 46 annet ledd](lov-1967-02-10-forvaltningsloven.md)
+j. andre relevante forhold.
+
+*Tilføyd ved lov [19 juni 2026 nr. 40](lov-2026-06-19-40-endringslov-til-finansforetaksloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](https://lovdata.no/forskrift/2026-12-18-2988)).*
 
 ## Kapittel 11. Ikrafttredelsesregler og overgangsregler. Endringer i andre lover
 

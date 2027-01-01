@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1999-01-29-6
 - **Departement:** Kommunal- og distriktsdepartementet
 - **I kraft fra:** 2000-01-01
-- **Siste endring i kraft:** 2024-01-01
-- **Sist endret ved:** lov 02.06.2023 nr. 22 fra 2024-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 48 fra 2027-01-01
 - **Rettsområde:** Forvaltnings- og kommunalrett > Kommuner og fylkeskommuner; Selskaper, fond og foreninger
 - **Siste rettelse:** 2021-07-07 (faglige fotnoter fjernet)
 - **Merknad:** Lovens tittel endret ved lov 22 juni 2018 nr. 83 (ikr. 1 nov 2019 iflg. res. 25 juni 2019 nr. 879).
@@ -299,9 +299,9 @@ Selskapet skal forvalte finansielle midler og gjeld på en måte som ikke inneb�
 
 ## § 23. Utlegg, arrest, konkurs m.v.
 
-Selskapets eiendeler kan ikke være gjenstand for utlegg eller arrest. Konkurs og gjeldsforhandling etter [lov av 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs](lov-1984-06-08-58-konkursloven.md) kan ikke åpnes i selskapet.
+Selskapets eiendeler kan ikke være gjenstand for utlegg eller arrest. Konkurs og rekonstruksjonsforhandling kan ikke åpnes i selskapet.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## § 24. Betalingsvansker
 
@@ -431,7 +431,7 @@ Når selskapets forpliktelser er betalt eller sikret etter forrige ledd, skal av
 
 Når avviklingsoppgjør er vedtatt og utbetaling av likvidasjonsoppgjør er foretatt, skal avviklingsstyret straks sende melding til Foretaksregisteret om at selskapet er avviklet.
 
-*Endret ved lover [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3).*
+*Endret ved lover [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov-2005-06-17-90-tvisteloven.md) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](https://lovdata.no/forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](https://lovdata.no/lov/2007-01-26-3)).*
 
 ## § 35. Sikrede midler
 

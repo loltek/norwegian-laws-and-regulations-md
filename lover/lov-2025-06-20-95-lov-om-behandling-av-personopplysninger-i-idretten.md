@@ -1,13 +1,15 @@
-# Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten
+# Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten (lov om behandling av personopplysninger i idretten)
 
-- **Korttittel:** Lov om behandling av personopplysninger i Norges idrettsforbund mv
+- **Korttittel:** Lov om behandling av personopplysninger i idretten
 - **Datokode:** LOV-2025-06-20-95
 - **DokumentID:** NL/lov/2025-06-20-95
 - **Departement:** Kultur- og likestillingsdepartementet
 - **Kunngjort:** 2025-06-20 12:45
 - **I kraft fra:** 2025-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 18.12.2026 nr. 91 fra 2027-01-01
 - **Rettsområde:** Familie-, person- og barnerett > Personrett. Personvern; IKT- og medierett > Personopplysninger; Kultur, idrett og underholdning > Idrett. Sport
-- **Merknad:** Prop. 49 L (2024–2025), Innst. 375 L (2024–2025), Lovvedtak 78 (2024–2025). Stortingets første og andre gangs behandling hhv. 2. og 6. juni 2025. Fremmet av Kultur- og likestillingsdepartementet. Lovens tittel endres ved lov 18 des 2026 nr. 91 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2989).
+- **Merknad:** Prop. 49 L (2024–2025), Innst. 375 L (2024–2025), Lovvedtak 78 (2024–2025). Stortingets første og andre gangs behandling hhv. 2. og 6. juni 2025. Fremmet av Kultur- og likestillingsdepartementet. Lovens tittel endret ved lov 18 des 2026 nr. 91 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2989).
 - **Kilde:** <https://lovdata.no/lov/2025-06-20-95>
 
 ## § 1. Lovens formål
@@ -24,11 +26,11 @@ Loven gjelder også på Svalbard.
 
 Med seksuelle overgrep mv. menes handlinger som omfattes av [straffeloven §§ 291](lov-2005-05-20-28-straffeloven.md) til [318](lov-2005-05-20-28-straffeloven.md).
 
-Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrimineringsloven § 13 første](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md) til [femte ledd](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md), herunder seksuell trakassering, og [straffeloven §§ 185](lov-2005-05-20-28-straffeloven.md), [267](lov-2005-05-20-28-straffeloven.md), [267 a](lov-2005-05-20-28-straffeloven.md) og [267 b](lov-2005-05-20-28-straffeloven.md).
+Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrimineringsloven § 13](lov-2017-06-16-51-likestillings-og-diskrimineringsloven.md) første til femte ledd, herunder seksuell trakassering, og [straffeloven §§ 185](lov-2005-05-20-28-straffeloven.md), [267](lov-2005-05-20-28-straffeloven.md), [267 a](lov-2005-05-20-28-straffeloven.md) og [267 b](lov-2005-05-20-28-straffeloven.md). Trakassering er handlinger, unnlatelser eller ytringer som har som formål eller virkning å være krenkende, skremmende, fiendtlige, nedverdigende eller ydmykende, og som skjer på grunn av kjønn, graviditet, permisjon ved fødsel eller adopsjon, omsorgsoppgaver, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet, kjønnsuttrykk, alder eller kombinasjoner av disse grunnlagene. Med etnisitet menes blant annet nasjonal opprinnelse, avstamning, hudfarge og språk. Seksuell trakassering er enhver form for uønsket seksuell oppmerksomhet som har som formål eller virkning å være krenkende, skremmende, fiendtlig, nedverdigende, ydmykende eller plagsom.
 
 Med vold mv. menes handlinger som omfattes av [straffeloven §§ 251](lov-2005-05-20-28-straffeloven.md), [252](lov-2005-05-20-28-straffeloven.md), [263](lov-2005-05-20-28-straffeloven.md), [264](lov-2005-05-20-28-straffeloven.md), [266](lov-2005-05-20-28-straffeloven.md), [266 a](lov-2005-05-20-28-straffeloven.md), [271](lov-2005-05-20-28-straffeloven.md), [272](lov-2005-05-20-28-straffeloven.md), [273](lov-2005-05-20-28-straffeloven.md), [274](lov-2005-05-20-28-straffeloven.md), [275](lov-2005-05-20-28-straffeloven.md), [280](lov-2005-05-20-28-straffeloven.md), [281](lov-2005-05-20-28-straffeloven.md), [282](lov-2005-05-20-28-straffeloven.md) og [283](lov-2005-05-20-28-straffeloven.md), og som bryter reglene for godkjente handlinger i en idrett.
 
-***Endres** ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](https://lovdata.no/forskrift/2026-12-18-2989)).*
+*Endret ved lov [18 des 2026 nr. 91](lov-2026-12-18-91-endringslov-til-aandsverkloven-mv.md) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](https://lovdata.no/forskrift/2026-12-18-2989)).*
 
 ## § 4. Behandling av særlige kategorier av personopplysninger
 

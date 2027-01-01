@@ -6,8 +6,8 @@
 - **Departement:** Kunnskapsdepartementet
 - **Kunngjort:** 2024-03-08 11:45
 - **I kraft fra:** 2024-08-01
-- **Siste endring i kraft:** 2026-08-01
-- **Sist endret ved:** lov 19.06.2026 nr. 60 fra 2026-08-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 18.12.2026 nr. 79 fra 2027-01-01
 - **Rettsområde:** Skoler, universiteter og forskning > Universiteter og høyskoler
 - **Endrer:** lov 01.04.2005 nr. 15
 - **Siste rettelse:** 2025-08-20 (nordsamisk oversettelse tilføyd)
@@ -437,13 +437,13 @@ Departementet kan gi forskrift om institusjonenes rapporteringsplikt og meldepli
 
 ### § 6-6. Krav til regnskap og revisjon
 
-Private universiteter og høyskoler som er små foretak etter [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md), skal følge reglene i [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md) for mellomstore foretak. Unntaket fra revisjonsplikten i [revisorloven § 2-1](lov-2020-11-20-128-revisorloven.md), jf. [aksjeloven § 7-6](lov-1997-06-13-44-aksjeloven.md), gjelder ikke for private universiteter og høyskoler.
+[Regnskapslovens](lov-1998-07-17-56-regnskapsloven.md) unntak for små foretak gjelder ikke for private universiteter og høyskoler. Unntaket fra revisjonsplikten i [revisorloven § 2-1](lov-2020-11-20-128-revisorloven.md), jf. [aksjeloven § 7-6](lov-1997-06-13-44-aksjeloven.md), gjelder ikke for private universiteter og høyskoler.
 
 Private universiteter og høyskoler skal ha et økonomisk skille mellom de akkrediterte og de ikke-akkrediterte delene av virksomheten. Det skal gå fram av regnskapene at institusjonene opprettholder et slikt skille.
 
 Departementet kan gi forskrift om krav til regnskap, dokumentasjon og revisjon.
 
-*Endret ved lov [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Endret ved lover [10 april 2025 nr. 11](https://lovdata.no/lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](https://lovdata.no/forskrift/2025-06-24-1203)), [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### § 6-7. Pålegg om retting
 

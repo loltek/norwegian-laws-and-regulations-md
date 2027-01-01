@@ -6,27 +6,12 @@
 - **Departement:** Finansdepartementet
 - **Kunngjort:** 2026-06-19 12:05
 - **I kraft fra:** 2027-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 21.12.2026 nr. 104 fra 2027-01-01
 - **Rettsområde:** Skatte- og avgiftsrett > Særavgifter
-- **Endrer:** lov 01.07.1927 nr. 1; lov 19.05.1933 nr. 11; lov 19.06.1959 nr. 2; lov 21.06.1963 nr. 23; lov 12.12.1975 nr. 59; lov 15.06.2001 nr. 93; lov 17.06.2005 nr. 67; lov 17.06.2005 nr. 85; lov 29.06.2007 nr. 73; lov 19.06.2009 nr. 58; lov 27.05.2016 nr. 14
+- **Endrer:** lov 19.05.1933 nr. 11; lov 19.06.1959 nr. 2; lov 12.12.1975 nr. 59
 - **Merknad:** Prop. 55 L (2025–2026), Innst. 364 L (2025–2026), Lovvedtak 70 (2025–2026). Stortingets første og andre gangs behandling hhv. 5. og 8. juni 2026. Fremmet av Finansdepartementet.
 - **Kilde:** <https://lovdata.no/lov/2026-06-19-41>
-
-Følgende lover oppheves:
-
-1. [Lov 19. mai 1933 nr. 11 om særavgifter (særavgiftsloven)](lov-1933-05-19-11-saeravgiftsloven.md).
-2. [Lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter (motorkjøretøy- og båtavgiftsloven)](lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md).
-3. [Lov 12. desember 1975 nr. 59 om dokumentavgift (dokumentavgiftsloven)](lov-1975-12-12-59-dokumentavgiftsloven.md).
-
-Endringer i følgende lover:
-
-1. [Lov 1. juli 1927 nr. 1 om registrering av elektriske kraftledninger](lov-1927-07-01-1-kraftledningsregisterloven.md).
-2. [Lov 21. juni 1963 nr. 23 om vegar (veglova)](https://lovdata.no/lov/1963-06-21-23).
-3. [Lov 15. juni 2001 nr. 93 om helseforetak m.m. (helseforetaksloven)](lov-2001-06-15-93-helseforetaksloven.md).
-4. [Lov 17. juni 2005 nr. 67 om betaling og innkreving av skatte- og avgiftskrav (skattebetalingsloven)](lov-2005-06-17-67-skattebetalingsloven.md).
-5. [Lov 17. juni 2005 nr. 85 om rettsforhold og forvaltning av grunn og naturressurser i Finnmark (Finnmarksloven)](lov-2005-06-17-85-finnmarksloven.md).
-6. [Lov 29. juni 2007 nr. 73 om eiendomsmegling (eiendomsmeglingsloven)](lov-2007-06-29-73-eiendomsmeglingsloven.md).
-7. [Lov 19. juni 2009 nr. 58 om merverdiavgift (merverdiavgiftsloven)](lov-2009-06-19-58-merverdiavgiftsloven.md).
-8. [Lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven)](lov-2016-05-27-14-skatteforvaltningsloven.md).
 
 ## Kapittel 1 Innledende bestemmelser
 
@@ -397,25 +382,48 @@ Bensin med nærmere bestemte helse- og miljømessige egenskaper er fritatt for a
 
 Andel hydrogen i naturgass og LPG er fritatt for avgift.
 
-Naturgass og LPG som er avgiftspliktig etter § 13-1, er fritatt for avgift.
+Naturgass og LPG som er avgiftspliktig etter [§ 13-1](lov-2026-06-19-41-saeravgiftsloven.md), er fritatt for avgift.
 
 ### § 12-10. Avgiftsfritak for fiske og fangst
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
+Mineralske produkter til fiske og fangst er fritatt for avgift.
+
+*Tilføyd ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 13 CO2-avgift i petroleumsvirksomheten
 
 ### § 13-1. Avgiftsplikt
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
+Det skal beregnes avgift for petroleum som brennes, og naturgass som slippes til luft, og av CO2 som utskilles fra petroleum og slippes til luft, i tilfeller der utslippet skjer på innretning som brukes i forbindelse med utvinning eller transport av petroleum. Dette omfatter også flyttbare innretninger som er tilkoblet den faste innretningen med gangbro. Andre flyttbare innretninger og boring av letebrønner omfattes ikke av avgiften.
+
+Avgift skal beregnes for innretninger som brukes i
+
+a. indre norsk farvann, på norsk sjøterritorium og på kontinentalsokkelen, jf. [petroleumsloven § 1-6 bokstav l](lov-1996-11-29-72-petroleumsloven.md)
+b. tilstøtende havområder utenfor kontinentalsokkelen i den utstrekning utvinning av petroleum er forbeholdt Norge etter avtale med annen stat
+c. havområder utenfor kontinentalsokkelen for så vidt gjelder norsk anlegg for transport av petroleum
+d. riket for så vidt gjelder anlegg som omfattes av [petroleumsskatteloven § 3 bokstav b tredje punktum](lov-1975-06-13-35-petroleumsskatteloven.md).
+
+Dersom utvinningen skjer fra petroleumsforekomster som strekker seg over midtlinjen mot annen stat, jf. andre ledd bokstav b, skal det beregnes avgift bare av de mengdene som svarer til de norske rettighetshavernes eierandeler i innretningen.
+
+Avgiften skal beregnes når utslippet skjer.
+
+Departementet kan gi forskrift om måling og måleplikt, også om utstyr, framgangsmåte, korrigeringer av måleresultat og dokumentasjon.
+
+*Tilføyd ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ### § 13-2. Registrering i Særavgiftsregisteret
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
+Operatører for utvinningstillatelse eller tillatelse til anlegg og drift av innretninger for transport og utnyttelse av petroleum, som gjelder for den innretningen der petroleum brennes eller naturgass slippes ut, skal registreres i Særavgiftsregisteret.
+
+*Tilføyd ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ### § 13-3. Avgiftspliktig
 
-***Tilføyes** ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
+Avgiften skal beregnes av den som er eller skal være registrert i Særavgiftsregisteret.
+
+Rettighetshaverne etter utvinningstillatelsen eller tillatelsen til anlegg og drift av innretninger for transport og utnyttelse av petroleum som gjelder for den innretningen der petroleum brennes, naturgass slippes til luft og CO2 utskilles fra petroleum og slippes til luft, er solidarisk ansvarlige for avgiften.
+
+*Tilføyd ved lov [21 des 2026 nr. 104](lov-2026-12-21-104-endringslov-til-saeravgiftsloven.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 14 Avgift på avfallsforbrenning
 
@@ -841,203 +849,7 @@ c. [lov 12. desember 1975 nr. 59 om dokumentavgift](lov-1975-12-12-59-dokumentav
 
 ### § 26-2. Endringer i andre lover
 
-Fra det tidspunkt loven trer i kraft, gjøres følgende endringer i andre lover:
-
-**1.** I [lov 1. juli 1927 nr. 1 om registrering av elektriske kraftledninger](lov-1927-07-01-1-kraftledningsregisterloven.md) [kraftledningsregisterloven] gjøres følgende endringer:
-
-[§ 14](lov-1927-07-01-1-kraftledningsregisterloven.md) oppheves.
-
-**2.** I [lov 21. juni 1963 nr. 23 om vegar (veglova)](https://lovdata.no/lov/1963-06-21-23) gjøres følgende endringer:
-
-[§ 52 andre ledd andre punktum](https://lovdata.no/lov/1963-06-21-23/§52/ledd/2/setning/2) skal lyde:
-
-Det skal ikkje betalast rettsgebyr etter [tinglysingsloven § 12 b](lov-1935-06-07-2-tinglysingsloven.md) ved overføringa.
-
-**3.** I [lov 15. juni 2001 nr. 93 om helseforetak m.m. (helseforetaksloven)](lov-2001-06-15-93-helseforetaksloven.md) gjøres følgende endringer:
-
-[§ 50 tredje ledd](lov-2001-06-15-93-helseforetaksloven.md) skal lyde:
-
-Det skal ikke betales rettsgebyr etter [tinglysingsloven § 12 b](lov-1935-06-07-2-tinglysingsloven.md) i forbindelse med omdanninger i medhold av denne bestemmelsen.
-
-[§ 52 nr. 8](lov-2001-06-15-93-helseforetaksloven.md) oppheves.
-
-**4.** I [lov 17. juni 2005 nr. 85 om rettsforhold og forvaltning av grunn og naturressurser i Finnmark (Finnmarksloven)](lov-2005-06-17-85-finnmarksloven.md) gjøres følgende endringer:
-
-[§ 45 andre ledd](lov-2005-06-17-85-finnmarksloven.md) skal lyde:
-
-For rettigheter som er fastslått i en rettskraftig dom fra utmarksdomstolen eller i en erklæring eller avtale i samsvar med Finnmarkskommisjonens konklusjoner, er offentligrettslige begrensninger i adgangen til å stifte eller overdra slike rettigheter ikke til hinder for at rettigheten tinglyses. Det betales ikke gebyr ved tinglysingen.
-
-**5.** I [lov 17. juni 2005 nr. 67 om betaling og innkreving av skatte- og avgiftskrav (skattebetalingsloven)](lov-2005-06-17-67-skattebetalingsloven.md) gjøres følgende endringer:
-
-[§ 1-1 andre ledd bokstav h](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-a. særavgifter etter særavgiftsloven, unntatt dokumentavgift
-
-[§ 1-1 andre ledd bokstav i](lov-2005-06-17-67-skattebetalingsloven.md) oppheves.
-
-[§ 3-3 første ledd](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-(1) [Forvaltningsloven §§ 16](lov-1967-02-10-forvaltningsloven.md), [24](lov-1967-02-10-forvaltningsloven.md), [25](lov-1967-02-10-forvaltningsloven.md) og [42](lov-1967-02-10-forvaltningsloven.md) gjelder ikke for vedtak som treffes under avregningen.
-
-[§ 3-3 tredje ledd](lov-2005-06-17-67-skattebetalingsloven.md) oppheves.
-
-[§ 3-3](lov-2005-06-17-67-skattebetalingsloven.md) gjeldende fjerde ledd blir nytt tredje ledd.
-
-Gjeldende [§§ 10-31](lov-2005-06-17-67-skattebetalingsloven.md) og [10-32](lov-2005-06-17-67-skattebetalingsloven.md) blir nye [§§ 10-40](lov-2005-06-17-67-skattebetalingsloven.md) og [10-41](lov-2005-06-17-67-skattebetalingsloven.md).
-
-Overskriften til [§§ 10-30](lov-2005-06-17-67-skattebetalingsloven.md), [10-31](lov-2005-06-17-67-skattebetalingsloven.md) og [10-32](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-**Merverdiavgift, særavgifter og tollavgift**
-
-[§§ 10-30](lov-2005-06-17-67-skattebetalingsloven.md) til [10-32](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-**§ 10-30. Merverdiavgift**
-
-(1) Merverdiavgift forfaller til betaling samme dag som det skal leveres skattemelding etter [skatteforvaltningsloven § 8-3 første](lov-2016-05-27-14-skatteforvaltningsloven.md) og [annet ledd](lov-2016-05-27-14-skatteforvaltningsloven.md).
-
-(2) Merverdiavgift for varer som innføres, forfaller til betaling samtidig som avgiften i henhold til [tollavgiftsloven § 2-1](lov-2022-03-11-8-tollavgiftsloven.md) skal beregnes. Avgift som belastes kreditten ved innførsel, jf. [§ 14-20 første ledd](lov-2005-06-17-67-skattebetalingsloven.md), eller månedsoppgjørsordningen en kalendermåned, jf. [§ 14-20 andre ledd](lov-2005-06-17-67-skattebetalingsloven.md), forfaller til betaling den 18. i neste måned. Avgift som belastes dagsoppgjørsordningen, forfaller til betaling første virkedag etter frigjøring for prosedyren overgang til fri disponering. Skattekontoret kan fastsette en nærmere frist for når på forfallsdagen betaling av dagsoppgjør må ha skjedd.
-
-(3) Beløp som uriktig er oppgitt som merverdiavgift, jf. [merverdiavgiftsloven § 11-4 annet ledd](lov-2009-06-19-58-merverdiavgiftsloven.md), forfaller til betaling samme dag som det skal leveres melding etter [merverdiavgiftsloven § 15-11 annet ledd](lov-2009-06-19-58-merverdiavgiftsloven.md).
-
-(4) Departementet kan i forskrift gi regler om avvikende forfallstidspunkt for enkelte situasjoner.
-
-**§ 10-31. Særavgifter**
-
-(1) Særavgifter forfaller til betaling samme dag som det skal leveres skattemelding etter [skatteforvaltningsloven § 8-4](lov-2016-05-27-14-skatteforvaltningsloven.md) første eller fjerde ledd.
-
-(2) Særavgifter for varer som innføres, forfaller til betaling etter reglene i [§ 10-30 annet ledd](lov-2005-06-17-67-skattebetalingsloven.md) med mindre den avgiftspliktige er registrert i Særavgiftsregisteret.
-
-(3) Veibruksavgift på drivstoff ved bruk av merket mineralolje og merket biodiesel til formål som ikke er fritatt for avgift, jf. [særavgiftsloven § 7-1 annet ledd](lov-2026-06-19-41-saeravgiftsloven.md), forfaller til betaling tre uker etter at avgiftskravet er sendt.
-
-(4) Engangsavgift på motorvogner mv. forfaller til betaling når kjøretøyet registreres for første gang i Kjøretøyregisteret. Dersom det benyttes kreditt, jf. [§ 14-21](lov-2005-06-17-67-skattebetalingsloven.md), forfaller avgiften til betaling den 18. i måneden etter registreringen. Engangsavgift som skal betales før eller etter første gangs registrering, forfaller til betaling samme dag som det skal leveres skattemelding etter [skatteforvaltningsloven § 8-4 sjette ledd](lov-2016-05-27-14-skatteforvaltningsloven.md).
-
-(5) Omregistreringsavgift forfaller til betaling når kjøretøyet omregistreres i Kjøretøyregisteret.
-
-(6) Avgift på tunge kjøretøy som er registrert i Kjøretøyregisteret 1. januar, forfaller til betaling 20. februar. Avgift på tunge kjøretøy som er registrert i Kjøretøyregisteret 1. juli, forfaller til betaling 20. august.
-
-(7) Departementet kan i forskrift gi regler om forfallstidspunktene og avvikende forfallstidspunkt i enkelte situasjoner.
-
-**§ 10-32. Tollavgift**
-
-Tollavgift forfaller til betaling etter reglene i [§ 10-30 annet ledd](lov-2005-06-17-67-skattebetalingsloven.md).
-
-Overskriften til [§§ 10-40](lov-2005-06-17-67-skattebetalingsloven.md) og [10-41](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-**Arveavgift**
-
-[§ 11-2 syvende ledd](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-(7) Dersom arveavgift i medhold av [§ 10-40 fjerde ledd](lov-2005-06-17-67-skattebetalingsloven.md) blir betalt senere enn den forfallstid som følger av [§ 10-40 første](lov-2005-06-17-67-skattebetalingsloven.md) og [annet ledd](lov-2005-06-17-67-skattebetalingsloven.md), skal det betales rente av avgiftsbeløpet for tiden fra ordinært forfall og fram til endelig avgiftsfastsettelse skjer.
-
-[§ 14-11 første](lov-2005-06-17-67-skattebetalingsloven.md) og [andre ledd](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-(1) Dersom krav på avgift på tunge kjøretøy, engangsavgift på motorvogner mv. eller omregistreringsavgift ikke betales til rett tid, kan skattekontoret bestemme at bruken av det kjøretøy som kravene knytter seg til, skal stanses inntil avgiftene er betalt. Det samme gjelder dersom merket mineralolje og merket biodiesel brukes til formål som ikke er fritatt for avgift etter [særavgiftsloven § 7-4 første](lov-2026-06-19-41-saeravgiftsloven.md) og [annet ledd](lov-2026-06-19-41-saeravgiftsloven.md).
-
-(2) Dersom krav som nevnt i første ledd ikke betales til rett tid, kan registreringsmyndigheten nekte på- eller omregistrering i Kjøretøyregisteret.
-
-[§ 14-11 fjerde ledd andre punktum](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-Dette gjelder likevel ikke overfor personer som er ansvarlige for avgiften etter [§ 16-40](lov-2005-06-17-67-skattebetalingsloven.md) og [særavgiftsloven § 7-3](lov-2026-06-19-41-saeravgiftsloven.md).
-
-Overskriften til [§ 14-20](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-**§ 14-20. Kreditt for avgift ved innførsel**
-
-[§ 14-20 første ledd](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-(1) Skattekontoret kan innvilge kreditt for merverdiavgift, særavgifter og tollavgift som oppstår ved innførsel.
-
-[§ 14-20 fjerde ledd første punktum](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-For bruk av kreditt etter første ledd skal det betales en særskilt godtgjørelse til statskassen.
-
-[§ 14-21](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-**§ 14-21. Kreditt for engangsavgift**
-
-(1) Skattekontoret kan innvilge kreditt for engangsavgift. Det er et vilkår for kreditt at virksomheten stiller sikkerhet for skyldig avgift. De nærmere kravene til sikkerheten, herunder sikkerhetens omfang, fastsettes av skattekontoret og kan senere endres.
-
-(2) Departementet kan i forskrift stille vilkår for kreditt, herunder krav til sikkerhetsstillelsen, samt gi regler om opphør av kreditt.
-
-Ny [§ 14-22](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-**§ 14-22. Sikkerhetsstillelse for særavgifter**
-
-(1) Skattekontoret kan kreve at virksomheter som er registrert i Særavgiftsregisteret, stiller sikkerhet for fremtidig skyldig avgift. Krav om sikkerhetsstillelse kan stilles ved registreringen eller senere. De nærmere kravene til sikkerhet, herunder sikkerhetens omfang, fastsettes av skattekontoret i det enkelte tilfellet.
-
-(2) Departementet kan i forskrift sette nærmere vilkår for sikkerhetsstillelsen og angi hvilke momenter som skal vektlegges ved vurderingen av om sikkerhet skal kreves.
-
-[§ 16-40](lov-2005-06-17-67-skattebetalingsloven.md) skal lyde:
-
-**§ 16-40. Ansvar for erverver av motorvogn**
-
-Ved overdragelse av motorvogn og tilhenger til motorvogn er erverver ansvarlig for siste termin av avgift på tunge kjøretøy og for slik avgift som er påløpt etter utløpet av siste termin fram til overdragelsestidspunktet.
-
-[§§ 16-41](lov-2005-06-17-67-skattebetalingsloven.md) og [16-42](lov-2005-06-17-67-skattebetalingsloven.md) oppheves.
-
-**6.** I [lov 29. juni 2007 nr. 73 om eiendomsmegling (eiendomsmeglingsloven)](lov-2007-06-29-73-eiendomsmeglingsloven.md) gjøres følgende endringer:
-
-[§ 6-10 andre ledd](lov-2007-06-29-73-eiendomsmeglingsloven.md) skal lyde:
-
-(2) Oppdragstakere som bistår med oppgaver som nevnt i første ledd nr. 1, 2 eller 4 er etter [særavgiftsloven kapittel 21](lov-2026-06-19-41-saeravgiftsloven.md), [lov 6. juni 2003 nr. 39 om burettslag](https://lovdata.no/lov/2003-06-06-39) og [lov 7. juni 1935 nr. 2 om tinglysing](lov-1935-06-07-2-tinglysingsloven.md), ansvarlig for at avgifter, gebyrer og renter knyttet til tinglysing av skjøte og andre dokumenter som har sammenheng med salget, blir betalt.
-
-**7.** I [lov 19. juni 2009 nr. 58 om merverdiavgift (merverdiavgiftsloven)](lov-2009-06-19-58-merverdiavgiftsloven.md) gjøres følgende endringer:
-
-[§ 6-7 første ledd andre punktum](lov-2009-06-19-58-merverdiavgiftsloven.md) skal lyde:
-
-Fritaket omfatter også lastebiler, trekkbiler, varebiler, kombinerte biler, campingbiler, beltebiler og busser som har tillatt totalvekt på 7 500 kg eller mer.
-
-**8.** I [lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven)](lov-2016-05-27-14-skatteforvaltningsloven.md) gjøres følgende endringer:
-
-[§ 1-1 bokstav h](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-a. særavgifter etter særavgiftsloven, unntatt dokumentavgift (særavgifter)
-
-[§ 1-1 bokstav i](lov-2016-05-27-14-skatteforvaltningsloven.md) oppheves.
-
-[§ 2-6](lov-2016-05-27-14-skatteforvaltningsloven.md) oppheves.
-
-[§ 8-4 første ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-(1) Den som er eller skal være registrert i Særavgiftsregisteret, skal levere skattemelding med opplysninger om uttak fra virksomhetens registrerte lokale av avgiftspliktige varer, uttak av varer som er fritatt for avgift, innførte varer som ikke er lagt på registrert lokale, og andre opplysninger som har betydning for fastsetting av særavgifter.
-
-[§ 8-4 andre ledd bokstav b](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-a. registrerte importører av avgiftspliktige varer som skal brukes til råvarer, eller er til avgiftsfri bruk etter bestemmelsene i særavgiftsloven.
-
-[§ 8-4 fjerde ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) nytt andre punktum skal lyde:
-
-Plikten til å levere skattemelding gjelder også den som bruker merket mineralolje og merket biodiesel til formål som ikke er fritatt for avgift etter [særavgiftsloven § 7-5 første](lov-2026-06-19-41-saeravgiftsloven.md) og [andre ledd](lov-2016-05-27-14-skatteforvaltningsloven.md).
-
-[§ 8-4 femte ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-(5) Skattepliktig som ikke er registrert i Særavgiftsregisteret, skal levere skattemelding med opplysninger som har betydning for fastsettingen av særavgift som oppstår ved innførsel.
-
-[§ 8-4 sjette ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-(6) Den som er skattepliktig for engangsavgift på motorvogner mv., avgift på tunge kjøretøy og omregistreringsavgift, skal levere skattemelding med opplysninger om bruk eller endring av motorvognen og andre opplysninger som har betydning for fastsetting av avgiften. Dette gjelder likevel ikke når den skattepliktige har gitt riktige og fullstendige opplysninger til vegmyndighetene.
-
-Gjeldende [§ 8-4 sjette ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) blir nytt syvende ledd.
-
-[§ 8-5](lov-2016-05-27-14-skatteforvaltningsloven.md) oppheves.
-
-[§ 9-1 første](lov-2016-05-27-14-skatteforvaltningsloven.md) og [andre ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-(1) Skattepliktige fastsetter grunnlaget for formues- og inntektsskatt, petroleumsskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn, svalbardskatt etter [Svalbardskatteloven § 3-2](lov-1996-11-29-68-svalbardskatteloven.md), merverdiavgiftskompensasjon, suppleringsskatt og særavgifter unntatt dokumentavgift og avgiftene nevnt i annet ledd ved levering av skattemelding som nevnt i [kapittel 8](lov-2016-05-27-14-skatteforvaltningsloven.md).
-
-(2) Skattemyndighetene fastsetter grunnlaget for engangsavgift på motorvogner mv., avgift på tunge kjøretøy og omregistreringsavgift.
-
-[§ 9-2 første ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-(1) Skattepliktige beregner merverdiavgift, arbeidsgiveravgift, finansskatt på lønn, merverdiavgiftskompensasjon, suppleringsskatt og særavgifter unntatt dokumentavgift, engangsavgift på motorvogner mv., avgift på tunge kjøretøy og omregistreringsavgift av grunnlaget som er fastsatt etter [§ 9-1 første ledd](lov-2016-05-27-14-skatteforvaltningsloven.md).
-
-[§ 9-4 første ledd første punktum](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-Skattepliktige kan endre opplysninger i tidligere leverte skattemeldinger for formues- og inntektsskatt, svalbardskatt, petroleumsskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn og særavgifter unntatt dokumentavgift, engangsavgift på motorvogner mv., avgift på tunge kjøretøy og omregistreringsavgift ved levering av endringsmelding.
-
-[§ 10-8 første ledd](lov-2016-05-27-14-skatteforvaltningsloven.md) skal lyde:
-
-(1) Skattemyndighetene, tollmyndighetene, Statens vegvesen og politiet kan når som helst uten varsel kontrollere motorvogner for å påse at bestemmelsene om avgift på tunge kjøretøy og engangsavgift på motorvogner mv. og bruk av merket biodiesel og merket mineralolje blir overholdt.
+Fra det tidspunkt loven trer i kraft, gjøres følgende endringer i andre lover: – – –
 
 ## Fotnoter
 

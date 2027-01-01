@@ -6,8 +6,8 @@
 - **Departement:** Justis- og beredskapsdepartementet
 - **Kunngjort:** 2010-05-28 13:50
 - **I kraft fra:** 2014-07-01, 2013-09-13, 2013-09-27, 2016-01-01, 2018-05-06
-- **Siste endring i kraft:** 2026-10-01
-- **Sist endret ved:** lov 19.06.2026 nr. 49 fra 2026-10-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 19.06.2026 nr. 46 fra 2027-01-01, lov 19.06.2026 nr. 49 fra 2026-10-01
 - **Rettsområde:** Familie-, person- og barnerett > Personrett. Personvern; Forvaltnings- og kommunalrett > Statistikk. Registrering; Forvaltnings- og kommunalrett > Politi
 - **EU/EØS-henvisning:** Direktiv (EU) 2016/680
 - **Endrer:** lov 11.06.1971 nr. 52
@@ -58,13 +58,13 @@ Forvaltningsvirksomhet og etterretningsvirksomhet i Politiets sikkerhetstjeneste
 
 Loven gjelder for militærpolitiets behandling av opplysninger til politimessige formål.
 
-Loven gjelder elektronisk behandling av opplysninger, og manuell behandling av opplysninger når disse inngår eller skal inngå i et register.
+Loven gjelder elektronisk behandling av opplysninger, og manuell behandling av opplysninger når disse inngår eller skal inngå i et register. Loven gjelder også når opplysninger behandles for testing og utvikling av informasjonssystemer som skal brukes innenfor lovens virkeområde.
 
 For opplysninger om gjenstand gjelder [kapittel 4](lov-2010-05-28-16-politiregisterloven.md) og reglene om taushetsplikt i den grad opplysninger omfattes av [§ 23](lov-2010-05-28-16-politiregisterloven.md).
 
 Loven gjelder også for Svalbard, Jan Mayen og de norske bilandene, med de endringer som Kongen fastsetter av hensyn til de stedlige forhold.
 
-*Endret ved lover [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](https://lovdata.no/forskrift/2021-09-17-2775)), [18 feb 2022 nr. 6](https://lovdata.no/lov/2022-02-18-6) (i kraft 7 mars 2023 iflg. [res. 10 feb 2023 nr. 173](https://lovdata.no/forskrift/2023-02-10-173)), [28 april 2023 nr. 11](https://lovdata.no/lov/2023-04-28-11) (i kraft 1 sep 2023 iflg. [res. 28 april 2023 nr. 614](https://lovdata.no/forskrift/2023-04-28-614)). **Endres** ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
+*Endret ved lover [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](https://lovdata.no/forskrift/2021-09-17-2775)), [18 feb 2022 nr. 6](https://lovdata.no/lov/2022-02-18-6) (i kraft 7 mars 2023 iflg. [res. 10 feb 2023 nr. 173](https://lovdata.no/forskrift/2023-02-10-173)), [28 april 2023 nr. 11](https://lovdata.no/lov/2023-04-28-11) (i kraft 1 sep 2023 iflg. [res. 28 april 2023 nr. 614](https://lovdata.no/forskrift/2023-04-28-614)), [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
 
 ## Kapittel 2. Krav til behandlingen av opplysninger
 
@@ -434,10 +434,9 @@ Politiattest som er begrunnet i formål som nevnt i [§ 37](lov-2010-05-28-16-po
    c. bot for lovbrudd med øvre strafferamme på fengsel inntil 6 måneder,
    d. forenklet forelegg,
    e. overføring til behandling i konfliktråd, jf. [straffeprosessloven § 71 a](lov-1981-05-22-25-straffeprosessloven.md),
-   f. overføring til barnevernstjenesten,
-   g. dom med straffutmålingsfrafall,
-   h. tap av retten til å føre motorvogn mv., jf. [vegtrafikkloven § 24 a](lov-1965-06-18-4-vegtrafikkloven.md) annet ledd, [§ 33](lov-1965-06-18-4-vegtrafikkloven.md) nr. 1 og [2](lov-1965-06-18-4-vegtrafikkloven.md), og [§ 35](lov-1965-06-18-4-vegtrafikkloven.md) første ledd og tap av retten til å drive persontransport mot vederlag (kjøreseddel), jf. [yrkestransportloven § 37 f](https://lovdata.no/lov/2002-06-21-45/§37f) annet ledd, eller
-   i. inndragning.
+   f. dom med straffutmålingsfrafall,
+   g. tap av retten til å føre motorvogn mv., jf. [vegtrafikkloven § 24 a](lov-1965-06-18-4-vegtrafikkloven.md) annet ledd, [§ 33](lov-1965-06-18-4-vegtrafikkloven.md) nr. 1 og [2](lov-1965-06-18-4-vegtrafikkloven.md), og [§ 35](lov-1965-06-18-4-vegtrafikkloven.md) første ledd og tap av retten til å drive persontransport mot vederlag (kjøreseddel), jf. [yrkestransportloven § 37 f](https://lovdata.no/lov/2002-06-21-45/§37f) annet ledd, eller
+   h. inndragning.
 4. Er det i samme reaksjonsileggelse ilagt reaksjoner som er omhandlet både i nr. 2 og 3, kan den samlede reaksjonen angis i attesten.
 5. I ordinær politiattest skal det ikke oppgis reaksjoner som er ilagt ved dom avsagt eller forelegg vedtatt mer enn 3 år før utstedelsen, med mindre annet følger av nr. 6, 7 eller 8. Varig rettighetstap oppgis alltid.
 6. I ordinær politiattest skal det ikke oppgis dom på
@@ -453,7 +452,7 @@ Politiattest som er begrunnet i formål som nevnt i [§ 37](lov-2010-05-28-16-po
 8. Har en person flere dommer på ubetinget fengsel i 6 måneder eller mer, sikring, forvaring eller overføring til tvungent psykisk helsevern eller tvungen omsorg, tas alle dommene med i politiattesten, selv om bare en av dem skal oppgis etter tidsfristen i nr. 7.
 9. Kongen gir i forskrift nærmere regler om anmerkning av utenlandske reaksjoner og tiltak på politiattest.
 
-*Endret ved [lover 20 jan 2012 nr. 6](lov-2012-01-20-6-endringslov-til-straffeloven-mv.md) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 721](https://lovdata.no/forskrift/2014-06-13-721)), [22 apr 2016 nr. 3](https://lovdata.no/lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](https://lovdata.no/forskrift/2016-04-22-407)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](https://lovdata.no/forskrift/2021-06-11-1873)), [18 juni 2021 nr. 97](lov-2021-06-18-97-barnevernsloven.md) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](https://lovdata.no/forskrift/2022-10-14-1739)), [20 des 2023 nr. 110](lov-2023-12-20-110-endringslov-til-konfliktraadsloven-straffeloven-mv.md) (i kraft 1 sep 2024 iflg. [res. 24 mai 2024 nr. 811](https://lovdata.no/forskrift/2024-05-24-811)). **Endres** ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
+*Endret ved [lover 20 jan 2012 nr. 6](lov-2012-01-20-6-endringslov-til-straffeloven-mv.md) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 721](https://lovdata.no/forskrift/2014-06-13-721)), [22 apr 2016 nr. 3](https://lovdata.no/lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](https://lovdata.no/forskrift/2016-04-22-407)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](https://lovdata.no/forskrift/2021-06-11-1873)), [18 juni 2021 nr. 97](lov-2021-06-18-97-barnevernsloven.md) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](https://lovdata.no/forskrift/2022-10-14-1739)), [20 des 2023 nr. 110](lov-2023-12-20-110-endringslov-til-konfliktraadsloven-straffeloven-mv.md) (i kraft 1 sep 2024 iflg. [res. 24 mai 2024 nr. 811](https://lovdata.no/forskrift/2024-05-24-811)), [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
 
 ### § 41. Uttømmende og utvidet politiattest
 
@@ -678,7 +677,7 @@ Utenfor den enkelte straffesak kan opplysninger bare behandles av Politiets sikk
    c. er nødvendig for gjennomføring av båndlegging etter [politiloven § 17 g](lov-1995-08-04-53-politiloven.md),
 2. er nødvendig for tjenestens utarbeidelse av trusselvurderinger,
 3. er nødvendig for samarbeidet med andre lands politimyndigheter og sikkerhets- og etterretningstjenester,
-4. er nødvendig for personkontroll eller akkreditering med de begrensninger som følger av § 67,
+4. er nødvendig for personkontroll eller akkreditering med de begrensninger som følger av [§ 67](lov-2010-05-28-16-politiregisterloven.md),
 5. er nødvendig for å dokumentere hvilken overskuddsinformasjon som er gjort tilgjengelig for andre, eller
 6. er nødvendig for å utarbeide analyser og etterretningsvurderinger som nevnt i [politiloven § 17 a](lov-1995-08-04-53-politiloven.md).
 
@@ -698,13 +697,14 @@ Opplysninger som behandles etter første ledd, skal være sperret og kan bare br
 
 1. utarbeidelse av analyser og etterretningsvurderinger, jf. [politiloven § 17 a](lov-1995-08-04-53-politiloven.md)
 2. opprettelse av eller bruk i forebyggende sak, jf. [§ 64](lov-2010-05-28-16-politiregisterloven.md) tredje ledd nr. 1 bokstav a
-3. etterforskning av lovbrudd som nevnt i [politiloven § 17 b](lov-1995-08-04-53-politiloven.md), jf. [straffeprosessloven § 224](lov-1981-05-22-25-straffeprosessloven.md).
+3. etterforskning av lovbrudd som nevnt i [politiloven § 17 b](lov-1995-08-04-53-politiloven.md), jf. [straffeprosessloven 224](lov-1981-05-22-25-straffeprosessloven.md)
+4. testing og utvikling av informasjonssystemer som skal brukes til behandling av åpent tilgjengelig informasjon til etterretningsformål, jf. denne bestemmelsens første ledd.
 
 Opplysningene skal slettes senest etter 5 år. Sjefen for Politiets sikkerhetstjeneste eller den denne bemyndiger, kan beslutte at nærmere angitte opplysninger skal beholdes i ytterligere 5 år av gangen, men ikke lenger enn 15 år totalt, dersom opplysningene etter en konkret vurdering fremdeles er nødvendige for formål som nevnt i annet ledd nr. 1.
 
 Kongen gir i forskrift nærmere regler om behandling av opplysninger etter denne bestemmelsen, herunder om utlevering, utsatt sletting, tilgangsbegrensning og kontroll.
 
-*Tilføyd ved lov [28 april 2023 nr. 11](https://lovdata.no/lov/2023-04-28-11) (i kraft 1 juli 2025 iflg. [res. 6 juni 2025 nr. 961](https://lovdata.no/forskrift/2025-06-06-961)). **Endres** ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
+*Tilføyd ved lov [28 april 2023 nr. 11](https://lovdata.no/lov/2023-04-28-11) (i kraft 1 juli 2025 iflg. [res. 6 juni 2025 nr. 961](https://lovdata.no/forskrift/2025-06-06-961)), endret ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
 
 ### § 66. Informasjonsplikt, innsyn og forholdet til offentleglova
 
@@ -763,17 +763,18 @@ Kongen kan i forskrift gi nærmere regler til gjennomføring av denne lov, herun
 17. oppbevaring og bruk av sperrede opplysninger, jf. [§ 52](lov-2010-05-28-16-politiregisterloven.md),
 18. når skriftlig utlevering kan unntas, dersom dette antas å kunne misbrukes, jf. [§ 54](lov-2010-05-28-16-politiregisterloven.md),
 19. hvem som er klageorgan for avgjørelsene som er gjenstand for klage, jf. [§ 55](lov-2010-05-28-16-politiregisterloven.md), og nærmere regler om behandlingen av klager som gjelder brudd på taushetsplikten, jf. [§ 55](lov-2010-05-28-16-politiregisterloven.md) første ledd nr. 2,
-20. unntak fra [forvaltningsloven kapittel VI](lov-1967-02-10-forvaltningsloven.md) og saksbehandlingsregler i klagesaker, jf. § 55,
+20. unntak fra [forvaltningsloven kapittel VI](lov-1967-02-10-forvaltningsloven.md) og saksbehandlingsregler i klagesaker, jf. [§ 55](lov-2010-05-28-16-politiregisterloven.md),
 21. anvendelsen av behandlingsreglene i straffeprosessloven kapittel 31 i saker om erstatning som nevnt i [§ 56](lov-1981-05-22-25-straffeprosessloven.md) tredje ledd,
 22. adgang for Datatilsynet til å kreve gebyr for behandling av gjentatte eller åpenbart grunnløse begjæringer
-23. ansvarsfordelingen av tilsynsmyndighet etter § 58 mellom Datatilsynet og andre kontrollorganer, som har tilsynsmyndighet fastsatt i lov eller i forskrift gitt i medhold av lov,
+23. ansvarsfordelingen av tilsynsmyndighet etter [§ 58](lov-2010-05-28-16-politiregisterloven.md) mellom Datatilsynet og andre kontrollorganer, som har tilsynsmyndighet fastsatt i lov eller i forskrift gitt i medhold av lov,
 24. saksbehandlingsregler i forbindelse med kontroll etter [§§ 59](lov-2010-05-28-16-politiregisterloven.md) og [60](lov-2010-05-28-16-politiregisterloven.md),
 25. saksbehandling i båndleggingssaker utenfor straffesak,
-26. særregler for militærpolitiets behandling av opplysninger.
+26. særregler for militærpolitiets behandling av opplysninger,
+27. behandling av opplysninger i forbindelse med testing og utvikling av informasjonssystemer.
 
 Kongen kan videre i forskrift gi nærmere regler om behandling av opplysninger som følger av konvensjoner mv. som nevnt i [§ 22](lov-2010-05-28-16-politiregisterloven.md) annet ledd.
 
-*Endret ved [lover 21 juni 2013 nr. 82](https://lovdata.no/lov/2013-06-21-82) (ikr. 1 juli 2014 iflg. [res. 27 sep 2013 nr. 1132](https://lovdata.no/forskrift/2013-09-27-1132) som endret ved [res. 13 des 2013 nr. 1449](https://lovdata.no/forskrift/2013-12-13-1449)), [21 juni 2017 nr. 94](https://lovdata.no/lov/2017-06-21-94) (ikr. 6 mai 2018 iflg. [res. 27 apr 2018 nr. 642](https://lovdata.no/forskrift/2018-04-27-642)), [21 juni 2019 nr. 50](https://lovdata.no/lov/2019-06-21-50) (ikr. 1 juli 2019 iflg. [res. 21 juni 2019 nr. 779](https://lovdata.no/forskrift/2019-06-21-779)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](https://lovdata.no/forskrift/2021-06-11-1873)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](https://lovdata.no/forskrift/2021-09-17-2775)), [29 april 2022 nr. 26](https://lovdata.no/lov/2022-04-29-26) (i kraft 1 mai 2022 iflg. [res. 29 april 2022 nr. 639](https://lovdata.no/forskrift/2022-04-29-639)), [20 juni 2025 nr. 96](https://lovdata.no/lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](https://lovdata.no/forskrift/2025-12-12-2510)). **Endres** ved lov [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
+*Endret ved [lover 21 juni 2013 nr. 82](https://lovdata.no/lov/2013-06-21-82) (ikr. 1 juli 2014 iflg. [res. 27 sep 2013 nr. 1132](https://lovdata.no/forskrift/2013-09-27-1132) som endret ved [res. 13 des 2013 nr. 1449](https://lovdata.no/forskrift/2013-12-13-1449)), [21 juni 2017 nr. 94](https://lovdata.no/lov/2017-06-21-94) (ikr. 6 mai 2018 iflg. [res. 27 apr 2018 nr. 642](https://lovdata.no/forskrift/2018-04-27-642)), [21 juni 2019 nr. 50](https://lovdata.no/lov/2019-06-21-50) (ikr. 1 juli 2019 iflg. [res. 21 juni 2019 nr. 779](https://lovdata.no/forskrift/2019-06-21-779)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](https://lovdata.no/forskrift/2021-06-11-1873)), [11 juni 2021 nr. 72](https://lovdata.no/lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](https://lovdata.no/forskrift/2021-09-17-2775)), [29 april 2022 nr. 26](https://lovdata.no/lov/2022-04-29-26) (i kraft 1 mai 2022 iflg. [res. 29 april 2022 nr. 639](https://lovdata.no/forskrift/2022-04-29-639)), [20 juni 2025 nr. 96](https://lovdata.no/lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](https://lovdata.no/forskrift/2025-12-12-2510)), [19 juni 2026 nr. 46](lov-2026-06-19-46-endringslov-til-politiregisterloven-og-grenseloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](https://lovdata.no/forskrift/2026-12-18-3000)).*
 
 ## Kapittel 13. Sluttbestemmelser
 

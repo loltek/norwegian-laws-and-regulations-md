@@ -5,8 +5,8 @@
 - **DokumentID:** NL/lov/1997-06-13-44
 - **Departement:** Nærings- og fiskeridepartementet
 - **I kraft fra:** 1999-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** lov 20.06.2025 nr. 106 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** lov 18.12.2026 nr. 79 fra 2027-01-01
 - **Rettsområde:** Selskaper, fond og foreninger > Aksjeselskaper og allmennaksjeselskaper
 - **EU/EØS-henvisning:** EØS-avtalen artikkel 31 til 35, EØS-avtalen vedlegg XXII.
 - **Endrer:** lov 04.06.1976 nr. 59
@@ -968,7 +968,7 @@ En aksjeeier, et styremedlem eller daglig leder kan reise søksmål med påstand
 
 (2) Før avgjørelsen treffes, skal retten gi selskapet og i tilfelle den som granskingen ellers vil omfatte, anledning til å uttale seg.
 
-(3) Retten oppnevner én eller flere granskere. Det som er bestemt om revisor i [revisorloven § 8-1](lov-2020-11-20-128-revisorloven.md) til § 8-7 og [§ 10-1](lov-2020-11-20-128-revisorloven.md) første og tredje til femte ledd, samt annet ledd bokstav a, c og d, gjelder tilsvarende for granskere.
+(3) Retten oppnevner én eller flere granskere. Det som er bestemt om revisor i [revisorloven § 8-1](lov-2020-11-20-128-revisorloven.md) til [§ 8-7](lov-2020-11-20-128-revisorloven.md) og [§ 10-1](lov-2020-11-20-128-revisorloven.md) første og tredje til femte ledd, samt annet ledd bokstav a, c og d, gjelder tilsvarende for granskere.
 
 (4) Retten fastsetter godtgjørelse for granskerne ved kjennelse. Kostnadene ved granskingen bæres av selskapet. Retten bestemmer ved kjennelse om granskeren kan kreve at selskapet på forhånd skal deponere et passende beløp. Retten bestemmer i tilfelle også beløpets størrelse.
 
@@ -1193,11 +1193,11 @@ Godtgjørelse til styremedlemmer, varamedlemmer og observatører fastsettes av g
 
 #### § 6-18. Begjæring om gjelds- og konkursbehandling
 
-(1) Begjæring om gjeldsforhandling eller konkursbehandling for selskapet kan bare fremsettes av styret.
+(1) Begjæring om rekonstruksjonsforhandling eller konkursbehandling for selskapet kan bare fremsettes av styret.
 
 (2) Under konkursbehandling representerer styret selskapet som konkursskyldner.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 6-19. Styrets saksbehandling
 
@@ -1367,7 +1367,7 @@ Etter at valg av styremedlem eller tilsetting av daglig leder er registrert i Fo
 
 #### § 7-5 a. Møte mellom styret og revisor
 
-(1) Styret i selskaper som er mellomstore eller store foretak etter [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md), skal hvert år ha et møte med revisor uten at daglig leder eller andre fra den daglige ledelsen er til stede. Dersom et flertall av styrets medlemmer også inngår i selskapets daglige ledelse skal likevel hele styret delta i møtet, med unntak av daglig leder.
+(1) Styret i selskaper som ikke er små foretak etter [regnskapsloven](lov-1998-07-17-56-regnskapsloven.md), skal hvert år ha et møte med revisor uten at daglig leder eller andre fra den daglige ledelsen er til stede. Dersom et flertall av styrets medlemmer også inngår i selskapets daglige ledelse skal likevel hele styret delta i møtet, med unntak av daglig leder.
 
 (2) Formålet med møtet skal være at styret og revisor drøfter sentrale regnskapsmessige forhold og andre forhold som revisor mener styret bør informeres om, herunder regnskapsmessige forhold der revisor ser vesentlige svakheter og mangler ved de vurderingene den daglige ledelsen har gjort.
 
@@ -1378,7 +1378,7 @@ Etter at valg av styremedlem eller tilsetting av daglig leder er registrert i Fo
 
 (4) Møtet skal gjennomføres som et fysisk eller elektronisk møte. Revisor deltar i møtet på samme måte som styremedlemmene. Dersom møtet avholdes som et fysisk møte, kan revisor delta elektronisk om dette godkjennes av styremedlemmene.
 
-*Tilføyd ved lov [20 nov 2020 nr. 128](lov-2020-11-20-128-revisorloven.md) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](https://lovdata.no/forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
+*Tilføyd ved lov [20 nov 2020 nr. 128](lov-2020-11-20-128-revisorloven.md) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](https://lovdata.no/forskrift/2020-11-20-2420)), endret ved lover [21 juni 2024 nr. 42](lov-2024-06-21-42-endringslov-til-regnskapsloven-mv.md) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](https://lovdata.no/forskrift/2024-10-11-2454)), [18 des 2026 nr. 79](lov-2026-12-18-79-endringslov-til-regnskapsloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](https://lovdata.no/forskrift/2026-12-18-2979)).*
 
 ### II. Unntak fra revisjonsplikten
 
@@ -2380,7 +2380,7 @@ Når generalforsamlingens beslutning kjennes ugyldig, hefter selskapet solidaris
 
 #### § 13-25. Fusjon over landegrensene
 
-Ved fusjon mellom ett eller flere aksjeselskaper og ett eller flere utenlandske selskaper med begrenset ansvar som har sitt registrerte forretningskontor eller sitt hovedkontor i en annen EØS-stat, og som er underlagt lovgivningen i en annen EØS-stat enn Norge, gjelder bestemmelsene i §§ 13-25 til 13-36 i [lov om allmennaksjeselskaper](lov-1997-06-13-45-allmennaksjeloven.md) tilsvarende. Et aksjeselskap kan bare fusjoneres med et utenlandsk selskap etter første punktum som har en selskapsform som etter sin stats selskapslovgivning svarer til aksjeselskap eller allmennaksjeselskap.
+Ved fusjon mellom ett eller flere aksjeselskaper og ett eller flere utenlandske selskaper med begrenset ansvar som har sitt registrerte forretningskontor eller sitt hovedkontor i en annen EØS-stat, og som er underlagt lovgivningen i en annen EØS-stat enn Norge, gjelder bestemmelsene i [§§ 13-25](lov-1997-06-13-45-allmennaksjeloven.md) til [13-36](lov-1997-06-13-45-allmennaksjeloven.md) i [lov om allmennaksjeselskaper](lov-1997-06-13-45-allmennaksjeloven.md) tilsvarende. Et aksjeselskap kan bare fusjoneres med et utenlandsk selskap etter første punktum som har en selskapsform som etter sin stats selskapslovgivning svarer til aksjeselskap eller allmennaksjeselskap.
 
 *Tilføyd ved lov [21 des 2007 nr. 129](https://lovdata.no/lov/2007-12-21-129).*
 
@@ -2653,11 +2653,11 @@ Det som måtte tilfalle selskapet av beløp som er avsatt etter [§ 16-9](lov-19
 
 (2) Styret skal gis anledning til å uttale seg før avgjørelsen treffes. Foretaksregisteret skal gi tingretten melding om at fristen etter første ledd nr 1 er utløpt.
 
-(3) Har retten overtatt avviklingen, skal den videre avvikling skje etter reglene i [§ 16-18](lov-1997-06-13-44-aksjeloven.md). Rettens kjennelse har virkning som en kjennelse om konkursåpning etter [konkursloven kapittel VIII](lov-1984-06-08-58-konkursloven.md).
+(3) Har retten overtatt avviklingen, skal den videre avvikling skje etter reglene i [§ 16-18](lov-1997-06-13-44-aksjeloven.md). Rettens kjennelse har virkning som en kjennelse om konkursåpning etter [konkursloven kapittel XI](lov-1984-06-08-58-konkursloven.md).
 
-(4) Er selskapet oppløst på grunn av bestemmelsene i lov eller vedtekter, kan boet bare leveres tilbake til selskapet etter [konkursloven § 136](lov-1984-06-08-58-konkursloven.md) dersom oppløsningsgrunnen ikke lenger er til stede. § 16-13 annet ledd gjelder tilsvarende.
+(4) Er selskapet oppløst på grunn av bestemmelsene i lov eller vedtekter, kan boet bare leveres tilbake til selskapet etter [konkursloven § 136](lov-1984-06-08-58-konkursloven.md) dersom oppløsningsgrunnen ikke lenger er til stede. [§ 16-13](lov-1997-06-13-44-aksjeloven.md) annet ledd gjelder tilsvarende.
 
-*Endret ved lover [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [14 des 2018 nr. 95](https://lovdata.no/lov/2018-12-14-95) (ikr. 1 mars 2019 iflg. [res. 14 des 2018 nr. 1922](https://lovdata.no/forskrift/2018-12-14-1922)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [14 des 2018 nr. 95](https://lovdata.no/lov/2018-12-14-95) (ikr. 1 mars 2019 iflg. [res. 14 des 2018 nr. 1922](https://lovdata.no/forskrift/2018-12-14-1922)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### II. Oppløsning og avvikling etter kjennelse fra tingretten
 
@@ -2690,11 +2690,11 @@ Det som måtte tilfalle selskapet av beløp som er avsatt etter [§ 16-9](lov-19
 
 (1) Er varsel til selskapet kunngjort etter [§ 16-16](lov-1997-06-13-44-aksjeloven.md) annet ledd og selskapet har oversittet fristen i kunngjøringen, skal Foretaksregisteret eller Regnskapsregisteret varsle tingretten om dette.
 
-(2) Retten skal uten ytterligere varsel ved kjennelse beslutte selskapet oppløst etter [§ 16-15](lov-1997-06-13-44-aksjeloven.md), med mindre beslutning om oppløsning allerede er truffet av generalforsamlingen. Kjennelsen har virkning som kjennelse om konkursåpning etter [konkursloven kapittel VIII](lov-1984-06-08-58-konkursloven.md).
+(2) Retten skal uten ytterligere varsel ved kjennelse beslutte selskapet oppløst etter [§ 16-15](lov-1997-06-13-44-aksjeloven.md), med mindre beslutning om oppløsning allerede er truffet av generalforsamlingen. Kjennelsen har virkning som kjennelse om konkursåpning etter [konkursloven kapittel XI](lov-1984-06-08-58-konkursloven.md).
 
 (3) Dersom vesentlige samfunnsmessige hensyn tilsier det, kan Kongen av eget tiltak treffe vedtak om at selskapet tillates å drive videre, og at saken likevel ikke skal oversendes tingretten for tvangsoppløsning, men at selskapet skal gis en ytterligere frist før tvangsoppløsning gjennomføres. Kongen skal treffe vedtak om at selskapet i så fall skal betale en løpende tvangsmulkt til staten fra en frist som fastsettes og frem til forholdet er rettet.
 
-*Endret ved lover [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [15 des 2006 nr. 88](https://lovdata.no/lov/2006-12-15-88) (ikr. 9 feb 2007 iflg. [res. 9 feb 2007 nr. 154](https://lovdata.no/forskrift/2007-02-09-154)), [24 juni 2011 nr. 33](https://lovdata.no/lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](https://lovdata.no/forskrift/2011-06-24-647)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [15 des 2006 nr. 88](https://lovdata.no/lov/2006-12-15-88) (ikr. 9 feb 2007 iflg. [res. 9 feb 2007 nr. 154](https://lovdata.no/forskrift/2007-02-09-154)), [24 juni 2011 nr. 33](https://lovdata.no/lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](https://lovdata.no/forskrift/2011-06-24-647)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 #### § 16-18. Avvikling av selskapet
 
@@ -2712,9 +2712,9 @@ Det som måtte tilfalle selskapet av beløp som er avsatt etter [§ 16-9](lov-19
 
 (2) Når selskapet har nedlagt påstand om det, kan dommen i stedet gå ut på at aksjeeierens aksjer skal innløses av selskapet. Innløsningssummen fastsettes i dommen under hensyn til selskapets økonomiske stilling og muligheter. Er innløsningen ikke gjennomført innen den frist som følger av dommen, og dette ikke skyldes aksjeeierens forhold, kan aksjeeieren kreve at tingretten ved kjennelse beslutter selskapet oppløst.
 
-(3) Går dommen ut på oppløsning av selskapet, gjelder [§ 16-18](lov-1997-06-13-44-aksjeloven.md) tilsvarende. Dommen har virkning som en kjennelse om konkursåpning etter [konkursloven kapittel VIII](lov-1984-06-08-58-konkursloven.md).
+(3) Går dommen ut på oppløsning av selskapet, gjelder [§ 16-18](lov-1997-06-13-44-aksjeloven.md) tilsvarende. Dommen har virkning som en kjennelse om konkursåpning etter [konkursloven kapittel XI](lov-1984-06-08-58-konkursloven.md).
 
-*Endret ved lov [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)). **Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endret ved lover [30 aug 2002 nr. 67](https://lovdata.no/lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](https://lovdata.no/forskrift/2002-08-30-938)), [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ## Kapittel 17. Erstatning mv
 
@@ -2732,11 +2732,11 @@ Erstatningsansvar etter [§ 17-1](lov-1997-06-13-44-aksjeloven.md) kan lempes et
 
 ### § 17-3. Selskapets beslutning om å fremme krav
 
-(1) Generalforsamlingen avgjør om erstatningskrav på selskapets vegne mot dem som er nevnt i [§ 17-1](lov-1997-06-13-44-aksjeloven.md), skal fremmes. Er det åpnet gjeldsforhandling eller konkurs, gjelder reglene i konkursloven.
+(1) Generalforsamlingen avgjør om erstatningskrav på selskapets vegne mot dem som er nevnt i [§ 17-1](lov-1997-06-13-44-aksjeloven.md), skal fremmes. Er det åpnet rekonstruksjonsforhandling eller konkurs, gjelder reglene i konkursloven.
 
 (2) Første ledd gjelder tilsvarende for inngåelse av forhåndsavtale mellom selskapet og noen som er nevnt i [§ 17-1](lov-1997-06-13-44-aksjeloven.md) som regulerer eller begrenser deres erstatningsansvar.
 
-***Endres** ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
+*Endre ved lov [19 juni 2026 nr. 48](lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](https://lovdata.no/forskrift/2026-11-13-2341)).*
 
 ### § 17-4. Krav på selskapets vegne
 
