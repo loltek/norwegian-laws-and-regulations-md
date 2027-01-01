@@ -12,4 +12,4 @@
 - **Merknad:** Fastsatt ved kgl. res. 16. april 1999 med hjemmel i lov av 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. § 8. Fremmet av Finans- og tolldepartementet.
 - **Kilde:** <https://lovdata.no/DEL/forskrift/1999-04-16-389>
 
-Kongens myndighet etter [lov av 13. juni 1975 nr. 35](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) om skattlegging av undersjøiske petroleumsforekomster m.v. [§ 8](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) delegeres til Finans- og tolldepartementet.
+Kongens myndighet etter [lov av 13. juni 1975 nr. 35](https://lovdata.no/lov/1975-06-13-35) om skattlegging av undersjøiske petroleumsforekomster m.v. [§ 8](https://lovdata.no/lov/1975-06-13-35/§8) delegeres til Finans- og tolldepartementet.

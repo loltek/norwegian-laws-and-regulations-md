@@ -9,13 +9,13 @@
 - **Publisert i:** I 2016 hefte 11
 - **Kunngjort:** 2016-08-18 11:00
 - **I kraft fra:** 2017-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** forskrift 14.04.2026 nr. 617 fra 2026-07-01, forskrift 21.04.2026 nr. 623
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 06.12.2026 nr. 2703 fra 2027-01-01
 - **Rettsområde:** Anskaffelser, avtaler, bygg og entrepriser > Anskaffelser
 - **Endrer:** forskrift 07.04.2006 nr. 402
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-03-24 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 12. august 2016 med hjemmel i lov 17. juni 2016 nr. 73 om offentlige anskaffelser (anskaffelsesloven) § 2, § 5, § 7a, § 9 og § 16. EØS-henvisninger: EØS-avtalen vedlegg XVI nr. 2 (direktiv 2014/24/EU endret ved forordning (EU) 2019/1828, forordning (EU) 2021/1952 og forordning (EU) 2023/2495). Endret ved forskrifter 9 des 2016 nr. 1483, 20 des 2016 nr. 1744, 20 april 2017 nr. 484, 19 des 2017 nr. 2247, 4 april 2018 nr. 533, 12 feb 2020 nr. 128, 13 feb 2020 nr. 159 (i kraft 19 feb 2020), 18 mars 2022 nr. 442, 31 mars 2022 nr. 498, 1 aug 2023 nr. 1305 (i kraft 1 jan 2024), 29 aug 2023 nr. 1368 (i kraft 1 jan 2024), 14 mars 2024 nr. 449, 21 mars 2024 nr. 572, 21 april 2026 nr. 623, 14 april 2026 nr. 617 (i kraft 1 juli 2026, endring endret ved forskrift 30 april 2026 nr. 713). Endres ved forskrift 6 des 2026 nr. 2703 (i kraft 1 jan 2027). Rettelser: 11.11.2016 (§ 24-4 annet ledd), 24.03.2022 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 12. august 2016 med hjemmel i lov 17. juni 2016 nr. 73 om offentlige anskaffelser (anskaffelsesloven) § 2, § 5, § 7a, § 9 og § 16. EØS-henvisninger: EØS-avtalen vedlegg XVI nr. 2 (direktiv 2014/24/EU endret ved forordning (EU) 2019/1828, forordning (EU) 2021/1952 og forordning (EU) 2023/2495). Endret ved forskrifter 9 des 2016 nr. 1483, 20 des 2016 nr. 1744, 20 april 2017 nr. 484, 19 des 2017 nr. 2247, 4 april 2018 nr. 533, 12 feb 2020 nr. 128, 13 feb 2020 nr. 159 (i kraft 19 feb 2020), 18 mars 2022 nr. 442, 31 mars 2022 nr. 498, 1 aug 2023 nr. 1305 (i kraft 1 jan 2024), 29 aug 2023 nr. 1368 (i kraft 1 jan 2024), 14 mars 2024 nr. 449, 21 mars 2024 nr. 572, 21 april 2026 nr. 623, 14 april 2026 nr. 617 (i kraft 1 juli 2026, endring endret ved forskrift 30 april 2026 nr. 713), 6 des 2026 nr. 2703 (i kraft 1 jan 2027). Rettelser: 11.11.2016 (§ 24-4 annet ledd), 24.03.2022 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2016-08-12-974>
 
 ## Del I. Alminnelige bestemmelser
@@ -870,10 +870,10 @@ b. anskaffelsen gjelder ytelser som bare en bestemt leverandør kan levere fordi
 c. oppdragsgiveren skal inngå en varekontrakt om tilleggsleveranser med den opprinnelige leverandøren. Tilleggsleveransene skal være beregnet på enten delvis å erstatte leveranser eller installasjoner eller å utvide eksisterende leveranser eller installasjoner. Dette gjelder bare når et skifte av leverandør ville tvinge oppdragsgiveren til å anskaffe varer med tekniske egenskaper som er uforenlige med de opprinnelige leveransene eller installasjonene, eller som ville gjøre drift og vedlikehold uforholdsmessig teknisk vanskelig. Varigheten av den opprinnelige kontrakten og kontrakten om tilleggsleveransene skal normalt ikke overstige tre år;
 d. oppdragsgiveren skal inngå en kontrakt om nye tjenester eller bygge- og anleggsarbeider som er en gjentakelse av lignende tjenester eller bygge- og anleggsarbeider som er utført i forbindelse med en tidligere kontrakt mellom oppdragsgiveren og den samme leverandøren. Dette gjelder bare når den tidligere kontrakten er inngått etter en konkurranse som er kunngjort etter [§ 21-2](for-2016-08-12-974-anskaffelsesforskriften.md) og de nye tjenestene eller bygge- og anleggsarbeidene er i samsvar med det prosjektet som denne kontrakten gjaldt. Oppdragsgiveren skal i anskaffelsesdokumentene for den opprinnelige konkurransen angi omfanget av slike nye tjenester eller bygge- og anleggsarbeider, vilkårene for å inngå en ny kontrakt om disse ytelsene, og at oppdragsgiveren forbeholder seg retten til å inngå kontrakten uten konkurranse. Oppdragsgiveren skal inkludere den anslåtte verdien av de nye tjenestene eller bygge- og anleggsarbeidene i beregningen av verdien av den opprinnelige kontrakten. Oppdragsgiveren kan inngå en slik kontrakt inntil tre år etter at den opprinnelige kontrakten ble inngått;
 e. anskaffelsen gjelder varer som noteres og kjøpes på en varebørs;
-f. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en gjeldsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
+f. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en rekonstruksjonsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
 g. oppdragsgiveren skal inngå en tjenestekontrakt med vinneren av en plan- og designkonkurranse.
 
-***Endres** ved forskrift [6 des 2026 nr. 2703](for-2026-12-06-2703-endr-i-anskaffelsesforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [6 des 2026 nr. 2703](for-2026-12-06-2703-endr-i-anskaffelsesforskriften.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 14. Konkurransegrunnlag
 

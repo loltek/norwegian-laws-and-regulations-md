@@ -13,7 +13,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter](../lover/lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md) betales avgift til statskassen ved første gangs registrering av motorvogner i Statens vegvesens Kjøretøyregister. Videre skal det betales avgift når
+Fra 1. januar 2026 skal det i henhold til [lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter](https://lovdata.no/lov/1959-06-19-2) betales avgift til statskassen ved første gangs registrering av motorvogner i Statens vegvesens Kjøretøyregister. Videre skal det betales avgift når
 
 a. betingelsene for avgiftsfrihet eller avgiftsnedsettelse ved første gangs registrering ikke lenger er oppfylt
 b. motorvogn som ikke tidligere er registrert her i landet urettmessig tas i bruk uten registrering

@@ -8,26 +8,26 @@
 - **Hjemmel:** lov 01.06.2018 nr. 24/§5-2; lov 01.06.2018 nr. 24/§8-1; lov 01.06.2018 nr. 24/§8-3; lov 01.06.2018 nr. 24/§8-4; lov 01.06.2018 nr. 24/§8-5; lov 01.06.2018 nr. 24/§8-6; lov 01.06.2018 nr. 24/§8-7; lov 01.06.2018 nr. 24/§8-9; lov 01.06.2018 nr. 24/§8-12; lov 01.06.2018 nr. 24/§8-14; lov 01.06.2018 nr. 24/§8-15; lov 01.06.2018 nr. 24/§8-16; lov 01.06.2018 nr. 24/§9-3; lov 04.12.1992 nr. 126/§12; lov 20.06.2025 nr. 96/§24
 - **Kunngjort:** 2018-12-20 15:50
 - **I kraft fra:** 2019-01-01
-- **Siste endring i kraft:** 2025-06-20
-- **Sist endret ved:** forskrift 20.06.2025 nr. 1133
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 16.10.2026 nr. 2069 fra 2027-01-01
 - **Endrer:** forskrift 29.06.2001 nr. 722
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 20. desember 2018 med hjemmel i lov 1. juni 2018 nr. 24 om nasjonal sikkerhet (sikkerhetsloven) § 5-2, § 8-1, § 8-3, § 8-4, § 8-5, § 8-6, § 8-7, § 8-9, § 8-12, § 8-14, § 8-15, § 8-16 og § 9-3 og lov 4. desember 1992 nr. 126 om arkiv § 12. Fremmet av Forsvarsdepartementet. Tilføyd hjemmel: Lov 20 juni 2025 nr. 96 om dokumentasjon og arkiv (arkivlova) § 24. Endret ved forskrifter 3 mai 2019 nr. 560 (departementsendring), 20 juni 2025 nr. 1133. Endres ved forskrift 16 okt 2026 nr. 2069 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 20. desember 2018 med hjemmel i lov 1. juni 2018 nr. 24 om nasjonal sikkerhet (sikkerhetsloven) § 5-2, § 8-1, § 8-3, § 8-4, § 8-5, § 8-6, § 8-7, § 8-9, § 8-12, § 8-14, § 8-15, § 8-16 og § 9-3 og lov 4. desember 1992 nr. 126 om arkiv § 12. Fremmet av Forsvarsdepartementet. Tilføyd hjemmel: Lov 20 juni 2025 nr. 96 om dokumentasjon og arkiv (arkivlova) § 24. Endret ved forskrifter 3 mai 2019 nr. 560 (departementsendring), 20 juni 2025 nr. 1133, 16 okt 2026 nr. 2069 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2018-12-20-2054>
 
 ## Kapittel 1. Generelle bestemmelser om sikkerhetsklarering og adgangsklarering
 
-### § 1. Klareringsmyndighet
+### § 1. Forvaltningsorganer med klareringsmyndighet
 
-Forsvaret klarerer nødvendige personer i forsvarssektoren. Sivil klareringsmyndighet klarerer nødvendige personer i sivil sektor. Etterretningstjenesten og Politiets sikkerhetstjeneste klarerer personer i eller tilknyttet egen virksomhet.
+Det sentrale klareringsdirektoratet klarerer nødvendige personer i forsvarssektoren og i sivile sektorer. Etterretningstjenesten og Politiets sikkerhetstjeneste klarerer personer i eller tilknyttet egen virksomhet.
 
 Klareringsmyndighetene kan avtale hvem av dem som skal være klareringsmyndighet i enkeltsaker og for grupper av personer.
 
-Er det tvil om hvem som er rett klareringsmyndighet, fastsetter Nasjonal sikkerhetsmyndighet hvilken klareringsmyndighet som skal behandle saken.
+Er det tvil om hvem som er rett klareringsmyndighet, fastsetter det sentrale klareringsdirektoratet hvilken klareringsmyndighet som skal behandle saken.
 
-De som utøver klareringsmyndighet, skal ha klarering for det høyeste klareringsnivået vedkommende kan klarere for.
+Personer som utøver klareringsmyndighet, skal minst ha klarering på samme nivå som klareringsanmodningene de behandler.
 
-*Endret ved forskrift [20 juni 2025 nr. 1133](https://lovdata.no/forskrift/2025-06-20-1133). **Endres** ved forskrift [16 okt 2026 nr. 2069](for-2026-10-16-2069-endr-i-klareringsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 juni 2025 nr. 1133](https://lovdata.no/forskrift/2025-06-20-1133), [16 okt 2026 nr. 2069](for-2026-10-16-2069-endr-i-klareringsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 2. Definisjoner
 
@@ -389,7 +389,7 @@ Kravet om klarering gjelder meddommere, administrativt ansatte, prosessfullmekti
 
 Enkeltstående rettergangsskritt i straffesaker hvor det kan bli gitt sikkerhetsgradert informasjon, skal bare foretas ved domstoler som høyesterettsjustitiarius utpeker. Før justitiarius fatter sin avgjørelse, skal uttalelse innhentes fra riksadvokaten.
 
-### § 43. Anvendelse av [sikkerhetsloven § 3-1](../lover/lov-2018-06-01-24-sikkerhetsloven.md), [§ 3-4](../lover/lov-2018-06-01-24-sikkerhetsloven.md) og [§ 3-6](../lover/lov-2018-06-01-24-sikkerhetsloven.md)
+### § 43. Anvendelse av sikkerhetsloven § 3-1, § 3-4 og § 3-6
 
 [Sikkerhetsloven § 3-1](../lover/lov-2018-06-01-24-sikkerhetsloven.md), [§ 3-4](../lover/lov-2018-06-01-24-sikkerhetsloven.md) og [§ 3-6](../lover/lov-2018-06-01-24-sikkerhetsloven.md) gjelder ikke i saker om autorisasjon og klarering for domstolene.
 

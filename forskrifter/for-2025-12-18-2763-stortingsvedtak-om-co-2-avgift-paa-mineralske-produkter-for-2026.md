@@ -16,7 +16,7 @@
 
 ### § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales CO2-avgift til statskassen ved innførsel og innenlandsk produksjon av følgende mineralske produkter med følgende beløp:
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales CO2-avgift til statskassen ved innførsel og innenlandsk produksjon av følgende mineralske produkter med følgende beløp:
 
 a. Mineralolje (generell sats): kr 4,42 per liter.
 

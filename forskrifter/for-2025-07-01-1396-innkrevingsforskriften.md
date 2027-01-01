@@ -7,10 +7,10 @@
 - **Etat:** Skattedirektoratet
 - **Hjemmel:** lov 25.04.2025 nr. 12/§2; lov 25.04.2025 nr. 12/§3; lov 25.04.2025 nr. 12/§11; lov 25.04.2025 nr. 12/§14; lov 25.04.2025 nr. 12/§15; lov 25.04.2025 nr. 12/§16; lov 25.04.2025 nr. 12/§21; lov 25.04.2025 nr. 12/§23; lov 25.04.2025 nr. 12/§25; lov 25.04.2025 nr. 12/§26; lov 25.04.2025 nr. 12/§27; lov 25.04.2025 nr. 12/§31; lov 25.04.2025 nr. 12/§34; lov 25.04.2025 nr. 12/§36; lov 25.04.2025 nr. 12/§40; forskrift 12.06.2025 nr. 1053
 - **Kunngjort:** 2025-07-02 14:25
-- **I kraft fra:** 2026-01-01, 2027-01-01
-- **Siste endring i kraft:** 2026-12-15
-- **Sist endret ved:** forskrift 15.12.2026 nr. 2811
-- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595, 2 des 2026 nr. 2620 (i kraft 1 des 2026), 15 des 2026 nr. 2811. Endres ved forskrift 1 des 2026 nr. 2595 (i kraft 1 jan 2027, endringen endret ved forskrift 17 des 2026 nr. 2993.).
+- **I kraft fra:** 2026-01-01, 2027-01-01, 2027-04-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3103 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Skattedirektoratet 1. juli 2025 med hjemmel i lov 25. april 2025 nr. 12 om innkreving av statlige krav mv. (innkrevingsloven) §§ 2, 3, 11, 14, 15, 16, 21, 23, 25, 26, 27, 31, 34, 36 og 40 og delegeringsvedtak 12. juni 2025 nr. 1053. Endret ved forskrifter 11 des 2025 nr. 2494 (i kraft 1 jan 2026), 24 feb 2026 nr. 274, 24 aug 2026 nr. 1662, 19 nov 2026 nr. 2433, 1 des 2026 nr. 2595, 2 des 2026 nr. 2620 (i kraft 1 des 2026), 15 des 2026 nr. 2811, 1 des 2026 nr. 2595 (i kraft 1 jan 2027, endringen endret ved forskrift 17 des 2026 nr. 2993), 21 des 2026 nr. 3103 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-07-01-1396>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -183,10 +183,10 @@ Innkrevingsmyndigheten krever inn
 
 - avgift med hjemmel i [el-tilsynsloven](../lover/lov-1929-05-24-4-el-tilsynsloven.md)
 - finanstilsynsavgift ilagt av Finanstilsynet med hjemmel i [finanstilsynsloven](../lover/lov-2024-06-21-41-finanstilsynsloven.md)
-- årsavgift og tilleggsavgift med hjemmel i [motorkjøretøy- og båtavgiftsloven § 1](../lover/lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md)
+- årsavgift og tilleggsavgift med hjemmel i [motorkjøretøy- og båtavgiftsloven § 1](https://lovdata.no/lov/1959-06-19-2/§1)
 - gebyr og tilleggsavgift med hjemmel i [vegtrafikkloven](../lover/lov-1965-06-18-4-vegtrafikkloven.md)
 - avgift med hjemmel i [lov 21. mai 1971 nr. 47 om brannfarlige varer samt væsker og gasser under trykk § 43](../lover/lov-1971-05-21-47-brannfarligvareloven-svalbard.md)
-- dokumentavgift og tilleggsavgift med hjemmel i [dokumentavgiftsloven](../lover/lov-1975-12-12-59-dokumentavgiftsloven.md)
+- dokumentavgift og tilleggsavgift med hjemmel i [særavgiftsloven](../lover/lov-2026-06-19-41-saeravgiftsloven.md)
 - krav som nevnt i [rettsgebyrloven § 3 første ledd](../lover/lov-1982-12-17-86-rettsgebyrloven.md)
 - tinglysningsgebyr med hjemmel i [tinglysingsloven § 12b](../lover/lov-1935-06-07-2-tinglysingsloven.md)
 - gebyr for grunnbokutskrifter med hjemmel i [forskrift om gebyr for tinglysing, registrering eller anmerkning i grunnboken og kraftledningsregisteret § 5](for-2013-12-18-1634-forskrift-om-gebyr-for-tinglysing-mv.md)
@@ -211,7 +211,7 @@ Innkrevingsmyndigheten krever inn
 - forsinkelsesgebyr ilagt med hjemmel i [aksjeloven av 1976](https://lovdata.no/lov/1976-06-04-59)
 - gebyr for etterkontroll av deaktiverte våpen og gebyr for våpentillatelser med hjemmel i [våpenlova § 37](https://lovdata.no/lov/2018-04-20-7/§37), jf. [våpenforskrifta § 12-2](for-2021-05-07-1452-vaapenforskrifta.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027, endring endret ved forskrift [17 des 2026 nr. 2993](https://lovdata.no/forskrift/2026-12-17-2993)).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027, endringen endret ved forskrift [17 des 2026 nr. 2993](https://lovdata.no/forskrift/2026-12-17-2993)).*
 
 #### § 2-8. Øvrige krav
 
@@ -426,6 +426,7 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](../lover/l
 - tilbakekreving etter feilaktig utbetaling etter [folketrygdloven § 22-15](../lover/lov-1997-02-28-19-folketrygdloven.md) fastsatt av Helfo
 - forsinkelsesgebyr med hjemmel i [aksjeloven av 1976](https://lovdata.no/lov/1976-06-04-59)
 - forsinkelsesgebyr med hjemmel i [regnskapsloven](../lover/lov-1998-07-17-56-regnskapsloven.md)
+- gebyr ved utlegg med hjemmel i [innkrevingsloven § 23 femte ledd](../lover/lov-2025-04-25-12-innkrevingsloven.md), jf. [innkrevingsforskriften § 23-1](for-2025-07-01-1396-innkrevingsforskriften.md)
 - inndragning ilagt i en offentlig straffesak
 - krav som kun avregnes etter [folketrygdloven § 22-16](../lover/lov-1997-02-28-19-folketrygdloven.md)
 - overtredelsesgebyr ilagt av Arbeidstilsynet med hjemmel i [arbeidsmiljøloven](../lover/lov-2005-06-17-62-arbeidsmiljoloven.md)
@@ -450,7 +451,7 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](../lover/l
 - tvangsmulkt med hjemmel i [vegtrafikkloven](../lover/lov-1965-06-18-4-vegtrafikkloven.md)
 - underholdsbidrag som påhviler noen etter [barnelova](https://lovdata.no/lov/1981-04-08-7), [ekteskapsloven](../lover/lov-1991-07-04-47-ekteskapsloven.md) eller [barnevernsloven](../lover/lov-2021-06-18-97-barnevernsloven.md).
 
-*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027, endring endret ved forskrift [17 des 2026 nr. 2993](https://lovdata.no/forskrift/2026-12-17-2993)).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](https://lovdata.no/forskrift/2026-02-24-274), [15 des 2026 nr. 2811](https://lovdata.no/forskrift/2026-12-15-2811), [1 des 2026 nr. 2595](for-2026-12-01-2595-endr-i-innkrevingsforskriften.md) (i kraft 1 jan 2027, endringen endret ved forskrift [17 des 2026 nr. 2993](https://lovdata.no/forskrift/2026-12-17-2993)).*
 
 #### § 15-2. Gebyr ved mislighold av underholdsbidrag
 
@@ -613,9 +614,11 @@ Innkrevingsmyndigheten kan beslutte at et utleggstrekk som er foretatt i en utbe
 
 #### § 36-1. Utøvelse av partsstilling
 
-(1) Innkrevingsmyndigheten utøver partsstillingen til staten og privat kreditor i saker for domstolene og de alminnelige namsmyndighetene om tvangsfullbyrdelse, avregning, motregning, konkurs, gjeldsforhandling, gjeldsordning, midlertidig sikring, dødsboskifte, tvangsakkord og rekonstruksjon.
+(1) Innkrevingsmyndigheten utøver partsstillingen til staten og privat kreditor i saker for domstolene og de alminnelige namsmyndighetene om tvangsfullbyrdelse, avregning, motregning, konkurs, gjeldsordning, midlertidig sikring, dødsboskifte, tvangsakkord og rekonstruksjon etter [konkursloven](../lover/lov-1984-06-08-58-konkursloven.md).
 
 (2) Innkrevingsmyndigheten utøver partsstillingen til staten ved søksmål for domstolene i forbindelse med innkrevingen, og kan herunder reise og ta imot søksmål.
+
+*Endret ved forskrift [21 des 2026 nr. 3103](https://lovdata.no/forskrift/2026-12-21-3103) (i kraft 1 jan 2027).*
 
 ## Kapittel 9. Sluttbestemmelser
 
@@ -623,10 +626,12 @@ Innkrevingsmyndigheten kan beslutte at et utleggstrekk som er foretatt i en utbe
 
 #### § 40-1. Ikrafttredelse
 
-Denne forskrift trer i kraft 1. januar 2026, med unntak for [§§ 16-1](for-2025-07-01-1396-innkrevingsforskriften.md) til [16-6](for-2025-07-01-1396-innkrevingsforskriften.md), [21-1](for-2025-07-01-1396-innkrevingsforskriften.md), [21-2](for-2025-07-01-1396-innkrevingsforskriften.md), [23-1](for-2025-07-01-1396-innkrevingsforskriften.md), [25-2 andre ledd](for-2025-07-01-1396-innkrevingsforskriften.md), [26-1 andre ledd tredje punktum](for-2025-07-01-1396-innkrevingsforskriften.md) og [31-1](for-2025-07-01-1396-innkrevingsforskriften.md), hvor forskriften gjelder fra 1. januar 2027. [§§ 27-1](for-2025-07-01-1396-innkrevingsforskriften.md), [34-1](for-2025-07-01-1396-innkrevingsforskriften.md) og [34-2](for-2025-07-01-1396-innkrevingsforskriften.md) kommer gradvis til anvendelse samtidig med [innkrevingsloven §§ 27](../lover/lov-2025-04-25-12-innkrevingsloven.md) og [34](../lover/lov-2025-04-25-12-innkrevingsloven.md).
+Denne forskrift trer i kraft 1. januar 2026, med unntak for [§§ 16-1](for-2025-07-01-1396-innkrevingsforskriften.md) til [16-6](for-2025-07-01-1396-innkrevingsforskriften.md), [21-1](for-2025-07-01-1396-innkrevingsforskriften.md), [21-2](for-2025-07-01-1396-innkrevingsforskriften.md), [25-2 andre ledd](for-2025-07-01-1396-innkrevingsforskriften.md), [26-1 andre ledd tredje punktum](for-2025-07-01-1396-innkrevingsforskriften.md) og [31-1](for-2025-07-01-1396-innkrevingsforskriften.md), hvor forskriften gjelder fra 1. januar 2027, og [§ 23-1](for-2025-07-01-1396-innkrevingsforskriften.md) som gjelder fra 1. april 2027. [§§ 27-1](for-2025-07-01-1396-innkrevingsforskriften.md), [31-1](for-2025-07-01-1396-innkrevingsforskriften.md), [34-1](for-2025-07-01-1396-innkrevingsforskriften.md) og [34-2](for-2025-07-01-1396-innkrevingsforskriften.md) kommer gradvis til anvendelse samtidig med [innkrevingsloven §§ 27](../lover/lov-2025-04-25-12-innkrevingsloven.md), [31](../lover/lov-2025-04-25-12-innkrevingsloven.md) og [34](../lover/lov-2025-04-25-12-innkrevingsloven.md).
 
-*Endret ved forskrift [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [11 des 2025 nr. 2494](https://lovdata.no/forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [21 des 2026 nr. 3103](https://lovdata.no/forskrift/2026-12-21-3103) (i kraft 1 jan 2027).*
 
 #### § 40-2. Overgangsbestemmelse
 
-Frem til 1. januar 2027 kan Innkrevingsmyndigheten unnlate å fatte beslutning etter [innkrevingsloven § 26](../lover/lov-2025-04-25-12-innkrevingsloven.md) når den melder inn krav i trekket etter [innkrevingsforskriften § 27-1 første ledd](for-2025-07-01-1396-innkrevingsforskriften.md).
+Frem til 1. januar 2030 kan Innkrevingsmyndigheten dekke motkrav i en annen rekkefølge enn den som er angitt i forskriftens [§§ 16-1](for-2025-07-01-1396-innkrevingsforskriften.md) til [16-6](for-2025-07-01-1396-innkrevingsforskriften.md) i den utstrekning det er nødvendig på grunn av systemtekniske begrensninger. Innkrevingsmyndigheten må på forespørsel eller ved klage kunne dokumentere hvilken dekningsrekkefølge som er benyttet i en konkret sak, og hvorfor avviket var nødvendig.
+
+*Endret ved forskrift [21 des 2026 nr. 3103](https://lovdata.no/forskrift/2026-12-21-3103) (i kraft 1 jan 2027).*

@@ -8,11 +8,11 @@
 - **Hjemmel:** lov 20.06.1986 nr. 35/§6; forskrift 12.12.1986 nr. 2187/§1
 - **Publisert i:** I 2000 2771
 - **I kraft fra:** 2000-12-08
-- **Siste endring i kraft:** 2023-03-17
-- **Sist endret ved:** forskrift 17.03.2023 nr. 538
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 04.12.2026 nr. 2873 fra 2027-01-01
 - **Endrer:** forskrift 25.10.1994 nr. 995
 - **Gjelder for:** Norge
-- **Merknad:** Fastsatt av Mesterbrevnemnda 8. desember 2000 med hjemmel i lov av 20. juni 1986 nr. 35 om mesterbrev i håndverk og annen næring § 6 jf. forskrift av 12. desember 1986 nr. 2187 til mesterbrevloven § 1 første ledd. Endret ved forskrift 17 mars 2023 nr. 538. Endres ved forskrift 4 des 2026 nr. 2873 (i kraft 1 jan 2027).
+- **Merknad:** Fastsatt av Mesterbrevnemnda 8. desember 2000 med hjemmel i lov av 20. juni 1986 nr. 35 om mesterbrev i håndverk og annen næring § 6 jf. forskrift av 12. desember 1986 nr. 2187 til mesterbrevloven § 1 første ledd. Endret ved forskrifter 17 mars 2023 nr. 538, 4 des 2026 nr. 2873 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2000-12-08-1280>
 
 ## § 1.
@@ -21,16 +21,14 @@ Mesterbrevnemnda fastsetter i hvilke fag det kan utstedes mesterbrev.
 
 ## § 2.
 
-Vilkår for tildeling av Mesterbrev skal i alminnelighet være at søkeren:
+Vilkår for tildeling av Mesterbrev skal i alminnelighet være at søkeren
 
-a. er myndig og fast bosatt i riket. Vilkåret om å være fast bosatt i riket gjelder ikke for statsborgere i stater som er parter i EØS-avtalen når de er bosatt i en slik stat,
-b. har avlagt svenneprøve/fagprøve i fag under mesterbrevordningen,
-c. har minst 6 års praksis i faget eller minst 2 års praksis i faget etter svenneprøve/fagprøve,
-d. har avlagt eksamen i fagets mesterprøve fastsatt av Mesterbrevnemnda.
+a. er myndig og fast bosatt i riket. Vilkåret om å være fast bosatt i riket gjelder ikke for statsborgere i stater som er parter i [EØS-avtalen](../lover/lov-1992-11-27-109-eos-loven.md) når de er bosatt i en slik stat
+b. har avlagt svenneprøve/fagprøve i fag under mesterbrevordningen
+c. har minst 6 års praksis i faget eller minst 2 års praksis i faget etter svenneprøve/fagprøve, jf. [forskrift 13. mars 2002 nr. 407 om vurdering av den praksis som godkjennes ved søknad om mesterbrev](for-2002-03-13-407-forskrift-om-praksis-ved-soknad-om-mesterbrev.md)
+d. fremlegger godkjent dokumentasjon for fullført opplæring eller utdanning med eksamenskarakteren D eller bedre i alle relevante fag, jf. [forskrift 4. desember 2026 nr. 2872 om dokumentasjon av opplæring eller utdanning i mesterfag (dokumentasjonsforskriften) § 4-1](for-2026-12-04-2872-dokumentasjonsforskriften.md) eller [§ 4-2](for-2026-12-04-2872-dokumentasjonsforskriften.md). I fag der det bare gis standpunktkarakter kan den legges til grunn. I særskilte tilfeller kan nemnda dispensere fra kravet, også der andre vurderingsskalaer er brukt.
 
-Mesterbrevnemnda kan også godta annen utdanning og praksis, samt likeverdig utdanning fra utlandet.
-
-***Endres** ved forskrift [4 des 2026 nr. 2873](for-2026-12-04-2873-forskrift-om-endring-i-forskrift-om-tildeling-av-mesterbrev.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [4 des 2026 nr. 2873](for-2026-12-04-2873-forskrift-om-endring-i-forskrift-om-tildeling-av-mesterbrev.md) (i kraft 1 jan 2027).*
 
 ## § 3.
 

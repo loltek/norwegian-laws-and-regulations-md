@@ -8,9 +8,11 @@
 - **Hjemmel:** lov 20.06.2025 nr. 99/§4; lov 20.06.2025 nr. 99/§14; lov 20.06.2025 nr. 99/§15; lov 20.06.2025 nr. 99/§16; lov 20.06.2025 nr. 99/§21
 - **Kunngjort:** 2025-08-25 14:00
 - **I kraft fra:** 2025-08-21
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 14.12.2026 nr. 2806 fra 2027-01-01
 - **Endrer:** forskrift 13.10.2006 nr. 1158
 - **Siste rettelse:** 2025-11-12 (tilføyd nordsamisk versjon)
-- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 21. august 2025 med hjemmel i lov 20. juni 2025 nr. 99 om folkehøgskoler (folkehøgskoleloven) §§ 4, 14, 15, 16 og 21. Endres ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027). Rettet 12.11.2025 (tilføyd nordsamisk versjon).
+- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 21. august 2025 med hjemmel i lov 20. juni 2025 nr. 99 om folkehøgskoler (folkehøgskoleloven) §§ 4, 14, 15, 16 og 21. Endret ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027). Rettet 12.11.2025 (tilføyd nordsamisk versjon).
 - **Kilde:** <https://lovdata.no/forskrift/2025-08-21-1693>
 
 ## Kapittel 1. Virkeområde og definisjoner
@@ -160,23 +162,30 @@ Skolene skal føre regnskap. Regnskapsføringen skal være i samsvar med reglene
 
 Skoler som eies av en fylkeskommune og som drives i henhold til [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md), kan føre regnskap etter bestemmelsene i [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md).
 
-Årsregnskapet skal inneholde en note som opplyser om inntekter fra offentlige finansieringskilder, fordelt på ulike typer kilder.
+Skolen skal i note til årsregnskapet gi særskilte opplysninger om:
+
+a. inntekter fra offentlige finansieringskilder, fordelt på ulike typer kilder
+b. opptjent egenkapital. Spesifiseringen skal vise opptjent egenkapital fra og med 1. januar 2021, fordelt på skolevirksomhet og frie midler. Skolen skal også oppgi opptjent egenkapital som ikke er spesifisert etter denne fordelingen.
 
 Skolen skal føre avdelingsregnskap hvor det skilles mellom virksomhet etter [folkehøgskoleloven](../lover/lov-2025-06-20-99-folkehogskoleloven.md), forskrifter gitt med hjemmel i loven og vilkår gitt i godkjenningen, og øvrig virksomhet. Dersom skolen driver øvrig virksomhet, skal skolen vise hvordan felleskostnadene er fordelt på avdelingene.
 
-Årsregnskap, årsberetning og revisors beretning skal uten oppfordring sendes departementet innen 1. juni året etter regnskapsåret. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap.
+Skolen skal hvert år innen en frist fastsatt av departementet, sende inn årsregnskap, årsberetning, revisjonsberetning og opplysninger som underbygger skolens regnskap til departementet. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap. Rapporteringen skal skje på et standardisert skjema fastsatt av departementet.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 16. Revisjon
 
-Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](../lover/lov-2020-11-20-128-revisorloven.md). Skoler som fører regnskap etter [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md), jf. [§ 15 andre ledd](../lover/lov-2018-06-22-83-kommuneloven.md), kan benytte revisor i tråd med [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md).
+Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](../lover/lov-2020-11-20-128-revisorloven.md). Skoler som fører regnskap etter [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md), jf. [§ 15 andre ledd](for-2025-08-21-1693-folkehogskoleforskriften.md), kan benytte revisor i tråd med [kommuneloven](../lover/lov-2018-06-22-83-kommuneloven.md).
 
 Revisor skal i tillegg til regnskapsrevisjon bekrefte elevtallet på skolen, herunder kontrollere om elevtallet er dokumentert i henhold til [§§ 12](for-2025-08-21-1693-folkehogskoleforskriften.md), [14](for-2025-08-21-1693-folkehogskoleforskriften.md) og [17](for-2025-08-21-1693-folkehogskoleforskriften.md). Bekreftelsen skal gis med standardtekst som departementet fastsetter.
 
-Styret skal gjøre revisor kjent med [folkehøgskoleloven](../lover/lov-2025-06-20-99-folkehogskoleloven.md), forskrift til folkehøgskoleloven og andre relevante dokumenter.
+Revisor skal sende revisors brev med påpekninger fra regnskapsrevisjonen til Utdanningsdirektoratet.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
+Dersom revisor sier fra seg revisjonsoppdraget for en skole som følge av at revisoren under sitt arbeid har påpekt vesentlige brudd på gjeldende lovkrav og den reviderte ikke iverksetter tiltak for å rette på forholdene, jf. [revisorloven § 9-6](../lover/lov-2020-11-20-128-revisorloven.md), skal revisor uten ugrunnet opphold varsle Utdanningsdirektoratet. Det skal begrunnes hvorfor revisor sier fra seg oppdraget.
+
+Styret skal gjøre revisor kjent med [folkehøgskoleloven](../lover/lov-2025-06-20-99-folkehogskoleloven.md), [forskrift til folkehøgskoleloven](for-2025-08-21-1693-folkehogskoleforskriften.md) og andre relevante dokumenter.
+
+*Endret ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 17. Folkehøgskolens kontroll
 

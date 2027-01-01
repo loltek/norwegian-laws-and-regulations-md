@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales avgift til statskassen ved innførsel og innenlandsk produksjon av hydrofluorkarboner (HFK) og perfluorkarboner (PFK), herunder gjenvunnet HFK og PFK. Avgift på HFK og PFK betales med kr 1,639 per kg multiplisert med den GWP-verdi (global warming potential) som den enkelte avgiftspliktige HFK- og PFK-gassen representerer.
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales avgift til statskassen ved innførsel og innenlandsk produksjon av hydrofluorkarboner (HFK) og perfluorkarboner (PFK), herunder gjenvunnet HFK og PFK. Avgift på HFK og PFK betales med kr 1,639 per kg multiplisert med den GWP-verdi (global warming potential) som den enkelte avgiftspliktige HFK- og PFK-gassen representerer.
 
 Avgiftsplikten omfatter alle blandinger av HFK og PFK, både innbyrdes blandinger og blandinger med andre stoffer, samt HFK og PFK som inngår som bestanddel i andre varer.
 

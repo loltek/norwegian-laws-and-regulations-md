@@ -12,4 +12,4 @@
 - **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 15. februar 2019 med hjemmel i forskrift 30. april 1993 nr. 316 om skattlegging av inntekt vunnet ved utvinning og rørledningstransport av petroleum § 16.
 - **Kilde:** <https://lovdata.no/forskrift/2019-02-15-121>
 
-For inntektsåret 2018 har Finansdepartementet beregnet rentesatsen til bruk ved fremføring av underskudd og overskytende friinntekt etter [petroleumsskatteloven § 3](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) bokstav c annet ledd første punktum og [§ 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) sjette ledd annet punktum til 0,9 prosent.
+For inntektsåret 2018 har Finansdepartementet beregnet rentesatsen til bruk ved fremføring av underskudd og overskytende friinntekt etter [petroleumsskatteloven § 3](https://lovdata.no/lov/1975-06-13-35/§3) bokstav c annet ledd første punktum og [§ 5](https://lovdata.no/lov/1975-06-13-35/§5) sjette ledd annet punktum til 0,9 prosent.

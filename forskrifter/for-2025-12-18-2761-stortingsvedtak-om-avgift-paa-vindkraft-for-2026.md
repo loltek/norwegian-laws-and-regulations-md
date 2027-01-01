@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales avgift til statskassen med 2,42 øre per kWh produsert elektrisk kraft fra landbaserte vindkraftverk.
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales avgift til statskassen med 2,42 øre per kWh produsert elektrisk kraft fra landbaserte vindkraftverk.
 
 Departementet kan gi forskrift om hva som omfattes av avgiftsplikten og om grunnlaget for avgiften.
 

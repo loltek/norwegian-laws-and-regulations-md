@@ -15,7 +15,7 @@
 
 ### § 1.
 
-I henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) skal det betales avgift til statskassen ved forbrenning av avfall med kr 848 per tonn CO2.
+I henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) skal det betales avgift til statskassen ved forbrenning av avfall med kr 848 per tonn CO2.
 
 Avgiften omfatter ikke utslipp ved forbrenning av avfall som ikke inneholder fossilt materiale.
 

@@ -36,4 +36,4 @@ Skattepliktige som fortsatt har dekning i regnskapet for tidligere beregnet avse
 
 Denne forskrift trer i kraft straks og gjelder første gang ved beregning av utbyttefradrag for inntektsåret 1982.
 
-Forskriften gis inntil videre bare anvendelse for skattepliktige etter [petroleumsskattelovens §§ 3](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) og [5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) første ledd.
+Forskriften gis inntil videre bare anvendelse for skattepliktige etter [petroleumsskattelovens §§ 3](https://lovdata.no/lov/1975-06-13-35/§3) og [5](https://lovdata.no/lov/1975-06-13-35/§5) første ledd.

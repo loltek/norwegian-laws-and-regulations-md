@@ -7,11 +7,11 @@
 - **Hjemmel:** lov 04.07.2003 nr. 84/§6a-1; lov 04.07.2003 nr. 84/§6a-2; lov 04.07.2003 nr. 84/§6a-3; lov 04.07.2003 nr. 84/§6a-6; lov 04.07.2003 nr. 84/§7-2c; lov 19.06.2009 nr. 95/§17; lov 19.06.2009 nr. 95/§18; lov 19.06.2009 nr. 95/§23; lov 19.06.2009 nr. 95/§25
 - **Kunngjort:** 2020-11-27 15:45
 - **I kraft fra:** 2021-01-01
-- **Siste endring i kraft:** 2026-05-18
-- **Sist endret ved:** forskrift 18.05.2026 nr. 832
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 14.12.2026 nr. 2806 fra 2027-01-01
 - **Endrer:** forskrift 01.09.2018 nr. 1294
 - **Siste rettelse:** 2022-07-14 (korttittel)
-- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 23. november 2020 med hjemmel i lov 4. juli 2003 nr. 84 om private skolar med rett til statstilskot (privatskolelova) § 6A-1, § 6A-2, § 6A-3, § 6A-6 og § 7-2c, og lov 19. juni 2009 nr. 95 om voksenopplæring (voksenopplæringsloven) § 17, § 18, § 23 og § 25. Endret ved forskrifter 29 juni 2022 nr. 1236 (bl.a. tittel), 2 aug 2022 nr. 1397, 27 juni 2023 nr. 1132 (i kraft 1 aug 2023), 20 des 2024 nr. 3331 (i kraft 1 jan 2025), 13 april 2026 nr. 590, 18 mai 2026 nr. 832. Endres ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027). Rettet 14.07.2022 (korttittel).
+- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 23. november 2020 med hjemmel i lov 4. juli 2003 nr. 84 om private skolar med rett til statstilskot (privatskolelova) § 6A-1, § 6A-2, § 6A-3, § 6A-6 og § 7-2c, og lov 19. juni 2009 nr. 95 om voksenopplæring (voksenopplæringsloven) § 17, § 18, § 23 og § 25. Endret ved forskrifter 29 juni 2022 nr. 1236 (bl.a. tittel), 2 aug 2022 nr. 1397, 27 juni 2023 nr. 1132 (i kraft 1 aug 2023), 20 des 2024 nr. 3331 (i kraft 1 jan 2025), 13 april 2026 nr. 590, 18 mai 2026 nr. 832, 14 des 2026 nr. 2806 (i kraft 1 jan 2027). Rettet 14.07.2022 (korttittel).
 - **Kilde:** <https://lovdata.no/forskrift/2020-11-23-2476>
 
 ## Kapittel 1. Virkeområde m.m.
@@ -244,8 +244,9 @@ b. skolepengesatsene. Skoler som ikke tar skolepenger, skal spesifisere dette.
 c. disponering av overskudd. Beregningen skal vise hvor mye skolen har disponert i forhold til totalt inntektsgrunnlag, både i kronebeløp og i prosent av inntektsgrunnlaget.
 d. handel med eierne til skolen eller deres nærstående. Spesifiseringen skal vise hvem skolen handler med, hva slags vare eller tjeneste som er kjøpt og totalbeløpene for de ulike varene og tjenestene. Skoler som ikke har hatt handel med eiere eller nærstående, skal spesifisere dette.
 e. tilleggsvirksomhet. Driver skolen tilleggsvirksomhet etter [§ 2-4](for-2020-11-23-2476-forskrift-til-privatskolelova-kapittel-6a.md) og [§ 7-1](for-2020-11-23-2476-forskrift-til-privatskolelova-kapittel-6a.md), skal det i note til årsregnskapet gi særskilte opplysninger om avdelingsvis fordeling av felleskostnader.
+f. opptjent egenkapital. Spesifiseringen skal vise opptjent egenkapital fra og med 1. januar 2017, fordelt på skolevirksomhet, tilleggsvirksomhet og frie midler. Skolen skal også oppgi opptjent egenkapital som ikke er spesifisert etter denne fordelingen.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 8-3. Krav til revisor og revisjon
 
@@ -257,11 +258,11 @@ Revisor skal bekrefte elevtallet på skolen, under dette kontrollere om elevtall
 
 Revisor skal sende revisors brev med påpekninger fra regnskapsrevisjonen til Utdanningsdirektoratet samtidig som brevet sendes til skolen.
 
-Hvis revisor sier fra seg revisjonsoppdraget for en skole som en følge av at revisoren har avdekket vesentlige brudd på lov og forskrifter, jf. [revisorloven § 7-1](https://lovdata.no/lov/1999-01-15-2/§7-1), skal revisor uten ugrunnet opphold varsle Utdanningsdirektoratet. Det skal begrunnes hvorfor revisor sier fra seg oppdraget.
+Dersom revisor sier fra seg revisjonsoppdraget for en skole som en følge av at revisoren under sitt arbeid har påpekt vesentlige brudd på gjeldende lovkrav og den reviderte ikke iverksetter tiltak for å rette på forholdene, jf. [revisorloven § 9-6](../lover/lov-2020-11-20-128-revisorloven.md), skal revisor uten ugrunnet opphold varsle Utdanningsdirektoratet. Det skal begrunnes hvorfor revisor sier fra seg oppdraget.
 
 Utdanningsdirektoratet kan også kreve andre bekreftelser eller opplysninger av revisor enn de som er nevnt i denne bestemmelsen.
 
-***Endres** ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [14 des 2026 nr. 2806](for-2026-12-14-2806-forskrift-om-endring-i-okonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel.md) (i kraft 1 jan 2027).*
 
 ### § 8-5. Skolen sin informasjonsplikt til revisor
 

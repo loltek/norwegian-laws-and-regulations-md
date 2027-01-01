@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter](../lover/lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md) betales avgift til statskassen ved omregistrering av nevnte, tidligere her i landet registrerte motorvogner, og tilhengere med følgende beløp:
+Fra 1. januar 2026 skal det i henhold til [lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter](https://lovdata.no/lov/1959-06-19-2) betales avgift til statskassen ved omregistrering av nevnte, tidligere her i landet registrerte motorvogner, og tilhengere med følgende beløp:
 
 |  |  | *Registreringsår* |  |  |
 | --- | --- | --- | --- | --- |

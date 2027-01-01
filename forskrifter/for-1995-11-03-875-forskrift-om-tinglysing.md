@@ -7,11 +7,11 @@
 - **Hjemmel:** lov 07.06.1935 nr. 2/§1; lov 07.06.1935 nr. 2/§4; lov 07.06.1935 nr. 2/§6; lov 07.06.1935 nr. 2/§7; lov 07.06.1935 nr. 2/§11; lov 07.06.1935 nr. 2/§17; lov 07.06.1935 nr. 2/§38; lov 17.12.1982 nr. 86/§3; lov 17.12.1982 nr. 86/§6; lov 06.06.2003 nr. 39/§6-1; lov 06.06.2003 nr. 39/§6-3; forskrift 09.12.2005 nr. 1439; forskrift 25.06.2010 nr. 944
 - **Publisert i:** I 1995 1420
 - **I kraft fra:** 1996-01-01
-- **Siste endring i kraft:** 2025-01-01
-- **Sist endret ved:** forskrift 17.12.2024 nr. 3182 fra 2025-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3212 fra 2027-01-01
 - **Endrer:** forskrift 04.12.1980 nr. 1; forskrift 29.06.1989 nr. 527
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Justis- og politidepartementet (nå Kommunal- og moderniseringsdepartementet) 3. november 1995 med hjemmel i lov 7. juni 1935 nr. 2 om tinglysing § 1, § 4, § 6, § 7, § 11, § 17 og § 38, lov 30. juni 1972 nr. 70 om bergverk § 63 og lov 9. juni 1978 nr. 48 om personregistre m.m. § 7 femte ledd. Tilføyd hjemmel: Lov 17. desember 1982 nr. 86 om rettsgebyr § 3 og § 6. Lov 6. juni 2003 nr. 39 om burettslag (burettslagslova) § 6-1 og § 6-3. Delegeringsvedtak 9. desember 2005 nr. 1439. Vedtak 25. juni 2010 nr. 944. Endret ved forskrifter 6 des 1999 nr. 1205, 18 juli 2001 nr. 845, 11 okt 2002 nr. 1094, 8 des 2003 nr. 1514, 12 des 2003 nr. 1544, 8 april 2005 nr. 294, 24 jan 2006 nr. 68 jf. 26 juni 2006 nr. 725, 21 des 2007 nr. 1607, 16 des 2009 nr. 1654, 22 des 2010 nr. 1820, 18 des 2013 nr. 1599, 18 des 2013 nr. 1634, 8 mars 2017 nr. 297, 27 feb 2019 nr. 158, 2 des 2019 nr. 1616, 13 nov 2020 nr. 2372 (i kraft 1 jan 2021), 17 des 2024 nr. 3182 (i kraft 1 jan 2025).
+- **Merknad:** Hjemmel: Fastsatt av Justis- og politidepartementet 3. november 1995 med hjemmel i lov 7. juni 1935 nr. 2 om tinglysing § 1, § 4, § 6, § 7, § 11, § 17 og § 38, lov 30. juni 1972 nr. 70 om bergverk § 63 og lov 9. juni 1978 nr. 48 om personregistre m.m. § 7 femte ledd. Tilføyd hjemmel: Lov 17. desember 1982 nr. 86 om rettsgebyr § 3 og § 6. Lov 6. juni 2003 nr. 39 om burettslag (burettslagslova) § 6-1 og § 6-3. Delegeringsvedtak 9. desember 2005 nr. 1439. Vedtak 25. juni 2010 nr. 944. Endret ved forskrifter 6 des 1999 nr. 1205, 18 juli 2001 nr. 845, 11 okt 2002 nr. 1094, 8 des 2003 nr. 1514, 12 des 2003 nr. 1544, 8 april 2005 nr. 294, 24 jan 2006 nr. 68 jf. 26 juni 2006 nr. 725, 21 des 2007 nr. 1607, 16 des 2009 nr. 1654, 22 des 2010 nr. 1820, 18 des 2013 nr. 1599, 18 des 2013 nr. 1634, 8 mars 2017 nr. 297, 27 feb 2019 nr. 158, 2 des 2019 nr. 1616, 13 nov 2020 nr. 2372 (i kraft 1 jan 2021), 17 des 2024 nr. 3182 (i kraft 1 jan 2025), 21 des 2026 nr. 3212 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1995-11-03-875>
 
 ## I
@@ -53,13 +53,13 @@ h. leasing av motorvogn
 i. tvangsforretning
 j. skifteutlegg
 k. ektepakt
-l. gjeldsordning og gjeldsforhandling.
+l. gjeldsordning og rekonstruksjonsforhandling.
 
 Oppsett kan omfatte krav om opplysninger som skal føres i matrikkelen eller som skal rapporteres til Statistisk sentralbyrå av hensyn til offentlig statistikk.
 
 I særlige tilfeller kan det godtas at standardisert oppsett eller blankett som nevnt i annet og tredje ledd ikke er benyttet.
 
-*Endret ved [forskrifter 18 juli 2001 nr. 845](https://lovdata.no/forskrift/2001-07-18-845) (i kraft 1 okt 2001), [24 jan 2006 nr. 68](https://lovdata.no/forskrift/2006-01-24-68) (i kraft 1 juli 2006, jf. [forskrift 26 juni 2006 nr. 725](https://lovdata.no/forskrift/2006-06-26-725)), [22 des 2010 nr. 1820](https://lovdata.no/forskrift/2010-12-22-1820) (i kraft 1 jan 2011), [8 mars 2017 nr. 297](https://lovdata.no/forskrift/2017-03-08-297) (i kraft 18 april 2017).*
+*Endret ved [forskrifter 18 juli 2001 nr. 845](https://lovdata.no/forskrift/2001-07-18-845) (i kraft 1 okt 2001), [24 jan 2006 nr. 68](https://lovdata.no/forskrift/2006-01-24-68) (i kraft 1 juli 2006, jf. [forskrift 26 juni 2006 nr. 725](https://lovdata.no/forskrift/2006-06-26-725)), [22 des 2010 nr. 1820](https://lovdata.no/forskrift/2010-12-22-1820) (i kraft 1 jan 2011), [8 mars 2017 nr. 297](https://lovdata.no/forskrift/2017-03-08-297) (i kraft 18 april 2017), [21 des 2026 nr. 3212](https://lovdata.no/forskrift/2026-12-21-3212) (i kraft 1 jan 2027).*
 
 #### § 3. Innsending av dokumenter, underskrift og bekreftelse av underskrift
 

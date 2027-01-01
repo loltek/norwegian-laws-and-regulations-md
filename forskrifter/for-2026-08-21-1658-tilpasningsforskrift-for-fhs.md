@@ -78,8 +78,6 @@ I krig eller når krig truer, eller ved styrkeoppbygging etter [forsvarsloven](.
 
 ## Kapittel 3. Særlige regler om opptak til Forsvarets høgskole
 
-*Se [§ 6-1](for-2026-08-21-1658-tilpasningsforskrift-for-fhs.md) for opptaksreglenes virkningstidspunkt.*
-
 ### § 3-1. Unntak fra samordnet opptak
 
 [Universitets- og høyskoleloven § 8-5 første ledd](../lover/lov-2024-03-08-9-universitets-og-hoyskoleloven.md) om nasjonal samordning av opptak gjelder ikke for Forsvarets høgskole.

@@ -7,9 +7,9 @@
 - **Hjemmel:** lov 10.12.2004 nr. 76/§12; lov 10.12.2004 nr. 76/§13
 - **Kunngjort:** 2025-06-23 16:10
 - **I kraft fra:** 2025-08-01
-- **Siste endring i kraft:** 2026-01-14
-- **Sist endret ved:** forskrift 14.01.2026 nr. 32
-- **Merknad:** Hjemmel: Fastsatt av Arbeids- og inkluderingsdepartementet 20. juni 2025 med hjemmel i lov 10. desember 2004 nr. 76 om arbeidsmarkedstjenester (arbeidsmarkedsloven) § 12 tredje ledd og § 13 fjerde ledd. Endret ved forskrift 14 jan 2026 nr. 32.
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3115 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Arbeids- og inkluderingsdepartementet 20. juni 2025 med hjemmel i lov 10. desember 2004 nr. 76 om arbeidsmarkedstjenester (arbeidsmarkedsloven) § 12 tredje ledd og § 13 fjerde ledd. Endret ved forskrifter 14 jan 2026 nr. 32, 21 des 2026 nr. 3115 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-06-20-1182>
 
 ## Kapittel 1. Fellesbestemmelser
@@ -75,9 +75,9 @@ Ytelsen gis til deltakere som gjennomfører ungdomsprogrammet. For å få ytelse
 
 Ytelsen gis for fem dager per uke. Dagsatsen er den årlige ytelsen delt på 260.
 
-Det gis et barnetillegg på 38 kroner for hvert barn under 18 år som deltakeren forsørger. Barnetillegget gis per barn for fem dager per uke.
+Det gis et barnetillegg på 39 kroner for hvert barn under 18 år som deltakeren forsørger. Barnetillegget gis per barn for fem dager per uke.
 
-*Endret ved forskrift [14 jan 2026 nr. 32](https://lovdata.no/forskrift/2026-01-14-32).*
+*Endret ved forskrifter [14 jan 2026 nr. 32](https://lovdata.no/forskrift/2026-01-14-32), [21 des 2026 nr. 3115](https://lovdata.no/forskrift/2026-12-21-3115) (i kraft 1 jan 2027).*
 
 ### § 10. Utbetaling av ytelsen
 

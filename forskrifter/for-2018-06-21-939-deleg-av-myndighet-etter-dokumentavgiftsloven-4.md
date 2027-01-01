@@ -14,7 +14,7 @@
 
 ## I
 
-Finansdepartementets myndighet til å pålegge tilleggsavgift etter [lov 12. desember 1975 nr. 59 § 4](../lover/lov-1975-12-12-59-dokumentavgiftsloven.md) om dokumentavgift delegeres til Skattedirektoratet.
+Finansdepartementets myndighet til å pålegge tilleggsavgift etter [lov 12. desember 1975 nr. 59 § 4](https://lovdata.no/lov/1975-12-12-59/§4) om dokumentavgift delegeres til Skattedirektoratet.
 
 Myndigheten kan videredelegeres.
 

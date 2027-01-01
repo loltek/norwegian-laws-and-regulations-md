@@ -8,11 +8,11 @@
 - **Publisert i:** I 2016 hefte 14
 - **Kunngjort:** 2016-11-03 14:30
 - **I kraft fra:** 2017-01-01
-- **Siste endring i kraft:** 2026-10-01
-- **Sist endret ved:** forskrift 24.09.2026 nr. 1948 fra 2026-10-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 17.12.2026 nr. 2974 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-01-14 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Norsk filminstitutt 31. oktober 2016 med hjemmel i forskrift 7. oktober 2016 nr. 1196 om tilskudd til produksjon og formidling av audiovisuelle verk § 6, § 10. Endret ved forskrifter 2 april 2020 nr. 567, 3 juli 2020 nr. 1516, 13 jan 2021 nr. 76, 19 feb 2021 nr. 509, 21 juni 2021 nr. 2083, 28 juni 2021 nr. 2259, 9 mai 2022 nr. 817, 3 aug 2022 nr. 1402, 20 juni 2024 nr. 2023, 20 des 2024 nr. 3411 (i kraft 1 jan 2025), 20 jan 2025 nr. 48, 17 des 2025 nr. 2641 (i kraft 1 jan 2026), 19 des 2025 nr. 2827 (i kraft 1 jan 2026), 26 jan 2026 nr. 86 (i kraft 1 feb 2026), 30 mars 2026 nr. 527 (i kraft 1 april 2026), 24 sep 2026 nr. 1948 (i kraft 1 okt 2026). Endres ved forskrift 17 des 2026 nr. 2974 (i kraft 1 jan 2027). Rettet 14.01.2021 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Norsk filminstitutt 31. oktober 2016 med hjemmel i forskrift 7. oktober 2016 nr. 1196 om tilskudd til produksjon og formidling av audiovisuelle verk § 6, § 10. Endret ved forskrifter 2 april 2020 nr. 567, 3 juli 2020 nr. 1516, 13 jan 2021 nr. 76, 19 feb 2021 nr. 509, 21 juni 2021 nr. 2083, 28 juni 2021 nr. 2259, 9 mai 2022 nr. 817, 3 aug 2022 nr. 1402, 20 juni 2024 nr. 2023, 20 des 2024 nr. 3411 (i kraft 1 jan 2025), 20 jan 2025 nr. 48, 17 des 2025 nr. 2641 (i kraft 1 jan 2026), 19 des 2025 nr. 2827 (i kraft 1 jan 2026), 26 jan 2026 nr. 86 (i kraft 1 feb 2026), 30 mars 2026 nr. 527 (i kraft 1 april 2026), 24 sep 2026 nr. 1948 (i kraft 1 okt 2026), 17 des 2026 nr. 2974 (i kraft 1 jan 2027). Rettet 14.01.2021 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2016-10-31-1264>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -55,8 +55,9 @@ i. *kortfilm*: fiksjonsbasert audiovisuelt verk med lengde på under 60 minutter
 j. *serie:* drama- og dokumentarserie som definert i denne bestemmelsen bokstav k og l.
 k. *dramaserie:* En fiksjonsbasert fremstilling i flere deler med klar innbyrdes tematisk eller motivmessig sammenheng.
 l. *dokumentarserie:* En dokumentarisk fremstilling i flere deler med klar innbyrdes tematisk eller motivmessig sammenheng.
+m. *nøkkelfunksjoner:* Regissør, serieskaper, manusforfatter og produsent regnes som nøkkelfunksjonene i et audiovisuelt verk.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 1-4. Kulturtesten
 
@@ -69,11 +70,11 @@ Følgende vilkår skal vurderes i kulturtesten:
 
 ### § 1-5. Krav til søknad
 
-Søknad skal være på norsk og sendes på elektronisk søknadsskjema der det finnes. Tilskuddsforvalter kan gjøre unntak for språkkravet på hele eller deler av søknaden. Tilskuddsforvalter kan stille ytterligere krav til søknaden.
+Søknad skal være på norsk, svensk eller dansk og sendes på elektronisk søknadsskjema der det finnes. Tilskuddsforvalter kan gjøre unntak for språkkravet på hele eller deler av søknaden. Tilskuddsforvalter kan stille ytterligere krav til søknaden.
 
 Søker må levere fullstendig søknad før prosjektet eller den aktuelle prosjektfasen iverksettes.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 1-6. Opplysningsplikt
 
@@ -89,55 +90,38 @@ Tilskuddsmottaker plikter å oppgi alle offentlig tilskudd som prosjektet mottar
 
 Ved anmodning om utbetaling av tilskudd har tilskuddsmottaker akseptert de forutsetninger for tilskudd og krav til bruken av tilskuddet som framgår av tilskuddsbrevet og forskriften.
 
-## Kapittel 2. Tilskudd til enkeltpersoner
+## Kapittel 2. Tilskudd til faglig utvikling
 
-***Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 2-1. Virkeområde
 
 Dette kapittelet gjelder tilskudd til fagarbeidere i den norske audiovisuelle bransjen.
 
-Det kan gis tilskudd til utvikling av ideer og manuskripter, til faglig utvikling, deltakelse på bransjearrangement og arbeidsstipend.
+Det kan gis tilskudd til faglig utvikling, deltakelse på bransjearrangement og reisestipend.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 2-2. Krav til søker
 
-For å kunne motta tilskudd etter [§ 2-4](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) må søker være registrert som enkeltpersonsforetak i Enhetsregisteret, og:
-
-a. Ha relevant utdanning på bachelornivå eller høyere innen skapende audiovisuelle fag. Utdanningen skal ha resultert i en eksamensfilm eller et manus i langt format, som manus til spillefilm eller dramaserie. For søkere som skal utvikle et dokumentarisk verk kan også annen utdanning på bachelornivå, blant annet innen journalistikk eller kreative fag, anses relevant, eller
-b. kunne dokumentere yrkeserfaring som regissør eller manusforfatter fra produksjon av audiovisuelle verk med profesjonell distribusjon eller, for dem som søker med et dokumentarisk verk også annen relevant yrkeserfaring fra produksjon av audiovisuelle verk med profesjonell distribusjon, eller
-c. kunne dokumentere yrkeserfaring som regissør eller manusforfatter for et audiovisuelt verk som har mottatt tilskudd fra NFI, regionale filmsentre eller fond, Internasjonalt Samisk Filminstitutt eller andre prioriterte tilskuddsforvaltere.
-
-Med profesjonell distribusjon menes at verket har blitt tilgjengeliggjort ved visning på prioriterte festivaler, gjennom kinodistribusjon, strømmetjenester eller kringkasting. Tilgjengeliggjøring av et filmverk via åpne videodelingsplattformtjenester faller utenfor definisjonen av profesjonell distribusjon.
-
-Norsk filminstitutt kan i retningslinjer fastsette liste over prioriterte tilskuddsforvaltere etter første ledd bokstav c og prioriterte festivaler etter andre ledd.
-
-Norsk filminstitutt kan i retningslinjer fastsette terskel for hvilke tilskudd som er kvalifiserende etter første ledd bokstav c.
-
-For å kunne motta tilskudd etter [§§ 2-5](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) og [2-6](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) må søker ha relevant utdanning på bachelornivå eller høyere, eller kunne dokumentere relevant yrkeserfaring fra den audiovisuelle bransjen.
+Søker må ha relevant utdanning på bachelornivå eller høyere, eller kunne dokumentere relevant yrkeserfaring fra den audiovisuelle bransjen.
 
 Regionale filmsentre- og fond kan gjøre unntak fra kompetansekravet i denne bestemmelsen for tilskudd etter dette kapittelet.
 
-*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [26 jan 2026 nr. 86](https://lovdata.no/forskrift/2026-01-26-86) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [26 jan 2026 nr. 86](https://lovdata.no/forskrift/2026-01-26-86) (i kraft 1 feb 2026), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 2-3. Prioritering
 
-Ved vurdering av og prioritering mellom søknader og utmåling av tilskudd skal det legges vekt på ordningens formål og den faglige begrunnelsen for søknaden. Tilskuddsforvalter kan prioritere søknader ut fra målet om likestilling i filmbransjen.
+Ved vurdering av og prioritering mellom søknader og utmåling av tilskudd skal det legges vekt på
 
-***Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+a. ordningens formål,
+b. den faglige begrunnelsen for søknaden, og
+c. prioriterte satsingsområder eller hensyn fastsatt av departementet eller tilskuddsforvalter.
+d. Tilskuddsforvalter kan prioritere søknader ut fra målet om likestilling i filmbransjen.
 
-### § 2-4. Tilskudd til utvikling av ideer og manuskripter
+*Endret ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
-Tilskuddene skal stimulere til utvikling av ideer eller manuskripter til audiovisuelle verk av høy kunstnerisk og profesjonell kvalitet. Ordningen skal bidra til kontinuitet og profesjonalitet i utviklingsarbeidet og sikre et bredt og mangfoldig repertoargrunnlag for alle målgrupper.
-
-Søknaden må gjelde et kulturprodukt.
-
-Søker skal kunne dokumentere prosjektets opphavsrettslige historikk. Dersom søker har inngått opsjonsavtale eller solgt filmretten må det fremlegges en bekreftelse fra den som forvalter rettighetene om at søker har rett til å utvikle prosjektet.
-
-***Oppheves** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
-
-### § 2-5. Tilskudd til faglig utvikling og deltakelse på bransjearrangement
+### § 2-4. Tilskudd til faglig utvikling og deltakelse på bransjearrangement
 
 Tilskudd skal bidra til kompetanseutvikling av fagarbeidere i den norske audiovisuelle bransjen. Det kan gis tilskudd til deltakelse på kurs, seminarer og finansieringsfora, samt representasjon av audiovisuelle verk på prioriterte festivaler eller prisutdelinger.
 
@@ -145,19 +129,19 @@ Tilskudd kan gis til deltakeravgift, reiser og opphold.
 
 Der Norsk filminstitutt er tilskuddsforvalter, kan tilskudd etter denne bestemmelsen kun brukes til internasjonale arrangementer.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027, tidligere § 2-5).*
 
-### § 2-6. Arbeidsstipend
+### § 2-5. Arbeidsstipend
 
 Stipend skal bidra til talent- og kompetanseutvikling av fagarbeidere i den norske audiovisuelle bransjen. Stipend kan blant annet gis til hospitering innenfor relevante fagområder og deltagelse i talentprogram.
 
-***Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027, tidligere § 2-6).*
 
-### § 2-7. Rapportering om bruken av tilskudd
+### § 2-6. Rapportering om bruken av tilskudd
 
 Tilskuddsforvalter skal sørge for nødvendig kontroll med bruken av tilskuddsmidlene. Tilskuddsmottaker skal innen en frist fastsatt av tilskuddsforvalter avgi rapport om bruken av tilskuddet og eventuelt levere produktet som er beskrevet i vedtaket om tilskudd.
 
-***Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027, tidligere § 2-7).*
 
 ## Kapittel 3. Tilskudd til utvikling, produksjon og lansering av audiovisuelle verk
 
@@ -173,40 +157,50 @@ Prosjekter som har mottatt tilskudd etter [forskrift om insentivordning for film
 
 ### § 3-2. Krav til søker
 
-Søker skal være et uavhengig audiovisuelt produksjonsforetak som er etablert i Norge eller i et annet EØS-land og som har audiovisuelle produksjon som sitt hovedformål. Med uavhengig menes at foretaket ikke har det offentlige som hovedeier eller har vesentlige forretningsmessige bindinger til den primære visningsplattformen for prosjektet.
+Søkere til utviklingstilskudd skal være en manusforfatter, regissør, serieskaper eller et produksjonsforetak.
 
-Foretaket skal være organisert som aksjeselskap. Foretaket skal være registrert i det norske enhets- eller foretaksregisteret.
+Søker til produksjons- og lanseringstilskudd skal være et produksjonsforetak.
 
-Nøkkelmedarbeidere i prosjektet må ha betydelig profesjonell erfaring innenfor sitt fagfelt.
+Søker må enten være registrert som enkeltpersonforetak i det norske enhetsregisteret eller være organisert som aksjeselskap og registrert i det norske enhets- eller foretaksregisteret. Manusforfatter, regissør eller serieskaper som søker utviklingstilskudd med aksjeselskap må oppfylle samme vilkår som produksjonsforetak, jf. fjerde ledd og [§ 3-3 bokstav c](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md).
 
-Tilskuddsforvalter kan godta at søker har annen organisasjonsform eller ikke har nøkkelmedarbeidere med betydelig profesjonell erfaring. I vurderingen skal det legges vekt på prosjektets størrelse, kompleksitet og budsjett.
+Produksjonsforetak som søker skal være registrert som aksjeselskap, være etablert i Norge eller et annet EØS-land, ha audiovisuell produksjon som sitt hovedformål og være uavhengige. Med uavhengig menes at foretaket ikke har det offentlige som hovedeier eller har vesentlige forretningsmessige bindinger til den primære visningsplattformen for prosjektet. Tilskuddsforvalter kan gjøre unntak fra kravet om organisasjonsform. Ved vurderingen skal det legges vekt på prosjektets størrelse, kompleksitet og budsjett.
+
+Nøkkelfunksjoner i prosjektet må ha betydelig profesjonell erfaring innenfor sitt fagfelt. Tilskuddsforvalter kan gjøre unntak fra kravet. I vurderingen skal det legges vekt på om nøkkelfunksjonen skal debutere i langt format, prosjektets størrelse, kompleksitet og budsjett, og om nøkkelfunksjonen har relevant utdanning på bachelornivå eller høyere. NFI kan i retningslinjer fastsette nærmere vurderingskriterier for hva som skal anses som betydelig profesjonell erfaring og kriterier for hva som kan tilsi unntak fra kravet.
 
 For tilskudd til lansering etter [§ 3-11](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) kan det i særlige tilfeller gjøres unntak fra kravet om at foretaket ikke har det offentlige som hovedeier.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 3-3. Vilkår
 
-Følgende vilkår må være oppfylt for å kunne motta tilskudd:
+Følgende vilkår skal være oppfylt for å kunne motta tilskudd:
 
-a. Søker skal dokumentere å ha inngått avtaler med rettighetshavere etter [åndsverkloven](../lover/lov-2018-06-15-40-aandsverkloven.md) som sikrer at søker besitter eller kan erverve alle nødvendige rettigheter for å realisere det audiovisuelle verket, og at søker kan inngå avtaler om salg, distribusjon og visning av det ferdige audiovisuelle verket. Ved engasjement av slike rettighetshavere kreves at søker ved ethvert tilfelle følger de gjeldende avtalene om kollektiv rettighetsforvaltning med bransjens organisasjoner.
+a. Søknaden må gjelde et kulturprodukt. For samproduksjoner med norske minoritetsprodusenter er det tilstrekkelig at prosjektet er definert som kulturprodukt i opphavslandet. For søkere med hovedprodusent fra land uten kompetent myndighet til slik godkjenning, vil tilskuddsforvalter gjøre en vurdering av hvorvidt prosjektet er et kulturprodukt.
+b. Søker som engasjerer rettighetshavere til det audiovisuelle verket skal ved ethvert tilfelle følge de gjeldende avtalene om kollektiv rettighetsforvaltning med bransjens organisasjoner.
+c. Produksjonsforetak som søker skal dokumentere tilfredsstillende økonomisk, faglig og praktisk evne til å gjennomføre prosjektet og være ansvarlig for prosjektets regnskap.
+d. For søknader som gjelder utviklingstilskudd skal arbeid og avlevering knyttet til eventuelt tidligere mottatt utviklingstilskudd være gjennomført før det kan søkes om nytt utviklingstilskudd.
+e. For søknader som gjelder utviklingstilskudd til dokumentarserier etter [§ 3-6](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) skal søker ha en intensjonsavtale (LOI) fra tv-kanal/nett-tv.
+f. For søknader som gjelder produksjonstilskudd skal prosjektet etterleve nordisk standard for bærekraft (NES). Kravet gjelder ikke dersom prosjektets produksjonsbudsjett er lavere enn 1 million kroner på søknadstidspunktet.
 
-   Tilskuddsmottaker skal besitte og alene ha den nødvendige rett til å råde over slike rettigheter når tilbud om tilskudd aksepteres.
-
-   Tilskuddsmottaker skal også uten begrensninger ha de nødvendige rettigheter for den eksklusive forvaltning av rettigheter i det audiovisuelle verket, samt den økonomiske forvaltning av det audiovisuelle verket.
-
-   Tilskuddsmottaker kan inngå avtaler som gir tredjepart utnyttelsesrett (lisens) til salg, distribusjon og visning av det audiovisuelle verket forutsatt at avtalene er tidsavgrensede og geografisk avgrensede, men kan ikke overdra eierskap til immaterielle rettigheter til eller i det audiovisuelle verket.
-
-   For minoritetsprodusenter kreves det kun eierandel i det audiovisuelle verket.
-b. Søker skal dokumentere tilfredsstillende økonomisk, faglig og praktisk evne til å gjennomføre prosjektet og være ansvarlig for prosjektets regnskap.
-c. Søknaden må gjelde et kulturprodukt. For samproduksjoner med norske minoritetsprodusenter er det tilstrekkelig at prosjektet er definert som kulturprodukt i opphavslandet. For søkere med hovedprodusent fra land uten kompetent myndighet til slik godkjenning, vil tilskuddsforvalter gjøre en vurdering av hvorvidt prosjektet er et kulturprodukt
-d. For søknader som gjelder produksjonstilskudd skal prosjektet etterleve nordisk standard for bærekraft (NES). Kravet gjelder ikke dersom prosjektets produksjonsbudsjett er lavere enn 1 million kroner på søknadstidspunktet.
-
-*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [21 juni 2021 nr. 2083](https://lovdata.no/forskrift/2021-06-21-2083), [17 des 2025 nr. 2641](https://lovdata.no/forskrift/2025-12-17-2641) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [21 juni 2021 nr. 2083](https://lovdata.no/forskrift/2021-06-21-2083), [17 des 2025 nr. 2641](https://lovdata.no/forskrift/2025-12-17-2641) (i kraft 1 jan 2026), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 3-3a. Rettigheter til verket
 
-***Tilføyes** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+Søker må dokumentere å ha de nødvendige rettighetene til prosjektet det søkes om tilskudd til.
+
+Dersom søker selv er opphaver til verket må søker kunne dokumentere eventuell opphavsrettslig historikk. Dersom søker har inngått en opsjonsavtale eller solgt filmretten, må det fremlegges en bekreftelse fra den som forvalter rettighetene om at søker fortsatt har rett til å utvikle prosjektet.
+
+Søker som ikke er opphaver til verket, skal:
+
+a. dokumentere å ha inngått avtaler med rettighetshaverne etter [åndsverkloven](../lover/lov-2018-06-15-40-aandsverkloven.md) som sikrer at søker besitter eller kan erverve alle nødvendige rettigheter for å realisere det audiovisuelle verket, og at søker kan inngå avtaler om salg, distribusjon og visning av det ferdige audiovisuelle verket.
+b. besitte og alene ha den nødvendige rett til å råde over slike rettigheter når tilbud om tilskudd aksepteres.
+c. uten begrensninger ha de nødvendige rettigheter for den eksklusive forvaltning av rettigheter i det audiovisuelle verket, samt den økonomiske forvaltning av det audiovisuelle verket.
+
+Produksjonsforetak som mottar tilskudd kan inngå avtaler som gir tredjepart utnyttelsesrett (lisens) til salg, distribusjon og visning av det audiovisuelle verket forutsatt at avtalene er tidsavgrensede og geografisk avgrensede, men kan ikke overdra eierskap til immaterielle rettigheter til eller i det audiovisuelle verket.
+
+Det gjøres unntak fra bestemmelsene i tredje ledd for minoritetsprodusenter som søker tilskudd etter [§ 3-8](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md). For slike minoritetsprodusenter kreves det kun eierandel i det audiovisuelle verket.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 3-4. Teksting og synstolking
 
@@ -222,21 +216,21 @@ Med mindre annet følger av forskriften, skal vurdering av og prioritering mello
 
 a. formålet med tilskuddsordningen,
 b. prioriterte satsingsområder eller hensyn fastsatt av departementet eller tilskuddsforvalter,
-c. tidligere kunstneriske og/eller kommersielle resultater hos søker eller andre nøkkelpersoner i prosjektet,
+c. tidligere kunstneriske og/eller kommersielle resultater hos søker eller andre nøkkelfunksjoner i prosjektet,
 d. prosjekter som kan bidra til utvikling av talentfulle regissører og manuskriptforfattere,
 e. mangfold i skaper-, innholds- og brukerleddet, og kjønnsbalanse.
 
 Tillskuddsforvalter kan vektlegge prosjektets regionale tilknytning i sin prioritering.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 3-6. Tilskudd etter kunstnerisk vurdering
 
-Tilskudd etter denne bestemmelsen skal stimulere til utvikling og produksjon av audiovisuelle verk som vurderes å ha høy kunstnerisk og produksjonsmessig kvalitet, og som bidrar til et bredt og variert tilbud av audiovisuelle verk innen ulike sjangre og til ulike målgrupper.
+Tilskudd etter denne bestemmelsen skal stimulere til utvikling og produksjon av audiovisuelle verk som vurderes å ha høy kunstnerisk, og produksjonsmessig kvalitet. Ordningen skal bidra til kontinuitet og profesjonalitet i utviklingsarbeidet, og bidra til utvikling og produksjon av et bredt og variert tilbud av audiovisuelle verk innen ulike sjangre og til ulike målgrupper.
 
 Tilskudd etter denne bestemmelsen kan gis til audiovisuelle verk i alle formater.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 3-7. Tilskudd etter markedsvurdering
 
@@ -244,9 +238,9 @@ Tilskudd etter denne bestemmelsen gis til utvikling av dramaserier og produksjon
 
 For tilskudd til utvikling av dramaserier skal bidrag fra primær distribusjonsplattform særlig vektlegges. Tilskuddet skal ikke overstige 50 prosent av utviklingsbudsjettet.
 
-I vurderingen av og prioriteringen mellom søknader om produksjonstilskudd til spillefilmer skal det særlig legges vekt på verkets forventede publikums- og inntektspotensial på dokumenterbare plattformer i Norge, søkers markeds- og distribusjonsstrategi og tidligere kommersielle resultater hos søker og nøkkelpersoner i prosjektet. Forhåndstilskudd etter denne bestemmelsen skal ikke overstige 50 prosent av filmens godkjente budsjett.
+I vurderingen av og prioriteringen mellom søknader om produksjonstilskudd til spillefilmer skal det særlig legges vekt på verkets forventede publikums- og inntektspotensial på dokumenterbare plattformer i Norge, søkers markeds- og distribusjonsstrategi og tidligere kommersielle resultater hos søker og nøkkelfunksjoner i prosjektet. Forhåndstilskudd etter denne bestemmelsen skal ikke overstige 50 prosent av filmens godkjente budsjett.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 3-8. Samproduksjon med utenlandsk hovedprodusent
 
@@ -392,9 +386,11 @@ Tilskuddsforvalter kan føre kontroll med at tilskuddet brukes etter forutsetnin
 
 ### § 3-17. Tilbakebetaling av for mye utbetalt tilskudd
 
-Tilskudd etter dette kapittelet er tilskudd mot avregning. Tilskuddets størrelse fastsettes som del av et budsjett eller faktisk godkjent regnskap. Dersom de faktiske godkjente utgiftene er lavere enn budsjettert, vil det kreves tilbakebetaling slik at tilskuddsprosenten opprettholdes. Dersom samlet offentlig tilskudd er høyere enn det som følger av [§ 3-13](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) eller [§ 3-14](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md), skal tilskuddsforvalter kreve tilskudd tilbakebetalt slik at maksimalt tilskuddstak ikke overskrides.
+Tilskudd til produksjonsforetak etter dette kapittelet er tilskudd mot avregning. Tilskuddets størrelse fastsettes som del av et budsjett eller faktisk godkjent regnskap.
 
-*Endret ved forskrift [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509) (tidligere § 3-18). **Endres** ved forskrift [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
+Dersom de faktiske godkjente utgiftene er lavere enn budsjettert, vil det kreves tilbakebetaling slik at tilskuddsprosenten opprettholdes. Dersom samlet offentlig tilskudd er høyere enn det som følger av [§ 3-13](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) eller [§ 3-14](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md), skal tilskuddsforvalter kreve tilskudd tilbakebetalt slik at maksimalt tilskuddstak ikke overskrides
+
+*Endret ved forskrifter [19 feb 2021 nr. 509](https://lovdata.no/forskrift/2021-02-19-509) (tidligere § 3-18), [17 des 2026 nr. 2974](for-2026-12-17-2974-forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) (i kraft 1 jan 2027).*
 
 ### § 3-18. Ikke-kommersielle rettigheter
 
@@ -552,7 +548,7 @@ Tilskuddsmottaker skal varsles før det fattes vedtak etter denne bestemmelsen.
 
 ### § 7-2. Tilbakeholdelse av tilskudd og motregning
 
-Tilskuddsforvalter kan holde tilbake utbetalinger i situasjoner som nevnt i § 7-1, i påvente av en utbedring av påpekte brudd på vilkår og forutsetninger for tilskudd.
+Tilskuddsforvalter kan holde tilbake utbetalinger i situasjoner som nevnt i [§ 7-1](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md), i påvente av en utbedring av påpekte brudd på vilkår og forutsetninger for tilskudd.
 
 Ved utbetaling av for mye tilskudd slik at tilskuddsforvalter har et tilbakebetalingskrav overfor tilskuddsmottaker, kan tilskuddsforvalter tilbakeholde innvilget, ikke utbetalt tilskudd i andre prosjekter, i påvente av tilbakebetaling fra tilskuddsmottaker.
 
@@ -567,7 +563,7 @@ Tilskuddsforvalter kan utestenge tilskuddsmottaker fra tilskuddsforvalters tilsk
 Utestengelse kan vedtas:
 
 a. dersom tilbaketrukne midler ikke blir tilbakebetalt,
-b. ved gjentatte eller alvorlige brudd på regelverk eller forutsetninger, som beskrevet i § 7-1 første ledd,
+b. ved gjentatte eller alvorlige brudd på regelverk eller forutsetninger, som beskrevet i [§ 7-1 første ledd](for-2016-10-31-1264-forskrift-om-tilskudd-til-audiovisuell-produksjon.md),
 c. dersom tilskuddsmottaker grovt misligholder opplysningsplikten eller forsettlig gir uriktige eller ufullstendige opplysninger,
 d. dersom tilskuddsmottaker fremkaller, styrker eller utnytter en misforståelse hos tilskuddsforvalter.
 

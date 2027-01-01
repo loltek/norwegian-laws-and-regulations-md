@@ -8,9 +8,11 @@
 - **Hjemmel:** lov/1967-02-10/§13g
 - **Kunngjort:** 2022-06-17 15:45
 - **I kraft fra:** 2022-06-20
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 2981 fra 2027-01-01
 - **Endrer:** forskrift 23.11.2016 nr. 1360
 - **Siste rettelse:** 2025-01-17 (§ 3 leddinndelingen)
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 17. juni 2022 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 13 g. Fremmet av Justis- og beredskapsdepartementet. Endres ved forskrift 18 des 2026 nr. 2981 (kraft 1 jan 2027). Rettet 17.01.2025 (§ 3 leddinndelingen).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 17. juni 2022 med hjemmel i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 13 g. Fremmet av Justis- og beredskapsdepartementet. Endret ved forskrift 18 des 2026 nr. 2981 (kraft 1 jan 2027). Rettet 17.01.2025 (§ 3 leddinndelingen).
 - **Kilde:** <https://lovdata.no/forskrift/2022-06-17-1045>
 
 ## § 1. Formål
@@ -23,7 +25,7 @@ Formålet med forskriften er å sikre nødvendig adgang til deling og annen beha
 
 ## § 3. Deling av taushetsbelagte opplysninger
 
-Når det er nødvendig for å løse oppgaver som er lagt til mottaker- eller avsenderorganet, og som gjelder å forebygge, avdekke, forhindre eller sanksjonere lovbrudd som kan gi dårligere arbeidsvilkår, krenke arbeidstakeres rettigheter, skade konkurransen i næringslivet eller medføre misbruk av skatte-, avgifts- eller velferdsordninger, kan følgende organer dele opplysninger med hverandre uten hinder av taushetsplikt etter [forvaltningsloven § 13](../lover/lov-1967-02-10-forvaltningsloven.md):
+For å løse oppgaver som er lagt til mottaker- eller avsenderorganet, og som gjelder å forebygge, avdekke, forhindre eller sanksjonere lovbrudd som kan gi dårligere arbeidsvilkår, krenke arbeidstakeres rettigheter, skade konkurransen i næringslivet eller medføre misbruk av skatte-, avgifts- eller velferdsordninger, kan følgende organer dele opplysninger med hverandre uten hinder av taushetsplikt etter [forvaltningsloven § 13](../lover/lov-1967-02-10-forvaltningsloven.md):
 
 a. Arbeids- og velferdsetaten
 b. Arbeidstilsynet
@@ -35,18 +37,17 @@ g. Mattilsynet
 h. Sjøfartsdirektoratet
 i. Statens vegvesen
 j. Utlendingsdirektoratet
-k. Statens innkrevingssentral, Innkrevingssentralen for bidrag og tilbakebetalingskrav og øvrige innkrevingsmyndigheter under Skatteetaten når de er underlagt taushetsplikt etter [forvaltningsloven](../lover/lov-1967-02-10-forvaltningsloven.md)
-l. Politiet når de utfører forvaltningsoppgaver eller sivile gjøremål.
+k. Politiet når de utfører forvaltningsoppgaver eller sivile gjøremål.
 
 Organene nevnt i første punktum kan på samme vilkår dele slike opplysninger med Skatteetaten, Tolletaten, politiet og medarbeidere i Nasjonalt tverretatlig analyse- og etterretningssenter.
 
-I forbindelse med konkrete saker om forebygging, avdekking, avverging eller sanksjonering av lovbrudd som nevnt i første ledd kan organene nevnt i første ledd første punktum, så langt det er nødvendig, også dele taushetsbelagte opplysninger med enheter og personer i andre fylkeskommuner eller kommuner som er berørt av sakene. De aktuelle fylkeskommunene og kommunene kan på tilsvarende vilkår dele slike opplysninger med de nevnte organene og med hverandre.
+I konkrete saker om forebygging, avdekking, avverging eller sanksjonering av lovbrudd som nevnt i første ledd kan organene nevnt i første ledd første punktum også dele taushetsbelagte opplysninger med enheter og personer i andre fylkeskommuner eller kommuner som er berørt av sakene. De aktuelle fylkeskommunene og kommunene kan på tilsvarende vilkår dele slike opplysninger med de nevnte organene og med hverandre.
 
-Ved vurderingen av hva som er nødvendig etter første ledd, skal det foretas en forholdsmessighetsvurdering, der det blant annet skal legges vekt på formålet med delingen, det aktuelle lovbruddets karakter og alvorlighet, konsekvensene for den enkelte arbeidstaker, arbeidslivet eller velferdssystemet og opplysningenes sensitivitet.
+Opplysninger kan likevel ikke deles etter første eller andre ledd dersom delingen vil utgjøre et uforholdsmessig inngrep overfor den opplysningene gjelder.
 
 Opplysningene skal deles skriftlig eller gjennom registrering i det felles IKT-systemet, med mindre tidsmessige eller praktiske grunner gjør det nødvendig å dele muntlig. Dersom opplysningene deles utenfor det felles IKT-systemet, skal det nedtegnes hvilke opplysninger som deles, og hvem som mottar opplysningene. Deles opplysninger som ikke er verifiserte, skal dette opplyses til mottakeren og nedtegnes.
 
-***Endres** ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
+*Endret ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
 
 ## § 4. Bruk og tilgang til et felles IKT-system
 
@@ -56,19 +57,21 @@ Ansatte i Arbeidstilsynet, Arbeids- og velferdsetaten, Skatteetaten, Tolletaten 
 
 ## § 5. Sammenstilling
 
-Organene nevnt i [§ 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) første ledd kan sammenstille personopplysninger som er delt for å løse oppgaver som nevnt i [§ 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) første ledd, når dette er nødvendig for å
+Organene nevnt i [§ 3 første ledd](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) kan sammenstille personopplysninger som er delt for å løse oppgaver som nevnt i [§ 3 første ledd](for-2022-06-17-1045-a-kriminformasjonsforskriften.md), for å
 
-a. avdekke relevant informasjon om lovbrudd som nevnt i [§ 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) første ledd
-b. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og aktiviteter knyttet til lovbrudd som nevnt i [§ 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) første ledd, eller
+a. avdekke relevant informasjon om lovbrudd som nevnt i [§ 3 første ledd](for-2022-06-17-1045-a-kriminformasjonsforskriften.md)
+b. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og aktiviteter knyttet til lovbrudd som nevnt i [§ 3 første ledd](for-2022-06-17-1045-a-kriminformasjonsforskriften.md), eller
 c. utarbeide evalueringer og beslutningsgrunnlag for styring, prioriteringer, valg av kontrollobjekter og bruk av virkemidler.
+
+Opplysninger kan likevel ikke sammenstilles etter første ledd dersom sammenstillingen vil utgjøre et uforholdsmessig inngrep overfor den opplysningene gjelder.
 
 Sammenstillingen kan skje gjennom bruk av et felles IKT-system og ved bruk av helautomatiserte analyseverktøy.
 
-***Endres** ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
+*Endret ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
 
 ## § 6. Opplysninger som kan behandles
 
-Når det er nødvendig for å løse oppgaver som nevnt i [§ 3](for-2022-06-17-1045-a-kriminformasjonsforskriften.md) første ledd, kan blant annet opplysninger om følgende forhold behandles:
+For å løse oppgaver som nevnt i [§ 3 første ledd](for-2022-06-17-1045-a-kriminformasjonsforskriften.md), kan blant annet opplysninger om følgende forhold behandles:
 
 a. navn og eventuelle alias
 b. adresse, kjønn, sivil status, fødested og fødselsnummer
@@ -92,9 +95,9 @@ s. transaksjoner og betalingsopplysninger, bankkonti, finansielle instrumenter, 
 t. budsjett- og regnskap, inntekt og formue, skattefastsetting og -beregning, rapporteringspliktig eller innrapportert skatt, gebyr eller avgift og innkreving
 u. stønader, ytelser, trygder, pensjon, arbeidsmarkedstiltak, ytelser etter [forsikringsavtaleloven](../lover/lov-1989-06-16-69-forsikringsavtaleloven.md) og andre subsidie- tilskudds- og støtteordninger, lønns- og trekkoppgaver, refusjoner, og opplysninger om forhold som ligger til grunn for disse
 v. konkurs- og bobehandling
-w. tidligere kontroller og ilagte administrative sanksjoner.
+w. tidligere kontroller og ilagte administrative sanksjoner
 
-***Endres** ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
+*Endret ved forskrift [18 des 2026 nr. 2981](for-2026-12-18-2981-o-kriminformasjonsforskriften.md) ( kraft 1 jan 2027).*
 
 ## § 7. Behandling av særlige kategorier av personopplysninger og opplysninger om straffedommer og lovovertredelser
 

@@ -12,4 +12,4 @@
 - **Merknad:** Fastsatt ved kgl.res. 10. januar 1992. Fremmet av Finans- og tolldepartementet.
 - **Kilde:** <https://lovdata.no/DEL/forskrift/1992-01-10-8>
 
-Myndigheten til å treffe enkeltvedtak etter [petroleumsskatteloven av 13. juni 1975 nr. 35 § 9](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) annet ledd delegeres til Finans- og tolldepartementet.
+Myndigheten til å treffe enkeltvedtak etter [petroleumsskatteloven av 13. juni 1975 nr. 35 § 9](https://lovdata.no/lov/1975-06-13-35/§9) annet ledd delegeres til Finans- og tolldepartementet.

@@ -8,12 +8,12 @@
 - **Publisert i:** I 2014 hefte 18
 - **Kunngjort:** 2015-01-06 11:00
 - **I kraft fra:** 2015-01-01
-- **Siste endring i kraft:** 2025-01-01
-- **Sist endret ved:** forskrift 29.08.2024 nr. 2050 fra 2025-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 23.12.2026 nr. 3219 fra 2027-01-01
 - **Endrer:** forskrift 08.11.2006 nr. 1227
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2015-08-25 (§ 5 tredje ledd første punktum)
-- **Merknad:** Heimel: Fastsett av Landbruks- og matdepartementet 19. desember 2014 med heimel i lov 12. mai 1995 nr. 23 om jord (jordlova) § 3 og § 18. Endra ved forskrifter 30 juni 2015 nr. 821, 4 juli 2018 nr. 1151, 17 des 2018 nr. 2120, 3 des 2019 nr. 1620 (i kraft 1 jan 2020), 10 juni 2020 nr. 1220 (i kraft 1 jan 2021, endringa endra ved forskrift 2 des 2020 nr. 2580), 21 des 2020 nr. 3044 (i kraft 1 jan 2021), 18 nov 2022 nr. 1981 (i kraft 1 jan 2023, endringa endra ved forskrift 15 des 2022 nr. 2235), 29 aug 2024 nr. 2050 (i kraft 1 jan 2025). Rettingar: 25.08.2015 (§ 5 tredje ledd første punktum).
+- **Merknad:** Heimel: Fastsett av Landbruks- og matdepartementet 19. desember 2014 med heimel i lov 12. mai 1995 nr. 23 om jord (jordlova) § 3 og § 18. Endra ved forskrifter 30 juni 2015 nr. 821, 4 juli 2018 nr. 1151, 17 des 2018 nr. 2120, 3 des 2019 nr. 1620 (i kraft 1 jan 2020), 10 juni 2020 nr. 1220 (i kraft 1 jan 2021, endringa endra ved forskrift 2 des 2020 nr. 2580), 21 des 2020 nr. 3044 (i kraft 1 jan 2021), 18 nov 2022 nr. 1981 (i kraft 1 jan 2023, endringa endra ved forskrift 15 des 2022 nr. 2235), 29 aug 2024 nr. 2050 (i kraft 1 jan 2025), 23 des 2026 nr. 3219 (i kraft 1 jan 2027). Rettingar: 25.08.2015 (§ 5 tredje ledd første punktum).
 - **Kilde:** <https://lovdata.no/forskrift/2014-12-19-1821>
 
 ## § 1. Føremål
@@ -70,13 +70,21 @@ I samband med fødsel kan det gjevast tilskot for avløysing av faren i inntil 1
 
 ## § 6. Tilskot ved sjukdom hos barn
 
-Det kan gjevast tilskot når den personen det vert søkt tilskot for må ivareta barn med sjukdom, og det finst dokumentasjon til dømes i form av legeerklæring for heile perioden det vert søkt tilskot for. Det kan og gjevast tilskot når den personen det vert søkt tilskot for følgjer barn til legeundersøking eller anna oppfølging i samband med sjukdom eller skade. Tilskotet kan gjevast til og med det kalenderåret barnet fyller 12 år.
+Det kan gjevast tilskot når den personen det vert søkt tilskot for har omsorg for barn, og ikkje kan delta i drifta på grunn av nødvendig ivaretaking av barnet som er sjukt eller skal følge barnet til legeundersøking eller anna oppfølging i samband med sjukdom eller skade. Dersom barnet har kronisk eller langvarig sjukdom eller nedsett funksjonsevne, og dette medfører ei markert høgare risiko for fråvær frå drifta for å ta seg av barnet, kan tilskotet også gjevast når personen deltek i opplæring ved godkjend helseinstitusjon eller offentleg kompetansesenter for å kunne ta seg av og behandle barnet.
 
-Det kan gjevast tilskot når den personen det vert søkt tilskot for har barn med kronisk sjukdom, langvarig sjukdom eller har nedsett funksjonsevne og det derfor er ei markert auke i risikoen for at personen får fråvær frå arbeidet sitt i føretaket. Tilskotet kan gjevast til og med det kalenderåret barnet fyller 18 år. Det kan òg gjevast tilskot for å kunne delta i opplæring ved godkjend helseinstitusjon eller offentleg kompetansesenter for å kunne ta seg av og behandle barnet.
+Tilskot etter fyrste ledd kan ikkje gjevast for meir enn 20 dagar for kvar av foreldra eller 40 dagar for einslege foreldre per kalenderår, med mindre personen det vert søkt om tilskot for har omsorg for eit barn med kronisk eller langvarig sjukdom eller nedsett funksjonsevne, og dette medfører ei markert høgare risiko for fråvær frå drifta for å ta seg av barnet. I slike høve kan tilskotet aukast til 30 dagar for kvar av foreldra eller 60 dagar for einslege foreldre per kalenderår.
 
-Tilskotet kan gjevast for inntil 20 dagar per år for kvar av foreldra. For einslege foreldre kan tilskot gjevast for inntil 40 dagar per år. Dersom vilkåra i andre ledd er oppfylt, kan det gjevast tilskot for inntil 30 dagar per år for kvar av foreldra eller inntil 60 dagar per år for einslege foreldre.
+Tilskot etter fyrste ledd kan gjevast til og med det kalenderåret barnet fyller 12 år, eller 18 år dersom det har kronisk eller langvarig sjukdom eller nedsett funksjonsevne, og dette medfører ei markert høgare risiko for at den personen det vert søkt om tilskot for får fråvær frå drifta for å ta seg av barnet.
 
-*Endra ved forskrifter [10 juni 2020 nr. 1220](https://lovdata.no/forskrift/2020-06-10-1220) (i kraft 1 jan 2021, endringa endra ved [forskrift 2 des 2020 nr. 2580](https://lovdata.no/forskrift/2020-12-02-2580)), [18 nov 2022 nr. 1981](https://lovdata.no/forskrift/2022-11-18-1981) (i kraft 1 jan 2023 og tilskot kan gjevast for avløysing frå og med denne datoen, endringa endra ved forskrift [15 des 2022 nr. 2235](https://lovdata.no/forskrift/2022-12-15-2235)).*
+Ved tilskot etter fyrste ledd kan det nyttast eigenmelding dei tre første dagane i kvart fråværstilfelle, men uansett ikkje meir enn ti dagar for kvar av foreldra eller 20 dagar for einslege foreldre per kalenderår. Ut over dette skal sjukdom dokumenterast med legeerklæring, mens legeundersøking, anna oppfølging eller opplæring skal dokumenterast med innkallingsbrev eller liknande.
+
+*Endra ved forskrifter [10 juni 2020 nr. 1220](https://lovdata.no/forskrift/2020-06-10-1220) (i kraft 1 jan 2021, endringa endra ved [forskrift 2 des 2020 nr. 2580](https://lovdata.no/forskrift/2020-12-02-2580)), [18 nov 2022 nr. 1981](https://lovdata.no/forskrift/2022-11-18-1981) (i kraft 1 jan 2023 og tilskot kan gjevast for avløysing frå og med denne datoen, endringa endra ved forskrift [15 des 2022 nr. 2235](https://lovdata.no/forskrift/2022-12-15-2235)), [23 des 2026 nr. 3219](https://lovdata.no/forskrift/2026-12-23-3219) (i kraft 1 jan 2027).*
+
+## § 6a. Tilskot ved pleie- og opplæringspengar
+
+Det kan gjevast tilskot når den personen det vert søkt tilskot for mottar pleiepengar eller opplæringspengar etter [folketrygdlova kapittel 9](../lover/lov-1997-02-28-19-folketrygdloven.md) for å ta seg av barn under 18 år. Tilskot på dette grunnlaget kan gjevast i inntil 425 dagar i løpet av éin treårsperiode for kvart barn.
+
+*Tilføyd ved forskrift [23 des 2026 nr. 3219](https://lovdata.no/forskrift/2026-12-23-3219) (i kraft 1 jan 2027).*
 
 ## § 7. Tilskot ved dødsfall
 
@@ -98,11 +106,11 @@ Tilskotet kan ikkje overdragast til eige eller pant.
 
 Landbruksdirektoratet administrerer tilskot etter denne forskrifta. Vedtak om tilskot gjerast av kommunen.
 
-Landbruksdirektoratet og statsforvaltaren kan i særskilte høve dispensera frå vilkåra i [§ 3](for-2014-12-19-1821-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.md) andre ledd, [§ 4](for-2014-12-19-1821-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.md) t.o.m. [§ 7](for-2014-12-19-1821-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.md) samt [§ 8](for-2014-12-19-1821-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.md) andre ledd.
+Landbruksdirektoratet og statsforvaltaren kan i særskilte høve dispensera frå vilkåra i [§ 3 andre ledd](for-2014-12-19-1821-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.md), [§ 7](for-2014-12-19-1821-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.md) og [§ 8 andre ledd](for-2014-12-19-1821-forskrift-om-tilskot-til-avloysing-ved-sjukdom-og-fodsel-mv.md).
 
 Vedtak som er gjort av kommunen kan klagast til statsforvaltaren. Vedtak som er gjort av statsforvaltaren kan klagast til Landbruksdirektoratet.
 
-*Endra ved [forskrifter 4 juli 2018 nr. 1151](https://lovdata.no/forskrift/2018-07-04-1151) (i kraft 15 aug 2018), [21 des 2020 nr. 3044](https://lovdata.no/forskrift/2020-12-21-3044) (i kraft 1 jan 2021).*
+*Endra ved forskrifter [4 juli 2018 nr. 1151](https://lovdata.no/forskrift/2018-07-04-1151) (i kraft 15 aug 2018), [21 des 2020 nr. 3044](https://lovdata.no/forskrift/2020-12-21-3044) (i kraft 1 jan 2021), [23 des 2026 nr. 3219](https://lovdata.no/forskrift/2026-12-23-3219) (i kraft 1 jan 2027).*
 
 ## § 10. Kontroll og innhenting av opplysningar
 

@@ -7,10 +7,10 @@
 - **Hjemmel:** lov 24.06.1994 nr. 39/§7; lov 24.06.1994 nr. 39/§11; lov 24.06.1994 nr. 39/§13; lov 24.06.1994 nr. 39/§14; lov 24.06.1994 nr. 39/§15; lov 24.06.1994 nr. 39/§16; lov 24.06.1994 nr. 39/§38; forskrift 15.02.2008 nr. 156; forskrift 13.12.2013 nr. 1455
 - **Publisert i:** I 1992 896
 - **I kraft fra:** 1992-08-01, 1994-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 10.12.2025 nr. 2849 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 19.12.2026 nr. 3192 fra 2027-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt ved Regjeringens res. av 30. juli 1992 med hjemmel i lov av 24. juni 1994 nr. 39 om sjøfarten (sjøloven) § 7, § 11, § 13, § 14, § 15, § 16 og § 38. Fremmet av Utenriksdepartementet. Tilføyd hjemmel: Delegeringsvedtak 15. februar 2008 nr. 156, delegeringsvedtak 13. desember 2013 nr. 1455. Endret ved forskrifter 13 sep 1996 nr. 910, 20 des 1996 nr. 1156, 17 des 1999 nr. 1354, 11 nov 2002 nr. 1313, 3 des 2004 nr. 1544, 23 nov 2007 nr. 1294, 15 feb 2008 nr. 154, 11 juli 2008 nr. 806, 11 des 2009 nr. 1536, 14 des 2009 nr. 1648, 28 april 2010 nr. 633, 22 des 2010 nr. 1846, 5 jan 2012 nr. 17, 12 jan 2012 nr. 74, 25 april 2012 nr. 428, 7 des 2012 nr. 1144, 11 jan 2013 nr. 30, 19 des 2013 nr. 1616, 1 jan 2014 nr. 238, 19 des 2014 nr. 1855, 15 des 2015 nr. 1641, 13 jan 2016 nr. 33, 17 juni 2016 nr. 750, 20 des 2016 nr. 1743, 18 des 2017 nr. 2197, 20 des 2018 nr. 2181, 20 des 2018 nr. 2201, 20 des 2019 nr. 2097 (i kraft 1 jan 2020), 26 juni 2020 nr. 1403 (i kraft 1 juli 2020), 27 juli 2020 nr. 1597 (i kraft 1 aug 2020), 23 des 2020 nr. 3159 (i kraft 1 jan 2021), 21 des 2021 nr. 3836 (i kraft 1 jan 2022), 20 des 2022 nr. 2452 (i kraft 1 jan 2023), 21 des 2023 nr. 2284 (i kraft 1 jan 2024), 22 des 2023 nr. 2316 (i kraft 1 jan 2024), 23 des 2024 nr. 3434 (i kraft 1 jan 2025), 10 des 2025 nr. 2849 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt ved Regjeringens res. av 30. juli 1992 med hjemmel i lov av 24. juni 1994 nr. 39 om sjøfarten (sjøloven) § 7, § 11, § 13, § 14, § 15, § 16 og § 38. Fremmet av Utenriksdepartementet. Tilføyd hjemmel: Delegeringsvedtak 15. februar 2008 nr. 156, delegeringsvedtak 13. desember 2013 nr. 1455. Endret ved forskrifter 13 sep 1996 nr. 910, 20 des 1996 nr. 1156, 17 des 1999 nr. 1354, 11 nov 2002 nr. 1313, 3 des 2004 nr. 1544, 23 nov 2007 nr. 1294, 15 feb 2008 nr. 154, 11 juli 2008 nr. 806, 11 des 2009 nr. 1536, 14 des 2009 nr. 1648, 28 april 2010 nr. 633, 22 des 2010 nr. 1846, 5 jan 2012 nr. 17, 12 jan 2012 nr. 74, 25 april 2012 nr. 428, 7 des 2012 nr. 1144, 11 jan 2013 nr. 30, 19 des 2013 nr. 1616, 1 jan 2014 nr. 238, 19 des 2014 nr. 1855, 15 des 2015 nr. 1641, 13 jan 2016 nr. 33, 17 juni 2016 nr. 750, 20 des 2016 nr. 1743, 18 des 2017 nr. 2197, 20 des 2018 nr. 2181, 20 des 2018 nr. 2201, 20 des 2019 nr. 2097 (i kraft 1 jan 2020), 26 juni 2020 nr. 1403 (i kraft 1 juli 2020), 27 juli 2020 nr. 1597 (i kraft 1 aug 2020), 23 des 2020 nr. 3159 (i kraft 1 jan 2021), 21 des 2021 nr. 3836 (i kraft 1 jan 2022), 20 des 2022 nr. 2452 (i kraft 1 jan 2023), 21 des 2023 nr. 2284 (i kraft 1 jan 2024), 22 des 2023 nr. 2316 (i kraft 1 jan 2024), 23 des 2024 nr. 3434 (i kraft 1 jan 2025), 10 des 2025 nr. 2849 (i kraft 1 jan 2026), 19 des 2026 nr. 3192 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1992-07-30-593>
 
 ## Kapittel 1. Generelle bestemmelser.
@@ -68,34 +68,34 @@ Ved betaling via bank skal forhåndstrykket blankett med kundeidentifikasjon (KI
 Det skal betales gebyr med følgende satser:
 
 - *Nyregistreringer:*
-  - Nyregistrering NOR registreringspliktig, bareboatregistrering og bygg kr 4 408
-  - Nyregistrering NOR ikke registreringspliktig (under 15 m) kr 4 408
-  - Nyregistrering NOR ikke registreringspliktig (under 15 m) som må dokumenteres av Sjøfartsdirektoratet kr 3 101
+  - Nyregistrering NOR registreringspliktig, bareboatregistrering og bygg kr 4 540
+  - Nyregistrering NOR ikke registreringspliktig (under 15 m) kr 4 540
+  - Nyregistrering NOR ikke registreringspliktig (under 15 m) som må dokumenteres av Sjøfartsdirektoratet kr 3 194
 - *Årsgebyr:*
-  - Årsgebyr NOR fritidsfartøy fra 7 meter, men under 24 meter kr 237
+  - Årsgebyr NOR fritidsfartøy fra 7 meter, men under 24 meter kr 244
 - *Endringer felles for alle fartøy:*
-  - Endring av andre juridiske roller kr 1 329
-  - Endring av hjemsted kr 889
-  - Registrering av pant kr 3 101
-  - Registrering av flåtepant kr 3 101 pr. skip
-  - Samtykke/påtegning av pant kr 2 656
-  - Sletting av NOR-registreringspliktige fartøy og bareboatregistrering kr 2 656
-  - Bareboat-utflagging kr 2 656
-  - Pantattest/utskrift kr 796
-  - Hjemmels- og heftelsesattest kr 796
-  - Slettelsesattest kr 796
-  - Journalbekreftelse kr 796
-  - Kopi av dokument kr 308
-  - Skipsliste kr 796
+  - Endring av andre juridiske roller kr 1 369
+  - Endring av hjemsted kr 916
+  - Registrering av pant kr 3 194
+  - Registrering av flåtepant kr 3 194 pr. skip
+  - Samtykke / påtegning av pant kr 2 736
+  - Sletting av NOR-registreringspliktige fartøy og bareboatregistrering kr 2 736
+  - Bareboat-utflagging kr 2 736
+  - Pantattest/utskrift kr 819
+  - Hjemmels- og heftelsesattest kr 819
+  - Slettelsesattest kr 819
+  - Journalbekreftelse kr 819
+  - Kopi av dokument kr 317
+  - Skipsliste kr 819
 - *Endringer NOR pliktige (15 m og over) og bygg:*
-  - Registrering av endring eier kr 2 656
-  - Endring av skips navn kr 3 531
+  - Registrering av endring eier kr 2 736
+  - Endring av skips navn kr 3 637
 - *Endringer NOR ikke registreringspliktige (under 15 m):*
-  - Registrering av endring eier kr 2 124
-  - Endring av skips navn kr 889
-  - Registrering av samtidig eier/navn/hjemsted kr 2 124.
+  - Registrering av endring eier kr 2 188
+  - Endring av skips navn kr 916
+  - Registrering av samtidig eier/navn/hjemsted kr 2 188.
 
-*Endret ved [forskrifter 17 des 1999 nr. 1354](https://lovdata.no/forskrift/1999-12-17-1354) (i kraft 1 jan 2000), [15 feb 2008 nr. 154](https://lovdata.no/forskrift/2008-02-15-154) (i kraft 1 juli 2008), [11 juli 2008 nr. 806](https://lovdata.no/forskrift/2008-07-11-806), [14 des 2009 nr. 1648](https://lovdata.no/forskrift/2009-12-14-1648) (i kraft 1 jan 2010), [28 april 2010 nr. 633](https://lovdata.no/forskrift/2010-04-28-633) (i kraft 1 juli 2010), [22 des 2010 nr. 1846](https://lovdata.no/forskrift/2010-12-22-1846) (i kraft 1 jan 2011), [5 jan 2012 nr. 17](https://lovdata.no/forskrift/2012-01-05-17), [25 april 2012 nr. 428](https://lovdata.no/forskrift/2012-04-25-428), [11 jan 2013 nr. 30](https://lovdata.no/forskrift/2013-01-11-30), [19 des 2013 nr. 1616](https://lovdata.no/forskrift/2013-12-19-1616) (i kraft 1 jan 2014), [19 des 2014 nr. 1855](https://lovdata.no/forskrift/2014-12-19-1855) (i kraft 1 jan 2015), [15 des 2015 nr. 1641](https://lovdata.no/forskrift/2015-12-15-1641) (i kraft 1 jan 2016), [20 des 2016 nr. 1743](https://lovdata.no/forskrift/2016-12-20-1743) (i kraft 1 jan 2017), [18 des 2017 nr. 2197](https://lovdata.no/forskrift/2017-12-18-2197) (i kraft 1 jan 2018), [20 des 2018 nr. 2181](https://lovdata.no/forskrift/2018-12-20-2181) (i kraft 1 jan 2019), [20 des 2019 nr. 2097](https://lovdata.no/forskrift/2019-12-20-2097) (i kraft 1 jan 2020), [26 juni 2020 nr. 1403](https://lovdata.no/forskrift/2020-06-26-1403) (i kraft 1 juli 2020), [27 juli 2020 nr. 1597](https://lovdata.no/forskrift/2020-07-27-1597) (i kraft 1 aug 2020), [23 des 2020 nr. 3159](https://lovdata.no/forskrift/2020-12-23-3159) (i kraft 1 jan 2021), [21 des 2021 nr. 3836](https://lovdata.no/forskrift/2021-12-21-3836) (i kraft 1 jan 2022), [20 des 2022 nr. 2452](https://lovdata.no/forskrift/2022-12-20-2452) (i kraft 1 jan 2023), [22 des 2023 nr. 2316](https://lovdata.no/forskrift/2023-12-22-2316) (i kraft 1 jan 2024), [23 des 2024 nr. 3434](https://lovdata.no/forskrift/2024-12-23-3434) (i kraft 1 jan 2025), [10 des 2025 nr. 2849](https://lovdata.no/forskrift/2025-12-10-2849) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 17 des 1999 nr. 1354](https://lovdata.no/forskrift/1999-12-17-1354) (i kraft 1 jan 2000), [15 feb 2008 nr. 154](https://lovdata.no/forskrift/2008-02-15-154) (i kraft 1 juli 2008), [11 juli 2008 nr. 806](https://lovdata.no/forskrift/2008-07-11-806), [14 des 2009 nr. 1648](https://lovdata.no/forskrift/2009-12-14-1648) (i kraft 1 jan 2010), [28 april 2010 nr. 633](https://lovdata.no/forskrift/2010-04-28-633) (i kraft 1 juli 2010), [22 des 2010 nr. 1846](https://lovdata.no/forskrift/2010-12-22-1846) (i kraft 1 jan 2011), [5 jan 2012 nr. 17](https://lovdata.no/forskrift/2012-01-05-17), [25 april 2012 nr. 428](https://lovdata.no/forskrift/2012-04-25-428), [11 jan 2013 nr. 30](https://lovdata.no/forskrift/2013-01-11-30), [19 des 2013 nr. 1616](https://lovdata.no/forskrift/2013-12-19-1616) (i kraft 1 jan 2014), [19 des 2014 nr. 1855](https://lovdata.no/forskrift/2014-12-19-1855) (i kraft 1 jan 2015), [15 des 2015 nr. 1641](https://lovdata.no/forskrift/2015-12-15-1641) (i kraft 1 jan 2016), [20 des 2016 nr. 1743](https://lovdata.no/forskrift/2016-12-20-1743) (i kraft 1 jan 2017), [18 des 2017 nr. 2197](https://lovdata.no/forskrift/2017-12-18-2197) (i kraft 1 jan 2018), [20 des 2018 nr. 2181](https://lovdata.no/forskrift/2018-12-20-2181) (i kraft 1 jan 2019), [20 des 2019 nr. 2097](https://lovdata.no/forskrift/2019-12-20-2097) (i kraft 1 jan 2020), [26 juni 2020 nr. 1403](https://lovdata.no/forskrift/2020-06-26-1403) (i kraft 1 juli 2020), [27 juli 2020 nr. 1597](https://lovdata.no/forskrift/2020-07-27-1597) (i kraft 1 aug 2020), [23 des 2020 nr. 3159](https://lovdata.no/forskrift/2020-12-23-3159) (i kraft 1 jan 2021), [21 des 2021 nr. 3836](https://lovdata.no/forskrift/2021-12-21-3836) (i kraft 1 jan 2022), [20 des 2022 nr. 2452](https://lovdata.no/forskrift/2022-12-20-2452) (i kraft 1 jan 2023), [22 des 2023 nr. 2316](https://lovdata.no/forskrift/2023-12-22-2316) (i kraft 1 jan 2024), [23 des 2024 nr. 3434](https://lovdata.no/forskrift/2024-12-23-3434) (i kraft 1 jan 2025), [10 des 2025 nr. 2849](https://lovdata.no/forskrift/2025-12-10-2849) (i kraft 1 jan 2026), [19 des 2026 nr. 3192](https://lovdata.no/forskrift/2026-12-19-3192) (i kraft 1 jan 2027).*
 
 ## Kapittel 2. Fremgangsmåte mv. ved registrering.
 

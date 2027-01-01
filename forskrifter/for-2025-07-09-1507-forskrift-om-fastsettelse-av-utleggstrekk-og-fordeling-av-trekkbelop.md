@@ -7,7 +7,9 @@
 - **Hjemmel:** lov 08.06.1984 nr. 59/§2-7; lov 08.06.1984 nr. 59/§2-8; lov 08.06.1984 nr. 59/§2-11; forskrift 20.06.2025 nr. 1130
 - **Kunngjort:** 2025-07-10 13:45
 - **I kraft fra:** 2026-01-01
-- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. juli 2025 med hjemmel i lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett (dekningsloven) § 2-7 første ledd tredje og fjerde punktum, § 2-8 fjerde ledd og § 2-11 første ledd andre punktum, jf. delegeringsvedtak 20. juni 2025 nr. 1130. Endres ved forskrift 4 des 2026 nr. 2678 (i kraft 1 jan 2027).
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 04.12.2026 nr. 2678 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. juli 2025 med hjemmel i lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett (dekningsloven) § 2-7 første ledd tredje og fjerde punktum, § 2-8 fjerde ledd og § 2-11 første ledd andre punktum, jf. delegeringsvedtak 20. juni 2025 nr. 1130. Endret ved forskrift 4 des 2026 nr. 2678 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-07-09-1507>
 
 ## § 1. Fastsettelse av utleggstrekk
@@ -77,8 +79,8 @@ Forskriften [§§ 1](for-2025-07-09-1507-forskrift-om-fastsettelse-av-utleggstre
 
 Forskriften trer i kraft 1. januar 2026. [§§ 1](for-2025-07-09-1507-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) til [3](for-2025-07-09-1507-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) og [§ 8](for-2025-07-09-1507-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) kommer til anvendelse i tilfeller som behandles etter nytt regelverk for utlegg, jf. [delegering 10. juni 2025 nr. 968 av Kongens myndighet etter innkrevingsloven § 40 andre og tredje ledd til Finansdepartementet](https://lovdata.no/forskrift/2025-06-10-968). [§§ 4](for-2025-07-09-1507-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) til [7](for-2025-07-09-1507-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) kommer til anvendelse ved fordelingen av trekkbeløp etter ny ordning, jf. [dekningsloven § 2-8 første ledd](../lover/lov-1984-06-08-59-dekningsloven.md) som endret ved [innkrevingsloven](../lover/lov-2025-04-25-12-innkrevingsloven.md).
 
-Frem til 1. januar 2027 fordeles trekkbeløp til krav med prioritet etter [dekningsloven § 2-8 første ledd bokstav a](../lover/lov-1984-06-08-59-dekningsloven.md) i samsvar med tidligere praksis.
+Frem til 1. januar 2030 skal bidragskrav med prioritet etter [dekningsloven § 2-8 første ledd bokstav a](../lover/lov-1984-06-08-59-dekningsloven.md) som innkreves av Innkrevingsmyndigheten, dekkes før bidragskrav som namsfogden har besluttet at skal dekkes ved utleggstrekk.
 
-Frem til 1. januar 2027 gjelder ikke [§ 7](../lover/lov-1989-02-17-2-forskotteringsloven.md) for folketrygdens regresskrav etter [forskotteringsloven § 10](../lover/lov-1989-02-17-2-forskotteringsloven.md), jf. [forskrift 1. juli 2025 nr. 1418 om overgangsregler for innkrevingsloven og endringer i andre lover § 22](for-2025-07-01-1418-forskrift-om-overgangsregler-for-innkrevingsloven-og-endringer-i-andre-lover.md).
+Frem til 1. januar 2030 skal folketrygdens regresskrav etter [forskotteringsloven § 10](../lover/lov-1989-02-17-2-forskotteringsloven.md) dekkes etter at alle andre krav med prioritet etter [dekningsloven § 2-8 første ledd bokstav d](../lover/lov-1984-06-08-59-dekningsloven.md) har fått dekning.
 
-***Endres** ved forskrift [4 des 2026 nr. 2678](for-2026-12-04-2678-forskrift-om-endring-i-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [4 des 2026 nr. 2678](for-2026-12-04-2678-forskrift-om-endring-i-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbelop.md) (i kraft 1 jan 2027).*

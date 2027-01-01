@@ -8,11 +8,11 @@
 - **Publisert i:** I 2015 hefte 15
 - **Kunngjort:** 2015-12-23 15:30
 - **I kraft fra:** 2016-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 16.12.2025 nr. 2819 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3190 fra 2027-01-01
 - **Endrer:** forskrift 16.12.2003 nr. 1551
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 11. desember 2015 med hjemmel i lov 20. juni 2025 nr. 106 om Foretaksregisteret (foretaksregisterloven) § 4-8 og § 9-1, lov 7. juni 1935 nr. 2 om tinglysing § 34 fjerde og femte ledd, lov 20. juni 2025 nr. 105 om Enhetsregisteret (enhetsregisterloven) § 5-8 og § 9-1, lov 17. juli 1998 nr. 56 om årsregnskap m.v. (regnskapsloven) § 8-1, lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs (konkursloven) § 144, lov 6. juni 1997 nr. 35 om Oppgaveregisteret § 2 og lov 29. juni 2007 nr. 88 om register for frivillig virksomhet § 16. Endret ved forskrifter 19 mai 2018 nr. 783, 19 des 2023 nr. 2222 (i kraft 1 jan 2024), 20 des 2024 nr. 3389 (i kraft 1 jan 2025), 20 juni 2025 nr. 1155 (i kraft 1 juli 2025), 6 aug 2025 nr. 1614 (i kraft 1 jan 2026, bl.a. hjemmel), 16 des 2025 nr. 2819 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 11. desember 2015 med hjemmel i lov 20. juni 2025 nr. 106 om Foretaksregisteret (foretaksregisterloven) § 4-8 og § 9-1, lov 7. juni 1935 nr. 2 om tinglysing § 34 fjerde og femte ledd, lov 20. juni 2025 nr. 105 om Enhetsregisteret (enhetsregisterloven) § 5-8 og § 9-1, lov 17. juli 1998 nr. 56 om årsregnskap m.v. (regnskapsloven) § 8-1, lov 8. juni 1984 nr. 58 om rekonstruksjonsforhandling og konkurs (konkursloven) § 144, lov 6. juni 1997 nr. 35 om Oppgaveregisteret § 2 og lov 29. juni 2007 nr. 88 om register for frivillig virksomhet § 16. Endret ved forskrifter 19 mai 2018 nr. 783, 19 des 2023 nr. 2222 (i kraft 1 jan 2024), 20 des 2024 nr. 3389 (i kraft 1 jan 2025), 20 juni 2025 nr. 1155 (i kraft 1 juli 2025), 6 aug 2025 nr. 1614 (i kraft 1 jan 2026, bl.a. hjemmel), 16 des 2025 nr. 2819 (i kraft 1 jan 2026), 18 des 2026 nr. 3190 (i kraft 1 jan 2027, bl.a. hjemmel).
 - **Kilde:** <https://lovdata.no/forskrift/2015-12-11-1668>
 
 ## § 1. Virkeområde
@@ -35,61 +35,62 @@ Registerføreren kan ettergi krav på gebyr i konkrete saker, dersom en registre
 
 ## § 4. Gebyr for registrering og tinglysing i Løsøreregisteret
 
-Det skal betales gebyr med 983 kroner ved elektronisk innsendelse til Løsøreregisteret og 1 417 kroner ved innsendelse på en annen måte for
+Det skal betales gebyr med 1 061 kroner ved elektronisk innsendelse til Løsøreregisteret og 1 530 kroner ved innsendelse på en annen måte for
 
-a. tinglysing av pantedokument, herunder avtale som etter [panteloven § 3-22](../lover/lov-1980-02-08-2-panteloven.md) likestilles med salgspantavtale
+a. tinglysing av pantedokument, herunder avtale som [panteloven § 3-22](../lover/lov-1980-02-08-2-panteloven.md) likestilles  
+   med salgspantavtale
 b. tinglysing av avtale om faktoring
 c. tinglysing eller registrering av andre dokumenter.
 
 Det skal ikke betales gebyr for tinglysing, registrering eller anmerkning i Løsøreregisteret av
 
 a. sletting
-b. melding som domstolen, gjeldsnemnda eller bostyrer foretar i medhold av konkursloven eller panteloven
+b. melding som domstolen, rekonstruktør eller bostyrer foretar i medhold av [konkursloven](../lover/lov-1984-06-08-58-konkursloven.md) eller [panteloven](../lover/lov-1980-02-08-2-panteloven.md)
 c. avgjørelse i medhold av vergemålsloven
 d. utleggsforretning og arrestforretning
 e. avgjørelser i medhold av gjeldsordningsloven.
 
-*Endret ved forskrifter [19 des 2023 nr. 2222](https://lovdata.no/forskrift/2023-12-19-2222) (i kraft 1 jan 2024), [20 des 2024 nr. 3389](https://lovdata.no/forskrift/2024-12-20-3389) (i kraft 1 jan 2025), [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [19 des 2023 nr. 2222](https://lovdata.no/forskrift/2023-12-19-2222) (i kraft 1 jan 2024), [20 des 2024 nr. 3389](https://lovdata.no/forskrift/2024-12-20-3389) (i kraft 1 jan 2025), [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026), [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
 
 ## § 4a. Gebyr for massetinglysing i Løsøreregisteret
 
-Ved felles elektronisk tinglysing av overdragelse av flere pantedokumenter skal det betales et gebyr på 983 kroner.
+Ved felles elektronisk tinglysing av overdragelse av flere pantedokumenter skal det betales et gebyr på 1 061 kroner.
 
 Tinglysingsmyndigheten kan sette et makstak for antall overdragelser i hver melding. Det skal betales ett gebyr for hver melding.
 
-*Tilføyd ved forskrift [20 juni 2025 nr. 1155](https://lovdata.no/forskrift/2025-06-20-1155) (i kraft 1 juli 2025), endret ved forskrift [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [20 juni 2025 nr. 1155](https://lovdata.no/forskrift/2025-06-20-1155) (i kraft 1 juli 2025), endret ved forskrifter [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026), [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
 
 ## § 5. Gebyr for registrering i Foretaksregisteret og utstedelse av kunngjøringer
 
-For registrering av foretak hvor alle eller enkelte deltakere, eiere eller tilsvarende har begrenset ansvar, skal det betales gebyr med 6 825 kroner ved elektronisk innsendelse til Foretaksregisteret og 7 912 kroner ved innsendelse på annen måte. Andre foretak skal betale gebyr med 3 883 kroner ved elektronisk innsendelse til Foretaksregisteret og 4 398 kroner ved innsendelse på annen måte.
+For registrering av foretak hvor alle eller enkelte deltakere, eiere eller tilsvarende har begrenset ansvar, skal det betales gebyr med 7 122 kroner ved elektronisk innsendelse til Foretaksregisteret og 8 136 kroner ved innsendelse på annen måte. Andre foretak skal betale gebyr med 4 378 kroner ved elektronisk innsendelse til Foretaksregisteret og 4 858 kroner ved innsendelse på annen måte.
 
-Foretak som er registrert i Enhetsregisteret og som senere registreres i Foretaksregisteret, skal betale gebyr med 3 185 kroner ved elektronisk innsendelse til Foretaksregisteret og 3 700 kroner ved innsendelse på annen måte.
+Foretak som er registrert i Enhetsregisteret og som senere registreres i Foretaksregisteret, skal betale gebyr med 3 622 kroner ved elektronisk innsendelse til Foretaksregisteret og 4 102 kroner ved innsendelse på annen måte.
 
-Det betales gebyr med 1 276 kroner ved elektronisk innsendelse og 2 509 kroner ved innsendelse på annen måte for kunngjøring av
+Det betales gebyr med 1 190 kroner ved elektronisk innsendelse og 2 340 kroner ved innsendelse på annen måte for kunngjøring av
 
-a. kreditorvarsel
+a. Kreditorvarsel
 b. endring av foretaksnavn
 c. endring av det som er registrert om et foretaks ansvarlige deltakere
-d. fusjonsplan
-e. fisjonsplan
-f. flytteplan
+d. Fusjonsplan
+e. Fisjonsplan
+f. Flytteplan
 g. andre tiltak med hjemmel i særlovgining.
 
-*Endret ved forskrifter [19 des 2023 nr. 2222](https://lovdata.no/forskrift/2023-12-19-2222) (i kraft 1 jan 2024), [20 des 2024 nr. 3389](https://lovdata.no/forskrift/2024-12-20-3389) (i kraft 1 jan 2025), [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [19 des 2023 nr. 2222](https://lovdata.no/forskrift/2023-12-19-2222) (i kraft 1 jan 2024), [20 des 2024 nr. 3389](https://lovdata.no/forskrift/2024-12-20-3389) (i kraft 1 jan 2025), [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026), [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
 
 ## § 5a. Gebyr for registrering i Enhetsregisteret
 
-For førstegangsregistrering skal det betales gebyr med 2 181 kroner ved elektronisk innsendelse til Enhetsregisteret og 2 746 kroner ved innsendelse på annen måte. Det skal ikke betales gebyr ved førstegangsregistrering av lag, foreninger og ungdoms- og studentbedrifter.
+For nyregistrering skal det betales gebyr med 2 200 kroner ved elektronisk innsendelse til Enhetsregisteret og 2 770 kroner ved innsendelse på annen måte. Det skal ikke betales gebyr ved nyregistrering av lag, foreninger og ungdoms- og studentbedrifter.
 
 Første ledd gjelder ikke der det betales gebyr som nevnt i [§ 5 første ledd](for-2015-12-11-1668-forskrift-om-gebyr-til-bronnoysundregistrene.md).
 
-*Tilføyd ved forskrift [19 des 2023 nr. 2222](https://lovdata.no/forskrift/2023-12-19-2222) (i kraft 1 jan 2024), endret ved forskrifter [20 des 2024 nr. 3389](https://lovdata.no/forskrift/2024-12-20-3389) (i kraft 1 jan 2025), [6 aug 2025 nr. 1614](https://lovdata.no/forskrift/2025-08-06-1614) (i kraft 1 jan 2026), [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [19 des 2023 nr. 2222](https://lovdata.no/forskrift/2023-12-19-2222) (i kraft 1 jan 2024), endret ved forskrifter [20 des 2024 nr. 3389](https://lovdata.no/forskrift/2024-12-20-3389) (i kraft 1 jan 2025), [6 aug 2025 nr. 1614](https://lovdata.no/forskrift/2025-08-06-1614) (i kraft 1 jan 2026), [16 des 2025 nr. 2819](https://lovdata.no/forskrift/2025-12-16-2819) (i kraft 1 jan 2026), [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
 
 ## § 6. Informasjon fra Brønnøysundregistrene
 
 Informasjon fra Brønnøysundregistrene kan gis muntlig, skriftlig eller elektronisk.
 
-Når informasjonen både bestilles og utleveres via registerførerens nettbaserte bestillingsløsning eller via Altinn, er informasjonen gebyrfri. For bestilling og avgivelse på andre måter gjelder bestemmelsene i [§ 7](for-2015-12-11-1668-forskrift-om-gebyr-til-bronnoysundregistrene.md) til [§ 13](for-2015-12-11-1668-forskrift-om-gebyr-til-bronnoysundregistrene.md).
+Når informasjonen både bestilles og utleveres via registerførerens nettbaserte bestillingsløsninger eller via Altinn, er informasjonen gebyrfri. For bestilling og avgivelse på andre måter gjelder bestemmelsene i [§ 7](for-2015-12-11-1668-forskrift-om-gebyr-til-bronnoysundregistrene.md) til [§ 13](for-2015-12-11-1668-forskrift-om-gebyr-til-bronnoysundregistrene.md).
 
 Alle kan bestille utskrift av det som er registrert på en entydig betegnet person, registreringsenhet eller motorvogn. Den det bestilles opplysninger om skal identifiseres med navn og fødselsnummer eller organisasjonsnummer. Motorvogn skal identifiseres med registreringsnummer. Kravene til identifikasjon gjelder likevel ikke ved bestilling av oversikt eller informasjon om enheter som er registrert med en eller flere nærmere angitte opplysninger.
 
@@ -97,15 +98,17 @@ Retten til innsyn etter offentleglova gjelder for innsendte opplysninger som ikk
 
 Registerføreren skal gi offentlige myndigheter som trenger informasjonen for sin myndighetsutøvelse, gratis tilgang til registerinformasjonen. Det samme gjelder for registerinformasjon som trengs for offentlig planleggingsarbeid og lignende. Registerføreren kan fastsette hvordan informasjonen skal gjøres tilgjengelig. Dersom informasjonen ønskes levert på en annen måte enn det som er standard leveringsmåte, kan registerføreren kreve gebyr for å dekke merkostnadene.
 
+*Endret ved forskrift [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
+
 ## § 7. Særlige regler for informasjon fra Løsøreregisteret
 
-Gebyret for å utstede pantattest og attestert kopi av tinglyst eller registrert dokument fra Løsøreregisteret er 181 kroner.
+Gebyret for å utstede registerutskrift og attestert kopi av tinglyst eller registrert dokument fra Løsøreregisteret er 181 kroner.
 
-Kopi av gjeldsordningsavtale kan bare rekvireres av tingretten, namsmenn, offentlig myndighet, skyldneren og dennes ektefelle, kreditorer og andre parter.
+Opplysninger om ektepakter tinglyst før Løsøreregisterets ikrafttreden 1. januar 1981 vil ikke fremgå av registerutskrift og andre utskrifter, og må derfor bestilles særskilt.
 
-Opplysninger om ektepakter tinglyst før Løsøreregisterets ikrafttreden 1. januar 1981 vil ikke fremgå av pantattest og andre utskrifter, og må derfor bestilles særskilt.
+Opplysninger om utleggstrekk og forretninger om «intet til utlegg» kan bare gis til advokater, finansinstitusjoner, inkassobyråer, kredittopplysningsbyråer og offentlige myndigheter med taushetsplikt etter [forvaltningsloven](../lover/lov-1967-02-10-forvaltningsloven.md) eller annen lov, jf. [tinglysingsloven § 34a tredje ledd](../lover/lov-1935-06-07-2-tinglysingsloven.md). Registerføreren fastsetter gebyret for å utlevere opplysningene. Gebyret skal ikke overstige kostnadene ved å registrere utleggsforretningene, tilrettelegge og utlevere informasjonen.
 
-Opplysninger om utleggstrekk og forretninger om «intet til utlegg» kan bare gis til advokater, finansinstitusjoner, inkassobyråer, kredittopplysningsbyråer og offentlige myndigheter med taushetsplikt etter forvaltningsloven eller annen lov, jf. [tinglysingsloven § 34a](../lover/lov-1935-06-07-2-tinglysingsloven.md) tredje ledd. Registerføreren fastsetter gebyret for å utlevere opplysningene. Gebyret skal ikke overstige kostnadene ved å registrere utleggsforretningene, tilrettelegge og utlevere informasjonen.
+*Endret ved forskrift [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
 
 ## § 8. Særlige regler for informasjon fra Enhetsregisteret
 
@@ -113,11 +116,11 @@ Det skal betales et gebyr for informasjon fra Enhetsregisteret med
 
 a. 120 kroner for registerutskrift uten tilknytning til melding
 b. 241 kroner for kopi av registermelding med vedlegg
-c. 181 kroner for sammenstilling av opplysninger om en persons tilknytning til næringsvirksomhet (rolleoversikt).
+c. 181 kroner for sammenstilling av opplysninger om en fysisk eller juridisk persons tilknytning til næringsvirksomhet (rolleoversikt).
 
 Informasjon som bestilleren har krav på etter personvernforordningen artikkel 13 og 14 jf. [personopplysningsloven § 1](../lover/lov-2018-06-15-38-personopplysningsloven.md) første ledd, utleveres gebyrfritt.
 
-*Endret ved [forskrift 19 mai 2018 nr. 783](https://lovdata.no/forskrift/2018-05-19-783) (i kraft 20 juli 2018).*
+*Endret ved forskrifter [19 mai 2018 nr. 783](https://lovdata.no/forskrift/2018-05-19-783) (i kraft 20 juli 2018), [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
 
 ## § 9. Særlige regler for informasjon fra Foretaksregisteret
 
@@ -146,14 +149,14 @@ Kredittopplysningsforetak kan abonnere på periodiske utskrifter i elektronisk f
 a. tvangsforretninger
 b. frivillige pantsettelser etter [panteloven § 3-4](../lover/lov-1980-02-08-2-panteloven.md), [§ 3-8](../lover/lov-1980-02-08-2-panteloven.md), [§ 3-9](../lover/lov-1980-02-08-2-panteloven.md), [§ 3-10](../lover/lov-1980-02-08-2-panteloven.md), [§ 3-11](../lover/lov-1980-02-08-2-panteloven.md), [§ 3-14](../lover/lov-1980-02-08-2-panteloven.md), [§ 3-17](../lover/lov-1980-02-08-2-panteloven.md) og [§ 3-22](../lover/lov-1980-02-08-2-panteloven.md)
 c. faktoringavtaler
-d. meldinger om åpning av konkurs eller akkordforhandling, blant annet meldinger om abandonering etter [konkursloven § 117b](../lover/lov-1984-06-08-58-konkursloven.md)
+d. meldinger om åpning av konkurs eller rekonstruksjonsforhandling, blant annet meldinger om abandonering etter [konkursloven § 117b](../lover/lov-1984-06-08-58-konkursloven.md)
 e. åpning av gjeldsforhandling og frivillig og tvungen gjeldsordning
 f. avgjørelse i medhold av vergemålsloven
 g. konkurskarantene.
 
 Registerføreren fastsetter gebyrene og betalingsvilkårene for de utvidede informasjonstjenestene som til enhver tid er tilgjengelige. Gebyrene skal bare dekke kostnadene ved å legge til rette og utlevere informasjonen. Registerføreren kan på særskilte vilkår gi gratis tilgang til registerinformasjon for forskning mv.
 
-*Endret ved [forskrift 19 mai 2018 nr. 783](https://lovdata.no/forskrift/2018-05-19-783) (i kraft 20 juli 2018).*
+*Endret ved forskrifter [19 mai 2018 nr. 783](https://lovdata.no/forskrift/2018-05-19-783) (i kraft 20 juli 2018), [18 des 2026 nr. 3190](https://lovdata.no/forskrift/2026-12-18-3190) (i kraft 1 jan 2027).*
 
 ## § 14. Ikraftsetting
 

@@ -208,7 +208,7 @@ Det er ikke klagerett til Kongen over vedtak i medhold av [lov 28. juli 1949 nr.
 
 ### § 25. Finansdepartementet
 
-Det er ikke klagerett til Kongen over vedtak i medhold av [lov 19. mai 1933 nr. 11](../lover/lov-1933-05-19-11-saeravgiftsloven.md) om særavgifter og [lov 19. juni 2009 nr. 58](../lover/lov-2009-06-19-58-merverdiavgiftsloven.md) om merverdiavgift.
+Det er ikke klagerett til Kongen over vedtak i medhold av [lov 19. mai 1933 nr. 11](https://lovdata.no/lov/1933-05-19-11) om særavgifter og [lov 19. juni 2009 nr. 58](../lover/lov-2009-06-19-58-merverdiavgiftsloven.md) om merverdiavgift.
 
 *Endret ved [forskrifter 24 juni 2011 nr. 627](https://lovdata.no/forskrift/2011-06-24-627), [4 april 2014 nr. 392](https://lovdata.no/forskrift/2014-04-04-392).*
 

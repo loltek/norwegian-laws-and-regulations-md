@@ -9,11 +9,11 @@
 - **Publisert i:** I 2013 hefte 13
 - **Kunngjort:** 2013-09-20 15:15
 - **I kraft fra:** 2013-09-13, 2014-07-01, 2019-04-26
-- **Siste endring i kraft:** 2025-10-17
-- **Sist endret ved:** forskrift 17.10.2025 nr. 2056
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 2999 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-09-06 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 20. september 2013 med hjemmel i lov 28. mai 2010 nr. 16 om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterloven) § 9, § 12, § 14, § 29, § 30, § 31, § 34, § 38, § 40, § 41, § 45, § 50, § 52, § 63, § 65a, § 69 og § 70. Fremmet av Justis- og beredskapsdepartementet. Tilføyd hjemmel: Lov 20. april 2018 nr. 8 om grensetilsyn og grensekontroll av personer (grenseloven) § 16a. Endret ved forskrifter 27 sep 2013 nr. 1133, 13 des 2013 nr. 1450, 20 juni 2014 nr. 790, 19 des 2014 nr. 1827, 19 juni 2015 nr. 673, 4 des 2015 nr. 1398, 3 juni 2016 nr. 570, 9 sep 2016 nr. 1048, 9 juni 2017 nr. 714, 27 april 2018 nr. 643, 22 juni 2018 nr. 952, 26 april 2019 nr. 546 (bl.a. ikrafttredelse), 25 sep 2020 nr. 1829 (i kraft 26 okt 2020), 11 des 2020 nr. 2703 (i kraft 1 feb 2021), 18 juni 2021 nr. 1982, 17 sep 2021 nr. 2776, 3 sep 2021 nr. 2658 (i kraft 1 nov 2021), 3 des 2021 nr. 3395, 18 juni 2021 nr. 1982 (i kraft 1 jan 2022), 3 sep 2021 nr. 2654 (i kraft 1 jan 2022), 29 april 2022 nr. 646 (i kraft 1 mai 2022), 14 okt 2022 nr. 1750, 27 okt 2023 nr. 1723 (i kraft 1 nov 2023), 14 juni 2024 nr. 1008 (i kraft 1 juli 2024), 15 nov 2024 nr. 2786, 6 des 2024 nr. 2948 (i kraft 12 des 2024), 6 juni 2025 nr. 962 (i kraft 1 juli 2025), 17 okt 2025 nr. 2056. Endres ved forskrifter 27 nov 2026 nr. 2508 (i kraft 1 jan 2027), 18 des 2026 nr. 2978 (i kraft 1 jan 2027), 18 des 2026 nr. 2999 (i kraft 1 jan 2027), 9 juni 2017 nr. 714 (i kraft senere iflg. forskriftens romertall II). Rettelser: 23.10.2014 (§ 86-6 nr. 5, protokolltilførsel), 07.05.2018 (plassering av kapittel 74), 06.09.2021 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 20. september 2013 med hjemmel i lov 28. mai 2010 nr. 16 om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterloven) § 9, § 12, § 14, § 29, § 30, § 31, § 34, § 38, § 40, § 41, § 45, § 50, § 52, § 63, § 65a, § 69 og § 70. Fremmet av Justis- og beredskapsdepartementet. Tilføyd hjemmel: Lov 20. april 2018 nr. 8 om grensetilsyn og grensekontroll av personer (grenseloven) § 16a. Endret ved forskrifter 27 sep 2013 nr. 1133, 13 des 2013 nr. 1450, 20 juni 2014 nr. 790, 19 des 2014 nr. 1827, 19 juni 2015 nr. 673, 4 des 2015 nr. 1398, 3 juni 2016 nr. 570, 9 sep 2016 nr. 1048, 9 juni 2017 nr. 714, 27 april 2018 nr. 643, 22 juni 2018 nr. 952, 26 april 2019 nr. 546 (bl.a. ikrafttredelse), 25 sep 2020 nr. 1829 (i kraft 26 okt 2020), 11 des 2020 nr. 2703 (i kraft 1 feb 2021), 18 juni 2021 nr. 1982, 17 sep 2021 nr. 2776, 3 sep 2021 nr. 2658 (i kraft 1 nov 2021), 3 des 2021 nr. 3395, 18 juni 2021 nr. 1982 (i kraft 1 jan 2022), 3 sep 2021 nr. 2654 (i kraft 1 jan 2022), 29 april 2022 nr. 646 (i kraft 1 mai 2022), 14 okt 2022 nr. 1750, 27 okt 2023 nr. 1723 (i kraft 1 nov 2023), 14 juni 2024 nr. 1008 (i kraft 1 juli 2024), 15 nov 2024 nr. 2786, 6 des 2024 nr. 2948 (i kraft 12 des 2024), 6 juni 2025 nr. 962 (i kraft 1 juli 2025), 17 okt 2025 nr. 2056, 27 nov 2026 nr. 2508 (i kraft 1 jan 2027), 18 des 2026 nr. 2978 (i kraft 1 jan 2027), 18 des 2026 nr. 2999 (i kraft 1 jan 2027). Endres ved forskrift 9 juni 2017 nr. 714 (i kraft senere iflg. forskriftens romertall II). Rettelser: 23.10.2014 (§ 86-6 nr. 5, protokolltilførsel), 07.05.2018 (plassering av kapittel 74), 06.09.2021 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2013-09-20-1097>
 
 ## Del 1. Generelle bestemmelser og behandlingsansvar
@@ -56,7 +56,19 @@ I tillegg til virkeområdet som angitt i [politiregisterloven § 3](../lover/lov
 
 #### § 1-5. Testing og utvikling av informasjonssystemer
 
-***Tilføyes** ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+Opplysninger kan bare behandles til testing og utvikling av informasjonssystemer dersom det vil være umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger. Opplysningene skal ikke brukes til testing og utvikling lenger enn nødvendig.
+
+Behandling av opplysninger til testing og utvikling skal godkjennes av den behandlingsansvarlige. Den behandlingsansvarlige kan stille nærmere krav til behandlingen, herunder til behandlingens varighet, hvilke typer opplysninger som skal brukes og omfanget av behandlingen. Kravene skal dokumenteres.
+
+Opplysninger som behandles etter [politiregisterloven §§ 8](../lover/lov-2010-05-28-16-politiregisterloven.md) og [65](../lover/lov-2010-05-28-16-politiregisterloven.md) kan bare behandles til testing og utvikling av informasjonssystemer som skal brukes til å avklare om kravene i [politiregisterloven § 4](../lover/lov-2010-05-28-16-politiregisterloven.md), [§ 5 nr. 1](../lover/lov-2010-05-28-16-politiregisterloven.md) og [2](../lover/lov-2010-05-28-16-politiregisterloven.md) og [§ 6 første ledd nr. 1](../lover/lov-2010-05-28-16-politiregisterloven.md) er oppfylt.
+
+Opplysninger som er innhentet ved beslag eller utleveringspålegg, jf. [straffeprosessloven §§ 203](../lover/lov-1981-05-22-25-straffeprosessloven.md) og [210](../lover/lov-1981-05-22-25-straffeprosessloven.md) og [politiloven § 17d](../lover/lov-1995-08-04-53-politiloven.md), kan bare behandles til testing og utvikling dersom de inngår i straffesakens dokumenter eller en forebyggende sak.
+
+Opplysninger som behandles etter [§ 57-4](for-2013-09-20-1097-politiregisterforskriften.md) kan bare behandles til testing og utvikling av informasjonssystemer som skal brukes til å behandle informantopplysninger.
+
+Dersom behandling til testing og utvikling skjer atskilt fra annen behandling, skal opplysningene slettes når de ikke lenger er nødvendig for testing og utvikling, og senest samtidig med at opplysninger slettes i det registeret vedkommende er registrert. Opplysningene skal tilintetgjøres.
+
+*Tilføyd ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 2. Behandlingsansvar
 
@@ -225,7 +237,7 @@ Tilgang til opplysninger kan gis til formål som omfattes av [politiregisterlove
 1. behandling av opplysninger til politimessige formål, jf. [politiregisterloven § 2](../lover/lov-2010-05-28-16-politiregisterloven.md) nr. 13,
 2. behandling av opplysninger i straffesaker, herunder også påtalemessige formål, jf. også [politiregisterloven § 5 nr. 1](../lover/lov-2010-05-28-16-politiregisterloven.md),
 3. å sikre at behandling av opplysninger skjer i samsvar med [politiregisterloven](../lover/lov-2010-05-28-16-politiregisterloven.md) og tilhørende forskrift, jf. også [§ 2-2](for-2013-09-20-1097-politiregisterforskriften.md),
-4. drift og administrasjon av informasjonssystemet,
+4. utvikling, testing, drift og administrasjon av informasjonssystemer,
 5. opplæring,
 6. å utføre oppgaver knyttet til vandelskontroll, jf. [kapittel 7](../lover/lov-2010-05-28-16-politiregisterloven.md) i [politiregisterloven](../lover/lov-2010-05-28-16-politiregisterloven.md),
 7. formål som nevnt i [politiregisterloven § 32](../lover/lov-2010-05-28-16-politiregisterloven.md) om statistisk bearbeiding mv.,
@@ -234,7 +246,7 @@ Tilgang til opplysninger kan gis til formål som omfattes av [politiregisterlove
 
 I tillegg skal det gis tilgang til overordnet organ i forbindelse med organets klagebehandling, kontroll- og tilsynsvirksomhet uavhengig av eventuelle tilgangsbegrensninger som er fastsatt i denne forskriften. Det samme gjelder for andre tilsynsorganer når det er fastsatt i lov eller i forskrift gitt i medhold av lov. Bestemmelsen i [§ 8-4](for-2013-09-20-1097-politiregisterforskriften.md) tredje ledd om bemyndigelse gjelder ikke for tilgang i kontroll- og tilsynsøyemed.
 
-*Endret ved forskrifter [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786), [6 juni 2025 nr. 962](https://lovdata.no/forskrift/2025-06-06-962) (i kraft 1 juli 2025). **Endres** ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786), [6 juni 2025 nr. 962](https://lovdata.no/forskrift/2025-06-06-962) (i kraft 1 juli 2025), [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 8-3. Vilkår for tilgang
 
@@ -299,13 +311,13 @@ I medhold av [politiregisterloven § 30](../lover/lov-2010-05-28-16-politiregist
 1. skatteetaten for skatte- og avgiftsmessige formål og folkeregisterformål, og den kommunale skatteoppkreveren i forbindelse med arbeidsgiverkontrollen og skatteinnkrevingen,
 2. toll- og avgiftsetaten for toll- og avgiftsmessige formål, kontrollen med vareførselen og bistand i utlendingskontrollen,
 3. virksomheter som yter tjenester etter [spesialisthelsetjenesteloven](../lover/lov-1999-07-02-61-spesialisthelsetjenesteloven.md) og [helse- og omsorgstjenesteloven](../lover/lov-2011-06-24-30-helse-og-omsorgstjenesteloven.md),
-4. Statens innkrevingssentral til bruk i innkrevingsvirksomheten og i forbindelse med innhenting og videreformidling av opplysninger til andre namsmyndigheter,
+4. Innkrevingsmyndigheten til bruk i innkrevingsvirksomheten og i forbindelse med innhenting og videreformidling av opplysninger til andre namsmyndigheter,
 5. tilsynsorganer for å fremme deres oppgaver etter lov og forskrift gitt i medhold av lov,
 6. etterretningstjenesten for forebyggelses- og sikkerhetsmessige formål,
 7. barnevernsmyndighetene i forbindelse med barnevernstjenestens ivaretakelse av sine oppgaver etter [barnevernsloven](../lover/lov-2021-06-18-97-barnevernsloven.md),
 8. arbeids- og velferdsforvaltningen, herunder NAV i forbindelse med ivaretakelsen av oppgaver etter [folketrygdloven](../lover/lov-1997-02-28-19-folketrygdloven.md) og [lov om sosiale tjenester i arbeids- og velferdsforvaltningen](../lover/lov-2009-12-18-131-sosialtjenesteloven.md),
 9. utlendingsmyndighetene, for deres bruk i saker etter [utlendingsloven](../lover/lov-2008-05-15-35-utlendingsloven.md) og [statsborgerloven](../lover/lov-2005-06-10-51-statsborgerloven.md), som for eksempel saker om visum, beskyttelse, oppholdstillatelse, statsborgerskap, tilbakekall, bortvisning, utvisning og frivillig retur,
-10. kriminalomsorgen for straffegjennomføringsmessige formål,
+10. kriminalomsorgen for straffegjennomføringsmessige formål og for drift av utlendingsinternat etter [utlendingsloven](../lover/lov-2008-05-15-35-utlendingsloven.md),
 11. Nasjonal sikkerhetsmyndighet og klareringsmyndighetene til formål personkontroll, og
 12. kommunene i forbindelse med vurdering av om salgs-, skjenke- og serveringsbevillinger skal gis.
 
@@ -313,26 +325,31 @@ Før opplysninger utleveres i henhold til første ledd skal det foretas en nødv
 
 Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særlig være oppfylt dersom samfunns- og sikkerhetsmessige hensyn tilsier det.
 
-*Endret ved forskrift [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786). **Endres** ved forskrifter [27 nov 2026 nr. 2508](for-2026-11-27-2508-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786), [27 nov 2026 nr. 2508](for-2026-11-27-2508-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 9-7. Utlevering av opplysninger til private i deres interesse
 
-Etter [politiregisterloven § 31](../lover/lov-2010-05-28-16-politiregisterloven.md) kan det blant annet utleveres opplysninger til:
+Etter [politiregisterloven § 31](../lover/lov-2010-05-28-16-politiregisterloven.md) kan det blant annet utleveres opplysninger til
 
-1. banker og finansinstitusjoner,
-2. forsikringsselskaper,
+1. finansforetak for å fremme foretakets oppgaver etter blant annet [finansforetaksloven](../lover/lov-2015-04-10-17-finansforetaksloven.md), [finansavtaleloven](../lover/lov-2020-12-18-146-finansavtaleloven.md), [sanksjonsloven](../lover/lov-2021-04-16-18-sanksjonsloven.md), [hvitvaskingsloven](../lover/lov-2018-06-01-23-hvitvaskingsloven.md) eller [skatteforvaltningsloven](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md),
+2. eID-tilbydere for å fremme deres oppgaver etter [lov om elektroniske tillitstjenester](../lover/lov-2018-06-15-44-lov-om-elektroniske-tillitstjenester.md),
 3. arbeidsgiver- og arbeidstakerorganisasjoner,
 4. bransjeorganisasjoner,
 5. private virksomheter som yter tjenester etter [spesialisthelsetjenesteloven](../lover/lov-1999-07-02-61-spesialisthelsetjenesteloven.md) og [helse- og omsorgstjenesteloven](../lover/lov-2011-06-24-30-helse-og-omsorgstjenesteloven.md),
 6. vaktselskaper.
 
-Før opplysninger utleveres i henhold til første ledd skal det foretas en nødvendighetsvurdering, jf. [§ 4-2](for-2013-09-20-1097-politiregisterforskriften.md), hvor det blant annet skal legges vekt på om mottakeren vil settes i stand til å treffe en riktigere eller mer velbegrunnet avgjørelse, eller utføre en mer effektiv og hensiktsmessig tjeneste enn om de ikke hadde mottatt opplysningene.
+Før opplysninger utleveres skal det foretas en nødvendighetsvurdering, jf. [§ 4-2](for-2013-09-20-1097-politiregisterforskriften.md), hvor det blant annet skal legges vekt på om mottakeren vil settes i stand til å treffe en riktigere eller mer velbegrunnet avgjørelse, eller utføre en mer effektiv og hensiktsmessig tjeneste enn om de ikke hadde mottatt opplysningene. Det kan også legges vekt på om opplysningene omhandler kriminalitet som erfaringsmessig rammer et større antall personer.
 
-Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særlig være oppfylt dersom samfunns- og sikkerhetsmessige hensyn tilsier det.
+Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særlig være oppfylt dersom samfunns- og sikkerhetsmessige hensyn tilsier at det er nødvendig å utlevere opplysningene. Vilkåret kan også være oppfylt dersom utleveringen er nødvendig for å
+
+1. hindre at mottaker eller deres kunder eller klienter utsettes for lovbrudd,
+2. hindre at noen utsettes for uberettiget mistanke om lovbrudd eller brudd på avtalevilkår,
+3. hindre at mottaker legger uriktige opplysninger til grunn ved sin saksbehandling eller
+4. ivareta sikkerheten til mottakers ansatte, kunder, pasienter og andre brukere.
 
 Med private menes alle som ikke faller innunder begrepet «offentlige organer», herunder personer, private organisasjoner og private selskaper.
 
-***Endres** ved forskrift [27 nov 2026 nr. 2508](for-2026-11-27-2508-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [27 nov 2026 nr. 2508](for-2026-11-27-2508-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 9-8. Utlevering av opplysninger til allmennheten i straffesak
 
@@ -1044,7 +1061,9 @@ Beslutning om utsatt sletting etter [politiregisterloven § 65a tredje ledd](../
 
 Opplysninger som ikke er registrert etter tredje ledd skal slettes i samsvar med [§ 16-2 annet ledd nr. 2](for-2013-09-20-1097-politiregisterforskriften.md).
 
-*Tilføyd ved forskrift [6 juni 2025 nr. 962](https://lovdata.no/forskrift/2025-06-06-962) (i kraft 1 juli 2025). **Endres** ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+For testing og utvikling som nevnt i [politiregisterloven § 65 a annet ledd nr. 4](../lover/lov-2010-05-28-16-politiregisterloven.md) gjelder i tillegg § 1-5 første, annet og sjette ledd. Slettefristen etter § 1-5 sjette ledd inntrer når opplysningene skal slettes i medhold av [politiregisterloven § 65 a tredje ledd](../lover/lov-2010-05-28-16-politiregisterloven.md).
+
+*Tilføyd ved forskrift [6 juni 2025 nr. 962](https://lovdata.no/forskrift/2025-06-06-962) (i kraft 1 juli 2025), endret ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 22. Informasjonsplikt, innsyn, retting, sperring og sletting
 
@@ -1833,19 +1852,19 @@ Vurderingen skal minst inneholde en generell beskrivelse av de planlagte behandl
 
 Den behandlingsansvarlige eller databehandleren skal rådføre seg med Datatilsynet før det iverksettes en behandling når en vurdering av personvernkonsekvenser etter [§ 41-1](for-2013-09-20-1097-politiregisterforskriften.md) tilsier at behandlingen vil medføre en høy risiko, eller dersom behandlingen på grunn av ny teknologi, nye mekanismer eller prosedyrer innebærer høy risiko for de registrertes rettigheter og friheter.
 
-Plikten etter første ledd gjelder for behandling av personopplysninger i registre, herunder behandling av personopplysninger som nevnt i [§ 26-2](for-2013-09-20-1097-politiregisterforskriften.md), og sammenstillinger av personopplysninger fra registre som omfattes av forskriften del 11 dersom behandlingen følger reglene som gjelder for kilderegisteret.
+Plikten etter første ledd gjelder for behandling av personopplysninger i registre, herunder behandling av personopplysninger som nevnt i [§ 26-2](for-2013-09-20-1097-politiregisterforskriften.md), sammenstillinger av personopplysninger fra registre som omfattes av forskriften [del 11](for-2013-09-20-1097-politiregisterforskriften.md) dersom behandlingen følger reglene som gjelder for kilderegisteret, og ved testing og utvikling av informasjonssystemer. Kravet om forhåndsdrøftelser ved testing og utvikling av informasjonssystemer gjelder også dersom det skal behandles opplysninger som er innhentet ved kommunikasjonskontroll, dataavlesing og romavlytting, med unntak av opplysninger som behandles av Politiets sikkerhetstjeneste.
 
 Den behandlingsansvarlige plikter å fremlegge vurderingen av personvernkonsekvenser etter [§ 41-1](for-2013-09-20-1097-politiregisterforskriften.md) eller etter anmodning annen informasjon for Datatilsynet, slik at tilsynsmyndigheten kan vurdere risikoen for vernet av den registrertes personopplysninger og tilknyttede garantier samt om behandlingen er i samsvar med gjeldende regelverk.
 
-*Endret ved [forskrift 27 april 2018 nr. 643](https://lovdata.no/forskrift/2018-04-27-643) (i kraft 6 mai 2018). **Endres** ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [27 april 2018 nr. 643](https://lovdata.no/forskrift/2018-04-27-643) (i kraft 6 mai 2018), [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 41-3. Datatilsynets saksbehandling i forbindelse med forhåndsdrøftinger
 
-Dersom Datatilsynet mener at den planlagte behandlingen som nevnt i [§ 41-2](for-2013-09-20-1097-politiregisterforskriften.md) vil være i strid med [politiregisterloven](../lover/lov-2010-05-28-16-politiregisterloven.md) eller denne forskriften, særlig dersom den behandlingsansvarlige ikke i tilstrekkelig grad har identifisert eller redusert risikoen, skal Datatilsynet innen seks uker fra mottak av anmodningen om drøftinger gi den behandlingsansvarlige skriftlige råd. I denne forbindelse kan Datatilsynet benytte seg av de virkemidler som nevnt i [politiregisterloven § 60](../lover/lov-2010-05-28-16-politiregisterloven.md).
+Dersom Datatilsynet mener at den planlagte behandlingen som nevnt i [§ 41-2](for-2013-09-20-1097-politiregisterforskriften.md) vil være i strid med [politiregisterloven](../lover/lov-2010-05-28-16-politiregisterloven.md) eller denne forskriften, særlig dersom den behandlingsansvarlige ikke i tilstrekkelig grad har identifisert eller redusert risikoen, skal Datatilsynet innen seks uker fra mottak av anmodningen om drøftinger gi den behandlingsansvarlige skriftlige råd. I denne forbindelse kan Datatilsynet benytte seg av de virkemidler som nevnt i [politiregisterloven § 60](../lover/lov-2010-05-28-16-politiregisterloven.md). Ved behandling som nevnt i [§ 41-2 annet ledd annet punktum](for-2013-09-20-1097-politiregisterforskriften.md) kan Datatilsynet kun gi anmerkning.
 
 Fristen som nevnt i første ledd kan forlenges med en måned dersom blant annet behandlingens kompleksitet tilsier det. I så fall skal Datatilsynet senest en måned etter at anmodningen om drøftinger er mottatt underrette den behandlingsansvarlige om fristutsettelsen og hva som er årsaken til det.
 
-*Endret ved [forskrift 27 april 2018 nr. 643](https://lovdata.no/forskrift/2018-04-27-643) (i kraft 6 mai 2018). **Endres** ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [27 april 2018 nr. 643](https://lovdata.no/forskrift/2018-04-27-643) (i kraft 6 mai 2018), [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 42. Datatilsynets tilsyn- og kontrollvirksomhet
 
@@ -1958,11 +1977,11 @@ I reaksjonsregisteret skal det registreres opplysninger om fysiske og juridiske 
 9. påtaleunnlatelse etter [straffeprosessloven § 69](../lover/lov-1981-05-22-25-straffeprosessloven.md) og [§ 70](../lover/lov-1981-05-22-25-straffeprosessloven.md),
 10. overføring til behandling i konfliktråd, jf. [straffeprosessloven § 71a](../lover/lov-1981-05-22-25-straffeprosessloven.md),
 11. overføring til tvunget psykisk helsevern eller tvungen omsorg, eventuelt sikring,
-12. overføring til barneverntjenesten,
+12. (opphevet)
 13. inndragning,
 14. tap av retten til å føre motorvogn mv., jf. [vegtrafikkloven § 24a](../lover/lov-1965-06-18-4-vegtrafikkloven.md) annet ledd, [§ 33](../lover/lov-1965-06-18-4-vegtrafikkloven.md) nr. 1 og 2, jf. nr. 6, og [§ 35](../lover/lov-1965-06-18-4-vegtrafikkloven.md) første ledd og tap av retten til å drive persontransport mot vederlag (kjøreseddel), jf. [yrkestransportloven § 37f](https://lovdata.no/lov/2002-06-21-45/§37f) annet ledd,
 15. dom eller vedtatt forelegg med straffutmålingsfrafall, og
-16. personundersøkelse og beslutning om rettspsykiatrisk undersøkelse med eventuelle tilleggserklæringer. Registreringen begrenses til tidspunktet for undersøkelsen eller observasjonen, samt hvilke sakkyndige som har medvirket og resultatet av observasjonen.
+16. beslutning om og gjennomføring av personundersøkelse og rettspsykiatrisk undersøkelse.
 
 I tillegg skal det registreres opplysninger om
 
@@ -1971,7 +1990,7 @@ I tillegg skal det registreres opplysninger om
 3. fullbyrdelse av reaksjoner, herunder opplysninger om utsettelse, innsetting, overføringer, permisjoner og andre endringer, også om endring i beregning av reaksjonens varighet samt om løslating, og
 4. andre reaksjoner som er blitt registrert der i henhold til tidligere ordninger.
 
-*Endret ved forskrift [20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786). **Endres** ved forskrift [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [15 nov 2024 nr. 2786](https://lovdata.no/forskrift/2024-11-15-2786), [18 des 2026 nr. 2999](for-2026-12-18-2999-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 ##### § 44-5. Utenlandske reaksjoner og tiltak som kan registreres
 
@@ -3212,13 +3231,13 @@ Lydlogg skal kun være tilgjengelig for den behandlingsansvarlige eller den han 
 
 ##### § 53-8. Taushetsplikt og utlevering
 
-Opplysninger fra politioperative registre kan utleveres etter [politiregisterloven kapittel 5](../lover/lov-2010-05-28-16-politiregisterloven.md) og [6](../lover/lov-2010-05-28-16-politiregisterloven.md) og forskriften del 3, med unntak av [politiregisterloven § 30](../lover/lov-2010-05-28-16-politiregisterloven.md) og [§ 31](../lover/lov-2010-05-28-16-politiregisterloven.md). Skriftlig utlevering skal ikke skje ved direkte utskrift fra registeret, men i form av notat eller rapport som gjengir relevante opplysninger.
+Opplysninger fra politioperative registre kan utleveres etter [politiregisterloven kapittel 5](../lover/lov-2010-05-28-16-politiregisterloven.md) og [6](../lover/lov-2010-05-28-16-politiregisterloven.md) og forskriften [del 3](for-2013-09-20-1097-politiregisterforskriften.md), med unntak av [politiregisterloven § 30](../lover/lov-2010-05-28-16-politiregisterloven.md) og [§ 31](../lover/lov-2010-05-28-16-politiregisterloven.md), likevel slik at utlevering kan skje for drift av utlendingsinternat, jf. [§ 9-6 første ledd](for-2013-09-20-1097-politiregisterforskriften.md) nr. 10. Skriftlig utlevering skal ikke skje ved direkte utskrift fra registeret, men i form av notat eller rapport som gjengir relevante opplysninger.
 
 Saksbehandlingsreglene i forskriften kapittel 11 kommer til anvendelse.
 
 Opplysninger om personer i registeret er alltid underlagt taushetsplikt etter [politiregisterloven § 23](../lover/lov-2010-05-28-16-politiregisterloven.md) første ledd.
 
-*Endret ved [forskrift 4 des 2015 nr. 1398](https://lovdata.no/forskrift/2015-12-04-1398) (i kraft 1 jan 2016), [29 april 2022 nr. 646](https://lovdata.no/forskrift/2022-04-29-646) (i kraft 1 mai 2022). **Endres** ved forskrift [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 4 des 2015 nr. 1398](https://lovdata.no/forskrift/2015-12-04-1398) (i kraft 1 jan 2016), [29 april 2022 nr. 646](https://lovdata.no/forskrift/2022-04-29-646) (i kraft 1 mai 2022), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### Informasjonsplikt og innsyn
 
@@ -3461,17 +3480,16 @@ Bestemmelsene i [politiregisterloven § 15](../lover/lov-2010-05-28-16-politireg
 Formålet med politiets utlendingsregister er å
 
 1. bidra til politiets kriminalitetsbekjempende virksomhet,
-2. bidra til en effektiv løsning av politiets oppgaver etter [utlendingsloven](../lover/lov-2008-05-15-35-utlendingsloven.md),
-3. bidra til en hensiktsmessig og forsvarlig oppgaveløsning ved politiets utlendingsinternat, og
-4. sikre notoritet om forhold i nr. 2 og 3.
+2. bidra til en effektiv løsning av politiets oppgaver etter [utlendingsloven](../lover/lov-2008-05-15-35-utlendingsloven.md), og
+3. sikre notoritet om forhold i nr. 2.
 
-*Endret ved [forskrift 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 ##### § 56-2. Hjemmelsgrunnlaget
 
-Det rettslige grunnlaget for politiets utlendingsregister er [politiregisterloven § 4](../lover/lov-2010-05-28-16-politiregisterloven.md), jf. forskriften [§ 1-3](for-2013-09-20-1097-politiregisterforskriften.md) nr. 3, [utlendingsloven § 107](../lover/lov-2008-05-15-35-utlendingsloven.md) syvende ledd og [utlendingsinternatforskriften § 14](for-2009-12-23-1890-utlendingsinternatforskriften.md).
+Det rettslige grunnlaget for politiets utlendingsregister er [politiregisterloven § 4](../lover/lov-2010-05-28-16-politiregisterloven.md), jf. forskriften [§ 1-3 nr. 3](for-2013-09-20-1097-politiregisterforskriften.md).
 
-*Endret ved [forskrift 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 ##### § 56-3. Behandlingsansvar
 
@@ -3499,21 +3517,19 @@ I politiets utlendingsregister kan registreres opplysninger som er nødvendig fo
 
 ##### § 56-5. Tilgang (rett til direkte søk)
 
-Behandling av opplysninger som nevnt i [§ 56-4](for-2013-09-20-1097-politiregisterforskriften.md) nr. 5 skal undergis særlig tilgangsbegrensning. Sjefen for Politiets utlendingsenhet fastsetter nærmere bestemmelser om tilgangsnivå.
-
 I tillegg til formål som nevnt i [§ 8-2](for-2013-09-20-1097-politiregisterforskriften.md) kan det gis tilgang til politiets utlendingsregister i den utstrekning det er nødvendig for utøvelsen av politiets forvaltningsvirksomhet, jf. [politiregisterloven § 29](../lover/lov-2010-05-28-16-politiregisterloven.md), jf. forskriften [§ 9-5](for-2013-09-20-1097-politiregisterforskriften.md).
 
 Utover dette gjelder bestemmelsene i [politiregisterloven § 21](../lover/lov-2010-05-28-16-politiregisterloven.md) første ledd og forskriften kapittel 8.
 
-*Endret ved [forskrift 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 ##### § 56-6. Utlevering
 
 Utlevering av opplysninger fra politiets utlendingsregister kan i tillegg til slik adgang som følger av [politiregisterloven kapittel 5](../lover/lov-2010-05-28-16-politiregisterloven.md) og [6](../lover/lov-2010-05-28-16-politiregisterloven.md) og forskriften kapittel 9, skje til hjemlandets myndigheter for å få verifisert utlendingens identitet eller for å få utstedt nødvendig reisedokument i forkant av en uttransportering, jf. [politiregisterloven § 22](../lover/lov-2010-05-28-16-politiregisterloven.md) første ledd.
 
-Når politiet i egenskap av utlendingsmyndighet formidler opplysninger til utlendingsmyndighetene er dette ikke å anse som utlevering som nevnt i [politiregisterloven § 30](../lover/lov-2010-05-28-16-politiregisterloven.md). Slik formidling kan skje ved elektronisk overføring.
+Når politiet i egenskap av utlendingsmyndighet formidler opplysninger til utlendingsmyndighetene, og til kriminalomsorgen for drift av utlendingsinternat, er dette ikke å anse som utlevering som nevnt i [politiregisterloven § 30](../lover/lov-2010-05-28-16-politiregisterloven.md). Slik formidling kan skje ved elektronisk overføring.
 
-*Endret ved [forskrift 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### Informasjonsplikt og innsyn
 
@@ -3549,13 +3565,13 @@ Saksbehandlingsreglene i [politiregisterloven § 54](../lover/lov-2010-05-28-16-
 
 ##### § 56-11. Sletting
 
-Opplysninger i politiets utlendingsregister skal slettes i henhold til [politiregisterloven § 50](../lover/lov-2010-05-28-16-politiregisterloven.md) og [§ 51](../lover/lov-2010-05-28-16-politiregisterloven.md), jf. forskriften [kapittel 16](for-2013-09-20-1097-politiregisterforskriften.md). Opplysninger som nevnt i [§ 56-4](for-2013-09-20-1097-politiregisterforskriften.md) nr. 5 skal slettes senest 3 år etter registreringen.
+Opplysninger i politiets utlendingsregister skal slettes i henhold til [politiregisterloven § 50](../lover/lov-2010-05-28-16-politiregisterloven.md) og [§ 51](../lover/lov-2010-05-28-16-politiregisterloven.md), jf. forskriften [kapittel 16](for-2013-09-20-1097-politiregisterforskriften.md).
 
 Sletting av opplysninger skal gjøres i samsvar med [§ 16-2](for-2013-09-20-1097-politiregisterforskriften.md) annet ledd nr. 1.
 
 Saksbehandlingsreglene i [politiregisterloven § 54](../lover/lov-2010-05-28-16-politiregisterloven.md) og forskriften [kapittel 17](for-2013-09-20-1097-politiregisterforskriften.md) kommer til anvendelse.
 
-*Endret ved forskrifter [20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 juni 2021 nr. 1982](https://lovdata.no/forskrift/2021-06-18-1982). **Endres** ved forskrift [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 juni 2021 nr. 1982](https://lovdata.no/forskrift/2021-06-18-1982), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### Klageadgang
 
@@ -3932,7 +3948,7 @@ Bestemmelsene om klage i [politiregisterloven § 55](../lover/lov-2010-05-28-16-
 
 ##### § 60-1. Formålet
 
-Formålet med behandling av opplysninger i passasjerlisteregisteret (PNR-registeret) er å bidra til å forebygge, avdekke, etterforske og rettsforfølge terrorhandlinger og alvorlig kriminalitet som nevnt i § 60-4 nr. 3 ved at PNR-enheten:
+Formålet med behandling av opplysninger i passasjerlisteregisteret (PNR-registeret) er å bidra til å forebygge, avdekke, etterforske og rettsforfølge terrorhandlinger og alvorlig kriminalitet som nevnt i [§ 60-4](for-2013-09-20-1097-politiregisterforskriften.md) nr. 3 ved at PNR-enheten:
 
 1. behandler PNR-opplysninger som er overført fra luftfartsselskaper
 2. utleverer opplysningene eller resultatet av behandlingene av disse i samsvar med [§ 60-9](for-2013-09-20-1097-politiregisterforskriften.md).
@@ -4938,10 +4954,9 @@ Følgende frister for sletting av opplysninger løper fra 1. juli 2014:
 
 1. Fristen i [§ 53-15](for-2013-09-20-1097-politiregisterforskriften.md) annet ledd for sletting av opplysninger i lydlogg
 2. Fristen i [§ 54-12](for-2013-09-20-1097-politiregisterforskriften.md) første ledd annet punktum for sletting av opplysninger i arrestjournal
-3. Fristen i [§ 56-11](for-2013-09-20-1097-politiregisterforskriften.md) første ledd annen setning for sletting av opplysninger i politiets utlendingsregister
-4. Fristen i [§ 58-11](for-2013-09-20-1097-politiregisterforskriften.md) første og annet ledd for sletting av opplysninger som er registrert i forbindelse med gjennomføring av bekymringssamtaler.
+3. Fristen i [§ 58-11](for-2013-09-20-1097-politiregisterforskriften.md) første og annet ledd for sletting av opplysninger som er registrert i forbindelse med gjennomføring av bekymringssamtaler.
 
-*Tilføyd ved [forskrift 27 sep 2013 nr. 1133](https://lovdata.no/forskrift/2013-09-27-1133), endret ved forskrifter [13 des 2013 nr. 1450](https://lovdata.no/forskrift/2013-12-13-1450), [20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014, tidligere § 75-5). **Endres** ved forskrift [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 27 sep 2013 nr. 1133](https://lovdata.no/forskrift/2013-09-27-1133), endret ved forskrifter [13 des 2013 nr. 1450](https://lovdata.no/forskrift/2013-12-13-1450), [20 juni 2014 nr. 790](https://lovdata.no/forskrift/2014-06-20-790) (i kraft 1 juli 2014, tidligere § 75-5), [18 des 2026 nr. 2978](for-2026-12-18-2978-endr-i-politiregisterforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 86-6. (Opphevet)
 

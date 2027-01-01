@@ -8,12 +8,15 @@
 - **Hjemmel:** lov 17.06.2005 nr. 64/§7a; lov 17.06.2005 nr. 64/§23; lov 17.06.2005 nr. 64/§23a; lov 17.06.2005 nr. 64/§23c
 - **Kunngjort:** 2022-12-20 17:20
 - **I kraft fra:** 2023-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 19.12.2025 nr. 2825 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 26.06.2026 nr. 1394 fra 2027-01-01
 - **Endrer:** forskrift 30.11.2012 nr. 1108
-- **Siste rettelse:** 2026-07-08 (hjemmelsfelt)
-- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 16. desember 2022 med hjemmel i lov 17. juni 2005 nr. 64 om barnehager (barnehageloven) § 7a, § 23 sjette ledd, § 23a andre ledd tredje punktum og § 23c første ledd tredje punktum. Endret ved forskrifter 14 juni 2024 nr. 1006, 16 des 2024 nr. 3179 (i kraft 1 jan 2025), 1 juli 2025 nr. 1378, 19 des 2025 nr. 2825 (i kraft 1 jan 2026). Endres ved forskrift 26 juni 2026 nr. 1394 (i kraft 1 jan 2027, bl.a. hjemmel). Rettet 08.07.2026 (hjemmelsfelt).
+- **Siste rettelse:** 2027-01-01 (hjemmelsfelt)
 - **Kilde:** <https://lovdata.no/forskrift/2022-12-16-2322>
+
+**Hjemmel:** Fastsatt av Kunnskapsdepartementet 16. desember 2022 med hjemmel i [lov 17. juni 2005 nr. 64 om barnehager (barnehageloven) § 7a](../lover/lov-2005-06-17-64-barnehageloven.md), [§ 23 sjette ledd](../lover/lov-2005-06-17-64-barnehageloven.md), [§ 23a andre ledd tredje punktum](../lover/lov-2005-06-17-64-barnehageloven.md) og [§ 23c første ledd tredje punktum](../lover/lov-2005-06-17-64-barnehageloven.md).  
+**Endret** ved forskrifter [14 juni 2024 nr. 1006](https://lovdata.no/forskrift/2024-06-14-1006), [16 des 2024 nr. 3179](https://lovdata.no/forskrift/2024-12-16-3179) (i kraft 1 jan 2025), [1 juli 2025 nr. 1378](https://lovdata.no/forskrift/2025-07-01-1378), [19 des 2025 nr. 2825](https://lovdata.no/forskrift/2025-12-19-2825) (i kraft 1 jan 2026), [26 juni 2026 nr. 1394](for-2026-06-26-1394-endr-i-okonomiforskrift-til-barnehageloven.md) (i kraft 1 jan 2027, bl.a. hjemmel).  
+**Rettet** 08.07.2026 (hjemmelsfelt), 01.01.2027 (hjemmelsfelt).
 
 ## § 1. Formål
 
@@ -51,11 +54,11 @@ c. barnehager som sammen med en eller flere andre barnehager var organisert i sa
 
 Barnehager som er pålagt å være et selvstendig rettssubjekt etter [barnehageloven § 7a](../lover/lov-2005-06-17-64-barnehageloven.md) første ledd, skal følge [bokføringsloven](../lover/lov-2004-11-19-73-bokforingsloven.md) og utarbeide årsregnskap i samsvar med kravene i [regnskapsloven](../lover/lov-1998-07-17-56-regnskapsloven.md).
 
-Tilleggsvirksomhet etter [§ 3 første ledd](for-2022-12-16-2322-okonomiforskrift-til-barnehageloven.md) skal føres på en egen avdeling. Avdelingsregnskap skal oppgis i note til årsregnskapet. Transaksjoner som ikke kan føres direkte på barnehage- eller tilleggsvirksomhet, skal fordeles etter fordelingsnøkler anvendt i tråd med de underliggende aktivitetene som forårsaker inntektene eller kostnadene (årsaksprinsippet). Interne transaksjoner mellom avdelingene og hvordan felleskostnadene er fordelt skal oppgis i note til årsregnskapet. Fordelingsnøklene skal være tilfredsstillende dokumentert.
+Tilleggsvirksomhet etter [barnehageloven § 23a andre ledd andre punktum](../lover/lov-2005-06-17-64-barnehageloven.md) og denne forskriften [§ 3 første ledd](for-2022-12-16-2322-okonomiforskrift-til-barnehageloven.md) skal føres på en egen avdeling. Avdelingsregnskap skal oppgis i note til årsregnskapet. Transaksjoner som ikke kan føres direkte på barnehage- eller tilleggsvirksomhet, skal fordeles etter fordelingsnøkler anvendt i tråd med de underliggende aktivitetene som forårsaker inntektene eller kostnadene (årsaksprinsippet). Interne transaksjoner mellom avdelingene og hvordan felleskostnadene er fordelt skal oppgis i note til årsregnskapet. Fordelingsnøklene skal være tilfredsstillende dokumentert.
 
 Ved handel med nærstående, jf. [barnehageloven § 22](../lover/lov-2005-06-17-64-barnehageloven.md), skal barnehagen i note til årsregnskapet spesifisere hvem barnehagen har handlet med, hvilke varer og tjenester som er kjøpt og totalbeløpene for de ulike varene og tjenestene. Barnehager som ikke har hatt handel med nærstående, jf. [barnehageloven § 22](../lover/lov-2005-06-17-64-barnehageloven.md), skal oppgi dette.
 
-*Endret ved forskrifter [16 des 2024 nr. 3179](https://lovdata.no/forskrift/2024-12-16-3179) (i kraft 1 jan 2025), [19 des 2025 nr. 2825](https://lovdata.no/forskrift/2025-12-19-2825) (i kraft 1 jan 2026). **Endres** ved forskrift [26 juni 2026 nr. 1394](for-2026-06-26-1394-endr-i-okonomiforskrift-til-barnehageloven.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [16 des 2024 nr. 3179](https://lovdata.no/forskrift/2024-12-16-3179) (i kraft 1 jan 2025), [19 des 2025 nr. 2825](https://lovdata.no/forskrift/2025-12-19-2825) (i kraft 1 jan 2026), [26 juni 2026 nr. 1394](for-2026-06-26-1394-endr-i-okonomiforskrift-til-barnehageloven.md) (i kraft 1 jan 2027).*
 
 ## § 5. Krav til regnskap og bokføring for barnehager som er unntatt fra kravet om å være et selvstendig rettssubjekt
 

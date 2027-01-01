@@ -8,12 +8,12 @@
 - **Hjemmel:** lov 19.06.1997 nr. 82/§6; lov 19.06.1997 nr. 82/§8; lov 19.06.1997 nr. 82/§12; lov 05.06.2015 nr. 39/§6; lov 05.06.2015 nr. 39/§9; lov 05.06.2015 nr. 39/§14; forskrift 09.10.2020 nr. 2009; lov 15.05.2008 nr. 35/§117; lov 15.05.2008 nr. 35/§118; lov 15.05.2008 nr. 35/§119; forskrift 09.10.2009 nr. 1260
 - **Kunngjort:** 2020-10-12 16:15
 - **I kraft fra:** 2020-10-19, 2022-11-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 18.12.2025 nr. 2657 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3109 fra 2027-01-01
 - **Endrer:** forskrift 09.12.1999 nr. 1263
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2025-07-08 (§ 6-3 andre ledd)
-- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. oktober 2020 med hjemmel i lov 19. juni 1997 nr. 82 om pass (passloven) § 6, § 8 og § 12 og lov 5. juni 2015 nr. 39 om nasjonalt identitetskort (ID-kortloven) § 6, § 9 og § 14. Tilføyd hjemmel: Delegeringsvedtak 9. oktober 2020 nr. 2009, lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 117, § 118 og § 119, jf. delegeringsvedtak 9. oktober 2009 nr. 1260. EØS-henvisninger: EØS-avtalen vedlegg V nr. 1a (forordning (EU) 2019/1157). Endret ved forskrifter 21 des 2020 nr. 3045 (i kraft 1 jan 2021), 16 mai 2022 nr. 858, 13 okt 2022 nr. 1763, 16 mai 2022 nr. 858 (i kraft 1 jan 2023), 18 des 2023 nr. 2097 (i kraft 1 jan 2024), 6 aug 2024 nr. 1878, 16 des 2024 nr. 3145 (i kraft 1 jan 2025), 6 aug 2024 nr. 1878 (i kraft 1 april 2025, endring endret ved forskrift 29 mars 2025 nr. 560, endring satt i kraft ved forskrift 29 mars 2025 nr. 561), 18 des 2025 nr. 2657 (i kraft 1 jan 2026). Endres ved forskrift 18 des 2026 nr. 3109 (i kraft 1 jan 2027). Rettet 08.07.2025 (§ 6-3 andre ledd).
+- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 9. oktober 2020 med hjemmel i lov 19. juni 1997 nr. 82 om pass (passloven) § 6, § 8 og § 12 og lov 5. juni 2015 nr. 39 om nasjonalt identitetskort (ID-kortloven) § 6, § 9 og § 14. Tilføyd hjemmel: Delegeringsvedtak 9. oktober 2020 nr. 2009, lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 117, § 118 og § 119, jf. delegeringsvedtak 9. oktober 2009 nr. 1260. EØS-henvisninger: EØS-avtalen vedlegg V nr. 1a (forordning (EU) 2019/1157). Endret ved forskrifter 21 des 2020 nr. 3045 (i kraft 1 jan 2021), 16 mai 2022 nr. 858, 13 okt 2022 nr. 1763, 16 mai 2022 nr. 858 (i kraft 1 jan 2023), 18 des 2023 nr. 2097 (i kraft 1 jan 2024), 6 aug 2024 nr. 1878, 16 des 2024 nr. 3145 (i kraft 1 jan 2025), 6 aug 2024 nr. 1878 (i kraft 1 april 2025, endring endret ved forskrift 29 mars 2025 nr. 560, endring satt i kraft ved forskrift 29 mars 2025 nr. 561), 18 des 2025 nr. 2657 (i kraft 1 jan 2026), 18 des 2026 nr. 3109 (i kraft 1 jan 2027). Rettet 08.07.2025 (§ 6-3 andre ledd).
 - **Kilde:** <https://lovdata.no/forskrift/2020-10-09-2012>
 
 ## Kapittel 1. Alminnelige bestemmelser
@@ -327,9 +327,9 @@ Midlertidig pass kan gis gyldighet for den tid som er nødvendig for å gjennomf
 
 For behandling av søknad om pass fremmet i Norge betales følgende gebyr:
 
-a. Ordinært pass til søkere over 16 år 840 kroner.
-b. Ordinært pass til søkere under 16 år 510 kroner.
-c. Midlertidig pass 1320 kroner.
+a. Ordinært pass til søkere over 16 år 980 kroner.
+b. Ordinært pass til søkere under 16 år 590 kroner.
+c. Midlertidig pass 1400 kroner.
 
 For behandling av søknad om pass fremmet ved norsk utenriksstasjon betales følgende gebyr:
 
@@ -343,20 +343,20 @@ Det påløper ikke gebyr ved utstedelse av nytt pass som erstatning for pass med
 
 Søknadsgebyret kan unntaksvis frafalles i samsvar med retningslinjer gitt av Politidirektoratet.
 
-*Endret ved forskrifter [21 des 2020 nr. 3045](https://lovdata.no/forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](https://lovdata.no/forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](https://lovdata.no/forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](https://lovdata.no/forskrift/2025-12-18-2657) (i kraft 1 jan 2026). **Endres** ved forskrift [18 des 2026 nr. 3109](for-2026-12-18-3109-endr-i-pass-og-id-kortforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [21 des 2020 nr. 3045](https://lovdata.no/forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](https://lovdata.no/forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](https://lovdata.no/forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](https://lovdata.no/forskrift/2025-12-18-2657) (i kraft 1 jan 2026), [18 des 2026 nr. 3109](for-2026-12-18-3109-endr-i-pass-og-id-kortforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 7-2. Søknadsgebyr for nasjonalt ID-kort
 
 For behandling av søknad om nasjonalt ID-kort betales følgende gebyr:
 
-a. Nasjonalt ID-kort til søkere over ti år 840 kroner.
-b. Nasjonalt ID-kort til søkere under ti år 510 kroner.
+a. Nasjonalt ID-kort til søkere over ti år 930 kroner.
+b. Nasjonalt ID-kort til søkere under ti år 560 kroner.
 
 Søknadsgebyret refunderes ikke ved avslag på søknaden.
 
 Det påløper ikke gebyr ved utstedelse av nytt nasjonalt ID-kort som erstatning for nasjonalt ID-kort med produksjonsfeil.
 
-*Endret ved forskrifter [21 des 2020 nr. 3045](https://lovdata.no/forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](https://lovdata.no/forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](https://lovdata.no/forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](https://lovdata.no/forskrift/2025-12-18-2657) (i kraft 1 jan 2026). **Endres** ved forskrift [18 des 2026 nr. 3109](for-2026-12-18-3109-endr-i-pass-og-id-kortforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [21 des 2020 nr. 3045](https://lovdata.no/forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](https://lovdata.no/forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](https://lovdata.no/forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](https://lovdata.no/forskrift/2025-12-18-2657) (i kraft 1 jan 2026), [18 des 2026 nr. 3109](for-2026-12-18-3109-endr-i-pass-og-id-kortforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 7-3. Søknadsgebyr ved samtidig søknad om pass og nasjonalt ID-kort
 

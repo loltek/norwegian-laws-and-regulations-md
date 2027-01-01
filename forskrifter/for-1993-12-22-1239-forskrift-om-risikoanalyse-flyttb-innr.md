@@ -8,11 +8,11 @@
 - **Hjemmel:** lov 16.02.2007 nr. 9/§7; lov 16.02.2007 nr. 9/§9; lov 16.02.2007 nr. 9/§21; lov 16.02.2007 nr. 9/§22; lov 16.02.2007 nr. 9/§28; lov 16.02.2007 nr. 9/§28a; lov 16.02.2007 nr. 9/§31; lov 16.02.2007 nr. 9/§42; lov 16.02.2007 nr. 9/§45; forskrift 16.02.2007 nr. 171; forskrift 31.05.2007 nr. 590; forskrift 29.06.2007 nr. 849; forskrift 19.08.2013 nr. 1002
 - **Publisert i:** Avd I 1993 1606
 - **I kraft fra:** 1994-01-01
-- **Siste endring i kraft:** 2022-01-24
-- **Sist endret ved:** forskrift 24.01.2022 nr. 118
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 25.11.2026 nr. 2553 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-01-27 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 22. desember 1993 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 7, § 9, § 21, § 22, § 28, § 28a, § 31, § 42 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590, delegeringsvedtak 29. juni 2007 nr. 849 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF). Endret ved forskrifter 11 okt 1996 nr. 981, 2 mars 1999 nr. 396, 11 april 2003 nr. 501, 29 juni 2007 nr. 1006 (bl.a. hjemmel), 14 mars 2008 nr. 305, 18 jan 2011 nr. 56, 19 aug 2013 nr. 1036, 28 juni 2016 nr. 833, 19 des 2017 nr. 2322, 24 jan 2022 nr. 118. Endres ved forskrift 25 nov 2026 nr. 2553 (i kraft 1 jan 2027). Rettelser: 30.04.2003 (§ 11), 23.06.2003 (summarisk kunngjøringstekst fjernet), 13.07.2004 (§ 24 nr. 5 og 6), 16.02.2016 (§ 12, § 23), 07.07.2016 (§ 2), 27.01.2022 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 22. desember 1993 med hjemmel i lov 9. juni 1903 nr. 7 om Statskontrol med Skibes Sjødygtighed m.v. Hjemmel er endret til lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 7, § 9, § 21, § 22, § 28, § 28a, § 31, § 42 og § 45, jf. delegeringsvedtak 16. februar 2007 nr. 171, delegeringsvedtak 31. mai 2007 nr. 590, delegeringsvedtak 29. juni 2007 nr. 849 og delegeringsvedtak 19. august 2013 nr. 1002. EØS-henvisninger: EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF). Endret ved forskrifter 11 okt 1996 nr. 981, 2 mars 1999 nr. 396, 11 april 2003 nr. 501, 29 juni 2007 nr. 1006 (bl.a. hjemmel), 14 mars 2008 nr. 305, 18 jan 2011 nr. 56, 19 aug 2013 nr. 1036, 28 juni 2016 nr. 833, 19 des 2017 nr. 2322, 24 jan 2022 nr. 118, 25 nov 2026 nr. 2553 (i kraft 1 jan 2027). Rettelser: 30.04.2003 (§ 11), 23.06.2003 (summarisk kunngjøringstekst fjernet), 13.07.2004 (§ 24 nr. 5 og 6), 16.02.2016 (§ 12, § 23), 07.07.2016 (§ 2), 27.01.2022 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/1993-12-22-1239>
 
 ## Kapittel I: Innledende bestemmelser
@@ -266,11 +266,15 @@ Rederiet skal i risikoanalysen innarbeide pålitelighets-/sårbarhetsanalyse fra
 
 ## Kapittel V: (Opphevet)
 
-*(Opphevet ved [forskrift 11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501), i kraft 1 juli 2003.)*
+*Opphevet ved forskrift [11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003).*
 
-### §§ 17 – 18. (Opphevet)
+### § 17. (Opphevet)
 
-*Opphevet ved [forskrift 11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003).*
+*Opphevet ved forskrift [11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003).*
+
+### § 18. (Opphevet)
+
+*Endret ved forskrift [2 mars 1999 nr. 396](https://lovdata.no/forskrift/1999-03-02-396) (i kraft 1 sep 1999), opphevet ved [forskrift 11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003).*
 
 ## Kapittel VI: Akseptkriterier med avledede konstruksjonskriterier
 
@@ -366,10 +370,16 @@ Rederiet skal gjennom utførelse av risikoanalysen identifisere mulige dimensjon
    e. Helikopterulykke på innretningen
    f. Skrog/struktursvikt.
    g. Branner i rom
-      - Brann i boligkvarter
-      - Brann i maskinrom.
-      - Brann i arbeidsrom.
-   h. Eksplosjoner i maskinrom og andre utstyrsrom.
+      - brann i boligkvarter
+      - brann i maskinrom
+      - brann i batterirom
+      - brann i rom med elektrokjemiske kondensatorsystemer
+      - brann i arbeidsrom.
+   h. Eksplosjoner i rom
+      - eksplosjoner i maskinrom
+      - eksplosjoner i batterirom
+      - eksplosjoner i rom med elektrokjemiske kondensatorsystemer
+      - eksplosjoner i andre utstyrsrom.
    i. Tap av kontroll under forflyttning.
       - Kollisjon under forflyttning.
       - Grunnstøting.
@@ -411,7 +421,7 @@ Rederiet skal gjennom utførelse av risikoanalysen identifisere mulige dimensjon
    c. Trange fluktveier.
    d. Evakueringsmuligheter, p.g.a. stort antall personer og redningsmidler m.v.
 
-*Endret ved [forskrifter 11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](for-2026-11-25-2553-forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 11 april 2003 nr. 501](https://lovdata.no/forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](https://lovdata.no/forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [25 nov 2026 nr. 2553](for-2026-11-25-2553-forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse.md) (i kraft 1 jan 2027).*
 
 ### § 25. Viktige system for sikkerheten
 

@@ -9,11 +9,11 @@
 - **Publisert i:** I 2005 hefte 3
 - **Kunngjort:** 2005-03-04
 - **I kraft fra:** 2005-03-04
-- **Siste endring i kraft:** 2022-11-01
-- **Sist endret ved:** forskrift 28.10.2022 nr. 1807 fra 2022-11-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3164 fra 2027-01-01
 - **Endrer:** forskrift 30.06.2000 nr. 648; forskrift 30.06.2000 nr. 649; forskrift 30.06.2000 nr. 650; forskrift 30.06.2000 nr. 651; forskrift 28.07.2000 nr. 795; forskrift 02.02.2001 nr. 104; forskrift 05.07.2002 nr. 696
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt ved Kronprinsreg.res. 4. mars 2005 med hjemmel i lov 3. juni 1983 nr. 40 om saltvannsfiske m.v. § 5a. Fremmet av Fiskeri- og kystdepartementet (nå Nærings- og fiskeridepartementet). Tilføyd hjemmel: Lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) § 14. Endret ved forskrifter 6 jan 2006 nr. 10, 13 okt 2006 nr. 1157, 3 nov 2006 nr. 1211, 8 juni 2007 nr. 586, 24 aug 2007 nr. 1000, 8 feb 2008 nr. 118, 14 mars 2008 nr. 260, 29 aug 2008 nr. 962, 17 okt 2008 nr. 1120, 25 juni 2010 nr. 941, 3 sep 2010 nr. 1235, 16 nov 2012 nr. 1068, 7 des 2012 nr. 1164, 6 des 2013 nr. 1397, 24 jan 2014 nr. 55, 23 mai 2014 nr. 668, 6 juni 2014 nr. 701, 23 jan 2015 nr. 57, 19 juni 2015 nr. 693, 11 des 2015 nr. 1443, 29 mai 2020 nr. 1096, 27 nov 2020 nr. 2483, 28 okt 2022 nr. 1807 (i kraft 1 nov 2022).
+- **Merknad:** Hjemmel: Fastsatt ved Kronprinsreg.res. 4. mars 2005 med hjemmel i lov 3. juni 1983 nr. 40 om saltvannsfiske m.v. § 5a. Fremmet av Fiskeri- og kystdepartementet. Tilføyd hjemmel: Lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) § 14. Endret ved forskrifter 6 jan 2006 nr. 10, 13 okt 2006 nr. 1157, 3 nov 2006 nr. 1211, 8 juni 2007 nr. 586, 24 aug 2007 nr. 1000, 8 feb 2008 nr. 118, 14 mars 2008 nr. 260, 29 aug 2008 nr. 962, 17 okt 2008 nr. 1120, 25 juni 2010 nr. 941, 3 sep 2010 nr. 1235, 16 nov 2012 nr. 1068, 7 des 2012 nr. 1164, 6 des 2013 nr. 1397, 24 jan 2014 nr. 55, 23 mai 2014 nr. 668, 6 juni 2014 nr. 701, 23 jan 2015 nr. 57, 19 juni 2015 nr. 693, 11 des 2015 nr. 1443, 29 mai 2020 nr. 1096, 27 nov 2020 nr. 2483, 28 okt 2022 nr. 1807 (i kraft 1 nov 2022), 18 des 2026 nr. 3164 (i kraft 1 jan 2027, endring endret ved forskrift 22 des 2026 nr. 3213).
 - **Kilde:** <https://lovdata.no/forskrift/2005-03-04-193>
 
 ## Innledende bestemmelser
@@ -179,6 +179,34 @@ Den som tildeles enhetskvote og ikke får tildelt strukturkvote, kan tildeles en
 
 *Endret ved [forskrift 14 mars 2008 nr. 260](https://lovdata.no/forskrift/2008-03-14-260).*
 
+## Strukturgevinst
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
+
+### § 14a. Fordeling av strukturgevinst
+
+Strukturgevinst som blir tilgjengelig når tidsbegrensede strukturkvoter utløper etter [§ 7](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), skal uten ugrunnet opphold fordeles til den fartøygruppen som strukturkvoten opprinnelig kom fra, og med full effekt på grunnkvoter og halv effekt til gjenværende strukturkvoter.
+
+Strukturgevinst som i 2027 eller senere blir tilgjengelig ved avkorting etter [§§ 8](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md)–[13](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md), skal innen utløpet av kalenderåret struktureringen skjer, fordeles fordeles til den fartøygruppen som strukturkvoten kom fra, og med full effekt på grunnkvoter og halv effekt til gjenværende strukturkvoter.
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
+
+### § 14b. Tildeling av strukturgevinst
+
+Strukturgevinst tilknyttet det enkelte fartøys konsesjon eller deltakeradgang (grunnkvote) eller strukturkvote kan ikke overdras.
+
+Slik strukturgevinst kan likevel tildeles i forbindelse med erstatningstildeling av konsesjon eller deltakeradgang etter [§ 7a](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md) dersom den er tilknyttet grunnkvote eller strukturkvote som er omfattet av erstatningstildelingen, og i forbindelse med splitting av strukturkvote eller deler av strukturkvote etter [§ 7b](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md) dersom den er tilknyttet strukturkvoten.
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
+
+### § 14c. Unntak fra bestemmelser om kvotetak for eierkonsentrasjon og kvotetak på fartøynivå
+
+Strukturgevinst som er fordelt etter § 14a skal ikke regnes med ved beregning av kvotetak på fartøynivå etter forskriften her, eller ved beregning av eierkonsentrasjonsregler etter [konsesjonsforskriften](for-2006-10-13-1157-konsesjonsforskriften.md) eller deltakerforskriften.
+
+Ved søknad om erstatningstildeling eller splitting kan fordelt strukturgevinst likevel medregnes ved vurderingen av om tildelingen er forenlig med bestemmelsene om kvotetak og eierkonsentrasjon. Det samme gjelder ved søknad om tildeling av strukturkvote etter [§ 5](for-2005-03-04-193-forskrift-om-strukturkvoteordning-mv-havfiske.md).
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027, endring endret ved forskrift [22 des 2026 nr. 3213](https://lovdata.no/forskrift/2026-12-22-3213)).*
+
 ## Andre kvoteordninger
 
 ### § 15. Slumpfiskeordning
@@ -207,16 +235,10 @@ Denne forskrift trer i kraft straks.
 
 Samtidig oppheves følgende forskrifter:
 
-[Forskrift 30. juni 2000 nr. 648](https://lovdata.no/forskrift/2000-06-30-648) om enhetskvoteordning og rederikvoteordning for torsketrålflåten.
-
-[Forskrift 30. juni 2000 nr. 649](https://lovdata.no/forskrift/2000-06-30-649) om enhetskvoteordning og rederikvoteordning for ringnotflåten.
-
-[Forskrift 30. juni 2000 nr. 650](https://lovdata.no/forskrift/2000-06-30-650) om enhetskvoteordning for grønlandsrekeflåten.
-
-[Forskrift 30. juni 2000 nr. 651](https://lovdata.no/forskrift/2000-06-30-651) om sammenslåingsordning for småtrålflåten.
-
-[Forskrift 28. juli 2000 nr. 795](https://lovdata.no/forskrift/2000-07-28-795) om enhetskvoteordning og rederikvoteordning for konvensjonelle fartøy på eller over 28 meter.
-
-[Forskrift 2. februar 2001 nr. 104](https://lovdata.no/forskrift/2001-02-02-104) om enhetskvoteordning for seitrålerne.
-
-[Forskrift 5. juli 2002 nr. 696](https://lovdata.no/forskrift/2002-07-05-696) om enhetskvoteordning og rederikvoteordning for fartøy med industritråltillatelse.
+- [Forskrift 30. juni 2000 nr. 648](https://lovdata.no/forskrift/2000-06-30-648) om enhetskvoteordning og rederikvoteordning for torsketrålflåten.
+- [Forskrift 30. juni 2000 nr. 649](https://lovdata.no/forskrift/2000-06-30-649) om enhetskvoteordning og rederikvoteordning for ringnotflåten.
+- [Forskrift 30. juni 2000 nr. 650](https://lovdata.no/forskrift/2000-06-30-650) om enhetskvoteordning for grønlandsrekeflåten.
+- [Forskrift 30. juni 2000 nr. 651](https://lovdata.no/forskrift/2000-06-30-651) om sammenslåingsordning for småtrålflåten.
+- [Forskrift 28. juli 2000 nr. 795](https://lovdata.no/forskrift/2000-07-28-795) om enhetskvoteordning og rederikvoteordning for konvensjonelle fartøy på eller over 28 meter.
+- [Forskrift 2. februar 2001 nr. 104](https://lovdata.no/forskrift/2001-02-02-104) om enhetskvoteordning for seitrålerne.
+- [Forskrift 5. juli 2002 nr. 696](https://lovdata.no/forskrift/2002-07-05-696) om enhetskvoteordning og rederikvoteordning for fartøy med industritråltillatelse.

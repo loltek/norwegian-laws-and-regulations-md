@@ -4,13 +4,13 @@
 - **DokumentID:** SF/forskrift/2025-09-08-1792
 - **Departement:** Energidepartementet
 - **Etat:** Energi- og vannressursavdelingen
-- **Hjemmel:** lov 20.06.2025 nr. 44/§27; lov 20.06.2025 nr. 44/§4; lov 20.06.2025 nr. 44/§12; lov 20.06.2025 nr. 44/§13; lov 20.06.2025 nr. 44/§15; lov 20.06.2025 nr. 44/§16; lov 20.06.2025 nr. 44/§19; lov 20.06.2025 nr. 44/§24; lov 20.06.2025 nr. 44/§25
+- **Hjemmel:** lov 20.06.2025 nr. 44/§4; lov 20.06.2025 nr. 44/§12; lov 20.06.2025 nr. 44/§13; lov 20.06.2025 nr. 44/§15; lov 20.06.2025 nr. 44/§16; lov 20.06.2025 nr. 44/§19; lov 20.06.2025 nr. 44/§24; lov 20.06.2025 nr. 44/§25; lov 20.06.2025 nr. 44/§27
 - **Kunngjort:** 2025-09-09 14:30
 - **I kraft fra:** 2025-09-15 – 2029-12-31
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 18.12.2025 nr. 2720 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 15.12.2026 nr. 2908 fra 2027-01-01
 - **Endrer:** forskrift 01.06.2022 nr. 952
-- **Merknad:** Hjemmel: Fastsatt av Energidepartementet 8. september 2025 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 27 og § 4 sjette ledd, § 12 andre ledd, § 13 fjerde ledd, § 15 sjette ledd, § 16 fjerde ledd, § 19, § 24 tredje ledd, § 25 femte ledd. Endret ved forskrift 18 des 2025 nr. 2720 (i kraft 1 jan 2026). Endres ved forskrift 15 des 2026 nr. 2908 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Energidepartementet 8. september 2025 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 27 og § 4 sjette ledd, § 12 andre ledd, § 13 fjerde ledd, § 15 sjette ledd, § 16 fjerde ledd, § 19, § 24 tredje ledd, § 25 femte ledd. Endret ved forskrifter 18 des 2025 nr. 2720 (i kraft 1 jan 2026), 15 des 2026 nr. 2908 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-09-08-1792>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -95,9 +95,9 @@ Fjernvarmekunde som nevnt i andre ledd bokstav a, og som fortsatt har et kundefo
 
 Strømstønad til fjernvarmekunder skal beregnes etter [lov om Norgespris og strømstønad til husholdninger § 13](../lover/lov-2025-06-20-44-lov-om-norgespris-og-stromstonad-til-husholdninger.md). Beregningen skal baseres på månedlig forbruk og månedlig gjennomsnittlig elspotpris i prisområdet leveringsstedet tilhører.
 
-For forbruk fra og med 1. oktober 2025 til og med 31. desember 2025, er terskelverdien 75 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent. For forbruk fra og med 1. januar 2026 til og med 31. desember 2026, er terskelverdien 77 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent.
+For forbruk fra og med 1. januar 2027 til og med 31. desember 2027, er terskelverdien 79 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent.
 
-*Endret ved forskrift [18 des 2025 nr. 2720](https://lovdata.no/forskrift/2025-12-18-2720) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [18 des 2025 nr. 2720](https://lovdata.no/forskrift/2025-12-18-2720) (i kraft 1 jan 2026), [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
 
 ### § 10. Forbrukstak
 
@@ -148,7 +148,7 @@ Fjernvarmeselskapet plikter å åpne for bestilling av ordning for sikring av fj
 
 Kunder som bestiller ordning for sikring av fjernvarmepris mellom 1. og 15. oktober 2025 skal, som et unntak fra bindingstidspunktet i [§ 18 første ledd](for-2025-09-08-1792-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarme.md), kunne velge denne ordningen med virkning fra og med 1. oktober 2025.
 
-For nye prisperioder fra og med 2027, skal kunder mellom 1. og 15. januar hvert år kunne bestille ordning for sikring av fjernvarmepris, og velge å være med i ordningen fra 1. januar det aktuelle året. Regelen i dette leddet første punktum er et unntak fra bindingstidspunktet i [§ 18 første ledd](for-2025-09-08-1792-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarme.md).
+For nye prisperioder fra og med 2027, skal kunder hvert år kunne bestille ordning for sikring av fjernvarmepris til og med 20. januar, med virkning fra 1. januar det aktuelle året. Regelen i dette leddet første punktum er et unntak fra bindingstidspunktet i [§ 18 første ledd](for-2025-09-08-1792-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarme.md).
 
 Bestillingsskjema skal inneholde nødvendig informasjon om ordning for sikring av fjernvarmepris, inkludert at fjernvarmeselskapene skal kreve inn og betale ut prissikringsbeløp, referansepris for den gjeldende prisperiode, informasjon om avbestillingsrett, bindingstid og forbrukstak.
 
@@ -156,7 +156,7 @@ Kunder som ikke har mulighet til å benytte elektronisk ID og bestille ordning f
 
 Spesifikasjoner for fjernvarmeselskapets bestillingsskjema kan fastsettes av Norges vassdrags- og energidirektorat.
 
-***Endres** ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
 
 ### § 16. Bekreftelse på bestilling av ordning for sikring av fjernvarmepris
 
@@ -190,9 +190,9 @@ Ved bindingstidens utløp, er ikke lenger kundens energimåler bundet til ordnin
 
 ### § 19. Referansepris
 
-For perioden 1. oktober 2025 til 31. desember 2026, skal referanseprisen være 40 øre per kWh eksklusiv merverdiavgift.
+For perioden 1. januar til 31. desember 2027, skal referanseprisen være 45 øre per kWh eksklusiv merverdiavgift.
 
-***Endres** ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 des 2026 nr. 2908](for-2026-12-15-2908-forskrift-om-endring-i-forskrift-om-norgespris-og-stromstonad-til-husholdninger-som-bruker-fjernvarm.md) (i kraft 1 jan 2027).*
 
 ### § 20. Beregning av prissikringsverdi og prissikringsbeløp
 

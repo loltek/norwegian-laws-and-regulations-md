@@ -7,10 +7,10 @@
 - **Hjemmel:** lov/1961-02-03/§17a; forskrift 04.01.2018 nr. 12
 - **Kunngjort:** 2018-02-19 15:45
 - **I kraft fra:** 2018-03-01
-- **Siste endring i kraft:** 2022-09-12
-- **Sist endret ved:** forskrift 22.03.2022 nr. 445 fra 2022-09-12
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 11.09.2026 nr. 2749 fra 2027-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 14. februar 2018 med hjemmel i lov 3. februar 1961 om ansvar for skade som motorvogn gjer (bilansvarslova) § 17a jf. delegeringsvedtak 4. januar 2018 nr. 12. Endret ved forskrifter 29 aug 2018 nr. 1277, 19 des 2019 nr. 2054 (i kraft 1 jan 2020), 22 mars 2022 nr. 445 (i kraft 12 sep 2022). Endres ved forskrift 11 sep 2026 nr. 2749 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 14. februar 2018 med hjemmel i lov 3. februar 1961 om ansvar for skade som motorvogn gjer (bilansvarslova) § 17a jf. delegeringsvedtak 4. januar 2018 nr. 12. EØS-henvisninger: EØS-avtalen vedlegg IX kap. I nr. 8 (direktiv 2009/103/EF og (EU) 2021/2118), nr. 8a (vedtak 2003/564/EF), og nr. 8h (gjennomføringsforordning (EU) 2024/1855). Endret ved forskrifter 29 aug 2018 nr. 1277, 19 des 2019 nr. 2054 (i kraft 1 jan 2020), 22 mars 2022 nr. 445 (i kraft 12 sep 2022), 11 sep 2026 nr. 2749 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2018-02-14-230>
 
 ## § 1. Formål
@@ -93,9 +93,9 @@ Utgifter ved innkreving av gebyr skal betales av den som har plikt til å betale
 
 ## § 11. Bruk av gebyrinntekter
 
-Inntektene fra gebyret skal tilfalle Trafikkforsikringsforeningen og skal utelukkende brukes til å dekke Trafikkforsikringsforeningens drifts- og inndrivingskostnader, kostnader for skader som forårsakes av uforsikrede motorvogner, kostnader for skader som forårsakes av uidentifiserte motorvogner, og avgifter til staten.
+Inntektene fra gebyret skal tilfalle Trafikkforsikringsforeningen og skal utelukkende brukes til å dekke Trafikkforsikringsforeningens drifts- og inndrivingskostnader, kostnader for skader som forårsakes av uforsikrede motorvogner, kostnader for skader som forårsakes av uidentifiserte motorvogner, utbetalinger foretatt av Trafikkforsikringsforeningen i anledning skader som omfattes av § 1h i forskrift om trafikktrygd, og avgifter til staten.
 
-***Endres** ved forskrift [11 sep 2026 nr. 2749](for-2026-09-11-2749-forskrift-om-endring-i-forskrift-om-gebyr-paa-uforsikret-motorvogn-mv.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [11 sep 2026 nr. 2749](for-2026-09-11-2749-forskrift-om-endring-i-forskrift-om-gebyr-paa-uforsikret-motorvogn-mv.md) (i kraft 1 jan 2027).*
 
 ## § 12. Ikrafttredelse
 

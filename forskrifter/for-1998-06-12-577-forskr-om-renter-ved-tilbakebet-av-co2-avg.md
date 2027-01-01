@@ -16,7 +16,7 @@
 
 ### § 1.
 
-Når CO2 -avgift betales tilbake, svares renter av for meget innbetalt avgift med mindre feil innbetaling skyldes forhold som kan legges den avgiftspliktige til last eller som han er nærmest til å bære ansvaret for. Ved tilbakebetaling av for meget innbetalt avgift, refunderes betalte forsinkelsesrenter etter [lov av 21. desember 1990 nr. 72](../lover/lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2.md) om avgift på utslipp av CO2 i petroleumsvirksomheten på kontinentalsokkelen [§ 4](../lover/lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2.md) annet ledd av det avgiftsbeløp som tilbakebetales.
+Når CO2 -avgift betales tilbake, svares renter av for meget innbetalt avgift med mindre feil innbetaling skyldes forhold som kan legges den avgiftspliktige til last eller som han er nærmest til å bære ansvaret for. Ved tilbakebetaling av for meget innbetalt avgift, refunderes betalte forsinkelsesrenter etter [lov av 21. desember 1990 nr. 72](https://lovdata.no/lov/1990-12-21-72) om avgift på utslipp av CO2 i petroleumsvirksomheten på kontinentalsokkelen [§ 4](https://lovdata.no/lov/1990-12-21-72/§4) annet ledd av det avgiftsbeløp som tilbakebetales.
 
 Avgjørelse om renter kan påklages til departementet.
 

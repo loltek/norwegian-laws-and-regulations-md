@@ -4,15 +4,15 @@
 - **Datokode:** FOR-1997-06-19-618
 - **DokumentID:** SF/forskrift/1997-06-19-618
 - **Departement:** Energidepartementet
-- **Etat:** Olje- og gassavd.
-- **Hjemmel:** lov 29.11.1996 nr. 72/§6-1; lov 29.11.1996 nr. 72/§10-18; forskrift 15.05.2009 nr. 512
+- **Etat:** Olje- og gassavdelingen
+- **Hjemmel:** lov 29.11.1996 nr. 72/§6-1; lov 29.11.1996 nr. 72/§10-18; forskrift 15.05.2009 nr. 512; forskrift 20.06.2023 nr. 996
 - **Publisert i:** Avd I 1997 1500
 - **I kraft fra:** 1997-07-01
-- **Siste endring i kraft:** 2024-01-01
-- **Sist endret ved:** forskrift 18.12.2023 nr. 2278 fra 2024-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3116 fra 2027-01-01
 - **Endrer:** forskrift 12.06.1985 nr. 1188
 - **Gjelder for:** Norge
-- **Merknad:** Fastsatt ved kgl.res. 19. juni 1997 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 6-1 og § 10-18. Fremmet av Olje- og energidepartementet. Tilføyd hjemmel: Delegeringsvedtak 15. mai 2009 nr. 512. Endret ved forskrifter 28 jan 2013 nr. 117, 18 des 2023 nr. 2278 (i kraft 1 jan 2024).
+- **Merknad:** Fastsatt ved kgl.res. 19. juni 1997 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 6-1 og § 10-18. Fremmet av Olje- og energidepartementet. Tilføyd hjemmel: Delegeringsvedtak 15. mai 2009 nr. 512 og delegeringsvedtak 20. juni 2023 nr. 996. Endret ved forskrifter 28 jan 2013 nr. 117, 18 des 2023 nr. 2278 (i kraft 1 jan 2024), 21 des 2026 nr. 3116 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1997-06-19-618>
 
 ## Kap. 1. Innledende bestemmelser
@@ -80,7 +80,7 @@ Følgende dokumentasjon skal sendes inn til registerfører sammen med meldingen:
 a. ved melding etter første ledd litra a), c) og d): dokumentasjon på vedtak fattet av Energidepartementet.
 b. ved melding etter første ledd litra b): bekreftet firmaattest som viser det nye navnet.
 c. ved melding etter første ledd litra e): pantobligasjon med bekreftet kopi, bekreftet firmaattest for pantsetter, dokumentasjon på at samtykke fra Energidepartementet er innhentet og kvittering for betalt gebyr, jf. [§ 4-3](for-1997-06-19-618-forskrift-om-petroleumsregisteret.md). Pantobligasjonen skal være undertegnet av signaturberettiget eller i henhold til fullmakt undertegnet av signaturberettiget. Ved transport av pantobligasjonen skal dette fremgå på originaldokumentet med bekreftet kopi.
-d. ved melding etter første ledd litra f): skjøte med bekreftet kopi, bekreftet firmaattest for selger og dokumentasjon på samtykke til overdragelsen fra Energidepartementet og Finansdepartementet. Behøves ikke faktisk samtykke fra Finansdepartementet, skal det fremlegges kopi av redegjørelse i henhold til § 1 i forskrift om samtykke til overdragelse av tillatelse og interesseoverføring etter [petroleumsskatteloven § 10](../lover/lov-1975-06-13-35-petroleumsskatteloven.md). Skjøtet skal være på blankett fastsatt av registerfører og skal være undertegnet av signaturberettiget eller i henhold til fullmakt undertegnet av signaturberettiget.
+d. ved melding etter første ledd litra f): skjøte med bekreftet kopi, bekreftet firmaattest for selger og dokumentasjon på samtykke til overdragelsen fra Energidepartementet og Finansdepartementet. Behøves ikke faktisk samtykke fra Finansdepartementet, skal det fremlegges kopi av redegjørelse etter § 20-40-1 i [forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14](for-1999-11-19-1158-fsfin-forskrift-til-skatteloven.md). Skjøtet skal være på blankett fastsatt av registerfører og skal være undertegnet av signaturberettiget eller i henhold til fullmakt undertegnet av signaturberettiget
 
 Melding skal gis straks endringen er godkjent av myndighetene. Melding om overdragelse etter første ledd litra f) skal gis så snart overdragelsen er gjennomført mellom partene. Ved endring av selskapsnavn skal melding gis straks endringen er registrert i foretaksregisteret. Ved endring som nevnt i [petroleumsloven § 3-9](../lover/lov-1996-11-29-72-petroleumsloven.md) annet ledd og [§ 3-15](../lover/lov-1996-11-29-72-petroleumsloven.md), skal melding gis straks endringen får virkning. Meldingen skal være undertegnet av signaturberettiget for selskapet eller i henhold til fullmakt undertegnet av signaturberettiget.
 
@@ -90,7 +90,7 @@ Ved brudd på meldeplikten kan registerfører etter reglene i [petroleumsloven �
 
 Registerfører kan av eget tiltak registrere meldepliktige opplysninger dersom rettighetshaver ikke oppfyller sin meldeplikt. I tilfeller hvor tvangsmulkt er ilagt, kan registerfører registrere opplysningen av eget tiltak når tvangsmulkten er opphørt. Registerfører skal sende skriftlig underretning til rettighetshaver straks slik registrering er foretatt.
 
-*Endret ved [forskrifter 28 jan 2013 nr. 117](https://lovdata.no/forskrift/2013-01-28-117) (i kraft 1 feb 2013), [18 des 2023 nr. 2278](https://lovdata.no/forskrift/2023-12-18-2278) (i kraft 1 jan 2024).*
+*Endret ved [forskrifter 28 jan 2013 nr. 117](https://lovdata.no/forskrift/2013-01-28-117) (i kraft 1 feb 2013), [18 des 2023 nr. 2278](https://lovdata.no/forskrift/2023-12-18-2278) (i kraft 1 jan 2024), [21 des 2026 nr. 3116](https://lovdata.no/forskrift/2026-12-21-3116) (i kraft 1 jan 2027).*
 
 ## Kap. 3. Registrering av rettigheter m.v.
 

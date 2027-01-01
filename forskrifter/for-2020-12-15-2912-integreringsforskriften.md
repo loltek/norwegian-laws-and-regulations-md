@@ -5,14 +5,14 @@
 - **DokumentID:** SF/forskrift/2020-12-15-2912
 - **Departement:** Arbeids- og inkluderingsdepartementet
 - **Etat:** Integreringsavdelingen
-- **Hjemmel:** lov 06.11.2020 nr. 127/§4; lov 06.11.2020 nr. 127/§5; lov 06.11.2020 nr. 127/§13; lov 06.11.2020 nr. 127/§14; lov 06.11.2020 nr. 127/§17; lov 06.11.2020 nr. 127/§26; lov 06.11.2020 nr. 127/§29; lov 06.11.2020 nr. 127/§30; lov 06.11.2020 nr. 127/§31; lov 06.11.2020 nr. 127/§35; lov 06.11.2020 nr. 127/§37; lov 06.11.2020 nr. 127/§37c; lov 06.11.2020 nr. 127/§37e; lov 06.11.2020 nr. 127/§38; lov 06.11.2020 nr. 127/§39; lov 06.11.2020 nr. 127/§41; lov 06.11.2020 nr. 127/§42; lov 06.11.2020 nr. 127/§43; lov 06.11.2020 nr. 127/§51; lov 06.11.2020 nr. 127/§52; lov 20.06.2025 nr. 35
+- **Hjemmel:** lov 06.11.2020 nr. 127/§4; lov 06.11.2020 nr. 127/§5; lov 06.11.2020 nr. 127/§13; lov 06.11.2020 nr. 127/§14; lov 06.11.2020 nr. 127/§16; lov 06.11.2020 nr. 127/§17; lov 06.11.2020 nr. 127/§26; lov 06.11.2020 nr. 127/§29; lov 06.11.2020 nr. 127/§30; lov 06.11.2020 nr. 127/§31; lov 06.11.2020 nr. 127/§35; lov 06.11.2020 nr. 127/§37; lov 06.11.2020 nr. 127/§37c; lov 06.11.2020 nr. 127/§37e; lov 06.11.2020 nr. 127/§38; lov 06.11.2020 nr. 127/§39; lov 06.11.2020 nr. 127/§41; lov 06.11.2020 nr. 127/§42; lov 06.11.2020 nr. 127/§43; lov 06.11.2020 nr. 127/§51; lov 06.11.2020 nr. 127/§52; lov 20.06.2025 nr. 35
 - **Kunngjort:** 2020-12-22 15:45
 - **I kraft fra:** 2021-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** forskrift 21.06.2026 nr. 1155 fra 2026-07-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 30.10.2026 nr. 2189 fra 2027-01-01
 - **Endrer:** forskrift 06.01.2017 nr. 13; forskrift 11.07.2019 nr. 1005; forskrift 18.07.2003 nr. 973; forskrift 20.04.2005 nr. 341; forskrift 30.08.2018 nr. 1283; forskrift 19.04.2012 nr. 358
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 15. desember 2020 med hjemmel i lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid (integreringsloven) § 4, § 5, § 13, § 14, § 17, § 26, § 29, § 30, § 31, § 35, § 37, § 37c, § 37e, § 38, § 39, § 41, § 42, § 43, § 51 og § 52. Tilføyd hjemmel: Lov 20. juni 2025 nr. 35 om endringer i integreringsloven mv. (økt arbeidsretting og formell opplæring i introduksjonsprogrammet) del IV nr. 2. Endret ved forskrifter 20 juni 2021 nr. 2052 (i kraft 1 aug 2021), 22 des 2021 nr. 3828 (i kraft 1 jan 2022, departementsendring), 22 des 2021 nr. 3852 (i kraft 1 jan 2022), 27 juni 2022 nr. 1195, 24 aug 2022 nr. 1479, 27 juni 2022 nr. 1195 (i kraft 1 juli 2023), 9 juni 2023 nr. 831 (i kraft 1 juli 2023), 26 juni 2023 nr. 1106 (i kraft 1 juli 2023), 26 juni 2023 nr. 1105 (i kraft 1 aug 2023), 31 juli 2023 nr. 1296 (i kraft 1 aug 2023), 30 jan 2024 nr. 146 (i kraft 1 feb 2024), 9 juni 2023 nr. 831 (i kraft 1 juli 2024), 26 juni 2023 nr. 1106 (i kraft 1 juli 2024), 30 jan 2024 nr. 146 (i kraft 1 juli 2024), 26 juni 2024 nr. 1359 (i kraft 1 juli 2024), 23 aug 2024 nr. 2010, 20 juni 2025 nr. 1154 (i kraft 1 juli 2025), 9 juni 2025 nr. 1354 (i kraft 1 juli 2025), 20 juni 2025 nr. 1154 (i kraft 1 jan 2026), 17 sep 2025 nr. 1909 (i kraft 1 jan 2026, endring endret ved forskrift 12 des 2025 nr. 2586), 26 juni 2024 nr. 1359 (i kraft 1 juli 2026), 17 sep 2025 nr. 1909 (i kraft 1 juli 2026), 21 juni 2026 nr. 1155 (i kraft 1 juli 2026). Endres ved forskrifter 30 okt 2026 nr. 2189 (i kraft 1 jan 2027) og 21 juni 2026 nr. 1155 (i kraft 1 juli 2028).
+- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 15. desember 2020 med hjemmel i lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid (integreringsloven) § 4, § 5, § 13, § 14, § 16, § 17, § 26, § 29, § 30, § 31, § 35, § 37, § 37c, § 37e, § 38, § 39, § 41, § 42, § 43, § 51 og § 52. Tilføyd hjemmel: Lov 20. juni 2025 nr. 35 om endringer i integreringsloven mv. (økt arbeidsretting og formell opplæring i introduksjonsprogrammet) del IV nr. 2. Endret ved forskrifter 20 juni 2021 nr. 2052 (i kraft 1 aug 2021), 22 des 2021 nr. 3828 (i kraft 1 jan 2022, departementsendring), 22 des 2021 nr. 3852 (i kraft 1 jan 2022), 27 juni 2022 nr. 1195, 24 aug 2022 nr. 1479, 27 juni 2022 nr. 1195 (i kraft 1 juli 2023), 9 juni 2023 nr. 831 (i kraft 1 juli 2023), 26 juni 2023 nr. 1106 (i kraft 1 juli 2023), 26 juni 2023 nr. 1105 (i kraft 1 aug 2023), 31 juli 2023 nr. 1296 (i kraft 1 aug 2023), 30 jan 2024 nr. 146 (i kraft 1 feb 2024), 9 juni 2023 nr. 831 (i kraft 1 juli 2024), 26 juni 2023 nr. 1106 (i kraft 1 juli 2024), 30 jan 2024 nr. 146 (i kraft 1 juli 2024), 26 juni 2024 nr. 1359 (i kraft 1 juli 2024), 23 aug 2024 nr. 2010, 20 juni 2025 nr. 1154 (i kraft 1 juli 2025), 9 juni 2025 nr. 1354 (i kraft 1 juli 2025), 20 juni 2025 nr. 1154 (i kraft 1 jan 2026), 17 sep 2025 nr. 1909 (i kraft 1 jan 2026, endring endret ved forskrift 12 des 2025 nr. 2586), 26 juni 2024 nr. 1359 (i kraft 1 juli 2026), 17 sep 2025 nr. 1909 (i kraft 1 juli 2026), 21 juni 2026 nr. 1155 (i kraft 1 juli 2026), 30 okt 2026 nr. 2189 (i kraft 1 jan 2027). Endres ved forskrift 21 juni 2026 nr. 1155 (i kraft 1 juli 2028).
 - **Kilde:** <https://lovdata.no/forskrift/2020-12-15-2912>
 
 ## Kapittel 1. Opplæring for asylsøkere i mottak
@@ -79,7 +79,18 @@ Kurset skal tilbys av personer med undervisnings- eller veiledningskompetanse. P
 
 ### § 4a. Integreringserklæring
 
-*Tilføyes ved forskrift [30 okt 2026 nr. 2189](for-2026-10-30-2189-endr-i-integreringsforskriften.md) (i kraft 1 jan 2027).*
+Integreringserklæringen etter [integreringsloven § 16](../lover/lov-2020-11-06-127-integreringsloven.md) skal gi informasjon om
+
+a. deltagerens plikt til å følge opp målene og elementene som er fastsatt i deltagerens integreringsplan, jf. [integreringsloven § 15](../lover/lov-2020-11-06-127-integreringsloven.md)
+b. deltagerens plikt til å delta i opplæringen i norsk og samfunnskunnskap.
+c. forventningen om at deltageren skal jobbe aktivt for å bli selvforsørget, enten ved å finne arbeid eller ved å ta utdanning som gjør deltakeren i stand til å få arbeid
+d. likestilling og ikke-diskriminering
+e. at alle mennesker har en grunnleggende frihet til å bestemme over egne liv
+f. vernet i norsk lov mot trusler, tvang, vold og overgrep, herunder avvergingsplikten etter [straffeloven § 196](../lover/lov-2005-05-20-28-straffeloven.md)
+g. foreldres ansvar og plikter etter norsk lov
+h. at brudd på norske lover kan få rettslige konsekvenser.
+
+*Tilføyd ved forskrift [30 okt 2026 nr. 2189](for-2026-10-30-2189-endr-i-integreringsforskriften.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 3. Fravær fra introduksjonsprogrammet
 

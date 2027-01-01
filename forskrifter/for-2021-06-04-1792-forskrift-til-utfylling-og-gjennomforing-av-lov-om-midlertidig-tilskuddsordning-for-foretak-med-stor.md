@@ -54,7 +54,7 @@ d. 15. november til 15. desember 2021.
 (1) Følgende foretak er ikke omfattet av den midlertidige tilskuddsordningen:
 
 a. Foretak som er finansskattepliktige etter [folketrygdloven § 23-2a](../lover/lov-1997-02-28-19-folketrygdloven.md)
-b. Foretak som er skattepliktige etter [petroleumsskatteloven § 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md)
+b. Foretak som er skattepliktige etter [petroleumsskatteloven § 5](https://lovdata.no/lov/1975-06-13-35/§5)
 c. Foretak som utøver aktiviteter innenfor næringshovedgruppe 35.1 Produksjon, overføring og distribusjon av elektrisitet i Norsk standard for næringsgruppering (SN2007)
 d. For tilskuddsperioden mars–april 2021: Flyselskap med norsk driftstillatelse.
 

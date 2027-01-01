@@ -14,7 +14,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales veibruksavgift til statskassen ved innførsel og innenlandsk produksjon av følgende drivstoff:
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales veibruksavgift til statskassen ved innførsel og innenlandsk produksjon av følgende drivstoff:
 
 a. bensin per liter: kr 3,77
 b. mineralolje til fremdrift av motorvogn (autodiesel) per liter: kr 2,28

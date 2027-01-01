@@ -9,12 +9,12 @@
 - **Publisert i:** I 2015 hefte 8
 - **Kunngjort:** 2015-07-02 15:10
 - **I kraft fra:** 2016-10-01
-- **Siste endring i kraft:** 2026-08-01
-- **Sist endret ved:** forskrift 03.07.2026 nr. 1510 fra 2026-08-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 15.12.2026 nr. 2866 fra 2027-01-01
 - **Endrer:** forskrift 04.07.2008 nr. 788; forskrift 01.12.2000 nr. 1217; forskrift 18.04.1997 nr. 334
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2020-12-28 (tegnsetting i lister tilpasset universell utforming).
-- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 25. juni 2015 med hjemmel i lov 2. juli 1999 nr. 63 om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven) § 2-6, lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven) § 3-6 og § 5-5 og lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 5-3 fjerde ledd. Endret ved forskrifter 12 sep 2016 nr. 1056, 16 sep 2016 nr. 1070, 19 des 2016 nr. 1749, 25 aug 2017 nr. 1286, 19 des 2017 nr. 2255, 15 des 2018 nr. 2035, 18 des 2018 nr. 2089, 9 des 2019 nr. 1706 (i kraft 1 jan 2020), 17 des 2020 nr. 2959 (i kraft 1 jan 2021), 16 des 2021 nr. 3664 (i kraft 1 jan 2022), 15 des 2022 nr. 2233 (i kraft 1 jan 2023), 19 des 2023 nr. 2234 (i kraft 1 jan 2024), 16 des 2024 nr. 3144 (i kraft 1 jan 2025), 22 jan 2025 nr. 96 (i kraft 3 mars 2025), 25 april 2025 nr. 685, 30 april 2025 nr. 772 (i kraft 1 juni 2025), 15 des 2025 nr. 2590 (i kraft 1 jan 2026), 3 juli 2026 nr. 1510 (i kraft 1 aug 2026). Endres ved forskrifter 9 juni 2026 nr. 1053 (i kraft 1 jan 2027), 15 des 2026 nr. 2866 (i kraft 1 jan 2027). Rettelser: 28.12.2020 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 25. juni 2015 med hjemmel i lov 2. juli 1999 nr. 63 om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven) § 2-6, lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven) § 3-6 og § 5-5 og lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 5-3 fjerde ledd. Endret ved forskrifter 12 sep 2016 nr. 1056, 16 sep 2016 nr. 1070, 19 des 2016 nr. 1749, 25 aug 2017 nr. 1286, 19 des 2017 nr. 2255, 15 des 2018 nr. 2035, 18 des 2018 nr. 2089, 9 des 2019 nr. 1706 (i kraft 1 jan 2020), 17 des 2020 nr. 2959 (i kraft 1 jan 2021), 16 des 2021 nr. 3664 (i kraft 1 jan 2022), 15 des 2022 nr. 2233 (i kraft 1 jan 2023), 19 des 2023 nr. 2234 (i kraft 1 jan 2024), 16 des 2024 nr. 3144 (i kraft 1 jan 2025), 22 jan 2025 nr. 96 (i kraft 3 mars 2025), 25 april 2025 nr. 685, 30 april 2025 nr. 772 (i kraft 1 juni 2025), 15 des 2025 nr. 2590 (i kraft 1 jan 2026), 3 juli 2026 nr. 1510 (i kraft 1 aug 2026), 9 juni 2026 nr. 1053 (i kraft 1 jan 2027), 15 des 2026 nr. 2866 (i kraft 1 jan 2027). Rettelser: 28.12.2020 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2015-06-25-793>
 
 ## Kapittel 1. Pasientens rett til reisestønad mv. og krav om forsvarlig transport
@@ -145,9 +145,9 @@ En pasient har ikke rett til reisestønad ved reise som dekkes etter annet regel
 
 ### § 12. Rett til kost- og overnattingsgodtgjørelse
 
-En pasient som har rett til reisestønad, har også rett til kostgodtgjørelse når pasienten har vært borte fra hjemmet mer enn 12 timer. Kostgodtgjørelsen er kr 284 per døgn. Varer fraværet mer enn ett døgn, gir 6 timer, eller mer, inn i det nye døgnet rett til godtgjørelse som et helt døgn.
+En pasient som har rett til reisestønad, har også rett til kostgodtgjørelse når pasienten har vært borte fra hjemmet mer enn 12 timer. Kostgodtgjørelsen er kr 294 per døgn. Varer fraværet mer enn ett døgn, gir 6 timer, eller mer, inn i det nye døgnet rett til godtgjørelse som et helt døgn.
 
-En pasient som har rett til reisestønad, har også rett til overnattingsgodtgjørelse for nødvendig overnatting under reisen på inntil kr 734 per døgn.
+En pasient som har rett til reisestønad, har også rett til overnattingsgodtgjørelse for nødvendig overnatting under reisen på inntil kr 760 per døgn og full godtgjørelse for eventuell overnattingsavgift etter [lov om besøksbidrag § 2-1](../lover/lov-2025-06-20-104-besoksbidragsloven.md).
 
 Det ytes ikke overnattingsgodtgjørelse for privat overnatting.
 
@@ -157,7 +157,7 @@ Velger en pasient å overnatte i nærheten av behandlingsstedet i stedet for å 
 
 Utgifter til overnatting som er nødvendig av behandlingsmessige grunner, dekkes ikke etter forskriften her.
 
-*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026). **Endres** ved forskrifter [9 juni 2026 nr. 1053](for-2026-06-09-1053-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027), [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026), [9 juni 2026 nr. 1053](for-2026-06-09-1053-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027), [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 13. Rett til reisestønad ved permisjon
 
@@ -169,13 +169,13 @@ Ved livstruende sykdom har pasienten rett til reisestønad ved permisjon fra syk
 
 En pasient som er yrkesskadet, har rett til å få dekket tapt arbeidsinntekt når det dokumenteres at pasienten ellers ville vært i inntektsgivende arbeid.
 
-Tapt arbeidsinntekt dekkes med kr 88 per time opp til kr 461 per dag ved fravær fra arbeidsplassen som skyldes en nødvendig reise til lege, sykehus og lignende. Fravær på mindre enn to timer dekkes ikke. Er pasienten arbeidstaker, beregnes tapet på grunnlag av timelønn, fraværets lengde og det beløp som ellers ville blitt trukket i lønnen.
+Tapt arbeidsinntekt dekkes med kr 91 per time opp til kr 477 per dag ved fravær fra arbeidsplassen som skyldes en nødvendig reise til lege, sykehus og lignende. Fravær på mindre enn to timer dekkes ikke. Er pasienten arbeidstaker, beregnes tapet på grunnlag av timelønn, fraværets lengde og det beløp som ellers ville blitt trukket i lønnen.
 
 Har pasienten annen ervervsinntekt, beregnes tapet på grunnlag av opplysninger om antatt årlig arbeidsinntekt omregnet til timefortjeneste og fraværets lengde.
 
 Uføretrygd som pasienten mottar på grunn av skaden eller sykdommen, skal ikke trekkes fra.
 
-*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026), [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 15. Utgifter til rengjøring og frakt av utstyr
 
@@ -223,25 +223,25 @@ Reiseledsagerens samlede utgifter kan avkortes til kostnaden for den billigste f
 
 ### § 18. Rett til dekning av tapt arbeidsinntekt for ledsager
 
-En ledsager har rett til å få dekket dokumentert tapt arbeidsinntekt med kr 172 per time. Kan ikke tapt arbeidsinntekt dokumenteres, har ledsageren rett til å få dekket dokumenterte nødvendige utgifter til leid hjelp til erstatning for eget arbeid under fraværet med opptil kr 57 per time. Leid hjelp fra pasientens eller ledsagerens nære pårørende dekkes ikke.
+En ledsager har rett til å få dekket dokumentert tapt arbeidsinntekt med kr 178 per time. Kan ikke tapt arbeidsinntekt dokumenteres, har ledsageren rett til å få dekket dokumenterte nødvendige utgifter til leid hjelp til erstatning for eget arbeid under fraværet med opptil kr 59 per time. Leid hjelp fra pasientens eller ledsagerens nære pårørende dekkes ikke.
 
 Tapt arbeidsinntekt dekkes med inntil åtte timer per døgn.
 
 Fravær innenfor ledsagerens vanlige arbeidstid som ikke gir trekk i lønn, dekkes ikke.
 
-*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026), [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 18a. Rett til dekning av utgifter for særskilt kvalifisert ledsager, herunder politi
 
 Dersom det er nødvendig med særskilt kvalifisert ledsager, dekkes reiseutgiftene og tapt arbeidsinntekt etter ledsagerens lønnsregulativ, tariffavtale eller takster fastsatt i forskrift. Særskilte kvalifikasjoner kan blant annet være medisinsk kompetanse, politimyndighet eller tolkekompetanse.
 
-Tapt arbeidsinntekt for politi som bistår som særskilt kvalifisert ledsager dekkes i alle tilfeller med 496 kr per time.
+Tapt arbeidsinntekt for politi som bistår som særskilt kvalifisert ledsager dekkes i alle tilfeller med 513 kr per time.
 
 Tapt arbeidsinntekt for en særskilt kvalifisert ledsager utbetales til arbeidsgiveren hvis ledsageren ikke trekkes i lønn, jf. [§ 27](for-2015-06-25-793-pasientreiseforskriften.md).
 
 Ansatte i kommunal hjemmetjeneste har ikke krav på dekning av tapt arbeidsinntekt.
 
-*Tilføyd ved forskrift [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), endret ved forskrift [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026).*
+*Tilføyd ved forskrift [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), endret ved forskrifter [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026), [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 19. Rett til reisestønad for nære pårørende
 
@@ -284,7 +284,7 @@ Pasienter bosatt på Svalbard har rett til å få dekket hjemreisen fra sykehuse
 
 ### § 21. Beregning av reiseutgifter
 
-Er reiseveien kortere enn 300 kilometer hver vei, utbetales reisestønad med kr 3,20 per kilometer (standardsats).
+Er reiseveien kortere enn 300 kilometer hver vei, utbetales reisestønad med kr 3,30 per kilometer (standardsats).
 
 Kan pasienten dokumentere at det ble benyttet båt på strekningen, dekkes utgifter til passasjerbillett, i stedet for standardsats per kilometer etter første ledd.
 
@@ -294,7 +294,7 @@ Reiser pasienten lenger enn 300 kilometer hver vei, dekkes reiseutgiftene med ta
 
 Når pasienten ledsages på reisen etter [§ 17](for-2015-06-25-793-pasientreiseforskriften.md), har enten ledsageren eller pasienten rett til å få dekket reiseutgifter. Både pasienten og ledsageren har likevel rett til dekning med standardsats etter første ledd eller faktiske kostnader etter andre og fjerde ledd for dokumenterte utgifter til rutegående transport.
 
-*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 12 sep 2016 nr. 1056](https://lovdata.no/forskrift/2016-09-12-1056) (i kraft 1 okt 2016), [19 des 2016 nr. 1749](https://lovdata.no/forskrift/2016-12-19-1749) (i kraft 1 jan 2017), [19 des 2017 nr. 2255](https://lovdata.no/forskrift/2017-12-19-2255) (i kraft 1 jan 2018), [15 des 2018 nr. 2035](https://lovdata.no/forskrift/2018-12-15-2035) (i kraft 1 jan 2019), [9 des 2019 nr. 1706](https://lovdata.no/forskrift/2019-12-09-1706) (i kraft 1 jan 2020), [17 des 2020 nr. 2959](https://lovdata.no/forskrift/2020-12-17-2959) (i kraft 1 jan 2021), [16 des 2021 nr. 3664](https://lovdata.no/forskrift/2021-12-16-3664) (i kraft 1 jan 2022), [15 des 2022 nr. 2233](https://lovdata.no/forskrift/2022-12-15-2233) (i kraft 1 jan 2023), [19 des 2023 nr. 2234](https://lovdata.no/forskrift/2023-12-19-2234) (i kraft 1 jan 2024), [16 des 2024 nr. 3144](https://lovdata.no/forskrift/2024-12-16-3144) (i kraft 1 jan 2025), [22 jan 2025 nr. 96](https://lovdata.no/forskrift/2025-01-22-96) (i kraft 3 mars 2025), [15 des 2025 nr. 2590](https://lovdata.no/forskrift/2025-12-15-2590) (i kraft 1 jan 2026), [15 des 2026 nr. 2866](for-2026-12-15-2866-endr-i-pasientreiseforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 22. Dekning av utgifter til bil mv.
 

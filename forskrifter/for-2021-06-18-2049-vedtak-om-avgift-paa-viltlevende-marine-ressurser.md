@@ -13,7 +13,7 @@
 
 ## § 1.
 
-Fra 1. juli 2021 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales avgift til statskassen ved førstehåndsomsetning av viltlevende marine ressurser høstet av norskregistrert fartøy. Avgift skal betales med 0,42 pst. av avgiftsgrunnlaget. Avgiftsgrunnlaget er brutto salgsbeløp minus den avgift som skal betales til fiskesalgslaget etter [fiskesalslagslova](https://lovdata.no/lov/2013-06-21-75).
+Fra 1. juli 2021 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales avgift til statskassen ved førstehåndsomsetning av viltlevende marine ressurser høstet av norskregistrert fartøy. Avgift skal betales med 0,42 pst. av avgiftsgrunnlaget. Avgiftsgrunnlaget er brutto salgsbeløp minus den avgift som skal betales til fiskesalgslaget etter [fiskesalslagslova](https://lovdata.no/lov/2013-06-21-75).
 
 Departementet kan gi forskrift om hva som omfattes av avgiftsplikten, og om grunnlaget for avgiften.
 

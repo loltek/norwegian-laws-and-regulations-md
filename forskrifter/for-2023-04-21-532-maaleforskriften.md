@@ -20,13 +20,13 @@
 
 (1) Denne forskriften skal sikre at nøyaktige og pålitelige målinger ligger til grunn for beregninger av statens skatter og avgifter, og rettighetshavernes inntekter fra petroleumsvirksomheten.
 
-(2) Denne forskriften gir utfyllende bestemmelser om hvilke krav som stilles til måling av mengder produsert petroleum og mengder underlagt CO2-avgift, jf. [forskrift 27. juni 1997 nr. 653 til lov om petroleumsvirksomhet (petroleumsforskriften) § 26](for-1997-06-27-653-forskrift-til-petroleumsloven.md) og [lov 21. desember 1990 nr. 72 om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen](../lover/lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2.md) (CO2-avgiftsloven) [§ 5](../lover/lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2.md), og hvilke krav som stilles til styringssystemer, målemetoder, målesystemer og dokumentasjon.
+(2) Denne forskriften gir utfyllende bestemmelser om hvilke krav som stilles til måling av mengder produsert petroleum og mengder underlagt CO2-avgift, jf. [forskrift 27. juni 1997 nr. 653 til lov om petroleumsvirksomhet (petroleumsforskriften) § 26](for-1997-06-27-653-forskrift-til-petroleumsloven.md) og [lov 21. desember 1990 nr. 72 om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen](https://lovdata.no/lov/1990-12-21-72) (CO2-avgiftsloven) [§ 5](https://lovdata.no/lov/1990-12-21-72/§5), og hvilke krav som stilles til styringssystemer, målemetoder, målesystemer og dokumentasjon.
 
 *Endret ved [forskrift 17 des 2024 nr. 3200](https://lovdata.no/forskrift/2024-12-17-3200) (i kraft 1 jan 2025).*
 
 ### § 2. Virkeområde
 
-(1) Denne forskriften gjelder petroleumsvirksomhet på områder som omfattes av [lov 29. november 1996 nr. 72 om petroleumsvirksomhet (petroleumsloven) § 1-4](../lover/lov-1996-11-29-72-petroleumsloven.md) og CO2-avgiftsloven [§ 2](../lover/lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2.md).
+(1) Denne forskriften gjelder petroleumsvirksomhet på områder som omfattes av [lov 29. november 1996 nr. 72 om petroleumsvirksomhet (petroleumsloven) § 1-4](../lover/lov-1996-11-29-72-petroleumsloven.md) og CO2-avgiftsloven [§ 2](https://lovdata.no/lov/1990-12-21-72/§2).
 
 (2) Europaparlaments- og rådsdirektiv [2014/32/EU](https://lovdata.no/eu/32014l0032) av 26. februar 2014 (måleinstrumentdirektivet) får anvendelse for målesystemer for kontinuerlig og dynamisk måling av væskemengder unntatt vann (MI-005).
 
@@ -1162,7 +1162,7 @@ f. planer for permanent eller midlertidig bruksopphør av et målesystem.
 
 ### § 102. Straffebestemmelse
 
-Overtredelse av denne forskriften eller vedtak fattet i medhold av denne, straffes som bestemt i [petroleumsloven § 10-17](../lover/lov-1996-11-29-72-petroleumsloven.md) og CO2-avgiftsloven [§ 7](../lover/lov-1990-12-21-72-lov-om-avgift-paa-utslipp-av-co2.md).
+Overtredelse av denne forskriften eller vedtak fattet i medhold av denne, straffes som bestemt i [petroleumsloven § 10-17](../lover/lov-1996-11-29-72-petroleumsloven.md) og CO2-avgiftsloven [§ 7](https://lovdata.no/lov/1990-12-21-72/§7).
 
 *Endret ved [forskrift 17 des 2024 nr. 3200](https://lovdata.no/forskrift/2024-12-17-3200) (i kraft 1 jan 2025, tidligere § 100).*
 

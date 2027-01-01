@@ -8,9 +8,9 @@
 - **Hjemmel:** lov 29.06.1990 nr. 50/§4-11; forskrift 24.10.2019 nr. 1413/§8-5
 - **Kunngjort:** 2025-01-22 14:45
 - **I kraft fra:** 2025-02-01
-- **Siste endring i kraft:** 2026-09-01
-- **Sist endret ved:** forskrift 19.05.2026 nr. 1109 fra 2026-09-01
-- **Merknad:** Hjemmel: Fastsatt av Reguleringsmyndigheten for energi 14. januar 2025 med hjemmel i lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) § 4-11 og forskrift 24. oktober 2019 nr. 1413 om nettregulering og energimarkedet (NEM) § 8-5. Endret ved forskrifter 31 mars 2025 nr. 565, 19 mai 2026 nr. 1109 (i kraft 1 sep 2026). Endres ved forskrift 11 des 2026 nr. 2791 (i kraft 1 jan 2027).
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 11.12.2026 nr. 2791 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Reguleringsmyndigheten for energi 14. januar 2025 med hjemmel i lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) § 4-11 og forskrift 24. oktober 2019 nr. 1413 om nettregulering og energimarkedet (NEM) § 8-5. Endret ved forskrifter 31 mars 2025 nr. 565, 19 mai 2026 nr. 1109 (i kraft 1 sep 2026), 11 des 2026 nr. 2791 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-01-14-50>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -197,15 +197,23 @@ Reguleringsmyndigheten for energi kan etter søknad eller på eget tiltak i sær
 
 Årlig inntektsramme skal kvalitetsjusteres som følge av avbruddskostnader for tilknyttede sluttbrukere. Dette gjelder avbruddskostnader for avbrudd som skyldes feil eller planlagte utkoblinger i høyspenningsanlegg eller feil i fordelingstransformator, avbrudd hvor feil i lavspenningsanlegg medfører utkobling i høyspenningsanlegg samt avbrudd ved samtidig, manuell utkobling av alle lavspenningskurser på samme fordelingstransformator, rapportert i henhold til [forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet](for-2004-11-30-1557-leveringskvalitetsforskriften.md).
 
-Nettselskapenes totale avbruddskostnader fremkommer ved å summere kostnadene for alle avbrudd innenfor året. Kostnad for ett enkelt avbrudd fremkommer av [§ 4-2](for-2025-01-14-50-nettinntektsforskriften.md).
+Nettselskapenes totale avbruddskostnader fremkommer ved å summere kostnadene for alle avbrudd innenfor året. Kostnad for ett enkelt avbrudd fremkommer av [§ 4-2](for-2004-11-30-1557-leveringskvalitetsforskriften.md).
 
 Avbruddskostnader som følge av systemvernutløsning som kompenseres økonomisk etter vedtak av systemansvarlig, jf. [forskrift 7. mai 2002 nr. 448 om systemansvaret i kraftsystemet](for-2002-05-07-448-forskrift-om-systemansvaret-i-kraftsystemet.md), inngår ikke i KILE-ordningen.
 
 Avbruddskostnader som følge av rasjonering, jf. [energiloven § 6-2](../lover/lov-1990-06-29-50-energiloven.md), inngår ikke i KILE-ordningen, men skal fremkomme i nettselskapets rapportering til Reguleringsmyndigheten for energi.
 
+Avbruddskostnader som følge av beredskapsøvelser på svartstart, separatdrift eller manuell styring når driftskontrollsystemet er helt eller delvis utilgjengelig, inngår ikke i KILE-ordningen dersom
+
+a. øvelsen er koordinert med systemansvarlig,
+b. sluttbrukere som med rimelighet kan forventes å bli berørt av avbrudd, er varslet på forhånd, og
+c. nettselskapet kan dokumentere øvelsen og oppfyllelsen av kriteriene i bokstav a), b) og c).
+
+Avbruddskostnadene skal likevel fremkomme i nettselskapets rapportering til Reguleringsmyndigheten for energi.
+
 Hvem som er ansvarlig og berørt konsesjonær ved avbrutt effekt, ikke levert energi og KILE er definert i [forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet § 2A-3](for-2004-11-30-1557-leveringskvalitetsforskriften.md).
 
-***Endres** ved forskrift [11 des 2026 nr. 2791](for-2026-12-11-2791-endr-i-nettinntektsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [11 des 2026 nr. 2791](for-2026-12-11-2791-endr-i-nettinntektsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 4-2. Avbruddskostnader
 

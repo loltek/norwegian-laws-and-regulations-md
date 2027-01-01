@@ -8,11 +8,11 @@
 - **Publisert i:** I 2015 hefte 4
 - **Kunngjort:** 2015-05-05 15:00
 - **I kraft fra:** 2015-07-01
-- **Siste endring i kraft:** 2025-03-03
-- **Sist endret ved:** forskrift 03.03.2025 nr. 394
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 30.09.2026 nr. 2228 fra 2027-01-01
 - **Endrer:** forskrift 18.12.2006 nr. 1496
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet 30. april 2015 med hjemmel i lov 12. mai 1995 nr. 23 om jord (jordlova) § 18, jf. delegeringsvedtak 12. mai 1995 nr. 413. Endret ved forskrifter 30 okt 2017 nr. 1707, 28 jan 2019 nr. 54, 13 jan 2020 nr. 48 (bl.a. tittel), 2 juli 2020 nr. 1494 (i kraft 3 juli 2020), 21 des 2020 nr. 3044 (i kraft 1 jan 2021), 27 des 2021 nr. 3892 (i kraft 1 jan 2022), 19 jan 2022 nr. 85, 19 des 2022 nr. 2407 (i kraft 1 jan 2023), 3 mars 2025 nr. 394. Endres ved forskrift 30 sep 2026 nr. 2228 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Landbruks- og matdepartementet 30. april 2015 med hjemmel i lov 12. mai 1995 nr. 23 om jord (jordlova) § 18, jf. delegeringsvedtak 12. mai 1995 nr. 413. Endret ved forskrifter 30 okt 2017 nr. 1707, 28 jan 2019 nr. 54, 13 jan 2020 nr. 48 (bl.a. tittel), 2 juli 2020 nr. 1494 (i kraft 3 juli 2020), 21 des 2020 nr. 3044 (i kraft 1 jan 2021), 27 des 2021 nr. 3892 (i kraft 1 jan 2022), 19 jan 2022 nr. 85, 19 des 2022 nr. 2407 (i kraft 1 jan 2023), 3 mars 2025 nr. 394, 30 sep 2026 nr. 2228 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2015-04-30-426>
 
 ## § 1. Formål
@@ -23,9 +23,9 @@ Tilskudd til veterinærreiser skal bidra til å utjevne forskjeller i husdyrprod
 
 ## § 2. Grunnvilkår
 
-Reisetilskudd etter denne forskriften kan gis til foretak som tilbyr veterinærtjenester og som er registrert i Enhetsregisteret, til dekning av nødvendige reiseutgifter i forbindelse med veterinærtjenester på husdyr. Som husdyr regnes dyr som kan danne grunnlag for jordbruksforetakets avløsertilskudd etter jordbruksavtalen kapittel 9.
+Reisetilskudd etter denne forskriften kan gis til foretak som tilbyr veterinærtjenester og som er registrert i Enhetsregisteret, til dekning av nødvendige reiseutgifter i forbindelse med veterinærtjenester på husdyr. Som husdyr regnes dyr som kan danne grunnlag for jordbruksforetakets avløsertilskudd etter jordbruksavtalen, i tillegg omfattes alpakka av ordningen.
 
-*Endret ved forskrifter [13 jan 2020 nr. 48](https://lovdata.no/forskrift/2020-01-13-48), [27 des 2021 nr. 3892](https://lovdata.no/forskrift/2021-12-27-3892) (i kraft 1 jan 2022), [3 mars 2025 nr. 394](https://lovdata.no/forskrift/2025-03-03-394). **Endres** ved forskrift [30 sep 2026 nr. 2228](for-2026-09-30-2228-forskrift-om-endring-i-forskrift-om-tilskudd-til-veterinaerreiser.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [13 jan 2020 nr. 48](https://lovdata.no/forskrift/2020-01-13-48), [27 des 2021 nr. 3892](https://lovdata.no/forskrift/2021-12-27-3892) (i kraft 1 jan 2022), [3 mars 2025 nr. 394](https://lovdata.no/forskrift/2025-03-03-394), [30 sep 2026 nr. 2228](for-2026-09-30-2228-forskrift-om-endring-i-forskrift-om-tilskudd-til-veterinaerreiser.md) (i kraft 1 jan 2027).*
 
 ## § 3. (Opphevet)
 

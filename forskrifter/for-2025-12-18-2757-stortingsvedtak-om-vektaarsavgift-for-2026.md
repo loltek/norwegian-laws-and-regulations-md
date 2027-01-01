@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter](../lover/lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md) betales vektgradert årsavgift til statskassen på innenlandsregistrerte kjøretøy på minst 7 500 kg. For dieseldrevne kjøretøy skal det i tillegg betales miljødifferensiert årsavgift.
+Fra 1. januar 2026 skal det i henhold til [lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter](https://lovdata.no/lov/1959-06-19-2) betales vektgradert årsavgift til statskassen på innenlandsregistrerte kjøretøy på minst 7 500 kg. For dieseldrevne kjøretøy skal det i tillegg betales miljødifferensiert årsavgift.
 
 *Vektgradert årsavgift*
 

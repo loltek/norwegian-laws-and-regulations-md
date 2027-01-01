@@ -9,11 +9,11 @@
 - **Publisert i:** I 2001 hefte 17
 - **Kunngjort:** 2002-01-10
 - **I kraft fra:** 2002-01-01
-- **Siste endring i kraft:** 2026-01-14
-- **Sist endret ved:** forskrift 14.01.2026 nr. 45
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 14.12.2026 nr. 3085 fra 2027-01-01
 - **Endrer:** forskrift 05.08.1988 nr. 625
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Fiskeridepartementet 21. desember 2001 med hjemmel i lov 17. juni 2005 nr. 79 om akvakultur (akvakulturloven) § 26. Endret ved forskrifter 10 april 2002 nr. 346, 15 aug 2002 nr. 899, 18 des 2002 nr. 1686, 26 juni 2003 nr. 791, 14 des 2004 nr. 1654, 24 juni 2005 nr. 685, 9 aug 2005 nr. 881, 28 des 2005 nr. 1708 (hele forskriften gjengitt i sin helhet etter endringene), 29 sep 2006 nr. 1110, 3 juli 2007 nr. 843, 21 des 2007 nr. 1707, 18 des 2009 nr. 1704, 1 sep 2010 nr. 1234, 23 des 2011 nr. 1503, 19 juni 2013 nr. 678, 15 des 2014 nr. 1831, 19 nov 2015 nr. 1350, 29 des 2020 nr. 3177 (i kraft 1 jan 2021), 31 jan 2023 nr. 116, 8 jan 2024 nr. 47, 6 jan 2026 nr. 11, 14 jan 2026 nr. 45. Endres ved forskrift 14 des 2026 nr. 3085 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Fiskeridepartementet 21. desember 2001 med hjemmel i lov 17. juni 2005 nr. 79 om akvakultur (akvakulturloven) § 26. Endret ved forskrifter 10 april 2002 nr. 346, 15 aug 2002 nr. 899, 18 des 2002 nr. 1686, 26 juni 2003 nr. 791, 14 des 2004 nr. 1654, 24 juni 2005 nr. 685, 9 aug 2005 nr. 881, 28 des 2005 nr. 1708 (hele forskriften gjengitt i sin helhet etter endringene), 29 sep 2006 nr. 1110, 3 juli 2007 nr. 843, 21 des 2007 nr. 1707, 18 des 2009 nr. 1704, 1 sep 2010 nr. 1234, 23 des 2011 nr. 1503, 19 juni 2013 nr. 678, 15 des 2014 nr. 1831, 19 nov 2015 nr. 1350, 29 des 2020 nr. 3177 (i kraft 1 jan 2021), 31 jan 2023 nr. 116, 8 jan 2024 nr. 47, 6 jan 2026 nr. 11, 14 jan 2026 nr. 45, 14 des 2026 nr. 3085 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2001-12-21-1597>
 
 ## § 1. Virkeområde
@@ -22,13 +22,13 @@ Forskriften gjelder for oppgaver som gjøres av offentlige myndigheter i henhold
 
 ## § 2. Gebyr til statskassen for søknader
 
-For behandling av søknad etter lov nevnt i [§ 1](for-2001-12-21-1597-forskrift-om-gebyrer-akvakulturvirksomhet.md), skal søker betale gebyr til statskassen på kr 28 552.
+For behandling av søknad etter lov nevnt i [§ 1](for-2001-12-21-1597-forskrift-om-gebyrer-akvakulturvirksomhet.md), skal søker betale gebyr til statskassen på kr 38 117.
 
-Ved behandling av søknader om tillatelse til fiskepark etter [forskrift 7. november 2022 nr. 1929 om tillatelse til akvakultur for laks, ørret og regnbueørret kapittel 6](for-2022-11-07-1929-laksetildelingsforskriften.md) og fangstbasert akvakultur etter [forskrift 15. desember 2014 nr. 1831 om fangstbasert akvakultur](for-2014-12-15-1831-forskrift-om-fangstbasert-akvakultur.md), skal søker betale gebyr til statskassen på kr 7 138. Det skal ikke betales gebyr for søknad etter [forskrift 17. juni 2008 nr. 822 om drift av akvakulturanlegg (akvakulturdriftsforskriften) § 48](for-2008-06-17-822-akvakulturdriftsforskriften.md).
+Ved behandling av søknader fra søkere som nevnt i [forskrift 22. desember 2004 nr. 1799 om tillatelse til akvakultur av andre arter enn laks, ørret og regnbueørret § 10 tredje ledd](for-2004-12-22-1799-andre-arter-forskriften.md) og [§ 12 fjerde ledd](for-2004-12-22-1799-andre-arter-forskriften.md), skal søker betale gebyr til statskassen på kr 9 529. Det samme gjelder for søkere som søker om tillatelse til fiskepark og fangstbasert akvakultur. Det skal ikke betales gebyr for søknad etter [forskrift 17. juni 2008 nr. 822 om drift av akvakulturanlegg (akvakulturdriftsforskriften) § 48](for-2008-06-17-822-akvakulturdriftsforskriften.md).
 
 Dersom kostnadene ved å behandle en søknad som nevnt i første ledd, i vesentlig grad overstiger gebyret for søknadsbehandlingen, kan Fiskeridirektoratet fastsette at søker skal betale gebyr som tilsvarer kostnadene ved å behandle søknaden, herunder kostnader ved innhenting av ekstern vurdering. Før det påløper kostnader som vil overstige det ordinære saksbehandlingsgebyret må Fiskeridirektoratet orientere søker om dette og søker må akseptere å betale kostnadene ved å få behandlet søknaden.
 
-*Endret ved [forskrifter 18 des 2009 nr. 1704](https://lovdata.no/forskrift/2009-12-18-1704) (i kraft 1 jan 2010), [15 des 2014 nr. 1831](for-2014-12-15-1831-forskrift-om-fangstbasert-akvakultur.md) (i kraft 1 jan 2015), [19 nov 2015 nr. 1350](https://lovdata.no/forskrift/2015-11-19-1350), [29 des 2020 nr. 3177](https://lovdata.no/forskrift/2020-12-29-3177) (i kraft 1 jan 2021), [31 jan 2023 nr. 116](https://lovdata.no/forskrift/2023-01-31-116), [8 jan 2024 nr. 47](https://lovdata.no/forskrift/2024-01-08-47), [6 jan 2026 nr. 11](https://lovdata.no/forskrift/2026-01-06-11), [14 jan 2026 nr. 45](https://lovdata.no/forskrift/2026-01-14-45). **Endres** ved forskrift [14 des 2026 nr. 3085](for-2026-12-14-3085-forskrift-om-endring-i-forskrift-om-gebyr-og-avgift-i-forbindelse-med-akvakulturvirksomhet.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 18 des 2009 nr. 1704](https://lovdata.no/forskrift/2009-12-18-1704) (i kraft 1 jan 2010), [15 des 2014 nr. 1831](for-2014-12-15-1831-forskrift-om-fangstbasert-akvakultur.md) (i kraft 1 jan 2015), [19 nov 2015 nr. 1350](https://lovdata.no/forskrift/2015-11-19-1350), [29 des 2020 nr. 3177](https://lovdata.no/forskrift/2020-12-29-3177) (i kraft 1 jan 2021), [31 jan 2023 nr. 116](https://lovdata.no/forskrift/2023-01-31-116), [8 jan 2024 nr. 47](https://lovdata.no/forskrift/2024-01-08-47), [6 jan 2026 nr. 11](https://lovdata.no/forskrift/2026-01-06-11), [14 jan 2026 nr. 45](https://lovdata.no/forskrift/2026-01-14-45), [14 des 2026 nr. 3085](for-2026-12-14-3085-forskrift-om-endring-i-forskrift-om-gebyr-og-avgift-i-forbindelse-med-akvakulturvirksomhet.md) (i kraft 1 jan 2027).*
 
 ## § 2a. (Opphevet)
 

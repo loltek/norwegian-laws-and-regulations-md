@@ -12,11 +12,11 @@
 
 ## § 1.
 
-[Lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)](../lover/lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) gjelder for begjæringer om åpning av rekonstruksjonsforhandling som fremsettes etter lovens ikrafttredelse.
+[Lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)](https://lovdata.no/lov/2026-06-19-48) gjelder for begjæringer om åpning av rekonstruksjonsforhandling som fremsettes etter lovens ikrafttredelse.
 
 ## § 2.
 
-Reglene om tvangsakkord under konkurs i [lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)](../lover/lov-2026-06-19-48-endringslov-til-konkursloven-mv.md) gjelder der konkursen er åpnet etter lovens ikrafttredelse.
+Reglene om tvangsakkord under konkurs i [lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)](https://lovdata.no/lov/2026-06-19-48) gjelder der konkursen er åpnet etter lovens ikrafttredelse.
 
 ## § 3.
 

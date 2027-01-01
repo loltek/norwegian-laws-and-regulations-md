@@ -8,12 +8,12 @@
 - **Publisert i:** I 2014 hefte 10
 - **Kunngjort:** 2014-07-08 15:20
 - **I kraft fra:** 2014-09-15
-- **Siste endring i kraft:** 2026-11-25
-- **Sist endret ved:** forskrift 25.11.2026 nr. 2586
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3094 fra 2027-01-01
 - **Endrer:** forskrift 29.06.2006 nr. 785
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-07-13 (tegnsetting i lister tilpasset universell utforming).
-- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 19, § 21, § 22 og § 29, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 15 sep 2014 nr. 1216, 17 des 2014 nr. 1770, 29 juni 2016 nr. 850, 18 des 2018 nr. 2131, 9 juli 2021 nr. 2382, 1 juni 2022 nr. 1323, 19 des 2024 nr. 3275 (i kraft 1 jan 2025), 16 jan 2025 nr. 41 (i kraft 20 jan 2025), 16 des 2025 nr. 2678 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586. Rettet: 13.07.2021 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Sjøfartsdirektoratet 1. juli 2014 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 6, § 9, § 11, § 12, § 13, § 19, § 21, § 22 og § 29, jf. delegeringsvedtak 16. februar 2007 nr. 171 og delegeringsvedtak 31. mai 2007 nr. 590. Endret ved forskrifter 15 sep 2014 nr. 1216, 17 des 2014 nr. 1770, 29 juni 2016 nr. 850, 18 des 2018 nr. 2131, 9 juli 2021 nr. 2382, 1 juni 2022 nr. 1323, 19 des 2024 nr. 3275 (i kraft 1 jan 2025), 16 jan 2025 nr. 41 (i kraft 20 jan 2025), 16 des 2025 nr. 2678 (i kraft 1 jan 2026), 25 nov 2026 nr. 2586, 18 des 2026 nr. 3094 (i kraft 1 jan 2027). Rettet: 13.07.2021 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2014-07-01-945>
 
 ## § 1. Virkeområde
@@ -24,15 +24,15 @@ Forskriften gjelder for norske skip og lektere som frakter last, unntatt flytend
 
 For skip i utenriksfart gjelder som forskrift
 
-a. Den internasjonale konvensjon om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) konsolidert utgave 2020 kapittel VI.
-b. International Maritime Solid Bulk Cargoes Code (IMSBC-koden), jf. MSC.539 (107).
+a. Den internasjonale konvensjon om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) konsolidert utgave 2024 kapittel VI.
+b. International Maritime Solid Bulk Cargoes Code (IMSBC-koden), jf. MSC.539(107) og MSC.575(110).
 c. The International Code for the Safe Carriage of Grain in Bulk (Korn-koden), jf. MSC.23(59), som endret ved MSC.552(108).
 
-Første ledd gjelder tilsvarende for lasteskip og lektere i innenriksfart.
+Første ledd bokstav a og c gjelder tilsvarende for lasteskip og lektere i innenriksfart. I tillegg gjelder International Maritime Solid Bulk Cargoes Code (IMSBC-koden), jf. MSC.539(107) for lasteskip og lektere i innenriksfart.
 
 Kornkoden gjelder som forskrift også for et skip som fører tørr bulklast som har en naturlig rasvinkel mindre enn 35°.
 
-*Endret ved [forskrifter 17 des 2014 nr. 1770](https://lovdata.no/forskrift/2014-12-17-1770) (i kraft 1 jan 2015), [29 juni 2016 nr. 850](https://lovdata.no/forskrift/2016-06-29-850) (i kraft 1 juli 2016), [18 des 2018 nr. 2131](https://lovdata.no/forskrift/2018-12-18-2131) (i kraft 1 jan 2019), [9 juli 2021 nr. 2382](https://lovdata.no/forskrift/2021-07-09-2382), [1 juni 2022 nr. 1323](https://lovdata.no/forskrift/2022-06-01-1323), [19 des 2024 nr. 3275](https://lovdata.no/forskrift/2024-12-19-3275) (i kraft 1 jan 2025), [16 jan 2025 nr. 41](https://lovdata.no/forskrift/2025-01-16-41) (i kraft 20 jan 2025), [16 des 2025 nr. 2678](https://lovdata.no/forskrift/2025-12-16-2678) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 17 des 2014 nr. 1770](https://lovdata.no/forskrift/2014-12-17-1770) (i kraft 1 jan 2015), [29 juni 2016 nr. 850](https://lovdata.no/forskrift/2016-06-29-850) (i kraft 1 juli 2016), [18 des 2018 nr. 2131](https://lovdata.no/forskrift/2018-12-18-2131) (i kraft 1 jan 2019), [9 juli 2021 nr. 2382](https://lovdata.no/forskrift/2021-07-09-2382), [1 juni 2022 nr. 1323](https://lovdata.no/forskrift/2022-06-01-1323), [19 des 2024 nr. 3275](https://lovdata.no/forskrift/2024-12-19-3275) (i kraft 1 jan 2025), [16 jan 2025 nr. 41](https://lovdata.no/forskrift/2025-01-16-41) (i kraft 20 jan 2025), [16 des 2025 nr. 2678](https://lovdata.no/forskrift/2025-12-16-2678) (i kraft 1 jan 2026), [18 des 2026 nr. 3094](https://lovdata.no/forskrift/2026-12-18-3094) (i kraft 1 jan 2027).*
 
 ## § 3. Supplerende bestemmelser om lastsikringsmanual, faktahefte for stabilitet og styrke og laste- og losseplan for lasteskip og lektere
 
@@ -59,8 +59,8 @@ Fra samme tidspunkt oppheves [forskrift 29. juni 2006 nr. 785](https://lovdata.n
 
 ## SOLAS 74
 
-*SOLAS 74 [kapittel VI](for-2014-07-01-945-forskrift-om-frakt-av-last-paa-norske-skip-og-lektere.md) tilføyd ved [forskrift 15 sep 2014 nr. 1216](https://lovdata.no/forskrift/2014-09-15-1216), endret ved forskrift [19 des 2024 nr. 3275](https://lovdata.no/forskrift/2024-12-19-3275) (i kraft 1 jan 2025).*
+*SOLAS 74 [kapittel VI](for-2014-07-01-945-forskrift-om-frakt-av-last-paa-norske-skip-og-lektere.md) tilføyd ved [forskrift 15 sep 2014 nr. 1216](https://lovdata.no/forskrift/2014-09-15-1216), endret ved forskrifter [19 des 2024 nr. 3275](https://lovdata.no/forskrift/2024-12-19-3275) (i kraft 1 jan 2025), [18 des 2026 nr. 3094](https://lovdata.no/forskrift/2026-12-18-3094) (i kraft 1 jan 2027).*
 
-Nedenfor gjengis Den internasjonale [konvensjon om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS)](https://lovdata.no/traktat/1974-11-01-1) kapittel VI om Frakt av last og brennolje, slik Sjøfartsdirektoratet tolker denne del av konvensjonen tatt inn i konsolidert utgave 2020.
+Nedenfor gjengis Den internasjonale [konvensjon om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS)](https://lovdata.no/traktat/1974-11-01-1) kapittel VI om Frakt av last og brennolje, slik Sjøfartsdirektoratet tolker denne del av konvensjonen tatt inn i konsolidert utgave 2024.
 
-Opplastet PDF: [pdf-fil](https://lovdata.no/static/SF/sf-20140701-0945-01-01.pdf).
+Opplastet PDF: [pdf-fil](https://lovdata.no/static/SF/sf-20140701-0945-01-02.pdf).

@@ -4,13 +4,13 @@
 - **Datokode:** FOR-2024-04-17-649
 - **DokumentID:** SF/forskrift/2024-04-17-649
 - **Departement:** Klima- og miljødepartementet
-- **Etat:** Hav- og forurensningsavdelingen
+- **Etat:** Hav- og forurensningsavdelingen, Miljødirektoratet
 - **Hjemmel:** lov 11.06.1976 nr. 79/§8a; forskrift 16.05.1986 nr. 1094
 - **Kunngjort:** 2024-04-22 15:10
 - **I kraft fra:** 2024-07-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 14.11.2025 nr. 2413 fra 2026-01-01
-- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet 17. april 2024 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 8a, jf. delegeringsvedtak 16. mai 1986 nr. 1094. Endret ved forskrifter 6 des 2024 nr. 3029 (i kraft 1 jan 2025), 14 nov 2025 nr. 2413 (i kraft 1 jan 2026). Endres ved forskrift 8 des 2026 nr. 2766 (i kraft 1 jan 2027).
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 08.12.2026 nr. 2766 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Klima- og miljødepartementet 17. april 2024 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 8a, jf. delegeringsvedtak 16. mai 1986 nr. 1094. Endret ved forskrifter 6 des 2024 nr. 3029 (i kraft 1 jan 2025), 14 nov 2025 nr. 2413 (i kraft 1 jan 2026), 8 des 2026 nr. 2766 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2024-04-17-649>
 
 ## § 1. Virkeområde
@@ -48,14 +48,14 @@ Ved kontroll skal den ansvarlige for virksomheten betale gebyr etter følgende s
 
 |  | *Sats for endags stedlig tilsyn* | *Sats for flerdags stedlig tilsyn* | *Sats for digitalt tilsyn* | *Sats for dokumenttilsyn* |
 | --- | --- | --- | --- | --- |
-| 1 | kr 53 800 | kr 107 700 | kr 51 100 | kr 9 500 |
-| 2 | kr 43 100 | kr 96 900 | kr 40 900 | kr 8 200 |
-| 3 | kr 32 300 | kr 86 100 | kr 30 600 | kr 6 800 |
-| 4 | kr 21 600 | kr 75 300 | kr 20 400 | kr 5 400 |
-| 5 | kr 10 800 | kr 64 600 | kr 10 200 | kr 4 100 |
-| 6 | kr 5 300 | kr 53 800 | kr 5 100 | kr 2 800 |
+| 1 | kr 55 700 | kr 111 500 | kr 53 000 | kr 9 800 |
+| 2 | kr 44 700 | kr 100 400 | kr 42 300 | kr 8 500 |
+| 3 | kr 33 500 | kr 89 200 | kr 31 700 | kr 7 100 |
+| 4 | kr 22 300 | kr 78 000 | kr 21 100 | kr 5 600 |
+| 5 | kr 11 200 | kr 66 900 | kr 10 600 | kr 4 200 |
+| 6 | kr 5 500 | kr 55 700 | kr 5 300 | kr 2 900 |
 
-*Endret ved forskrifter [6 des 2024 nr. 3029](https://lovdata.no/forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](https://lovdata.no/forskrift/2025-11-14-2413) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2766](for-2026-12-08-2766-endr-i-produktgebyrforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [6 des 2024 nr. 3029](https://lovdata.no/forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](https://lovdata.no/forskrift/2025-11-14-2413) (i kraft 1 jan 2026), [8 des 2026 nr. 2766](for-2026-12-08-2766-endr-i-produktgebyrforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 5. Tidsavgrensede kontrollaksjoner
 

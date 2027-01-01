@@ -9,12 +9,12 @@
 - **Publisert i:** I 2009 hefte 6
 - **Kunngjort:** 2009-06-16 14:50
 - **I kraft fra:** 2009-07-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 17.12.2025 nr. 2682 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 16.09.2026 nr. 1831 fra 2027-01-01
 - **Endrer:** forskrift 09.10.2001 nr. 1152
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-09-06 (§ 14a)
-- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 12. juni 2009 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 24, § 26, § 27, § 28, § 29a, § 42, § 43 og § 43a, jf. delegeringsvedtak 17. mars 1967 nr. 3462, delegeringsvedtak 29. september 2003 nr. 1196, delegeringsvedtak 20. august 2009 nr. 1530 og delegeringsvedtak 14. november 2022 nr. 1973. EØS-henvisninger: EØS-avtalen vedlegg VII nr. 1 (direktiv 2005/36/EF endret ved direktiv 2006/100/EF, forordning (EF) nr. 1430/2007, forordning (EF) nr. 755/2008, forordning (EF) nr. 279/2009, forordning (EU) nr. 213/2011, forordning (EU) nr. 623/2012, direktiv 2013/25/EU, direktiv 2013/55/EU og forordning (EU) 2015/983) og vedlegg X nr. 1 (direktiv 2006/123/EF). Endret ved forskrifter 15 des 2009 nr. 1541, 6 aug 2012 nr. 796, 10 april 2013 nr. 364, 16 aug 2013 nr. 987, 17 sep 2014 nr. 1201, 7 mars 2017 nr. 288, 10 okt 2018 nr. 1568, 19 des 2019 nr. 2001 (i kraft 1 jan 2020), 19 des 2019 nr. 2054 (i kraft 1 jan 2020), 20 juni 2022 nr. 1185 (denne endringen ble delvis annulert og erstattet av etterfølgende endring), 29 nov 2022 nr. 2045 (bl.a. hjemmel), 7 des 2022 nr. 2227, 10 okt 2023 nr. 1651, 17 des 2025 nr. 2682 (i kraft 1 jan 2026). Endres ved forskrift 16 sep 2026 nr. 1831 (i kraft 1 jan 2027). Rettet 06.09.2022 (§ 14a).
+- **Merknad:** Hjemmel: Fastsatt av Vegdirektoratet 12. juni 2009 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 24, § 26, § 27, § 28, § 29a, § 42, § 43 og § 43a, jf. delegeringsvedtak 17. mars 1967 nr. 3462, delegeringsvedtak 29. september 2003 nr. 1196, delegeringsvedtak 20. august 2009 nr. 1530 og delegeringsvedtak 14. november 2022 nr. 1973. EØS-henvisninger: EØS-avtalen vedlegg VII nr. 1 (direktiv 2005/36/EF endret ved direktiv 2006/100/EF, forordning (EF) nr. 1430/2007, forordning (EF) nr. 755/2008, forordning (EF) nr. 279/2009, forordning (EU) nr. 213/2011, forordning (EU) nr. 623/2012, direktiv 2013/25/EU, direktiv 2013/55/EU og forordning (EU) 2015/983) og vedlegg X nr. 1 (direktiv 2006/123/EF). Endret ved forskrifter 15 des 2009 nr. 1541, 6 aug 2012 nr. 796, 10 april 2013 nr. 364, 16 aug 2013 nr. 987, 17 sep 2014 nr. 1201, 7 mars 2017 nr. 288, 10 okt 2018 nr. 1568, 19 des 2019 nr. 2001 (i kraft 1 jan 2020), 19 des 2019 nr. 2054 (i kraft 1 jan 2020), 20 juni 2022 nr. 1185 (denne endringen ble delvis annulert og erstattet av etterfølgende endring), 29 nov 2022 nr. 2045 (bl.a. hjemmel), 7 des 2022 nr. 2227, 10 okt 2023 nr. 1651, 17 des 2025 nr. 2682 (i kraft 1 jan 2026), 16 sep 2026 nr. 1831 (i kraft 1 jan 2027). Rettet 06.09.2022 (§ 14a).
 - **Kilde:** <https://lovdata.no/forskrift/2009-06-12-637>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -425,9 +425,11 @@ Utrykningsprøven består av en teoretisk og en praktisk prøve. Statens vegvese
 
 Time for teoretisk og praktisk prøve bestilles hos Statens vegvesen.
 
+Før utrykningsprøven kan avlegges, skal kandidaten fremvise akseptabel legitimasjon, jf. førerkortforskriften § 2-4.
+
 Dersom kandidaten blir tatt for juks eller forsøk på juks ved prøven, vurderes prøven til ikke bestått.
 
-*Endret ved forskrift [7 des 2022 nr. 2227](https://lovdata.no/forskrift/2022-12-07-2227). **Endres** ved forskrift [16 sep 2026 nr. 1831](for-2026-09-16-1831-endr-i-utrykningsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [7 des 2022 nr. 2227](https://lovdata.no/forskrift/2022-12-07-2227), [16 sep 2026 nr. 1831](for-2026-09-16-1831-endr-i-utrykningsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 30. Teoretisk prøve
 

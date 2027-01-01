@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales avgift til statskassen med kr 26,94 per kg utslipp av nitrogenoksider (NOX) ved energiproduksjon fra følgende kilder:
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales avgift til statskassen med kr 26,94 per kg utslipp av nitrogenoksider (NOX) ved energiproduksjon fra følgende kilder:
 
 a. fremdriftsmaskineri med samlet installert motoreffekt på mer enn 750 kW
 b. motorer, kjeler og turbiner med samlet installert innfyrt effekt på mer enn 10 MW

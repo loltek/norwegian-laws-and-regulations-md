@@ -131,7 +131,7 @@ e. utdeling etter [aksjeloven](../lover/lov-1997-06-13-44-aksjeloven.md) eller [
 
 Følgende foretak er ikke omfattet av den midlertidige tilskuddsordningen:
 
-a. Foretak som er skattepliktige etter [petroleumsskatteloven § 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md).
+a. Foretak som er skattepliktige etter [petroleumsskatteloven § 5](https://lovdata.no/lov/1975-06-13-35/§5).
 b. Kraftintensiv virksomhet, definert som foretak med et strømforbruk på over 100 GWh per år i 2021 eller forventet i 2022.
 c. Foretak som utøver aktiviteter innenfor næringshovedgruppene 35.1 *Produksjon, overføring og distribusjon av elektrisitet* og 35.3 *Damp og varmtvannsforsyning* i Norsk standard for næringsgruppering (SN2007).
 d. Boligselskaper (borettslag, boligsameier, boligaksjeselskap eller tilsvarende) som er støtteberettiget under strømstøtteordningen for husholdninger og boligselskap, jf. [strømstønadsloven](https://lovdata.no/lov/2021-12-22-170) og [midlertidig forskrift om strømstønad til boligselskap § 4](https://lovdata.no/forskrift/2022-01-21-103/§4).

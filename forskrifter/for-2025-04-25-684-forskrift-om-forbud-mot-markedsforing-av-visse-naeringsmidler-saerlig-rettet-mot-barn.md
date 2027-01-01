@@ -7,10 +7,10 @@
 - **Hjemmel:** lov 19.12.2003 nr. 124/§3; lov 19.12.2003 nr. 124/§10; lov 19.12.2003 nr. 124/§23
 - **Kunngjort:** 2025-04-25 14:40
 - **I kraft fra:** 2025-04-25, 2025-10-25
-- **Siste endring i kraft:** 2025-08-15
-- **Sist endret ved:** forskrift 15.08.2025 nr. 1645
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 15.08.2025 nr. 1645 fra 2027-01-01
 - **Siste rettelse:** 2025-05-19 (Vedlegg I første ledd)
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 25. april 2025 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3 andre ledd, § 10 tredje ledd og § 23 første ledd. Fremmet av Helse- og omsorgsdepartementet. Endret ved forskrift 15 aug 2025 nr. 1645. Endres ved forskrift 15 aug 2025 nr. 1645 (i kraft 1 jan 2027). Rettet 19.05.2025 (Vedlegg I første ledd).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 25. april 2025 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 3 andre ledd, § 10 tredje ledd og § 23 første ledd. Fremmet av Helse- og omsorgsdepartementet. Endret ved forskrifter 15 aug 2025 nr. 1645, 15 aug 2025 nr. 1645 (i kraft 1 jan 2027). Rettet 19.05.2025 (Vedlegg I første ledd).
 - **Kilde:** <https://lovdata.no/forskrift/2025-04-25-684>
 
 ## § 1. Formål
@@ -74,17 +74,31 @@ Finner Helsedirektoratet at noen av bestemmelsene i [§ 4](for-2025-04-25-684-fo
 
 Samtidig med pålegget om retting kan Helsedirektoratet ilegge tvangsmulkt i samsvar med [matloven § 26](../lover/lov-2003-12-19-124-matloven.md).
 
-## § 8. Overgangsbestemmelse
+## § 8. Ileggelse av overtredelsesgebyr
+
+I samsvar med vilkårene i [matloven § 26a](../lover/lov-2003-12-19-124-matloven.md) kan Helsedirektoratet ilegge virksomheter som forsettlig eller uaktsomt overtrer [§ 4](for-2025-04-25-684-forskrift-om-forbud-mot-markedsforing-av-visse-naeringsmidler-saerlig-rettet-mot-barn.md) i denne forskriften overtredelsesgebyr på inntil fire prosent av virksomhetens årsomsetning eller inntil 20 ganger folketrygdens grunnbeløp (G), der det høyeste beløpet utgjør den øvre rammen.
+
+Ved avgjørelsen om overtredelsesgebyr skal ilegges og ved utmålingen av gebyret, kan det blant annet legges vekt på følgende momenter:
+
+a. overtredelsens grovhet og varighet
+b. grad av skyld
+c. eventuelle tidligere overtredelser av denne forskriften
+d. om flere personer berøres av overtredelsen
+e. momentene som nevnt i [forvaltningsloven § 44 tredje ledd](../lover/lov-1967-02-10-forvaltningsloven.md) og [§ 46 andre ledd](../lover/lov-1967-02-10-forvaltningsloven.md).
+
+*Tilføyd ved forskrift [15 aug 2025 nr. 1645](for-2025-08-15-1645-forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsforing-av-visse-naeringsm.md) (i kraft 1 jan 2027).*
+
+## § 9. Overgangsbestemmelse
 
 Kravene i forskriftens [§§ 4](for-2025-04-25-684-forskrift-om-forbud-mot-markedsforing-av-visse-naeringsmidler-saerlig-rettet-mot-barn.md) og [5](for-2025-04-25-684-forskrift-om-forbud-mot-markedsforing-av-visse-naeringsmidler-saerlig-rettet-mot-barn.md) får ikke anvendelse overfor virksomheter som omfattes av [§ 2 første ledd](for-2025-04-25-684-forskrift-om-forbud-mot-markedsforing-av-visse-naeringsmidler-saerlig-rettet-mot-barn.md) før 25. oktober 2025.
 
-***Endres** ved forskrift [15 aug 2025 nr. 1645](for-2025-08-15-1645-forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsforing-av-visse-naeringsm.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 aug 2025 nr. 1645](for-2025-08-15-1645-forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsforing-av-visse-naeringsm.md) (i kraft 1 jan 2027, tidligere § 8).*
 
-## § 9. Ikrafttredelse
+## § 10. Ikrafttredelse
 
 Denne forskriften trer i kraft 25. april 2025.
 
-***Endres** ved forskrift [15 aug 2025 nr. 1645](for-2025-08-15-1645-forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsforing-av-visse-naeringsm.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 aug 2025 nr. 1645](for-2025-08-15-1645-forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsforing-av-visse-naeringsm.md) (i kraft 1 jan 2027, tidligere § 9).*
 
 ## Vedlegg I til forskrift om forbud mot markedsføring av visse næringsmidler særlig rettet mot barn
 

@@ -38,7 +38,7 @@ Innehaver av enkeltpersonforetak anses å ha inntekt fra foretaket som sin hoved
 Følgende foretak er ikke omfattet av den midlertidige tilskuddsordningen:
 
 - Foretak som er finansskattepliktige etter [folketrygdloven § 23-2a](../lover/lov-1997-02-28-19-folketrygdloven.md)
-- Foretak som er skattepliktige etter [petroleumsskatteloven § 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md)
+- Foretak som er skattepliktige etter [petroleumsskatteloven § 5](https://lovdata.no/lov/1975-06-13-35/§5)
 - Foretak som utøver aktiviteter innenfor næringshovedgruppe 35.1 Produksjon, overføring og distribusjon av elektrisitet i Norsk standard for næringsgruppering (SN2007)
 - Flyselskap med norsk driftstillatelse
 - Foretak som utøver aktivitet innenfor næringsundergruppe 88.911 Barnehager i Norsk standard for næringsgruppering (SN2007)

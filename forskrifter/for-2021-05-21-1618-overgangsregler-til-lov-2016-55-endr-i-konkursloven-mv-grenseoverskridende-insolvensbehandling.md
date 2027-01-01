@@ -14,7 +14,7 @@
 
 ## § 1.
 
-Endringene i [lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs § 145](../lover/lov-1984-06-08-58-konkursloven.md) annet ledd nytt annet punktum og [§ 146](../lover/lov-1984-06-08-58-konkursloven.md) første ledd første og annet punktum gjelder for gjeldsforhandling og konkurs som åpnes etter ikraftsettingen av [lov 17. juni 2016 nr. 55 om endringer i konkursloven mv. (grenseoverskridende insolvensbehandling)](https://lovdata.no/lov/2016-06-17-55). Tilsvarende gjelder for rekonstruksjonsforhandling, jf. [midlertidig lov om rekonstruksjon for å avhjelpe økonomiske problemer som følge av utbrudd av covid-19 § 62](../lover/lov-2020-05-07-38-rekonstruksjonsloven.md).
+Endringene i [lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs § 145](../lover/lov-1984-06-08-58-konkursloven.md) annet ledd nytt annet punktum og [§ 146](../lover/lov-1984-06-08-58-konkursloven.md) første ledd første og annet punktum gjelder for gjeldsforhandling og konkurs som åpnes etter ikraftsettingen av [lov 17. juni 2016 nr. 55 om endringer i konkursloven mv. (grenseoverskridende insolvensbehandling)](https://lovdata.no/lov/2016-06-17-55). Tilsvarende gjelder for rekonstruksjonsforhandling, jf. [midlertidig lov om rekonstruksjon for å avhjelpe økonomiske problemer som følge av utbrudd av covid-19 § 62](https://lovdata.no/lov/2020-05-07-38/§62).
 
 ## § 2.
 

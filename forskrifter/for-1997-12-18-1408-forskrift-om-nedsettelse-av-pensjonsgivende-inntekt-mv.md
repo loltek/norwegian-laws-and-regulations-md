@@ -4,15 +4,15 @@
 - **Datokode:** FOR-1997-12-18-1408
 - **DokumentID:** SF/forskrift/1997-12-18-1408
 - **Departement:** Finansdepartementet
-- **Etat:** Skattelovavd.
+- **Etat:** Skattelovavdelingen
 - **Hjemmel:** lov 28.02.1997 nr. 19/§3-15; forskrift 18.11.1997 nr. 1168
 - **Publisert i:** I 1997 2447
 - **I kraft fra:** 1998-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 13.06.2025 nr. 1017 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 13.06.2025 nr. 1017 fra 2027-01-01
 - **Endrer:** forskrift 07.12.1990 nr. 957
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Finans- og tolldepartementet (nå Finansdepartementet) 18. desember 1997 med hjemmel i lov av 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 3-15 femte ledd. Tilføyd hjemmel: delegeringsvedtak 18. november 1997 nr. 1168. Endret ved forskrifter 3 jan 2002 nr. 9, 1 feb 2002 nr. 128 (hjemmel), 11 des 2006 nr. 1399, 21 des 2007 nr. 1771, 9 des 2016 nr. 1508, 12 okt 2020 nr. 2017 (i kraft 1 nov 2020), 13 juni 2025 nr. 1017 (i kraft 1 jan 2026). Endres ved forskrift 13 juni 2025 nr. 1017 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Finans- og tolldepartementet (nå Finansdepartementet) 18. desember 1997 med hjemmel i lov av 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 3-15 femte ledd. Tilføyd hjemmel: delegeringsvedtak 18. november 1997 nr. 1168. Endret ved forskrifter 3 jan 2002 nr. 9, 1 feb 2002 nr. 128 (hjemmel), 11 des 2006 nr. 1399, 21 des 2007 nr. 1771, 9 des 2016 nr. 1508, 12 okt 2020 nr. 2017 (i kraft 1 nov 2020), 13 juni 2025 nr. 1017 (i kraft 1 jan 2026), 13 juni 2025 nr. 1017 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1997-12-18-1408>
 
 ## I
@@ -38,13 +38,12 @@ Pensjonsgivende inntekt nedsettes ikke når:
 a. nedsettelsen av den pensjonsgivende inntekt ikke vil utgjøre mer enn 25 prosent av folketrygdens grunnbeløp for det inntektsår nedsettelsen gjelder,
 b. fastsatt skatt nedsettes etter søknad i forbindelse med etterbetaling av skatte- og avgiftspliktige ytelser etter opptjeningsåret,
 c. det pågår avdragsbetaling i henhold til avtale mellom Innkrevingsmyndigheten og skattyter, og denne ikke misligholdes,
-d. det pågår tvangsmessig innfordring i form av utleggstrekk,
-e. videre innfordring etter skattekontorets avgjørelse foreløpig er stilt i bero fordi skatte- og avgiftskravet er sikret ved pant,
-f. skatte- og avgiftskravet er brakt inn for domstolene, og saken ikke er endelig avgjort,
-g. det er klart at fastsettingen vil bli endret,
-h. foreldre, adoptivforeldre eller pleieforeldre som skattlegges under ett med barn, jf. [skatteloven § 2-14](../lover/lov-1999-03-26-14-skatteloven.md) første, annet og tredje ledd, får nedsatt eller ettergitt skatt av formue og/eller inntekt som ikke har inngått i beregningsgrunnlaget for pensjonsgivende inntekt.
+d. videre innfordring etter skattekontorets avgjørelse foreløpig er stilt i bero fordi skatte- og avgiftskravet er sikret ved pant,
+e. skatte- og avgiftskravet er brakt inn for domstolene, og saken ikke er endelig avgjort,
+f. det er klart at fastsettingen vil bli endret,
+g. foreldre, adoptivforeldre eller pleieforeldre som skattlegges under ett med barn, jf. [skatteloven § 2-14](../lover/lov-1999-03-26-14-skatteloven.md) første, annet og tredje ledd, får nedsatt eller ettergitt skatt av formue og/eller inntekt som ikke har inngått i beregningsgrunnlaget for pensjonsgivende inntekt.
 
-*Endret ved [forskrifter 9 des 2016 nr. 1508](https://lovdata.no/forskrift/2016-12-09-1508) (i kraft 1 jan 2017), [12 okt 2020 nr. 2017](https://lovdata.no/forskrift/2020-10-12-2017) (i kraft 1 nov 2020), [13 juni 2025 nr. 1017](for-2025-06-13-1017-forskrift-om-endring-i-forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-pensjonsopptjening-og-avg.md) (i kraft 1 jan 2026). **Endres** ved forskrift [13 juni 2025 nr. 1017](for-2025-06-13-1017-forskrift-om-endring-i-forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-pensjonsopptjening-og-avg.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 9 des 2016 nr. 1508](https://lovdata.no/forskrift/2016-12-09-1508) (i kraft 1 jan 2017), [12 okt 2020 nr. 2017](https://lovdata.no/forskrift/2020-10-12-2017) (i kraft 1 nov 2020), [13 juni 2025 nr. 1017](for-2025-06-13-1017-forskrift-om-endring-i-forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-pensjonsopptjening-og-avg.md) (i kraft 1 jan 2026), [13 juni 2025 nr. 1017](for-2025-06-13-1017-forskrift-om-endring-i-forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-pensjonsopptjening-og-avg.md) (i kraft 1 jan 2027).*
 
 ### § 4.
 

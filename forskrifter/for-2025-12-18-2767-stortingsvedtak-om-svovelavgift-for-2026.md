@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales svovelavgift til statskassen ved innførsel og innenlandsk produksjon av mineralolje som inneholder over 0,05 pst. vektandel svovel med 16,00 øre per liter for hver påbegynt 0,1 pst. vektandel svovel.
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales svovelavgift til statskassen ved innførsel og innenlandsk produksjon av mineralolje som inneholder over 0,05 pst. vektandel svovel med 16,00 øre per liter for hver påbegynt 0,1 pst. vektandel svovel.
 
 Departementet kan gi forskrift om hva som omfattes av avgiftsplikten og om grunnlaget for avgiften.
 

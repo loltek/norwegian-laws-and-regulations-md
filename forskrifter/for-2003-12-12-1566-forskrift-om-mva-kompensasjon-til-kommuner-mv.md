@@ -9,11 +9,11 @@
 - **Publisert i:** I 2003 hefte 17
 - **Kunngjort:** 2003-12-19
 - **I kraft fra:** 2004-01-01
-- **Siste endring i kraft:** 2023-01-01
-- **Sist endret ved:** forskrift 22.12.2022 nr. 2473 fra 2023-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3143 fra 2027-01-01
 - **Endrer:** forskrift 19.04.1995 nr. 370
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 12. desember 2003 med hjemmel i lov av 12. desember 2003 nr. 108 om kompensasjon av merverdiavgift til kommuner, fylkeskommuner mv. (merverdiavgiftskompensasjonsloven) § 2, § 16 og § 18. Tilføyd hjemmel: Delegeringsvedtak 14. januar 2011 nr. 33. Endret ved forskrifter 19 des 2007 nr. 1543, 27 jan 2011 nr. 103, 20 sep 2011 nr. 951, 5 feb 2014 nr. 108, 3 nov 2014 nr. 1378, 9 des 2016 nr. 1509, 8 sep 2017 nr. 1370, 22 des 2022 nr. 2473 (i kraft 1 jan 2023).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 12. desember 2003 med hjemmel i lov av 12. desember 2003 nr. 108 om kompensasjon av merverdiavgift til kommuner, fylkeskommuner mv. (merverdiavgiftskompensasjonsloven) § 2, § 16 og § 18. Tilføyd hjemmel: Delegeringsvedtak 14. januar 2011 nr. 33. Endret ved forskrifter 19 des 2007 nr. 1543, 27 jan 2011 nr. 103, 20 sep 2011 nr. 951, 5 feb 2014 nr. 108, 3 nov 2014 nr. 1378, 9 des 2016 nr. 1509, 8 sep 2017 nr. 1370, 22 des 2022 nr. 2473 (i kraft 1 jan 2023), 21 des 2026 nr. 3143 (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
 - **Kilde:** <https://lovdata.no/forskrift/2003-12-12-1566>
 
 ## § 1. (Opphevet)
@@ -28,15 +28,9 @@
 
 *Endret ved [forskrift 27 jan 2011 nr. 103](https://lovdata.no/forskrift/2011-01-27-103), opphevet ved [forskrift 9 des 2016 nr. 1509](https://lovdata.no/forskrift/2016-12-09-1509) (i kraft 1 jan 2017).*
 
-## § 4. Attestering av revisor
+## § 4. (Opphevet)
 
-Som underlagsdokumentasjon i regnskapet skal det ved innsending av skattemeldingen være underskrevet attest fra revisor som inneholder erklæring om at:
-
-1. Enheten er omfattet av kompensasjonsordningen
-2. Oppgitt beløp er kompensasjonsberettiget
-3. Opplysninger er kontrollert i henhold til god revisjonsskikk, jf. ISA 805 «Særlige hensyn ved revisjon av enkeltstående regnskapsoppstillinger og spesifikke elementer, kontoer eller poster i en regnskapsoppstilling».
-
-*Endret ved [forskrifter 27 jan 2011 nr. 103](https://lovdata.no/forskrift/2011-01-27-103), [20 sep 2011 nr. 951](https://lovdata.no/forskrift/2011-09-20-951), [9 des 2016 nr. 1509](https://lovdata.no/forskrift/2016-12-09-1509) (i kraft 1 jan 2017).*
+*Endret ved [forskrifter 27 jan 2011 nr. 103](https://lovdata.no/forskrift/2011-01-27-103), [20 sep 2011 nr. 951](https://lovdata.no/forskrift/2011-09-20-951), [9 des 2016 nr. 1509](https://lovdata.no/forskrift/2016-12-09-1509) (i kraft 1 jan 2017), opphevet ved forskrift [21 des 2026 nr. 3143](https://lovdata.no/forskrift/2026-12-21-3143) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).*
 
 ## § 5. Omtvistede krav – tilvirkningskontrakter
 

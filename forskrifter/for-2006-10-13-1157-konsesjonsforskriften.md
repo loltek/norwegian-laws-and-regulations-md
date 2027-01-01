@@ -9,11 +9,11 @@
 - **Publisert i:** I 2006 hefte 13
 - **Kunngjort:** 2006-10-17
 - **I kraft fra:** 2006-10-13
-- **Siste endring i kraft:** 2024-05-24
-- **Sist endret ved:** forskrift 24.05.2024 nr. 833
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3164 fra 2027-01-01
 - **Endrer:** forskrift 04.03.2005 nr. 193; forskrift 08.03.1974 nr. 3; forskrift 29.06.1984 nr. 1318; forskrift 02.03.1979 nr. 1; forskrift 12.12.1986 nr. 2185
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 13. oktober 2006 med hjemmel i lov 26. mars 1999 nr. 15 om retten til å delta i fiske og fangst (deltakerloven) § 12 andre og tredje ledd, § 14, § 17, § 18 annet ledd, jf. § 11 andre ledd bokstav a, § 28, § 29 og § 30. Fremmet av Fiskeri- og kystdepartementet (nå Nærings- og fiskeridepartementet). Endret ved forskrifter 3 nov 2006 nr. 1212, 22 des 2006 nr. 1538, 23 mars 2007 nr. 310, 1 juni 2007 nr. 568, 24 aug 2007 nr. 1000, 14 sep 2007 nr. 1056, 8 feb 2008 nr. 118, 29 aug 2008 nr. 962, 10 okt 2008 nr. 1101, 19 juni 2009 nr. 818, 6 nov 2009 nr. 1344, 13 aug 2010 nr. 1178, 3 sep 2010 nr. 1235, 15 okt 2010 nr. 1338, 7 jan 2011 nr. 6, 7 jan 2011 nr. 7, 26 aug 2011 nr. 884, 21 juni 2013 nr. 683, 21 juni 2013 nr. 684, 13 des 2013 nr. 1441, 23 mai 2014 nr. 668, 6 okt 2014 nr. 1275, 31 okt 2014 nr. 1337, 23 jan 2015 nr. 57, 19 juni 2015 nr. 693, 11 des 2015 nr. 1443, 10 juni 2016 nr. 611, 26 aug 2016 nr. 999, 10 mars 2017 nr. 291, 16 juni 2017 nr. 748, 1 sep 2017 nr. 1325, 1 sep 2017 nr. 1327, 15 des 2017 nr. 2032, 28 mai 2018 nr. 769, 13 mars 2019 nr. 224, 22 mars 2019 nr. 276, 29 mai 2020 nr. 1096, 29 juni 2021 nr. 2265, 31 okt 2022 nr. 1889 (i kraft 1 nov 2022), 24 mai 2024 nr. 833.
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 13. oktober 2006 med hjemmel i lov 26. mars 1999 nr. 15 om retten til å delta i fiske og fangst (deltakerloven) § 12 andre og tredje ledd, § 14, § 17, § 18 annet ledd, jf. § 11 andre ledd bokstav a, § 28, § 29 og § 30. Fremmet av Fiskeri- og kystdepartementet. Endret ved forskrifter 3 nov 2006 nr. 1212, 22 des 2006 nr. 1538, 23 mars 2007 nr. 310, 1 juni 2007 nr. 568, 24 aug 2007 nr. 1000, 14 sep 2007 nr. 1056, 8 feb 2008 nr. 118, 29 aug 2008 nr. 962, 10 okt 2008 nr. 1101, 19 juni 2009 nr. 818, 6 nov 2009 nr. 1344, 13 aug 2010 nr. 1178, 3 sep 2010 nr. 1235, 15 okt 2010 nr. 1338, 7 jan 2011 nr. 6, 7 jan 2011 nr. 7, 26 aug 2011 nr. 884, 21 juni 2013 nr. 683, 21 juni 2013 nr. 684, 13 des 2013 nr. 1441, 23 mai 2014 nr. 668, 6 okt 2014 nr. 1275, 31 okt 2014 nr. 1337, 23 jan 2015 nr. 57, 19 juni 2015 nr. 693, 11 des 2015 nr. 1443, 10 juni 2016 nr. 611, 26 aug 2016 nr. 999, 10 mars 2017 nr. 291, 16 juni 2017 nr. 748, 1 sep 2017 nr. 1325, 1 sep 2017 nr. 1327, 15 des 2017 nr. 2032, 28 mai 2018 nr. 769, 13 mars 2019 nr. 224, 22 mars 2019 nr. 276, 29 mai 2020 nr. 1096, 29 juni 2021 nr. 2265, 31 okt 2022 nr. 1889 (i kraft 1 nov 2022), 24 mai 2024 nr. 833, 18 des 2026 nr. 3164 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2006-10-13-1157>
 
 ## 1. Generelle bestemmelser
@@ -335,7 +335,9 @@ Det kan dispenseres fra størrelsesbegrensningen i første ledd for fartøy som 
 
 Et fartøy med reketråltillatelse kan ikke ta om bord og levere større fangst pr. tur enn den fastsatte konsesjonskapasiteten i de fiskeriene som ikke er regulert med kvoter på fartøynivå, med mindre det er gjort unntak i reguleringene av det enkelte fiskeri.
 
-Det kan ikke fastsettes større konsesjonskapasitet for fartøy det er tildelt reketråltillatelse for enn 400 m3. Ved sammenslåing av tillatelser etter [§ 3-5](for-2006-10-13-1157-konsesjonsforskriften.md) kan det likevel fastsettes konsesjonskapasitet inntil 600 m3.
+Det kan ikke fastsettes større konsesjonskapasitet for fartøy det er tildelt reketråltillatelse for enn 400 m3. Ved sammenslåing av tillatelser etter [§ 3-5](for-2006-10-13-1157-konsesjonsforskriften.md) kan det likevel fastsettes konsesjonskapasitet inntil 760 m3.
+
+*Endret ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
 
 ### § 3-5. (sammenslåing av tillatelser)
 
@@ -343,10 +345,12 @@ Eier av fartøy med reketråltillatelse kan gis tillatelse til å erverve annet 
 
 Tillatelse til sammenslåing kan gis når:
 
-a. ett av fartøyene blir meldt ut av registeret over fiskefartøy og blir kondemnert og
+a. ett av fartøyene blir meldt ut av registeret over fiskefartøy og
 b. alle tillatelser og deltakeradganger knyttet til fartøyet som blir meldt ut av registeret blir oppgitt.
 
-Ved sammenslåing av tillatelser kan konsesjonskapasiteten for det fartøyet som blir i rekefisket økes med inntil 70% av fastsatt konsesjonskapasitet til det fartøyet som trekkes ut av fiske.
+Ved sammenslåing av tillatelser kan konsesjonskapasiteten for det fartøyet som blir i rekefisket økes med inntil 90 % av fastsatt konsesjonskapasitet til det fartøyet som trekkes ut av fiske.
+
+*Endret ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
 
 ## 4. Særskilt om tildeling av tillatelser til å drive fiske med ringnot
 

@@ -9,11 +9,11 @@
 - **Publisert i:** I 2016 hefte 4
 - **Kunngjort:** 2016-03-18 15:50
 - **I kraft fra:** 2017-01-01, 2018-01-01
-- **Siste endring i kraft:** 2026-09-07
-- **Sist endret ved:** forskrift 07.09.2026 nr. 1744
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 16.12.2026 nr. 3064 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2021-12-09 (tegnsetting i lister tilpasset universell utforming)
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 18. mars 2016 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 4, § 5, § 8, § 31, § 37, § 38, lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 28 tredje ledd og lov 13. august 1915 nr. 5 om domstolene (domstolloven) § 163a. Fremmet av Samferdselsdepartementet. Tilføyd hjemmel: Delegeringsvedtak 10. juni 2016 nr. 612. Forskrift 21. mars 1986 nr. 747 om kjørende og gående trafikk (trafikkregler) § 1 første ledd bokstav k EØS-henvisninger: EØS-avtalen vedlegg VII nr. 1 (direktiv 2005/36/EF endret ved direktiv 2006/100/EF, forordning (EF) nr. 1430/2007, forordning (EF) nr. 755/2008, forordning (EF) nr. 279/2009, forordning (EU) nr. 213/2011, forordning (EU) nr. 623/2012, direktiv 2013/25/EU, direktiv 2013/55/EU og forordning (EU) 2015/983). Endret ved forskrifter 25 nov 2016 nr. 1405, 24 mars 2017 nr. 374, 20 nov 2017 nr. 1801, 21 des 2017 nr. 2358, 25 mai 2018 nr. 757, 10 okt 2018 nr. 1568, 25 mars 2020 nr. 450, 3 juli 2020 nr. 1511, 9 des 2020 nr. 2668 (i kraft 1 jan 2021, opphevet før ikrafttredelse ved forskrift 17 des 2020 nr. 2918), 4 juni 2021 nr. 1791, 7 des 2021 nr. 3418, 8 des 2021 nr. 3424 (i kraft 1 jan 2022), 3 mars 2022 nr. 320, 25 mai 2022 nr. 916 (i kraft 15 juni 2022), 22 juni 2022 nr. 1157, 24 nov 2023 nr. 1950 (i kraft 4 des 2023), 10 jan 2024 nr. 53, 18 jan 2024 nr. 83, 6 juni 2024 nr. 917, 15 okt 2024 nr. 2490 (i kraft 16 okt 2024), 6 feb 2025 nr. 157, 24 sep 2025 nr. 1956 (i kraft 30 sep 2025), 12 jan 2026 nr. 27 (i kraft 13 jan 2026), 7 sep 2026 nr. 1744. Endres ved forskrift 16 des 2026 nr. 3064 (i kraft 1 jan 2027). Rettelser: 09.12.2021 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 18. mars 2016 med hjemmel i lov 18. juni 1965 nr. 4 om vegtrafikk (vegtrafikkloven) § 4, § 5, § 8, § 31, § 37, § 38, lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 28 tredje ledd og lov 13. august 1915 nr. 5 om domstolene (domstolloven) § 163a. Fremmet av Samferdselsdepartementet. Tilføyd hjemmel: Delegeringsvedtak 10. juni 2016 nr. 612. Forskrift 21. mars 1986 nr. 747 om kjørende og gående trafikk (trafikkregler) § 1 første ledd bokstav k EØS-henvisninger: EØS-avtalen vedlegg VII nr. 1 (direktiv 2005/36/EF endret ved direktiv 2006/100/EF, forordning (EF) nr. 1430/2007, forordning (EF) nr. 755/2008, forordning (EF) nr. 279/2009, forordning (EU) nr. 213/2011, forordning (EU) nr. 623/2012, direktiv 2013/25/EU, direktiv 2013/55/EU og forordning (EU) 2015/983). Endret ved forskrifter 25 nov 2016 nr. 1405, 24 mars 2017 nr. 374, 20 nov 2017 nr. 1801, 21 des 2017 nr. 2358, 25 mai 2018 nr. 757, 10 okt 2018 nr. 1568, 25 mars 2020 nr. 450, 3 juli 2020 nr. 1511, 9 des 2020 nr. 2668 (i kraft 1 jan 2021, opphevet før ikrafttredelse ved forskrift 17 des 2020 nr. 2918), 4 juni 2021 nr. 1791, 7 des 2021 nr. 3418, 8 des 2021 nr. 3424 (i kraft 1 jan 2022), 3 mars 2022 nr. 320, 25 mai 2022 nr. 916 (i kraft 15 juni 2022), 22 juni 2022 nr. 1157, 24 nov 2023 nr. 1950 (i kraft 4 des 2023), 10 jan 2024 nr. 53, 18 jan 2024 nr. 83, 6 juni 2024 nr. 917, 15 okt 2024 nr. 2490 (i kraft 16 okt 2024), 6 feb 2025 nr. 157, 24 sep 2025 nr. 1956 (i kraft 30 sep 2025), 12 jan 2026 nr. 27 (i kraft 13 jan 2026), 7 sep 2026 nr. 1744, 16 des 2026 nr. 3064 (i kraft 1 jan 2027). Rettelser: 09.12.2021 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2016-03-18-260>
 
 ## Kapittel 1. Formål, definisjoner og virkeområde
@@ -382,11 +382,11 @@ Statens vegvesen kan gjøre unntak fra kravet i første ledd dersom investerings
 
 ### § 36. Kontrollsanksjon
 
-Ved overtredelse av vilkårene for parkering kan det ilegges en kontrollsanksjon på kr 660.
+Ved overtredelse av vilkårene for parkering kan det ilegges en kontrollsanksjon på kr 810.
 
-For brudd på dokumentasjonsplikt ved tidsbegrenset gratisparkering er satsen kr 330.
+For brudd på dokumentasjonsplikt ved tidsbegrenset gratisparkering er satsen kr 400.
 
-For overtredelse av vilkårene på plass reservert for forflytningshemmede med parkeringstillatelse er satsen kr 990. Forflytningshemmede med parkeringstillatelse som overtrer vilkårene på slik plass kan ilegges kontrollsanksjon etter første ledd.
+For overtredelse av vilkårene på plass reservert for forflytningshemmede med parkeringstillatelse er satsen kr 1210. Forflytningshemmede med parkeringstillatelse som overtrer vilkårene på slik plass kan ilegges kontrollsanksjon etter første ledd.
 
 Fører av motorvogn skal gis rimelig frist til å sette seg inn i parkeringsvilkårene og å foreta nødvendig betaling/registrering før kontrollsanksjon kan ilegges. Det kan ilegges kontrollsanksjon tidligst fem minutter etter at parkeringstiden er utløpt.
 
@@ -394,7 +394,7 @@ Satsene reguleres hvert femte år i takt med endringer i konsumprisindeksen.
 
 Ved overtredelse av vilkårene for avgiftsparkering i over tre døgn skal kontrollsanksjonen settes til prisen for den parkeringstid som er benyttet i tillegg til det beløp som fremkommer i første til tredje ledd.
 
-*Endret ved forskrifter [8 des 2021 nr. 3424](https://lovdata.no/forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](https://lovdata.no/forskrift/2023-11-24-1950) (i kraft 4 des 2023). **Endres** ved forskrift [16 des 2026 nr. 3064](for-2026-12-16-3064-endr-i-parkeringsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [8 des 2021 nr. 3424](https://lovdata.no/forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](https://lovdata.no/forskrift/2023-11-24-1950) (i kraft 4 des 2023), [16 des 2026 nr. 3064](for-2026-12-16-3064-endr-i-parkeringsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 37. Betalingsansvar og kontrollsanksjonens lovlighet
 

@@ -9,24 +9,30 @@
 - **Publisert i:** I 2004 hefte 14
 - **Kunngjort:** 2004-12-10
 - **I kraft fra:** 2005-01-01
-- **Siste endring i kraft:** 2026-09-29
-- **Sist endret ved:** forskrift 29.09.2026 nr. 1933
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3074 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2020-01-15 (hjemmel)
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 1. desember 2004 med hjemmel i lov 19. november 2004 nr. 73 om bokføring (bokføringsloven) § 2, § 3, § 5, § 6, § 7, § 8, § 10, § 10a, § 11, § 12, § 13, § 13b annet ledd og § 16 og lov 19. juni 2009 nr. 58 om merverdiavgift (merverdiavgiftsloven) § 15-10. Tilføyd hjemmel: delegeringsvedtak 5. april 2024 nr. 570, delegeringsvedtak 15. desember 2009 nr. 1523. EØS-henvisninger: Forskriften § 7-8 er meldt til EFTAs overvåkingsorgan i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 11, jf. § 10, jf. kunngjøring 15 nov 2019 nr. 1512. Reglene stadfestet, jf. kunngjøring 13 des 2019 nr. 1793. Endret ved forskrifter 18 aug 2006 nr. 982, 20 des 2006 nr. 1516, 26 mars 2010 nr. 464, 21 mai 2010 nr. 713, 24 juni 2010 nr. 967, 7 sep 2012 nr. 865, 17 sep 2012 nr. 880, 7 sep 2012 nr. 865, 21 juni 2013 nr. 686, (28 juni 2013 nr. 805 ble opphevet ved forskrift 19 des 2013 nr. 1605), 19 des 2013 nr. 1614, 20 des 2013 nr. 1661, 18 des 2014 nr. 1792, 22 des 2014 nr. 1865, 17 feb 2016 nr. 158, 23 juni 2016 nr. 772, 9 des 2016 nr. 1544 (bl.a. hjemmel), 22 des 2017 nr. 2387, 12 mars 2018 nr. 328, 29 juni 2018 nr. 1088, 20 des 2016 nr. 1752 som endret ved forskrifter 21 sep 2018 nr. 1351 og 14 des 2018 nr. 1983, 14 des 2018 nr. 1982, 4 des 2020 nr. 2589, 15 des 2020 nr. 2944 (i kraft 1 jan 2021), 22 des 2022 nr. 2461 (i kraft 1 jan 2023), 27 juni 2024 nr. 1325, 27 jan 2025 nr. 79, 18 feb 2025 nr. 392, 27 juni 2024 nr. 1325 (i kraft 1 mars 2025), 13 juni 2025 nr. 1007 (i kraft 1 jan 2026), 29 sep 2026 nr. 1933. Endres ved forskrifter 29 sep 2026 nr. 1933 (i kraft 1 jan 2027), 18 des 2026 nr. 3074 (i kraft 1 jan 2027), 29 sep 2026 nr. 1933 (i kraft 1 jan 2028), 29 sep 2026 nr. 1933 (i kraft 1 jan 2030). Rettelser: 11.01.2005 (§ 5-5, § 6-1 og § 8-2-1), 21.03.2005 (§ 5-5), 29.09.2010 (§ 6-1 femte ledd), 29.01.2015 (§ 8-1-5 første ledd), 19.03.2018 (§ 8-1-3), 15.01.2020 (hjemmel).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 1. desember 2004 med hjemmel i lov 19. november 2004 nr. 73 om bokføring (bokføringsloven) § 2, § 3, § 5, § 6, § 7, § 8, § 10, § 10a, § 11, § 12, § 13, § 13b annet ledd og § 16 og lov 19. juni 2009 nr. 58 om merverdiavgift (merverdiavgiftsloven) § 15-10. Tilføyd hjemmel: delegeringsvedtak 5. april 2024 nr. 570, delegeringsvedtak 15. desember 2009 nr. 1523. EØS-henvisninger: Forskriften § 7-8 er meldt til EFTAs overvåkingsorgan i henhold til kravene i lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 11, jf. § 10, jf. kunngjøring 15 nov 2019 nr. 1512. Reglene stadfestet, jf. kunngjøring 13 des 2019 nr. 1793. Endret ved forskrifter 18 aug 2006 nr. 982, 20 des 2006 nr. 1516, 26 mars 2010 nr. 464, 21 mai 2010 nr. 713, 24 juni 2010 nr. 967, 7 sep 2012 nr. 865, 17 sep 2012 nr. 880, 7 sep 2012 nr. 865, 21 juni 2013 nr. 686, (28 juni 2013 nr. 805 ble opphevet ved forskrift 19 des 2013 nr. 1605), 19 des 2013 nr. 1614, 20 des 2013 nr. 1661, 18 des 2014 nr. 1792, 22 des 2014 nr. 1865, 17 feb 2016 nr. 158, 23 juni 2016 nr. 772, 9 des 2016 nr. 1544 (bl.a. hjemmel), 22 des 2017 nr. 2387, 12 mars 2018 nr. 328, 29 juni 2018 nr. 1088, 20 des 2016 nr. 1752 som endret ved forskrifter 21 sep 2018 nr. 1351 og 14 des 2018 nr. 1983, 14 des 2018 nr. 1982, 4 des 2020 nr. 2589, 15 des 2020 nr. 2944 (i kraft 1 jan 2021), 22 des 2022 nr. 2461 (i kraft 1 jan 2023), 27 juni 2024 nr. 1325, 27 jan 2025 nr. 79, 18 feb 2025 nr. 392, 27 juni 2024 nr. 1325 (i kraft 1 mars 2025), 13 juni 2025 nr. 1007 (i kraft 1 jan 2026), 29 sep 2026 nr. 1933, 29 sep 2026 nr. 1933 (i kraft 1 jan 2027), 18 des 2026 nr. 3074 (i kraft 1 jan 2027). Endres ved forskrifter 29 sep 2026 nr. 1933 (i kraft 1 jan 2028), 29 sep 2026 nr. 1933 (i kraft 1 jan 2030). Rettelser: 11.01.2005 (§ 5-5, § 6-1 og § 8-2-1), 21.03.2005 (§ 5-5), 29.09.2010 (§ 6-1 femte ledd), 29.01.2015 (§ 8-1-5 første ledd), 19.03.2018 (§ 8-1-3), 15.01.2020 (hjemmel).
 - **Kilde:** <https://lovdata.no/forskrift/2004-12-01-1558>
 
 ## Kapittel 1. Bokføringspliktige
 
 ### § 1-1. Unntak fra bokføringsplikt
 
-Konkursbo som ikke er næringsdrivende og som plikter å levere skattemelding for merverdiavgift etter [skatteforvaltningsloven](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md), unntas fra [bokføringsloven § 5 første ledd nr. 2](../lover/lov-2004-11-19-73-bokforingsloven.md) til 7.
+Konkursbo som ikke er næringsdrivende og som plikter å levere skattemelding for merverdiavgift etter [skatteforvaltningsloven § 8-3](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md), unntas fra [bokføringsloven § 5 første ledd nr. 2](../lover/lov-2004-11-19-73-bokforingsloven.md) til [7](../lover/lov-2004-11-19-73-bokforingsloven.md).
 
-*Endret ved [forskrifter 20 des 2006 nr. 1516](https://lovdata.no/forskrift/2006-12-20-1516) (i kraft 1 jan 2007), [27 juni 2024 nr. 1325](https://lovdata.no/forskrift/2024-06-27-1325). **Endres** ved forskrifter [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027), [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2030).*
+*Endret ved [forskrifter 20 des 2006 nr. 1516](https://lovdata.no/forskrift/2006-12-20-1516) (i kraft 1 jan 2007), [27 juni 2024 nr. 1325](https://lovdata.no/forskrift/2024-06-27-1325), [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2030).*
 
 ### § 1-2. Bokføringspliktige med lav omsetning
 
-***Tilføyes** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027, med unntak av første ledd tredje punktum). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2030, gjelder første ledd tredje punktum)*
+Bokføringspliktige som har plikt til å levere skattemelding for formues- og inntektsskatt mv. etter [skatteforvaltningsloven § 8-2](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md) og som har omsetning som ikke overstiger 50 000 kroner i løpet av et kalenderår, unntas fra [bokføringsloven §§ 5](../lover/lov-2004-11-19-73-bokforingsloven.md) til [9](../lover/lov-2004-11-19-73-bokforingsloven.md) og [§ 13b](../lover/lov-2004-11-19-73-bokforingsloven.md). Slike bokføringspliktige skal dokumentere transaksjoner mv. i samsvar med [bokføringsloven § 10](../lover/lov-2004-11-19-73-bokforingsloven.md) og [§ 11](../lover/lov-2004-11-19-73-bokforingsloven.md) og kapittel 5, 6 og 8 i denne forskrift. [Slike bokføringspliktige skal likevel unntas fra kravet [bokføringsloven § 10 annet ledd](../lover/lov-2004-11-19-73-bokforingsloven.md) om å motta dokumentasjon for kjøp av varer og tjenester i et elektronisk fakturaformat.] Kravet i [bokføringsloven § 10 annet ledd](../lover/lov-2004-11-19-73-bokforingsloven.md) om å utstede dokumentasjon for salg av varer i elektronisk fakturaformat, gjelder bare hvis dokumentasjonen utstedes i et faktureringssystem som har slik funksjonalitet. Dokumentasjonen skal oppbevares i samsvar med [bokføringsloven § 13](../lover/lov-2004-11-19-73-bokforingsloven.md) og kapittel 7 og 8 i denne forskrift.
+
+Hvis omsetningen overstiger 50 000 kroner i løpet av kalenderåret, opphører unntaket i første ledd fra det tidspunktet terskelverdien overskrides.
+
+Unntaket i første ledd gjelder ikke bokføringspliktige som er regnskapspliktig etter [regnskapsloven § 1-2](../lover/lov-1998-07-17-56-regnskapsloven.md) eller har plikt til å levere skattemelding for merverdiavgift etter [skatteforvaltningsloven § 8-3](../lover/lov-2016-05-27-14-skatteforvaltningsloven.md). Unntaket gjelder heller ikke andre bokføringspliktige som er nevnt i [skatteforvaltningsforskriften § 8-2-1 annet ledd](for-2016-11-23-1360-skatteforvaltningsforskriften.md).
+
+*Tilføyd ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027, første ledd tredje punktum trer i kraft 1 jan 2030). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2030).*
 
 ## Kapittel 2. Pliktig regnskapsrapportering
 
@@ -268,7 +274,9 @@ Departementet kan i særlige tilfeller ved enkeltvedtak tillate at det utstedes 
 
 Salgsdokumenter som utstedes elektronisk skal utstedes i et filformat som ikke enkelt lar seg redigere i allment kjent sluttbrukerverktøy for tekstbehandling, regneark, e-post mv. uten at endringen fremgår direkte av salgsdokumentet.
 
-*Tilføyd ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027, se endringsforskriften for overgangsregel).*
+Godkjente standarder for elektronisk faktura etter [bokføringsloven § 3 nr. 3](../lover/lov-2004-11-19-73-bokforingsloven.md), er EHF Fakturering, Peppol BIS Billing, EHF Selvfakturering og Peppol BIS Self-Billing, alle i versjon 3.0 eller nyere.
+
+*Tilføyd ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), endret ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027, se endringsforskriften for overgangsregel til nytt andre ledd).*
 
 ### Delkapittel 5-3. Særlig om dokumentasjon av kontantsalg
 
@@ -713,19 +721,19 @@ Med elektronisk tilgjengelighet menes at de bokførte opplysningene er tilgjenge
 
 Kravet til sikkerhetskopiering etter [§ 7-2](for-2004-12-01-1558-bokforingsforskriften.md) gjelder tilsvarende for bokførte opplysninger som holdes elektronisk tilgjengelig.
 
-Bokføringspliktige som har mindre enn 5 millioner kroner i omsetning eksklusive merverdiavgift, er unntatt fra kravet i [bokføringsloven § 13b](../lover/lov-2004-11-19-73-bokforingsloven.md) om å ha bokførte opplysninger tilgjengelig elektronisk. Når en bokføringspliktig virksomhet som ikke omfattes av første punktum avvikles, skal bokførte opplysninger være tilgjengelig elektronisk i minst 6 måneder etter at virksomheten ble avviklet.
+Når en bokføringspliktig virksomhet avvikles, skal bokførte opplysninger være tilgjengelige elektronisk i minst 6 måneder etter at virksomheten ble avviklet.
 
-*Tilføyd ved [forskrift 7 sep 2012 nr. 865](https://lovdata.no/forskrift/2012-09-07-865). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 7 sep 2012 nr. 865](https://lovdata.no/forskrift/2012-09-07-865), endret ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 7-8. Gjengivelse av elektronisk bokførte opplysninger i standardisert form
 
-Bokføringspliktige som skal ha bokførte opplysninger elektronisk tilgjengelig etter [bokføringsloven § 13b](../lover/lov-2004-11-19-73-bokforingsloven.md), skal kunne gjengi bokførte opplysninger i standardisert form. Kravet gjelder også for bokføringspliktige som omfattes av unntakene i [§ 7-7](for-2004-12-01-1558-bokforingsforskriften.md) tredje ledd, men som likevel har bokførte opplysninger elektronisk tilgjengelig.
+Bokføringspliktige som skal ha bokførte opplysninger elektronisk tilgjengelig etter [bokføringsloven § 13b](../lover/lov-2004-11-19-73-bokforingsloven.md), skal kunne gjengi bokførte opplysninger i standardisert form.
 
 Skattedirektoratet fastsetter innholdet og formatet ved gjengivelse av elektronisk bokførte opplysninger i standardisert form.
 
 Skattedirektoratet kan i særlige tilfeller gjøre unntak fra kravet etter første ledd, herunder gi utsettelse med å oppfylle kravet.
 
-*Tilføyd ved [forskrift 22 des 2017 nr. 2387](https://lovdata.no/forskrift/2017-12-22-2387) (med virkning for bokføringsperiode som begynner 1. januar 2020 eller senere). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
+*Tilføyd ved [forskrift 22 des 2017 nr. 2387](https://lovdata.no/forskrift/2017-12-22-2387) (med virkning for bokføringsperiode som begynner 1. januar 2020 eller senere), endret ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
 
 ## Kapittel 8. Tilleggsbestemmelser og særlige regler for enkelte næringer og bransjer
 
@@ -990,9 +998,9 @@ Av dokumentasjonen skal det fremgå hvilke kvanta som er levert. Videre skal fre
 
 #### § 8-8-1. Virkeområde
 
-Dette delkapittelet gjelder for bokføringspliktige som nevnt i [bokføringsloven § 2](../lover/lov-2004-11-19-73-bokforingsloven.md), jf. [regnskapsloven § 1-2](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd nr. 13, som utøver eller deltar i virksomhet som er skattepliktig etter petroleumsskatteloven, med unntak av skattepliktige etter [petroleumsskatteloven § 3](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) og [§ 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md). Videre gjelder den bokføringspliktige som nevnt i [bokføringsloven § 2](../lover/lov-2004-11-19-73-bokforingsloven.md), jf. [regnskapsloven § 1-2](../lover/lov-1998-07-17-56-regnskapsloven.md) første ledd nr. 13, som ikke har varig tilknytning til riket.
+Dette delkapittelet gjelder for bokføringspliktige som nevnt i [bokføringsloven § 2](../lover/lov-2004-11-19-73-bokforingsloven.md), jf. [regnskapsloven § 1-2 første ledd](../lover/lov-1998-07-17-56-regnskapsloven.md) nr. 13, som utøver eller deltar i virksomhet som er skattepliktig etter [skatteloven § 2-3 første ledd bokstav o](../lover/lov-1999-03-26-14-skatteloven.md), med unntak av skattepliktige etter [skatteloven kapittel 20](../lover/lov-1999-03-26-14-skatteloven.md). Videre gjelder den bokføringspliktige som nevnt i [bokføringsloven § 2](../lover/lov-2004-11-19-73-bokforingsloven.md), jf. [regnskapsloven § 1-2 første ledd](../lover/lov-1998-07-17-56-regnskapsloven.md) nr. 13, som ikke har varig tilknytning til riket.
 
-*Endret ved [forskrifter 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), [22 des 2014 nr. 1865](https://lovdata.no/forskrift/2014-12-22-1865) (i kraft 1 jan 2015). **Endres** ved forskrift [18 des 2026 nr. 3074](for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), [22 des 2014 nr. 1865](https://lovdata.no/forskrift/2014-12-22-1865) (i kraft 1 jan 2015), [18 des 2026 nr. 3074](for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven.md) (i kraft 1 jan 2027).*
 
 #### § 8-8-2. Bokføring
 
@@ -1020,9 +1028,9 @@ Dokumentasjon som nevnt i [§ 8-8-4](for-2004-12-01-1558-bokforingsforskriften.m
 
 #### § 8-9-1. Virkeområde
 
-Dette delkapittelet gjelder for bokføringspliktige som driver utvinning av undersjøiske petroleumsforekomster eller rørledningstransport i de områder som er nevnt i [petroleumsskatteloven § 1](../lover/lov-1975-06-13-35-petroleumsskatteloven.md).
+Dette delkapittelet gjelder for bokføringspliktige som driver petroleumsvirksomhet i de områder som er nevnt i [skatteloven § 20-1 første ledd](../lover/lov-1999-03-26-14-skatteloven.md).
 
-*Endret ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014). **Endres** ved forskrift [18 des 2026 nr. 3074](for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), [18 des 2026 nr. 3074](for-2026-12-18-3074-forskrift-om-endring-i-forskrift-til-bokforingsloven.md) (i kraft 1 jan 2027).*
 
 #### § 8-9-2. Bokføring
 
@@ -1170,7 +1178,9 @@ Ved kjøp og salg av finansielle instrumenter kan finansvirksomhet benytte slutt
 
 Sluttsedler og kontoutskrift skal inneholde opplysninger som nevnt i delkapittel 5-1. Kravet i [§ 5-1-3](for-2004-12-01-1558-bokforingsforskriften.md) om fortløpende nummerering av salgsdokument kan likevel erstattes av angivelse av kundens kontonummer og et fortløpende nummer på kundenivå.
 
-*Tilføyd ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
+Ved utstedelse av salgsdokumentasjon som nevnt i første og annet ledd, gjelder ikke kravet i [bokføringsloven § 10 annet ledd](../lover/lov-2004-11-19-73-bokforingsloven.md).
+
+*Tilføyd ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), endret ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 8-13-3. Kunde- og leverandørspesifikasjon
 
@@ -1198,7 +1208,9 @@ Dette kapittelet gjelder for forsikringsselskaper og pensjonsforetak etter [lov 
 
 Polisedokument kan benyttes som salgsdokument dersom dokumentasjonen inneholde opplysninger som nevnt i delkapittel 5-1. Kravet i [§ 5-1-3](for-2004-12-01-1558-bokforingsforskriften.md) om fortløpende nummerering av salgsdokument kan likevel erstattes av angivelse av polisenummer/forsikringsavtalenummer og termin.
 
-*Tilføyd ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014). **Endres** ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
+Ved utstedelse av salgsdokumentasjon som nevnt i første ledd, gjelder ikke kravet i [bokføringsloven § 10 annet ledd](../lover/lov-2004-11-19-73-bokforingsloven.md).
+
+*Tilføyd ved [forskrift 19 des 2013 nr. 1614](https://lovdata.no/forskrift/2013-12-19-1614) (i kraft 1 jan 2014), endret ved forskrift [29 sep 2026 nr. 1933](for-2026-09-29-1933-forskrift-om-endring-i-bokforingsforskriften.md) (i kraft 1 jan 2027).*
 
 #### § 8-14-3. Kunde- og leverandørspesifikasjon
 

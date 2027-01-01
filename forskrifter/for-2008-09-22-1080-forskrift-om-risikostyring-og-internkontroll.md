@@ -8,11 +8,11 @@
 - **Publisert i:** I 2008 hefte 11
 - **Kunngjort:** 2008-10-07 14:30
 - **I kraft fra:** 2009-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 08.12.2025 nr. 2555 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3087 fra 2027-01-01
 - **Endrer:** forskrift 20.06.1997 nr. 1057
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Kredittilsynet 22. september 2008 med hjemmel i lov 7. desember 1956 nr. 1 om tilsynet med finansinstitusjoner mv. (finanstilsynsloven) § 4 nr. 2, lov 10. juni 1988 nr. 40 om finansieringsvirksomhet og finansinstitusjoner (finansieringsvirksomhetsloven) § 2-9b, lov 5. juli 2002 nr. 64 om registrering av finansielle instrumenter (verdipapirregisterloven) § 4-4 og lov 29. juni 2007 nr. 74 om regulerte markeder (børsloven) § 11. Tilføyd hjemmel: Lov 21 juni 2024 nr. 41 om Finanstilsynet (finanstilsynsloven) § 7-1 annet ledd. Endret ved forskrifter 18 des 2009 nr. 1726, 9 des 2016 nr. 1528, 15 feb 2019 nr. 147, 29 juli 2020 nr. 1602 (i kraft 1 okt 2020), 14 des 2020 nr. 2898 (i kraft 1 jan 2021), 9 feb 2022 nr. 189, 18 feb 2022 nr. 315 (i kraft 1 mars 2022), 22 juni 2022 nr. 1139 (i kraft 1 jan 2023), 16 des 2022 nr. 2270 (i kraft 1 jan 2023), 28 juni 2023 nr. 1155 (i kraft 1 juli 2023), 8 des 2025 nr. 2555 (i kraft 1 jan 2026). Endres ved forskrift 18 des 2026 nr. 3087 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Kredittilsynet 22. september 2008 med hjemmel i lov 7. desember 1956 nr. 1 om tilsynet med finansinstitusjoner mv. (finanstilsynsloven) § 4 nr. 2, lov 10. juni 1988 nr. 40 om finansieringsvirksomhet og finansinstitusjoner (finansieringsvirksomhetsloven) § 2-9b, lov 5. juli 2002 nr. 64 om registrering av finansielle instrumenter (verdipapirregisterloven) § 4-4 og lov 29. juni 2007 nr. 74 om regulerte markeder (børsloven) § 11. Tilføyd hjemmel: Lov 21 juni 2024 nr. 41 om Finanstilsynet (finanstilsynsloven) § 7-1 annet ledd. Endret ved forskrifter 18 des 2009 nr. 1726, 9 des 2016 nr. 1528, 15 feb 2019 nr. 147, 29 juli 2020 nr. 1602 (i kraft 1 okt 2020), 14 des 2020 nr. 2898 (i kraft 1 jan 2021), 9 feb 2022 nr. 189, 18 feb 2022 nr. 315 (i kraft 1 mars 2022), 22 juni 2022 nr. 1139 (i kraft 1 jan 2023), 16 des 2022 nr. 2270 (i kraft 1 jan 2023), 28 juni 2023 nr. 1155 (i kraft 1 juli 2023), 8 des 2025 nr. 2555 (i kraft 1 jan 2026), 18 des 2026 nr. 3087 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2008-09-22-1080>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -112,13 +112,13 @@ Dokumentasjonen skal oppbevares i minst tre år, og være tilgjengelig for Finan
 
 ### § 9. Internrevisjon
 
-Foretak som nevnt i [§ 1](for-2008-09-22-1080-forskrift-om-risikostyring-og-internkontroll.md) første ledd nr. 1, 4 og 5 skal ha internrevisjon. Det samme gjelder foretak som nevnt i [§ 1](for-2008-09-22-1080-forskrift-om-risikostyring-og-internkontroll.md) første ledd som i mer enn 12 måneder har hatt en samlet forvaltningskapital for egen og kunders regning på mer enn 10 milliarder kroner eller inngår i finanskonsern med samlet forvaltningskapital som overstiger dette.
+Foretak som nevnt i [§ 1 første ledd nr. 1](for-2008-09-22-1080-forskrift-om-risikostyring-og-internkontroll.md) skal ha internrevisjon. Det samme gjelder foretak som nevnt i [§ 1](for-2008-09-22-1080-forskrift-om-risikostyring-og-internkontroll.md) første ledd som i mer enn 12 måneder har hatt en samlet forvaltningskapital for egen og kunders regning på mer enn 10 milliarder kroner eller inngår i finanskonsern med samlet forvaltningskapital som overstiger dette.
 
 Leder av internrevisjonen skal tilsettes og avskjediges av styret, ha rett til å møte i styremøtene, samt avgi rapport om risikostyringen og internkontrollen minimum én gang pr. år. Styret skal godkjenne internrevisjonens ressurser og planer på årlig basis.
 
 Internrevisjonen skal gjennomføres i henhold til anerkjente standarder og løpende følge foretakets virksomhet.
 
-*Endret ved [forskrifter 9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 9 des 2016 nr. 1528](https://lovdata.no/forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](https://lovdata.no/forskrift/2022-06-22-1139) (i kraft 1 jan 2023), [18 des 2026 nr. 3087](for-2026-12-18-3087-forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav.md) (i kraft 1 jan 2027).*
 
 ### § 10. Uavhengig bekreftelse
 

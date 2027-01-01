@@ -6,11 +6,11 @@
 - **Hjemmel:** lov 27.03.2020 nr. 14/§2; lov 27.03.2020 nr. 14/§3; lov 27.03.2020 nr. 14/§4; lov 27.03.2020 nr. 14/§5; lov 27.03.2020 nr. 14/§6; lov 27.03.2020 nr. 14/§7; lov 27.03.2020 nr. 14/§8; lov 27.03.2020 nr. 14/§10
 - **Kunngjort:** 2020-03-27 18:20
 - **I kraft fra:** 2020-03-27
-- **Siste endring i kraft:** 2021-12-17
-- **Sist endret ved:** forskrift 17.12.2021 nr. 3645
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 2997 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2024-09-27 (departement).
-- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 27. mars 2020 med hjemmel i lov 27. mars 2020 nr. 14 om statlig garantiordning for lån til små og mellomstore bedrifter § 2, § 3, § 4, § 5, § 6, § 7, § 8 og § 10. Endret ved forskrifter 2 april 2020 nr. 566, 22 april 2020 nr. 833, 12 mai 2020 nr. 996, 26 mai 2020 nr. 1052, 16 sep 2020 nr. 1763, 25 sep 2020 nr. 1826, 1 okt 2020 nr. 1930, 27 okt 2020 nr. 2143, 12 nov 2020 nr. 2349, 20 nov 2020 nr. 2425, 14 des 2020 nr. 2758, 16 juni 2021 nr. 2043 (i kraft 18 juni 2021), 16 juni 2021 nr. 1961 (i kraft 1 juli 2021), 8 okt 2021 nr. 2962, 17 des 2021 nr. 3645. Endres ved forskrift 18 des 2026 nr. 2997 (i kraft 1 jan 2027). Rettelser: 16.12.2020 (tegnsetting i lister tilpasset universell utforming), 27.09.2024 (departement).
+- **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 27. mars 2020 med hjemmel i lov 27. mars 2020 nr. 14 om statlig garantiordning for lån til små og mellomstore bedrifter § 2, § 3, § 4, § 5, § 6, § 7, § 8 og § 10. Endret ved forskrifter 2 april 2020 nr. 566, 22 april 2020 nr. 833, 12 mai 2020 nr. 996, 26 mai 2020 nr. 1052, 16 sep 2020 nr. 1763, 25 sep 2020 nr. 1826, 1 okt 2020 nr. 1930, 27 okt 2020 nr. 2143, 12 nov 2020 nr. 2349, 20 nov 2020 nr. 2425, 14 des 2020 nr. 2758, 16 juni 2021 nr. 2043 (i kraft 18 juni 2021), 16 juni 2021 nr. 1961 (i kraft 1 juli 2021), 8 okt 2021 nr. 2962, 17 des 2021 nr. 3645, 18 des 2026 nr. 2997 (i kraft 1 jan 2027). Rettelser: 16.12.2020 (tegnsetting i lister tilpasset universell utforming), 27.09.2024 (departement).
 - **Kilde:** <https://lovdata.no/forskrift/2020-03-27-490>
 
 ## Kapittel 1. Formål, virkeområde og varighet
@@ -110,9 +110,9 @@ b. markedet for lån til alle bedrifter i Norge.
 
 Dekningen av 90 prosent av finansforetakets tap pro rata på hvert lån som nevnt i loven [§ 4](../lover/lov-2020-03-27-14-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore-bedrifter.md) første ledd første punktum, gjelder tap av hovedstol og renter og tap knyttet til omkostninger. Dekningen er begrenset til det maksimale garantibeløpet som er meldt inn etter [§ 20](for-2020-03-27-490-forskrift-til-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore-bedrifter.md), dog redusert forholdsmessig etter nedbetaling i samsvar med loven [§ 4](../lover/lov-2020-03-27-14-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore-bedrifter.md) første ledd annet punktum.
 
-Garantien dekker ikke forfalte, ikke betalte renter utover 90 dager eller renter som påløper etter at det er åpnet gjeldsforhandlinger, rekonstruksjon eller konkurs hos låntaker.
+Garantien dekker ikke forfalte, ikke betalte renter utover 90 dager eller renter som påløper etter at det er åpnet rekonstruksjon eller konkurs hos låntaker.
 
-*Endret ved [forskrift 27 okt 2020 nr. 2143](https://lovdata.no/forskrift/2020-10-27-2143). **Endres** ved forskrift [18 des 2026 nr. 2997](for-2026-12-18-2997-forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [27 okt 2020 nr. 2143](https://lovdata.no/forskrift/2020-10-27-2143), [18 des 2026 nr. 2997](for-2026-12-18-2997-forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-laan-til-smaa-og-mellomstore.md) (i kraft 1 jan 2027).*
 
 ### § 9. Forholdet til andre støtteordninger. Kumulering av støtte
 

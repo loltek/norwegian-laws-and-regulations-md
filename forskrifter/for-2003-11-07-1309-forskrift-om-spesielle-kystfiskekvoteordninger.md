@@ -9,10 +9,10 @@
 - **Publisert i:** I 2003 hefte 14
 - **Kunngjort:** 2003-11-07
 - **I kraft fra:** 2003-11-07, 2004-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 19.12.2025 nr. 2812 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3164 fra 2027-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 7. november 2003 med hjemmel i lov av 3. juni 1983 nr. 40 om saltvannsfiske m.v. § 5a. Fremmet av Fiskeridepartementet (nå Nærings- og fiskeridepartementet). Tilføyd hjemmel: Lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) § 14, lov 26. mars 1999 nr. 15 om retten til å delta i fiske og fangst (deltakerloven) § 21, § 28 og § 29, jf. forskrift 7. november 2003 nr. 1309 om spesielle kvoteordninger for kystfiskeflåten mv. § 13 første ledd og delegeringsvedtak 11. februar 2000 nr. 99. Endret ved forskrifter 16 april 2004 nr. 622, 15 okt 2004 nr. 1352, 6 jan 2006 nr. 10, 18 jan 2007 nr. 46, 30 mars 2007 nr. 391, 8 juni 2007 nr. 586, 24 aug 2007 nr. 1000, 14 des 2007 nr. 1432, 8 feb 2008 nr. 118, 3 sep 2010 nr. 1235, 14 juni 2013 nr. 644, 6 des 2013 nr. 1396, 28 feb 2014 nr. 268, 19 juni 2015 nr. 693, 17 juni 2016 nr. 677, 21 juni 2017 nr. 828, 29 mai 2020 nr. 1096, 27 nov 2020 nr. 2483, 28 okt 2022 nr. 1807 (i kraft 1 nov 2022), 20 des 2024 nr. 3473 (i kraft 1 jan 2025), 19 des 2025 nr. 2812 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 7. november 2003 med hjemmel i lov av 3. juni 1983 nr. 40 om saltvannsfiske m.v. § 5a. Fremmet av Fiskeridepartementet. Tilføyd hjemmel: Lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) § 14, lov 26. mars 1999 nr. 15 om retten til å delta i fiske og fangst (deltakerloven) § 21, § 28 og § 29, jf. forskrift 7. november 2003 nr. 1309 om spesielle kvoteordninger for kystfiskeflåten mv. § 13 første ledd og delegeringsvedtak 11. februar 2000 nr. 99. Endret ved forskrifter 16 april 2004 nr. 622, 15 okt 2004 nr. 1352, 6 jan 2006 nr. 10, 18 jan 2007 nr. 46, 30 mars 2007 nr. 391, 8 juni 2007 nr. 586, 24 aug 2007 nr. 1000, 14 des 2007 nr. 1432, 8 feb 2008 nr. 118, 3 sep 2010 nr. 1235, 14 juni 2013 nr. 644, 6 des 2013 nr. 1396, 28 feb 2014 nr. 268, 19 juni 2015 nr. 693, 17 juni 2016 nr. 677, 21 juni 2017 nr. 828, 29 mai 2020 nr. 1096, 27 nov 2020 nr. 2483, 28 okt 2022 nr. 1807 (i kraft 1 nov 2022), 20 des 2024 nr. 3473 (i kraft 1 jan 2025), 19 des 2025 nr. 2812 (i kraft 1 jan 2026), 18 des 2026 nr. 3164 (i kraft 1 jan 2027, endring endret ved forskrift 22 des 2026 nr. 3213).
 - **Kilde:** <https://lovdata.no/forskrift/2003-11-07-1309>
 
 ## Kap. 1 – Innledende bestemmelser
@@ -118,7 +118,7 @@ Det kan settes vilkår for tildeling av strukturkvote, når dette følger av alm
 
 Adgangen til å tildele strukturkvote etter [§ 7](for-2003-11-07-1309-forskrift-om-spesielle-kystfiskekvoteordninger.md) gjelder bare for fartøy med en hjemmelslengde for kvotetildeling mellom 11 og 27,99 meter. I kystnotfisket etter makrell er nedre grense likevel hjemmelslengde på 13 meter.
 
-Det eller de fartøy som tildeles strukturkvote og det fartøyet som tas ut av fiske, må begge eller alle enten ha en hjemmelslengde for kvotetildeling mellom 11 (13) og 14,99 meter, 15 og 20,99 meter eller mellom 21 og 27,99 meter, i det fiskeriet hvor det skal tildeles strukturkvote. Det kan gjøres unntak fra denne gruppeinndelingen dersom reguleringen av et fiskeri er basert på gruppeinndelinger ved andre størrelsesgrenser. Det kan også gjøres unntak fra denne gruppeinndelingen for fartøy som eies med mer enn 50% av samme person eller samme selskap, dersom samme person har hatt slik eierandel i fartøyene eller i selskapet/selskapene registrert i merkeregisteret siden før 28. mars 2003. Det kan også gjøres unntak fra den nedre grensen på hjemmelslengde 11 meter dersom fartøyet har hjemmelslengde mellom 10 og 11 meter og fartøyene har hatt samme eier(e) registrert i merkeregisteret siden før 16. mars 2007.
+Det eller de fartøy som tildeles strukturkvote og det fartøyet som tas ut av fiske, må begge eller alle enten ha en hjemmelslengde for kvotetildeling mellom 11 (13) og 14,99 meter, 15 og 20,99 meter eller mellom 21 og 27,99 meter, i det fiskeriet hvor det skal tildeles strukturkvote. Det kan gjøres unntak fra denne gruppeinndelingen dersom reguleringen av et fiskeri er basert på gruppeinndelinger ved andre størrelsesgrenser. Det kan også gjøres unntak fra denne gruppeinndelingen for fartøy som eies med mer enn 50 % av samme person eller samme selskap, dersom samme person har hatt slik eierandel i fartøyene eller i selskapet/selskapene registrert i merkeregisteret siden før 28. mars 2003.
 
 Når det gjelder kvote av torsk, hyse og sei må det eller de fartøy som tildeles strukturkvote og det fartøyet som tas ut av fiske, begge eller alle ha vært registrert i samme landsdel i minst 12 måneder før det kan tildeles strukturkvote. Nord-Norge (Finnmark, Troms og Nordland) og Sør-Norge (fra Trøndelag og sørover) regnes i denne sammenheng som hver sin landsdel. Unntak fra dette gjelder bare i de tilfeller som følger av [forskrift 8. desember 2015 nr. 1418](https://lovdata.no/forskrift/2015-12-08-1418) om adgang til å delta i kystfiskefartøygruppens fiske for 2016 [§ 45](https://lovdata.no/forskrift/2015-12-08-1418/§45), eller bestemmelser som kommer til erstatning for denne.
 
@@ -127,7 +127,7 @@ Det kan ikke tildeles strukturkvote dersom
 a. deltakeradgangen som oppgis er tildelt i rekrutteringsøyemed, og
 b. fartøyet som tildeles strukturkvote ikke er i samme eie som fartøyet som tas ut av fiske, og som deltakeradgangen oppgis fra.
 
-*Endret ved [forskrifter 8 juni 2007 nr. 586](https://lovdata.no/forskrift/2007-06-08-586), [14 des 2007 nr. 1432](https://lovdata.no/forskrift/2007-12-14-1432) (i kraft 1 jan 2008), [17 juni 2016 nr. 677](https://lovdata.no/forskrift/2016-06-17-677).*
+*Endret ved [forskrifter 8 juni 2007 nr. 586](https://lovdata.no/forskrift/2007-06-08-586), [14 des 2007 nr. 1432](https://lovdata.no/forskrift/2007-12-14-1432) (i kraft 1 jan 2008), [17 juni 2016 nr. 677](https://lovdata.no/forskrift/2016-06-17-677), [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
 
 ### § 10. Særlige regler for trålfiske etter reker sør for 62° N
 
@@ -164,6 +164,36 @@ Fartøy med hjemmelslengde for kvotetildeling mellom 11 og 14,99 meter kan ikke 
 Strukturkvote tildeles for fiske med det enkelte fartøy, men kan tildeles for fiske med annet eller flere andre fartøy etter reglene i forskriften her, eller for fiske med et erstatningsfartøy dersom fartøyet skiftes ut.
 
 *Endret ved [forskrifter 8 juni 2007 nr. 586](https://lovdata.no/forskrift/2007-06-08-586), [24 aug 2007 nr. 1000](https://lovdata.no/forskrift/2007-08-24-1000) (tidligere § 11), [14 juni 2013 nr. 644](https://lovdata.no/forskrift/2013-06-14-644), [21 juni 2017 nr. 828](https://lovdata.no/forskrift/2017-06-21-828) (i kraft 1 juli 2017).*
+
+## Kap. 3a – Strukturgevinst
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
+
+### § 12a. Fordeling av strukturgevinst
+
+Strukturgevinst som blir tilgjengelig når tidsbegrensede strukturkvoter utløper etter [§ 11](for-2003-11-07-1309-forskrift-om-spesielle-kystfiskekvoteordninger.md), skal uten ugrunnet opphold fordeles til den hjemmelslengdegruppen som strukturkvoten opprinnelig kom fra, og med full effekt på grunnkvoter og halv effekt til gjenværende strukturkvoter.
+
+Strukturgevinst som i 2027 eller senere blir tilgjengelig ved avkorting etter [§ 11](for-2003-11-07-1309-forskrift-om-spesielle-kystfiskekvoteordninger.md), skal innen utløpet av kalenderåret struktureringen skjer, fordeles til den hjemmelslengdegruppen som strukturkvoten kom fra, og med full effekt på grunnkvoter og halv effekt til gjenværende strukturkvoter.
+
+Det skal inntil videre ikke fordeles strukturgevinst til deltakeradganger som opprinnelig er tildelt i rekrutteringsøyemed, eller til strukturkvoter som er tildelt som følge av at deltakeradganger som opprinnelig er tildelt i rekrutteringsøyemed, er oppgitt.
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
+
+### § 12b. Tildeling av strukturgevinst
+
+Strukturgevinst tilknyttet det enkelte fartøys deltakeradgang (grunnkvote) eller strukturkvote kan ikke overdras.
+
+Slik strukturgevinst kan likevel tildeles i forbindelse med erstatningstildeling av deltakeradganger etter [§ 11a](for-2003-11-07-1309-forskrift-om-spesielle-kystfiskekvoteordninger.md) dersom den er tilknyttet grunnkvote eller strukturkvote som er omfattet av erstatningstildelingen, og i forbindelse med splitting av strukturkvote eller deler av strukturkvote etter [§ 11b](for-2003-11-07-1309-forskrift-om-spesielle-kystfiskekvoteordninger.md) dersom den er tilknyttet strukturkvoten.
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027).*
+
+### § 12c. Unntak fra bestemmelser om kvotetak for eierkonsentrasjon og kvotetak på fartøynivå
+
+Strukturgevinst som er fordelt etter § 12a skal ikke regnes med ved beregning av kvotetak på fartøynivå etter forskriften her. Strukturgevinst som er tilordnet grunnkvote, holdes utenfor grunnkvoten som kvotetaket beregnes på grunnlag av.
+
+Ved søknad om erstatningstildeling eller splitting kan fordelt strukturgevinst likevel medregnes ved vurderingen av om tildelingen er forenlig med bestemmelsene om kvotetak. Det samme gjelder ved søknad om tildeling av strukturkvote etter [§ 7](for-2003-11-07-1309-forskrift-om-spesielle-kystfiskekvoteordninger.md).
+
+*Tilføyd ved forskrift [18 des 2026 nr. 3164](https://lovdata.no/forskrift/2026-12-18-3164) (i kraft 1 jan 2027, endring endret ved forskrift [22 des 2026 nr. 3213](https://lovdata.no/forskrift/2026-12-22-3213)).*
 
 ## Kap. 4 – Vedtaksmyndighet og ikrafttredelse
 

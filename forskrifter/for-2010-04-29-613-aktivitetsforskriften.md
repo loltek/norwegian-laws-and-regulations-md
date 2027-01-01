@@ -9,12 +9,12 @@
 - **Publisert i:** I 2010 hefte 6
 - **Kunngjort:** 2010-05-04 15:20
 - **I kraft fra:** 2011-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 17.12.2025 nr. 2644 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3312 fra 2027-01-01
 - **Endrer:** forskrift 03.09.2001 nr. 1157
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2020-12-28 (tegnsetting i lister tilpasset universell utforming).
-- **Merknad:** Hjemmel: Fastsatt av Petroleumstilsynet 29. april 2010 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 10-18, lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-3, § 2-2, § 3-2, § 3-3, § 3-5, § 4-2, § 4-3, § 4-5, § 4-6 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Fastsatt av Klima- og forurensningsdirektoratet (nå Miljødirektoratet) 29. april 2010 med hjemmel i lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (Forurensningsloven) § 9, § 40 og § 42 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Fastsatt av Helsedirektoratet 29. april 2010 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 16 andre ledd og § 76 siste ledd, lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer § 1-2 tredje ledd og § 8-4 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Fastsatt av Mattilsynet 29. april 2010 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 16 og § 23 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Tilføyd hjemmel: Lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 4. Endret ved forskrifter 28 juni 2012 nr. 691, 20 des 2012 nr. 1356, 15 mars 2013 nr. 284, 23 des 2013 nr. 1693, 16 des 2014 nr. 1755, 18 des 2015 nr. 1849, 15 des 2016 nr. 1900, 18 des 2017 nr. 2375, 25 jan 2019 nr. 47, 18 des 2019 nr. 2109 (i kraft 1 jan 2020), 10 jan 2020 nr. 39, 16 des 2020 nr. 2947 (i kraft 1 jan 2021), 16 des 2021 nr. 3739 (i kraft 1 jan 2022), 19 des 2022 nr. 2443 (i kraft 1 jan 2023), 18 des 2023 nr. 2175 (i kraft 1 jan 2024), 18 des 2024 nr. 3263 (i kraft 1 jan 2025), 18 des 2024 nr. 3263 (i kraft 1 jan 2026), 17 des 2025 nr. 2644 (i kraft 1 jan 2026). Endres ved forskrift 18 des 2024 nr. 3263 (i kraft 1 jan 2028). Rettet 28.12.2020 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Petroleumstilsynet 29. april 2010 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 10-18, lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-3, § 2-2, § 3-2, § 3-3, § 3-5, § 4-2, § 4-3, § 4-5, § 4-6 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Fastsatt av Klima- og forurensningsdirektoratet (nå Miljødirektoratet) 29. april 2010 med hjemmel i lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (Forurensningsloven) § 9, § 40 og § 42 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Fastsatt av Helsedirektoratet 29. april 2010 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 16 andre ledd og § 76 siste ledd, lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer § 1-2 tredje ledd og § 8-4 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Fastsatt av Mattilsynet 29. april 2010 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 16 og § 23 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav c. Tilføyd hjemmel: Lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 4. Endret ved forskrifter 28 juni 2012 nr. 691, 20 des 2012 nr. 1356, 15 mars 2013 nr. 284, 23 des 2013 nr. 1693, 16 des 2014 nr. 1755, 18 des 2015 nr. 1849, 15 des 2016 nr. 1900, 18 des 2017 nr. 2375, 25 jan 2019 nr. 47, 18 des 2019 nr. 2109 (i kraft 1 jan 2020), 10 jan 2020 nr. 39, 16 des 2020 nr. 2947 (i kraft 1 jan 2021), 16 des 2021 nr. 3739 (i kraft 1 jan 2022), 19 des 2022 nr. 2443 (i kraft 1 jan 2023), 18 des 2023 nr. 2175 (i kraft 1 jan 2024), 18 des 2024 nr. 3263 (i kraft 1 jan 2025), 18 des 2024 nr. 3263 (i kraft 1 jan 2026), 17 des 2025 nr. 2644 (i kraft 1 jan 2026), 17 des 2026 nr. 3312 (i kraft 1 jan 2027). Endres ved forskrift 18 des 2024 nr. 3263 (i kraft 1 jan 2028). Rettet 28.12.2020 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2010-04-29-613>
 
 ## Kap. I. Innledende bestemmelser
@@ -55,13 +55,15 @@ Operatøren eller den som står for driften av en innretning, skal sikre at egen
 
 ### § 6. Kontroll med arbeidstakernes helse
 
-Arbeidsgiveren skal sikre at arbeidstakerne gis tilbud om regelmessig helsekontroll for å avdekke langtidsvirkninger av arbeidsmiljøfaktorer.
+Arbeidsgiveren skal sikre at arbeidstakerne gis tilbud om regelmessig egnet helseundersøkelse for å avdekke langtidsvirkninger av arbeidsmiljøfaktorer.
 
 Arbeidstakere som har gjennomgått biologiske undersøkelser, skal ha tilgang til resultatene som angår i hvilken grad vedkommende har vært utsatt for helsefarlige faktorer.
 
-Arbeidsgiveren skal også sikre at arbeidstakerne gis tilbud om helsekontroll før de settes til arbeid som kan innebære særskilt helserisiko, slik at forebyggende tiltak kan settes i verk.
+Arbeidsgiveren skal også sikre at arbeidstakerne gis tilbud om egnet helseundersøkelse før de settes til arbeid som kan innebære særskilt helserisiko, slik at forebyggende tiltak kan settes i verk.
 
-Arbeidstakere som har vært utsatt for helseskadelig eksponering i sitt arbeid, skal gis tilbud om særskilt helsekontroll dersom de fortsatt er ansatt, slik at eventuelle korrigerende tiltak kan settes i verk.
+Arbeidstakere som har vært utsatt for helseskadelig eksponering i sitt arbeid, skal gis tilbud om egnet helseundersøkelse dersom de fortsatt er ansatt, slik at eventuelle korrigerende tiltak kan settes i verk.
+
+*Endret ved forskrift [17 des 2026 nr. 3312](https://lovdata.no/forskrift/2026-12-17-3312) (i kraft 1 jan 2027).*
 
 ### § 7. Registrering av arbeidstid
 
@@ -450,7 +452,7 @@ Operatøren skal overvåke det ytre miljøet, jf. [rammeforskriften § 48](for-2
 
 Overvåkingen skal tilpasses den risiko for forurensning som foreligger, kunne påvise og kartlegge forurensninger av det ytre miljøet, og angi trender i utviklingen av miljøtilstanden.
 
-Miljøovervåkingen av forurensning fra regulære utslipp skal omfatte både bunnhabitater (sedimentene, bløt- og hardbunnsfauna) og vannsøylen, og skal gjennomføres og rapporteres som beskrevet i Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300).
+Miljøovervåkingen av forurensning fra regulære utslipp skal omfatte både bunnhabitater (sedimentene, bløt- og hardbunnsfauna) og vannsøylen, og skal gjennomføres og rapporteres som beskrevet i Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300), sist revidert 25. august 2026.
 
 Operatørene skal samarbeide om overvåking.
 
@@ -460,7 +462,7 @@ Operatørene skal, som et ledd i miljøovervåkingen, bidra til å utvikle nye m
 
 Miljødirektoratet og Direktoratet for strålevern og atomsikkerhet kan i særlige tilfeller stille ytterligere krav til overvåking utover de til enhver tid gjeldende retningslinjer.
 
-*Endret ved [forskrifter 20 des 2012 nr. 1356](https://lovdata.no/forskrift/2012-12-20-1356) (i kraft 1 jan 2013), [15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [16 des 2014 nr. 1755](https://lovdata.no/forskrift/2014-12-16-1755) (i kraft 1 jan 2015), [18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [18 des 2017 nr. 2375](https://lovdata.no/forskrift/2017-12-18-2375) (i kraft 1 jan 2018), [25 jan 2019 nr. 47](https://lovdata.no/forskrift/2019-01-25-47) (i kraft 1 feb 2019).*
+*Endret ved [forskrifter 20 des 2012 nr. 1356](https://lovdata.no/forskrift/2012-12-20-1356) (i kraft 1 jan 2013), [15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [16 des 2014 nr. 1755](https://lovdata.no/forskrift/2014-12-16-1755) (i kraft 1 jan 2015), [18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [18 des 2017 nr. 2375](https://lovdata.no/forskrift/2017-12-18-2375) (i kraft 1 jan 2018), [25 jan 2019 nr. 47](https://lovdata.no/forskrift/2019-01-25-47) (i kraft 1 feb 2019), [17 des 2026 nr. 3312](https://lovdata.no/forskrift/2026-12-17-3312) (i kraft 1 jan 2027).*
 
 ### § 53. Grunnlagsundersøkelser
 
@@ -470,13 +472,13 @@ a. før leteboring i nye og tidligere ikke undersøkte leteområder,
 b. før leteboring i områder der det er påvist sårbare miljøverdier (arter og habitater), eller der det er sannsynlig at slike forekommer,
 c. før produksjonsboring.
 
-Grunnlagsundersøkelser av sedimentene og aktuelle faunaelementer på havbunnen skal utføres og rapporteres i henhold til Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300). En grunnlagsundersøkelse gjelder i seks år, med mindre Miljødirektoratet fastsetter en annen varighet.
+Grunnlagsundersøkelser av sedimentene og aktuelle faunaelementer på havbunnen skal utføres og rapporteres i henhold til Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300), sist revidert 25. august 2026. En grunnlagsundersøkelse gjelder i seks år, med mindre Miljødirektoratet fastsetter en annen varighet.
 
 *Endret ved [forskrifter 16 des 2014 nr. 1755](https://lovdata.no/forskrift/2014-12-16-1755) (i kraft 1 jan 2015), [18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016).*
 
 ### § 54. Miljøovervåking av bunnhabitater
 
-Planer for miljøovervåking av bunnhabitater (sedimenter, bløt- og hardbunnsfauna) skal utarbeides i henhold til Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300).
+Planer for miljøovervåking av bunnhabitater (sedimenter, bløt- og hardbunnsfauna) skal utarbeides i henhold til Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300), sist revidert 25. august 2026.
 
 Undersøkelser i den enkelte regionen skal etter regelen gjennomføres hvert tredje år. Undersøkelsene alternerer mellom regionene. Omfanget av overvåkingen skal relateres til sokkelaktiviteten i de enkelte regionene. Overvåking av ny aktivitet kommer i tillegg til, og skal tilpasses, eksisterende overvåking.
 
@@ -484,21 +486,21 @@ Prøvene fra de regionale og de feltspesifikke stasjonene skal tas i løpet av s
 
 Undersøkelser skal gi informasjon om både den vertikale og den horisontale utbredelsen av relevante parametre.
 
-Miljødirektoratet og Direktoratet for strålevern og atomsikkerhet kan i særlige tilfeller gi pålegg om andre typer miljøundersøkelser, og undersøkelser i andre deler av influensområdet, enn de som er beskrevet i [Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300)](https://www.miljodirektoratet.no/globalassets/publikasjoner/m300/m300.pdf).
+Miljødirektoratet og Direktoratet for strålevern og atomsikkerhet kan i særlige tilfeller gi pålegg om andre typer miljøundersøkelser, og undersøkelser i andre deler av influensområdet, enn de som er beskrevet i Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300), sist revidert 25. august 2026
 
-*Endret ved [forskrifter 20 des 2012 nr. 1356](https://lovdata.no/forskrift/2012-12-20-1356) (i kraft 1 jan 2013), [15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [16 des 2014 nr. 1755](https://lovdata.no/forskrift/2014-12-16-1755) (i kraft 1 jan 2015), [18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [19 des 2022 nr. 2443](https://lovdata.no/forskrift/2022-12-19-2443) (i kraft 1 jan 2023).*
+*Endret ved [forskrifter 20 des 2012 nr. 1356](https://lovdata.no/forskrift/2012-12-20-1356) (i kraft 1 jan 2013), [15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [16 des 2014 nr. 1755](https://lovdata.no/forskrift/2014-12-16-1755) (i kraft 1 jan 2015), [18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [19 des 2022 nr. 2443](https://lovdata.no/forskrift/2022-12-19-2443) (i kraft 1 jan 2023), [17 des 2026 nr. 3312](https://lovdata.no/forskrift/2026-12-17-3312) (i kraft 1 jan 2027).*
 
 ### § 55. Miljøovervåking av vannsøylen
 
-Planer for miljøovervåking av vannsøylen skal utarbeides i henhold til Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300).
+Planer for miljøovervåking av vannsøylen skal utarbeides i henhold til M-300 Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs, sist revidert 25. august 2026.
 
 Vannsøyleovervåkingen skal bestå av undersøkelser i felt. Undersøkelsen i felt skal som et minimum gjelde fisk og blåskjell, og skal gjennomføres hvert tredje år. Overvåkingen skal dokumentere hvorvidt marine organismer fra norske havområder er påvirket av forurensning fra petroleumsvirksomheten.
 
 Perioden mellom to feltundersøkelser skal brukes til videreutvikling og kvalifisering av metodikk for framtidig vannsøyleovervåking.
 
-Miljødirektoratet og Direktoratet for strålevern og atomsikkerhet kan i særlige tilfeller gi pålegg om andre typer miljøundersøkelser, og undersøkelser i andre deler av influensområdet, enn de som er beskrevet i [Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300)](https://www.miljodirektoratet.no/globalassets/publikasjoner/m300/m300.pdf).
+Miljødirektoratet og Direktoratet for strålevern og atomsikkerhet kan i særlige tilfeller gi pålegg om andre typer miljøundersøkelser, og undersøkelser i andre deler av influensområdet, enn de som er beskrevet i Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300), sist revidert 25. august 2026.
 
-*Endret ved [forskrifter 15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [16 des 2014 nr. 1755](https://lovdata.no/forskrift/2014-12-16-1755) (i kraft 1 jan 2015), [18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [19 des 2022 nr. 2443](https://lovdata.no/forskrift/2022-12-19-2443) (i kraft 1 jan 2023).*
+*Endret ved [forskrifter 15 mars 2013 nr. 284](https://lovdata.no/forskrift/2013-03-15-284) (i kraft 1 juli 2013), [16 des 2014 nr. 1755](https://lovdata.no/forskrift/2014-12-16-1755) (i kraft 1 jan 2015), [18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [19 des 2022 nr. 2443](https://lovdata.no/forskrift/2022-12-19-2443) (i kraft 1 jan 2023), [17 des 2026 nr. 3312](https://lovdata.no/forskrift/2026-12-17-3312) (i kraft 1 jan 2027).*
 
 ### § 56. Oppfølging av overvåkingsresultater
 
@@ -900,7 +902,7 @@ Kravene til måling og bestemmelse av CO-utslipp i denne paragrafen skal være o
 
 ### § 71. Injeksjon av produsert vann og annet flytende eller fast materiale til undersjøisk geologisk formasjon
 
-Operatøren må ha tillatelse etter [forurensningsloven kapittel 3](../lover/lov-1981-03-13-6-forurensningsloven.md) til injeksjon av produsert vann og annet fast eller flytende materiale, herunder drenasjevann og annet oljeholdig vann, borekaks med vedheng av borevæsker og formasjonsolje og brønnstrømmer fra brønnopprenskninger og brønnoppstarter, til undersjøiske geologiske formasjoner for endelig deponering.
+Operatøren må ha tillatelse etter [forurensningsloven kapittel 3](../lover/lov-1981-03-13-6-forurensningsloven.md) til injeksjon til undersjøiske geologiske formasjoner for endelig deponering av produsert vann og annet fast eller flytende materiale, herunder drenasjevann og annet oljeholdig vann, borekaks med vedheng av borevæsker og formasjonsolje og brønnstrømmer fra brønnopprenskninger og brønnoppstarter.
 
 For injeksjon som nevnt i første ledd, gjelder følgende:
 
@@ -910,7 +912,7 @@ c. Operatøren skal ha oversikt over hva som injiseres og i hvilke mengder.
 d. Operatøren skal overvåke injeksjonen slik at avvik i injeksjonsforløpet som medfører risiko for lekkasje til sjøbunn oppdages så raskt som mulig, jf. [aktivitetsforskriften § 57](for-2010-04-29-613-aktivitetsforskriften.md), slik at nødvendige tiltak kan iverksettes.
 e. Det er ikke tillatt å blande annet avfall eller materiale inn i volumene som injiseres enn det som følger av tillatelsen.
 
-*Endret ved forskrifter [16 des 2020 nr. 2947](https://lovdata.no/forskrift/2020-12-16-2947) (i kraft 1 jan 2021), [18 des 2023 nr. 2175](https://lovdata.no/forskrift/2023-12-18-2175) (i kraft 1 jan 2024).*
+*Endret ved forskrifter [16 des 2020 nr. 2947](https://lovdata.no/forskrift/2020-12-16-2947) (i kraft 1 jan 2021), [18 des 2023 nr. 2175](https://lovdata.no/forskrift/2023-12-18-2175) (i kraft 1 jan 2024), [17 des 2026 nr. 3312](https://lovdata.no/forskrift/2026-12-17-3312) (i kraft 1 jan 2027).*
 
 ## Kap. XII. Avfall mv.
 
@@ -1128,9 +1130,7 @@ Den ansvarlige skal peke ut en ansvarshavende for de elektriske anleggene.
 
 ### § 92. Løfteoperasjoner
 
-Løfteoperasjoner skal klareres, ledes og utføres på en forsvarlig måte, jf. [kapittel VII](for-2010-04-29-613-aktivitetsforskriften.md).
-
-Det skal sikres at personell ikke kommer under hengende last.
+Løfteoperasjoner skal klareres, ledes og utføres på en forsvarlig måte, jf. [kapittel VII](for-2010-04-29-613-aktivitetsforskriften.md). Det skal sikres at personell ikke kommer under hengende last.
 
 Alle som deltar i løfteoperasjoner, skal ha radio til å kommunisere med, og radioen skal brukes så sant ikke alle involverte kan kommunisere klart med hverandre ved direkte tale. Den ansvarlige skal sikre at all kommunikasjon foregår på en klar og entydig måte og uten forstyrrelser.
 
@@ -1140,7 +1140,7 @@ Den ansvarlige skal sikre at rollen som operasjonelt ansvarlig for materialhånd
 
 Den ansvarlige skal også sikre at innretningens ledelse godkjenner løfteoperasjoner med personellforflytting enkeltvis, dersom offshorekraner blir brukt til slike løfteoperasjoner.
 
-*Endret ved [forskrifter 18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [18 des 2017 nr. 2375](https://lovdata.no/forskrift/2017-12-18-2375) (i kraft 1 jan 2018), [19 des 2022 nr. 2443](https://lovdata.no/forskrift/2022-12-19-2443) (i kraft 1 jan 2023).*
+*Endret ved [forskrifter 18 des 2015 nr. 1849](https://lovdata.no/forskrift/2015-12-18-1849) (i kraft 1 jan 2016), [18 des 2017 nr. 2375](https://lovdata.no/forskrift/2017-12-18-2375) (i kraft 1 jan 2018), [19 des 2022 nr. 2443](https://lovdata.no/forskrift/2022-12-19-2443) (i kraft 1 jan 2023), [17 des 2026 nr. 3312](https://lovdata.no/forskrift/2026-12-17-3312) (i kraft 1 jan 2027).*
 
 ## Kap. XIX. Bemannede undervannsoperasjoner
 

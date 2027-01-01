@@ -3,11 +3,13 @@
 - **Datokode:** FOR-2025-12-10-2852
 - **DokumentID:** SF/forskrift/2025-12-10-2852
 - **Departement:** Nærings- og fiskeridepartementet
-- **Etat:** Maritim politikk og kystutvikling
+- **Etat:** Avdeling for maritim politikk og kystutvikling
 - **Hjemmel:** lov 16.02.2007 nr. 9/§48; lov 26.06.1998 nr. 47/§26b; forskrift 27.11.1998 nr. 1095; forskrift 31.05.2007 nr. 591
 - **Kunngjort:** 2025-12-23 13:55
 - **I kraft fra:** 2026-01-01
-- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 10. desember 2025 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 48 og lov 26. juni 1998 nr. 47 om fritids- og småbåter (småbåtloven) § 26b, jf. delegeringsvedtak 27. november 1998 nr. 1095 og delegeringsvedtak 31. mai 2007 nr. 591.
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 19.12.2026 nr. 3165 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 10. desember 2025 med hjemmel i lov 16. februar 2007 nr. 9 om skipssikkerhet (skipssikkerhetsloven) § 48 og lov 26. juni 1998 nr. 47 om fritids- og småbåter (småbåtloven) § 26b, jf. delegeringsvedtak 27. november 1998 nr. 1095 og delegeringsvedtak 31. mai 2007 nr. 591. Endret ved forskrift 19 des 2026 nr. 3165 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-12-10-2852>
 
 ## § 1. Virkeområde
@@ -32,23 +34,27 @@ Gebyr for søknad om:
 
 | *Sertifikattype* | *Pris NOK* |
 | --- | --- |
-| ROC/GOC-sertifikat | 1059 |
-| Utstedelse av SRC/LRC-sertifikat | 706 |
-| Påtegning – ROC/GOC | 1059 |
-| Fornyelse – ROC/GOC | 1059 |
+| ROC/GOC-sertifikat | 1 091 |
+| Utstedelse av SRC/LRC-sertifikat | 728 |
+| Påtegning – ROC/GOC | 1 091 |
+| Fornyelse – ROC/GOC | 1 091 |
+
+*Endret ved forskrift [19 des 2026 nr. 3165](https://lovdata.no/forskrift/2026-12-19-3165) (i kraft 1 jan 2027).*
 
 ## § 4. Gebyrsatser for utstedelse av lisenser
 
-Årlig gebyr for lisens til skipsradio:
+Årlig lisensavgift for radioutstyr:
 
 | *Lisenstype* | *Pris NOK* |
 | --- | --- |
-| Grunnlisens VHF og AIS | 200 |
-| Utvidet lisens (A1, A2, A3 og A4) | 500 |
+| Grunnlisens VHF og AIS | 206 |
+| Utvidet lisens (A1, A2, A3 og A4) | 515 |
 
 Den som er registrert som innehaver av lisens 1. januar er ansvarlig for betaling av gebyr.
 
 Gebyret for en lisens er det samme uavhengig av når på året det søkes om lisens til skipsradio. Gebyr tilbakebetales ikke om radiolisensen avsluttes i løpet av året. Lisens må sies opp før 31. desember for å unngå gebyr for det neste året.
+
+*Endret ved forskrift [19 des 2026 nr. 3165](https://lovdata.no/forskrift/2026-12-19-3165) (i kraft 1 jan 2027).*
 
 ## § 5. Uteblitt betaling
 

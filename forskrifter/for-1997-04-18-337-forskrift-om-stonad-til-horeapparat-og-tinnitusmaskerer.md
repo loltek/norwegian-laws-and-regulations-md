@@ -7,11 +7,11 @@
 - **Hjemmel:** lov 28.02.1997 nr. 19/§10-7
 - **Publisert i:** I 1997 759
 - **I kraft fra:** 1997-05-01
-- **Siste endring i kraft:** 2018-10-02
-- **Sist endret ved:** forskrift 02.10.2018 nr. 1536
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.09.2026 nr. 2199 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2011-05-16 (overskrift § 7 og innhold § 10)
-- **Merknad:** Hjemmel: Fastsatt av Sosial- og helsedepartementet 18. april 1997 med hjemmel i lov av 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 10-7 sjette ledd. Endret ved forskrifter 9 jan 1998 nr. 24, 22 des 1998 nr. 1435, 3 feb 1999 nr. 192, 8 jan 2001 nr. 17, 3 juni 2002 nr. 512, 11 des 2003 nr. 1491, 14 juni 2004 nr. 891, 18 juni 2004 nr. 908, 23 des 2004 nr. 1813, 10 jan 2006 nr. 20, 30 juni 2006 nr. 790, 22 des 2006 nr. 1601, 4 jan 2008 nr. 23, 8 des 2008 nr. 1286, 2 mai 2011 nr. 433, 22 des 2011 nr. 1486, 17 des 2012 nr. 1274, 19 des 2013 nr. 1644, 10 jan 2014 nr. 13, 18 des 2016 nr. 1822, 20 des 2017 nr. 2328, 2 okt 2018 nr. 1536. Endres ved forskrift 21 sep 2026 nr. 2199 (i kraft 1 jan 2027). Rettelser: 10.08.2004 (§ 2), 16.05.2011 (overskrift § 7 og innhold § 10).
+- **Merknad:** Hjemmel: Fastsatt av Sosial- og helsedepartementet 18. april 1997 med hjemmel i lov av 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 10-7 sjette ledd. Endret ved forskrifter 9 jan 1998 nr. 24, 22 des 1998 nr. 1435, 3 feb 1999 nr. 192, 8 jan 2001 nr. 17, 3 juni 2002 nr. 512, 11 des 2003 nr. 1491, 14 juni 2004 nr. 891, 18 juni 2004 nr. 908, 23 des 2004 nr. 1813, 10 jan 2006 nr. 20, 30 juni 2006 nr. 790, 22 des 2006 nr. 1601, 4 jan 2008 nr. 23, 8 des 2008 nr. 1286, 2 mai 2011 nr. 433, 22 des 2011 nr. 1486, 17 des 2012 nr. 1274, 19 des 2013 nr. 1644, 10 jan 2014 nr. 13, 18 des 2016 nr. 1822, 20 des 2017 nr. 2328, 2 okt 2018 nr. 1536, 21 sep 2026 nr. 2199 (i kraft 1 jan 2027). Rettelser: 10.08.2004 (§ 2), 16.05.2011 (overskrift § 7 og innhold § 10).
 - **Kilde:** <https://lovdata.no/forskrift/1997-04-18-337>
 
 ## I Høreapparat
@@ -54,11 +54,11 @@ Utgifter til reparasjon av skader som skyldes skjødesløs behandling dekkes ikk
 
 ### § 4. Søknad om stønad til høreapparat
 
-1. Det er et vilkår for å få stønad til høreapparat og ørepropp at det foreligger søknad om stønad fra hørselssentral eller fra avtalespesialist som fyller de krav og vilkår som er nevnt i [§ 5](for-1997-04-18-337-forskrift-om-stonad-til-horeapparat-og-tinnitusmaskerer.md). Avtalespesialisten må ha skriftlig avtale med det regionale helseforetaket om å formidle og tilpasse høreapparat og tinnitusmaskerer. Søknad om stønad skrives på blankett fastsatt av Arbeids- og velferdsdirektoratet. Søknad om stønad sendes Arbeids- og velferdsetaten etter forutgående undersøkelse av den hørselshemmede og tilpasning av høreapparatet.
+1. Det er et vilkår for å få stønad til høreapparat og ørepropp at det foreligger søknad som er begrunnet av hørselssentral, avtalespesialist eller audiograf ansatt hos en avtalespesialist. Søknad kan også begrunnes av private virksomheter som har avtale med det regionale helseforetaket om å formidle og tilpasse høreapparat og tinnitusmaskerer. Avtalespesialisten må ha skriftlig avtale med det regionale helseforetaket om å formidle og tilpasse høreapparat og tinnitusmaskerer. Søknad om stønad skrives på blankett fastsatt av Arbeids- og velferdsdirektoratet. Søknad om stønad sendes Arbeids- og velferdsetaten etter forutgående undersøkelse av den hørselshemmede og tilpasning av høreapparatet.
 2. Det kan bare gis stønad til høreapparat som omfattes av leverings- og prisavtale som nevnt i [§ 6](for-1997-04-18-337-forskrift-om-stonad-til-horeapparat-og-tinnitusmaskerer.md). Unntaksvis kan det søkes om dispensasjon til å anskaffe en ny apparattype som det ikke er inngått avtale om, når dette er helt nødvendig for å oppnå et ønskelig resultat.
 3. En avtalespesialist, lege eller andre profesjonsutøvere i høreapparatformidlingen kan ikke formidle høreapparat som er levert av et firma som avtalespesialisten, legen eller profesjonsutøveren eller noen av deres nærmeste pårørende har økonomiske interesser i.
 
-*Endret ved [forskrifter 3 juni 2002 nr. 512](https://lovdata.no/forskrift/2002-06-03-512), [30 juni 2006 nr. 790](https://lovdata.no/forskrift/2006-06-30-790) (i kraft 1 juli 2006, se endringsforskriften for overgangsregel), [2 mai 2011 nr. 433](https://lovdata.no/forskrift/2011-05-02-433). **Endres** ved forskrift [21 sep 2026 nr. 2199](for-2026-09-21-2199-forskrift-om-endring-i-forskrift-om-stonad-til-horeapparat-og-tinnitusmaskerer.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 3 juni 2002 nr. 512](https://lovdata.no/forskrift/2002-06-03-512), [30 juni 2006 nr. 790](https://lovdata.no/forskrift/2006-06-30-790) (i kraft 1 juli 2006, se endringsforskriften for overgangsregel), [2 mai 2011 nr. 433](https://lovdata.no/forskrift/2011-05-02-433), [21 sep 2026 nr. 2199](for-2026-09-21-2199-forskrift-om-endring-i-forskrift-om-stonad-til-horeapparat-og-tinnitusmaskerer.md) (i kraft 1 jan 2027).*
 
 ### § 5. Undersøkelse og tilpasning
 

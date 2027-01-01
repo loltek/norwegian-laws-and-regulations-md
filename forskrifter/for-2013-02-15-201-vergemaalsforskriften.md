@@ -9,11 +9,11 @@
 - **Publisert i:** I 2013 hefte 3
 - **Kunngjort:** 2013-02-22 14:20
 - **I kraft fra:** 2013-02-15, 2013-07-01
-- **Siste endring i kraft:** 2025-01-01
-- **Sist endret ved:** forskrift 18.12.2024 nr. 3314 fra 2025-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 18.12.2026 nr. 3098 fra 2027-01-01
 - **Endrer:** forskrift 27.06.1975 nr. 9516; forskrift 27.06.1975 nr. 9517; forskrift 14.12.1990 nr. 989; forskrift 29.06.1993 nr. 577; forskrift 08.02.2000 nr. 118; forskrift 08.02.2000 nr. 119
 - **Gjelder for:** Norge, Svalbard
-- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 15. februar 2013 med hjemmel i lov 26. mars 2010 nr. 9 om vergemål (vergemålsloven) § 3, § 5, § 6, § 7, § 26, § 30, § 39, § 49, § 51, § 53, § 54, § 56, § 57, § 59, § 76, § 84, § 97 og § 101, jf. delegeringsvedtak 26. oktober 2012 nr. 999 og delegeringsvedtak 5. april 2013 nr. 339, lov 14. juni 2019 nr. 21 om arv og dødsboskifte (arveloven) § 96 og lov 18. desember 2020 nr. 146 om finansavtaler (finansavtaleloven) § 3-4, jf. delegeringsvedtak 2. september 2022 nr. 1529. Endret ved forskrifter 4 juni 2013 nr. 580, 19 juni 2015 nr. 673, 14 des 2020 nr. 2943 (i kraft 1 jan 2021), 12 mai 2021 nr. 1711 (i kraft 1 juni 2021), 12 mai 2021 nr. 1711 (i kraft 1 juli 2021), 19 sep 2022 nr. 1663, 13 april 2023 nr. 499, 18 jan 2024 nr. 85 (bl.a hjemmel), 18 des 2024 nr. 3314 (i kraft 1 jan 2025).
+- **Merknad:** Hjemmel: Fastsatt av Justis- og beredskapsdepartementet 15. februar 2013 med hjemmel i lov 26. mars 2010 nr. 9 om vergemål (vergemålsloven) § 3, § 5, § 6, § 7, § 26, § 30, § 39, § 49, § 51, § 53, § 54, § 56, § 57, § 59, § 76, § 84, § 97 og § 101, jf. delegeringsvedtak 26. oktober 2012 nr. 999 og delegeringsvedtak 5. april 2013 nr. 339, lov 14. juni 2019 nr. 21 om arv og dødsboskifte (arveloven) § 96 og lov 18. desember 2020 nr. 146 om finansavtaler (finansavtaleloven) § 3-4, jf. delegeringsvedtak 2. september 2022 nr. 1529. Endret ved forskrifter 4 juni 2013 nr. 580, 19 juni 2015 nr. 673, 14 des 2020 nr. 2943 (i kraft 1 jan 2021), 12 mai 2021 nr. 1711 (i kraft 1 juni 2021), 12 mai 2021 nr. 1711 (i kraft 1 juli 2021), 19 sep 2022 nr. 1663, 13 april 2023 nr. 499, 18 jan 2024 nr. 85 (bl.a hjemmel), 18 des 2024 nr. 3314 (i kraft 1 jan 2025), 18 des 2026 nr. 3098 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2013-02-15-201>
 
 ## Kapittel 1. Vergemålsmyndigheten
@@ -146,11 +146,11 @@ I politiattesten for oppnevnte verger skal det anmerkes om personen er siktet, t
 
 Innenfor rammene av lov, forskrift, vedtak eller instruks inngår statsforvalteren en avtale med vergen om de nærmere forhold knyttet til vergeoppdraget.
 
-For vergeoppdraget ytes det etter søknad en fast årlig godtgjøring på kr 5 000 til alminnelige verger og kr 10 000 til faste verger. Dersom statsforvalteren kommer til at vergeoppdraget er særskilt krevende, ytes det i stedet en fast årlig godtgjøring på kr 7 500 til alminnelige verger og kr 15 000 til faste verger.
+For vergeoppdraget ytes det etter søknad en fast årlig godtgjøring på kr 5 185 til alminnelige verger og kr 10 370 til faste verger. Dersom statsforvalteren kommer til at vergeoppdraget er særskilt krevende, ytes det i stedet en fast årlig godtgjøring på kr 7 778 til alminnelige verger og kr 15 555 til faste verger.
 
-Dersom omfanget av oppdraget tilsier det, kan det unntaksvis gis godtgjøring time for time etter en timesats på inntil kr 200 for alminnelige verger og inntil kr 400 for faste verger. Advokater som oppnevnes som verge, lønnes etter den offentlige salærsats, jf. [forskrift 3. desember 1997 nr. 1441 om salær fra det offentlige til advokater m.v. § 2](for-1997-12-03-1441-salaerforskriften.md). Vergen må godtgjøre at en fast årlig sats ikke gir en rimelig dekning, og dokumentere timeforbruk for vergearbeidet. Statsforvalteren bør i det enkelte tilfelle sette en grense for hvor mange timer som kan brukes til oppdraget.
+Dersom omfanget av oppdraget tilsier det, kan det unntaksvis gis godtgjøring time for time etter en timesats på inntil kr 207 for alminnelige verger og inntil kr 415 for faste verger. Advokater som oppnevnes som verge, lønnes etter den offentlige salærsats, jf. [forskrift 3. desember 1997 nr. 1441 om salær fra det offentlige til advokater m.v. § 2](for-1997-12-03-1441-salaerforskriften.md). Vergen må godtgjøre at en fast årlig sats ikke gir en rimelig dekning, og dokumentere timeforbruk for vergearbeidet. Statsforvalteren bør i det enkelte tilfelle sette en grense for hvor mange timer som kan brukes til oppdraget.
 
-*Endret ved forskrifter [12 mai 2021 nr. 1711](https://lovdata.no/forskrift/2021-05-12-1711) (i kraft 1 juni 2021), [18 des 2024 nr. 3314](https://lovdata.no/forskrift/2024-12-18-3314) (i kraft 1 jan 2025).*
+*Endret ved forskrifter [12 mai 2021 nr. 1711](https://lovdata.no/forskrift/2021-05-12-1711) (i kraft 1 juni 2021), [18 des 2024 nr. 3314](https://lovdata.no/forskrift/2024-12-18-3314) (i kraft 1 jan 2025), [18 des 2026 nr. 3098](https://lovdata.no/forskrift/2026-12-18-3098) (i kraft 1 jan 2027).*
 
 ### § 17. Godtgjøring til nærstående
 

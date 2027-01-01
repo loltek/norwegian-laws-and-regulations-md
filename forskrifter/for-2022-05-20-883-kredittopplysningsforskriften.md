@@ -8,7 +8,9 @@
 - **Hjemmel:** lov 20.12.2019 nr. 109/§2; lov 20.12.2019 nr. 109/§29
 - **Kunngjort:** 2022-05-20 15:15
 - **I kraft fra:** 2022-07-01
-- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 20. mai 2022 med hjemmel i lov 20. desember 2019 nr. 109 om behandling av opplysninger i kredittopplysningsvirksomhet (kredittopplysningsloven) § 2 og § 29. Fremmet av Barne- og familiedepartementet. Endres ved forskrift 13 nov 2026 nr. 2342 (i kraft 1 jan 2027).
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 13.11.2026 nr. 2342 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt ved kgl.res. 20. mai 2022 med hjemmel i lov 20. desember 2019 nr. 109 om behandling av opplysninger i kredittopplysningsvirksomhet (kredittopplysningsloven) § 2 og § 29. Fremmet av Barne- og familiedepartementet. Endret ved forskrift 13 nov 2026 nr. 2342 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2022-05-20-883>
 
 ## § 1. Svalbard og Jan Mayen
@@ -41,7 +43,7 @@ c. skattefastsetting
 d. rettskraftige dommer
 e. opplysninger om utleggstrekk, jf. [tvangsfullbyrdelsesloven § 7-21](../lover/lov-1992-06-26-86-tvangsfullbyrdelsesloven.md), samt opplysninger om «intet til utlegg», jf. [tvangsfullbyrdelsesloven § 7-25](../lover/lov-1992-06-26-86-tvangsfullbyrdelsesloven.md) og [§ 7-29](../lover/lov-1992-06-26-86-tvangsfullbyrdelsesloven.md)
 f. registrert gjeldsordning, jf. [gjeldsordningsloven § 7-1](../lover/lov-1992-07-17-99-gjeldsordningsloven.md)
-g. konkurs- og akkordopplysninger
+g. opplysninger om konkurs, rekonstruksjonsforhandling og gjeldsforhandling etter [konkursloven](../lover/lov-1984-06-08-58-konkursloven.md)
 h. konkurskarantene
 i. næringsinteresser
 j. åpning av gjeldsforhandling, jf. [gjeldsordningsloven § 7-1](../lover/lov-1992-07-17-99-gjeldsordningsloven.md)
@@ -55,7 +57,7 @@ b. kredittscore
 c. frivillig registrering av sperre mot kredittvurdering
 d. kredittrating av enkeltpersonforetak.
 
-***Endres** ved forskrift [13 nov 2026 nr. 2342](for-2026-11-13-2342-forskrift-om-endringer-i-forskrift-om-forsvars-og-sikkerhetsanskaffelser-mv.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [13 nov 2026 nr. 2342](for-2026-11-13-2342-forskrift-om-endringer-i-forskrift-om-forsvars-og-sikkerhetsanskaffelser-mv.md) (i kraft 1 jan 2027).*
 
 ## § 3. Opplysninger om juridiske personer som kan behandles i kredittopplysningsvirksomhet
 
@@ -78,7 +80,7 @@ a. opplysninger om tvangsforretninger i fast eiendom eller løsøre
 b. frivillige heftelser i fast eiendom og løsøre
 c. skattefastsetting
 d. rettskraftige dommer
-e. konkurs- og akkordopplysninger
+e. opplysninger om konkurs, rekonstruksjonsforhandling og gjeldsforhandling etter [konkursloven](../lover/lov-1984-06-08-58-konkursloven.md)
 f. konkurskarantene
 g. årsoppgjør
 h. selskapskapital og innbetalingsforhold
@@ -99,7 +101,7 @@ i. informasjon om betalte fakturaer
 j. kredittvurderingen
 k. frivillig registrering av sperre mot kredittvurdering.
 
-***Endres** ved forskrift [13 nov 2026 nr. 2342](for-2026-11-13-2342-forskrift-om-endringer-i-forskrift-om-forsvars-og-sikkerhetsanskaffelser-mv.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [13 nov 2026 nr. 2342](for-2026-11-13-2342-forskrift-om-endringer-i-forskrift-om-forsvars-og-sikkerhetsanskaffelser-mv.md) (i kraft 1 jan 2027).*
 
 ## § 4. Kilder opplysninger kan hentes fra
 

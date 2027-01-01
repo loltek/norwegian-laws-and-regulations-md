@@ -9,12 +9,12 @@
 - **Publisert i:** I 2010 hefte 1
 - **Kunngjort:** 2010-01-15 15:35
 - **I kraft fra:** 2010-01-12
-- **Siste endring i kraft:** 2026-10-28
-- **Sist endret ved:** forskrift 28.10.2026 nr. 2179
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 19.12.2026 nr. 3301 fra 2027-01-01
 - **Endrer:** forskrift 22.12.1999 nr. 1559; forskrift 03.04.2008 nr. 320; forskrift 16.01.2007 nr. 50; forskrift 14.08.2003 nr. 1053; forskrift 30.10.2009 nr. 1321; forskrift 02.11.2004 nr. 1441; forskrift 28.06.2007 nr. 814; forskrift 21.12.2007 nr. 1610; forskrift 14.12.2007 nr. 1417; forskrift 20.06.2003 nr. 739; forskrift 20.12.2001 nr. 1586; forskrift 17.02.2006 nr. 263; forskrift 26.06.2001 nr. 738; forskrift 27.04.1998 nr. 455; forskrift 28.06.1996 nr. 693; forskrift 20.07.1995 nr. 698; forskrift 01.03.1957 nr. 6
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2024-10-21 (§ 12-2).
-- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 18. desember 2009 med hjemmel i lov 4. desember 1992 nr. 132 om legemidler m.v. (legemiddelloven) § 2, § 3, § 5, § 6, § 8, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 17, § 18, § 19, § 21, § 23, § 28 og § 28a, jf. delegeringsvedtak 8. juni 1995 nr. 521, jf. lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 5-14 fjerde ledd. Tilføyd hjemmel: Delegeringsvedtak 20. desember 2002 nr. 1734 og lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven) § 4-4. EØS-henvisninger: EØS-avtalen vedlegg II kapittel XIII nr. 4 (direktiv 2009/35/EF), nr. 8 (direktiv 93/41/EØF), nr. 9 (direktiv 89/105/EØF), nr. 15 (direktiv 91/356/EØF), nr. 15a (direktiv 91/412/EØF), nr. 15h (forordning (EF) nr. 297/95 endret ved forordning (EF) nr. 2743/98, forordning (EF) nr. 494/2003, forordning (EF) nr. 1905/2005, forordning (EF) nr. 249/2009, forordning (EU) nr. 301/2011, forordning (EU) nr. 273/2012, forordning (EU) nr. 220/2013, forordning (EU) nr. 272/2014, forordning (EU) 2015/490, forordning (EU) 2016/461, forordning (EU) 2017/612, forordning (EU) 2018/471, forordning (EU) 2019/480, forordning (EU) 2020/422, forordning (EU) 2022/510, forordning (EU) 2023/699 og forordning (EU) 2024/848), nr. 15i (forordning (EF) nr. 540/95), nr. 15j (forordning (EF) nr. 541/95 endret ved forordning (EF) nr. 1146/98), nr. 15k (forordning (EF) nr. 542/95 endret ved forordning (EF) nr. 1069/98), nr. 15l (forordning (EF) nr. 2141/96), nr. 15m (forordning (EF) nr. 141/2000), nr. 15n (forordning (EF) nr. 847/2000 som endret ved forordning (EU) 2018/781), nr. 15p (direktiv 2001/82/EF endret ved direktiv 2004/28/EF, direktiv 2009/9/EF og direktiv 2009/53/EF), nr. 15q (direktiv 2001/83/EF endret ved direktiv 2003/63/EF, direktiv 2004/24/EF, direktiv 2004/27/EF, forordning (EF) nr. 1394/2007, direktiv 2009/53/EF, direktiv 2009/120/EF, direktiv 2010/84/EU, direktiv 2012/26/EU, direktiv (EU) 2022/642 og forordning (EU) 2023/1182), nr. 15qc (forordning (EU) nr. 357/2014), nr. 15qe (direktiv (EU) 2017/1572), nr. 15qf (forordning (EU) 2016/161 som endret ved forordning (EU) 2021/457, forordning (EU) 2021/1686), nr. 15r (forordning (EF) nr. 1084/2003), nr. 15s (forordning (EF) nr. 1085/2003), nr. 15zb (forordning (EF) nr. 726/2004 endret ved forordning (EF) nr. 1901/2006, forordning (EF) nr. 1394/2007, forordning (EU) nr. 1235/2010, forordning (EU) nr. 1027/2012, forordning (EU) 2018/1718 og forordning (EU) 2019/5), nr. 15zc (forordning (EF) nr. 2049/2005), nr. 15zd (forordning (EF) nr. 507/2006), nr. 15ze (forordning (EU) 2022/123) nr. 15zh (forordning (EF) nr. 1394/2007 endret ved forordning (EU) nr. 1235/2010), nr. 15zi (forordning (EF) nr. 1234/2008 endret ved forordning (EU) nr. 712/2012, forordning (EU) 2021/756, forordning (EU) 2024/1701 og forordning (EU) 2026/863), nr. 15zj (forordning (EF) nr. 658/2007 endret ved forordning (EU) nr. 488/2012), nr. 15zg (direktiv 2006/130/EF), nr. 15zm (forordning (EF) nr. 668/2009), nr. 15zo (forordning (EU) nr. 198/2013), nr. 15zq (forordning (EU) nr. 520/2012 som endret ved forordning (EU) 2025/1466), nr. 15zr (forordning (EF) nr. 1901/2006 endret ved forordning (EF) nr. 1902/2006, jf. EØS-komiteens beslutning nr. 92/2017), nr. 16 (forordning (EU) nr. 658/2014 endret ved forordning (EU) 2018/92, forordning (EU) 2018/1298, forordning (EU) 2020/1431, forordning (EU) 2022/1520 og forordning (EU) 2023/1766), nr. 18 (forordning (EU) nr. 536/2014 som endret ved forordning (EU) 2022/641 og forordning (EU) 2022/2239), nr. 18a (forordning (EU) 2017/1569), nr. 18c (forordning (EU) 2022/20), nr. 21 (forordning (EU) 2017/556), nr. 23 (forordning (EU) 2021/2282), nr. 23a (forordning (EU) 2024/1381), nr. 23b (forordning (EU) 2025/117), nr. 23c (forordning (EU) 2024/2699), nr. 23d (forordning (EU) 2024/2745), nr. 23e (forordning (EU) 2024/3169) og nr. 23f (forordning (EU) 2025/2086). Se meddelelse 16 feb 2026 nr. 211 om gjennomføring av direktiv (EU) 2022/642. Endret ved forskrifter 11 mars 2010 nr. 386, 10 juni 2010 nr. 797, 23 juni 2010 nr. 957, 14 okt 2010 nr. 1352, 16 mars 2011 nr. 292, 24 juni 2011 nr. 684, 6 sep 2011 nr. 919, 10 okt 2011 nr. 1015, 4 okt 2011 nr. 995, 20 feb 2012 nr. 173, 23 april 2012 nr. 348, 16 mai 2012 nr. 443, 30 mai 2012 nr. 515, 9 okt 2012 nr. 962, 17 jan 2013 nr. 61, 14 feb 2013 nr. 242, 27 mai 2013 nr. 535, 20 aug 2013 nr. 1037, 6 nov 2013 nr. 1302, 14 nov 2013 nr. 1327, 21 nov 2013 nr. 1368, 2 nov 2013 nr. 1284, 21 nov 2013 nr. 1745, 11 april 2014 nr. 414, 1 mai 2014 nr. 615, 17 okt 2014 nr. 1315, 16 nov 2014 nr. 1437, 9 des 2013 nr. 1573, 9 des 2014 nr. 1550, 18 des 2014 nr. 1833, 6 feb 2015 nr. 92, 17 feb 2015 nr. 159, 30 juli 2015 nr. 941, 7 des 2015 nr. 1415, 23 sep 2015 nr. 1096, 19 okt 2015 nr. 1205, 18 des 2015 nr. 1740, 6 juni 2016 nr. 583, 6 juni 2016 nr. 582 som endret ved forskrift 26 sep 2016 nr. 1134, 11 nov 2016 nr. 1310, 18 juni 2017 nr. 1199, 10 juli 2017 nr. 1200, 15 sep 2017 nr. 1408, 5 des 2017 nr. 2221, 2 feb 2018 nr. 148, 18 juni 2018 nr. 922, 4 juli 2018 nr. 1144, 20 aug 2018 nr. 1257, 21 aug 2018 nr. 1262, 19 des 2018 nr. 2191, 22 jan 2019 nr. 39, 24 jan 2019 nr. 41, 8 mai 2019 nr. 594, 15 feb 2019 nr. 115 (i kraft 1 jan 2020), 19 des 2019 nr. 2060 (i kraft 1 jan 2020), 17 juni 2020 nr. 1210 (i kraft 1 juli 2020), 23 juni 2020 nr. 1384 (i kraft 1 juli 2020), 3 juli 2020 nr. 1548, 26 aug 2020 nr. 1697 (i kraft 1 jan 2021), 18 des 2020 nr. 3036 (i kraft 1 jan 2021), 18 des 2020 nr. 3095 (i kraft 1 jan 2021), 9 mai 2021 nr. 1502 (i kraft 26 mai 2021), 24 juni 2021 nr. 2274 (i kraft 1 juli 2021), 29 juni 2021 nr. 2313, 2 sep 2021 nr. 2649 (i kraft 1 jan 2022), 14 nov 2021 nr. 3209 (i kraft 1 jan 2022), 12 des 2021 nr. 3513 (i kraft 1 jan 2022), 12 jan 2017 nr. 36 som endret ved forskrift 4 feb 2022 nr. 181 (i kraft 4 feb 2022), 4 april 2022 nr. 524, 13 juni 2022 nr. 1026, 4 juli 2022 nr. 1291, 7 sep 2022 nr. 1556, 2 juni 2022 nr. 977 (i kraft 16 sep 2022), 23 aug 2022 nr. 1572 (i kraft 16 sep 2022, bl.a. tittel), 28 sep 2022 nr. 1673, 23 nov 2022 nr. 2009, 20 des 2022 nr. 2411, 21 des 2022 nr. 2430 (i kraft 1 jan 2023), 2 jan 2023 nr. 6, 21 des 2022 nr. 2641 (i kraft 1 mars 2023), 10 mars 2023 nr. 325, 27 mars 2023 nr. 432, 5 juni 2023 nr. 847 (i kraft 14 juni 2023), 18 sep 2023 nr. 1437, 18 sep 2023 nr. 1438 (i kraft 23 sep 2023), 17 okt 2023 nr. 1677 (i kraft 28 okt 2023), 8 des 2023 nr. 1983 (i kraft 9 des 2023), 21 des 2023 nr. 2281 (i kraft 1 jan 2024), 21 des 2023 nr. 2286 (i kraft 1 jan 2024), 3 jan 2024 nr. 34, 3 jan 2024 nr. 34 (i kraft 15 feb 2024), 14 des 2023 nr. 2059 (i kraft 15 aug 2024), 30 sep 2024 nr. 2421, 17 okt 2024 nr. 2503, 11 nov 2024 nr. 2715, 19 des 2024 nr. 3284 (i kraft 1 jan 2025), 17 jan 2025 nr. 61, 21 jan 2025 nr. 158 (i kraft 8 feb 2025), 24 juni 2025 nr. 1414 (i kraft 12 juli 2025), 22 des 2025 nr. 2857 (i kraft 1 jan 2026), 21 jan 2026 nr. 205 (i kraft 7 feb 2026), 23 mars 2026 nr. 471, 27 mars 2026 nr. 510, 28 april 2026 nr. 736 (i kraft 1 mai 2026), 15 juni 2026 nr. 1169 (i kraft 1 juli 2026), 21 juni 2026 nr. 1252 (i kraft 1 juli 2026), 28 okt 2026 nr. 2179. Rettet 05.02.2010 (forordninger tilføyd), 21.09.2012 (§ 14-8 bokstav q), 28.09.2017 (§ 15-8 EØS-henvisning), 08.08.2018 (§ 3-29, fotnote), 05.07.2019 (EØS-henvisningsfeltet), 01.01.2021 (tegnsetting i lister tilpasset universell utforming), 21.10.2024 (§ 12-2).
+- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 18. desember 2009 med hjemmel i lov 4. desember 1992 nr. 132 om legemidler m.v. (legemiddelloven) § 2, § 3, § 5, § 6, § 8, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 17, § 18, § 19, § 21, § 23, § 28 og § 28a, jf. delegeringsvedtak 8. juni 1995 nr. 521, jf. lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 5-14 fjerde ledd. Tilføyd hjemmel: Delegeringsvedtak 20. desember 2002 nr. 1734 og lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven) § 4-4. EØS-henvisninger: EØS-avtalen vedlegg II kapittel XIII nr. 4 (direktiv 2009/35/EF), nr. 8 (direktiv 93/41/EØF), nr. 9 (direktiv 89/105/EØF), nr. 15 (direktiv 91/356/EØF), nr. 15a (direktiv 91/412/EØF), nr. 15i (forordning (EF) nr. 540/95), nr. 15j (forordning (EF) nr. 541/95 endret ved forordning (EF) nr. 1146/98), nr. 15k (forordning (EF) nr. 542/95 endret ved forordning (EF) nr. 1069/98), nr. 15l (forordning (EF) nr. 2141/96), nr. 15m (forordning (EF) nr. 141/2000), nr. 15n (forordning (EF) nr. 847/2000 som endret ved forordning (EU) 2018/781), nr. 15p (direktiv 2001/82/EF endret ved direktiv 2004/28/EF, direktiv 2009/9/EF og direktiv 2009/53/EF), nr. 15q (direktiv 2001/83/EF endret ved direktiv 2003/63/EF, direktiv 2004/24/EF, direktiv 2004/27/EF, forordning (EF) nr. 1394/2007, direktiv 2009/53/EF, direktiv 2009/120/EF, direktiv 2010/84/EU, direktiv 2012/26/EU, direktiv (EU) 2022/642 og forordning (EU) 2023/1182), nr. 15qc (forordning (EU) nr. 357/2014), nr. 15qe (direktiv (EU) 2017/1572), nr. 15qf (forordning (EU) 2016/161 som endret ved forordning (EU) 2021/457, forordning (EU) 2021/1686), nr. 15r (forordning (EF) nr. 1084/2003), nr. 15s (forordning (EF) nr. 1085/2003), nr. 15zb (forordning (EF) nr. 726/2004 endret ved forordning (EF) nr. 1901/2006, forordning (EF) nr. 1394/2007, forordning (EU) nr. 1235/2010, forordning (EU) nr. 1027/2012, forordning (EU) 2018/1718 og forordning (EU) 2019/5), nr. 15zc (forordning (EF) nr. 2049/2005), nr. 15zd (forordning (EF) nr. 507/2006), nr. 15ze (forordning (EU) 2022/123 som endret ved forordning (EU) 2024/568) nr. 15zh (forordning (EF) nr. 1394/2007 endret ved forordning (EU) nr. 1235/2010), nr. 15zi (forordning (EF) nr. 1234/2008 endret ved forordning (EU) nr. 712/2012, forordning (EU) 2021/756, forordning (EU) 2024/1701 og forordning (EU) 2026/863), nr. 15zj (forordning (EF) nr. 658/2007 endret ved forordning (EU) nr. 488/2012), nr. 15zg (direktiv 2006/130/EF), nr. 15zm (forordning (EF) nr. 668/2009), nr. 15zo (forordning (EU) nr. 198/2013), nr. 15zq (forordning (EU) nr. 520/2012 som endret ved forordning (EU) 2025/1466), nr. 15zr (forordning (EF) nr. 1901/2006 endret ved forordning (EF) nr. 1902/2006, jf. EØS-komiteens beslutning nr. 92/2017), nr. 18 (forordning (EU) nr. 536/2014 som endret ved forordning (EU) 2022/641 og forordning (EU) 2022/2239), nr. 18a (forordning (EU) 2017/1569), nr. 18c (forordning (EU) 2022/20), nr. 21 (forordning (EU) 2017/556), nr. 23 (forordning (EU) 2021/2282), nr. 23a (forordning (EU) 2024/1381), nr. 23b (forordning (EU) 2025/117), nr. 23c (forordning (EU) 2024/2699), nr. 23d (forordning (EU) 2024/2745), nr. 23e (forordning (EU) 2024/3169), nr. 23f (forordning (EU) 2025/2086) og nr. 25 (forordning (EU) 2024/568). Se meddelelse 16 feb 2026 nr. 211 om gjennomføring av direktiv (EU) 2022/642. Endret ved forskrifter 11 mars 2010 nr. 386, 10 juni 2010 nr. 797, 23 juni 2010 nr. 957, 14 okt 2010 nr. 1352, 16 mars 2011 nr. 292, 24 juni 2011 nr. 684, 6 sep 2011 nr. 919, 10 okt 2011 nr. 1015, 4 okt 2011 nr. 995, 20 feb 2012 nr. 173, 23 april 2012 nr. 348, 16 mai 2012 nr. 443, 30 mai 2012 nr. 515, 9 okt 2012 nr. 962, 17 jan 2013 nr. 61, 14 feb 2013 nr. 242, 27 mai 2013 nr. 535, 20 aug 2013 nr. 1037, 6 nov 2013 nr. 1302, 14 nov 2013 nr. 1327, 21 nov 2013 nr. 1368, 2 nov 2013 nr. 1284, 21 nov 2013 nr. 1745, 11 april 2014 nr. 414, 1 mai 2014 nr. 615, 17 okt 2014 nr. 1315, 16 nov 2014 nr. 1437, 9 des 2013 nr. 1573, 9 des 2014 nr. 1550, 18 des 2014 nr. 1833, 6 feb 2015 nr. 92, 17 feb 2015 nr. 159, 30 juli 2015 nr. 941, 7 des 2015 nr. 1415, 23 sep 2015 nr. 1096, 19 okt 2015 nr. 1205, 18 des 2015 nr. 1740, 6 juni 2016 nr. 583, 6 juni 2016 nr. 582 som endret ved forskrift 26 sep 2016 nr. 1134, 11 nov 2016 nr. 1310, 18 juni 2017 nr. 1199, 10 juli 2017 nr. 1200, 15 sep 2017 nr. 1408, 5 des 2017 nr. 2221, 2 feb 2018 nr. 148, 18 juni 2018 nr. 922, 4 juli 2018 nr. 1144, 20 aug 2018 nr. 1257, 21 aug 2018 nr. 1262, 19 des 2018 nr. 2191, 22 jan 2019 nr. 39, 24 jan 2019 nr. 41, 8 mai 2019 nr. 594, 15 feb 2019 nr. 115 (i kraft 1 jan 2020), 19 des 2019 nr. 2060 (i kraft 1 jan 2020), 17 juni 2020 nr. 1210 (i kraft 1 juli 2020), 23 juni 2020 nr. 1384 (i kraft 1 juli 2020), 3 juli 2020 nr. 1548, 26 aug 2020 nr. 1697 (i kraft 1 jan 2021), 18 des 2020 nr. 3036 (i kraft 1 jan 2021), 18 des 2020 nr. 3095 (i kraft 1 jan 2021), 9 mai 2021 nr. 1502 (i kraft 26 mai 2021), 24 juni 2021 nr. 2274 (i kraft 1 juli 2021), 29 juni 2021 nr. 2313, 2 sep 2021 nr. 2649 (i kraft 1 jan 2022), 14 nov 2021 nr. 3209 (i kraft 1 jan 2022), 12 des 2021 nr. 3513 (i kraft 1 jan 2022), 12 jan 2017 nr. 36 som endret ved forskrift 4 feb 2022 nr. 181 (i kraft 4 feb 2022), 4 april 2022 nr. 524, 13 juni 2022 nr. 1026, 4 juli 2022 nr. 1291, 7 sep 2022 nr. 1556, 2 juni 2022 nr. 977 (i kraft 16 sep 2022), 23 aug 2022 nr. 1572 (i kraft 16 sep 2022, bl.a. tittel), 28 sep 2022 nr. 1673, 23 nov 2022 nr. 2009, 20 des 2022 nr. 2411, 21 des 2022 nr. 2430 (i kraft 1 jan 2023), 2 jan 2023 nr. 6, 21 des 2022 nr. 2641 (i kraft 1 mars 2023), 10 mars 2023 nr. 325, 27 mars 2023 nr. 432, 5 juni 2023 nr. 847 (i kraft 14 juni 2023), 18 sep 2023 nr. 1437, 18 sep 2023 nr. 1438 (i kraft 23 sep 2023), 17 okt 2023 nr. 1677 (i kraft 28 okt 2023), 8 des 2023 nr. 1983 (i kraft 9 des 2023), 21 des 2023 nr. 2281 (i kraft 1 jan 2024), 21 des 2023 nr. 2286 (i kraft 1 jan 2024), 3 jan 2024 nr. 34, 3 jan 2024 nr. 34 (i kraft 15 feb 2024), 14 des 2023 nr. 2059 (i kraft 15 aug 2024), 30 sep 2024 nr. 2421, 17 okt 2024 nr. 2503, 11 nov 2024 nr. 2715, 19 des 2024 nr. 3284 (i kraft 1 jan 2025), 17 jan 2025 nr. 61, 21 jan 2025 nr. 158 (i kraft 8 feb 2025), 24 juni 2025 nr. 1414 (i kraft 12 juli 2025), 22 des 2025 nr. 2857 (i kraft 1 jan 2026), 21 jan 2026 nr. 205 (i kraft 7 feb 2026), 23 mars 2026 nr. 471, 27 mars 2026 nr. 510, 28 april 2026 nr. 736 (i kraft 1 mai 2026), 15 juni 2026 nr. 1169 (i kraft 1 juli 2026), 21 juni 2026 nr. 1252 (i kraft 1 juli 2026), 28 okt 2026 nr. 2179, 18 des 2026 nr. 3096 (i kraft 1 jan 2027), 19 des 2026 nr. 3301 (i kraft 1 jan 2027). Rettet 05.02.2010 (forordninger tilføyd), 21.09.2012 (§ 14-8 bokstav q), 28.09.2017 (§ 15-8 EØS-henvisning), 08.08.2018 (§ 3-29, fotnote), 05.07.2019 (EØS-henvisningsfeltet), 01.01.2021 (tegnsetting i lister tilpasset universell utforming), 21.10.2024 (§ 12-2).
 - **Kilde:** <https://lovdata.no/forskrift/2009-12-18-1839>
 
 ## Kapittel 1. Alminnelige bestemmelser
@@ -25,11 +25,11 @@ Forskriften skal bidra til sikker og rasjonell legemiddelbruk gjennom forsvarlig
 
 ### § 1-2. Virkeområde
 
-Forskriften gjelder for legemidler, med unntak av [§ 14-3a](for-2009-12-18-1839-legemiddelforskriften.md) og [§ 15-6](for-2009-12-18-1839-legemiddelforskriften.md), som også gir regler om medisinsk utstyr. Direktoratet for medisinske produkter kan i tvilstilfelle avgjøre om et produkt skal regnes som legemiddel.
+Forskriften gjelder for legemidler, med unntak av [§ 14-3a](for-2009-12-18-1839-legemiddelforskriften.md) og [§ 15-6](for-2009-12-18-1839-legemiddelforskriften.md), som også gir regler om medisinsk utstyr, og [§ 15-4](for-2009-12-18-1839-legemiddelforskriften.md), som også gir regler for legemidler til dyr. Direktoratet for medisinske produkter kan i tvilstilfelle avgjøre om et produkt skal regnes som legemiddel.
 
 Med mindre annet fremgår av forskriften, omfatter forskriften legemidler som skal ha markedsføringstillatelse etter bestemmelsene i [kapittel 2](for-2009-12-18-1839-legemiddelforskriften.md). Bestemmelsene i [kapittel 3](for-2009-12-18-1839-legemiddelforskriften.md) om merking og pakningsvedlegg og [§ 7-5](for-2009-12-18-1839-legemiddelforskriften.md) og [§ 7-6](for-2009-12-18-1839-legemiddelforskriften.md) om reseptstatus mv. kommer likevel til anvendelse så langt de passer også på andre legemidler.
 
-*Endret ved forskrifter [23 juni 2020 nr. 1384](https://lovdata.no/forskrift/2020-06-23-1384) (i kraft 1 juli 2020), [21 des 2023 nr. 2281](https://lovdata.no/forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [23 mars 2026 nr. 471](https://lovdata.no/forskrift/2026-03-23-471), [15 juni 2026 nr. 1169](https://lovdata.no/forskrift/2026-06-15-1169) (i kraft 1 juli 2026).*
+*Endret ved forskrifter [23 juni 2020 nr. 1384](https://lovdata.no/forskrift/2020-06-23-1384) (i kraft 1 juli 2020), [21 des 2023 nr. 2281](https://lovdata.no/forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [23 mars 2026 nr. 471](https://lovdata.no/forskrift/2026-03-23-471), [15 juni 2026 nr. 1169](https://lovdata.no/forskrift/2026-06-15-1169) (i kraft 1 juli 2026), [18 des 2026 nr. 3096](https://lovdata.no/forskrift/2026-12-18-3096) (i kraft 1 jan 2027).*
 
 ### § 1-3. Alminnelige definisjoner
 
@@ -2168,11 +2168,11 @@ c. oppdrag som referanseland i gjensidig anerkjennelsesprosedyre og desentralise
 
 Gebyr etter første og annet ledd fastsettes av departementet i [kapittel 16](for-2009-12-18-1839-legemiddelforskriften.md), og tilfaller statskassen.
 
-Direktoratet for medisinske produkter kan kreve legemiddelleverandøravgift på salg av legemidler fra innehaver av legemidlets markedsføringstillatelse til dekning av myndighetenes utgifter til kvalitetskontroll, overvåking av bivirkninger, informasjon om legemidler, regulatorisk og vitenskapelig veiledning, metodevurderinger, tilsyn med legemiddelreklame og fastsettelse av pris på legemidler. Avgiften skal også dekke myndighetenes utgifter ved deltakelse i vitenskapelige komiteer og faste arbeidsgrupper i EU/EØS-samarbeidet, kvalitetssikring og utstedelse av dokumenter knyttet til markedsføringstillatelser og markedsføring i Norge som ikke dekkes av gebyr eller oppdragsinntekt. Avgiften baseres på grossistinnkjøpspris og tilfaller statskassen. Sats for avgiften er 0,85 %.
+Direktoratet for medisinske produkter kan kreve legemiddelleverandøravgift på salg av legemidler fra innehaver av legemidlets markedsføringstillatelse til dekning av myndighetenes utgifter til kvalitetskontroll, overvåking av bivirkninger, informasjon om legemidler, regulatorisk og vitenskapelig veiledning, metodevurderinger, tilsyn med legemiddelreklame og fastsettelse av pris på legemidler. Avgiften skal også dekke myndighetenes utgifter ved deltakelse i vitenskapelige komiteer og faste arbeidsgrupper i EU/EØS-samarbeidet, kvalitetssikring og utstedelse av dokumenter knyttet til markedsføringstillatelser og markedsføring i Norge som ikke dekkes av gebyr eller oppdragsinntekt. Avgiften baseres på grossistinnkjøpspris og tilfaller statskassen. Sats for avgiften er 0,75 %.
 
 Direktoratet for medisinske produkter kan, når særlige grunner foreligger, sette ned eller frafalle kravet om avgift eller gebyr.
 
-*Endret ved [forskrifter 18 juni 2017 nr. 1199](https://lovdata.no/forskrift/2017-06-18-1199) (i kraft 1 sep 2017), [4 juli 2018 nr. 1144](https://lovdata.no/forskrift/2018-07-04-1144), [19 des 2018 nr. 2191](https://lovdata.no/forskrift/2018-12-19-2191) (i kraft 1 jan 2019), [21 des 2023 nr. 2281](https://lovdata.no/forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [19 des 2024 nr. 3284](https://lovdata.no/forskrift/2024-12-19-3284) (i kraft 1 jan 2025).*
+*Endret ved [forskrifter 18 juni 2017 nr. 1199](https://lovdata.no/forskrift/2017-06-18-1199) (i kraft 1 sep 2017), [4 juli 2018 nr. 1144](https://lovdata.no/forskrift/2018-07-04-1144), [19 des 2018 nr. 2191](https://lovdata.no/forskrift/2018-12-19-2191) (i kraft 1 jan 2019), [21 des 2023 nr. 2281](https://lovdata.no/forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [19 des 2024 nr. 3284](https://lovdata.no/forskrift/2024-12-19-3284) (i kraft 1 jan 2025), [19 des 2026 nr. 3301](https://lovdata.no/forskrift/2026-12-19-3301) (i kraft 1 jan 2027).*
 
 ### § 15-3A. Gebyr for registrering av homøopatisk legemiddel
 
@@ -2192,15 +2192,13 @@ Gebyr etter paragrafen her fastsettes av departementet i [kapittel 16](for-2009-
 
 ### § 15-4. Gebyrer til Det europeiske legemiddelbyrå (EMA)
 
-[EØS-avtalen vedlegg II kapittel XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXIII) nr. 15h (forordning [(EF) nr. 297/95](https://lovdata.no/eu/31995r0297)) om fastsettelse av gebyrer til Det europeiske legemiddelbyrå, som endret ved forordning [(EF) nr. 2743/98](https://lovdata.no/eu/31998r2743), forordning [(EF) nr. 494/2003](https://lovdata.no/eu/32003r0494), forordning [(EF) nr. 1905/2005](https://lovdata.no/eu/32005r1905), forordning [(EF) nr. 249/2009](https://lovdata.no/eu/32009r0249), forordning [(EU) nr. 301/2011](https://lovdata.no/eu/32011r0301), forordning [(EU) nr. 273/2012](https://lovdata.no/eu/32012r0273), forordning [(EU) nr. 220/2013](https://lovdata.no/eu/32013r0220), forordning [(EU) nr. 272/2014](https://lovdata.no/eu/32014r0272), forordning [(EU) 2015/490](https://lovdata.no/eu/32015r0490), forordning [(EU) 2016/461](https://lovdata.no/eu/32016r0461), forordning [(EU) 2017/612](https://lovdata.no/eu/32017r0612), forordning [(EU) 2018/471](https://lovdata.no/eu/32018r0471), forordning [(EU) 2019/480](https://lovdata.no/eu/32019r0480), forordning [(EU) 2020/422](https://lovdata.no/eu/32020r0422), forordning [(EU) 2022/510](https://lovdata.no/eu/32022r0510), forordning [(EU) 2023/699](https://lovdata.no/eu/32023r0699) og forordning [(EU) 2024/848](https://lovdata.no/eu/32024r0848)) gjelder som forskrift med de tilpasninger som følger av vedlegg II protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2024/568](https://lovdata.no/eu/32024r0568) om gebyrer og avgifter til Det europeiske legemiddelbyrå, som inntatt i [EØS-avtalen vedlegg II kapittel XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXIII) nr. 25, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig.
 
 EØS-avtalen vedlegg II kapittel XIII nr. 15zc forordning [(EF) nr. 2049/2005](https://lovdata.no/eu/32005r2049) om fastsettelse i henhold til forordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726) av regler om svært små, små og mellomstore virksomheters betaling av gebyr og mottak av administrativ bistand fra Det europeiske legemiddelbyrå, gjelder som forskrift med de tilpasninger som følger av vedlegg II protokoll 1 til avtalen og avtalen for øvrig.
 
-[EØS-avtalen vedlegg II kapittel XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXIII) nr. 16 (forordning [(EU) nr. 658/2014](https://lovdata.no/eu/32014r0658) vedrørende avgifter som skal betales til Det europeiske legemiddelbyrået for gjennomføring av legemiddelovervåkningsaktiviteter for legemidler til mennesker som endret ved forordning [(EU) 2018/92](https://lovdata.no/eu/32018r0092), forordning [(EU) 2018/1298](https://lovdata.no/eu/32018r1298), forordning [(EU) 2020/1431](https://lovdata.no/eu/32020r1431), forordning [(EU) 2022/1520](https://lovdata.no/eu/32022r1520) og forordning [(EU) 2023/1766](https://lovdata.no/eu/32023r1766) gjelder som forskrift med de tilpasninger som følger av vedlegg II protokoll 1 til avtalen og avtalen for øvrig.
+For saksbehandling ved Det europeiske legemiddelbyrå (EMA) betales slikt gebyr som fastsatt i reglene det er vist til i første og annet ledd.
 
-For saksbehandling ved Det europeiske legemiddelbyrå (EMA) betales slikt gebyr som fastsatt i reglene det er vist til i første, andre og tredje ledd.
-
-*Endret ved [forskrifter 10 okt 2011 nr. 1015](https://lovdata.no/forskrift/2011-10-10-1015), [20 feb 2012 nr. 173](https://lovdata.no/forskrift/2012-02-20-173), [9 okt 2012 nr. 962](https://lovdata.no/forskrift/2012-10-09-962), [1 mai 2014 nr. 615](https://lovdata.no/forskrift/2014-05-01-615), [17 okt 2014 nr. 1315](https://lovdata.no/forskrift/2014-10-17-1315), [6 feb 2015 nr. 92](https://lovdata.no/forskrift/2015-02-06-92), [30 juli 2015 nr. 941](https://lovdata.no/forskrift/2015-07-30-941), [6 juni 2016 nr. 582](https://lovdata.no/forskrift/2016-06-06-582) som endret ved [forskrift 26 sep 2016 nr. 1134](https://lovdata.no/forskrift/2016-09-26-1134) (i kraft 26 sep 2016), [2 feb 2018 nr. 148](https://lovdata.no/forskrift/2018-02-02-148), [18 juni 2018 nr. 922](https://lovdata.no/forskrift/2018-06-18-922), [20 aug 2018 nr. 1257](https://lovdata.no/forskrift/2018-08-20-1257), [22 jan 2019 nr. 39](https://lovdata.no/forskrift/2019-01-22-39), [29 juni 2021 nr. 2313](https://lovdata.no/forskrift/2021-06-29-2313), [28 sep 2022 nr. 1673](https://lovdata.no/forskrift/2022-09-28-1673), [18 sep 2023 nr. 1438](https://lovdata.no/forskrift/2023-09-18-1438) (i kraft 23 sep 2023), [17 okt 2023 nr. 1677](https://lovdata.no/forskrift/2023-10-17-1677) (i kraft 28 okt 2023), [8 des 2023 nr. 1983](https://lovdata.no/forskrift/2023-12-08-1983) (i kraft 9 des 2023), [30 sep 2024 nr. 2421](https://lovdata.no/forskrift/2024-09-30-2421).*
+*Endret ved [forskrifter 10 okt 2011 nr. 1015](https://lovdata.no/forskrift/2011-10-10-1015), [20 feb 2012 nr. 173](https://lovdata.no/forskrift/2012-02-20-173), [9 okt 2012 nr. 962](https://lovdata.no/forskrift/2012-10-09-962), [1 mai 2014 nr. 615](https://lovdata.no/forskrift/2014-05-01-615), [17 okt 2014 nr. 1315](https://lovdata.no/forskrift/2014-10-17-1315), [6 feb 2015 nr. 92](https://lovdata.no/forskrift/2015-02-06-92), [30 juli 2015 nr. 941](https://lovdata.no/forskrift/2015-07-30-941), [6 juni 2016 nr. 582](https://lovdata.no/forskrift/2016-06-06-582) som endret ved [forskrift 26 sep 2016 nr. 1134](https://lovdata.no/forskrift/2016-09-26-1134) (i kraft 26 sep 2016), [2 feb 2018 nr. 148](https://lovdata.no/forskrift/2018-02-02-148), [18 juni 2018 nr. 922](https://lovdata.no/forskrift/2018-06-18-922), [20 aug 2018 nr. 1257](https://lovdata.no/forskrift/2018-08-20-1257), [22 jan 2019 nr. 39](https://lovdata.no/forskrift/2019-01-22-39), [29 juni 2021 nr. 2313](https://lovdata.no/forskrift/2021-06-29-2313), [28 sep 2022 nr. 1673](https://lovdata.no/forskrift/2022-09-28-1673), [18 sep 2023 nr. 1438](https://lovdata.no/forskrift/2023-09-18-1438) (i kraft 23 sep 2023), [17 okt 2023 nr. 1677](https://lovdata.no/forskrift/2023-10-17-1677) (i kraft 28 okt 2023), [8 des 2023 nr. 1983](https://lovdata.no/forskrift/2023-12-08-1983) (i kraft 9 des 2023), [30 sep 2024 nr. 2421](https://lovdata.no/forskrift/2024-09-30-2421), [18 des 2026 nr. 3096](https://lovdata.no/forskrift/2026-12-18-3096) (i kraft 1 jan 2027).*
 
 ### § 15-5. Forordning (EU) 2023/1182
 
@@ -2210,9 +2208,9 @@ Forordning [(EU) 2023/1182](https://lovdata.no/eu/32023r1182) om markedsføring 
 
 ### § 15-6. Utvidet mandat til Det europeiske legemiddelbyrået
 
-Forordning [(EU) 2022/123](https://lovdata.no/eu/32022r0123) om utvidet mandat for Det europeiske legemiddelbyrået, som inntatt i [EØS-avtalen vedlegg II kapittel XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXIII) nr. 15ze, gjelder som forskrift. Forordningen gjelder med de tilpasninger som følger av [vedlegg II](https://lovdata.no/avtale/avt-1992-05-02-1-v2), protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2022/123](https://lovdata.no/eu/32022r0123) om utvidet mandat for Det europeiske legemiddelbyrået, som inntatt i [EØS-avtalen vedlegg II kapittel XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXIII) nr. 15ze, gjelder som forskrift. Forordningen gjelder med de tilpasninger som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2024/568](https://lovdata.no/eu/32024r0568).
 
-*Endret ved forskrift [12 jan 2017 nr. 36](https://lovdata.no/forskrift/2017-01-12-36) som endret ved forskrift [4 feb 2022 nr. 181](https://lovdata.no/forskrift/2022-02-04-181) (i kraft 4 feb 2022), opphevet ved forskrift [23 aug 2022 nr. 1572](https://lovdata.no/forskrift/2022-08-23-1572) (i kraft 16 sep 2022), tilføyd ved forskrift [15 juni 2026 nr. 1169](https://lovdata.no/forskrift/2026-06-15-1169) (i kraft 1 juli 2026).*
+*Endret ved forskrift [12 jan 2017 nr. 36](https://lovdata.no/forskrift/2017-01-12-36) som endret ved forskrift [4 feb 2022 nr. 181](https://lovdata.no/forskrift/2022-02-04-181) (i kraft 4 feb 2022), opphevet ved forskrift [23 aug 2022 nr. 1572](https://lovdata.no/forskrift/2022-08-23-1572) (i kraft 16 sep 2022), tilføyd ved forskrift [15 juni 2026 nr. 1169](https://lovdata.no/forskrift/2026-06-15-1169) (i kraft 1 juli 2026), [18 des 2026 nr. 3096](https://lovdata.no/forskrift/2026-12-18-3096) (i kraft 1 jan 2027).*
 
 ### § 15-6a. Klinisk utprøving av legemidler
 
@@ -2290,7 +2288,7 @@ Ved avgjørelsen av om fysiske personer skal ilegges overtredelsesgebyr skal det
 
 ## Kapittel 16. Gebyr
 
-*Kapitlet tilføyd ved [forskrift 4 juli 2018 nr. 1144](https://lovdata.no/forskrift/2018-07-04-1144), endret ved [forskrifter 19 des 2018 nr. 2191](https://lovdata.no/forskrift/2018-12-19-2191) (i kraft 1 jan 2019), [19 des 2019 nr. 2060](https://lovdata.no/forskrift/2019-12-19-2060) (i kraft 1 jan 2020), [18 des 2020 nr. 3095](https://lovdata.no/forskrift/2020-12-18-3095) (i kraft 1 jan 2021), [12 des 2021 nr. 3513](https://lovdata.no/forskrift/2021-12-12-3513) (i kraft 1 jan 2022), [23 aug 2022 nr. 1572](https://lovdata.no/forskrift/2022-08-23-1572) (i kraft 16 sep 2022), [21 des 2022 nr. 2430](https://lovdata.no/forskrift/2022-12-21-2430) (i kraft 1 jan 2023), [21 des 2023 nr. 2286](https://lovdata.no/forskrift/2023-12-21-2286) (i kraft 1 jan 2024), [19 des 2024 nr. 3284](https://lovdata.no/forskrift/2024-12-19-3284) (i kraft 1 jan 2025), [22 des 2025 nr. 2857](https://lovdata.no/forskrift/2025-12-22-2857) (i kraft 1 jan 2026).*
+*Kapitlet tilføyd ved [forskrift 4 juli 2018 nr. 1144](https://lovdata.no/forskrift/2018-07-04-1144), endret ved [forskrifter 19 des 2018 nr. 2191](https://lovdata.no/forskrift/2018-12-19-2191) (i kraft 1 jan 2019), [19 des 2019 nr. 2060](https://lovdata.no/forskrift/2019-12-19-2060) (i kraft 1 jan 2020), [18 des 2020 nr. 3095](https://lovdata.no/forskrift/2020-12-18-3095) (i kraft 1 jan 2021), [12 des 2021 nr. 3513](https://lovdata.no/forskrift/2021-12-12-3513) (i kraft 1 jan 2022), [23 aug 2022 nr. 1572](https://lovdata.no/forskrift/2022-08-23-1572) (i kraft 16 sep 2022), [21 des 2022 nr. 2430](https://lovdata.no/forskrift/2022-12-21-2430) (i kraft 1 jan 2023), [21 des 2023 nr. 2286](https://lovdata.no/forskrift/2023-12-21-2286) (i kraft 1 jan 2024), [19 des 2024 nr. 3284](https://lovdata.no/forskrift/2024-12-19-3284) (i kraft 1 jan 2025), [22 des 2025 nr. 2857](https://lovdata.no/forskrift/2025-12-22-2857) (i kraft 1 jan 2026), [19 des 2026 nr. 3301](https://lovdata.no/forskrift/2026-12-19-3301) (i kraft 1 jan 2027).*
 
 Gebyr etter [§ 15-3](for-2009-12-18-1839-legemiddelforskriften.md), [§ 15-3A](for-2009-12-18-1839-legemiddelforskriften.md) og [§ 15-3B](for-2009-12-18-1839-legemiddelforskriften.md) oppgitt i norske kroner
 
@@ -2298,37 +2296,37 @@ Gebyr etter [§ 15-3](for-2009-12-18-1839-legemiddelforskriften.md), [§ 15-3A](
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Fullstendig søknad, veletablert bruk (WEU), faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8(3), 10a, 10b. | 512 044 |
-| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 10(1), 10(3), 10(4), 10c. | 192 016 |
-| Flere former og styrker søkt samtidig | 19 202 |
-| Annex I: søknader unntatt nye former og styrker | 115 209 |
-| Annex I (line extension): Nye former/styrker | 128 012 |
-| Duplikatsøknad (søkt samtidig) | 38 402 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler, med HMPC-monografi | 192 016 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler uten HMPC-monografi | 256 023 |
-| Søknad om markedsføringstillatelse for naturlegemidler | 256 023 |
-| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 25 602 |
+| Fullstendig søknad, veletablert bruk (WEU), faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8(3), 10a, 10b. | 530 990 |
+| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) (art. 10(1), 10(3), 10(4), 10c. | 199 121 |
+| Flere former og styrker søkt samtidig | 19 913 |
+| Annex I: søknader unntatt nye former og styrker | 119 472 |
+| Annex I (line extension): Nye former/styrker | 132 748 |
+| Duplikatsøknad (søkt samtidig) | 39 823 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler, med HMPC-monografi | 199 121 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler uten HMPC-monografi | 265 495 |
+| Søknad om markedsføringstillatelse for naturlegemidler | 265 495 |
+| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 26 549 |
 
 *Endringssøknader og søknad om fornyelse (Nasjonale)*
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 10 881 |
-| Endring type II; indikasjonsendring[1] [2] [3] | 96 009 |
-| Endring type II; endring i reseptstatus[1] [2] | 96 009 |
-| Øvrige endringer type II[1] [2] [4] | 16 002 |
-| Fornyelser[5] | 51 204 |
-| Tradisjonelle plantebaserte legemidler; Endring type II; nytt bruksområde[1] [2] [3] | 28 802 |
-| Tradisjonelle plantebaserte legemidler; Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 10 881 |
-| Tradisjonelle plantebaserte legemidler; Øvrige endringer type II[1] [2] | 16 002 |
-| Tradisjonelle plantebaserte legemidler; Fornyelser[5] | 25 602 |
+| Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 11 284 |
+| Endring type II; indikasjonsendring[1] [2] [3] | 99 561 |
+| Endring type II; endring i reseptstatus[1] [2] | 99 561 |
+| Øvrige endringer type II[1] [2] [4] | 16 594 |
+| Fornyelser[5] | 53 099 |
+| Tradisjonelle plantebaserte legemidler; Endring type II; nytt bruksområde[1] [2] [3] | 29 868 |
+| Tradisjonelle plantebaserte legemidler; Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 11 284 |
+| Tradisjonelle plantebaserte legemidler; Øvrige endringer type II[1] [2] | 16 594 |
+| Tradisjonelle plantebaserte legemidler; Fornyelser[5] | 26 549 |
 
 *Parallellimport (Nasjonale)*
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Søknad om markedsføringstillatelse | 20 481 |
-| Fornyelser[5] | 6 400 |
+| Søknad om markedsføringstillatelse | 21 239 |
+| Fornyelser[5] | 6 637 |
 
 MRP der Norge er RMS
 
@@ -2336,27 +2334,27 @@ MRP der Norge er RMS
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Inngåelse av avtale om RMS-oppdrag[6] | 64 005 |
-| Igangsetting av MRP-oppdrag, alle typer MT-søknader[7] | 128 012 |
-| Repeat use, alle typer MT-søknader | 128 012 |
-| Annex I: søknader unntatt nye former og styrker, | 115 209 |
-| Annex I (line extension): Nye former/styrker | 160 013 |
+| Inngåelse av avtale om RMS-oppdrag[6] | 66 374 |
+| Igangsetting av MRP-oppdrag, alle typer MT-søknader[7] | 132 748 |
+| Repeat use, alle typer MT-søknader | 132 748 |
+| Annex I: søknader unntatt nye former og styrker | 119 472 |
+| Annex I (line extension): Nye former/styrker | 165 933 |
 
 *Endringssøknader og søknad om fornyelse (MRP-RMS)*
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 14 079 |
-| Endring type II; indikasjonsendring[1] [2] [3] | 96 009 |
-| Øvrige endringer type II[1] [2] [4] | 15 362 |
-| Worksharing; indikasjonsendring [3] [8] | 96 009 |
-| Worksharing; Type IB som fører til endring i preparatomtale, pakningsvedlegg og merking [1] [2] [8] | 12 802 |
-| Worksharing; harmonisering av SmPC | 32 002 |
-| Worksharing; øvrige endringer type II[8] | 16 002 |
-| Fornyelser[5] | 51 204 |
-| Tradisjonelle plantebaserte legemidler; Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking [1] [2] | 10 241 |
-| Tradisjonelle plantebaserte legemidler; Endringer, type II [1] [2] | 15 362 |
-| Tradisjonelle plantebaserte legemidler; Fornyelser[5] | 25 602 |
+| Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 14 600 |
+| Endring type II; indikasjonsendring[1] [2] [3] | 99 561 |
+| Øvrige endringer type II[1] [2] [4] | 15 930 |
+| Worksharing; indikasjonsendring[3] [8] | 99 561 |
+| Worksharing; Type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] [8] | 13 276 |
+| Worksharing; harmonisering av SmPC | 33 186 |
+| Worksharing; øvrige endringer type II[8] | 16 594 |
+| Fornyelser[5] | 53 099 |
+| Tradisjonelle plantebaserte legemidler; Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 10 620 |
+| Tradisjonelle plantebaserte legemidler; Endringer, type II[1] [2] | 15 930 |
+| Tradisjonelle plantebaserte legemidler; Fornyelser[5] | 26 549 |
 
 MRP der Norge er CMS
 
@@ -2364,30 +2362,30 @@ MRP der Norge er CMS
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Fullstendige søknader, bibliografiske, faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8(3), 10a, 10b. | 128 012 |
-| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 10(1), 10(3), 10(4), 10c. | 96 009 |
-| Flere former og styrker søkt samtidig | 19 202 |
-| Annex I: søknader unntatt nye former og styrker | 64 005 |
-| Annex I: Nye former/styrker (line extension) | 64 005 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler med HMPC-monografi | 96 009 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler uten HMPC-monografi (etter avtale) | 128 012 |
-| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 25 602 |
+| Fullstendige søknader, bibliografiske, faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8(3), 10a, 10b. | 132 748 |
+| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 10(1), 10(3), 10(4), 10c. | 99 561 |
+| Flere former og styrker søkt samtidig | 19 913 |
+| Annex I: søknader unntatt nye former og styrker | 66 374 |
+| Annex I: Nye former/styrker (line extension) | 66 374 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler med HMPC-monografi | 99 561 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler uten HMPC-monografi (etter avtale) | 132 748 |
+| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 26 549 |
 
 *Endringssøknader og søknad om fornyelser (MRP-CMS)*
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking [1] [2] | 8 321 |
-| Endring type II; indikasjonsendring [1] [2] [3] | 44 804 |
-| Øvrige endringer type II [1] [2] [4] | 12 802 |
-| Worksharing; indikasjonsendring [8] | 38 402 |
-| Worksharing Type IB som fører til endring i preparatomtale, pakningsvedlegg og merking [1] [2] [8] | 12 802 |
-| Worksharing harmonisering av SmPC | 25 602 |
-| Worksharing øvrige endringer type II [8] | 12 802 |
-| Fornyelser [5] | 21 762 |
-| Tradisjonelle plantebaserte legemidler; Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking [1] [2] | 6 400 |
-| Tradisjonelle plantebaserte legemidler; Endringer, type II [1] [2] | 8 959 |
-| Tradisjonelle plantebaserte legemidler; Fornyelser [5] | 6 400 |
+| Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 8 629 |
+| Endring type II; indikasjonsendring[1] [2] [3] | 46 462 |
+| Øvrige endringer type II[1] [2] [4] | 13 276 |
+| Worksharing; indikasjonsendring[8] | 39 823 |
+| Worksharing Type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] [8] | 13 276 |
+| Worksharing harmonisering av SmPC | 26 549 |
+| Worksharing øvrige endringer type II[8] | 13 276 |
+| Fornyelser[5] | 22 567 |
+| Tradisjonelle plantebaserte legemidler; Endring type IB som fører til endring i preparatomtale, pakningsvedlegg og merking[1] [2] | 6 637 |
+| Tradisjonelle plantebaserte legemidler; Endringer, type II[1] [2] | 9 291 |
+| Tradisjonelle plantebaserte legemidler; Fornyelser[5] | 6 637 |
 
 DCP der Norge er RMS
 
@@ -2395,14 +2393,14 @@ DCP der Norge er RMS
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Inngåelse av avtale om RMS-oppdrag[6] | 64 005 |
-| Fullstendige søknader, bibliografiske, faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8(3), 10a, 10b. | 448 040 |
-| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 10(1), 10(3), 10(4), 10c. | 192 016 |
-| Flere former og styrker søkt samtidig. | 19 202 |
-| Annex I: søknader unntatt nye former og styrker | 140 811 |
-| Annex I: Nye former/styrker (line extension) | 160 013 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler, med HMPC-monografi | 192 016 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler, uten HMPC-monografi (etter avtale) | 320 028 |
+| Inngåelse av avtale om RMS-oppdrag[6] | 66 374 |
+| Fullstendige søknader, bibliografiske, faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8 (3), 10a, 10b. | 464 617 |
+| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 10(1), 10(3), 10(4), 10c. | 199 121 |
+| Flere former og styrker søkt samtidig. | 19 913 |
+| Annex I: søknader unntatt nye former og styrker | 146 021 |
+| Annex I: Nye former/styrker (line extension) | 165 933 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler, med HMPC-monografi | 199 121 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler, uten HMPC-monografi (etter avtale) | 331 869 |
 
 DCP der Norge er CMS
 
@@ -2410,39 +2408,39 @@ DCP der Norge er CMS
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Fullstendige søknader, bibliografiske, faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8(3), 10a, 10b. | 128 012 |
-| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 10(1), 10(3), 10(4), 10c. | 96 009 |
-| Flere former og styrker søkt samtidig | 19 202 |
-| Duplikatsøknad (søkt samtidig) | 38 402 |
-| Annex I: søknader unntatt nye former og styrker | 64 005 |
-| Annex I: Nye former/styrker (line extension) | 64 005 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler, med HMPC-monografi | 96 009 |
-| Søknad om registrering av tradisjonelle plantebaserte legemidler uten HMPC-monografi (etter avtale) | 128 012 |
-| Søknad som trekkes før prosedyrestart – Administrasjonsgebyr | 25 602 |
+| Fullstendige søknader, bibliografiske, faste kombinasjoner – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 8(3), 10a, 10b. | 132 748 |
+| Forenklet søknad, generisk, hybrid, biosimilar, «informed consent» – Direktiv [2001/83/EF](https://lovdata.no/eu/32001l0083) art. 10(1), 10(3), 10(4), 10c. | 99 561 |
+| Flere former og styrker søkt samtidig | 19 913 |
+| Duplikatsøknad (søkt samtidig) | 39 823 |
+| Annex I: søknader unntatt nye former og styrker | 66 374 |
+| Annex I: Nye former/styrker (line extension) | 66 374 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler, med HMPC-monografi | 99 561 |
+| Søknad om registrering av tradisjonelle plantebaserte legemidler uten HMPC-monografi (etter avtale) | 132 748 |
+| Søknad som trekkes før prosedyrestart – Administrasjonsgebyr | 26 549 |
 
 *Homøopatiske legemidler*
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Søknad om registrering, gebyret dekker alle fortynningsgrader av en legemiddelform | 25 261 |
-| Endring type II | 1 279 |
-| Fornyelse | 1 279 |
+| Søknad om registrering, gebyret dekker alle fortynningsgrader av en legemiddelform | 26 196 |
+| Endring type II | 1 326 |
+| Fornyelse | 1 326 |
 
 *Kliniske utprøvinger*
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| Ny søknad – Norge som referanseland (Forordning [(EU) nr. 536/2014](https://lovdata.no/eu/32014r0536)) | 78 588 |
-| Ny søknad – Norge som berørt land (Forordning [(EU) nr. 536/2014](https://lovdata.no/eu/32014r0536)) | 33 680 |
-| Endringssøknad | 6 736 |
-| Sikkerhetsvurderinger – Norge som referanseland | 4 491 |
-| Sikkerhetsvurderinger – Norge som berørt land | 2 245 |
+| Ny søknad – Norge som referanseland (forordning [(EU) nr. 536/2014](https://lovdata.no/eu/32014r0536)) | 81 496 |
+| Ny søknad – Norge som berørt land (forordning [(EU) nr. 536/2014](https://lovdata.no/eu/32014r0536)) | 34 926 |
+| Endringssøknad | 6 985 |
+| Sikkerhetsvurderinger – Norge som referanseland | 4 657 |
+| Sikkerhetsvurderinger – Norge som berørt land | 2 328 |
 
 *Søknader – WHO-sertifikat*
 
 | *Søknadstype* | *Human* |
 | --- | --- |
-| WHO-sertifikat | 6 250 |
+| WHO-sertifikat | 6 481 |
 
 *Noter*
 
@@ -2561,4 +2559,4 @@ Uoffisiell oversettelse.
 
 **7.** Gjelder uansett søkergrunnlag.
 
-**8.** Ett gebyr per gebyrpliktig endring (uavhengig av antall preparater som inngår i worksharing-prosedyren.
+**8.** Ett gebyr per gebyrpliktig endring (uavhengig av antall preparater som inngår i Worksharing-prosedyren.

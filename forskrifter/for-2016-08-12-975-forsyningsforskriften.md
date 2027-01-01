@@ -9,12 +9,12 @@
 - **Publisert i:** I 2016 hefte 11
 - **Kunngjort:** 2016-08-18 11:00
 - **I kraft fra:** 2017-01-01
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** forskrift 14.04.2026 nr. 617 fra 2026-07-01, forskrift 21.04.2026 nr. 623
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 06.12.2026 nr. 2704 fra 2027-01-01
 - **Endrer:** forskrift 07.04.2006 nr. 403
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2026-08-14 (§ 5-2 annet ledd)
-- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 12. august 2016 med hjemmel i lov 17. juni 2016 nr. 73 om offentlige anskaffelser (anskaffelsesloven) § 2, § 5, § 7a, § 8, § 9 og § 16. EØS-henvisninger: EØS-avtalen vedlegg XVI nr. 4 (direktiv 2014/25/EU sist endret ved forordning (EU) 2019/1829 og forordning (EU) 2023/2496). Endret ved forskrifter 9 des 2016 nr. 1484, 20 des 2016 nr. 1745, 20 april 2017 nr. 484, 19 des 2017 nr. 2247, 4 april 2018 nr. 533, 12 feb 2020 nr. 128, 13 feb 2020 nr. 159 (i kraft 19 feb 2020), 18 mars 2022 nr. 442, 1 aug 2023 nr. 1305 (i kraft 1 jan 2024), 29 aug 2023 nr. 1368 (i kraft 1 jan 2024), 14 mars 2024 nr. 449, 21 april 2026 nr. 623, 14 april 2026 nr. 617 (i kraft 1 juli 2026). Endres ved forskrift 6 des 2026 nr. 2704 (i kraft 1 jan 2027). Rettet 24.03.2022 (tegnsetting i lister tilpasset universell utforming), 14.08.2026 (§ 5-2 annet ledd).
+- **Merknad:** Hjemmel: Fastsatt av Nærings- og fiskeridepartementet 12. august 2016 med hjemmel i lov 17. juni 2016 nr. 73 om offentlige anskaffelser (anskaffelsesloven) § 2, § 5, § 7a, § 8, § 9 og § 16. EØS-henvisninger: EØS-avtalen vedlegg XVI nr. 4 (direktiv 2014/25/EU sist endret ved forordning (EU) 2019/1829 og forordning (EU) 2023/2496). Endret ved forskrifter 9 des 2016 nr. 1484, 20 des 2016 nr. 1745, 20 april 2017 nr. 484, 19 des 2017 nr. 2247, 4 april 2018 nr. 533, 12 feb 2020 nr. 128, 13 feb 2020 nr. 159 (i kraft 19 feb 2020), 18 mars 2022 nr. 442, 1 aug 2023 nr. 1305 (i kraft 1 jan 2024), 29 aug 2023 nr. 1368 (i kraft 1 jan 2024), 14 mars 2024 nr. 449, 21 april 2026 nr. 623, 14 april 2026 nr. 617 (i kraft 1 juli 2026), 6 des 2026 nr. 2704 (i kraft 1 jan 2027). Rettet 24.03.2022 (tegnsetting i lister tilpasset universell utforming), 14.08.2026 (§ 5-2 annet ledd).
 - **Kilde:** <https://lovdata.no/forskrift/2016-08-12-975>
 
 ## Del I. Alminnelige bestemmelser
@@ -732,10 +732,10 @@ c. oppdragsgiveren skal inngå en varekontrakt om tilleggsleveranser med den opp
 d. oppdragsgiveren skal inngå en kontrakt om nye tjenester eller bygge- og anleggsarbeider som er en gjentakelse av lignende tjenester eller bygge- og anleggsarbeider som er utført i forbindelse med en tidligere kontrakt mellom oppdragsgiveren og den samme leverandøren. Dette gjelder bare når den tidligere kontrakten er inngått etter en konkurranse som er kunngjort etter [§ 17-2](for-2016-08-12-975-forsyningsforskriften.md), og de nye tjenestene eller bygge- og anleggsarbeidene er i samsvar med det prosjektet som denne kontrakten gjaldt. Oppdragsgiveren skal i anskaffelsesdokumentene for den opprinnelige konkurransen angi omfanget av slike nye tjenester eller bygge- og anleggsarbeider, vilkårene for å inngå en ny kontrakt om disse ytelsene, og at han forbeholder seg retten til å inngå kontrakten uten konkurranse. Oppdragsgiveren skal inkludere den anslåtte verdien av de nye tjenestene eller bygge- og anleggsarbeidene i beregningen av verdien av den opprinnelige kontrakten. Oppdragsgiveren kan inngå en slik kontrakt inntil tre år etter at den opprinnelige kontrakten ble inngått;
 e. anskaffelsen gjelder varer som noteres og kjøpes på en varebørs;
 f. oppdragsgiveren kan anskaffe varer til en pris som ligger vesentlig under normale markedspriser, på grunnlag av et usedvanlig fordelaktig tilbud som foreligger i et meget begrenset tidsrom;
-g. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en gjeldsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
+g. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en rekonstruksjonsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
 h. oppdragsgiveren skal inngå en tjenestekontrakt med vinneren av en plan- og designkonkurranse.
 
-***Endres** ved forskrift [6 des 2026 nr. 2704](for-2026-12-06-2704-endr-i-forsyningsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [6 des 2026 nr. 2704](for-2026-12-06-2704-endr-i-forsyningsforskriften.md) (i kraft 1 jan 2027).*
 
 ### Kapittel 10. Konkurransegrunnlag
 

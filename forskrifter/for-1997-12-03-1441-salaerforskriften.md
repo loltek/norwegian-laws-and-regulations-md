@@ -8,13 +8,13 @@
 - **Hjemmel:** lov 22.05.1981 nr. 25/§78; lov 22.05.1981 nr. 25/§107; lov 22.05.1981 nr. 25/§107d; lov 21.07.1916 nr. 2/§10; lov 13.06.1980 nr. 35/§3; forskrift 08.10.1982 nr. 1445; forskrift 13.12.1985 nr. 2095
 - **Publisert i:** Avd I 1997 2520
 - **I kraft fra:** 1998-01-01
-- **Siste endring i kraft:** 2026-05-01
-- **Sist endret ved:** forskrift 26.03.2026 nr. 495 fra 2026-05-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 07.12.2026 nr. 2679 fra 2027-01-01
 - **Rettsområde:** Sivil- og straffeprosess > Advokatrett, rettshjelp > Salærforskriften
 - **Endrer:** forskrift 26.10.1992 nr. 969
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2022-07-04 (Oppdatert lenke til departementets veileder)
-- **Merknad:** Hjemmel: Fastsatt av Justis- og politidepartementet 3. desember 1997 med hjemmel i lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker (Straffeprosessloven) § 78, § 107 og § 107d, lov 21. juli 1916 nr. 2 om vidners og sakkyndiges godtgjørelse m.v. § 10 og lov 13. juni 1980 nr. 35 om fri rettshjelp § 3, jf. delegeringsvedtak av 8. oktober 1982 nr. 1445. Endret ved forskrifter 13 jan 1999 nr. 504, 16 juni 2006 nr. 954, 7 jan 2009 nr. 51, 16 des 2016 nr. 1643, 6 nov 2019 nr. 1602 (i kraft 1 jan 2020), 12 mai 2021 nr. 1710 (i kraft 1 juni 2021), 7 juni 2022 nr. 990 (i kraft 1 juli 2022), 27 juni 2022 nr. 1197 (i kraft 1 juli 2022), 22 august 2025 nr. 1695 (i kraft 1 jan 2026, endringen endret ved forskrift 17 des 2025 nr. 2650), 26 mars 2026 nr. 495 (i kraft 1 mai 2026). Endres ved forskrift 7 des 2026 nr. 2679 (i kraft 1 jan 2027). Rettelser: 24.01.2017 (§ 8, kommentar 8.2), 27.01.2017 (§ 8, kommentar 8.2), 20.02.2017 (§ 2, kommentaren og § 8, kommentar 8.2), 1.01.2020 (kommentarene fjernet, se lenke til ny veiledning hos departementet), 04.07.2022 (oppdatert lenke til departementets veileder). Kommentarer til forskriften: se Justis– og beredskapsdepartementets veileder til salærforskriften.
+- **Merknad:** Hjemmel: Fastsatt av Justis- og politidepartementet 3. desember 1997 med hjemmel i lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker (Straffeprosessloven) § 78, § 107 og § 107d, lov 21. juli 1916 nr. 2 om vidners og sakkyndiges godtgjørelse m.v. § 10 og lov 13. juni 1980 nr. 35 om fri rettshjelp § 3, jf. delegeringsvedtak av 8. oktober 1982 nr. 1445. Endret ved forskrifter 13 jan 1999 nr. 504, 16 juni 2006 nr. 954, 7 jan 2009 nr. 51, 16 des 2016 nr. 1643, 6 nov 2019 nr. 1602 (i kraft 1 jan 2020), 12 mai 2021 nr. 1710 (i kraft 1 juni 2021), 7 juni 2022 nr. 990 (i kraft 1 juli 2022), 27 juni 2022 nr. 1197 (i kraft 1 juli 2022), 22 august 2025 nr. 1695 (i kraft 1 jan 2026, endringen endret ved forskrift 17 des 2025 nr. 2650), 26 mars 2026 nr. 495 (i kraft 1 mai 2026), 7 des 2026 nr. 2679 (i kraft 1 jan 2027). Rettelser: 24.01.2017 (§ 8, kommentar 8.2), 27.01.2017 (§ 8, kommentar 8.2), 20.02.2017 (§ 2, kommentaren og § 8, kommentar 8.2), 1.01.2020 (kommentarene fjernet, se lenke til ny veiledning hos departementet), 04.07.2022 (oppdatert lenke til departementets veileder). Kommentarer til forskriften: se Justis– og beredskapsdepartementets veileder til salærforskriften.
 - **Kilde:** <https://lovdata.no/forskrift/1997-12-03-1441>
 
 ## § 1. Hvem forskriften gjelder for
@@ -45,13 +45,13 @@ Prosessfullmektig som ikke er advokat/advokatfullmektig og som er oppnevnt i med
 
 Den salærberettigede har krav på salær etter forskriften fra det tidspunkt oppnevnelsen gjelder.
 
-Ved salærfastsettelsen skal salæroppgaven honoreres etter den timesats som gjaldt da arbeidet ble avsluttet.
+Ved salærfastsettelsen skal salæroppgaven honoreres etter den timesatsen som gjaldt da arbeidet ble avsluttet. Forskuddsbetaling etter [§ 6 tredje ledd](for-1997-12-03-1441-salaerforskriften.md) skal betales med den timesatsen som gjaldt på tidspunktet for utbetaling av forskuddet.
 
 Den salærberettigede har ikke krav på noe tillegg til det salær han er berettiget til etter salærforskriftene selv om vedkommende p.g.a. oppdraget går glipp av sin faste lønn eller andre oppdrag eller må betale vikar for den tid oppdraget gjelder.
 
 Den salærberettigede har ikke krav på godtgjøring for ventetid mellom hovedforhandling og domsavsigelse hvor domsavsigelsen finner sted samme dag.
 
-***Endres** ved forskrift [7 des 2026 nr. 2679](for-2026-12-07-2679-forskrift-om-endring-i-stykkprisforskriften-og-salaerforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [7 des 2026 nr. 2679](for-2026-12-07-2679-forskrift-om-endring-i-stykkprisforskriften-og-salaerforskriften.md) (i kraft 1 jan 2027).*
 
 ## § 4. Hvem som fastsetter salæret
 

@@ -18,7 +18,7 @@
 
 Dette vedtaket gjelder utskriving av skatt på inntekt og formue for inntektsåret 2024. Vedtaket legges også til grunn for utskriving av forskudd på skatt for inntektsåret 2024 etter reglene i [skattebetalingsloven kapittel 4](../lover/lov-2005-06-17-67-skattebetalingsloven.md) til [6](../lover/lov-2005-06-17-67-skattebetalingsloven.md).
 
-Sammen med bestemmelsene om forskudd på skatt i [skattebetalingsloven](../lover/lov-2005-06-17-67-skattebetalingsloven.md) gjelder dette vedtaket også når skatteplikt utelukkende følger av [lov om skattlegging av undersjøiske petroleumsforekomster mv.](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) og skattyteren ikke skal svare terminskatt etter samme lov [§ 7](../lover/lov-1975-06-13-35-petroleumsskatteloven.md).
+Sammen med bestemmelsene om forskudd på skatt i [skattebetalingsloven](../lover/lov-2005-06-17-67-skattebetalingsloven.md) gjelder dette vedtaket også når skatteplikt utelukkende følger av [lov om skattlegging av undersjøiske petroleumsforekomster mv.](https://lovdata.no/lov/1975-06-13-35) og skattyteren ikke skal svare terminskatt etter samme lov [§ 7](https://lovdata.no/lov/1975-06-13-35/§7).
 
 ### § 1-2. Forholdet til skattelovgivningen
 
@@ -52,7 +52,7 @@ Personlig skattyter i klasse 0 og 1 skal av personinntekt fastsatt etter [skatte
 - 16,6 pst. for den delen av inntekten som overstiger 937 900 kroner, og
 - 17,6 pst. for den delen av inntekten som overstiger 1 350 000 kroner.
 
-Dersom skattyter er bosatt i riket bare en del av året, nedsettes beløpene i første ledd forholdsmessig under hensyn til det antall hele eller påbegynte måneder av året han har vært bosatt her. Tilsvarende gjelder for skattyter som ikke er bosatt i riket, men som plikter å svare skatt etter [skatteloven § 2-3 første](../lover/lov-1999-03-26-14-skatteloven.md) og [annet ledd](../lover/lov-1999-03-26-14-skatteloven.md) eller [lov om skattlegging av undersjøiske petroleumsforekomster mv.](../lover/lov-1975-06-13-35-petroleumsskatteloven.md)
+Dersom skattyter er bosatt i riket bare en del av året, nedsettes beløpene i første ledd forholdsmessig under hensyn til det antall hele eller påbegynte måneder av året han har vært bosatt her. Tilsvarende gjelder for skattyter som ikke er bosatt i riket, men som plikter å svare skatt etter [skatteloven § 2-3 første](../lover/lov-1999-03-26-14-skatteloven.md) og [annet ledd](../lover/lov-1999-03-26-14-skatteloven.md) eller [lov om skattlegging av undersjøiske petroleumsforekomster mv.](https://lovdata.no/lov/1975-06-13-35)
 
 ### § 3-2. Fellesskatt
 
@@ -113,27 +113,27 @@ Maksimumssatsene skal gjelde med mindre fylkestinget eller kommunestyret vedtar 
 
 Skattyter som skattlegges etter reglene i [skatteloven kapittel 20](../lover/lov-1999-03-26-14-skatteloven.md), svarer skatt til staten med 25 pst. av inntekten. Dersom det følger av [lov 28. februar 1997 nr. 19 om folketrygd § 23-3 annet ledd nr. 1 bokstav c](../lover/lov-1997-02-28-19-folketrygdloven.md), trygdeavtaler med andre land eller forordning [(EF) nr. 883/2004](https://lovdata.no/eu/32004r0883) at skattyter ikke skal betale trygdeavgift til Norge eller bare skal betale trygdeavgift med lav sats, skal skattesatsen etter første punktum reduseres tilsvarende.
 
-## Kapittel 4. Skatt etter [lov om skattlegging av undersjøiske petroleumsforekomster mv.](../lover/lov-1975-06-13-35-petroleumsskatteloven.md)
+## Kapittel 4. Skatt etter [lov om skattlegging av undersjøiske petroleumsforekomster mv.](https://lovdata.no/lov/1975-06-13-35)
 
 ### § 4-1. Ordinære skatter
 
-Skattyter som har formue knyttet til eller inntekt vunnet ved petroleumsutvinning og rørledningstransport, jf. [§ 2 annet ledd i lov om skattlegging av undersjøiske petroleumsforekomster mv](../lover/lov-1975-06-13-35-petroleumsskatteloven.md)., skal av slik formue og inntekt, i tillegg til de skatter som følger av bestemmelsene foran, svare skatt til staten etter reglene og satsene nedenfor. Det samme gjelder når skatteplikten utelukkende følger av nevnte lov.
+Skattyter som har formue knyttet til eller inntekt vunnet ved petroleumsutvinning og rørledningstransport, jf. [§ 2 annet ledd i lov om skattlegging av undersjøiske petroleumsforekomster mv](https://lovdata.no/lov/1975-06-13-35/§2/ledd/2)., skal av slik formue og inntekt, i tillegg til de skatter som følger av bestemmelsene foran, svare skatt til staten etter reglene og satsene nedenfor. Det samme gjelder når skatteplikten utelukkende følger av nevnte lov.
 
 Av formue som tilhører andre skattytere enn selskaper, svares skatt med 0,7 pst.
 
-Av inntekt svares skatt med 22 pst., med mindre det skal svares skatt på inntekten etter dette vedtaket § 3-3. Skatten blir å utligne i samsvar med bestemmelsene i [lov om skattlegging av undersjøiske petroleumsforekomster mv.](../lover/lov-1975-06-13-35-petroleumsskatteloven.md)
+Av inntekt svares skatt med 22 pst., med mindre det skal svares skatt på inntekten etter dette vedtaket § 3-3. Skatten blir å utligne i samsvar med bestemmelsene i [lov om skattlegging av undersjøiske petroleumsforekomster mv.](https://lovdata.no/lov/1975-06-13-35)
 
 ### § 4-2. Særskatt
 
-Av inntekt vunnet ved petroleumsutvinning, behandling og rørledningstransport som nevnt i [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md), skal det svares særskatt med 71,8 pst.
+Av inntekt vunnet ved petroleumsutvinning, behandling og rørledningstransport som nevnt i [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 5](https://lovdata.no/lov/1975-06-13-35/§5), skal det svares særskatt med 71,8 pst.
 
 ### § 4-3. Terminskatt
 
-Terminskatt for inntektsåret 2024 skrives ut og betales i samsvar med [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 7](../lover/lov-1975-06-13-35-petroleumsskatteloven.md). Ved utskrivingen av terminskatt benyttes satsene ovenfor.
+Terminskatt for inntektsåret 2024 skrives ut og betales i samsvar med [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 7](https://lovdata.no/lov/1975-06-13-35/§7). Ved utskrivingen av terminskatt benyttes satsene ovenfor.
 
 ### § 4-4. Utbytte utdelt til utenlandsk eierselskap
 
-Det svares ikke skatt av aksjeutbytte som utdeles fra i riket hjemmehørende aksjeselskap og allmennaksjeselskap som er skattepliktig etter [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md), til selskap hjemmehørende i utlandet som direkte eier minst 25 pst. av kapitalen i det utdelende selskap. Dersom det i riket hjemmehørende selskap også har inntekt som ikke er skattepliktig etter [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md), svares skatt til staten etter de alminnelige regler for aksjeutbytte som fordeles til slik inntekt. Aksjeutbytte fordeles mellom særskattepliktig inntekt og annen inntekt på grunnlag av alminnelig inntekt fratrukket skatter for henholdsvis særskattepliktig inntekt og annen inntekt.
+Det svares ikke skatt av aksjeutbytte som utdeles fra i riket hjemmehørende aksjeselskap og allmennaksjeselskap som er skattepliktig etter [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 5](https://lovdata.no/lov/1975-06-13-35/§5), til selskap hjemmehørende i utlandet som direkte eier minst 25 pst. av kapitalen i det utdelende selskap. Dersom det i riket hjemmehørende selskap også har inntekt som ikke er skattepliktig etter [lov om skattlegging av undersjøiske petroleumsforekomster mv. § 5](https://lovdata.no/lov/1975-06-13-35/§5), svares skatt til staten etter de alminnelige regler for aksjeutbytte som fordeles til slik inntekt. Aksjeutbytte fordeles mellom særskattepliktig inntekt og annen inntekt på grunnlag av alminnelig inntekt fratrukket skatter for henholdsvis særskattepliktig inntekt og annen inntekt.
 
 ## Kapittel 5. Tonnasjeskatt
 

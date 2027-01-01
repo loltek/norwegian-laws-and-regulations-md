@@ -8,12 +8,12 @@
 - **Hjemmel:** lov 27.06.2008 nr. 71/§11-1; lov 27.06.2008 nr. 71/§12-1; lov 27.06.2008 nr. 71/§21-2; lov 27.06.2008 nr. 71/§21-10; lov 27.06.2008 nr. 71/§23-8; lov 27.06.2008 nr. 71/§27-6; lov 27.06.2008 nr. 71/§28-1; lov 27.06.2008 nr. 71/§28-6; lov 27.06.2008 nr. 71/§28-7; lov 27.06.2008 nr. 71/§28-8; lov 27.06.2008 nr. 71/§28-10; lov 27.06.2008 nr. 71/§29-3; lov 27.06.2008 nr. 71/§29-4; lov 27.06.2008 nr. 71/§29-5; lov 27.06.2008 nr. 71/§29-6; lov 27.06.2008 nr. 71/§29-7; lov 27.06.2008 nr. 71/§29-8; lov 27.06.2008 nr. 71/§29-9; lov 27.06.2008 nr. 71/§29-10; lov 27.06.2008 nr. 71/§30-1; lov 27.06.2008 nr. 71/§30-2; lov 27.06.2008 nr. 71/§30-3; lov 27.06.2008 nr. 71/§30-4; lov 27.06.2008 nr. 71/§30-5; lov 27.06.2008 nr. 71/§30-6; lov 27.06.2008 nr. 71/§31-2; lov 16.06.1994 nr. 20/§7; lov 19.06.2009 nr. 100
 - **Kunngjort:** 2017-06-21 15:20
 - **I kraft fra:** 2017-07-01
-- **Siste endring i kraft:** 2026-10-01
-- **Sist endret ved:** forskrift 11.09.2026 nr. 1792 fra 2026-10-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 15.12.2026 nr. 2880 fra 2027-01-01
 - **Endrer:** forskrift 26.03.2010 nr. 489
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2026-07-02 (§ 16-2 første ledd)
-- **Merknad:** Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 19. juni 2017 med hjemmel i lov 27. juni 2008 nr. 71 om planlegging og byggesaksbehandling (plan- og bygningsloven) § 11-1, § 12-1, § 21-2, § 21-10, § 23-8, § 27-6, § 28-1, § 28-6, § 28-7, § 28-8, § 28-10, § 29-3, § 29-4, § 29-5, § 29-6, § 29-7, § 29-8, § 29-9, § 29-10, § 30-1, § 30-2, § 30-3, § 30-4, § 30-5, § 30-6, § 31-2, lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurderingar § 7 og lov 19. juni 2009 nr. 100 om forvaltning av naturens mangfold (naturmangfoldloven). EØS-henvisninger: EØS-avtalen vedlegg II kap. III pkt. 6 (direktiv 2014/33/EU), vedlegg IV nr. 17 (direktiv 2002/91/EF), nr. 17a (forordning (EU) nr. 244/2012) og vedlegg VII nr. 1 (direktiv 2005/36/EF endret ved direktiv 2006/100/EF, forordning (EF) nr. 1430/2007, forordning (EF) nr. 755/2008, forordning (EF) nr. 279/2009, forordning (EF) nr. 213/2011 og forordning (EF) nr. 623/2012). Endret ved forskrifter 7 juli 2017 nr. 1164, 12 des 2017 nr. 2000, 11 juni 2018 nr. 854, 3 mars 2020 nr. 242 (i kraft 1 juli 2020), 29 april 2021 nr. 1319, 9 feb 2021 nr. 411 (i kraft 1 mai 2021), 19 juni 2017 nr. 840 (i kraft 1 juli 2021, jf. § 17-1), 28 april 2021 nr. 1315 (i kraft 1 juli 2021), 9 des 2021 nr. 3448 (i kraft 1 mars 2022), 29 mai 2022 nr. 945 (i kraft 1 juli 2022), 25 aug 2022 nr. 1489 (i kraft 1 sep 2022, endringen endret ved forskrift 30 aug 2022 nr. 1510), 28 feb 2023 nr. 280 (i kraft 15 mars 2023), 6 feb 2023 nr. 157 (i kraft 1 juli 2023), 22 juni 2023 nr. 1092 (i kraft 1 jan 2024), 15 aug 2025 nr. 1662, 12 juni 2026 nr. 1085 (i kraft 1 juli 2026), 11 sep 2026 nr. 1792 (i kraft 1 okt 2026, endring endret ved forskrift 20 sep 2026 nr. 1850). Endres ved forskrift 15 des 2026 nr. 2880 (i kraft 1 jan 2027). Rettet 30.08.2017 (§ 14-1 overskriften, § 14-3 (1), § 14-5 (4)), 02.07.2026 (§ 16-2 første ledd). Veiledning: For DIBKs veiledning til TEK17, se direktoratets nettside.
+- **Merknad:** Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 19. juni 2017 med hjemmel i lov 27. juni 2008 nr. 71 om planlegging og byggesaksbehandling (plan- og bygningsloven) § 11-1, § 12-1, § 21-2, § 21-10, § 23-8, § 27-6, § 28-1, § 28-6, § 28-7, § 28-8, § 28-10, § 29-3, § 29-4, § 29-5, § 29-6, § 29-7, § 29-8, § 29-9, § 29-10, § 30-1, § 30-2, § 30-3, § 30-4, § 30-5, § 30-6, § 31-2, lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurderingar § 7 og lov 19. juni 2009 nr. 100 om forvaltning av naturens mangfold (naturmangfoldloven). EØS-henvisninger: EØS-avtalen vedlegg II kap. III pkt. 6 (direktiv 2014/33/EU), vedlegg IV nr. 17 (direktiv 2002/91/EF), nr. 17a (forordning (EU) nr. 244/2012) og vedlegg VII nr. 1 (direktiv 2005/36/EF endret ved direktiv 2006/100/EF, forordning (EF) nr. 1430/2007, forordning (EF) nr. 755/2008, forordning (EF) nr. 279/2009, forordning (EF) nr. 213/2011 og forordning (EF) nr. 623/2012). Endret ved forskrifter 7 juli 2017 nr. 1164, 12 des 2017 nr. 2000, 11 juni 2018 nr. 854, 3 mars 2020 nr. 242 (i kraft 1 juli 2020), 29 april 2021 nr. 1319, 9 feb 2021 nr. 411 (i kraft 1 mai 2021), 19 juni 2017 nr. 840 (i kraft 1 juli 2021, jf. § 17-1), 28 april 2021 nr. 1315 (i kraft 1 juli 2021), 9 des 2021 nr. 3448 (i kraft 1 mars 2022), 29 mai 2022 nr. 945 (i kraft 1 juli 2022), 25 aug 2022 nr. 1489 (i kraft 1 sep 2022, endring endret ved forskrift 30 aug 2022 nr. 1510), 28 feb 2023 nr. 280 (i kraft 15 mars 2023), 6 feb 2023 nr. 157 (i kraft 1 juli 2023), 22 juni 2023 nr. 1092 (i kraft 1 jan 2024), 15 aug 2025 nr. 1662, 12 juni 2026 nr. 1085 (i kraft 1 juli 2026), 11 sep 2026 nr. 1792 (i kraft 1 okt 2026, endring endret ved forskrift 20 sep 2026 nr. 1850), 15 des 2026 nr. 2880 (i kraft 1 jan 2027). Rettet 30.08.2017 (§ 14-1 overskriften, § 14-3 (1), § 14-5 (4)), 02.07.2026 (§ 16-2 første ledd). Veiledning: For DIBKs veiledning til TEK17, se direktoratets nettside.
 - **Kilde:** <https://lovdata.no/forskrift/2017-06-19-840>
 
 ## Kapittel 1. Felles bestemmelser
@@ -329,7 +329,7 @@ Berørte regionale og statlige myndigheter, skal få mulighet til å uttale seg.
 
 (4) Er personsikkerheten ivaretatt ved et forsvarlig beredskapssystem som er basert på periodisk eller sanntids overvåking, varsling og evakuering, jf. første ledd bokstav a, kan bygninger, konstruksjoner eller anlegg, herunder lektere og floteller, som plasseres på eller i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår, plasseres uten krav om søknad og dispensasjon.
 
-*Endret ved forskrifter [25 aug 2022 nr. 1489](https://lovdata.no/forskrift/2022-08-25-1489) (i kraft 1 sep 2022, endringen endret ved forskrift [30 aug 2022 nr. 1510](https://lovdata.no/forskrift/2022-08-30-1510)), [28 feb 2023 nr. 280](https://lovdata.no/forskrift/2023-02-28-280) (i kraft 15 mars 2023).*
+*Endret ved forskrifter [25 aug 2022 nr. 1489](https://lovdata.no/forskrift/2022-08-25-1489) (i kraft 1 sep 2022, endring endret ved forskrift [30 aug 2022 nr. 1510](https://lovdata.no/forskrift/2022-08-30-1510)), [28 feb 2023 nr. 280](https://lovdata.no/forskrift/2023-02-28-280) (i kraft 15 mars 2023).*
 
 ## Kapittel 8. Opparbeidet uteareal
 
@@ -478,7 +478,7 @@ Byggverk skal prosjekteres, oppføres, driftes og rives på en måte som medfør
 
 Det skal velges produkter uten eller med lavt innhold av helse- eller miljøfarlige stoffer.
 
-*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 9-3. Forurensning i grunnen
 
@@ -497,7 +497,7 @@ b. Der konsekvensene for den utvalgte naturtypen ikke er klarlagt etter reglene 
 
 (2) Det skal velges produkter som er egnet for ombruk og materialgjenvinning. Byggverk skal prosjekteres og bygges slik at det er tilrettelagt for senere demontering når dette kan gjennomføres innenfor en praktisk og økonomisk forsvarlig ramme.
 
-*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 9-6. Avfallsplan
 
@@ -510,7 +510,7 @@ d. oppføring, tilbygging, påbygging, underbygging, endring eller riving av byg
 
 (2) Tiltak som omfatter flere bygninger, konstruksjoner eller anlegg skal vurderes under ett.
 
-*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 9-7. Kartlegging av farlig avfall, bygningsfraksjoner som må fjernes og materialer som er egnet for ombruk. Krav til rapportering
 
@@ -543,19 +543,19 @@ e. forekomsten av, mengden av og typen materialer eller bygningsfraksjoner egnet
 f. opprinnelig byggevaredokumentasjon, hvis dette finnes
 g. alle identifiserte materialer eller bygningsfraksjoner egnet for ombruk sammenstilt i en tabell i henhold til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
 
-*Endret ved forskrifter [3 mars 2020 nr. 242](https://lovdata.no/forskrift/2020-03-03-242) (i kraft 1 juli 2020), [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrifter [3 mars 2020 nr. 242](https://lovdata.no/forskrift/2020-03-03-242) (i kraft 1 juli 2020), [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 9-8. Avfallssortering
 
 Minimum 70 vektprosent av avfallet som oppstår i tiltak etter [§ 9-6](for-2017-06-19-840-byggteknisk-forskrift-tek17.md) første ledd skal sorteres i rene avfallstyper, og alt avfall skal leveres til godkjent avfallsmottak, ombruk eller direkte til gjenvinning.
 
-*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 9-9. Sluttrapport for faktisk disponering av avfall
 
 For tiltak etter [§ 9-6](for-2017-06-19-840-byggteknisk-forskrift-tek17.md) første ledd skal det utarbeides en sluttrapport som viser faktisk disponering av avfallet, fordelt på ulike avfallstyper og avfallsmengder. Levering til godkjent avfallsmottak, ombruk eller direkte til gjenvinning skal dokumenteres.
 
-*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 9-10. Utslippskrav til vedovner
 
@@ -1312,7 +1312,7 @@ b. Boligbygning og fritidsbolig med laftede yttervegger skal ha:
 
 (2) Rør, utstyr og kanaler som er knyttet til bygningens varmesystem skal isoleres. Isolasjonstykkelsen skal være økonomisk optimal beregnet etter norsk standard eller en likeverdig europeisk standard.
 
-*Endret ved forskrifter [12 des 2017 nr. 2000](https://lovdata.no/forskrift/2017-12-12-2000) (i kraft 1 jan 2018), [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrifter [12 des 2017 nr. 2000](https://lovdata.no/forskrift/2017-12-12-2000) (i kraft 1 jan 2018), [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 14-4. Krav til løsninger for energiforsyning
 
@@ -1331,7 +1331,7 @@ c. ha felles varmesentral.
 a. boenheten oppføres med vannbåren varme, eller
 b. årlig netto energibehov til oppvarming ikke overstiger kravet til passivhus, beregnet etter Norsk Standard NS 3700:2013 Kriterier for passivhus og lavenergibygninger – Boligbygninger.
 
-*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).*
+*Endret ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).*
 
 ### § 14-5. Unntak og krav til særskilte tiltak
 
@@ -1712,25 +1712,84 @@ Departementet kan i forskrift fastsette maksimalpris for sikkerhetskontroll av h
 
 ### § 17-1. Klimagassregnskap fra materialer
 
-Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet.
+(1) For følgende tiltak skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2026 Metode for klimagassberegninger for bygninger, som minimum skal inkludere informasjonsmodulene A1–A5, B2 og B4 for bygningsdelene angitt i tabellen Bygningsdeler 1:
 
-Tabell: Bygningsdeler
+a. oppføring og hovedombygging av boligblokk og yrkesbygning
+b. oppføring og hovedombygging av småhus som i byggesaken samlet omfatter minimum 1000 m2 bruttoareal (BTA).
 
-| *Bygningsdel[1]* | *Bygningselement* |
+*Tabell: Bygningsdeler 1*
+
+| *Bygningsdel*[1] | *Navn* |
 | --- | --- |
-| 215 | Pelefundamentering |
-| 216 | Direkte fundamentering |
-| 22 | Bæresystemer |
-| 23 | Yttervegger |
-| 24 | Innervegger |
+| 21 | Grunn og fundamenter |
+| 22 | Bæresystem |
+| 23 | Yttervegg |
+| 24 | Innervegg |
 | 25 | Dekker |
 | 26 | Yttertak |
+| 28 | Trapper og balkonger |
+| 61 | Prefabrikkerte rom |
 
-*Tilføyd ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2880](for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17.md) (i kraft 1 jan 2027).*
+(2) Ved utarbeidelse av klimagassregnskap etter første ledd, skal følgende legges til grunn:
+
+a. Beregningsperiode på 50 år
+b. Basisscenarioet i NS 3720:2026
+c. Ved bruk av generiske, normerte og erfaringsmessige utslippsverdier i modul A1–A3 skal det gis et påslag på 25 %. Påslaget gjelder ikke for brukte byggevarer.
+
+(3) For tiltak som i byggesaken samlet omfatter minimum 5000 m2 bruttoareal (BTA), skal klimagassregnskapet etter første ledd i tillegg inkludere følgende bygningsdeler:
+
+*Tabell: Bygningsdeler 2*
+
+| *Bygningsdel*[2] | *Navn* |
+| --- | --- |
+| 31 | Sanitær |
+| 32 | Varme |
+| 33 | Brannslokking |
+| 35 | Varmepumpe- og kuldeinstallasjoner |
+| 36 | Luftbehandling |
+| 37 | Komfortkjøling |
+| 47 | Lokal elkraftproduksjon |
+
+*Tilføyd ved forskrift [29 mai 2022 nr. 945](https://lovdata.no/forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel), endret ved forskrift [15 des 2026 nr. 2880](for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17.md) (i kraft 1 jan 2027, se endringsforskriften del II for overgangsregel).*
 
 ### § 17-2. Grenseverdier for klimagassutslipp fra materialer
 
-***Tilføyes** ved forskrift [15 des 2026 nr. 2880](for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17.md) (i kraft 1 jan 2027).*
+(1) For bygningskategoriene i tabellen Grenseverdier skal klimagassutslipp ikke overstige angitte grenseverdier. Dette gjelder for informasjonsmodulene A1-A4, A5.3, B2 og B4. Kravet til grenseverdier gjelder for bygningsdelene angitt i tabellen Bygningsdeler.
+
+*Tabell: Grenseverdier*
+
+| *Bygningskategori* | *Grenseverdier* *[kg CO2-ekv./ m2 BTA]* |
+| --- | --- |
+| Småhus (samlet areal i byggesaken 1000 m2 BTA) | 220 |
+| Barnehage | 370 |
+| Skolebygning | 370 |
+| Boligblokk | 354 |
+| Kontorbygning | 396 |
+| Forretningsbygning | 326 |
+| Sykehjem | 373 |
+| Hotell | 465 |
+| Oppvarmet kjeller | 296 |
+| Uoppvarmet kjeller | 241 |
+
+*Tabell: Bygningsdeler*
+
+| *Bygningsdel*[3] | *Navn* |
+| --- | --- |
+| 22 | Bæresystem |
+| 23 | Yttervegg |
+| 24 | Innervegg |
+| 25 | Dekker |
+| 26 | Yttertak |
+| 28 | Trapper og balkonger |
+| 61 | Prefabrikkerte rom |
+
+(2) For bygningsdel 25 Dekker i tabellen Bygningsdeler skal kun 100 mm av armert betong inkluderes i bygningsdel 252 (Gulv på grunn, bunnplate). Dersom armert betong utgjør mindre enn 100 mm, skal den reelle tykkelsen på den armerte betongen legges til grunn.
+
+(3) For bygninger som består av flere bygningskategorier, skal det beregnes en egen grenseverdi for klimagassutslipp som omfatter hele bygningen. Grenseverdien beregnes ut fra en arealvekting av grenseverdiene som gjelder for hver av bygningskategoriene etter formelen nedenfor, der n er antall bygningskategorier:
+
+$$Grenseverdi = \frac{\sum_{i=1}^{n} (BTA_i \times Grenseverdi_i)}{BTA_{total}}$$
+
+*Tilføyd ved forskrift [15 des 2026 nr. 2880](for-2026-12-15-2880-endr-i-byggteknisk-forskrift-tek17.md) (i kraft 1 jan 2027, se endringsforskriften del II for overgangsregel).*
 
 ## Kapittel 18. Ikrafttredelse og overgangsbestemmelser
 
@@ -1757,3 +1816,7 @@ Tabell: Bygningsdeler
 ## Fotnoter
 
 **1.** Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
+
+**2.** Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
+
+**3.** Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.

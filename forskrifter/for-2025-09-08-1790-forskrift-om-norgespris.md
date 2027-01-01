@@ -7,7 +7,9 @@
 - **Hjemmel:** lov 20.06.2025 nr. 44/§27; lov 20.06.2025 nr. 44/§3; lov 20.06.2025 nr. 44/§8; lov 20.06.2025 nr. 44/§9; lov 20.06.2025 nr. 44/§24; lov 20.06.2025 nr. 44/§25
 - **Kunngjort:** 2025-09-09 14:30
 - **I kraft fra:** 2025-09-15 – 2029-12-31
-- **Merknad:** Hjemmel: Fastsatt av Energidepartementet 8. september 2025 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 27, § 3 femte ledd, § 8 fjerde, femte og sjette ledd, § 9 femte ledd, § 24 tredje ledd og § 25 første og femte ledd. Endres ved forskrift 15 des 2026 nr. 2868 (i kraft 1 jan 2027).
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 15.12.2026 nr. 2868 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Energidepartementet 8. september 2025 med hjemmel i lov 20. juni 2025 nr. 44 om Norgespris og strømstønad til husholdninger § 27, § 3 femte ledd, § 8 fjerde, femte og sjette ledd, § 9 femte ledd, § 24 tredje ledd og § 25 første og femte ledd. Endret ved forskrift 15 des 2026 nr. 2868 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2025-09-08-1790>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -65,13 +67,13 @@ f. godkjenne vilkår om bindingstid, referansepris, forbrukstak og avbestillings
 
 Alle vilkårene i bokstav a til f må være oppfylt for å kunne delta i ordningen. For nettkunder som ikke benytter digitalt bestillingsskjema gjelder ikke vilkåret i bokstav b.
 
-Ordning for sikring av strømpris skal gjelde fra registeransvarlig mottar nettkundens bestilling. Unntak fra dette er de første 14 dagene i januar fra og med 2027, hvor avtale om sikring av strømpris vil gjelde fra 1. januar.
+Ordning for sikring av strømpris skal gjelde fra registeransvarlig mottar nettkundens bestilling. Unntak fra dette er bestilling til og med 20. januar, hvor avtale om sikring av strømpris vil gjelde fra 1. januar det aktuelle året.
 
 Nettselskapet skal informere om hvordan nettkunden kan bestille ordning for sikring av strømpris.
 
 Nettselskapet kan åpne for bestilling av ordning for sikring av strømpris etter at referansepris er vedtatt og før referanseprisen trer i kraft.
 
-***Endres** ved forskrift [15 des 2026 nr. 2868](for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 des 2026 nr. 2868](for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris.md) (i kraft 1 jan 2027).*
 
 ### § 6. Nærmere om bestillingsskjema
 
@@ -117,9 +119,9 @@ Ved bindingstidens utløp, er ikke lenger nettkundens målepunkt bundet til ordn
 
 ### § 10. Referansepris
 
-Referansepris for perioden 1. oktober 2025 til 31. desember 2026 er 40 øre per kWh, eksklusiv merverdiavgift.
+Referansepris for perioden 1. januar til 31. desember 2027 er 45 øre per kWh, eksklusiv merverdiavgift.
 
-***Endres** ved forskrift [15 des 2026 nr. 2868](for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [15 des 2026 nr. 2868](for-2026-12-15-2868-forskrift-om-endring-i-forskrift-om-norgespris.md) (i kraft 1 jan 2027).*
 
 ### § 11. Beregning av prissikringsverdi og prissikringsbeløp
 

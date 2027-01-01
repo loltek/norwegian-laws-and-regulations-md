@@ -8,8 +8,10 @@
 - **Hjemmel:** lov 08.06.2018 nr. 28/§4a; lov 08.06.2018 nr. 28/§4b; lov 08.06.2018 nr. 28/§5; lov 08.06.2018 nr. 28/§5a; lov 08.06.2018 nr. 28/§6; lov 08.06.2018 nr. 28/§7; lov 08.06.2018 nr. 28/§8; lov 08.06.2018 nr. 28/§16; lov 08.06.2018 nr. 28/§16a; lov 08.06.2018 nr. 28/§16b; lov 08.06.2018 nr. 28/§17; lov 08.06.2018 nr. 28/§18; lov 08.06.2018 nr. 28/§19; lov 08.06.2018 nr. 28/§20; lov 08.06.2018 nr. 28/§26; lov 08.06.2018 nr. 28/§27; lov 08.06.2018 nr. 28/§38; lov 08.06.2018 nr. 28/§39a
 - **Kunngjort:** 2026-10-28 14:35
 - **I kraft fra:** 2027-01-01, 2027-08-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 26.10.2026 nr. 2238 fra 2027-01-01
 - **Endrer:** forskrift 11.07.2019 nr. 1005; forskrift 23.04.2020 nr. 853
-- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 26. oktober 2026 med hjemmel i lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning (fagskoleloven) §§ 4a, 4b, 5, 5a, 6, 7, 8, 16, 16a, 16b, 17, 18, 19, 20, 26, 27, 38 og 39a. Endres ved forskrift 26 okt 2026 nr. 2238 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Kunnskapsdepartementet 26. oktober 2026 med hjemmel i lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning (fagskoleloven) §§ 4a, 4b, 5, 5a, 6, 7, 8, 16, 16a, 16b, 17, 18, 19, 20, 26, 27, 38 og 39a. Endret ved forskrift 26 okt 2026 nr. 2238 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2026-10-26-2162>
 
 ## Kapittel 1. Akkreditering, kvalitet og tilsyn
@@ -587,14 +589,14 @@ Fagskolene kan fatte vedtak ved helt eller delvis automatisert saksbehandling i 
 
 ### § 9-1. Ikrafttredelse og oppheving av forskrifter
 
-Denne forskriften trer i kraft 1. august 2027, med unntak av [kapittel 2](for-2026-10-26-2162-fagskoleforskriften.md) som trer i kraft 1. januar 2027. Fra 1. januar 2027 oppheves [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) kapittel 2](for-2019-07-11-1005-fagskoleforskriften.md) og [3](for-2019-07-11-1005-fagskoleforskriften.md).
+Denne forskriften trer i kraft 1. august 2027, med unntak av [kapittel 2](for-2026-10-26-2162-fagskoleforskriften.md) og [§ 9-2](for-2026-10-26-2162-fagskoleforskriften.md) som trer i kraft 1. januar 2027. Fra 1. januar 2027 oppheves [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) kapittel 2](for-2019-07-11-1005-fagskoleforskriften.md) og [3](for-2019-07-11-1005-fagskoleforskriften.md).
 
 Fra 1. august 2027 oppheves [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften)](for-2019-07-11-1005-fagskoleforskriften.md) og [forskrift 23. april 2020 nr. 853 om akkreditering av og tilsyn med høyere yrkesfaglig utdanning (fagskoletilsynsforskriften)](for-2020-04-23-853-fagskoletilsynsforskriften.md).
 
-***Endres** ved forskrift [26 okt 2026 nr. 2238](for-2026-10-26-2238-forskrift-om-endring-i-forskrift-om-hoyere-yrkesfaglig-utdanning.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [26 okt 2026 nr. 2238](for-2026-10-26-2238-forskrift-om-endring-i-forskrift-om-hoyere-yrkesfaglig-utdanning.md) (i kraft 1 jan 2027).*
 
 ### § 9-2. Overgangsregler
 
-Opptak til utdanninger som har studiestart før 1. august 2027 og ikke inngår i det samordnede opptaket, skal gjennomføres etter reglene i [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning kapittel 2](for-2019-07-11-1005-fagskoleforskriften.md) og [3](for-2019-07-11-1005-fagskoleforskriften.md). Det samordnede opptaket for studieåret 2027–2028 skal gjennomføres etter reglene i denne forskriften.
+Opptak til utdanninger som har studiestart før 1. august 2027 og ikke inngår i det samordnede opptaket, skal gjennomføres etter reglene i [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning kapittel 2](for-2019-07-11-1005-fagskoleforskriften.md) og [3](for-2019-07-11-1005-fagskoleforskriften.md). Det samordnede opptaket for studieåret 2027–2028 skal gjennomføres etter reglene i forskriften her.
 
-***Endres** ved forskrift [26 okt 2026 nr. 2238](for-2026-10-26-2238-forskrift-om-endring-i-forskrift-om-hoyere-yrkesfaglig-utdanning.md) (i kraft 1 jan 2027).*
+*Endret ved forskrift [26 okt 2026 nr. 2238](for-2026-10-26-2238-forskrift-om-endring-i-forskrift-om-hoyere-yrkesfaglig-utdanning.md) (i kraft 1 jan 2027).*

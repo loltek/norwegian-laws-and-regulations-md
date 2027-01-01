@@ -9,12 +9,12 @@
 - **Publisert i:** I 2009 hefte 14
 - **Kunngjort:** 2010-01-05 16:15
 - **I kraft fra:** 2009-12-21
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 01.12.2025 nr. 2374 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 08.12.2026 nr. 2692 fra 2027-01-01
 - **Endrer:** forskrift 16.02.2005 nr. 151; forskrift 07.04.1999 nr. 387
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2023-01-17 (vedlegg 2, lenke til nettside oppdatert)
-- **Merknad:** Hjemmel: Fastsatt av Fiskeri- og kystdepartementet (nå Nærings- og fiskeridepartementet) 21. desember 2009 med hjemmel i lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) § 16, § 34, § 35, § 36, § 37, § 39, § 43 og § 59. EØS-henvisninger: Lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 11, jf. § 10, jf. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Meldt til EFTAs overvåkingsorgan, jf. kunngjøring 15 jan 2016 nr. 71. Tekniske regler stadfestet, jf. kunngjøring 25 mai 2016 nr. 521. Endret ved forskrifter 19 feb 2010 nr. 228, 13 sep 2010 nr. 1267, 19 jan 2011 nr. 61, 17 jan 2012 nr. 66, 25 jan 2012 nr. 95, 10 aug 2012 nr. 809, 3 jan 2013 nr. 7, 28 juni 2013 nr. 845, 12 sep 2013 nr. 1076, 27 jan 2014 nr. 95, 7 mars 2014 nr. 257, 14 mars 2014 nr. 279, 28 mai 2015 nr. 576, 6 okt 2015 nr. 1164, 15 jan 2016 nr. 71, 25 mai 2016 nr. 521, 20 nov 2017 nr. 1803, 24 nov 2020 nr. 2575 (bl.a. korttittel), 3 jan 2021 nr. 44 (i kraft 15 jan 2021), 13 jan 2021 nr. 83 (i kraft 15 jan 2021), 18 jan 2021 nr. 116, 19 jan 2022 nr. 93, 27 mai 2022 nr. 931, 13 jan 2021 nr. 83 (i kraft 1 juli 2022), 1 juli 2022 nr. 1289, 13 jan 2021 nr. 83 (i kraft 1 april 2023), 14 april 2023 nr. 539 (i kraft 1 juli 2023), 31 okt 2023 nr. 1987 (i kraft 1 jan 2024), 28 juni 2024 nr. 1521, 9 des 2024 nr. 3003, 12 des 2024 nr. 3069, 11 des 2024 nr. 3054 (i kraft 1 jan 2025), 24 mars 2025 nr. 503, 8 juli 2025 nr. 1504, 30 sep 2025 nr. 1969, 1 des 2025 nr. 2374 (i kraft 1 jan 2026). Endres ved forskrifter 8 des 2026 nr. 2692 (i kraft 1 jan 2027), 14 okt 2026 nr. 2060 (i kraft 1 april 2027). Rettelser: 29.09.2010 (vedlegg 3 nr. 1 tabellen), 20.03.2014 (§ 16 andre ledd), 15.01.2021 (tegnsetting i lister tilpasset universell utforming), 17.01.2023 (vedlegg 2, lenke til nettside oppdatert).
+- **Merknad:** Hjemmel: Fastsatt av Fiskeri- og kystdepartementet 21. desember 2009 med hjemmel i lov 6. juni 2008 nr. 37 om forvaltning av viltlevande marine ressursar (havressurslova) § 16, § 34, § 35, § 36, § 37, § 39, § 43 og § 59. EØS-henvisninger: Lov 17. desember 2004 nr. 101 om europeisk meldeplikt for tekniske regler m.m. (EØS-høringsloven) § 11, jf. § 10, jf. EØS-avtalen vedlegg II kap. XIX nr. 1 (direktiv 98/34/EF, som endret ved direktiv 98/48/EF). Meldt til EFTAs overvåkingsorgan, jf. kunngjøring 15 jan 2016 nr. 71. Tekniske regler stadfestet, jf. kunngjøring 25 mai 2016 nr. 521. Endret ved forskrifter 19 feb 2010 nr. 228, 13 sep 2010 nr. 1267, 19 jan 2011 nr. 61, 17 jan 2012 nr. 66, 25 jan 2012 nr. 95, 10 aug 2012 nr. 809, 3 jan 2013 nr. 7, 28 juni 2013 nr. 845, 12 sep 2013 nr. 1076, 27 jan 2014 nr. 95, 7 mars 2014 nr. 257, 14 mars 2014 nr. 279, 28 mai 2015 nr. 576, 6 okt 2015 nr. 1164, 15 jan 2016 nr. 71, 25 mai 2016 nr. 521, 20 nov 2017 nr. 1803, 24 nov 2020 nr. 2575 (bl.a. korttittel), 3 jan 2021 nr. 44 (i kraft 15 jan 2021), 13 jan 2021 nr. 83 (i kraft 15 jan 2021), 18 jan 2021 nr. 116, 19 jan 2022 nr. 93, 27 mai 2022 nr. 931, 13 jan 2021 nr. 83 (i kraft 1 juli 2022), 1 juli 2022 nr. 1289, 13 jan 2021 nr. 83 (i kraft 1 april 2023), 14 april 2023 nr. 539 (i kraft 1 juli 2023), 31 okt 2023 nr. 1987 (i kraft 1 jan 2024), 28 juni 2024 nr. 1521, 9 des 2024 nr. 3003, 12 des 2024 nr. 3069, 11 des 2024 nr. 3054 (i kraft 1 jan 2025), 24 mars 2025 nr. 503, 8 juli 2025 nr. 1504, 30 sep 2025 nr. 1969, 1 des 2025 nr. 2374 (i kraft 1 jan 2026), 8 des 2026 nr. 2692 (i kraft 1 jan 2027). Endres ved forskrift 14 okt 2026 nr. 2060 (i kraft 1 april 2027). Rettelser: 29.09.2010 (vedlegg 3 nr. 1 tabellen), 20.03.2014 (§ 16 andre ledd), 15.01.2021 (tegnsetting i lister tilpasset universell utforming), 17.01.2023 (vedlegg 2, lenke til nettside oppdatert).
 - **Kilde:** <https://lovdata.no/forskrift/2009-12-21-1743>
 
 ## Kapittel I. Generelle bestemmelser
@@ -501,27 +501,36 @@ Fiskeridirektoratet kan for bestemte grupper av norske fiske- og fangstfartøy g
 
 ### § 21. Saklig og stedlig virkeområde for rapportering til Havforskningsinstituttet
 
-Bestemmelsene i dette kapittelet gjelder for norske fiske- og fangstfartøy på eller over 15 meter største lengde som nevnt i [§ 10](for-2009-12-21-1743-ers-forskriften.md), som deltar i fiske etter følgende arter:
+Bestemmelsene i dette kapittelet gjelder for norske fiske- og fangstfartøy som nevnt i [§ 10](for-2009-12-21-1743-ers-forskriften.md):
 
-| *Art* | *FAO kode* | *Latinsk navn* |
-| --- | --- | --- |
-| Sild | HER | *Clupea harengus* |
-| Kolmule | WHB | *Micromesistius poutassou* |
-| Makrell | MAC | *Scomber scombrus* |
-| Brisling | SPR | *Sprattus sprattus* |
-| Øyepål | NOP | *Trisopterus esmarkii* |
-| Hestmakrell | HOM | *Trachurus trachurus* |
-| Lodde | CAP | *Mallotus villosus* |
-| Strømsild/vassild | ARG | *Argentina spp.* |
-| Vassild | ARU | *Argentina silus* |
-| Strømsild | ARY | *Argentina sphyraena* |
-| Tobis og annen sil | SAN | *Ammodytes* |
+a. på eller over 15 meter største lengde, som deltar i fiske etter følgende arter:
+
+   | *Art* | *FAO-kode* | *Latinsk navn* |
+   | --- | --- | --- |
+   | Sild | HER | *Clupea harengus* |
+   | Kolmule | WHB | *Micromesistius poutassou* |
+   | Makrell | MAC | *Scomber scombrus* |
+   | Brisling | SPR | *Sprattus sprattus* |
+   | Øyepål | NOP | *Trisopterus esmarkii* |
+   | Hestmakrell | HOM | *Trachurus trachurus* |
+   | Lodde | CAP | *Mallotus villosus* |
+   | Strømsild/vassild | ARG | *Argentina* spp. |
+   | Vassild | ARU | *Argentina silus* |
+   | Strømsild | ARY | *Argentina sphyraena* |
+   | Tobis og annen sil | SAN | *Ammodytes* |
+b. uavhengig av størrelse, som har torsketråltillatelse og deltar i fiske etter følgende arter:
+
+   | *Art* | *FAO-kode* | *Latinsk navn* |
+   | --- | --- | --- |
+   | Torsk | COD | *Gadus morhua* |
+   | Hyse | HAD | *Melanogrammus aeglefinus* |
+   | Sei | POK | *Pollachius virens* |
 
 Meldinger angitt i dette kapittelet sendes via det elektroniske rapporteringssystemet (ERS), jf. [§ 5](for-2009-12-21-1743-ers-forskriften.md), med Havforskningsinstituttet som meldingsmottaker.
 
 Fiske- og fangstfartøy som omfattes av kapittelet, plikter å rette seg etter det Havforskningsinstituttet til enhver tid bestemmer når det gjelder ulike typer utstyr som fartøyet skal ha med om bord under fiskeoperasjoner. Havforskningsinstituttet bærer kostnadene ved det aktuelle utstyret, og eventuelle kostnader ved ombygging, dersom Havforskningsinstituttet krever dette.
 
-*Tilføyd ved forskrift [3 jan 2021 nr. 44](https://lovdata.no/forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrifter [14 april 2023 nr. 539](https://lovdata.no/forskrift/2023-04-14-539) (i kraft 1 juli 2023), [28 juni 2024 nr. 1521](https://lovdata.no/forskrift/2024-06-28-1521). **Endres** ved forskrift [8 des 2026 nr. 2692](for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis.md) (i kraft 1 jan 2027).*
+*Tilføyd ved forskrift [3 jan 2021 nr. 44](https://lovdata.no/forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrifter [14 april 2023 nr. 539](https://lovdata.no/forskrift/2023-04-14-539) (i kraft 1 juli 2023), [28 juni 2024 nr. 1521](https://lovdata.no/forskrift/2024-06-28-1521), [8 des 2026 nr. 2692](for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis.md) (i kraft 1 jan 2027).*
 
 ### § 22. Melding om havneavgang til Havforskningsinstituttet
 
@@ -608,9 +617,18 @@ Melding om fangst til Havforskningsinstituttet skal inneholde opplysninger angit
 
 ### § 24. Plikt til å foreta prøvetaking
 
-Fartøy som nevnt i [§ 21](for-2009-12-21-1743-ers-forskriften.md) skal sette til side en prøve på om lag 15 kilo fra fiskeoperasjonen. Dersom fartøyet mottar returmelding på HIF-melding om at det skal tas prøve, skal prøven straks pakkes i emballasje fra Havforskningsinstituttet, og fryses inn. Dersom fartøyet ikke har mulighet til å fryse inn prøven, skal denne oppbevares på slik måte som Havforskningsinstituttet bestemmer i det enkelte tilfellet. Prøver som er tatt, skal leveres til det norske mottaksanlegget som fartøyet lander ved, dersom det ikke avtales annet mellom fartøyet og Havforskningsinstituttet.
+Fartøy som nevnt i [§ 21](for-2009-12-21-1743-ers-forskriften.md) skal ta en prøve fra hver fiskeoperasjon det skal sendes melding om etter [§ 23](for-2009-12-21-1743-ers-forskriften.md). Prøven skal sendes inn dersom fartøyet mottar returmelding på HIF-melding om det. Prøven skal tas og sendes inn som følger:
 
-*Tilføyd ved forskrift [3 jan 2021 nr. 44](https://lovdata.no/forskrift/2021-01-03-44) (i kraft 15 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2692](for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis.md) (i kraft 1 jan 2027).*
+| *Art* | *Prøve som skal tas* | *Ved returmelding om innsending* |
+| --- | --- | --- |
+| Arter som nevnt i [§ 21 første ledd bokstav a](for-2009-12-21-1743-ers-forskriften.md) | Omtrent 15 kilo fra fiskeoperasjonen | Prøven skal straks pakkes i emballasje fra Havforskningsinstituttet og fryses. Dersom fartøyet ikke har mulighet til å fryse inn prøven, skal denne oppbevares på slik måte som Havforskningsinstituttet bestemmer i det enkelte tilfellet. |
+| Arter som nevnt i [§ 21 første ledd bokstav b](for-2009-12-21-1743-ers-forskriften.md) | 21 fisk i rund tilstand, plukket ut fra fiskeoperasjonen | Otolittene skal tas ut og sendes til Havforskningsinstituttet, med opplysning om hvilken fiskeoperasjon prøven er tatt fra. |
+
+Prøver av arter som nevnt i [§ 21 første ledd bokstav a](for-2009-12-21-1743-ers-forskriften.md) skal leveres til det norske mottaksanlegget som fartøyet lander ved, dersom det ikke avtales annet mellom fartøyet og Havforskningsinstituttet.
+
+Havforskningsinstituttet gir nærmere veiledning om gjennomføringen av prøvetakingen.
+
+*Tilføyd ved forskrift [3 jan 2021 nr. 44](https://lovdata.no/forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrift [8 des 2026 nr. 2692](for-2026-12-08-2692-forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fis.md) (i kraft 1 jan 2027).*
 
 ### § 25. Melding om prøver til Havforskningsinstituttet
 

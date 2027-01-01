@@ -7,10 +7,10 @@
 - **Hjemmel:** lov 12.03.1993 nr. 32; forskrift 14.05.1993 nr. 345
 - **Publisert i:** Avd I 1993 979
 - **I kraft fra:** 1993-09-15
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 19.12.2025 nr. 2824 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3161 fra 2027-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Landbruksdepartementet (nå Landbruks- og matdepartementet) 6. august 1993 med hjemmel i lov 12. mars 1993 nr. 32 om planteforedlerrett (planteforedlerloven) og delegeringsvedtak av 14. mai 1993 nr. 345. Endret ved forskrifter 6 februar 1995 nr. 262, 16 juli 1997 nr. 899, 9 jan 2004 nr. 180, 17 april 2008 nr. 371, 25 juni 2010 nr. 937, 16 juni 2015 nr. 718, 12 des 2018 nr. 2027, 17 juni 2019 nr. 757 (i kraft 1 juli 2019), 19 des 2019 nr. 2078 (i kraft 1 jan 2020), 23 des 2020 nr. 3173 (i kraft 1 jan 2021), 21 des 2021 nr. 3934 (i kraft 1 jan 2022), 19 april 2022 nr. 594 (i kraft 1 juni 2022), 20 des 2022 nr. 2372 (i kraft 1 jan 2023), 18 des 2023 nr. 2174 (i kraft 1 jan 2024), 19 des 2024 nr. 3318 (i kraft 1 jan 2025), 30 juni 2025 nr. 1369 (i kraft 1 jan 2026), 19 des 2025 nr. 2824 (i kraft 1 jan 2026).
+- **Merknad:** Hjemmel: Fastsatt av Landbruksdepartementet (nå Landbruks- og matdepartementet) 6. august 1993 med hjemmel i lov 12. mars 1993 nr. 32 om planteforedlerrett (planteforedlerloven) og delegeringsvedtak av 14. mai 1993 nr. 345. Endret ved forskrifter 6 februar 1995 nr. 262, 16 juli 1997 nr. 899, 9 jan 2004 nr. 180, 17 april 2008 nr. 371, 25 juni 2010 nr. 937, 16 juni 2015 nr. 718, 12 des 2018 nr. 2027, 17 juni 2019 nr. 757 (i kraft 1 juli 2019), 19 des 2019 nr. 2078 (i kraft 1 jan 2020), 23 des 2020 nr. 3173 (i kraft 1 jan 2021), 21 des 2021 nr. 3934 (i kraft 1 jan 2022), 19 april 2022 nr. 594 (i kraft 1 juni 2022), 20 des 2022 nr. 2372 (i kraft 1 jan 2023), 18 des 2023 nr. 2174 (i kraft 1 jan 2024), 19 des 2024 nr. 3318 (i kraft 1 jan 2025), 30 juni 2025 nr. 1369 (i kraft 1 jan 2026), 19 des 2025 nr. 2824 (i kraft 1 jan 2026), 17 des 2026 nr. 3161 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/1993-08-06-832>
 
 ## Kapittel 1. Alminnelige bestemmelser
@@ -282,27 +282,27 @@ Sekretariatet for Plantesortsnemnda legges til Mattilsynet.
 
 #### § 18.
 
-For virksomhet utført i forbindelse med gjennomføring av [lov om planteforedlerrett](../lover/lov-1993-03-12-32-planteforedlerloven.md) skal følgende avgifter og gebyrer betales:
+For virksomhet utført i forbindelse med gjennomføring av lov
 
-- Søknadsgebyr kr 1 795
-- Årsavgift for beskyttet sort kr 2 150
-- Tilleggsavgift for ny betalingsfrist for årsavgift kr 595
-- Klagegebyr kr 1 555
-- Gjenopptakelsesgebyr kr 595
-- Gebyr for begjæring om oppreisning kr 1 200
-- Trykkingsavgift pr. side kr 241
-- Gebyr for merknader i registeret om overdragelse eller navneendring kr 241
-- Gebyr for merknader i registeret om endring i fullmektig forhold kr 241
-- Gebyr for merknader i registeret om pantsettelse kr 595
-- Gebyr for utskrifter fra registeret kr 241
+- Søknadsgebyr kr 1 850
+- Årsavgift for beskyttet sort kr 2 215
+- Tilleggsavgift for ny betalingsfrist for årsavgift kr 615
+- Klagegebyr kr 1 600
+- Gjenopptakelsesgebyr kr 615
+- Gebyr for begjæring om oppreisning kr 1 235
+- Trykkingsavgift pr. side kr 248
+- Gebyr for merknader i registeret om overdragelse eller navneendring kr 248
+- Gebyr for merknader i registeret om endring i fullmektig forhold kr 248
+- Gebyr for merknader i registeret om pantsettelse kr 615
+- Gebyr for utskrifter fra registeret kr 248
 
-Dersom et krav om anmerkning omfatter panteretter i flere planteforedlerretter m.m. som skal sikre samme pantekrav, betales et gebyr på kr 585 for den første anmerkningen med tillegg av kr 100 for hver ytterligere anmerkning i registeret.
+Dersom et krav om anmerkning omfatter panteretter i flere planteforedlerretter m.m. som skal sikre samme pantekrav, betales et gebyr på kr 605 for den første anmerkningen med tillegg av kr 100 for hver ytterligere anmerkning i registeret.
 
 I tillegg skal det betales gebyr for nyhetsprøving. Plantesortsnemnda fastsetter prøvegebyret etter en vurdering av hvert enkelt tilfelle med utgangspunkt i prøveinstitusjonens takster. Det skal ikke betales årsavgift for det året da planteforedlerretten ble meddelt.
 
 Plantesortsnemnda kan i særlige tilfeller gi tillatelse til utsatt frist for betaling av årsavgift.
 
-*Endret ved [forskrifter 6 feb 1995 nr. 262](https://lovdata.no/forskrift/1995-02-06-262), [17 april 2008 nr. 371](https://lovdata.no/forskrift/2008-04-17-371), [16 juni 2015 nr. 718](https://lovdata.no/forskrift/2015-06-16-718) (i kraft 1 juli 2015), [12 des 2018 nr. 2027](https://lovdata.no/forskrift/2018-12-12-2027) (i kraft 1 jan 2019), [19 des 2019 nr. 2078](https://lovdata.no/forskrift/2019-12-19-2078) (i kraft 1 jan 2020), [23 des 2020 nr. 3173](https://lovdata.no/forskrift/2020-12-23-3173) (i kraft 1 jan 2021), [21 des 2021 nr. 3934](https://lovdata.no/forskrift/2021-12-21-3934) (i kraft 1 jan 2022), [20 des 2022 nr. 2372](https://lovdata.no/forskrift/2022-12-20-2372) (i kraft 1 jan 2023), [18 des 2023 nr. 2174](https://lovdata.no/forskrift/2023-12-18-2174) (i kraft 1 jan 2024), [19 des 2024 nr. 3318](https://lovdata.no/forskrift/2024-12-19-3318) (i kraft 1 jan 2025), [19 des 2025 nr. 2824](https://lovdata.no/forskrift/2025-12-19-2824) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 6 feb 1995 nr. 262](https://lovdata.no/forskrift/1995-02-06-262), [17 april 2008 nr. 371](https://lovdata.no/forskrift/2008-04-17-371), [16 juni 2015 nr. 718](https://lovdata.no/forskrift/2015-06-16-718) (i kraft 1 juli 2015), [12 des 2018 nr. 2027](https://lovdata.no/forskrift/2018-12-12-2027) (i kraft 1 jan 2019), [19 des 2019 nr. 2078](https://lovdata.no/forskrift/2019-12-19-2078) (i kraft 1 jan 2020), [23 des 2020 nr. 3173](https://lovdata.no/forskrift/2020-12-23-3173) (i kraft 1 jan 2021), [21 des 2021 nr. 3934](https://lovdata.no/forskrift/2021-12-21-3934) (i kraft 1 jan 2022), [20 des 2022 nr. 2372](https://lovdata.no/forskrift/2022-12-20-2372) (i kraft 1 jan 2023), [18 des 2023 nr. 2174](https://lovdata.no/forskrift/2023-12-18-2174) (i kraft 1 jan 2024), [19 des 2024 nr. 3318](https://lovdata.no/forskrift/2024-12-19-3318) (i kraft 1 jan 2025), [19 des 2025 nr. 2824](https://lovdata.no/forskrift/2025-12-19-2824) (i kraft 1 jan 2026), [17 des 2026 nr. 3161](https://lovdata.no/forskrift/2026-12-17-3161) (i kraft 1 jan 2027).*
 
 ### Frister for betaling av avgift
 

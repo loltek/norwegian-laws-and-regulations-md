@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales avgift til statskassen for
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales avgift til statskassen for
 
 a. forsikringsavtaler om lovbestemt trafikktrygd (ansvarsforsikring) for innenlandsregistrerte motorvogner
 b. gebyr for uforsikrede motorvogner eller motorvogner der ny eier ikke har tegnet egen forsikring, og som Trafikkforsikringsforeningen har mottatt.

@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 12. desember 1975 nr. 59 om dokumentavgift](../lover/lov-1975-12-12-59-dokumentavgiftsloven.md) betales avgift til statskassen ved tinglysing av dokument som overfører hjemmel til fast eiendom, herunder bygning på fremmed grunn og tilhørende festerett til tomta. Avgift skal betales med 2,5 pst. av avgiftsgrunnlaget, men minst kr 250.
+Fra 1. januar 2026 skal det i henhold til [lov 12. desember 1975 nr. 59 om dokumentavgift](https://lovdata.no/lov/1975-12-12-59) betales avgift til statskassen ved tinglysing av dokument som overfører hjemmel til fast eiendom, herunder bygning på fremmed grunn og tilhørende festerett til tomta. Avgift skal betales med 2,5 pst. av avgiftsgrunnlaget, men minst kr 250.
 
 Ved tinglysing av første gangs overføring av hjemmel til eierseksjon eller til fysisk del av eiendom i forbindelse med oppløsning av borettslag og boligaksjeselskaper, betales avgift med kr 1 000 per hjemmelsoverføring.
 

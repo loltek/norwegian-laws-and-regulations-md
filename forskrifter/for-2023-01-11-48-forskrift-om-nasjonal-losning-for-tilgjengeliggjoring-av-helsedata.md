@@ -7,9 +7,9 @@
 - **Hjemmel:** lov 02.07.1999 nr. 64/§29; lov 02.07.1999 nr. 64/§29e; lov 20.06.2014 nr. 43/§19e; lov 20.06.2014 nr. 43/§20
 - **Kunngjort:** 2023-01-17 14:35
 - **I kraft fra:** 2023-01-11
-- **Siste endring i kraft:** 2026-07-01
-- **Sist endret ved:** forskrift 15.06.2026 nr. 1084 fra 2026-07-01
-- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 11. januar 2023 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29 sjette ledd og lov 20. juni 2014 nr. 43 om helseregistre og behandling av helseopplysninger (helseregisterloven) § 19e femte ledd og § 20. Tilføyd hjemmel: Lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29e. Endret ved forskrifter 7 mars 2023 nr. 307 (i kraft 15 mars 2023), 21 des 2023 nr. 2281 (i kraft 1 jan 2024), 15 juni 2026 nr. 1084 (i kraft 1 juli 2026). Endres ved forskrift 3 nov 2026 nr. 2261 (i kraft 1 jan 2027).
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 03.11.2026 nr. 2261 fra 2027-01-01
+- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 11. januar 2023 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29 sjette ledd og lov 20. juni 2014 nr. 43 om helseregistre og behandling av helseopplysninger (helseregisterloven) § 19e femte ledd og § 20. Tilføyd hjemmel: Lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 29e. Endret ved forskrifter 7 mars 2023 nr. 307 (i kraft 15 mars 2023), 21 des 2023 nr. 2281 (i kraft 1 jan 2024), 15 juni 2026 nr. 1084 (i kraft 1 juli 2026), 3 nov 2026 nr. 2261 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2023-01-11-48>
 
 ## § 1. Etablering av en nasjonal løsning
@@ -141,6 +141,7 @@ g. Nasjonalt register over hjerte- og karlidelser
 h. System for bivirkningsrapportering
 i. Kommunalt pasient- og brukerregister (KPR)
 j. Legemiddelregisteret
-k. Helsearkivregisteret.
+k. Helsearkivregisteret
+l. Befolkningsbaserte helseundersøkelser som Folkehelseinstituttet er dataansvarlig for.
 
-*Endret ved forskrift [7 mars 2023 nr. 307](https://lovdata.no/forskrift/2023-03-07-307) (i kraft 15 mars 2023). **Endres** ved forskrift [3 nov 2026 nr. 2261](for-2026-11-03-2261-forskrift-om-endring-i-forskrift-om-nasjonal-losning-for-tilgjengeliggjoring-av-helsedata.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [7 mars 2023 nr. 307](https://lovdata.no/forskrift/2023-03-07-307) (i kraft 15 mars 2023), [3 nov 2026 nr. 2261](for-2026-11-03-2261-forskrift-om-endring-i-forskrift-om-nasjonal-losning-for-tilgjengeliggjoring-av-helsedata.md) (i kraft 1 jan 2027).*

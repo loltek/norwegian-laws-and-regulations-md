@@ -15,7 +15,7 @@
 
 ## I
 
-Finansdepartementet delegerer med dette sin myndighet til å fatte vedtak om helt eller delvis frafallelse av avgift etter [lov av 19. juni 1959 nr. 2](../lover/lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md) om avgifter vedrørende motorkjøretøyer og båter [§ 8](../lover/lov-1959-06-19-2-motorkjoretoy-og-baatavgiftsloven.md) til Toll- og avgiftsdirektoratet.
+Finansdepartementet delegerer med dette sin myndighet til å fatte vedtak om helt eller delvis frafallelse av avgift etter [lov av 19. juni 1959 nr. 2](https://lovdata.no/lov/1959-06-19-2) om avgifter vedrørende motorkjøretøyer og båter [§ 8](https://lovdata.no/lov/1959-06-19-2/§8) til Toll- og avgiftsdirektoratet.
 
 ## II
 

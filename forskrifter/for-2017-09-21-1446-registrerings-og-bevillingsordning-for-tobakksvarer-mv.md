@@ -8,10 +8,10 @@
 - **Hjemmel:** lov 09.03.1973 nr. 14/§4; lov 09.03.1973 nr. 14/§5; lov 09.03.1973 nr. 14/§6; lov 09.03.1973 nr. 14/§7; lov 09.03.1973 nr. 14/§8; lov 09.03.1973 nr. 14/§9; lov 09.03.1973 nr. 14/§10; lov 09.03.1973 nr. 14/§11; lov 09.03.1973 nr. 14/§15; lov 09.03.1973 nr. 14/§16a; lov 09.03.1973 nr. 14/§19; lov 09.03.1973 nr. 14/§22; lov 09.03.1973 nr. 14/§35a; lov 09.03.1973 nr. 14/§39; lov 09.03.1973 nr. 14/§45
 - **Kunngjort:** 2017-09-25 15:20
 - **I kraft fra:** 2017-10-26
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 28.11.2025 nr. 2360 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 09.12.2026 nr. 2726 fra 2027-01-01
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 21. september 2017 med hjemmel i lov 9. mars 1973 nr. 14 om vern mot tobakksskader (tobakksskadeloven) § 4, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 15, § 16a, § 19, § 22, § 35a, § 39 og § 45. Endret ved forskrifter 13 des 2018 nr. 2004, 19 des 2019 nr. 2007 (i kraft 1 jan 2020), 29 okt 2020 nr. 2178 (i kraft 1 nov 2020, bl.a tittel), 18 nov 2020 nr. 2390 (i kraft 1 jan 2021), 18 april 2021 nr. 1252, 25 nov 2021 nr. 3525 (i kraft 1 jan 2022), 22 juni 2022 nr. 1154 (i kraft 1 juli 2022), 31 okt 2022 nr. 1915 (i kraft 1 jan 2023), 3 nov 2023 nr. 1792 (i kraft 1 jan 2024), 2 feb 2024 nr. 187, 26 nov 2024 nr. 2857 (i kraft 1 jan 2025), 28 nov 2025 nr. 2360 (i kraft 1 jan 2026). Endres ved forskrift 9 des 2026 nr. 2726 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet 21. september 2017 med hjemmel i lov 9. mars 1973 nr. 14 om vern mot tobakksskader (tobakksskadeloven) § 4, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 15, § 16a, § 19, § 22, § 35a, § 39 og § 45. Endret ved forskrifter 13 des 2018 nr. 2004, 19 des 2019 nr. 2007 (i kraft 1 jan 2020), 29 okt 2020 nr. 2178 (i kraft 1 nov 2020, bl.a tittel), 18 nov 2020 nr. 2390 (i kraft 1 jan 2021), 18 april 2021 nr. 1252, 25 nov 2021 nr. 3525 (i kraft 1 jan 2022), 22 juni 2022 nr. 1154 (i kraft 1 juli 2022), 31 okt 2022 nr. 1915 (i kraft 1 jan 2023), 3 nov 2023 nr. 1792 (i kraft 1 jan 2024), 2 feb 2024 nr. 187, 26 nov 2024 nr. 2857 (i kraft 1 jan 2025), 28 nov 2025 nr. 2360 (i kraft 1 jan 2026), 9 des 2026 nr. 2726 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2017-09-21-1446>
 
 ## Kapittel 1. Innledende bestemmelser
@@ -343,11 +343,11 @@ Ved vurderingen av om det skal ilegges salgsforbud, og for hvor lenge, kan det b
 
 ### § 33. Tilsynsavgift for salgssteder
 
-Tilsynsmyndigheten kan kreve en årlig tilsynsavgift fra salgssteder for tobakksvarer og tobakkssurrogater til forbruker på 5900 kroner.
+Tilsynsmyndigheten kan kreve en årlig tilsynsavgift fra salgssteder for tobakksvarer og tobakkssurrogater til forbruker på 6080 kroner.
 
-Fra midlertidige salgssteder kan tilsynsmyndigheten kreve en årlig tilsynsavgift på 1580 kroner.
+Fra midlertidige salgssteder kan tilsynsmyndigheten kreve en årlig tilsynsavgift på 1630 kroner.
 
-*Endret ved [forskrifter 13 des 2018 nr. 2004](https://lovdata.no/forskrift/2018-12-13-2004) (i kraft 1 jan 2019), [19 des 2019 nr. 2007](https://lovdata.no/forskrift/2019-12-19-2007) (i kraft 1 jan 2020), [29 okt 2020 nr. 2178](https://lovdata.no/forskrift/2020-10-29-2178) (i kraft 1 nov 2020, tidligere § 24), [18 nov 2020 nr. 2390](https://lovdata.no/forskrift/2020-11-18-2390) (i kraft 1 jan 2021), [25 nov 2021 nr. 3525](https://lovdata.no/forskrift/2021-11-25-3525) (i kraft 1 jan 2022), [31 okt 2022 nr. 1915](https://lovdata.no/forskrift/2022-10-31-1915) (i kraft 1 jan 2023), [3 nov 2023 nr. 1792](https://lovdata.no/forskrift/2023-11-03-1792) (i kraft 1 jan 2024), [26 nov 2024 nr. 2857](https://lovdata.no/forskrift/2024-11-26-2857) (i kraft 1 jan 2025), [28 nov 2025 nr. 2360](https://lovdata.no/forskrift/2025-11-28-2360) (i kraft 1 jan 2026). **Endres** ved forskrift [9 des 2026 nr. 2726](for-2026-12-09-2726-forskrift-om-endring-i-forskrift-om-registrerings-og-bevillingsordning-for-tobakksvarer-mv.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 13 des 2018 nr. 2004](https://lovdata.no/forskrift/2018-12-13-2004) (i kraft 1 jan 2019), [19 des 2019 nr. 2007](https://lovdata.no/forskrift/2019-12-19-2007) (i kraft 1 jan 2020), [29 okt 2020 nr. 2178](https://lovdata.no/forskrift/2020-10-29-2178) (i kraft 1 nov 2020, tidligere § 24), [18 nov 2020 nr. 2390](https://lovdata.no/forskrift/2020-11-18-2390) (i kraft 1 jan 2021), [25 nov 2021 nr. 3525](https://lovdata.no/forskrift/2021-11-25-3525) (i kraft 1 jan 2022), [31 okt 2022 nr. 1915](https://lovdata.no/forskrift/2022-10-31-1915) (i kraft 1 jan 2023), [3 nov 2023 nr. 1792](https://lovdata.no/forskrift/2023-11-03-1792) (i kraft 1 jan 2024), [26 nov 2024 nr. 2857](https://lovdata.no/forskrift/2024-11-26-2857) (i kraft 1 jan 2025), [28 nov 2025 nr. 2360](https://lovdata.no/forskrift/2025-11-28-2360) (i kraft 1 jan 2026), [9 des 2026 nr. 2726](for-2026-12-09-2726-forskrift-om-endring-i-forskrift-om-registrerings-og-bevillingsordning-for-tobakksvarer-mv.md) (i kraft 1 jan 2027).*
 
 ### § 34. (Opphevet)
 

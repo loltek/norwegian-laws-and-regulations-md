@@ -11,7 +11,7 @@
 
 ## § 1.
 
-Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](../lover/lov-1933-05-19-11-saeravgiftsloven.md) betales avgift til statskassen ved innførsel og innenlandsk produksjon av sukker mv. med kr 9,67 per kg av varens avgiftspliktige vekt.
+Fra 1. januar 2026 skal det i henhold til [lov 19. mai 1933 nr. 11 om særavgifter](https://lovdata.no/lov/1933-05-19-11) betales avgift til statskassen ved innførsel og innenlandsk produksjon av sukker mv. med kr 9,67 per kg av varens avgiftspliktige vekt.
 
 Avgiftsplikten omfatter:
 

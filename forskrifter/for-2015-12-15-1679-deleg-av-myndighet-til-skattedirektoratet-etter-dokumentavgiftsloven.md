@@ -15,7 +15,7 @@
 
 ## I
 
-Finansdepartementets myndighet til å fatte vedtak om fritak for eller nedsettelse av dokumentavgiftskrav, herunder tilleggsavgift og renter, etter Stortingets årlige avgiftsvedtak og [lov 12. desember 1975 nr. 59](../lover/lov-1975-12-12-59-dokumentavgiftsloven.md) om dokumentavgift [§ 3](../lover/lov-1975-12-12-59-dokumentavgiftsloven.md) delegeres til Skattedirektoratet.
+Finansdepartementets myndighet til å fatte vedtak om fritak for eller nedsettelse av dokumentavgiftskrav, herunder tilleggsavgift og renter, etter Stortingets årlige avgiftsvedtak og [lov 12. desember 1975 nr. 59](https://lovdata.no/lov/1975-12-12-59) om dokumentavgift [§ 3](https://lovdata.no/lov/1975-12-12-59/§3) delegeres til Skattedirektoratet.
 
 ## II
 

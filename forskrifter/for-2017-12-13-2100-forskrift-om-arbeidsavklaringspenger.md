@@ -7,11 +7,11 @@
 - **Hjemmel:** lov 28.02.1997 nr. 19/§11-6; lov 28.02.1997 nr. 19/§11-8; lov 28.02.1997 nr. 19/§11-9; lov 28.02.1997 nr. 19/§11-10; lov 28.02.1997 nr. 19/§11-11; lov 28.02.1997 nr. 19/§11-12; lov 28.02.1997 nr. 19/§11-14; lov 28.02.1997 nr. 19/§11-20; lov 28.02.1997 nr. 19/§11-23; lov 28.02.1997 nr. 19/§11-24; lov 28.02.1997 nr. 19/§11-31; lov 16.06.2017 nr. 43
 - **Kunngjort:** 2017-12-18 15:50
 - **I kraft fra:** 2018-01-01
-- **Siste endring i kraft:** 2026-03-24
-- **Sist endret ved:** forskrift 24.03.2026 nr. 505
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 17.12.2026 nr. 2970 fra 2027-01-01
 - **Endrer:** forskrift 10.02.2010 nr. 152; forskrift 10.02.2010 nr. 153
 - **Gjelder for:** Norge
-- **Merknad:** Hjemmel: Fastsatt av Arbeids- og sosialdepartementet 13. desember 2017 med hjemmel i lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 11-6, § 11-8, § 11-9, § 11-10, § 11-11, § 11-12, § 11-14, § 11-20, § 11-23, § 11-24 og § 11-31 og lov 16. juni 2017 nr. 43 om endringer i folketrygdloven mv. (arbeidsavklaringspenger og tilleggsstønader til arbeidsrettede tiltak mv.) del V nr. 8. Endret ved forskrifter 20 des 2017 nr. 2312, 29 juli 2019 nr. 1034, 24 juni 2022 nr. 1179 (i kraft 1 juli 2022), 20 des 2022 nr. 2376 (i kraft 1 feb 2023), 19 des 2023 nr. 2125 (i kraft 1 jan 2024), 18 des 2024 nr. 3267 (i kraft 1 jan 2025), 17 des 2025 nr. 2713 (i kraft 1 jan 2026), 24 mars 2026 nr. 505. Endres ved forskrift 17 des 2026 nr. 2970 (i kraft 1 jan 2027).
+- **Merknad:** Hjemmel: Fastsatt av Arbeids- og sosialdepartementet 13. desember 2017 med hjemmel i lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) § 11-6, § 11-8, § 11-9, § 11-10, § 11-11, § 11-12, § 11-14, § 11-20, § 11-23, § 11-24 og § 11-31 og lov 16. juni 2017 nr. 43 om endringer i folketrygdloven mv. (arbeidsavklaringspenger og tilleggsstønader til arbeidsrettede tiltak mv.) del V nr. 8. Endret ved forskrifter 20 des 2017 nr. 2312, 29 juli 2019 nr. 1034, 24 juni 2022 nr. 1179 (i kraft 1 juli 2022), 20 des 2022 nr. 2376 (i kraft 1 feb 2023), 19 des 2023 nr. 2125 (i kraft 1 jan 2024), 18 des 2024 nr. 3267 (i kraft 1 jan 2025), 17 des 2025 nr. 2713 (i kraft 1 jan 2026), 24 mars 2026 nr. 505, 17 des 2026 nr. 2970 (i kraft 1 jan 2027).
 - **Kilde:** <https://lovdata.no/forskrift/2017-12-13-2100>
 
 ## § 1. Virkeområde
@@ -70,9 +70,9 @@ Dersom sykdommen eller skaden medfører at avbruddet i studiet vil være av leng
 
 ## § 8. Barnetillegg
 
-Til et medlem som forsørger barn ytes et barnetillegg på 38 kroner per dag for hvert barn fem dager i uka.
+Til et medlem som forsørger barn ytes et barnetillegg på 39 kroner per dag for hvert barn fem dager i uka.
 
-*Endret ved forskrifter [20 des 2022 nr. 2376](https://lovdata.no/forskrift/2022-12-20-2376) (i kraft 1 feb 2023), [19 des 2023 nr. 2125](https://lovdata.no/forskrift/2023-12-19-2125) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](https://lovdata.no/forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](https://lovdata.no/forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](for-2026-12-17-2970-forskrift-om-endring-av-satser.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [20 des 2022 nr. 2376](https://lovdata.no/forskrift/2022-12-20-2376) (i kraft 1 feb 2023), [19 des 2023 nr. 2125](https://lovdata.no/forskrift/2023-12-19-2125) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](https://lovdata.no/forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](https://lovdata.no/forskrift/2025-12-17-2713) (i kraft 1 jan 2026), [17 des 2026 nr. 2970](for-2026-12-17-2970-forskrift-om-endring-av-satser.md) (i kraft 1 jan 2027).*
 
 ## § 9. Unntak fra avkortning for fosterforeldre
 

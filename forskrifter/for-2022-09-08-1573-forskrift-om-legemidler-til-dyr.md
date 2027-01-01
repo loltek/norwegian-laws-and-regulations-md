@@ -7,10 +7,10 @@
 - **Hjemmel:** lov 04.12.1992 nr. 132/§2d; lov 04.12.1992 nr. 132/§3; lov 04.12.1992 nr. 132/§10; lov 04.12.1992 nr. 132/§16; lov 04.12.1992 nr. 132/§18; lov 04.12.1992 nr. 132/§25b; lov 04.12.1992 nr. 132/§28; lov 04.12.1992 nr. 132/§28a; lov 15.06.2001 nr. 75/§18
 - **Kunngjort:** 2022-09-16 14:10
 - **I kraft fra:** 2022-09-16
-- **Siste endring i kraft:** 2026-09-28
-- **Sist endret ved:** forskrift 28.09.2026 nr. 1929
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 19.12.2026 nr. 3301 fra 2027-01-01
 - **Siste rettelse:** 2025-01-02 (§ 1-10, ajourføringsfeil)
-- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet, Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 8. september 2022 med hjemmel i lov 4. desember 1992 nr. 132 om legemidler § 2d, § 3, § 10, § 16, § 18, § 25b, § 28 og § 28a. Tilføyd hjemmel: Lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 18 tredje ledd. EØS-henvisninger: EØS-avtalen vedlegg II kap. XIII nr. 22 (forordning (EU) 2019/6 som endret ved forordning (EU) 2021/805 og forordning (EU) 2023/183), nr. 22a (forordning (EU) 2021/16), nr. 22b (forordning (EU) 2021/17 som endret ved forordning (EU) 2023/997, forordning (EU) 2024/916, forordning (EU) 2025/163 og forordning (EU) 2026/758), nr. 22c (forordning (EU) 2021/578), nr. 22d (forordning (EU) 2021/1904), nr. 22e (forordning (EU) 2021/1248), nr. 22f (forordning (EU) 2021/1280), nr. 22g (forordning (EU) 2021/1760), nr. 22h (forordning (EU) 2022/209), nr. 22i (forordning (EU) 2022/839), nr. 22j (forordning (EU) 2021/128), nr. 22k (forordning (EU) 2022/1255), nr. 22m (forordning (EU) 2024/875), nr. 22n (forordning (EU) 2024/878), nr. 22o (forordning (EU) 2024/1973), nr. 22p (forordning (EU) 2024/1159), nr. 22q (forordning (EU) 2025/2154) og nr. 22r (forordning (EU) 2025/2091 som endret ved forordning (EU) 2026/857). Endret ved forskrift 14 okt 2022 nr. 1764, endret ved rettelse 16 des 2022 nr. 2243 (i kraft 16 sep 2022), endret ved forskrifter 20 des 2022 nr. 2411, 21 des 2022 nr. 2430 (i kraft 1 jan 2023), 17 feb 2023 nr. 221, 20 mars 2023 nr. 357, 20 des 2023 nr. 2165 (i kraft 1 jan 2024), 21 des 2023 nr. 2286 (i kraft 1 jan 2024), 30 april 2024 nr. 714, 30 april 2024 nr. 747, 11 sep 2024 nr. 2118, 6 des 2024 nr. 2992, 20 des 2024 nr. 3418 19 des 2024 nr. 3284 (i kraft 1 jan 2025), 21 jan 2025 nr. 53, 29 sep 2025 nr. 1987, 9 des 2025 nr. 2502, 22 des 2025 nr. 2857 (i kraft 1 jan 2026), 27 april 2026 nr. 712 (i kraft 1 mai 2026), 3 juni 2026 nr. 1023 (i kraft 6 juni 2026), 3 juli 2026 nr. 1578 (i kraft 11 juli 2026), 28 sep 2026 nr. 1929. Rettet 02.01.2025 (§ 1-10, ajourføringsfeil).
+- **Merknad:** Hjemmel: Fastsatt av Helse- og omsorgsdepartementet, Landbruks- og matdepartementet og Nærings- og fiskeridepartementet 8. september 2022 med hjemmel i lov 4. desember 1992 nr. 132 om legemidler § 2d, § 3, § 10, § 16, § 18, § 25b, § 28 og § 28a. Tilføyd hjemmel: Lov 15. juni 2001 nr. 75 om veterinærer og annet dyrehelsepersonell § 18 tredje ledd. EØS-henvisninger: EØS-avtalen vedlegg II kap. XIII nr. 22 (forordning (EU) 2019/6 som endret ved forordning (EU) 2021/805 og forordning (EU) 2023/183), nr. 22a (forordning (EU) 2021/16), nr. 22b (forordning (EU) 2021/17 som endret ved forordning (EU) 2023/997, forordning (EU) 2024/916, forordning (EU) 2025/163 og forordning (EU) 2026/758), nr. 22c (forordning (EU) 2021/578), nr. 22d (forordning (EU) 2021/1904), nr. 22e (forordning (EU) 2021/1248), nr. 22f (forordning (EU) 2021/1280), nr. 22g (forordning (EU) 2021/1760), nr. 22h (forordning (EU) 2022/209), nr. 22i (forordning (EU) 2022/839), nr. 22j (forordning (EU) 2021/128), nr. 22k (forordning (EU) 2022/1255), nr. 22m (forordning (EU) 2024/875), nr. 22n (forordning (EU) 2024/878), nr. 22o (forordning (EU) 2024/1973), nr. 22p (forordning (EU) 2024/1159), nr. 22q (forordning (EU) 2025/2154) og nr. 22r (forordning (EU) 2025/2091 som endret ved forordning (EU) 2026/857). Endret ved forskrift 14 okt 2022 nr. 1764, endret ved rettelse 16 des 2022 nr. 2243 (i kraft 16 sep 2022), endret ved forskrifter 20 des 2022 nr. 2411, 21 des 2022 nr. 2430 (i kraft 1 jan 2023), 17 feb 2023 nr. 221, 20 mars 2023 nr. 357, 20 des 2023 nr. 2165 (i kraft 1 jan 2024), 21 des 2023 nr. 2286 (i kraft 1 jan 2024), 30 april 2024 nr. 714, 30 april 2024 nr. 747, 11 sep 2024 nr. 2118, 6 des 2024 nr. 2992, 20 des 2024 nr. 3418 19 des 2024 nr. 3284 (i kraft 1 jan 2025), 21 jan 2025 nr. 53, 29 sep 2025 nr. 1987, 9 des 2025 nr. 2502, 22 des 2025 nr. 2857 (i kraft 1 jan 2026), 27 april 2026 nr. 712 (i kraft 1 mai 2026), 3 juni 2026 nr. 1023 (i kraft 6 juni 2026), 3 juli 2026 nr. 1578 (i kraft 11 juli 2026), 28 sep 2026 nr. 1929, 18 des 2026 nr. 3096 (i kraft 1 jan 2027), 19 des 2026 nr. 3301 (i kraft 1 jan 2027). Rettet 02.01.2025 (§ 1-10, ajourføringsfeil).
 - **Kilde:** <https://lovdata.no/forskrift/2022-09-08-1573>
 
 ## Kapittel I. Gjennomføring av forordninger
@@ -707,11 +707,9 @@ Direktoratet for medisinske produkter kan, når særlige grunner foreligger, set
 
 ### § 12-2. Gebyrer til Det europeiske legemiddelbyrå (EMA)
 
-[EØS-avtalen vedlegg II kapittel XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXIII) nr. 15h (forordning [(EF) nr. 297/95](https://lovdata.no/eu/31995r0297)) om fastsettelse av gebyrer til Det europeiske legemiddelbyrå, som endret ved forordning [(EF) nr. 2743/98](https://lovdata.no/eu/31998r2743), forordning [(EF) nr. 494/2003](https://lovdata.no/eu/32003r0494), forordning [(EF) nr. 1905/2005](https://lovdata.no/eu/32005r1905), forordning [(EF) nr. 249/2009](https://lovdata.no/eu/32009r0249), forordning [(EU) nr. 301/2011](https://lovdata.no/eu/32011r0301), forordning [(EU) nr. 273/2012](https://lovdata.no/eu/32012r0273), forordning [(EU) nr. 220/2013](https://lovdata.no/eu/32013r0220), forordning [(EU) nr. 272/2014](https://lovdata.no/eu/32014r0272), forordning [(EU) 2015/490](https://lovdata.no/eu/32015r0490), forordning [(EU) 2016/461](https://lovdata.no/eu/32016r0461), forordning [(EU) 2017/612](https://lovdata.no/eu/32017r0612), forordning [(EU) 2018/471](https://lovdata.no/eu/32018r0471), forordning [(EU) 2019/480](https://lovdata.no/eu/32019r0480) og forordning [(EU) 2020/422](https://lovdata.no/eu/32020r0422)) gjelder som forskrift med de tilpasninger som følger av vedlegg II protokoll 1 til avtalen og avtalen for øvrig.
+[Legemiddelforskriften § 15-4](for-2009-12-18-1839-legemiddelforskriften.md) gjelder for legemidler til dyr etter forskriften her.
 
-[EØS-avtalen vedlegg II kapittel XIII](https://lovdata.no/avtale/avt-1992-05-02-1-v2/kapXIII) nr. 15zc forordning [(EF) nr. 2049/2005](https://lovdata.no/eu/32005r2049) om fastsettelse i henhold til forordning [(EF) nr. 726/2004](https://lovdata.no/eu/32004r0726) av regler om svært små, små og mellomstore virksomheters betaling av gebyr og mottak av administrativ bistand fra Det europeiske legemiddelbyrå, gjelder som forskrift med de tilpasninger som følger av vedlegg II protokoll 1 til avtalen og avtalen for øvrig.
-
-For saksbehandling ved Det europeiske legemiddelbyrå (EMA) betales slikt gebyr som fastsatt i reglene det er vist til i første og annet ledd.
+*Endret ved forskrift [18 des 2026 nr. 3096](https://lovdata.no/forskrift/2026-12-18-3096) (i kraft 1 jan 2027).*
 
 ### § 12-3. Dekning av utgifter til etterkontroll av legemiddel med markedsføringstillatelse
 
@@ -727,142 +725,142 @@ Gebyr etter [§ 12-1](for-2022-09-08-1573-forskrift-om-legemidler-til-dyr.md) op
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Fullstendig søknad, fast kombinasjon, bibliografisk søknad [1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 512 044 |
-| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, 21 | 192 016 |
-| Flere former og styrker søkt samtidig innen samme målart(er) | 19 202 |
-| Flere former og styrker søkt samtidig (ulike målarter) | 192 016 |
-| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 512 044 |
-| MT under særlige omstendigheter [10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 256 022 |
-| Duplikatsøknad (søkt samtidig) | 38 402 |
-| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 25 602 |
+| Fullstendig søknad, fast kombinasjon, bibliografisk søknad[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 530 990 |
+| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, 21 | 199 121 |
+| Flere former og styrker søkt samtidig innen samme målart(er) | 19 912 |
+| Flere former og styrker søkt samtidig (ulike målarter) | 199 121 |
+| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 530 990 |
+| MT under særlige omstendigheter[10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 265 495 |
+| Duplikatsøknad (søkt samtidig) | 39 823 |
+| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 26 549 |
 
 *Endringssøknader og søknad om fornyelse (Nasjonale)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Endringer i virkestoff I.I.1(a–f) | 96 009 |
-| Endring i biotilgjengelighet I.II.1(a) / farmakokinetikk I.II.1(b), endret eller ny administrasjonsvei I.II.1(e) | 96 009 |
-| Nye former I.II.1(d) / styrker I.II.1(c) innen samme målart(er) | 128 012 |
-| Endring eller tillegg av ny matproduserende målart I.III.1 (a) | 128 012 |
-| Indikasjonsendring[2] [3] [4] innen samme målart(er) G.I.7.a | 96 009 |
-| Endring eller tillegg av ny ikke-matproduserende målart G.I.10 | 96 009 |
-| Endret tilbakeholdelsestid G.I.12 (S) | 25 602 |
-| Endring i reseptstatus G.I.z (E)[2] [3] | 96 009 |
-| Øvrige endringer med standard (S) eller utvidet (E) tidtabell[2] [3] [5] | 16 002 |
-| Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking)[2] [3] | 10 881 |
-| Fornyelse MT til begrenset marked [6] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 24(2) | 51 204 |
-| Fornyelse, MT under særlige omstendigheter[6] [10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 27(2) | 25 602 |
+| Endringer i virkestoff I.I.1(a–f) | 99 561 |
+| Endring i biotilgjengelighet I.II.1(a) / farmakokinetikk I.II.1(b), endret eller ny administrasjonsvei I.II.1(e) | 99 561 |
+| Nye former I.II.1(d) / styrker I.II.1(c) innen samme målart(er) | 132 748 |
+| Endring eller tillegg av ny matproduserende målart I.III.1 (a) | 132 748 |
+| Indikasjonsendring[2] [3] [4] innen samme målart(er) G.I.7.a | 99 561 |
+| Endring eller tillegg av ny ikke-matproduserende målart G.I.10 | 99 561 |
+| Endret tilbakeholdelsestid G.I.12 (S) | 26 549 |
+| Endring i reseptstatus G.I.z (E)[2] [3] | 99 561 |
+| Øvrige endringer med standard (S) eller utvidet (E) tidtabell[2] [3] [5] | 16 594 |
+| Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking)[2] [3] | 11 284 |
+| Fornyelse MT til begrenset marked[6] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 24(2) | 53 099 |
+| Fornyelse, MT under særlige omstendigheter[6] [10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 27(2) | 26 549 |
 
 *Parallellhandel (Nasjonale)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Søknad om parallellhandel Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 102 | 20 481 |
+| Søknad om parallellhandel Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 102 | 21 239 |
 
 *Søknad om markedsføringstillatelse (MRP-RMS)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Inngåelse av avtale om RMS-oppdrag[7] | 64 005 |
-| Igangsetting av MRP-oppdrag, alle typer MT-søknader [8] | 128 012 |
-| Etterfølgende anerkjennelse, alle typer MT-søknader | 128 012 |
+| Inngåelse av avtale om RMS-oppdrag[7] | 66 373 |
+| Igangsetting av MRP-oppdrag, alle typer MT-søknader[8] | 132 748 |
+| Etterfølgende anerkjennelse, alle typer MT-søknader | 132 748 |
 
 *Endringssøknader og søknad om fornyelse (MRP-RMS)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Endringer i virkestoff I.I.1(a–f) | 96 009 |
-| Endring i biotilgjengelighet I.II.1(a) / farmakokinetikk I.II.1(b), endret eller ny administrasjonsvei I.II.1(e) | 96 009 |
-| Nye former I.II.1(d) / styrker I.II.1(c) innen samme målart(er) | 160 013 |
-| Endring eller tillegg av ny matproduserende målart I.III.1 (a) | 128 012 |
-| Indikasjonsendring[2] [3] [4] innen samme målart(er) G.I.7.a | 96 009 |
-| Endring eller tillegg av ny ikke-matproduserende målart G.I.10 | 102 409 |
-| Endret tilbakeholdelsestid G.I.12 | 32 002 |
-| Øvrige endringer med standard (S) eller utvidet (E) tidtabell[2] [3] [5] | 15 362 |
-| Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking) [2] [3] | 14 079 |
-| Worksharing; indikasjonsendring G.I.7.a [4] [9] | 96 009 |
-| Worksharing; Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking[2] [3] [9] | 12 802 |
-| Worksharing; harmonisering av preparatomtale | 32 002 |
-| Worksharing; øvrige endringer med standard tidtabell (S)[9] | 16 002 |
-| Fornyelse, MT til begrenset marked [6] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 24(2) | 51 204 |
-| Fornyelse, MT under særlige omstendigheter [6] [10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 27(2) | 25 602 |
+| Endringer i virkestoff I.I.1(a–f) | 99 561 |
+| Endring i biotilgjengelighet I.II.1(a) / farmakokinetikk I.II.1(b), endret eller ny administrasjonsvei I.II.1(e) | 99 561 |
+| Nye former I.II.1(d) / styrker I.II.1(c) innen samme målart(er) | 165 933 |
+| Endring eller tillegg av ny matproduserende målart I.III.1 (a) | 132 748 |
+| Indikasjonsendring[2] [3] [4] innen samme målart(er) G.I.7.a | 99 561 |
+| Endring eller tillegg av ny ikke-matproduserende målart G.I.10 | 106 198 |
+| Endret tilbakeholdelsestid G.I.12 | 33 186 |
+| Øvrige endringer med standard (S) eller utvidet (E) tidtabell[2] [3] [5] | 15 930 |
+| Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking)[2] [3] | 14 600 |
+| Worksharing; indikasjonsendring G.I.7.a[4] [9] | 99 561 |
+| Worksharing; Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking[2] [3] [9] | 13 276 |
+| Worksharing; harmonisering av preparatomtale | 33 186 |
+| Worksharing; øvrige endringer med standard tidtabell (S)[9] | 16 594 |
+| Fornyelse, MT til begrenset marked[6] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 24(2) | 53 099 |
+| Fornyelse, MT under særlige omstendigheter[6] [10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 27(2) | 26 549 |
 
 *Søknad om markedsføringstillatelse (MRP-CMS)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Fullstendig søknad, fast kombinasjon, bibliografisk søknad Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 128 012 |
-| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, 21 | 96 009 |
-| Flere former og styrker søkt samtidig innen samme målart(er) | 19 202 |
-| Flere former og styrker søkt samtidig (ulike målarter) | 108 808 |
-| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 128 012 |
-| MT under særlige omstendigheter[10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 64 006 |
-| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 25 602 |
+| Fullstendig søknad, fast kombinasjon, bibliografisk søknad Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 132 748 |
+| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, 21 | 99 561 |
+| Flere former og styrker søkt samtidig innen samme målart(er) | 19 912 |
+| Flere former og styrker søkt samtidig (ulike målarter) | 112 834 |
+| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 132 748 |
+| MT under særlige omstendigheter[10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 66 374 |
+| Søknad som trekkes før prosedyrestart – administrasjonsgebyr | 26 549 |
 
 *Endringssøknader og søknad om fornyelser (MRP-CMS)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Endringer i virkestoff I.I.1(a–f) | 64 005 |
-| Endring i biotilgjengelighet I.II.1(a) / farmakokinetikk I.II.1(b), endret eller ny administrasjonsvei I.II.1(e) | 64 005 |
-| Nye former I.II.1(d) / styrker I.II.1(c) innen samme målart(er) | 64 005 |
-| Endring eller tillegg av ny matproduserende målart I.III.1 (a) | 38 402 |
-| Indikasjonsendring[2] [3] [4] – innen samme målart(er) G.I.7.a | 44 804 |
-| Endring eller tillegg av ny ikke-matproduserende målart G.I.10 | 32 002 |
-| Endret tilbakeholdelsestid G.I.12 | 9 217 |
-| Øvrige endringer med standard (S) eller utvidet (E) tidtabell[2] [3] [5] | 12 802 |
-| Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking)[2] [3] | 8 321 |
-| Worksharing; indikasjonsendring G.I.7.a[4] [9] | 38 402 |
-| Worksharing Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking)[2] [3] [9] | 12 802 |
-| Worksharing harmonisering av preparatomtale | 25 602 |
-| Worksharing Øvrige endringer med standard tidtabell (S)[9] | 12 802 |
-| Fornyelse, MT til begrenset marked[6] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 24(2) | 21 762 |
-| Fornyelse, MT under særlige omstendigheter[6] [10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 27(2) | 10 881 |
+| Endringer i virkestoff I.I.1(a–f) | 66 373 |
+| Endring i biotilgjengelighet I.II.1(a) / farmakokinetikk I.II.1(b), endret eller ny administrasjonsvei I.II.1(e) | 66 373 |
+| Nye former I.II.1(d) / styrker I.II.1(c) innen samme målart(er) | 66 373 |
+| Endring eller tillegg av ny matproduserende målart I.III.1 (a) | 39 823 |
+| Indikasjonsendring[2] [3] [4] – innen samme målart(er) G.I.7.a | 46 462 |
+| Endring eller tillegg av ny ikke-matproduserende målart G.I.10 | 33 186 |
+| Endret tilbakeholdelsestid G.I.12 | 9 558 |
+| Øvrige endringer med standard (S) eller utvidet (E) tidtabell[2] [3] [5] | 13 276 |
+| Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking)[2] [3] | 8 629 |
+| Worksharing; indikasjonsendring G.I.7.a[4] [9] | 39 823 |
+| Worksharing Endringer med redusert tidtabell (R) som fører til endring i preparatomtale, pakningsvedlegg og merking)[2] [3] [9] | 13 276 |
+| Worksharing harmonisering av preparatomtale | 26 549 |
+| Worksharing Øvrige endringer med standard tidtabell (S)[9] | 13 276 |
+| Fornyelse, MT til begrenset marked[6] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 24(2) | 22 567 |
+| Fornyelse, MT under særlige omstendigheter[6] [10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 27(2) | 11 284 |
 
 *Søknad om markedsføringstillatelse (DCP-RMS)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Inngåelse av avtale om RMS-oppdrag[7] | 64 005 |
-| Fullstendig søknad, fast kombinasjon, bibliografisk søknad Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 448 040 |
-| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, | 192 016 |
-| Flere former og styrker søkt samtidig innen samme målart(er) | 19 202 |
-| Flere former og styrker søkt samtidig (ulike målarter) | 96 009 |
-| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 448 040 |
-| MT under særlige omstendigheter[10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 224 019 |
+| Inngåelse av avtale om RMS-oppdrag[7] | 66 373 |
+| Fullstendig søknad, fast kombinasjon, bibliografisk søknad Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 464 617 |
+| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, | 199 121 |
+| Flere former og styrker søkt samtidig innen samme målart(er) | 19 912 |
+| Flere former og styrker søkt samtidig (ulike målarter) | 99 561 |
+| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 464 617 |
+| MT under særlige omstendigheter[10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 232 308 |
 
 *Søknad om markedsføringstillatelse (DCP-CMS)*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Fullstendig søknad, fast kombinasjon, bibliografisk søknad Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 128 012 |
-| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, 21 | 96 009 |
-| Flere former og styrker søkt samtidig innen samme målart(er) | 19 202 |
-| Flere former og styrker søkt samtidig (ulike målarter) | 96 009 |
-| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 128 012 |
-| MT under særlige omstendigheter[10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 64 006 |
-| Duplikatsøknad (søkt samtidig) | 38 402 |
-| Søknad som trekkes før prosedyrestart – Administrasjonsgebyr | 25 602 |
+| Fullstendig søknad, fast kombinasjon, bibliografisk søknad Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 8, 20, 22. | 132 748 |
+| Forenklet søknad, generisk, hybrid, informert samtykke Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 18, 19, 21 | 99 561 |
+| Flere former og styrker søkt samtidig innen samme målart(er) | 19 912 |
+| Flere former og styrker søkt samtidig (ulike målarter) | 99 561 |
+| MT for legemiddel til begrenset marked[1] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 23 | 132 748 |
+| MT under særlige omstendigheter[10] Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25 | 66 374 |
+| Duplikatsøknad (søkt samtidig) | 39 823 |
+| Søknad som trekkes før prosedyrestart – Administrasjonsgebyr | 26 549 |
 
 *Homøopatiske legemidler*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Søknad om registrering, gebyret dekker alle fortynningsgrader av en legemiddelform | 25 261 |
-| Endringer | 1 279 |
+| Søknad om registrering, gebyret dekker alle fortynningsgrader av en legemiddelform | 26 196 |
+| Endringer | 1 326 |
 
 *Kliniske studier*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| Klinisk utprøving – ny studie Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 9(1) | 12 500 |
-| Klinisk utprøving – Vesentlige endringer | 6 250 |
+| Klinisk utprøving – ny studie Forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 9(1) | 12 962 |
+| Klinisk utprøving – Vesentlige endringer | 6 481 |
 
 *Søknader – WHO-sertifikat*
 
 | *Søknadstype* | *Veterinær* |
 | --- | --- |
-| WHO-sertifikat | 6 250 |
+| WHO-sertifikat | 6 481 |
 
 *Noter*
 
@@ -872,7 +870,7 @@ Gebyr etter [§ 12-1](for-2022-09-08-1573-forskrift-om-legemidler-til-dyr.md) op
 - Det skal også betales gebyr for endringer og fornyelser for preparater som har markedsføringstillatelse uten norsk produktinformasjon.
 - Det tas ikke gebyr for endringer som ikke krever utredning (VNRA) og endringer med redusert tidtabell uten endringer i preparatomtale, pakningsvedlegg og merking.
 
-*Endret ved forskrifter [21 des 2022 nr. 2430](https://lovdata.no/forskrift/2022-12-21-2430) (i kraft 1 jan 2023), [20 des 2023 nr. 2165](https://lovdata.no/forskrift/2023-12-20-2165) (i kraft 1 jan 2024), [21 des 2023 nr. 2286](https://lovdata.no/forskrift/2023-12-21-2286) (i kraft 1 jan 2024), [19 des 2024 nr. 3284](https://lovdata.no/forskrift/2024-12-19-3284) (i kraft 1 jan 2025), [22 des 2025 nr. 2857](https://lovdata.no/forskrift/2025-12-22-2857) (i kraft 1 jan 2026).*
+*Endret ved forskrifter [21 des 2022 nr. 2430](https://lovdata.no/forskrift/2022-12-21-2430) (i kraft 1 jan 2023), [20 des 2023 nr. 2165](https://lovdata.no/forskrift/2023-12-20-2165) (i kraft 1 jan 2024), [21 des 2023 nr. 2286](https://lovdata.no/forskrift/2023-12-21-2286) (i kraft 1 jan 2024), [19 des 2024 nr. 3284](https://lovdata.no/forskrift/2024-12-19-3284) (i kraft 1 jan 2025), [22 des 2025 nr. 2857](https://lovdata.no/forskrift/2025-12-22-2857) (i kraft 1 jan 2026), [19 des 2026 nr. 3301](https://lovdata.no/forskrift/2026-12-19-3301) (i kraft 1 jan 2027).*
 
 ## Kapittel XIII. Ikrafttredelse
 
@@ -898,8 +896,8 @@ Forskriften trer i kraft samtidig med [lov 17. juni 2022 nr. 54 om endringer i l
 
 **8.** Gjelder uansett søkergrunnlag.
 
-**9.** Ett gebyr per gebyrpliktig endring (uavhengig av antall preparater som inngår i worksharing-prosedyren).
+**9.** Ett gebyr per gebyrpliktig endring (uavhengig av antall preparater som inngår i Worksharing-prosedyren).
 
-**10.** For søknader om MT under særlige omstendigheter (jf. forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25) samt fornyelser av disse kan det søkes om ytterligere reduksjon i gebyr. Søknad om ytterligere redusert gebyr må begrunnes og må være innvilget av Legemiddelverket før søknad der det påberopes rett til redusert gebyr innsendes
+**10.** For søknader om MT under særlige omstendigheter (jf. forordning [(EU) 2019/6](https://lovdata.no/eu/32019r0006) art. 25) samt fornyelser av disse kan det søkes om ytterligere reduksjon i gebyr. Søknad om ytterligere redusert gebyr må begrunnes og må være innvilget av Legemiddelverket før søknad der det påberopes rett til redusert gebyr innsendes.
 
 **11.** Fra 16 sep 2022 iflg. [res. 16 sep 2022 nr. 1576](https://lovdata.no/forskrift/2022-09-16-1576).

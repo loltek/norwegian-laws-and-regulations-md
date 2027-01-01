@@ -9,12 +9,12 @@
 - **Publisert i:** I 2010 hefte 6
 - **Kunngjort:** 2010-05-07 15:40
 - **I kraft fra:** 2011-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 17.12.2025 nr. 2643 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 17.12.2026 nr. 3065 fra 2027-01-01
 - **Endrer:** forskrift 03.09.2001 nr. 1100
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2020-12-23 (tegnsetting i lister tilpasset universell utforming).
-- **Merknad:** Hjemmel: Fastsatt av Petroleumstilsynet 29. april 2010 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 10-18, lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-3 og § 4-4 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Fastsatt av Klima- og forurensningsdirektoratet 29. april 2010 med hjemmel i lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (Forurensningsloven) § 9 og § 40 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Fastsatt av Helsedirektoratet 29. april 2010 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 16 andre ledd og § 76 siste ledd, lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer § 1-2 tredje ledd og § 8-4 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Fastsatt av Mattilsynet 29. april 2010 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 16 og § 23 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Endret ved forskrifter 20 des 2012 nr. 1357, 23 des 2013 nr. 1694, 16 des 2014 nr. 1754, 18 des 2015 nr. 1798, 18 des 2017 nr. 2374, 26 april 2019 nr. 544, 18 des 2019 nr. 1911 (i kraft 1 jan 2020), 16 des 2020 nr. 2915 (i kraft 1 jan 2021), 16 des 2021 nr. 3706 (i kraft 1 jan 2022), 19 des 2022 nr. 2442 (i kraft 1 jan 2023), 18 des 2023 nr. 2156 (i kraft 1 jan 2024), 18 des 2024 nr. 3246 (i kraft 1 jan 2025), 17 des 2025 nr. 2643 (i kraft 1 jan 2026). Endres ved forskrift 17 des 2026 nr. 3065 (i kraft 1 jan 2027). Rettet 23.12.2020 (tegnsetting i lister tilpasset universell utforming).
+- **Merknad:** Hjemmel: Fastsatt av Petroleumstilsynet 29. april 2010 med hjemmel i lov 29. november 1996 nr. 72 om petroleumsvirksomhet § 10-18, lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-3 og § 4-4 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Fastsatt av Klima- og forurensningsdirektoratet 29. april 2010 med hjemmel i lov 13. mars 1981 nr. 6 om vern mot forurensninger og om avfall (Forurensningsloven) § 9 og § 40 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Fastsatt av Helsedirektoratet 29. april 2010 med hjemmel i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) § 16 andre ledd og § 76 siste ledd, lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer § 1-2 tredje ledd og § 8-4 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Fastsatt av Mattilsynet 29. april 2010 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 16 og § 23 og forskrift 12. februar 2010 nr. 158 om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) § 68 første ledd bokstav b. Endret ved forskrifter 20 des 2012 nr. 1357, 23 des 2013 nr. 1694, 16 des 2014 nr. 1754, 18 des 2015 nr. 1798, 18 des 2017 nr. 2374, 26 april 2019 nr. 544, 18 des 2019 nr. 1911 (i kraft 1 jan 2020), 16 des 2020 nr. 2915 (i kraft 1 jan 2021), 16 des 2021 nr. 3706 (i kraft 1 jan 2022), 19 des 2022 nr. 2442 (i kraft 1 jan 2023), 18 des 2023 nr. 2156 (i kraft 1 jan 2024), 18 des 2024 nr. 3246 (i kraft 1 jan 2025), 17 des 2025 nr. 2643 (i kraft 1 jan 2026), 17 des 2026 nr. 3065 (i kraft 1 jan 2027). Rettet 23.12.2020 (tegnsetting i lister tilpasset universell utforming).
 - **Kilde:** <https://lovdata.no/forskrift/2010-04-29-634>
 
 ## Kap. I. Innledende bestemmelser
@@ -66,7 +66,7 @@ g. løfteinnretning, en sammenbygd enhet som brukes til heising og låring av la
 h. løfteredskap, komponenter eller utstyr som brukes mellom løfteinnretningen og lasten eller på lasten for å gripe denne, og som ikke er en integrert del av løfteinnretningen,
 i. rørledningssystemer, undervannsrørledninger og stigerør som transporterer hydrokarboner og andre fluider, med tilhørende sikringssystemer, ventiler, sluser, korrosjonsbeskyttelsessystemer og lignende,
 j. hovedområde, område på en innretning med en spesifikk oppgave eller funksjon,
-k. brannområde, et område som er adskilt fra andre områder med enten brann-/eksplosjonsskille eller tilstrekkelig avstand, slik at designlast for brann eller eksplosjon ikke medfører spredning til et annet brannområde,
+k. brannområde, et område som er adskilt fra andre områder med brann- eller eksplosjonsskille slik at designlast for brann eller eksplosjon ikke medfører spredning til et annet brannområde,
 l. brannskille av klasse A, et skille utført i ubrennbare materialer som oppfyller følgende kriterier:
    1. det er tilstrekkelig avstivet,
    2. det hindrer spredning av flammer og røyk i minst én time av normert brannprøve,
@@ -101,7 +101,7 @@ v. designulykkeslast, ulykkeslast som legges til grunn for design,
 w. funksjonslaster, laster som har sin årsak i fysisk eksistens, bruk og behandling av innretningen,
 x. naturlaster, laster som forårsakes av naturforhold.
 
-*Endret ved [forskrifter 16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](https://lovdata.no/forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](https://lovdata.no/forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](https://lovdata.no/forskrift/2025-12-17-2643) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](https://lovdata.no/forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](https://lovdata.no/forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](https://lovdata.no/forskrift/2025-12-17-2643) (i kraft 1 jan 2026), [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
 
 ## Kap. II. Generelle bestemmelser
 
@@ -140,7 +140,7 @@ Det skal fastsettes krav til ytelse for den enkelte barrieren, jf. [styringsfors
 
 Tiltak for å beskytte innretninger mot fare- og ulykkessituasjoner skal ha sin basis i en strategi, jf. [styringsforskriften § 5](for-2010-04-29-611-styringsforskriften.md).
 
-Innretninger skal inndeles i hovedområder. Hovedområder skal adskilles med brann- og eksplosjonsskiller eller tilstrekkelig fysisk avstand for å forhindre eskalering. Alternativt kan det benyttes en kombinasjon av fysiske skiller og tilstrekkelig avstand. Områder skal, uavhengig av om de er definert som hovedområde eller ikke, ha en utstyrsplassering og et arrangement som bidrar til gode iboende sikkerhetsegenskaper, og som reduserer risiko forbundet med de fare- og ulykkessituasjoner som kan oppstå.
+Innretninger skal inndeles i hovedområder. Hovedområder skal avskilles med brann- og eksplosjonsskiller for å forhindre eskalering. Områder skal, uavhengig av om de er definert som hovedområde eller ikke, ha en utstyrsplassering og et arrangement som bidrar til gode iboende sikkerhetsegenskaper, og som reduserer risiko forbundet med de fare- og ulykkessituasjoner som kan oppstå.
 
 Områder der det kan forekomme eksplosjonsfarlig atmosfære, skal klassifiseres.
 
@@ -150,7 +150,7 @@ Området for oppbevaring av brannfarlig og eksplosiv vare skal utformes slik at 
 
 Innretninger med overflatekompletterte brønner uten borevæskeanlegg skal ha installert eller lagt til rette for pumpe- og væskekapasitet, som skal kunne kontrollere brønntrykket.
 
-*Endret ved [forskrifter 23 des 2013 nr. 1694](https://lovdata.no/forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015). **Endres** ved forskrift [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
+*Endret ved [forskrifter 23 des 2013 nr. 1694](https://lovdata.no/forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](https://lovdata.no/forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 6. Utforming av enklere innretninger
 
@@ -226,7 +226,11 @@ Utstyr og sikkerhetssystemer som skal være i drift under unormale situasjoner d
 
 ### § 10b. Industrielle IKT-systemer
 
-***Tilføyes** ved forskrift [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
+For å beskytte innretningens industrielle IKT-systemer og tilhørende digital infrastruktur mot feil-, fare- og ulykkessituasjoner skal det foretas en systematisk kartlegging av innretningens tekniske robusthet mot IKT-relaterte farer. Det skal iverksettes tekniske, operasjonelle og organisatoriske beskyttelsestiltak som reduserer muligheten for at digitale angrep og cyberhendelser gir uakseptable konsekvenser.
+
+Kontroll-, sikkerhets- og kommunikasjonssystemer som skal være i drift under unormale situasjoner, skal fungere uavhengig av øvrige IT-systemer.
+
+*Tilføyd ved forskrift [17 des 2026 nr. 3065](for-2026-12-17-3065-endr-i-innretningsforskriften.md) (i kraft 1 jan 2027).*
 
 ### § 11. Laster, lastvirkninger og motstand
 

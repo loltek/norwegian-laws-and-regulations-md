@@ -7,12 +7,12 @@
 - **Hjemmel:** lov 22.05.2017 nr. 29/§4; lov 22.05.2017 nr. 29/§24
 - **Kunngjort:** 2017-01-18 14:20
 - **I kraft fra:** 2017-01-13
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 11.11.2025 nr. 2267 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3176 fra 2027-01-01
 - **Endrer:** forskrift 10.01.2012 nr. 31
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2023-04-25 (§ 2, overskrift over tabell)
-- **Merknad:** Hjemmel: Fastsatt av Samferdselsdepartementet 13. januar 2017 med hjemmel i lov 14. juni 1912 nr. 1 om anlæg av taugbaner og løipestrenger mv. § 1a annet ledd og § 1b fjerde ledd og lov 11. juni 1993 nr. 100 om anlegg og drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m. (jernbaneloven) § 14. Tilføyd hjemmel: Lov 22. mai 2017 nr. 29 om taubaner (taubaneloven) § 24 første, annet og tredje ledd, jf. § 4 annet ledd bokstav k. Endret ved forskrifter 15 jan 2018 nr. 53, 2 jan 2019 nr. 7, 6 des 2019 nr. 1695 (i kraft 1 jan 2020), 11 jan 2021 nr. 73 (i kraft 1 jan 2021), 10 mars 2022 nr. 441 (i kraft 1 jan 2022), 16 feb 2024 nr. 341 (i kraft 1 jan 2024), 7 nov 2024 nr. 2854 (i kraft 1 jan 2025), 11 nov 2025 nr. 2267 (i kraft 1 jan 2026). Rettet 01.07.2017 (hjemmel), 25.04.2023 (§ 2, overskrift over tabell).
+- **Merknad:** Hjemmel: Fastsatt av Samferdselsdepartementet 13. januar 2017 med hjemmel i lov 14. juni 1912 nr. 1 om anlæg av taugbaner og løipestrenger mv. § 1a annet ledd og § 1b fjerde ledd og lov 11. juni 1993 nr. 100 om anlegg og drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m. (jernbaneloven) § 14. Tilføyd hjemmel: Lov 22. mai 2017 nr. 29 om taubaner (taubaneloven) § 24 første, annet og tredje ledd, jf. § 4 annet ledd bokstav k. Endret ved forskrifter 15 jan 2018 nr. 53, 2 jan 2019 nr. 7, 6 des 2019 nr. 1695 (i kraft 1 jan 2020), 11 jan 2021 nr. 73 (i kraft 1 jan 2021), 10 mars 2022 nr. 441 (i kraft 1 jan 2022), 16 feb 2024 nr. 341 (i kraft 1 jan 2024), 7 nov 2024 nr. 2854 (i kraft 1 jan 2025), 11 nov 2025 nr. 2267 (i kraft 1 jan 2026), 21 des 2026 nr. 3176 (i kraft 1 jan 2027). Rettet 01.07.2017 (hjemmel), 25.04.2023 (§ 2, overskrift over tabell).
 - **Kilde:** <https://lovdata.no/forskrift/2017-01-13-37>
 
 ## § 1. Formål
@@ -37,20 +37,20 @@ Følgende definisjoner skal legges til grunn for fastsettelse av årsgebyrklasse
 - *Skitrekk:* et taubaneanlegg der passasjerer med egnet utstyr trekkes langs et preparert spor.
 - *Kabelbane:* et taubaneanlegg der kjøretøyene trekkes av ett eller flere tau langs et spor som kan ligge på bakken eller støttes av faste strukturer.
 
-  *Årsgebyrsatser 2026*
+  *Årsgebyrsatser 2027*
 
   | *Årsgebyrklasser* | *Satser kr* |
   | --- | --- |
-  | Svevebaner | 27 100 |
-  | Stolheis med faste klemmer med lengde mindre eller lik 400 meter | 12 370 |
-  | Stolheis med faste klemmer med lengde over 400 meter | 20 840 |
-  | Godstaubaner | 5 990 |
-  | Skitrekk | 14 520 |
-  | Skitrekk med lengde mindre eller lik 400 meter | 7 860 |
-  | Skitau | 3 980 |
-  | Kabelbane | 27 100 |
+  | Svevebaner med mindre noe annet følger av satsene nedenfor: | 28 000 |
+  | Stolheis med faste klemmer med lengde mindre eller lik 400 meter | 12 780 |
+  | Stolheis med faste klemmer med lengde over 400 meter | 21 530 |
+  | Godstaubaner | 6 190 |
+  | Skitrekk med mindre noe annet følger av satsene nedenfor: | 15 000 |
+  | Skitau | 4 120 |
+  | Skitrekk med lengde mindre eller lik 400 meter | 8120 |
+  | Kabelbane med mindre noe annet følger av satsene nedenfor: | 28 000 |
 
-*Endret ved [forskrifter 15 jan 2018 nr. 53](https://lovdata.no/forskrift/2018-01-15-53), [2 jan 2019 nr. 7](https://lovdata.no/forskrift/2019-01-02-7), [6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 15 jan 2018 nr. 53](https://lovdata.no/forskrift/2018-01-15-53), [2 jan 2019 nr. 7](https://lovdata.no/forskrift/2019-01-02-7), [6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026), [21 des 2026 nr. 3176](https://lovdata.no/forskrift/2026-12-21-3176) (i kraft 1 jan 2027).*
 
 ## § 3. Gebyr for behandling av søknad om driftstillatelse
 
@@ -66,11 +66,11 @@ Reisetid og reisekostnader dekkes av årsgebyret.
 
 ## § 4. Ekstra timer og kostnader som skyldes forhold hos virksomheten
 
-Ekstra arbeid som oppstår som en følge av at virksomheten ikke legger til rette for gjennomføringen av tilsynsmyndighetens arbeid, faktureres etter medgått tid med timesats kr 1 570,–.
+Ekstra arbeid som oppstår som en følge av at virksomheten ikke legger til rette for gjennomføringen av tilsynsmyndighetens arbeid, faktureres etter medgått tid med timesats kr 1 630.
 
 Ekstra kostnader, reisetid og reisekostnader som påløper etter denne bestemmelsen dekkes ikke av årsgebyret og faktureres i sin helhet.
 
-*Endret ved [forskrifter 15 jan 2018 nr. 53](https://lovdata.no/forskrift/2018-01-15-53), [6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 15 jan 2018 nr. 53](https://lovdata.no/forskrift/2018-01-15-53), [6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026), [21 des 2026 nr. 3176](https://lovdata.no/forskrift/2026-12-21-3176) (i kraft 1 jan 2027).*
 
 ## § 5. (Opphevet)
 
@@ -78,9 +78,9 @@ Ekstra kostnader, reisetid og reisekostnader som påløper etter denne bestemmel
 
 ## § 6. Gebyr i forbindelse med omsetning av delsystemer og sikkerhetskomponenter for taubaner
 
-Den som får pålegg etter [§§ 15](../lover/lov-2017-05-22-29-taubaneloven.md), [16](../lover/lov-2017-05-22-29-taubaneloven.md) eller [17](../lover/lov-2017-05-22-29-taubaneloven.md) jf. [§ 24](../lover/lov-2017-05-22-29-taubaneloven.md) i [lov om taubaner](../lover/lov-2017-05-22-29-taubaneloven.md), skal betale gebyr. Gebyret skal tilsvare kostnader med tilsynet. Gebyret faktureres etter medgått tid med timesats kr 1 570,–.
+Den som får pålegg etter [§§ 15](../lover/lov-2017-05-22-29-taubaneloven.md), [16](../lover/lov-2017-05-22-29-taubaneloven.md) eller [17](../lover/lov-2017-05-22-29-taubaneloven.md), jf. [§ 24](../lover/lov-2017-05-22-29-taubaneloven.md) i [lov om taubaner](../lover/lov-2017-05-22-29-taubaneloven.md), skal betale gebyr. Gebyret skal tilsvare kostnader med tilsynet. Gebyret faktureres etter medgått tid med timesats kr 1 630.
 
-*Endret ved [forskrifter 15 jan 2018 nr. 53](https://lovdata.no/forskrift/2018-01-15-53), [6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 15 jan 2018 nr. 53](https://lovdata.no/forskrift/2018-01-15-53), [6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026), [21 des 2026 nr. 3176](https://lovdata.no/forskrift/2026-12-21-3176) (i kraft 1 jan 2027).*
 
 ## § 7. Innkreving, forfallsdato og tvangsgrunnlag for utlegg
 
@@ -92,9 +92,9 @@ Pålegg om gebyr er tvangsgrunnlag for utlegg.
 
 ## § 7a. Tidspunkt for fastsettelse av gebyr
 
-Saker som er eller kommer til behandling per 1. januar 2026, skal behandles og avgjøres etter denne forskriften.
+Saker som er eller kommer til behandling per 1. januar 2027, skal behandles og avgjøres etter denne forskriften.
 
-*Tilføyd ved [forskrift 2 jan 2019 nr. 7](https://lovdata.no/forskrift/2019-01-02-7), endret ved [forskrifter 6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026).*
+*Tilføyd ved [forskrift 2 jan 2019 nr. 7](https://lovdata.no/forskrift/2019-01-02-7), endret ved [forskrifter 6 des 2019 nr. 1695](https://lovdata.no/forskrift/2019-12-06-1695) (i kraft 1 jan 2020), [11 jan 2021 nr. 73](https://lovdata.no/forskrift/2021-01-11-73) (i kraft 1 jan 2021), [10 mars 2022 nr. 441](https://lovdata.no/forskrift/2022-03-10-441) (i kraft 1 jan 2022), [29 mars 2023 nr. 440](https://lovdata.no/forskrift/2023-03-29-440) (i kraft 1 jan 2023), [16 feb 2024 nr. 341](https://lovdata.no/forskrift/2024-02-16-341) (i kraft 1 jan 2024), [7 nov 2024 nr. 2854](https://lovdata.no/forskrift/2024-11-07-2854) (i kraft 1 jan 2025), [11 nov 2025 nr. 2267](https://lovdata.no/forskrift/2025-11-11-2267) (i kraft 1 jan 2026), [21 des 2026 nr. 3176](https://lovdata.no/forskrift/2026-12-21-3176) (i kraft 1 jan 2027).*
 
 ## § 7b. Individuell fastsettelse av gebyr og årsgebyr
 

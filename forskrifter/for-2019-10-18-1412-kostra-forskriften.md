@@ -8,12 +8,12 @@
 - **Hjemmel:** lov 22.06.2018 nr. 83/§16-1; lov 29.01.1999 nr. 6/§42
 - **Kunngjort:** 2019-10-28 15:45
 - **I kraft fra:** 2020-01-01
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 29.10.2025 nr. 2134 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 27.10.2026 nr. 2154 fra 2027-01-01
 - **Endrer:** forskrift 15.12.2000 nr. 1425; forskrift 21.10.2003 nr. 1445
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2019-10-30 (vedlegg 3)
-- **Merknad:** Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. oktober 2019 med hjemmel i lov 22. juni 2018 nr. 83 om kommuner og fylkeskommuner (kommuneloven) § 16-1 og lov 29. januar 1999 nr. 6 om interkommunale selskaper § 42. Endret ved forskrifter 5 nov 2020 nr. 2940 (i kraft 1 jan 2021), 5 nov 2021 nr. 3475 (i kraft 1 jan 2022), 4 nov 2022 nr. 2211 (i kraft 1 jan 2023), 4 nov 2023 nr. 1859 (i kraft 1 jan 2024), 14 okt 2024 nr. 2624 (i kraft 1 jan 2025), 29 okt 2025 nr. 2134 (i kraft 1 jan 2026). Endres ved forskrift 27 okt 2026 nr. 2154 (i kraft 1 jan 2027). Rettelser: 30.10.2019 (vedlegg 3).
+- **Merknad:** Hjemmel: Fastsatt av Kommunal- og moderniseringsdepartementet 18. oktober 2019 med hjemmel i lov 22. juni 2018 nr. 83 om kommuner og fylkeskommuner (kommuneloven) § 16-1 og lov 29. januar 1999 nr. 6 om interkommunale selskaper § 42. Endret ved forskrifter 5 nov 2020 nr. 2940 (i kraft 1 jan 2021), 5 nov 2021 nr. 3475 (i kraft 1 jan 2022), 4 nov 2022 nr. 2211 (i kraft 1 jan 2023), 4 nov 2023 nr. 1859 (i kraft 1 jan 2024), 14 okt 2024 nr. 2624 (i kraft 1 jan 2025), 29 okt 2025 nr. 2134 (i kraft 1 jan 2026), 27 okt 2026 nr. 2154 (i kraft 1 jan 2027). Rettelser: 30.10.2019 (vedlegg 3).
 - **Kilde:** <https://lovdata.no/forskrift/2019-10-18-1412>
 
 ## § 1. Saklig virkeområde
@@ -178,11 +178,13 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Art 810 Andre statlige overføringer
 - Art 830 Overføring fra fylkeskommuner
 - Art 850 Overføring fra kommuner
+- Art 867 Eiendomsskatt næringseiendom m.m.
+- Art 868 Eiendomsskatt kraftnett
+- Art 869 Eiendomsskatt oppdrettsanlegg i sjø
 - Art 870 Skatt på inntekt og formue
 - Art 871 Eiendomsskatt vannkraftanlegg
 - Art 872 Eiendomsskatt vindkraftverk
 - Art 873 Eiendomsskatt petroleumsanlegg
-- Art 876 Eiendomsskatt kraftnett og næringseiendom m.m.
 - Art 877 Andre direkte og indirekte skatter
 - Art 878 Eiendomsskatt boliger
 - Art 879 Eiendomsskatt fritidsboliger
@@ -206,7 +208,7 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Art 989 Rapportkontroll (negativt avvik)
 - Art 990 Motpost avskrivninger
 
-*Endret ved forskrifter [5 nov 2020 nr. 2940](https://lovdata.no/forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](https://lovdata.no/forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2022 nr. 2211](https://lovdata.no/forskrift/2022-11-04-2211) (i kraft 1 jan 2023), [14 okt 2024 nr. 2624](https://lovdata.no/forskrift/2024-10-14-2624) (i kraft 1 jan 2025), [29 okt 2025 nr. 2134](https://lovdata.no/forskrift/2025-10-29-2134) (i kraft 1 jan 2026). **Endres** ved forskrift [27 okt 2026 nr. 2154](for-2026-10-27-2154-endr-i-kostra-forskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [5 nov 2020 nr. 2940](https://lovdata.no/forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](https://lovdata.no/forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2022 nr. 2211](https://lovdata.no/forskrift/2022-11-04-2211) (i kraft 1 jan 2023), [14 okt 2024 nr. 2624](https://lovdata.no/forskrift/2024-10-14-2624) (i kraft 1 jan 2025), [29 okt 2025 nr. 2134](https://lovdata.no/forskrift/2025-10-29-2134) (i kraft 1 jan 2026), [27 okt 2026 nr. 2154](for-2026-10-27-2154-endr-i-kostra-forskriften.md) (i kraft 1 jan 2027).*
 
 ## Vedlegg 2. Funksjonskontoer for kommuner og kommunale foretak mv.
 
@@ -236,8 +238,8 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Funksjon 242 Råd, veiledning og sosialt forebyggende arbeid
 - Funksjon 243 Tilbud til personer med rusproblemer
 - Funksjon 244 Barnevernstjeneste
-- Funksjon 251 Barnevernstiltak når barnet ikke er plassert av barnevernet
-- Funksjon 252 Barnevernstiltak når barnet er plassert av barnevernet
+- Funksjon 251 Hjelpetiltak når barn og unge ikke har opphold i fosterhjem, botiltak eller institusjon som barnevernstiltak
+- Funksjon 252 Barnevernstiltak for barn og unge med opphold i fosterhjem, botiltak eller institusjon
 - Funksjon 253 Helse- og omsorgstjenester i institusjon
 - Funksjon 256 Øyeblikkelig hjelp døgntilbud
 - Funksjon 257 Hjemmetjenester – personellbase knyttet til bofellesskap/samlokaliserte omsorgsboliger
@@ -283,11 +285,11 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Funksjon 385 Andre kulturaktiviteter og tilskudd til andres kulturbygg
 - Funksjon 386 Kommunale kulturbygg
 - Funksjon 390 Den norske kirke
-- Funksjon 392 Tilskudd til tros- og livssynssamfunn
 - Funksjon 393 Gravplasser og krematorier
 - Funksjon 800 Skatt på inntekt og formue
 - Funksjon 840 Rammetilskudd og øvrige generelle statstilskudd
 - Funksjon 841 Kompensasjon for merverdiavgift i investeringsregnskapet
+- Funksjon 842 Lokale skatter
 - Funksjon 850 Statstilskudd for bosetting og integrering av flyktninger og drift av asylmottak
 - Funksjon 860 Motpost avskrivninger
 - Funksjon 870 Renter, utbytte og lån
@@ -295,7 +297,7 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Funksjon 899 Merforbruk og udekket beløp fremført til inndekning i senere år
 - Funksjon 899 Avvikspost/rapportkontroll
 
-*Endret ved forskrifter [5 nov 2020 nr. 2940](https://lovdata.no/forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](https://lovdata.no/forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2023 nr. 1859](https://lovdata.no/forskrift/2023-11-04-1859) (i kraft 1 jan 2024), [29 okt 2025 nr. 2134](https://lovdata.no/forskrift/2025-10-29-2134) (i kraft 1 jan 2026). **Endres** ved forskrift [27 okt 2026 nr. 2154](for-2026-10-27-2154-endr-i-kostra-forskriften.md) (i kraft 1 jan 2027).*
+*Endret ved forskrifter [5 nov 2020 nr. 2940](https://lovdata.no/forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](https://lovdata.no/forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2023 nr. 1859](https://lovdata.no/forskrift/2023-11-04-1859) (i kraft 1 jan 2024), [29 okt 2025 nr. 2134](https://lovdata.no/forskrift/2025-10-29-2134) (i kraft 1 jan 2026), [27 okt 2026 nr. 2154](for-2026-10-27-2154-endr-i-kostra-forskriften.md) (i kraft 1 jan 2027).*
 
 ## Vedlegg 3. Funksjonskontoer for fylkeskommuner og fylkeskommunale foretak mv.
 

@@ -13,4 +13,4 @@
 - **Merknad:** Hjemmel: Fastsatt av Finansdepartementet 29. januar 2014 med hjemmel i forskrift 30. april 1993 nr. 316 om skattlegging av inntekt vunnet ved utvinning og rørledningstransport av petroleum § 16.
 - **Kilde:** <https://lovdata.no/forskrift/2014-01-29-72>
 
-For inntektsåret 2013 har Finansdepartementet beregnet rentesatsen til bruk ved fremføring av underskudd og overskytende friinntekt etter [petroleumsskatteloven § 3](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) bokstav c annet ledd første punktum og [§ 5](../lover/lov-1975-06-13-35-petroleumsskatteloven.md) sjette ledd annet punktum til 1,5 prosent.
+For inntektsåret 2013 har Finansdepartementet beregnet rentesatsen til bruk ved fremføring av underskudd og overskytende friinntekt etter [petroleumsskatteloven § 3](https://lovdata.no/lov/1975-06-13-35/§3) bokstav c annet ledd første punktum og [§ 5](https://lovdata.no/lov/1975-06-13-35/§5) sjette ledd annet punktum til 1,5 prosent.

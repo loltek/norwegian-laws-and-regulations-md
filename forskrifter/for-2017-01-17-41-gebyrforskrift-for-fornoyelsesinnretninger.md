@@ -3,15 +3,15 @@
 - **Datokode:** FOR-2017-01-17-41
 - **DokumentID:** SF/forskrift/2017-01-17-41
 - **Departement:** Samferdselsdepartementet
-- **Etat:** Bane-, plan- og miljøavdelingen
+- **Etat:** Jernbaneavdelingen
 - **Hjemmel:** lov 22.05.2017 nr. 30/§4; lov 22.05.2017 nr. 30/§23
 - **Kunngjort:** 2017-01-18 14:20
 - **I kraft fra:** 2017-01-17
-- **Siste endring i kraft:** 2026-01-01
-- **Sist endret ved:** forskrift 11.11.2025 nr. 2266 fra 2026-01-01
+- **Siste endring i kraft:** 2027-01-01
+- **Sist endret ved:** forskrift 21.12.2026 nr. 3197 fra 2027-01-01
 - **Gjelder for:** Norge
 - **Siste rettelse:** 2017-07-01 (hjemmel)
-- **Merknad:** Hjemmel: Fastsatt av Samferdselsdepartementet 17. januar 2017 med hjemmel i lov 7. juni 1991 nr. 24 om godkjenning og drift av innretninger til bruk i tivoli og fornøyelsesparker § 2 tredje ledd, jf. vedtak 17. juni 2016 nr. 722. Tilføyd hjemmel: Lov 22. mai 2017 nr. 30 om fornøyelsesinnretninger (tivoliloven) § 23 første, annet og tredje ledd, jf. § 4 annet ledd bokstav k. Endret ved forskrifter 4 aug 2017 nr. 1231, 15 jan 2018 nr. 54, 2 jan 2019 nr. 8, 6 des 2019 nr. 1694 (i kraft 1 jan 2020), 11 jan 2021 nr. 74 (i kraft 1 jan 2021), 10 mars 2022 nr. 390 (i kraft 1 jan 2022), 29 mars 2023 nr. 441 (i kraft 1 jan 2023), 16 feb 2024 nr. 340 (i kraft 1 jan 2024), 7 nov 2024 nr. 2853 (i kraft 1 jan 2025), 11 nov 2025 nr. 2266 (i kraft 1 jan 2026). Rettelser: 01.07.2017 (hjemmel).
+- **Merknad:** Hjemmel: Fastsatt av Samferdselsdepartementet 17. januar 2017 med hjemmel i lov 7. juni 1991 nr. 24 om godkjenning og drift av innretninger til bruk i tivoli og fornøyelsesparker § 2 tredje ledd, jf. vedtak 17. juni 2016 nr. 722. Tilføyd hjemmel: Lov 22. mai 2017 nr. 30 om fornøyelsesinnretninger (tivoliloven) § 23 første, annet og tredje ledd, jf. § 4 annet ledd bokstav k. Endret ved forskrifter 4 aug 2017 nr. 1231, 15 jan 2018 nr. 54, 2 jan 2019 nr. 8, 6 des 2019 nr. 1694 (i kraft 1 jan 2020), 11 jan 2021 nr. 74 (i kraft 1 jan 2021), 10 mars 2022 nr. 390 (i kraft 1 jan 2022), 29 mars 2023 nr. 441 (i kraft 1 jan 2023), 16 feb 2024 nr. 340 (i kraft 1 jan 2024), 7 nov 2024 nr. 2853 (i kraft 1 jan 2025), 11 nov 2025 nr. 2266 (i kraft 1 jan 2026), 21 des 2026 nr. 3197 (i kraft 1 jan 2027). Rettelser: 01.07.2017 (hjemmel).
 - **Kilde:** <https://lovdata.no/forskrift/2017-01-17-41>
 
 ## § 1. Formål
@@ -32,14 +32,14 @@ Ved tilbakekall eller innlevering av driftstillatelse refunderes ikke betalt år
 
 Følgende klasser med tilhørende satser skal legges til grunn for årsgebyret:
 
-*Årsgebyr 2026*
+*Årsgebyr 2027*
 
 | *Fornøyelsesinnretninger* | *Satser kr* |
 | --- | --- |
-| Gebyrklasse 1, liten innretning | 4 070 |
-| Gebyrklasse 2, medium innretning | 8 120 |
-| Gebyrklasse 3, stor innretning | 18 350 |
-| Gebyrklasse 4, ekstra stor innretning | 24 190 |
+| Gebyrklasse 1, liten innretning | 4 210 |
+| Gebyrklasse 2, medium innretning | 8 390 |
+| Gebyrklasse 3, stor innretning | 18 960 |
+| Gebyrklasse 4, ekstra stor innretning | 24 990 |
 
 Fornøyelsesinnretninger skal klassifiseres etter kriteriene nedenfor.
 
@@ -83,7 +83,7 @@ A. har et fotavtrykk større enn 740 kvadratmeter
 B. bringer brukeren til en høyde større 35 meter over bakken eller turens lengde overstiger 450 meter
 C. har komplekse egenskaper eller kontroller (det vil si programmerbare logiske kontroller for sikkerhetsfunksjoner som kontrolleres av datamaskiner).
 
-*Endret ved [forskrifter 15 jan 2018 nr. 54](https://lovdata.no/forskrift/2018-01-15-54), [2 jan 2019 nr. 8](https://lovdata.no/forskrift/2019-01-02-8), [6 des 2019 nr. 1694](https://lovdata.no/forskrift/2019-12-06-1694) (i kraft 1 jan 2020), [11 jan 2021 nr. 74](https://lovdata.no/forskrift/2021-01-11-74) (i kraft 1 jan 2021), [10 mars 2022 nr. 390](https://lovdata.no/forskrift/2022-03-10-390) (i kraft 1 jan 2022), [29 mars 2023 nr. 441](https://lovdata.no/forskrift/2023-03-29-441) (i kraft 1 jan 2023), [16 feb 2024 nr. 340](https://lovdata.no/forskrift/2024-02-16-340) (i kraft 1 jan 2024), [7 nov 2024 nr. 2853](https://lovdata.no/forskrift/2024-11-07-2853) (i kraft 1 jan 2025), [11 nov 2025 nr. 2266](https://lovdata.no/forskrift/2025-11-11-2266) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 15 jan 2018 nr. 54](https://lovdata.no/forskrift/2018-01-15-54), [2 jan 2019 nr. 8](https://lovdata.no/forskrift/2019-01-02-8), [6 des 2019 nr. 1694](https://lovdata.no/forskrift/2019-12-06-1694) (i kraft 1 jan 2020), [11 jan 2021 nr. 74](https://lovdata.no/forskrift/2021-01-11-74) (i kraft 1 jan 2021), [10 mars 2022 nr. 390](https://lovdata.no/forskrift/2022-03-10-390) (i kraft 1 jan 2022), [29 mars 2023 nr. 441](https://lovdata.no/forskrift/2023-03-29-441) (i kraft 1 jan 2023), [16 feb 2024 nr. 340](https://lovdata.no/forskrift/2024-02-16-340) (i kraft 1 jan 2024), [7 nov 2024 nr. 2853](https://lovdata.no/forskrift/2024-11-07-2853) (i kraft 1 jan 2025), [11 nov 2025 nr. 2266](https://lovdata.no/forskrift/2025-11-11-2266) (i kraft 1 jan 2026), [21 des 2026 nr. 3197](https://lovdata.no/forskrift/2026-12-21-3197) (i kraft 1 jan 2027).*
 
 ## § 3. Gebyr for behandling av søknad om driftstillatelse
 
@@ -99,11 +99,11 @@ Gebyret for behandling av søknad om driftstillatelse fastsettes ut ifra klassif
 
 ## § 4. Ekstra timer og kostnader som skyldes forhold hos virksomheten
 
-Ekstra arbeid som oppstår som en følge av at virksomheten ikke legger til rette for gjennomføringen av tilsynsmyndighetens arbeid, faktureres etter medgått tid med timesats kr 1 570,–.
+Ekstra arbeid som oppstår som en følge av at virksomheten ikke legger til rette for gjennomføringen av tilsynsmyndighetens arbeid, faktureres etter medgått tid med timesats kr 1 630.
 
 Ekstra kostnader, reisetid og reisekostnader som påløper etter denne bestemmelsen dekkes ikke av årsgebyret og faktureres i sin helhet.
 
-*Endret ved [forskrifter 15 jan 2018 nr. 54](https://lovdata.no/forskrift/2018-01-15-54), [6 des 2019 nr. 1694](https://lovdata.no/forskrift/2019-12-06-1694) (i kraft 1 jan 2020), [11 jan 2021 nr. 74](https://lovdata.no/forskrift/2021-01-11-74) (i kraft 1 jan 2021), [10 mars 2022 nr. 390](https://lovdata.no/forskrift/2022-03-10-390) (i kraft 1 jan 2022), [29 mars 2023 nr. 441](https://lovdata.no/forskrift/2023-03-29-441) (i kraft 1 jan 2023), [16 feb 2024 nr. 340](https://lovdata.no/forskrift/2024-02-16-340) (i kraft 1 jan 2024), [7 nov 2024 nr. 2853](https://lovdata.no/forskrift/2024-11-07-2853) (i kraft 1 jan 2025), [11 nov 2025 nr. 2266](https://lovdata.no/forskrift/2025-11-11-2266) (i kraft 1 jan 2026).*
+*Endret ved [forskrifter 15 jan 2018 nr. 54](https://lovdata.no/forskrift/2018-01-15-54), [6 des 2019 nr. 1694](https://lovdata.no/forskrift/2019-12-06-1694) (i kraft 1 jan 2020), [11 jan 2021 nr. 74](https://lovdata.no/forskrift/2021-01-11-74) (i kraft 1 jan 2021), [10 mars 2022 nr. 390](https://lovdata.no/forskrift/2022-03-10-390) (i kraft 1 jan 2022), [29 mars 2023 nr. 441](https://lovdata.no/forskrift/2023-03-29-441) (i kraft 1 jan 2023), [16 feb 2024 nr. 340](https://lovdata.no/forskrift/2024-02-16-340) (i kraft 1 jan 2024), [7 nov 2024 nr. 2853](https://lovdata.no/forskrift/2024-11-07-2853) (i kraft 1 jan 2025), [11 nov 2025 nr. 2266](https://lovdata.no/forskrift/2025-11-11-2266) (i kraft 1 jan 2026), [21 des 2026 nr. 3197](https://lovdata.no/forskrift/2026-12-21-3197) (i kraft 1 jan 2027).*
 
 ## § 5. Innkreving, forfallsdato og tvangsgrunnlag for utlegg
 
@@ -125,9 +125,9 @@ Fra samme tid oppheves [forskrift 19. januar 2012 nr. 82](https://lovdata.no/for
 
 ## § 7a. Tidspunkt for fastsettelse av gebyr
 
-Saker som er eller kommer til behandling per 1. januar 2026, skal behandles og avgjøres etter denne forskriften.
+Saker som er eller kommer til behandling per 1. januar 2027, skal behandles og avgjøres etter denne forskriften.
 
-*Tilføyd ved [forskrift 2 jan 2019 nr. 8](https://lovdata.no/forskrift/2019-01-02-8), endret ved [forskrifter 6 des 2019 nr. 1694](https://lovdata.no/forskrift/2019-12-06-1694) (i kraft 1 jan 2020), [11 jan 2021 nr. 74](https://lovdata.no/forskrift/2021-01-11-74) (i kraft 1 jan 2021), [10 mars 2022 nr. 390](https://lovdata.no/forskrift/2022-03-10-390) (i kraft 1 jan 2022), [29 mars 2023 nr. 441](https://lovdata.no/forskrift/2023-03-29-441) (i kraft 1 jan 2023), [16 feb 2024 nr. 340](https://lovdata.no/forskrift/2024-02-16-340) (i kraft 1 jan 2024), [7 nov 2024 nr. 2853](https://lovdata.no/forskrift/2024-11-07-2853) (i kraft 1 jan 2025), [11 nov 2025 nr. 2266](https://lovdata.no/forskrift/2025-11-11-2266) (i kraft 1 jan 2026).*
+*Tilføyd ved [forskrift 2 jan 2019 nr. 8](https://lovdata.no/forskrift/2019-01-02-8), endret ved [forskrifter 6 des 2019 nr. 1694](https://lovdata.no/forskrift/2019-12-06-1694) (i kraft 1 jan 2020), [11 jan 2021 nr. 74](https://lovdata.no/forskrift/2021-01-11-74) (i kraft 1 jan 2021), [10 mars 2022 nr. 390](https://lovdata.no/forskrift/2022-03-10-390) (i kraft 1 jan 2022), [29 mars 2023 nr. 441](https://lovdata.no/forskrift/2023-03-29-441) (i kraft 1 jan 2023), [16 feb 2024 nr. 340](https://lovdata.no/forskrift/2024-02-16-340) (i kraft 1 jan 2024), [7 nov 2024 nr. 2853](https://lovdata.no/forskrift/2024-11-07-2853) (i kraft 1 jan 2025), [11 nov 2025 nr. 2266](https://lovdata.no/forskrift/2025-11-11-2266) (i kraft 1 jan 2026), [21 des 2026 nr. 3197](https://lovdata.no/forskrift/2026-12-21-3197) (i kraft 1 jan 2027).*
 
 ## § 7b. Individuell fastsettelse av gebyr og årsgebyr
 
